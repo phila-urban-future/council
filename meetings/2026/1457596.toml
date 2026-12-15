@@ -1,5 +1,5 @@
 agenda_first_seen_utc = "2026-12-09T07:42:38Z"
-agenda_sha256 = "21e2ad6c9e2ca02e8d7f4ca2c2c9e8d8be12da4a2312fe75b7853a19db65978d"
+agenda_sha256 = "5cb75c59d2d06a273dc1c09ad8b7dbe8527da8ba8ee35b2e3f3cb6cb010b53f0"
 agenda_url = "https://phila.legistar.com/View.ashx?M=A&ID=1457596&GUID=705CD356-8812-40F1-917A-3539DD9603CF"
 body = "CITY COUNCIL"
 detail_url = "https://phila.legistar.com/MeetingDetail.aspx?ID=1457596&GUID=705CD356-8812-40F1-917A-3539DD9603CF&Options=info|&Search="
@@ -479,6 +479,87 @@ title = "An Ordinance authorizing transfers in appropriations for Fiscal Year 20
 type = "Bill"
 
 [[items]]
+file_number = "261088"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 53
+sponsor = "Councilmember Lozada"
+title = "Resolution honoring Cecilia Carmen Ortiz on her promotion to Battalion Chief of the Philadelphia Fire Department, recognizing her historic achievement as the first Latina Battalion Chief, and celebrating her more than two decades of dedicated public service to the City of Philadelphia."
+type = "Resolution"
+
+[[items]]
+file_number = "261089"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 54
+sponsor = "Councilmember Lozada"
+title = "Resolution a Resolution Calling for a Joint Hearing Between the Committee on Technology & Information Services and the Committee on Legislative Oversight to Examine the Status of the City of Philadelphia’s Language Access Plans, Including Their Availability, Currency, and Implementation Across City Departments as Posted by the Office of Immigrant Affairs"
+type = "Resolution"
+
+[[items]]
+file_number = "261090"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 55
+sponsor = "Councilmember Young"
+title = "Resolution honoring the Temple Owls women's basketball team for returning to the top of the Philadelphia-area NCAA Division I collegiate basketball programs as the winner of the 2026 Big 5 Classic Championship."
+type = "Resolution"
+
+[[items]]
+file_number = "261091"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 56
+sponsor = "Councilmember Young"
+title = "Resolution honoring and recognizing Historic Strawberry Mansion and the Committee of 1926 on the occasion of the Committee's 100th anniversary, celebrating a century of historic preservation, cultural stewardship, artistic expression, and community engagement in Philadelphia."
+type = "Resolution"
+
+[[items]]
+file_number = "261092"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 57
+sponsor = "Councilmember Young"
+title = "Resolution honoring and recognizing the Juvenile Justice Center of Philadelphia on the occasion of its 50th anniversary, celebrating five decades of service to Philadelphia's children and families, and commending its continued commitment to youth development, family stability, and community safety."
+type = "Resolution"
+
+[[items]]
+file_number = "261093"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 58
+sponsor = "Councilmember O'Rourke"
+title = "Resolution recognizing December 21st, 2026 as Homeless Persons’ Memorial Day in the City of Philadelphia, acknowledging the lives of all our unhoused neighbors we have lost over the past year, and bringing attention to housing insecurity across the city."
+type = "Resolution"
+
+[[items]]
+file_number = "261094"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 59
+sponsor = "Councilmember Phillips"
+title = "Resolution honoring and recognizing the residents of the 7500 block of Walnut Lane in West Oak Lane for winning first place in the Philadelphia More Beautiful Committee’s 2026 Clean Block Contest and for exemplifying what it means to be a good neighbor through their care for one another and their block."
+type = "Resolution"
+
+[[items]]
+file_number = "261095"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 60
+sponsor = "Councilmember Council President Johnson"
+title = "Resolution recognizing Brandon Chastang, also known as “B McFly,” for his leadership and dedication to community service, violence prevention, and youth empowerment in Philadelphia."
+type = "Resolution"
+
+[[items]]
+file_number = "261096"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Resolutions"
+seq = 61
+sponsor = "Councilmember Gilmore Richardson"
+title = "Resolution honoring, Celebrating and Congratulating the Omega Omega Chapter of Alpha Kappa Alpha Sorority, Incorporated® on the occasion of its 100th Anniversary."
+type = "Resolution"
+
+[[items]]
 file_number = "260940"
 first_seen_utc = "2026-12-10T01:31:47Z"
 section = "Other session business"
@@ -539,4 +620,130 @@ file_number = "261006"
 first_seen_utc = "2026-12-10T01:31:47Z"
 section = "Other session business"
 title = "Reappointing John Connors, to the Board of Directors of the Center City District."
+type = "Resolution"
+
+[[items]]
+file_number = "261076"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Other session business"
+title = "Authorizing the revision of lines and grades on a portion of City Plan No. 246 by striking from the City Plan and vacating Fifty-First Street from Grays Avenue to a point southeastwardly therefrom, placing on the City Plan Fifty-First Street in a new location northeast of the portion of Fifty-First Street being stricken, and reserving and placing on the City Plan a right-of-way for sewer and drainage purposes within the lines of the portion of Fifty-First Street being stricken and authorizing acceptance of the grant to the City of the said right-of-way being reserved, all under certain terms and conditions, including the dedication to the City of the bed of the relocated portion of Fifty-First Street."
+type = "Bill"
+
+[[items]]
+file_number = "261077"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” by adding a new section regulating the hours of operation of certain establishments in the Third Councilmanic District in the area of 38th Street, Filbert Street, 41st Street, and Ludlow Street, and on in the area of Westminster Avenue, N. 40th Street, Haverford Avenue, and North 46th Street, and providing for penalties, all under certain terms and conditions."
+type = "Bill"
+
+[[items]]
+file_number = "261078"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Authorizing an encroachment in the vicinity of 202 North 60th Street, under certain terms and conditions."
+type = "Bill"
+
+[[items]]
+file_number = "261079"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Amending Title 21 of The Philadelphia Code by adding a new chapter entitled “Unmanned Aircraft Systems” to establish definitions and create reporting requirements regarding the use of Unmanned Aircraft Systems (UAS), commonly known as drones."
+type = "Bill"
+
+[[items]]
+file_number = "261080"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” to add a new chapter establishing prohibitions and penalties related to anti-competitive retail practices, all under certain terms and conditions."
+type = "Bill"
+
+[[items]]
+file_number = "261081"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Authorizing transfers in appropriations for Fiscal Year 2026 from: the General Fund, the Water Fund, the Water Residual Fund, the Grants Revenue Fund, and the Aviation Fund, all from certain or all City offices, departments, boards and commissions; to the General Fund, the Water Fund, the Water Residual Fund and the Aviation Fund, all to certain or all City offices, departments, boards and commissions."
+type = "Bill"
+
+[[items]]
+file_number = "261082"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Authorizing the Department of Sanitation to issue a Request for Information regarding dumpster technology and the creation of franchised districts for collection, under certain terms and conditions."
+type = "Bill"
+
+[[items]]
+file_number = "261083"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = 'Amending Section 9-203 of The Philadelphia Code, entitled "Street Vendors," to authorize additional locations for street vending, all under certain terms and conditions.'
+type = "Bill"
+
+[[items]]
+file_number = "261084"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Clearfield Street, 20th Street, Toronto Street, and 21st Street."
+type = "Bill"
+
+[[items]]
+file_number = "261085"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = 'Amending Title 9, entitled "Regulation of Businesses, Trades and Professions," to provide for the suspension of the license of any food or grocery business found to have engaged in illegal dumping, and to require remediation and a neighborhood abatement plan as a condition of reinstatement.'
+type = "Bill"
+
+[[items]]
+file_number = "261086"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Amending Title 4 of The Philadelphia Code, entitled “The Philadelphia Building Construction and Occupancy Code,” by amending Subcode “PM” (“The Philadelphia Property Maintenance Code”), to modify the regulation and abatement of encroaching trees, all under certain terms and conditions."
+type = "Bill"
+
+[[items]]
+file_number = "261087"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Continuing the Mt. Airy Business Improvement District (“District”) beyond its termination date, in an area that generally includes both sides of Germantown Avenue from 6300 to 7631 and certain blocks of streets that intersect that portion of Germantown Avenue; continuing the Mt. Airy Improvement District, Inc., a Pennsylvania nonprofit corporation, as the neighborhood improvement district management association for the District; approving the plan for the District; authorizing the Director of Commerce, on behalf of the City, to execute an agreement with the Mt. Airy Improvement District, Inc. relating to the District; and authorizing the Mt. Airy Improvement District, Inc. to assess certain property owners within the District a special property assessment fee to be used in accordance with the approved final plan; all in accordance with the provisions of the Community and Economic Improvement Act, and under certain terms and conditions."
+type = "Bill"
+
+[[items]]
+file_number = "261097"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Supporting the inclusion of Manayunk in the Pennsylvania Creative Industries Creative Districts Program, as proposed by the Manayunk Development Corporation."
+type = "Resolution"
+
+[[items]]
+file_number = "261098"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Calling for the installation of a Philadelphia historical marker, on 257 South 22nd Street, to commemorate the site of the organizing of the first ever Pride Parade."
+type = "Resolution"
+
+[[items]]
+file_number = "261099"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Calling on the City of Philadelphia, the Commonwealth of Pennsylvania, the Preservation Alliance for Greater Philadelphia, Oren Brothers Real Estate, Inc., USA Boxing, Mid-Atlantic Boxing, the Veterans Boxing Association, and all other associated parties to preserve and identify alternative uses to the Blue Horizon; and calling on the U.S. Department of the Interior to designate the Blue Horizon on its National Register of Historic Places WHEREAS, The Blue Horizon is a staple of Philadelphia’s boxing history. The North Philadelphia boxing arena spent 50 years as the destination for up-and-coming pugilists to prove themselves against the city’s best during the Golden Age of Philadelphia boxing; and WHEREAS, The Blue Horizon was originally built in 1865 as a ritzy residential property for wealthy businessmen. In 1912, it was converted to a Moose Lodge and used for meetings, cabarets, and other events; and WHEREAS, The staging of a four-bout boxing card at the “Moose Hall” in 1938 inaugurated its life as a hub for Philadelphia prizefighting. Later named “Toppi’s Auditorium” for"
+type = "Resolution"
+
+[[items]]
+file_number = "261100"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Also naming the 3200 block of West Norris Street as “Dion ‘Shocky’ Bynum Way” to honor his life and legacy of service, mentorship, and dedication to the Strawberry Mansion community."
+type = "Resolution"
+
+[[items]]
+file_number = "261101"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Initiating action to continue the Mt. Airy Business Improvement District (“District”) beyond its termination date and extend its existing boundaries; approving a preliminary plan for and report concerning the District; and authorizing and directing the Committee on Rules and the Clerk of Council to take all actions that are required by the Community and Economic Improvement Act prior to enactment of an ordinance that would formally continue the District."
+type = "Resolution"
+
+[[items]]
+file_number = "261102"
+first_seen_utc = "2026-12-15T08:41:14Z"
+section = "Introduced at session"
+title = "Recognizing December 7 through December 13, 2026 as Computer Science Education Week in the City of Philadelphia."
 type = "Resolution"
