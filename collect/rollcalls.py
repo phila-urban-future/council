@@ -29,6 +29,8 @@ import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+import polite
+
 UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
 LOCK = threading.Lock()
 OUT = "rollcalls.jsonl"
@@ -38,6 +40,7 @@ def fetch(url: str) -> dict:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for a in range(3):
         try:
+            polite.throttle()
             body = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
             break
         except Exception:
