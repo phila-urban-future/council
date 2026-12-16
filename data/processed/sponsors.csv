@@ -36321,7 +36321,8 @@ file_number,year,work_kind,member_id,legistar_name,role,seq
 260919,2026,code_amendment,phillips,Councilmember Phillips,prime,0
 260920,2026,code_amendment,phillips,Councilmember Phillips,prime,0
 260921,2026,code_amendment,phillips,Councilmember Phillips,prime,0
-260922,2026,other_substantive,phillips,Councilmember Phillips,prime,0
+260922,2026,other_substantive,johnson_kenyatta,Council President Johnson,prime,0
+260922,2026,other_substantive,gilmore_richardson,Councilmember Gilmore Richardson,co,1
 260923,2026,ceremonial,gauthier,Councilmember Gauthier,prime,0
 260923,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,co,1
 260923,2026,ceremonial,lozada,Councilmember Lozada,co,2
@@ -36975,10 +36976,14 @@ file_number,year,work_kind,member_id,legistar_name,role,seq
 261061,2026,advocacy,o_rourke,Councilmember O'Rourke,co,11
 261061,2026,advocacy,bass,Councilmember Bass,co,12
 261061,2026,advocacy,ahmad,Councilmember Ahmad,co,13
-261062,2026,other_resolution,driscoll,Councilmember Driscoll,prime,0
-261063,2026,other_resolution,driscoll,Councilmember Driscoll,prime,0
-261064,2026,other_resolution,driscoll,Councilmember Driscoll,prime,0
-261065,2026,other_resolution,driscoll,Councilmember Driscoll,prime,0
+261062,2026,other_resolution,johnson_kenyatta,Council President Johnson,prime,0
+261062,2026,other_resolution,driscoll,Councilmember Driscoll,co,1
+261063,2026,other_resolution,johnson_kenyatta,Council President Johnson,prime,0
+261063,2026,other_resolution,driscoll,Councilmember Driscoll,co,1
+261064,2026,other_resolution,johnson_kenyatta,Council President Johnson,prime,0
+261064,2026,other_resolution,driscoll,Councilmember Driscoll,co,1
+261065,2026,other_resolution,johnson_kenyatta,Council President Johnson,prime,0
+261065,2026,other_resolution,driscoll,Councilmember Driscoll,co,1
 261066,2026,advocacy,bass,Councilmember Bass,prime,0
 261066,2026,advocacy,gilmore_richardson,Councilmember Gilmore Richardson,co,1
 261066,2026,advocacy,gauthier,Councilmember Gauthier,co,2
@@ -36992,6 +36997,190 @@ file_number,year,work_kind,member_id,legistar_name,role,seq
 261066,2026,advocacy,driscoll,Councilmember Driscoll,co,10
 261066,2026,advocacy,o_neill,Councilmember O'Neill,co,11
 261066,2026,advocacy,ahmad,Councilmember Ahmad,co,12
+261076,2026,other_substantive,gauthier,Councilmember Gauthier,prime,0
+261077,2026,code_amendment,gauthier,Councilmember Gauthier,prime,0
+261078,2026,other_substantive,jones,Councilmember Jones,prime,0
+261079,2026,code_amendment,landau,Councilmember Landau,prime,0
+261079,2026,code_amendment,brooks,Councilmember Brooks,co,1
+261079,2026,code_amendment,o_rourke,Councilmember O'Rourke,co,2
+261080,2026,code_amendment,o_rourke,Councilmember O'Rourke,prime,0
+261080,2026,code_amendment,gauthier,Councilmember Gauthier,co,1
+261080,2026,code_amendment,landau,Councilmember Landau,co,2
+261080,2026,code_amendment,lozada,Councilmember Lozada,co,3
+261080,2026,code_amendment,brooks,Councilmember Brooks,co,4
+261081,2026,fiscal,johnson_kenyatta,Council President Johnson,prime,0
+261081,2026,fiscal,squilla,Councilmember Squilla,co,1
+261082,2026,other_substantive,squilla,Councilmember Squilla,prime,0
+261083,2026,code_amendment,squilla,Councilmember Squilla,prime,0
+261084,2026,zoning_map,bass,Councilmember Bass,prime,0
+261085,2026,code_amendment,bass,Councilmember Bass,prime,0
+261085,2026,code_amendment,lozada,Councilmember Lozada,co,1
+261085,2026,code_amendment,brooks,Councilmember Brooks,co,2
+261085,2026,code_amendment,harrity,Councilmember Harrity,co,3
+261085,2026,code_amendment,squilla,Councilmember Squilla,co,4
+261086,2026,code_amendment,bass,Councilmember Bass,prime,0
+261086,2026,code_amendment,lozada,Councilmember Lozada,co,1
+261086,2026,code_amendment,brooks,Councilmember Brooks,co,2
+261086,2026,code_amendment,harrity,Councilmember Harrity,co,3
+261087,2026,other_substantive,bass,Councilmember Bass,prime,0
+261087,2026,other_substantive,harrity,Councilmember Harrity,co,1
+261088,2026,ceremonial,lozada,Councilmember Lozada,prime,0
+261088,2026,ceremonial,johnson_kenyatta,Council President Johnson,co,1
+261088,2026,ceremonial,phillips,Councilmember Phillips,co,2
+261088,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,co,3
+261088,2026,ceremonial,gauthier,Councilmember Gauthier,co,4
+261088,2026,ceremonial,brooks,Councilmember Brooks,co,5
+261088,2026,ceremonial,harrity,Councilmember Harrity,co,6
+261088,2026,ceremonial,o_rourke,Councilmember O'Rourke,co,7
+261088,2026,ceremonial,driscoll,Councilmember Driscoll,co,8
+261088,2026,ceremonial,squilla,Councilmember Squilla,co,9
+261088,2026,ceremonial,bass,Councilmember Bass,co,10
+261088,2026,ceremonial,ahmad,Councilmember Ahmad,co,11
+261089,2026,other_resolution,lozada,Councilmember Lozada,prime,0
+261089,2026,other_resolution,phillips,Councilmember Phillips,co,1
+261089,2026,other_resolution,gilmore_richardson,Councilmember Gilmore Richardson,co,2
+261089,2026,other_resolution,gauthier,Councilmember Gauthier,co,3
+261089,2026,other_resolution,brooks,Councilmember Brooks,co,4
+261089,2026,other_resolution,harrity,Councilmember Harrity,co,5
+261089,2026,other_resolution,o_rourke,Councilmember O'Rourke,co,6
+261089,2026,other_resolution,driscoll,Councilmember Driscoll,co,7
+261089,2026,other_resolution,squilla,Councilmember Squilla,co,8
+261089,2026,other_resolution,bass,Councilmember Bass,co,9
+261089,2026,other_resolution,ahmad,Councilmember Ahmad,co,10
+261090,2026,ceremonial,young,Councilmember Young,prime,0
+261090,2026,ceremonial,phillips,Councilmember Phillips,co,1
+261090,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,co,2
+261090,2026,ceremonial,gauthier,Councilmember Gauthier,co,3
+261090,2026,ceremonial,jones,Councilmember Jones,co,4
+261090,2026,ceremonial,landau,Councilmember Landau,co,5
+261090,2026,ceremonial,lozada,Councilmember Lozada,co,6
+261090,2026,ceremonial,brooks,Councilmember Brooks,co,7
+261090,2026,ceremonial,harrity,Councilmember Harrity,co,8
+261090,2026,ceremonial,o_rourke,Councilmember O'Rourke,co,9
+261090,2026,ceremonial,driscoll,Councilmember Driscoll,co,10
+261090,2026,ceremonial,squilla,Councilmember Squilla,co,11
+261090,2026,ceremonial,bass,Councilmember Bass,co,12
+261090,2026,ceremonial,ahmad,Councilmember Ahmad,co,13
+261091,2026,ceremonial,young,Councilmember Young,prime,0
+261091,2026,ceremonial,phillips,Councilmember Phillips,co,1
+261091,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,co,2
+261091,2026,ceremonial,gauthier,Councilmember Gauthier,co,3
+261091,2026,ceremonial,jones,Councilmember Jones,co,4
+261091,2026,ceremonial,lozada,Councilmember Lozada,co,5
+261091,2026,ceremonial,brooks,Councilmember Brooks,co,6
+261091,2026,ceremonial,o_rourke,Councilmember O'Rourke,co,7
+261091,2026,ceremonial,driscoll,Councilmember Driscoll,co,8
+261091,2026,ceremonial,squilla,Councilmember Squilla,co,9
+261091,2026,ceremonial,bass,Councilmember Bass,co,10
+261091,2026,ceremonial,ahmad,Councilmember Ahmad,co,11
+261092,2026,ceremonial,young,Councilmember Young,prime,0
+261092,2026,ceremonial,phillips,Councilmember Phillips,co,1
+261092,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,co,2
+261092,2026,ceremonial,gauthier,Councilmember Gauthier,co,3
+261092,2026,ceremonial,jones,Councilmember Jones,co,4
+261092,2026,ceremonial,lozada,Councilmember Lozada,co,5
+261092,2026,ceremonial,brooks,Councilmember Brooks,co,6
+261092,2026,ceremonial,o_rourke,Councilmember O'Rourke,co,7
+261092,2026,ceremonial,driscoll,Councilmember Driscoll,co,8
+261092,2026,ceremonial,squilla,Councilmember Squilla,co,9
+261092,2026,ceremonial,bass,Councilmember Bass,co,10
+261092,2026,ceremonial,ahmad,Councilmember Ahmad,co,11
+261093,2026,ceremonial,o_rourke,Councilmember O'Rourke,prime,0
+261093,2026,ceremonial,johnson_kenyatta,Council President Johnson,co,1
+261093,2026,ceremonial,phillips,Councilmember Phillips,co,2
+261093,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,co,3
+261093,2026,ceremonial,gauthier,Councilmember Gauthier,co,4
+261093,2026,ceremonial,landau,Councilmember Landau,co,5
+261093,2026,ceremonial,lozada,Councilmember Lozada,co,6
+261093,2026,ceremonial,brooks,Councilmember Brooks,co,7
+261093,2026,ceremonial,harrity,Councilmember Harrity,co,8
+261093,2026,ceremonial,driscoll,Councilmember Driscoll,co,9
+261093,2026,ceremonial,squilla,Councilmember Squilla,co,10
+261093,2026,ceremonial,ahmad,Councilmember Ahmad,co,11
+261094,2026,ceremonial,phillips,Councilmember Phillips,prime,0
+261094,2026,ceremonial,johnson_kenyatta,Council President Johnson,co,1
+261094,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,co,2
+261094,2026,ceremonial,landau,Councilmember Landau,co,3
+261094,2026,ceremonial,lozada,Councilmember Lozada,co,4
+261094,2026,ceremonial,brooks,Councilmember Brooks,co,5
+261094,2026,ceremonial,o_rourke,Councilmember O'Rourke,co,6
+261094,2026,ceremonial,driscoll,Councilmember Driscoll,co,7
+261094,2026,ceremonial,squilla,Councilmember Squilla,co,8
+261095,2026,ceremonial,johnson_kenyatta,Council President Johnson,prime,0
+261095,2026,ceremonial,phillips,Councilmember Phillips,co,1
+261095,2026,ceremonial,landau,Councilmember Landau,co,2
+261095,2026,ceremonial,lozada,Councilmember Lozada,co,3
+261095,2026,ceremonial,harrity,Councilmember Harrity,co,4
+261095,2026,ceremonial,o_rourke,Councilmember O'Rourke,co,5
+261095,2026,ceremonial,driscoll,Councilmember Driscoll,co,6
+261095,2026,ceremonial,squilla,Councilmember Squilla,co,7
+261095,2026,ceremonial,ahmad,Councilmember Ahmad,co,8
+261096,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,prime,0
+261096,2026,ceremonial,johnson_kenyatta,Council President Johnson,co,1
+261096,2026,ceremonial,phillips,Councilmember Phillips,co,2
+261096,2026,ceremonial,landau,Councilmember Landau,co,3
+261096,2026,ceremonial,lozada,Councilmember Lozada,co,4
+261096,2026,ceremonial,brooks,Councilmember Brooks,co,5
+261096,2026,ceremonial,driscoll,Councilmember Driscoll,co,6
+261096,2026,ceremonial,o_neill,Councilmember O'Neill,co,7
+261096,2026,ceremonial,squilla,Councilmember Squilla,co,8
+261096,2026,ceremonial,ahmad,Councilmember Ahmad,co,9
+261097,2026,advocacy,jones,Councilmember Jones,prime,0
+261097,2026,advocacy,johnson_kenyatta,Council President Johnson,co,1
+261097,2026,advocacy,ahmad,Councilmember Ahmad,co,2
+261097,2026,advocacy,bass,Councilmember Bass,co,3
+261097,2026,advocacy,brooks,Councilmember Brooks,co,4
+261097,2026,advocacy,driscoll,Councilmember Driscoll,co,5
+261097,2026,advocacy,gauthier,Councilmember Gauthier,co,6
+261097,2026,advocacy,gilmore_richardson,Councilmember Gilmore Richardson,co,7
+261097,2026,advocacy,harrity,Councilmember Harrity,co,8
+261097,2026,advocacy,landau,Councilmember Landau,co,9
+261097,2026,advocacy,lozada,Councilmember Lozada,co,10
+261097,2026,advocacy,o_rourke,Councilmember O'Rourke,co,11
+261097,2026,advocacy,phillips,Councilmember Phillips,co,12
+261097,2026,advocacy,squilla,Councilmember Squilla,co,13
+261097,2026,advocacy,thomas,Councilmember Thomas,co,14
+261097,2026,advocacy,young,Councilmember Young,co,15
+261098,2026,other_resolution,landau,Councilmember Landau,prime,0
+261098,2026,other_resolution,johnson_kenyatta,Council President Johnson,co,1
+261098,2026,other_resolution,phillips,Councilmember Phillips,co,2
+261098,2026,other_resolution,gilmore_richardson,Councilmember Gilmore Richardson,co,3
+261098,2026,other_resolution,gauthier,Councilmember Gauthier,co,4
+261098,2026,other_resolution,jones,Councilmember Jones,co,5
+261098,2026,other_resolution,brooks,Councilmember Brooks,co,6
+261098,2026,other_resolution,harrity,Councilmember Harrity,co,7
+261098,2026,other_resolution,o_rourke,Councilmember O'Rourke,co,8
+261098,2026,other_resolution,driscoll,Councilmember Driscoll,co,9
+261098,2026,other_resolution,squilla,Councilmember Squilla,co,10
+261099,2026,advocacy,young,Councilmember Young,prime,0
+261099,2026,advocacy,phillips,Councilmember Phillips,co,1
+261099,2026,advocacy,gilmore_richardson,Councilmember Gilmore Richardson,co,2
+261099,2026,advocacy,gauthier,Councilmember Gauthier,co,3
+261099,2026,advocacy,jones,Councilmember Jones,co,4
+261099,2026,advocacy,brooks,Councilmember Brooks,co,5
+261099,2026,advocacy,harrity,Councilmember Harrity,co,6
+261099,2026,advocacy,o_rourke,Councilmember O'Rourke,co,7
+261099,2026,advocacy,driscoll,Councilmember Driscoll,co,8
+261099,2026,advocacy,squilla,Councilmember Squilla,co,9
+261099,2026,advocacy,bass,Councilmember Bass,co,10
+261100,2026,other_resolution,young,Councilmember Young,prime,0
+261100,2026,other_resolution,lozada,Councilmember Lozada,co,1
+261100,2026,other_resolution,brooks,Councilmember Brooks,co,2
+261100,2026,other_resolution,o_rourke,Councilmember O'Rourke,co,3
+261101,2026,other_resolution,bass,Councilmember Bass,prime,0
+261101,2026,other_resolution,brooks,Councilmember Brooks,co,1
+261101,2026,other_resolution,harrity,Councilmember Harrity,co,2
+261102,2026,ceremonial,landau,Councilmember Landau,prime,0
+261102,2026,ceremonial,johnson_kenyatta,Council President Johnson,co,1
+261102,2026,ceremonial,phillips,Councilmember Phillips,co,2
+261102,2026,ceremonial,gilmore_richardson,Councilmember Gilmore Richardson,co,3
+261102,2026,ceremonial,gauthier,Councilmember Gauthier,co,4
+261102,2026,ceremonial,jones,Councilmember Jones,co,5
+261102,2026,ceremonial,brooks,Councilmember Brooks,co,6
+261102,2026,ceremonial,harrity,Councilmember Harrity,co,7
+261102,2026,ceremonial,o_rourke,Councilmember O'Rourke,co,8
+261102,2026,ceremonial,driscoll,Councilmember Driscoll,co,9
+261102,2026,ceremonial,squilla,Councilmember Squilla,co,10
 000001,2003,other_resolution,blackwell,Councilmember Blackwell,prime,0
 000002,2000,other_resolution,blackwell,Councilmember Blackwell,prime,0
 000003,2000,other_substantive,blackwell,Councilmember Blackwell,prime,0
