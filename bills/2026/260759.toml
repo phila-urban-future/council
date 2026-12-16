@@ -4,9 +4,9 @@ file_number = "260759"
 file_year = "2026"
 final_action = "2026-11-12"
 index_terms = ["ZONING", "Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "johnson_kenyatta"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wharton Street, 28th Street, Reed Street, and Newkirk Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8237646&GUID=D4F5570B-E04D-4457-9027-BA6034A5D75B&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285210&GUID=E4BCA2EC-E8D6-4537-B873-64F8822E6852"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062815&GUID=821D3900-6415-4338-A4CB-AB2B3AB2A903"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,33 +34,33 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019387&GUID=EF90C25A-1C60-4262-9A99-6AD4E388325A"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026943&GUID=997E77AE-A533-4F4D-99F9-F1E978CE7859"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026944&GUID=5B41DCEF-B309-444C-9B85-14CEACB7EA91"
-seq = 3
+seq = 4
 
 [[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-24"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739438&GUID=1E441B75-FB95-4286-A67A-DD05CD5F8D4F"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

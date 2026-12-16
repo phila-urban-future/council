@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-11-12"
 file_number = "260963"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["ZONING AND PLANNING", "Zoning Maps"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "phillips"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Thouron Avenue, Mohican Street, Rugby Street, and Washington Lane."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8317915&GUID=7950FF5B-82FB-44B0-B4A5-2DF0F941299A&Options=Advanced&Search="
@@ -13,18 +14,44 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225547&GUID=E07A34F0-E71B-4A3B-81DB-685F3737CD5B"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275360&GUID=39E1EDA6-E91C-4ABA-81BE-0F393269B74A"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275361&GUID=CFD97A7F-EDC3-4AD5-A3EC-D48FA4E12A36"
+seq = 3
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132996&GUID=862D2D7C-A73B-41FA-996A-621143078B2F"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140575&GUID=F2CCBFA1-86D4-456D-8375-868DC0E84422"
-seq = 1
+seq = 5
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

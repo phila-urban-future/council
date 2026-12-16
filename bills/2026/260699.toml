@@ -13,8 +13,10 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "WITHDRAWN"
 body = "CITY COUNCIL"
 date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38267168&GUID=AFF2F146-42A0-44D7-89E5-8E841F24917B"
 seq = 0
 
 [[actions]]

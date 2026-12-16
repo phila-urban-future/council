@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2026-12-10"
+file_number = "261080"
+file_year = "2026"
+index_terms = ["RETAIL SALES"]
+outcome = "pending"
+prime_sponsor = "o_rourke"
+status = "IN COUNCIL"
+title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” to add a new chapter establishing prohibitions and penalties related to anti-competitive retail practices, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351624&GUID=A0B79E5B-30D3-439E-9C1A-0998D11C126F&Options=&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[code_sections]]
+section_ref = "Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4

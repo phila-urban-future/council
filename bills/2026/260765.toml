@@ -4,9 +4,9 @@ file_number = "260765"
 file_year = "2026"
 final_action = "2026-11-19"
 index_terms = ["PARKING REGULATIONS"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "bass"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Amending Chapter 12-900 (“Parking Regulations and Penalties”) of The Philadelphia Code to include the Eighth Councilmanic district in the regulation of parking of certain large vehicles, including boats, motor homes, house coaches, house trainers, truck campers, recreational cargo trainer, and recreational trailers, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8237670&GUID=726808AA-BD7C-44FF-99E2-DF169819F06C&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285909&GUID=00C1F817-CC94-4420-9F96-CA2F61EC42E7"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141514&GUID=79BD826E-4197-479E-B79A-B1F368A1CE8D"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "15:0"
 
 [[actions]]
@@ -27,35 +34,35 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38105992&GUID=0FBCFB30-905A-4219-BEC0-E9FBA11E95B1"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140637&GUID=57C2A0DD-28E1-4570-B2B0-3B03F519BAFC"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140638&GUID=E085298F-7584-4D65-AC8B-B2001D4195C4"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-09"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38045711&GUID=610FB42B-FB09-4169-AD8E-25FD4F33FCDD"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-24"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739444&GUID=8E4D2CEB-25A7-474D-9422-7BFE524576C5"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "12-900 - Parking Regulations and Penalties"

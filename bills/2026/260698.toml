@@ -4,9 +4,9 @@ file_number = "260698"
 file_year = "2026"
 final_action = "2026-11-19"
 index_terms = ["REFUSE AND LITTERING"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "young"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Amending Chapter 10-700 of The Philadelphia Code, entitled “Refuse and Littering,” to exempt individuals from payment of certain fines and penalties relating to residential refuse and refuse collection when the City fails to complete collection on the designated collection day; to provide for cancellation of covered fines and associated charges, refunds, and administrative review; and to make related changes; all under certain terms and conditions"
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216669&GUID=F39CE8B4-0505-4965-B805-3194079B0B56&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38286134&GUID=10825035-F2D9-45A9-BAF4-DD910742B173"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141520&GUID=074EC707-FA91-436C-A9EC-1AEDA6B1C2F6"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "15:0"
 
 [[actions]]
@@ -27,42 +34,42 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38105990&GUID=8B27F954-FBFF-4698-8E64-B2F483D05350"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140633&GUID=B2320D20-BA92-4281-80AE-B9D4E96AD511"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140634&GUID=D3E9EBB6-9105-455A-B275-65F5C2052468"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "AMENDED"
 body = "Committee on Streets and Services"
 date = "2026-11-09"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38045709&GUID=C3F7D07A-3FCF-4B6F-B845-DB7F12B9D866"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-09"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38095023&GUID=1224A316-839C-49F6-8554-895C6550377E"
-seq = 5
+seq = 6
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661500&GUID=9CBB9585-90C7-408E-83D1-B12EBFAB51E6"
-seq = 6
+seq = 7
 
 [[code_sections]]
 section_ref = "10-700 - Refuse and Littering"

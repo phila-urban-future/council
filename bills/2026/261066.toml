@@ -13,8 +13,15 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-12-03"
+date = "2026-12-10"
 seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38265310&GUID=BA0A044D-C7A8-47C6-A502-A730BE8B4D7D"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Bass"

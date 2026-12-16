@@ -4,9 +4,9 @@ file_number = "260711"
 file_year = "2026"
 final_action = "2026-11-12"
 index_terms = ["Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "bass"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Roberts Avenue, Germantown Avenue, Cayuga Street, 17th Street, Saint Paul Street, Germantown Avenue, Brunner Street, and Wayne Avenue."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216713&GUID=C642E343-3898-4CA0-97CB-A474A5E537B0&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285209&GUID=7D8D082A-F1D3-4D29-8385-0FDD5AB917D6"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062814&GUID=672F76AB-DB6A-46FF-A5E5-7DC93B45E508"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,33 +34,33 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019386&GUID=F29BAABE-5625-463A-85C8-6D9049FC4CC0"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026941&GUID=CB9DA466-9C8E-43BB-83BC-6F4F66316CCC"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026942&GUID=D275C38C-1246-4222-B31F-3726A33570CD"
-seq = 3
+seq = 4
 
 [[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661513&GUID=CB5EDAC1-2DC5-4DA5-835F-489C21E634CA"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

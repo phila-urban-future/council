@@ -2,10 +2,11 @@ committee = "Committee on Public Property and Public Works"
 file_created = "2026-10-22"
 file_number = "260890"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["LAND ACQUISITION"]
-outcome = "other"
+outcome = "passed"
 prime_sponsor = "gauthier"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "ENACTED"
 title = "Authorizing the Commissioner of Public Property, on behalf of the City, to acquire fee simple title or a lesser real estate interest by purchase, dedication, donation, condemnation, agreement in lieu of condemnation, or otherwise, in and to all or portions of certain parcels of land located along the west bank of the Schuylkill River in and around an area generally bounded by South 58th Street, as extended to the bulkhead line of the west bank of the Schuylkill River; South 61st Street; and West Passyunk Avenue for public park, recreation, and transportation purposes under certain terms and co"
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8296952&GUID=6ECA4E9E-604A-4E68-A01A-61577C10C86A&Options=Advanced&Search="
@@ -13,18 +14,65 @@ work_kind = "contract"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316361&GUID=71D3CCBD-E34B-4312-B6D3-205F27292EFF"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225521&GUID=ED6AB61C-5D5E-4C12-A993-6A972FFB0FFC"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225549&GUID=AA00FEC6-696D-42D4-9A89-4C50EEE786A1"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275372&GUID=DBDF8CB5-3D9E-4CC4-ABA0-B2832A4F5F05"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275389&GUID=F0C9ADB1-BAD6-482A-B703-A760A78509C3"
+seq = 5
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275451&GUID=433833F6-6BAF-4803-9692-DA6B5C999B56"
+seq = 6
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2026-12-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178178&GUID=7FE61B0F-3D66-4173-9A41-C5ABB975B6FA"
-seq = 0
+seq = 7
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999502&GUID=B332E4A1-41D0-4685-BBDE-0F9A25BE4E8F"
-seq = 1
+seq = 8
 
 [[sponsors]]
 legistar_name = "Councilmember Gauthier"

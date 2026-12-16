@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2026-12-10"
+file_number = "261079"
+file_year = "2026"
+index_terms = ["UNMANNED AIRCRAFT SYSTEMS"]
+outcome = "pending"
+prime_sponsor = "landau"
+status = "IN COUNCIL"
+title = "Amending Title 21 of The Philadelphia Code by adding a new chapter entitled “Unmanned Aircraft Systems” to establish definitions and create reporting requirements regarding the use of Unmanned Aircraft Systems (UAS), commonly known as drones."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351623&GUID=6710DF83-877B-4583-BC96-6AA19143347D&Options=&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[code_sections]]
+section_ref = "Title 21 - MISCELLANEOUS"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 2

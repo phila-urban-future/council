@@ -2,9 +2,10 @@ committee = "CITY COUNCIL"
 file_created = "2026-12-03"
 file_number = "261060"
 file_year = "2026"
-outcome = "pending"
+final_action = "2026-12-10"
+outcome = "passed"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Calling on the Pennsylvania General Assembly to pass the Save Mansfield Act to keep open the Mansfield campus of Commonwealth University and protect its students, employees, and campus assets, while ensuring future closures of State System campuses are properly informed by communities and stakeholders."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8338087&GUID=D387D2AC-E594-408B-9D1A-8E2B3F1A2389&Options=Advanced&Search="
@@ -13,8 +14,15 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-12-03"
+date = "2026-12-10"
 seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38265295&GUID=02693844-B859-499E-82E2-442C064EACFF"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

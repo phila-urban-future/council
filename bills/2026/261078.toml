@@ -1,0 +1,19 @@
+committee = "CITY COUNCIL"
+file_created = "2026-12-10"
+file_number = "261078"
+file_year = "2026"
+index_terms = ["ENCROACHMENT"]
+outcome = "pending"
+prime_sponsor = "jones"
+status = "IN COUNCIL"
+title = "Authorizing an encroachment in the vicinity of 202 North 60th Street, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351622&GUID=E87D2852-90FA-4B88-B648-E897DB5F91C5&Options=&Search="
+work_kind = "other_substantive"
+year = 2026
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

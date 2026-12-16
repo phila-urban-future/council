@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-09-17"
 file_number = "260688"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["RETAIL SALES", "USE REGULATIONS"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "gilmore_richardson"
-status = "IN COUNCIL - SECOND READING"
+status = "ENACTED"
 title = "Amending Section 14-601 of The Philadelphia Code, entitled “Use Categories” by making changes to the retail sales use category definitions, and amending Section 14-602, entitled “Use Tables” by making changes to the use tables to reflect the updated retail sales use category definitions, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216631&GUID=6A3BAA0D-608C-411C-ACA1-4FD297E78ADA&Options=Advanced&Search="
@@ -13,44 +14,99 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316254&GUID=9DDFCFB2-C721-42D7-B966-6F10519E3D77"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215448&GUID=AB94508F-795D-4425-8E5F-3409713A903F"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38161334&GUID=34FEDC75-1D35-4F85-B043-AE8CB24C134A"
-seq = 0
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38211876&GUID=0CE397C6-812E-46D5-BDBD-C25C5AFCE736"
-seq = 1
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38211877&GUID=944CF25B-0A32-4C65-9131-09E4775FE2A2"
-seq = 2
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-11-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38011251&GUID=1CFB510F-23A1-4FCA-852D-1B9C6AD9D62D"
-seq = 3
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661490&GUID=FEAF53C9-0499-4719-A175-E8ABE97277CE"
-seq = 4
+seq = 6
 
 [[code_sections]]
 section_ref = "14-600 - Use Regulations, 14-602 - Use Tables"
 src = "legistar"
 title_num = "14"
+
+[[roll_calls]]
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215448&GUID=AB94508F-795D-4425-8E5F-3409713A903F"
+tally = "15:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Gilmore Richardson"

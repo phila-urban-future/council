@@ -4,9 +4,9 @@ file_number = "260702"
 file_year = "2026"
 final_action = "2026-11-12"
 index_terms = ["NOISE"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "driscoll"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Adding a new Chapter 21-3800 to The Philadelphia Code, entitled “Sound Amplification Devices on Public Bodies of Water,” to establish certain restrictions related to the use of sound amplification devices and provide for remedies for violations, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216673&GUID=062F2BB3-7692-408F-B300-411EA95653ED&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38284923&GUID=3D34E5F3-6105-4929-BF7D-81A95442ADCB"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062809&GUID=654BB044-C557-4342-B0D9-0D4E1809D2DC"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,33 +34,33 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019392&GUID=AC5CD633-0CF3-40D3-B623-A1BE2BA77CE4"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026953&GUID=D94A667A-D14A-4132-8B07-134A6957B59C"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026954&GUID=1C6D756F-B6A4-4150-A47F-A923E58648EE"
-seq = 3
+seq = 4
 
 [[actions]]
 body = "Committee on Licenses and Inspections"
 date = "2026-10-28"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661504&GUID=B74B599A-1C52-4B88-BABB-4797B9A1ECC1"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "21-3800 - SOUND AMPLIFICATION DEVICES ON PUBLIC BODIES OF WATER"

@@ -2,10 +2,11 @@ committee = "Committee on Law and Government"
 file_created = "2026-10-08"
 file_number = "260845"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["FOOD", "NUTRITION INFORMATION", "NUTRITION SECURITY"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Proposing an amendment to the Philadelphia Home Rule Charter providing for the creation of the Office of Food and Nutrition Security and the Food and Nutrition Security Advisory Commission; and providing for the submission of the proposed amendment to the electors of Philadelphia."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8282290&GUID=2579357B-7623-42A6-82CB-706AAFFB12B8&Options=Advanced&Search="
@@ -13,32 +14,40 @@ work_kind = "procedural"
 year = 2026
 
 [[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215432&GUID=F6B720E6-4BAE-45AA-B075-8EAA8AC338C6"
+result = "Pass"
+seq = 0
+
+[[actions]]
 action = "FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38161343&GUID=4887EBA0-9E61-4213-9A75-A31B2D3FC4E3"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "AMENDED"
 body = "Committee on Law and Government"
 date = "2026-11-18"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38064564&GUID=3FEB89BB-AE1E-4BAA-A98B-18D913860011"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "REPORTED FAVORABLY"
 body = "Committee on Law and Government"
 date = "2026-11-18"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38155918&GUID=43DDAB68-2269-473B-A53E-934CB28D5C99"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37879246&GUID=6650350B-9CB4-4E2D-B53C-20CFAB35D232"
-seq = 3
+seq = 4
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

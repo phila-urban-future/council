@@ -4,9 +4,9 @@ file_number = "260800"
 file_year = "2026"
 final_action = "2026-11-12"
 index_terms = ["Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "squilla"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lehigh Avenue, Belgrade Street, Aramingo Avenue, and Miller Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8258442&GUID=C42F906B-1365-4F4B-B9DA-C93D574B9162&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285495&GUID=EADBB53C-C3D8-41B0-97FB-897BDDA8C5B9"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062819&GUID=18F40B7A-3886-432C-A610-152BEA4497BE"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,33 +34,33 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019391&GUID=A0D1FFD1-7A89-4394-BD6E-3424321AAFE6"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026951&GUID=15A24AD7-5879-4DBF-9FC3-7FCE7CB32740"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026952&GUID=9EC4CCB6-82A0-4286-B9A2-3313248268A6"
-seq = 3
+seq = 4
 
 [[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822189&GUID=BD96FA8D-5E35-4DB2-B6EB-66F6862B1809"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

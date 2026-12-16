@@ -13,13 +13,17 @@ work_kind = "ceremonial"
 year = 2026
 
 [[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
 body = "CITY COUNCIL"
 date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38265296&GUID=DD446AF3-7425-4F6F-ADC1-E494F4E6A924"
 seq = 0
 
 [[actions]]
+action = "ADOPTED"
 body = "CITY COUNCIL"
 date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38266581&GUID=E4DC59D0-D2D1-4BF9-AE91-DC6263A6EE74"
 seq = 1
 
 [[sponsors]]

@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-10-29"
 file_number = "260921"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["OVERLAY ZONING DISTRICT"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "phillips"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts” by amending Section 14-520, entitled “/NDO, Ninth District Overlay District,” by making technical changes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303612&GUID=613DA591-29D0-4405-ABA8-0516CA21FA2D&Options=Advanced&Search="
@@ -13,18 +14,44 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225545&GUID=F935B68D-C4BB-4145-BDD1-865C78D7E63A"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275356&GUID=F76D2A20-FFD2-481B-A669-7854C6378125"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275357&GUID=86BBD473-9C9A-47FC-BA61-88B12B9BD2B3"
+seq = 3
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132994&GUID=883D4ED2-EED0-4D5F-845E-E6D4CBE39B63"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030583&GUID=86B2FFF9-52DD-4865-AE50-3AB690FF0F54"
-seq = 1
+seq = 5
 
 [[code_sections]]
 section_ref = "14-520 - /NDO, NINTH DISTRICT OVERLAY DISTRICT"

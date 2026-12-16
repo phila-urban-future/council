@@ -1,0 +1,83 @@
+committee = "CITY COUNCIL"
+file_created = "2026-12-10"
+file_number = "261099"
+file_year = "2026"
+outcome = "pending"
+prime_sponsor = "young"
+status = "IN COUNCIL - FINAL PASSAGE"
+title = "Calling on the City of Philadelphia, the Commonwealth of Pennsylvania, the Preservation Alliance for Greater Philadelphia, Oren Brothers Real Estate, Inc., USA Boxing, Mid-Atlantic Boxing, the Veterans Boxing Association, and all other associated parties to preserve and identify alternative uses to the Blue Horizon; and calling on the U.S. Department of the Interior to designate the Blue Horizon on its National Register of Historic Places WHEREAS, The Blue Horizon is a staple of Philadelphia’s boxing history. The North Philadelphia boxing arena spent 50 years as the destination for up-and-comi"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8352213&GUID=ACFDD352-6A6B-4828-9703-BFC0D7AA08DD&Options=&Search="
+work_kind = "advocacy"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 10

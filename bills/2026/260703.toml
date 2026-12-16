@@ -4,9 +4,9 @@ file_number = "260703"
 file_year = "2026"
 final_action = "2026-11-12"
 index_terms = ["SELF-SERVICE STORAGE FACILITIES"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "driscoll"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Amending Chapter 14 of The Philadelphia Code, entitled “Zoning and Planning,” by defining self-service storage facilities and prohibiting them in certain locations and making related technical changes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216674&GUID=73B8584D-2DE2-4739-9668-67E84E9CAAC7&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285023&GUID=5534EC97-7017-4473-9DDB-F973122CF7E9"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062810&GUID=6A0E662F-525F-4417-9787-841CE299177B"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,33 +34,33 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019382&GUID=A7CE94CE-7F7E-4FF4-BC98-F084937FDA35"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026933&GUID=95733772-B285-4E76-BD1B-9C80D0BF60AE"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026934&GUID=2B932007-2C9E-4C81-AD71-FDB50FDE932C"
-seq = 3
+seq = 4
 
 [[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661505&GUID=E21647CD-C9CE-4830-9FC5-CA515642D71B"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "CHAPTER 14 - ZONING AND PLANNING"

@@ -12,6 +12,8 @@ work_kind = "communication"
 year = 2026
 
 [[actions]]
+action = "READ AND FILED"
 body = "CITY COUNCIL"
 date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38265058&GUID=C16A489C-428E-4E8B-9864-51F31561BDF4"
 seq = 0

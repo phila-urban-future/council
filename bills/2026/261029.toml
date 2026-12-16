@@ -14,8 +14,11 @@ work_kind = "other_resolution"
 year = 2026
 
 [[actions]]
+action = "ADOPTED"
 body = "CITY COUNCIL"
 date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215434&GUID=6D231777-AEC7-4AE8-A359-36F6A3F81698"
+result = "Pass"
 seq = 0
 
 [[actions]]

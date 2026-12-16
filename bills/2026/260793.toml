@@ -2,10 +2,11 @@ committee = "Committee on the Environment"
 file_created = "2026-10-01"
 file_number = "260793"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["RECYCLING"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COUNCIL - SECOND READING"
+status = "ENACTED"
 title = "Authorizing the Sanitation Commissioner and Procurement Commissioner, on behalf of the City of Philadelphia, to enter into agreements with several vendors to process and market recyclable materials, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8258386&GUID=C050BA12-E6EB-4B75-9154-0BD3F9F99141&Options=Advanced&Search="
@@ -13,46 +14,101 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316256&GUID=1B4D24EC-2050-4B7A-86EB-F6118C686483"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215452&GUID=7A753D26-A025-4C66-B98A-A8308A9C10DB"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38161539&GUID=C5F79F4E-6E6E-4E6A-AC57-4D2AA2A9788F"
-seq = 0
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212157&GUID=BF794786-4790-4446-9373-CA8D226132CE"
-seq = 1
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212158&GUID=2267F484-6FCA-4B72-A096-080A0BBA69D8"
-seq = 2
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on the Environment"
 date = "2026-11-18"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38032758&GUID=1E6FFFB2-BB90-46E8-AE3A-395D4E098CD0"
-seq = 3
+seq = 5
 
 [[actions]]
 action = "Referred"
 body = "COUNCIL PRESIDENT"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37984046&GUID=7E40A95C-6461-482F-A9A8-CECA9E5D8D1E"
-seq = 4
+seq = 6
 
 [[actions]]
 action = "Introduced"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822182&GUID=F87E2D47-EF40-4B55-9B22-2D7F0146D753"
-seq = 5
+seq = 7
+
+[[roll_calls]]
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215452&GUID=7A753D26-A025-4C66-B98A-A8308A9C10DB"
+tally = "15:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

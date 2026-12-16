@@ -2,9 +2,10 @@ committee = "Committee on Public Property and Public Works"
 file_created = "2026-10-22"
 file_number = "260893"
 file_year = "2026"
-outcome = "other"
+final_action = "2026-12-10"
+outcome = "passed"
 prime_sponsor = "driscoll"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "ENACTED"
 title = "Authorizing the Commissioner of Public Property, on behalf of the City, to acquire fee simple title or a lesser interest, by purchase, dedication, donation, condemnation, agreement in lieu of condemnation or otherwise, in certain parcels of land along the Delaware River in the Tacony-Holmesburg area, together with all improvements thereon and all associated easements and appurtenances for public recreational purposes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8296987&GUID=550B068D-1F0D-4978-859F-DF177FCF0071&Options=Advanced&Search="
@@ -12,18 +13,65 @@ work_kind = "contract"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316423&GUID=55084160-09EC-4C7A-9D46-315CD2073589"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225523&GUID=3E58B77A-C575-4E4B-B5DF-3BDB36520C0D"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225551&GUID=0213F0A5-C73F-4FF9-911A-1F2E725E0127"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275377&GUID=281DBBF9-B46A-42AA-B859-105573F91444"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275394&GUID=5ECFFEDD-3B80-4771-9E0C-4D224ABE6B47"
+seq = 5
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275453&GUID=16645DE9-D231-4368-B96B-81CFD8259D33"
+seq = 6
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2026-12-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178180&GUID=F57EDDC2-80DE-405B-8F01-D2B5BB73465D"
-seq = 0
+seq = 7
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999505&GUID=7D94C38D-043E-4A79-9B7A-9598C6E76A18"
-seq = 1
+seq = 8
 
 [[sponsors]]
 legistar_name = "Councilmember Driscoll"

@@ -2,10 +2,11 @@ committee = "Committee on Streets and Services"
 file_created = "2026-11-19"
 file_number = "261010"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["ENCROACHMENT"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "lozada"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "Authorizing encroachments in the nature of a sidewalk café in the vicinity of 1625 North Howard Street, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8327396&GUID=851760F7-8E3D-4872-9BFE-3CB70FD8E940&Options=Advanced&Search="
@@ -13,18 +14,44 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215424&GUID=BFCAF507-842D-4385-8D2E-0B513BFB8FD4"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275420&GUID=16D38F0D-1C5C-4416-83F0-326BD24408ED"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275474&GUID=38248D9B-A0F6-42C9-B4B9-E15B33ADFE84"
+seq = 3
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-30"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38177943&GUID=C133BD1D-A01D-433F-8E0E-34694674E06E"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38179695&GUID=689FB7D0-DA7A-4498-9E8A-D7D2C444E80E"
-seq = 1
+seq = 5
 
 [[sponsors]]
 legistar_name = "Councilmember Lozada"

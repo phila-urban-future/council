@@ -2,9 +2,10 @@ committee = "Committee on Rules"
 file_created = "2025-01-30"
 file_number = "250042"
 file_year = "2025"
-outcome = "other"
+final_action = "2026-12-10"
+outcome = "pending"
 prime_sponsor = "gauthier"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Section 14-604 of The Philadelphia Code (“Accessory Uses and Structures”) to modify certain restrictions with respect to accessory dwelling units, and making conforming technical changes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7114074&GUID=7F77F4AC-EAE7-4EE9-9EFD-F7CC7C2DB05F&Options=Advanced&Search="
@@ -12,25 +13,51 @@ work_kind = "code_amendment"
 year = 2025
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225540&GUID=FA0BC0CA-70F6-4799-9738-493B286A8CA9"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275346&GUID=FF1145E2-BB1D-4FB5-B8FC-69E12D06C35B"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275347&GUID=F5CFC37F-34E5-4750-B0BF-E8AEB2E52D89"
+seq = 3
+
+[[actions]]
 action = "AMENDED"
 body = "Committee on Rules"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132989&GUID=66EE79C6-8F7F-4D44-8326-60ADA27505DA"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38233965&GUID=B124C9A3-1C00-45AC-B52F-9A8F3A3EAC19"
-seq = 1
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2025-01-30"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32543836&GUID=AC0E9F4C-A795-48AD-9F2C-C6CA59512477"
-seq = 2
+seq = 6
 
 [[code_sections]]
 section_ref = "14-604 - Accessory Uses and Structures."

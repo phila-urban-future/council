@@ -3,9 +3,9 @@ file_created = "2026-09-17"
 file_number = "260690-A"
 file_year = "2026"
 final_action = "2026-11-19"
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "johnson_kenyatta"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Amending Section 14-504 of The Philadelphia Code, entitled “/NCO, Neighborhood Conservation Overlay District” by creating a new Southwest Center City Neighborhood Conservation Overlay District, and by revising the boundaries of Section 14-502 /CTR, Center City Overlay District, and making related changes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216633&GUID=E992DC90-B2BE-49DF-A6ED-52A594D0B9B5&Options=Advanced&Search="
@@ -13,12 +13,19 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285907&GUID=6ADE9FCC-08FB-4827-B475-46EB5B56C8DE"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141408&GUID=B0A8B37E-DD91-4001-A2A7-668319A530C8"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "15:0"
 
 [[actions]]
@@ -27,7 +34,7 @@ body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062806&GUID=D989A1CD-2ACC-43F8-91CB-DF5CA2D03715"
 result = "Pass"
-seq = 1
+seq = 2
 tally = "17:0"
 
 [[actions]]
@@ -35,25 +42,20 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019379&GUID=19B4677F-0C03-41FF-A263-7464F1D0680C"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026927&GUID=C8B187D1-5732-4C00-BA72-81067F7ACBAC"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026928&GUID=3837C162-C6CE-4D85-AABE-0D96F4EDEA12"
-seq = 4
-
-[[actions]]
-body = "Committee on Rules"
-date = "2026-10-27"
 seq = 5
 
 [[actions]]
@@ -62,11 +64,16 @@ date = "2026-10-27"
 seq = 6
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-10-27"
+seq = 7
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661492&GUID=0D973D7C-E034-48AD-96B8-7A2F263F0CA8"
-seq = 7
+seq = 8
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

@@ -4,9 +4,9 @@ file_number = "260687"
 file_year = "2026"
 final_action = "2026-11-12"
 index_terms = ["Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "phillips"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 65th Avenue, 3rd Street, Chelten Avenue, and 5th Street, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216630&GUID=CB233CDD-2BC1-4F63-AC98-2C4F4829706E&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38284167&GUID=2641D7E9-BCFE-4338-A47A-06EDFD8C53AF"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062805&GUID=B51212A3-FD0D-46C2-8FE0-517BED5671FC"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,33 +34,33 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019378&GUID=8E676460-5CB6-4600-BD56-E17850841EC2"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026925&GUID=973D3C66-AC2B-48FA-92E0-B71F2D5BCFBB"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026926&GUID=FF6088C6-B45A-4667-9D9F-6DB8270A638A"
-seq = 3
+seq = 4
 
 [[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661489&GUID=A7B43BFB-6872-4CFC-BD0E-84BF40B3E6B6"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

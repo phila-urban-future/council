@@ -1,0 +1,24 @@
+committee = "CITY COUNCIL"
+file_created = "2026-12-10"
+file_number = "261083"
+file_year = "2026"
+index_terms = ["VENDORS"]
+outcome = "pending"
+prime_sponsor = "squilla"
+status = "IN COUNCIL"
+title = 'Amending Section 9-203 of The Philadelphia Code, entitled "Street Vendors," to authorize additional locations for street vending, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351654&GUID=C9625172-57D1-4479-B5C7-26E476E49D39&Options=&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[code_sections]]
+section_ref = "9-203 - Street Vendors"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

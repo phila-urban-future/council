@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-10-22"
 file_number = "260896"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["OVERLAY ZONING DISTRICT"]
 outcome = "pending"
 prime_sponsor = "squilla"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Section 14-502 of The Philadelphia Code, entitled “/CTR, Center City Overlay District” by allowing certain uses in Old City Residential Area, Core under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8297095&GUID=EFCF6F98-931C-4492-8401-3395313E63B5&Options=Advanced&Search="
@@ -13,51 +14,99 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215459&GUID=F17DDEF4-B92E-4F3F-8FF4-48D2DBC41CA6"
+result = "Pass"
+seq = 0
+tally = "15:0"
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38161341&GUID=25C98046-DE5E-4074-BC0E-224148DBAB18"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212151&GUID=BD3C4997-AEEA-4276-89EA-CDDBBD298CEB"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212152&GUID=19AF2D1B-D178-4883-91EF-A50ECFF1B01D"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "AMENDED"
 body = "Committee on Rules"
 date = "2026-11-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38011259&GUID=6EA08392-7D73-462B-877C-2C2EC9D826A1"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-11-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38149223&GUID=0A365F8C-3216-41F7-B161-D3B71788BE26"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999508&GUID=A6497476-4CEA-4A65-95E1-4A94BA7DCF16"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "14-502 - CTR, Center City Overlay"
 src = "legistar"
 title_num = "14"
+
+[[roll_calls]]
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215459&GUID=F17DDEF4-B92E-4F3F-8FF4-48D2DBC41CA6"
+tally = "15:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Squilla"

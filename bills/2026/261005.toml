@@ -3,9 +3,9 @@ file_created = "2026-11-12"
 file_number = "261005"
 file_year = "2026"
 index_terms = ["CENTER CITY DISTRICT"]
-outcome = "in-or-held-committee"
+outcome = "pending"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COMMITTEE"
+status = "IN COUNCIL - FINAL PASSAGE"
 title = "Appointing Audra Pratt, to the Board of Directors of the Center City District."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8320245&GUID=E0D4E9E2-2992-49DB-9D5C-2375D060CE0A&Options=Advanced&Search="
@@ -13,11 +13,21 @@ work_kind = "other_resolution"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2026-12-08"
+seq = 1
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140617&GUID=D3E5C28C-4182-4461-8B23-AAAF0AEF3748"
-seq = 0
+seq = 2
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

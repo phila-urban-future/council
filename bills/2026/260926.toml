@@ -2,10 +2,11 @@ committee = "Committee on Public Property and Public Works"
 file_created = "2026-10-29"
 file_number = "260926"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["LEASE AGREEMENT"]
-outcome = "other"
+outcome = "passed"
 prime_sponsor = "young"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "ENACTED"
 title = "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into an amendment to a sublease agreement with the Philadelphia Municipal Authority, for use by the City of a portion of the premises located at 1600-26 John F Kennedy Boulevard, Philadelphia, Pennsylvania, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303617&GUID=FF92879B-00D7-4184-981A-4713FD8A5E5F&Options=Advanced&Search="
@@ -13,18 +14,65 @@ work_kind = "contract"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316425&GUID=9F574E0D-DFDA-4B80-8371-34D52BEEE992"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225526&GUID=EF6AFE01-BBFB-4079-AE6E-37B783C8D757"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225554&GUID=6701B636-1E47-4D28-9C21-57F0E0242843"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275381&GUID=E33AFBFE-4710-4485-B9BE-3FEC29E1BFDF"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275400&GUID=5578949F-D4E1-4EEE-A6F1-714027FF2150"
+seq = 5
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275457&GUID=47D1BE21-DC7B-4578-B15C-461157EEFF77"
+seq = 6
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2026-12-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178183&GUID=F1C68E03-5B4A-42E5-B0FD-5750D9EA6F18"
-seq = 0
+seq = 7
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030589&GUID=A6C8553E-4C82-4F37-A58C-6AE827219F5C"
-seq = 1
+seq = 8
 
 [[sponsors]]
 legistar_name = "Councilmember Young"

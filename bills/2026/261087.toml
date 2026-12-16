@@ -1,0 +1,30 @@
+committee = "Committee on Rules"
+file_created = "2026-12-10"
+file_number = "261087"
+file_year = "2026"
+index_terms = ["BUSINESS IMPROVEMENT DISTRICT"]
+outcome = "in-or-held-committee"
+prime_sponsor = "bass"
+status = "IN COMMITTEE"
+title = "Continuing the Mt. Airy Business Improvement District (“District”) beyond its termination date, in an area that generally includes both sides of Germantown Avenue from 6300 to 7631 and certain blocks of streets that intersect that portion of Germantown Avenue; continuing the Mt. Airy Improvement District, Inc., a Pennsylvania nonprofit corporation, as the neighborhood improvement district management association for the District; approving the plan for the District; authorizing the Director of Commerce, on behalf of the City, to execute an agreement with the Mt. Airy Improvement District, Inc."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351731&GUID=56328CAC-76A9-4F4E-BC27-260F5C7BB8A6&Options=&Search="
+work_kind = "other_substantive"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 1

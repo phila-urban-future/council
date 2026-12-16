@@ -4,9 +4,9 @@ file_number = "260797"
 file_year = "2026"
 final_action = "2026-11-19"
 index_terms = ["ENCROACHMENT"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "young"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Authorizing various encroachments in the vicinity of 1849 Walnut St, Philadelphia, PA 19103, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8258439&GUID=D870CB09-E146-4F3F-80FF-3EB89D6231FC&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285910&GUID=34C74DBB-B591-45FB-AE8E-0A696C707B05"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141515&GUID=AF88D7C5-37BD-4E84-BDDE-AE7DCA51FB22"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "15:0"
 
 [[actions]]
@@ -27,35 +34,35 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38105993&GUID=F39C1424-C43D-4411-9CB9-3C535F59963C"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140639&GUID=ABF2946C-0F0D-458F-AC3F-7164E6185773"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140640&GUID=A36723CA-23A4-403D-AFF5-9F01183F2B63"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-09"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38045712&GUID=FDA107C1-B428-453F-BA49-71C6D0AAC019"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822186&GUID=62CF42F3-7522-4098-B9BA-9CAEEFCD0C83"
-seq = 5
+seq = 6
 
 [[roll_calls]]
 date = "2026-11-19"

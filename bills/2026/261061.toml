@@ -2,9 +2,10 @@ committee = "CITY COUNCIL"
 file_created = "2026-12-03"
 file_number = "261061"
 file_year = "2026"
-outcome = "pending"
+final_action = "2026-12-10"
+outcome = "passed"
 prime_sponsor = "jones"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Urging Mayor Cherelle Parker and the Administration to enter into contract negotiations with applicable municipal labor unions to establish paid time off for City employees in observance of Eid al-Fitr and Eid al-Adha."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8338125&GUID=B93D73C4-E148-41A7-AA90-3E3058C18C4E&Options=Advanced&Search="
@@ -13,8 +14,15 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-12-03"
+date = "2026-12-10"
 seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38265301&GUID=A9AD042A-84FB-457D-BB66-D654A301CD76"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Jones"

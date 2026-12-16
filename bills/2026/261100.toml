@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2026-12-10"
+file_number = "261100"
+file_year = "2026"
+index_terms = ["BLOCK RENAMING"]
+outcome = "pending"
+prime_sponsor = "young"
+status = "IN COUNCIL - FINAL PASSAGE"
+title = "Also naming the 3200 block of West Norris Street as “Dion ‘Shocky’ Bynum Way” to honor his life and legacy of service, mentorship, and dedication to the Strawberry Mansion community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8352214&GUID=0FD0F455-FE0D-456F-99B4-142FA6C73C6E&Options=&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3

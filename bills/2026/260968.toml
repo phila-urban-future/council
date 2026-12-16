@@ -2,10 +2,11 @@ committee = "Committee on Finance"
 file_created = "2026-11-12"
 file_number = "260968"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["BONDS", "WATER AND SEWER"]
-outcome = "other"
+outcome = "passed"
 prime_sponsor = "johnson_kenyatta"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "ENACTED"
 title = "Constituting the Twenty-Eighth Supplemental Ordinance to the Restated General Water and Wastewater Revenue Bond Ordinance of 1989, as supplemented; authorizing the Bond Committee to issue and sell one or more series or subseries of tax-exempt or taxable water and wastewater revenue bonds and revenue refunding bonds; authorizing agreements to provide credit enhancement or payment or liquidity sources (or any combination of the foregoing) for such Bonds; providing that such Bonds shall bear interest at fixed or variable rates; determining the sufficiency of pledged Project Revenues; authorizing"
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319017&GUID=ED266AA2-58C4-4894-990C-EAC2854B9E3E&Options=Advanced&Search="
@@ -13,18 +14,51 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316482&GUID=27BFA475-A8AB-4161-B7C9-C1F5D631A966"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225536&GUID=84B24540-ADF9-4D76-87BA-19068BAE26C5"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275367&GUID=F8B29311-183E-47AF-A4C2-B1EB1EF6CB0C"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275463&GUID=481E1845-5B6E-4241-8005-BC828B88E07F"
+seq = 4
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Finance"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178649&GUID=75FB88F0-AB66-4058-BFA9-18EA4C8DB933"
-seq = 0
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140580&GUID=CFC3EAF0-60EA-40E9-A121-CA52FDA8F865"
-seq = 1
+seq = 6
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

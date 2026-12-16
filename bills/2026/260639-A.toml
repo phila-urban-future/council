@@ -2,9 +2,10 @@ committee = "Committee on Commerce & Economic Development"
 file_created = "2026-06-11"
 file_number = "260639-A"
 file_year = "2026"
-outcome = "other"
+final_action = "2026-12-10"
+outcome = "pending"
 prime_sponsor = "thomas"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Chapter to require hotel operators to notify guest of service disruptions which substantially affect or are likely to substantially affect any guest's use of a room or utilization of a hotel service, and providing for enforcement and penalties, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8068275&GUID=92D80936-AC3A-4C5A-9DBB-EEF157BD759C&Options=Advanced&Search="
@@ -12,32 +13,58 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215426&GUID=8AD7D1D6-1A86-40FB-A082-9FE7087B5A83"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275423&GUID=9F40A761-10D1-4391-95AF-4E5BBF5735B7"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275435&GUID=76128653-4B6E-4674-9B5B-77CB2646A3F0"
+seq = 3
+
+[[actions]]
 action = "AMENDED"
 body = "Committee on Commerce & Economic Development"
 date = "2026-11-23"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38133604&GUID=0BE5A3AE-CE3A-4AA9-B994-6796189649D7"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Commerce & Economic Development"
 date = "2026-11-23"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38192220&GUID=175718AD-A33B-42BE-BEB3-B050D7B25D64"
-seq = 1
+seq = 5
 
 [[actions]]
 action = "Referred"
 body = "COUNCIL PRESIDENT"
 date = "2026-10-26"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38005219&GUID=E06C6514-A8F4-4F79-BEDF-22385BA51E7B"
-seq = 2
+seq = 6
 
 [[actions]]
 action = "Introduced"
 body = "CITY COUNCIL"
 date = "2026-06-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36987575&GUID=69D74F5C-AACE-4C06-9C80-19DDA7213293"
-seq = 3
+seq = 7
 
 [[code_sections]]
 section_ref = "Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"

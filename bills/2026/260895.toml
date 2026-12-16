@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-10-22"
 file_number = "260895"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["BUSINESS IMPROVEMENT DISTRICT"]
 outcome = "pending"
 prime_sponsor = "squilla"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Approving a new plan, estimated costs and proposed method of assessment of the Old City Special Services District of Philadelphia for and concerning business improvements and administrative services to the Old City area of the City of Philadelphia, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8297094&GUID=5A414263-8DF9-4E53-9E32-28CB8D6E2C73&Options=Advanced&Search="
@@ -13,39 +14,87 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215458&GUID=AB59D81A-4990-4709-93AF-C361D399D467"
+result = "Pass"
+seq = 0
+tally = "15:0"
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38161340&GUID=AA5D382A-EC25-49D6-8498-7B9FEEBB2985"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212149&GUID=F0956FED-C594-496D-9E3E-16EA6A57ADAB"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212150&GUID=3B29AC90-99FD-45C8-A959-E0FB3B946669"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-11-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38011258&GUID=E26F1E54-C121-4730-BA1F-E061799C6240"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999507&GUID=06DA80AB-0D0C-460E-9BAC-9CD10BE443F3"
-seq = 4
+seq = 5
+
+[[roll_calls]]
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215458&GUID=AB59D81A-4990-4709-93AF-C361D399D467"
+tally = "15:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Squilla"

@@ -4,9 +4,9 @@ file_number = "260801"
 file_year = "2026"
 final_action = "2026-11-19"
 index_terms = ["CITY PLAN, REVISION", "WATER AND SEWER"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "bass"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Authorizing the revision of lines and grades on a portion of City Plan No. 149 by striking from the City Plan and vacating the legally open portion of Hartwell Lane from Seminole Street to its terminus southwestwardly therefrom and reserving and placing on the City Plan a right of way for water main purposes and public utility purposes within the lines of the portion of Hartwell Lane being stricken and authorizing acceptance of the grant to the City of the said right of way, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8258443&GUID=E662938A-018F-4D7F-AC79-3220D849102C&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "land_disposition"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38286120&GUID=67CB295E-3BBB-445F-B7A7-3BE29DA8FC04"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141516&GUID=9F440B17-3A12-4141-8F74-B7322B82455A"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "15:0"
 
 [[actions]]
@@ -27,35 +34,35 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38105994&GUID=7EA787E6-0AE3-4D35-8133-E84FF3D96401"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140641&GUID=2845725D-C735-4E6F-B5C4-F6E21CB6E418"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140642&GUID=184C50AE-F612-4AA4-91B3-937CB175740D"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-09"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38045713&GUID=029A4B8E-1B52-4609-8527-0AB51268C0DC"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822190&GUID=6830FB66-E45D-45E4-A18F-3C60B20D22F9"
-seq = 5
+seq = 6
 
 [[roll_calls]]
 date = "2026-11-19"

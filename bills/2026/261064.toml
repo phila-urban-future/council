@@ -2,17 +2,36 @@ committee = "CITY COUNCIL"
 file_created = "2026-12-03"
 file_number = "261064"
 file_year = "2026"
-outcome = "pending"
-prime_sponsor = "driscoll"
-status = "IN COUNCIL"
+final_action = "2026-12-10"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
 title = "Appointing Nicholas Fanelli to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8338128&GUID=8C4F9C76-6992-40AA-81B3-BE15ABDD1DF2&Options=Advanced&Search="
 work_kind = "other_resolution"
 year = 2026
 
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38265305&GUID=A17A80F0-90B7-4DD1-B2E3-EB43133AB7F9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
 [[sponsors]]
 legistar_name = "Councilmember Driscoll"
 member_id = "driscoll"
-role = "prime"
-seq = 0
+role = "co"
+seq = 1

@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-10-29"
 file_number = "260924"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["ZONING AND PLANNING", "Zoning Maps"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "jones"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ridge Avenue, Sunset Avenue, Harner Street, Port Royal Avenue, Hagys Mill Road, and Cathedral Road."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303615&GUID=8788904D-1385-42B3-A4B3-7604123228A9&Options=Advanced&Search="
@@ -13,25 +14,51 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225546&GUID=4ABA4B91-D262-4132-89A8-F68688A54665"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275358&GUID=6D791AD1-7C37-445B-A9AE-835768291955"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275359&GUID=DBAF0E7E-1C9D-4A33-9E5C-417DAFC2A8D4"
+seq = 3
+
+[[actions]]
 action = "AMENDED"
 body = "Committee on Rules"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132995&GUID=7BF4C7AF-5287-432A-8099-800ECC3495E8"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38233968&GUID=40A83608-2134-4027-A9F8-777CD8EBF114"
-seq = 1
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030587&GUID=F2DD4407-020D-47ED-9C8A-37B1747EF76F"
-seq = 2
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

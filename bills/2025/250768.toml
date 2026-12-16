@@ -13,47 +13,49 @@ work_kind = "code_amendment"
 year = 2025
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "HELD"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215443&GUID=B1660175-CBAB-4862-95ED-AD4598D5A496"
+seq = 1
+
+[[actions]]
 action = "HELD"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141401&GUID=A6E6F5CE-30B7-4D83-B66E-64723E85969C"
-seq = 0
+seq = 2
 
 [[actions]]
 action = "HELD"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38214915&GUID=9F453DA9-AA64-45AF-8F69-487B2A38E1FA"
-seq = 1
+seq = 3
 
 [[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2025-11-20"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35478894&GUID=E4863D7F-8B3D-4FEE-BDFE-CB70CAA2F32C"
-seq = 2
+seq = 4
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2025-11-20"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35521336&GUID=7E2CB05E-892E-4EBA-93B2-D3D309887528"
-seq = 3
+seq = 5
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2025-11-20"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35521472&GUID=C93C8070-16BC-4C0C-A59D-A979F185F755"
-seq = 4
-
-[[actions]]
-body = "Committee on the Environment"
-date = "2025-11-17"
-seq = 5
-
-[[actions]]
-body = "Committee on the Environment"
-date = "2025-11-17"
 seq = 6
 
 [[actions]]
@@ -62,11 +64,21 @@ date = "2025-11-17"
 seq = 7
 
 [[actions]]
+body = "Committee on the Environment"
+date = "2025-11-17"
+seq = 8
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2025-11-17"
+seq = 9
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2025-09-18"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34983589&GUID=00BAAC47-2FC2-49F0-A385-8E338E3BF3BB"
-seq = 8
+seq = 10
 
 [[code_sections]]
 section_ref = "Title 17 - CONTRACTS AND PROCUREMENT"

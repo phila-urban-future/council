@@ -4,9 +4,9 @@ file_number = "260709"
 file_year = "2026"
 final_action = "2026-11-12"
 index_terms = ["OVERLAY ZONING DISTRICT"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "bass"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Amending Section 14-530 of The Philadelphia Code, entitled “/EDO, Eighth District Overlay District” by restricting additional uses and making technical changes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216711&GUID=CFA45FBA-A530-4929-A298-EE4F276CD517&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285207&GUID=1117647C-FA81-4C42-830A-151010F7DDE3"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062812&GUID=A7C401CD-D175-4CF6-9FE8-4398141CBCB9"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,33 +34,33 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019384&GUID=3A7C1163-2912-4F45-8752-646E37500DEA"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026937&GUID=F76CF5F3-7B6A-4F98-8A3C-028BB17CB02B"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026938&GUID=7C6A349B-7301-46D7-9A63-F198D81F5553"
-seq = 3
+seq = 4
 
 [[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661511&GUID=2459FDA2-7003-48BF-AB92-8250235DB54C"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "14-530 - Eighth District Overlay District"

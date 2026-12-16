@@ -14,8 +14,11 @@ work_kind = "land_disposition"
 year = 2026
 
 [[actions]]
+action = "ADOPTED"
 body = "CITY COUNCIL"
 date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215436&GUID=E815F569-E164-4DD0-A96C-E318E92B9AB9"
+result = "Pass"
 seq = 0
 
 [[actions]]

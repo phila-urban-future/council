@@ -2,9 +2,10 @@ committee = "Committee on Transportation and Public Utilities"
 file_created = "2026-10-22"
 file_number = "260892"
 file_year = "2026"
+final_action = "2026-12-03"
 outcome = "pending"
 prime_sponsor = "o_rourke"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Title 21 of The Philadelphia Code, entitled “Miscellaneous,” to add a new chapter creating the Philadelphia Transit Access Fund, to establish the purposes for which appropriations to the Transit Access Fund may be used, and to establish public reporting requirements related to the Fund."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8296986&GUID=66642E45-2482-4642-B83D-6D4DE643BFE8&Options=Advanced&Search="
@@ -12,51 +13,99 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215457&GUID=C92006E5-B744-4795-B12B-B117CDB698C0"
+result = "Pass"
+seq = 0
+tally = "15:0"
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38161538&GUID=1F2881AC-8A48-485D-8A3B-58E5BC2588FF"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212155&GUID=2B11CDEB-36BF-4E8B-93A6-80E9FFFC6F0B"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212156&GUID=49ACFD55-9470-43DD-9D7B-F019510700F0"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Transportation and Public Utilities"
 date = "2026-11-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38064504&GUID=724E4B49-2480-4CD0-AD76-4C6851914C2A"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Referred"
 body = "COUNCIL PRESIDENT"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38035954&GUID=48C9A7BB-522A-4D0D-9762-5D6007103C0D"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999504&GUID=C28918AB-98CF-46F4-A620-D6B8EE52774C"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 21 (inferred from title)"
 src = "inferred"
 title_num = "21"
+
+[[roll_calls]]
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215457&GUID=C92006E5-B744-4795-B12B-B117CDB698C0"
+tally = "15:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember O'Rourke"

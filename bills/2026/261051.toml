@@ -12,6 +12,13 @@ url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8337956&GUID=BA9E622
 work_kind = "code_amendment"
 year = 2026
 
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38265299&GUID=E2D71B75-2FD5-4965-9F9C-C7CF55BD295E"
+seq = 0
+
 [[code_sections]]
 section_ref = "10-700 - Refuse and Littering"
 src = "legistar"

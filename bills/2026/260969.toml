@@ -2,10 +2,11 @@ committee = "Committee on Streets and Services"
 file_created = "2026-11-12"
 file_number = "260969"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["SIDEWALK SALES"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "gauthier"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Section 9-206 of The Philadelphia Code, entitled “Sidewalk Vendors in Neighborhood Business Districts,” by modifying district boundaries and making technical changes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319018&GUID=1DBD355D-8910-44A4-BFE3-1D2526E0B578&Options=Advanced&Search="
@@ -13,18 +14,44 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215421&GUID=D1DE575D-A066-4D1D-B09D-AF72DA83CC25"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275414&GUID=1919A6C6-C541-43AA-8BF8-CC07E695E8FC"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275464&GUID=714083E2-A1C9-49D5-A89B-6D840A6285EC"
+seq = 3
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-30"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38177939&GUID=18E674FB-F051-4CA7-826B-9AB145B80713"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140581&GUID=1999568A-F8ED-4C7C-921B-0033F924BD40"
-seq = 1
+seq = 5
 
 [[code_sections]]
 section_ref = "9-206 - Sidewalk Vendors in Neighborhood Business Districts"

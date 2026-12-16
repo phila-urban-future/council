@@ -2,10 +2,10 @@ committee = "Committee on Streets and Services"
 file_created = "2026-10-29"
 file_number = "260922"
 file_year = "2026"
-index_terms = ["OVERLAY ZONING DISTRICT"]
-outcome = "other"
-prime_sponsor = "phillips"
-status = "REPORTED FAVORABLY, SUSPENSION"
+final_action = "2026-12-10"
+outcome = "pending"
+prime_sponsor = "johnson_kenyatta"
+status = "IN MAYOR'S OFFICE"
 title = "Authorizing encroachments in the nature of a sidewalk café in the vicinity of 1638 West Porter Street, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303613&GUID=78D3709A-75B7-4323-BD90-489F62EE7F7D&Options=Advanced&Search="
@@ -13,26 +13,53 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215420&GUID=0DE29FCD-EFAB-497C-8622-50E1F17DA432"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275412&GUID=3D06D847-04D0-43C5-907F-021E7A99E65C"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275455&GUID=6F5DBF3E-BE24-4843-81C6-3F524DBAF6AB"
+seq = 3
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-30"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38177938&GUID=113E9534-2CFD-41D5-8501-FC405789AD93"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030585&GUID=563CCFAD-266D-4A21-AD72-5AA3B12D2186"
-seq = 1
-
-[[code_sections]]
-section_ref = "14-520 - /NDO, NINTH DISTRICT OVERLAY DISTRICT"
-src = "legistar"
-title_num = "14"
+seq = 5
 
 [[sponsors]]
-legistar_name = "Councilmember Phillips"
-member_id = "phillips"
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
 role = "prime"
 seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

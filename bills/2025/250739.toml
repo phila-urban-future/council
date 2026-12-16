@@ -12,18 +12,23 @@ work_kind = "other_resolution"
 year = 2025
 
 [[actions]]
+body = "Joint Committees on Public Safety and Public Health and Human Services"
+date = "2026-12-07"
+seq = 0
+
+[[actions]]
 action = "ADOPTED"
 body = "CITY COUNCIL"
 date = "2025-09-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34948789&GUID=2B9642FB-B8A5-4939-B4E7-EA3AFD497E47"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
 body = "CITY COUNCIL"
 date = "2025-09-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34953042&GUID=01966E86-875D-4644-85FB-F534BAD2E8DB"
-seq = 1
+seq = 2
 
 [[sponsors]]
 legistar_name = "Councilmember Jones"

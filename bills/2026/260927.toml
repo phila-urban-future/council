@@ -3,9 +3,9 @@ file_created = "2026-10-29"
 file_number = "260927"
 file_year = "2026"
 index_terms = ["TAXES"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "harrity"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN COUNCIL - SECOND READING"
 title = "Amending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” by adding a new Chapter 19-4800, entitled “Automated Services Displacement Tax,” to impose a tax upon certain services performed within the City of Philadelphia by automated devices in place of services formerly performed by human beings, including delivery services and transportation services; all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303627&GUID=B0FEBA85-6985-4707-B3E8-6A75A0490F75&Options=Advanced&Search="
@@ -13,25 +13,51 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225531&GUID=4D440CA3-B5C3-4A85-9D2F-CACCB400A839"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275362&GUID=8AE62CB4-338F-4903-8530-DF77195409BA"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275458&GUID=D2BEF2D1-A52B-4D00-9267-D429ECBBE411"
+seq = 3
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Finance"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178652&GUID=07538A1D-831B-45F9-8E6C-DF1D0047F23B"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "AMENDED"
 body = "Committee on Finance"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38232070&GUID=19CB2A1B-8C5A-4CE1-9B75-11ABD266A37C"
-seq = 1
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030590&GUID=F4A37416-9CE3-4437-B97C-4165C0C999CD"
-seq = 2
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"

@@ -4,9 +4,9 @@ file_number = "260831"
 file_year = "2026"
 final_action = "2026-11-19"
 index_terms = ["STREET RENAMING"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "gauthier"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Authorizing and directing the changing of the name of Osler Circle, from Civic Center Boulevard to a terminus northwestwardly therefrom and from Curie Boulevard to a terminus southeastwardly therefrom, to Roberts Way, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8281993&GUID=E89A2B28-011F-4FEB-9DE3-CBFC1ED59E37&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38286122&GUID=FA391DAD-E8EA-41E7-ACDB-60E295EDAEFA"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141518&GUID=8E05DB91-DFAC-436B-A110-2D1BB62AA484"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "15:0"
 
 [[actions]]
@@ -27,35 +34,35 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38105996&GUID=FA805AD7-CF19-4F6F-B40A-ECBAD534B360"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140645&GUID=D2775C74-526C-4230-A6DA-8759DE9B3D08"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140646&GUID=0EE385AC-D3F2-4F3C-8408-39BD510579E6"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-09"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38045715&GUID=EE43DA36-CDE1-443B-9F52-41B0D57B1650"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37879232&GUID=306E7765-7CA7-4467-8405-4D0236E09444"
-seq = 5
+seq = 6
 
 [[roll_calls]]
 date = "2026-11-19"

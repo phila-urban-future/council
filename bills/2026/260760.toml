@@ -4,9 +4,9 @@ file_number = "260760"
 file_year = "2026"
 final_action = "2026-11-12"
 index_terms = ["ZONING", "Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "johnson_kenyatta"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wharton Street, Broad Street, Reed Street, and Carlisle Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8237647&GUID=B243ACAE-A05E-4FC1-8E21-5D4C7B03CE70&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38285494&GUID=92461C69-1F1D-482D-B10F-5EEE73DD9E92"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062816&GUID=1955A724-4354-46F7-87D0-B3B9C40E3EEE"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,25 +34,20 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019388&GUID=2F7FFB3C-EB8F-4FAD-96A9-6073699D05D2"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026945&GUID=E95F8FF7-6451-49B5-BB84-DA04F7D9D689"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026946&GUID=4D713C5D-6505-427D-ABC4-D60F9D0C2080"
-seq = 3
-
-[[actions]]
-body = "Committee on Rules"
-date = "2026-10-27"
 seq = 4
 
 [[actions]]
@@ -54,11 +56,16 @@ date = "2026-10-27"
 seq = 5
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-10-27"
+seq = 6
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-24"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739439&GUID=0C707D27-4B39-4623-B5F2-BBCF408D3AF8"
-seq = 6
+seq = 7
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

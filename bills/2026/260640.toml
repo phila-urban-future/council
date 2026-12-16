@@ -2,9 +2,10 @@ committee = "Committee on Commerce & Economic Development"
 file_created = "2026-06-11"
 file_number = "260640"
 file_year = "2026"
-outcome = "other"
+final_action = "2026-12-10"
+outcome = "pending"
 prime_sponsor = "landau"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Chapter 9-6900, entitled “Payment Convenience Fees,” to establish restrictions on the collection of convenience or processing fees via online payment portals and provide for remedies; all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8068304&GUID=6DDFC6AF-AE65-4917-AEDD-9BDAAF1F7CAF&Options=Advanced&Search="
@@ -12,25 +13,51 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215427&GUID=71E99DE1-949F-43C7-838A-63E44FCEBED7"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275424&GUID=2DF3B430-CD5B-4E03-8807-4F1552668858"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275439&GUID=8FB92A9A-3659-4197-87BC-E77AFF28D194"
+seq = 3
+
+[[actions]]
 action = "AMENDED"
 body = "Committee on Commerce & Economic Development"
 date = "2026-11-23"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38032859&GUID=367A8B7F-F7BE-4D1A-BE94-51B10145CC23"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Commerce & Economic Development"
 date = "2026-11-23"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38192221&GUID=6482A44B-07B2-4EC3-8596-850A05D7E9EE"
-seq = 1
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-06-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36987576&GUID=AA1FC609-DC04-401D-82D1-C2BD859C8BFF"
-seq = 2
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"

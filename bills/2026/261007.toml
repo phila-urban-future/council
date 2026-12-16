@@ -2,10 +2,11 @@ committee = "Committee on Public Property and Public Works"
 file_created = "2026-11-19"
 file_number = "261007"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["LEASE AGREEMENT"]
-outcome = "other"
+outcome = "passed"
 prime_sponsor = "lozada"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "ENACTED"
 title = "Amending Bill No. 250486 (approved June 13, 2025), entitled “Authorizing the Commissioner of Health and the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into agreements with the Philadelphia Authority for Industrial Development for the development of a mixed-use condominium and Health Center facility on premises located on Frankford Avenue in the vicinity of Pratt Street and Dyre Street; owned by FCDC Development Properties I LLC or an affiliated entity, and authorizing the Commissioner of Public Property to enter into a long-term lease or sublease agreement"
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8327412&GUID=7EE8B2F1-BA50-45EE-9035-F47A2632DA05&Options=Advanced&Search="
@@ -13,18 +14,65 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316710&GUID=FF14D83C-1702-4997-9494-2214DB216C3F"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225530&GUID=0B790B69-ACB6-4508-8772-44FD93D90C3F"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225558&GUID=B87803CB-381D-4171-A7F1-CE9D358B2787"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275387&GUID=8CCA2DD8-C370-4D18-A544-BDA80D2FFA38"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275408&GUID=7E088AE3-BFAD-47E4-984C-C3C60A7529DE"
+seq = 5
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275471&GUID=629A768E-0D48-4857-AEA3-749498D34EE7"
+seq = 6
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2026-12-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178188&GUID=48BC4248-0ED3-40CB-B683-61A727C9654B"
-seq = 0
+seq = 7
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38179692&GUID=DAC8AC49-6234-4C91-917A-99C5FA205BC3"
-seq = 1
+seq = 8
 
 [[sponsors]]
 legistar_name = "Councilmember Lozada"

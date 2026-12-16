@@ -2,10 +2,11 @@ committee = "Committee on Public Property and Public Works"
 file_created = "2026-11-12"
 file_number = "260971"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["LEASE AGREEMENT", "PHILADELPHIA HOUSING AUTHORITY"]
-outcome = "other"
+outcome = "passed"
 prime_sponsor = "lozada"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "ENACTED"
 title = "Authorizing the Commissioner of Public Property to enter into a lease agreement with the Philadelphia Housing Authority and/or affiliated entities concerning the property known as Avenue V, located at 1635 North 5th Street, Philadelphia, Pennsylvania, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319061&GUID=3167080E-A8A6-40DF-A809-6394A0832837&Options=Advanced&Search="
@@ -13,18 +14,65 @@ work_kind = "contract"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316638&GUID=4795ED2A-8384-479E-870C-CAAF5D6BBA8F"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225527&GUID=A44FB7B4-489E-487A-80FA-3A2A1C91DF63"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225555&GUID=082EF2E5-6C89-474D-BF5D-26BE83C1F1F3"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275383&GUID=1B9DDD0A-468B-4CDB-A607-88401DDE25F9"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275401&GUID=8BD7EB2E-1C8D-4C67-A245-7A24A44590C5"
+seq = 5
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275465&GUID=239E61C6-F10C-48A0-B914-BAA4D202D475"
+seq = 6
+
+[[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2026-12-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178184&GUID=22A89940-C39A-462F-B89F-269CF1E911D2"
-seq = 0
+seq = 7
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140583&GUID=9BAE6950-7CB1-40F4-9F74-EA76BE4C8A71"
-seq = 1
+seq = 8
 
 [[sponsors]]
 legistar_name = "Councilmember Lozada"

@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-09-17"
 file_number = "260689"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["TREES"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "gilmore_richardson"
-status = "IN COUNCIL - SECOND READING"
+status = "ENACTED"
 title = "Amending?Section 14-705?of The Philadelphia Code, entitled?“Landscape and Trees”?by revising heritage tree removal requirements,?all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216632&GUID=1FD38F9C-4076-48A8-8BF7-AAF480AE8A0B&Options=Advanced&Search="
@@ -13,44 +14,99 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38316255&GUID=C812DBE5-3D2D-439A-BFEF-F4FE1E8AE909"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215449&GUID=EDB6C57B-C7A9-40CD-866E-FB43565AA756"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38161335&GUID=3ECDEEC8-CEB3-48CC-8035-A4001F3CDFF4"
-seq = 0
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38211878&GUID=469B16C5-6DCB-4A64-841A-A808B78A24C8"
-seq = 1
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38211879&GUID=AE40B5B2-715A-43E5-997A-EBA39E3DA994"
-seq = 2
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-11-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38011252&GUID=30B6CD4B-C162-4C6F-B698-569D410BDEA5"
-seq = 3
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661491&GUID=89E93AD9-9D5A-44D0-9E6F-69DB2759408F"
-seq = 4
+seq = 6
 
 [[code_sections]]
 section_ref = "14-705 - Landscape and Trees"
 src = "legistar"
 title_num = "14"
+
+[[roll_calls]]
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215449&GUID=EDB6C57B-C7A9-40CD-866E-FB43565AA756"
+tally = "15:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Gilmore Richardson"

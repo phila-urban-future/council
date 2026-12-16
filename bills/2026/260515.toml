@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-05-14"
 file_number = "260515"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["ZONING", "Zoning Maps"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "gauthier"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wyalusing Avenue, Lancaster Avenue, May Street, Westminster Avenue, and 47th Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8028956&GUID=A68EE8AA-E4C6-4038-B6BB-3F7EBB4092DD&Options=Advanced&Search="
@@ -13,38 +14,64 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
-action = "AMENDED"
-body = "Committee on Rules"
-date = "2026-12-02"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132990&GUID=1F4B5CE3-CA02-48E1-8D56-434AE22A6FC6"
+body = "CITY COUNCIL"
+date = "2026-12-10"
 seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225541&GUID=229C6EDD-A184-492F-9214-CFFE1132998F"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275348&GUID=D5C5773E-6583-49BD-A6DB-69172CF251EE"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275349&GUID=162BED48-5966-4583-BBBF-52457633B73E"
+seq = 3
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38233966&GUID=113A6619-7198-433C-88B1-8AF66C086051"
-seq = 1
-
-[[actions]]
-body = "Committee on Rules"
-date = "2026-06-03"
-seq = 2
-
-[[actions]]
-body = "Committee on Rules"
-date = "2026-06-03"
-seq = 3
-
-[[actions]]
-body = "Committee on Rules"
-date = "2026-06-03"
 seq = 4
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132990&GUID=1F4B5CE3-CA02-48E1-8D56-434AE22A6FC6"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 8
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2026-05-14"
-seq = 5
+seq = 9
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

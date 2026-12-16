@@ -13,18 +13,30 @@ work_kind = "other_resolution"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "HELD"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215433&GUID=3EEAA6F3-4EFD-4ECF-8F6D-E941301291F2"
+seq = 1
+
+[[actions]]
 action = "HELD"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141389&GUID=A26DD07D-0E15-4061-A35C-332D7228F587"
-seq = 0
+seq = 2
 
 [[actions]]
 action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999514&GUID=08A09BA3-BB5D-4C89-864F-93B77EFDDF6A"
-seq = 1
+seq = 3
 
 [[code_sections]]
 section_ref = "Title 16 (inferred from title)"

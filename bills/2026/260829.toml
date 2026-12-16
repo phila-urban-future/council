@@ -2,10 +2,11 @@ committee = "Committee on Law and Government"
 file_created = "2026-10-08"
 file_number = "260829"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["FOOD", "NUTRITION SECURITY"]
 outcome = "pending"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Providing for the submission to the qualified electors of the City of Philadelphia of the proposal set forth in a Resolution approved by Council proposing an amendment to the Philadelphia Home Rule Charter relating to the creation of the Office of Food and Nutrition Security and the Food and Nutrition Security Advisory Commission; and authorizing and directing the appropriate officers to publish notice and to make arrangements for the special election."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8281763&GUID=23568A5D-7F23-41FA-94E7-2E06AE0E8EB6&Options=Advanced&Search="
@@ -13,39 +14,87 @@ work_kind = "procedural"
 year = 2026
 
 [[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215454&GUID=E9F0C31C-DCF8-4EC9-B512-4FEEB8CE11D5"
+result = "Pass"
+seq = 0
+tally = "15:0"
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38161342&GUID=44A52511-113C-4233-B5AD-755E88AAF33D"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212153&GUID=92057F0B-BDB3-483D-9899-379579CFE696"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-19"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212154&GUID=C8A253D0-7213-4732-A506-60D43573D0FF"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Law and Government"
 date = "2026-11-18"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38064563&GUID=B3DF01DB-1582-4449-9A09-3140E4A93A62"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37879230&GUID=65543681-A8AE-4988-91C3-554F87C2A7CE"
-seq = 4
+seq = 5
+
+[[roll_calls]]
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215454&GUID=E9F0C31C-DCF8-4EC9-B512-4FEEB8CE11D5"
+tally = "15:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

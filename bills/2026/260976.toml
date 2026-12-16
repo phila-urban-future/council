@@ -2,10 +2,11 @@ committee = "Committee on Transportation and Public Utilities"
 file_created = "2026-11-12"
 file_number = "260976"
 file_year = "2026"
+final_action = "2026-12-10"
 index_terms = ["LOADING ZONE", "PARKING AUTHORITY"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "driscoll"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Section 12-923 of The Philadelphia Code, entitled “Smart Loading Zones,” to authorize the Philadelphia Parking Authority to install additional smart loading zones, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319066&GUID=F478EB81-EB5E-481E-AE7E-B44D583E8ED3&Options=Advanced&Search="
@@ -13,25 +14,51 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38215429&GUID=B2271ABC-BB01-446F-BC5A-7197A02029B5"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275428&GUID=69110F2B-3CB8-4108-B446-81461FB616B6"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275468&GUID=C304302C-A7FB-4044-83E7-C45D4813505A"
+seq = 3
+
+[[actions]]
 action = "AMENDED"
 body = "Committee on Transportation and Public Utilities"
 date = "2026-11-30"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38177489&GUID=E42E1C10-B00C-4CA7-A041-F502D80E3006"
-seq = 0
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Transportation and Public Utilities"
 date = "2026-11-30"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38212451&GUID=C02F9DE8-4E1E-401B-94E0-1B4581BA5FAC"
-seq = 1
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140588&GUID=502C452F-7BA8-4C9C-9C00-7A8C1954EB32"
-seq = 2
+seq = 6
 
 [[code_sections]]
 section_ref = "12-900 - Parking Regulations and Penalties"

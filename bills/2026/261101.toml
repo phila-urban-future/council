@@ -1,0 +1,36 @@
+committee = "Committee on Rules"
+file_created = "2026-12-10"
+file_number = "261101"
+file_year = "2026"
+index_terms = ["BUSINESS IMPROVEMENT DISTRICT"]
+outcome = "in-or-held-committee"
+prime_sponsor = "bass"
+status = "IN COMMITTEE"
+title = "Initiating action to continue the Mt. Airy Business Improvement District (“District”) beyond its termination date and extend its existing boundaries; approving a preliminary plan for and report concerning the District; and authorizing and directing the Committee on Rules and the Clerk of Council to take all actions that are required by the Community and Economic Improvement Act prior to enactment of an ordinance that would formally continue the District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8352215&GUID=E64B7176-3497-44CF-BED0-A718BE1B8D7A&Options=&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 2
