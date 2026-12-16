@@ -40,6 +40,8 @@ import threading
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+
+import polite
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
@@ -313,6 +315,7 @@ def fetch(url: str) -> str | None:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for attempt in range(3):
         try:
+            polite.throttle()
             return urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
         except Exception:
             if attempt == 2:
@@ -325,6 +328,7 @@ def fetch_bytes(url: str) -> bytes | None:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for attempt in range(3):
         try:
+            polite.throttle()
             return urllib.request.urlopen(req, timeout=120).read()
         except Exception:
             if attempt == 2:

@@ -8,8 +8,9 @@ name: Daily pending refresh
 # root. Pushes to main are made with the cpuf-publish-bot App token (main is protected; the App is the only
 # bypass), after the same checks the repository's own `check` job runs.
 
-# Between Monday harvests: re-fetch the current year's grid and the detail
-# page of every live item (about 220 in November 2026), then rebuild and
+# Between Monday harvests: add the items introduced at recent Council sessions,
+# re-fetch the detail page of every live item (about 220 in November 2026) and
+# of every item that changed since the weekly scrape, then rebuild and
 # publish exactly as the weekly run does. Status changes, new actions and new
 # roll calls reach data/processed/ and events.csv within a day instead of a
 # week. See pending_refresh.py for how the restored scrape is cleared.
@@ -80,7 +81,6 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt -r collect/requirements.txt numpy
-          python -m playwright install --with-deps chromium
 
       - name: Restore the latest weekly scrape
         # The weekly run attaches its raw scrape to a harvest-* release. Its
@@ -105,11 +105,19 @@ jobs:
         # history check (2026-11-29).
         run: python collect/pending_refresh.py "$(date -u +%Y)" --since-tag "$WEEKLY_TAG"
 
-      - name: Stage 1 — this year's grid
-        run: python collect/harvest_grid.py "$(date -u +%Y)"
+      - name: Stage 1 — new items from recent Council sessions
+        # Not the search grid: since about 2026-12-07 Legistar's firewall refuses the headless browser
+        # harvest_grid.py drives (403), while plain requests with our User-Agent still load. Every item
+        # is introduced at a Council session, whose page links it; see harvest_sessions.py.
+        run: python collect/harvest_sessions.py discover
 
       - name: Stage 2 — detail pages (live and new items only)
-        run: python collect/harvest_details.py 8
+        # Two workers, and every request to Legistar waits its turn at 2 a second (collect/polite.py).
+        run: python collect/harvest_details.py 2
+
+      - name: Stage 2b — statuses from the detail pages just fetched
+        # The search grid used to bring each item's current status; the detail page shows the same.
+        run: python collect/harvest_sessions.py sync-status
 
       - name: Stage 3 — items.json
         run: python pipeline/analyze.py $FULL_YEARS > /dev/null

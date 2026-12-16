@@ -119,7 +119,6 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt -r collect/requirements.txt numpy
-          python -m playwright install --with-deps chromium
 
       - name: Resolve and validate the years scope
         # SECURITY: github.event.inputs.years is unvalidated free text from
@@ -146,11 +145,34 @@ jobs:
             echo "::warning::Scoped run (years='$YEARS', full scope is '$FULL_YEARS') — this run will execute normally but will NOT commit its output, because a scoped run's data/processed/*.csv is a strict subset of the published contract and committing it would delete every row outside that scope, exactly as happened on 2026-09-19."
           fi
 
-      - name: Stage 1 — grid search
-        run: python collect/harvest_grid.py $YEARS
+      # Stage 1 no longer searches. Since about 2026-12-07 Legistar's firewall refuses the headless
+      # browser harvest_grid.py drives (403 "Access Denied"), while plain requests with our User-Agent
+      # still load every page. So the list of items starts from the last weekly scrape's grid and
+      # adds what was introduced at Council sessions since (harvest_sessions.py). Every detail page
+      # is still fetched fresh below, and each item's status is taken from it (Stage 2b), so the
+      # weekly run still rebuilds everything but the list of file numbers from Legistar itself.
+      - name: Stage 1a — restore the last weekly grid
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release list --limit 20 --json tagName,createdAt \
+                  --jq '[.[] | select(.tagName | startswith("harvest-"))] | sort_by(.createdAt) | last | .tagName')
+          [ -n "$tag" ] || { echo "::error::no harvest-* release to restore"; exit 1; }
+          echo "restoring the grid from $tag"
+          gh release download "$tag" --pattern 'raw-scrape-*.tar.gz' --dir "$RUNNER_TEMP/scrape"
+          tar xzf "$RUNNER_TEMP"/scrape/raw-scrape-*.tar.gz grid
+          ls grid | wc -l
+
+      - name: Stage 1b — new items from recent Council sessions
+        run: python collect/harvest_sessions.py discover
 
       - name: Stage 2 — bill detail pages
-        run: python collect/harvest_details.py 8
+        # Two workers, and every request to Legistar waits its turn at 2 a second (collect/polite.py):
+        # about 80 minutes for the ~9,700 detail and roll-call pages, where it was 16 a second.
+        run: python collect/harvest_details.py 2
+
+      - name: Stage 2b — statuses from the detail pages
+        run: python collect/harvest_sessions.py sync-status
 
       - name: Stage 3 — items.json (rollcalls.py's input)
         run: python pipeline/analyze.py $YEARS

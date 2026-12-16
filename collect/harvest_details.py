@@ -26,6 +26,8 @@ import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+import polite
+
 OUT = "details.jsonl"
 BASE_H = "https://phila.legistar.com/"
 UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
@@ -79,6 +81,7 @@ def fetch_one(row: dict) -> dict | None:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for attempt in range(3):
         try:
+            polite.throttle()
             body = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
             break
         except Exception:
@@ -132,6 +135,32 @@ def parse_history(body: str) -> list[dict]:
     return history
 
 
+META_TITLE_RE = re.compile(r'<meta name="description" content="([^"]*)"')
+# The search grid's Title column stops at 600 characters; new rows are cut the same way.
+GRID_TITLE_MAX = 600
+
+
+def grid_fields(body: str) -> dict:
+    """What the search grid showed for this item, read from its detail page.
+
+    The title comes from the page's meta description ("Title: ..."), which keeps Legistar's curly
+    quotes exactly as the grid showed them; the visible title label straightens them. Checked
+    against the 2026-12-05 grid on 13 items of every type: status, type, dates and title all
+    matched, once whitespace is collapsed as the grid does.
+    """
+    m = META_TITLE_RE.search(body)
+    title = re.sub(r"\s+", " ", html.unescape(m.group(1))).strip() if m else ""
+    if title.startswith("Title: "):
+        title = title[len("Title: "):]
+    return {
+        "file_number_shown": _by_id(body, "lblFile2"),
+        "type": _by_id(body, "lblType2"),
+        "status": _by_id(body, "lblStatus2"),
+        "file_created": _by_id(body, "lblIntroduced2"),
+        "title": title[:GRID_TITLE_MAX].strip(),
+    }
+
+
 def parse_detail(body: str, file_number: str, url: str) -> dict:
     """Parse one LegislationDetail.aspx page into a details.jsonl record."""
     rec = {"file_number": file_number, "url": url, "parser": PARSER_VERSION}
@@ -157,6 +186,11 @@ def parse_detail(body: str, file_number: str, url: str) -> dict:
     tallies = [h["tally"] for h in history if re.match(r"^\d+:\d+$", h["tally"] or "")]
     rec["tallies"] = tallies
     rec["divided"] = any(int(t.split(":")[1]) > 0 for t in tallies)
+    # The fields the search grid used to supply (Legistar has refused the browser-driven search
+    # since about 2026-12-07). harvest_sessions.py builds grid rows for new items from these and
+    # keeps status and final action current for the rest. Added without bumping PARSER_VERSION:
+    # a record from before has none of them, and harvest_sessions.py leaves its grid row alone.
+    rec.update(grid_fields(body))
     rec["prime_sponsor"] = rec["sponsors"][0] if rec["sponsors"] else ""
     rec["cosponsors"] = rec["sponsors"][1:] if len(rec["sponsors"]) > 1 else []
     rec["n_sponsors"] = len(rec["sponsors"])
