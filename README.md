@@ -3,8 +3,8 @@
 Every Bill, Resolution, Privileged Resolution and Communication filed with
 Philadelphia City Council since 2000: 27,089 items. Each comes with its
 sponsors, action history, full-Council roll calls, the Clerk's subject tags and
-the Philadelphia Code sections it amends. Enacted bills also have their text and
-attachments. The data covers member participation in committee hearings and
+the Philadelphia Code sections it amends. Every bill and resolution also has its
+full text and attachments. The data covers member participation in committee hearings and
 Council and committee agendas too. Every record is a plain-text file you can
 read, diff and cite.
 
@@ -21,7 +21,7 @@ instead of collecting it yourself.
 | [`bills/`](bills) `YYYY/<file_number>.toml` | Legistar file number, with its sponsors, actions, roll calls, index terms and Code sections | 27,089 |
 | [`members/`](members) `<member_id>.toml` | Council member since 2000 | 50 |
 | [`committee_hearings/`](committee_hearings) `YYYY/<transcript_key>.toml` | committee hearing transcript, with each motion and who took part | 3,602 |
-| [`bill_text/`](bill_text) `YYYY/<file_number>.md` | enacted bill, full text with additions and deletions marked, plus links to its attachments | 1,101 |
+| [`bill_text/`](bill_text) `YYYY/<file_number>.md` | bill or resolution, full text (bills with additions and deletions marked), plus links to its attachments | 1,101 |
 | [`meetings/`](meetings) `YYYY/<meeting_id>.toml` | Council session or committee meeting since October 2026, with its agenda items | 51 |
 | [`zoning_remaps/`](zoning_remaps) `<file_number>.geojson` | rezoning bill, with the zoning polygons as they stood before it (the City keeps no history) | 14 |
 | [`pipeline/`](pipeline) | the build, classifier, event feed and checks that turn collected records into this data | |

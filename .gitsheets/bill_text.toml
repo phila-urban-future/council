@@ -1,4 +1,6 @@
-# Full text of enacted bills, one markdown document per bill.
+# Full text of every bill and resolution, one markdown document per item.
+# Passed or not: an item that never passed carries the last version Council had.
+# Its type and status are in the bills sheet, under the same file_number.
 # Philadelphia's drafting convention is preserved in the body:
 #   {+added text+}   italic in the original: new language
 #   [deleted text]   bracketed in the original: removed language
