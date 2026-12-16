@@ -650,16 +650,18 @@ title = "Authorizing transfers in appropriations for Fiscal Year 2027 from: the 
 type = "Bill"
 
 [[items]]
+action = "Introduced"
 file_number = "261051"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Amending Section 10-700 of The Philadelphia Code, entitled “Penalties,” to include costs incurred by a registered community organization or similar community organization for cleanup where a violation has occurred, all under certain terms and conditions."
 type = "Bill"
 
 [[items]]
+action = "Introduced"
 file_number = "261052"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Designating Eid al-Fitr and Eid al-Adha as official holidays within the City of Philadelphia, all under certain terms and conditions."
 type = "Bill"
 
