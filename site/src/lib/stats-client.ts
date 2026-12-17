@@ -222,7 +222,7 @@ Object.assign(CHARTS, {
       body += text(lw + bw + 6, y + 15, fmt(n), { size: 12, fill: MUTED });
     });
     const { f, n } = flowSum(p.years), died = f[2] + f[3] + f[4] + f[5];
-    return frame(`What became of policy bills, ${p.label}`, `${pct(f[0] + f[1], n)} passed Council. Of the rest, ${pct(f[4] + f[5], died)} never got a hearing; ${fmt(f[5])} were never sent to committee.`,
+    return frame(`What became of policy bills, ${p.label}`, `${pct(f[0] + f[1], n)} passed Council. Of the rest, ${pct(f[4] + f[5], died)} never got a hearing; ${fmt(f[5])} ${f[5] === 1 ? "was" : "were"} never sent to committee.`,
       top + rows.length * rh + 14, body, `by year filed · policy bills only${open(p) ? " · recent bills can still move" : ""}`);
   },
   // How long passing takes: days from introduction to passing Council, bucketed.
@@ -261,7 +261,7 @@ Object.assign(CHARTS, {
       body += text(lw + bw + 8, y + 13, `${r.nh + r.nu} of ${r.n} never heard (${pct(r.nh + r.nu, r.n)})${r.nu ? `, ${r.nu} never sent` : ""}`, { size: 11.5, fill: MUTED });
     });
     const t = rows.reduce((a, r) => [a[0] + r.n, a[1] + r.nh + r.nu, a[2] + r.nu], [0, 0, 0]);
-    return frame(`Whose policy bills get a hearing, ${p.label}`, `Policy bills by prime sponsor, most never heard first. ${pct(t[1], t[0])} never got a hearing; ${fmt(t[2])} were never sent to committee.`,
+    return frame(`Whose policy bills get a hearing, ${p.label}`, `Policy bills by prime sponsor, most never heard first. ${pct(t[1], t[0])} never got a hearing; ${fmt(t[2])} ${t[2] === 1 ? "was" : "were"} never sent to committee.`,
       30 + rows.length * rh, body, `members with ${min} or more policy bills${open(p) ? " · recent bills can still be sent and heard" : ""}`);
   },
   // Committees: policy bills referred, how many passed, how many never got a hearing.

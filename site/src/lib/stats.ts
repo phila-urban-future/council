@@ -38,7 +38,7 @@ function flowOf(b: Bill): (typeof FLOW)[number] {
   if (st === 2) return "reported";
   if (st === 1) return "heard";
   // No hearing: was it sent to a committee at all? Sending (referral) is the Council President's call. A bill counts
-  // as sent when Legistar records a referral or names a committee for it.
+  // as sent when Legistar records a referral or names a committee for it; see `unknown` below for bills with no history.
   const sent = (b.actions ?? []).some((a) => /REFERRED/i.test(a.action ?? "")) || (!!b.committee && b.committee !== "CITY COUNCIL");
   return sent ? "unheard" : "unsent";
 }
@@ -71,8 +71,9 @@ export function statsData(): StatsData {
     if (g && y >= FIRST_YEAR && y <= last) {
       const i = G.indexOf(g);
       yr(y).g[i]++;
-      // A bill filed in the last 30 days with no Legistar history yet can't be placed: the next harvest fills it in.
-      const unknown = !(b.actions ?? []).length && Date.parse(asOf()) - Date.parse((b.file_created ?? "").slice(0, 10)) < 30 * 864e5;
+      // "Never sent to committee" needs Legistar to show the bill introduced and not referred. A bill with no readable
+      // history (no actions yet, or actions with blank text) and no committee can't be placed, so it is left out.
+      const unknown = flowOf(b) === "unsent" && !(b.actions ?? []).some((a) => a.action);
       if (g === "policy" && b.type === "Bill" && !unknown) {
         const fl = (flow[y] ??= { f: [0, 0, 0, 0, 0, 0], days: [] }), k = flowOf(b);
         fl.f[FLOW.indexOf(k)]++;
