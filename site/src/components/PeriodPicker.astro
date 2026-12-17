@@ -1,0 +1,22 @@
+---
+// The year-or-term picker shared by the Stats pages. Values: "y:2026", "t:2024-2027".
+import { periodOptions } from "../lib/stats";
+interface Props { initial?: "year" | "term" }
+const { initial = "year" } = Astro.props;
+const { last, years, terms } = periodOptions();
+const start = initial === "year" ? `y:${last}` : `t:${terms[0]}`;
+---
+<form class="pick">
+  <label>Show
+    <select id="period">
+      <optgroup label="Council term">{terms.map((t, i) => <option value={`t:${t}`} selected={`t:${t}` === start}>{t.replace("-", "–")} term{i === 0 ? " (now)" : ""}</option>)}</optgroup>
+      <optgroup label="Year">{years.map((y) => <option value={`y:${y}`} selected={`y:${y}` === start}>{y}{y === last ? " (so far)" : ""}</option>)}</optgroup>
+    </select>
+  </label>
+  <slot />
+</form>
+<style>
+  .pick { margin: 18px 0 4px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; }
+  .pick :global(label) { font-weight: 600; display: inline-flex; gap: 10px; align-items: center; }
+  .pick :global(select) { font: inherit; font-weight: 500; padding: 6px 10px; border: 1px solid var(--ink); border-radius: 6px; background: #fff; }
+</style>
