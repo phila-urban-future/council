@@ -8,7 +8,7 @@ const passedCouncil = (b: Bill) => b.outcome === "passed" || b.status === "ENACT
 
 export interface StatsData {
   years: Record<number, { g: number[]; passed: number; law: number; rc: number; split: number }>;
-  per: Record<string, Record<number, { g: number[]; pf: number; pp: number; no: number; votes: number; a?: Record<string, number> }>>;
+  per: Record<string, Record<number, { g: number[]; pf: number; pp: number; nh?: number; no: number; votes: number; a?: Record<string, number> }>>;
   areas: [string, string][];
   base: string;
   /** Policy bills by filed year: what became of them (FLOW order), and days from introduction to passing Council. */
@@ -76,7 +76,7 @@ export function statsData(): StatsData {
       if (prime) {
         const r = pm(prime, y);
         r.g[i]++;
-        if (g === "policy" && b.type === "Bill") { r.pf++; if (passedCouncil(b)) r.pp++; }
+        if (g === "policy" && b.type === "Bill") { r.pf++; if (passedCouncil(b)) r.pp++; if (flowOf(b) === "none") r.nh = (r.nh ?? 0) + 1; }
         // Subjects: policy bills and routine business only, as on the member comparison.
         const a = areaOf(b);
         if ((g === "policy" || g === "routine") && a && a !== "ceremonial" && a !== "other") (r.a ??= {})[a] = (r.a[a] ?? 0) + 1;
@@ -129,9 +129,13 @@ export function votesClientData() {
     for (const f of d.files) titles[f] ??= (billsByNumber.get(f)?.title ?? "").slice(0, 180);
     const v: Record<string, number> = {};
     for (const [m, x] of d.votes) if (x === "Ayes" || x === "Nays") v[m] = x === "Ayes" ? 1 : 0;
-    return { d: d.date, f: d.files, y: d.ayes, n: d.nays, v };
+    // The subject area of the vote: its first bill's area from taxonomy/bill_areas.csv ("" when it has none).
+    const b0 = billsByNumber.get(d.files[0]);
+    const a = b0 ? areaOf(b0) ?? "" : "";
+    return { d: d.date, f: d.files, y: d.ayes, n: d.nays, v, a: a === "other" ? "" : a };
   });
   const cos = V.signals.filter((x) => x.signal === "cosponsor" && x.z !== null && !x.thin)
     .map((x) => ({ a: x.a, b: x.b, o: x.observed, e: Math.round(x.expected * 10) / 10, z: Math.round(x.z! * 100) / 100 }));
-  return { available: V.available, asOf: V.asOf, decisions, cos, titles };
+  const areaNames = Object.fromEntries(areas().areas.map((x) => [x.id, x.name]));
+  return { available: V.available, asOf: V.asOf, decisions, cos, titles, areaNames };
 }
