@@ -22,8 +22,6 @@ for (const d of VC.decisions) if (d.a) subjCount.set(d.a, (subjCount.get(d.a) ??
 const subjects = areas().areas.filter((a) => subjCount.has(a.id)).sort((a, b) => subjCount.get(b.id)! - subjCount.get(a.id)!);
 
 const cos = V.signals.filter((x) => x.signal === "cosponsor" && x.z !== null && !x.thin);
-const cosMore = cos.filter((x) => x.z! > 2).sort((p, q) => q.z! - p.z!).slice(0, 8);
-const cosLess = cos.filter((x) => x.z! < -2).sort((p, q) => p.z! - q.z!).slice(0, 8);
 
 // Each term, newest first: how many divided votes, the most frequent No votes and the pair most often No together.
 const history = [...V.termList].reverse().map((t) => {
@@ -75,18 +73,9 @@ const history = [...V.termList].reverse().map((t) => {
 
   {cos.length > 0 && <>
     <h2>Who signs on with whom</h2>
-    <p class="how">Current Council only, whatever period is picked. Co-sponsorship on substantive items (laws, zoning, land, money) with at least two sponsors. Raw counts mislead: some members sign nearly everything. So each pair is compared with a chance model that keeps every member&rsquo;s own number of signatures fixed, and only counts items filed while both were in office. A positive number means the pair signs on together more often than chance would give, a negative one less often; within ±2 is about chance. From the record&rsquo;s <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/analysis/nullmodel.py">analysis/nullmodel.py</a>. Hover a square for the counts.</p>
+    <p class="how">Current Council only, whatever period is picked. Co-sponsorship on substantive items (laws, zoning, land, money) with at least two sponsors. Raw counts mislead: some members sign nearly everything. So each pair is compared with a chance model that keeps every member&rsquo;s own number of signatures fixed, and only counts items filed while both were in office. A positive number means the pair signs on together more often than chance would give, a negative one less often; within ±2 is about chance. From the record&rsquo;s <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/analysis/nullmodel.py">analysis/nullmodel.py</a>.</p>
     <StatsChart chart="cosign" />
-    <div class="cols">
-      <div>
-        <h3>Sign on together more than chance</h3>
-        <ul class="small">{cosMore.map((x) => <li><a href={link(x.a)}>{memberName(x.a)}</a> and <a href={link(x.b)}>{memberName(x.b)}</a>: {x.observed} items, {Math.round(x.expected)} expected</li>)}</ul>
-      </div>
-      <div>
-        <h3>Less than chance</h3>
-        <ul class="small">{cosLess.map((x) => <li><a href={link(x.a)}>{memberName(x.a)}</a> and <a href={link(x.b)}>{memberName(x.b)}</a>: {x.observed} items, {Math.round(x.expected)} expected</li>)}</ul>
-      </div>
-    </div>
+    <p class="how">Each row is a pair: the hollow dot is how many items chance predicts they would both sign, the filled dot how many they did. The pairs furthest from chance (by z, how many standard deviations from the chance model&rsquo;s average) come first. Hover a row for the numbers.</p>
   </>}
 
   <h2>Every divided vote, <span data-period-label></span></h2>
@@ -131,5 +120,4 @@ const history = [...V.termList].reverse().map((t) => {
 <style>
   .lede { font-size: 1.1rem; max-width: 780px; }
   .stats .stat__n { font-size: 1.45rem; }
-  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 32px; }
 </style>

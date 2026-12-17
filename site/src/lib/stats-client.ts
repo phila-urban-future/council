@@ -309,7 +309,6 @@ function votesStats(p) {
   return { ds, mem, pair };
 }
 const AGREE = [[0.9, "90% or more", "#6A1A49", "#fff"], [0.75, "75–89%", "#A74F39", "#fff"], [0.6, "60–74%", "#D77A32", "#000"], [0.45, "45–59%", "#FBB571", "#000"], [0, "under 45%", "#FFE587", "#000"]];
-const ZB = [[4, "far more than chance (z 4+)", "#6A1A49", "#fff"], [2, "more than chance (z 2–4)", "#A74F39", "#fff"], [-2, "about chance", "#FFFFFF", "#4a4a4a"], [-4, "less than chance (z −2 to −4)", "#91CFA7", "#000"], [-Infinity, "far less than chance (z −4 or lower)", "#528F6C", "#fff"]];
 const surname = (id) => (D.names[id] ?? id).replace(/,? (Jr\.|Sr\.|III|II)$/, "").split(" ").at(-1);
 // Members in an order that puts similar pairs side by side (average-linkage clustering); thin pairs count as the median.
 function clusterOrder(ms, score) {
@@ -355,15 +354,43 @@ Object.assign(CHARTS, {
       return { fill, text: tx, label: String(Math.round(q.rate * 100)), tip: `${D.names[a]} and ${D.names[b]}: same vote on ${q.same} of ${q.n} divided votes (${Math.round(q.rate * 100)}%), both No on ${q.bothNo}` };
     }, AGREE, `blank: fewer than ${min} shared divided votes · analysis/divided.py`);
   },
+  // Dumbbells: for the pairs furthest from chance, the items both signed (filled dot) beside what chance predicts
+  // (hollow dot). Two panels, more than chance and less, each with its own axis starting near its smallest value,
+  // because what matters is the gap between the dots.
   cosign() {
-    const by = new Map(V.cos.flatMap((x) => [[`${x.a}|${x.b}`, x], [`${x.b}|${x.a}`, x]]));
-    const ms = [...new Set(V.cos.flatMap((x) => [x.a, x.b]))];
-    const order = clusterOrder(ms, V.cos.map((x) => ({ a: x.a, b: x.b, v: x.z })));
-    return grid("Who signs on with whom, current Council", "Co-sponsorship on substantive items, against a chance model. Positive: together more often than chance.", order, (a, b) => {
-      const x = by.get(`${a}|${b}`); if (!x) return null;
-      const [, , fill, tx] = ZB.find(([m]) => x.z >= m);
-      return { fill, text: tx, label: Math.abs(x.z) >= 2 ? `${x.z > 0 ? "+" : "−"}${Math.abs(x.z).toFixed(0)}` : "", tip: `${D.names[a]} and ${D.names[b]}: both signed ${x.o} substantive items; chance predicts ${Math.round(x.e)} (z ${x.z.toFixed(1)})` };
-    }, ZB, "analysis/nullmodel.py");
+    const more = V.cos.filter((x) => x.z > 2).sort((p, q) => q.z - p.z).slice(0, 10);
+    const less = V.cos.filter((x) => x.z < -2).sort((p, q) => p.z - q.z).slice(0, 10);
+    const L = 320, R = 56, ROW = 32;
+    const link = (id) => `<a href="${D.base}/members/${id}/"><tspan fill="${COLORS[0]}">${esc(D.names[id] ?? id)}</tspan></a>`;
+    let body = "", y0 = 0;
+    // Key
+    body += `<circle cx="6" cy="${y0 + 6}" r="6" fill="#fff" stroke="#8a8a8a" stroke-width="2"/>` + text(18, y0 + 10, "Expected by chance", { size: 12.5 });
+    body += `<circle cx="176" cy="${y0 + 6}" r="7" fill="${COLORS[0]}"/>` + text(190, y0 + 10, "Items they actually both signed", { size: 12.5 });
+    y0 += 34;
+    const panel = (list, head) => {
+      if (!list.length) return;
+      const vals = list.flatMap((x) => [x.o, x.e]), span = Math.max(...vals) - Math.min(...vals);
+      const step = span > 150 ? 50 : span > 60 ? 20 : span > 25 ? 10 : 5;
+      const lo = Math.floor(Math.min(...vals) / step) * step, hi = Math.ceil((Math.max(...vals) + step / 3) / step) * step;
+      const X = (v) => L + ((v - lo) / (hi - lo)) * (W - L - R);
+      body += text(0, y0 + 14, head, { size: 15, weight: 700 });
+      const T = y0 + 40, H = T + ROW * list.length;
+      for (let t = lo; t <= hi; t += step) body += `<line x1="${X(t)}" x2="${X(t)}" y1="${T - 6}" y2="${H}" stroke="${LINE}"/>` + text(X(t), T - 10, String(t), { size: 11, fill: MUTED, anchor: "middle" });
+      list.forEach((x, i) => {
+        const y = T + ROW * i + ROW / 2, o = X(x.o), e = X(x.e);
+        body += `<g><title>${esc(`${D.names[x.a]} and ${D.names[x.b]}: both signed ${x.o} substantive items; chance predicts ${Math.round(x.e)} (z ${x.z.toFixed(1)})`)}</title>`;
+        body += `<line x1="0" x2="${W}" y1="${y + ROW / 2}" y2="${y + ROW / 2}" stroke="${LINE}"/>`;
+        body += `<text x="${L - 14}" y="${y + 4.5}" font-family="${FONT}" font-size="13" fill="${INK}" text-anchor="end">${link(x.a)} + ${link(x.b)}</text>`;
+        body += `<line x1="${Math.min(o, e)}" x2="${Math.max(o, e)}" y1="${y}" y2="${y}" stroke="${COLORS[0]}" stroke-width="3"/>`;
+        body += `<circle cx="${e}" cy="${y}" r="6" fill="#fff" stroke="#8a8a8a" stroke-width="2"/><circle cx="${o}" cy="${y}" r="7" fill="${COLORS[0]}"/>`;
+        body += text(W - R + 12, y + 4.5, String(x.o), { size: 13, weight: 700 }) + "</g>";
+      });
+      y0 = H + 28;
+    };
+    panel(more, "Sign on together more than chance");
+    panel(less, "Less than chance");
+    if (!more.length && !less.length) return frame("Who signs on with whom, current Council", "No pair is far from chance yet.", 20, "");
+    return frame("Who signs on with whom, current Council", "Co-sponsorship on substantive items: what pairs signed together, against a chance model.", y0, body, "analysis/nullmodel.py");
   },
   divided(p) {
     const ys = []; for (let y = D.first; y <= D.last; y++) ys.push(y);
