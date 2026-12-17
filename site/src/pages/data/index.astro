@@ -12,5 +12,6 @@ const { bills, members, meetings } = getStore();
     <li><b>{meetings.length} meetings</b> with their agendas in <code>meetings/</code>.</li>
     <li>Subject areas in <code>taxonomy/</code>, shared with the <a href="https://phila-urban-future.github.io/pa-legislature-data/">Pennsylvania General Assembly record</a>.</li>
   </ul>
+  <p>Charts of what Council filed, passed and voted on, by year or term, are on <a href={`${import.meta.env.BASE_URL}stats/`}>Stats</a>.</p>
   <p>Read <a href={`${REPO}/blob/main/docs/DATA_NOTES.md`}>the data notes</a> before drawing conclusions. The records are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cite them with <a href={`${REPO}/blob/main/CITATION.cff`}>CITATION.cff</a>.</p>
 </Layout>
