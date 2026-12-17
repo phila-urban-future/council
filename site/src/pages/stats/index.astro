@@ -21,6 +21,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   <StatsChart chart="output" />
   <StatsChart chart="trend" />
 
+  <h2>How bills move</h2>
+  <p class="how">Policy bills only: what became of them, how long passing took, and which committees they went to. A bill counts as <i>heard</i> once its committee has held a hearing on it, and <i>reported out</i> once the committee sends it to the floor. From each bill&rsquo;s Legistar history.</p>
+  <StatsChart chart="fate" />
+  <StatsChart chart="speed" />
+  <StatsChart chart="committees" />
+
   <div class="more">
     <a href={`${base}/stats/members/`} data-keep-period><b>Members →</b><span>Who filed what, which bills passed, and the subjects each member works on.</span></a>
     <a href={`${base}/stats/votes/`} data-keep-period><b>Votes →</b><span>Who votes together, who breaks from the pack, and every divided vote.</span></a>
