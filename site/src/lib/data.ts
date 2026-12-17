@@ -236,7 +236,7 @@ export const OUTPUT_GROUPS: [OutputGroup, string, string, string][] = [
 const ROUTINE_KINDS = new Set(["zoning_map", "land_disposition", "contract", "appointment"]);
 const POLICY_KINDS = new Set(["code_amendment", "charter_amendment", "fiscal", "other_substantive"]);
 // Ordinances and resolutions that apply settled rules to one place: an encroachment, a block's parking
-// or traffic, a city purchase, a lot sold through the Land Bank or Redevelopment Authority.
+// or traffic, a city purchase, a lot sold through the Land Bank or Redevelopment Authority, a sidewalk café.
 const ROUTINE_TITLE = new RegExp([
   "^(authorizing|granting permission)\\b.{0,200}\\bencroachments?\\b",
   "^(establishing|amending)\\b.{0,40}\\bparking regulations? (on|in the vicinity)",
@@ -244,6 +244,12 @@ const ROUTINE_TITLE = new RegExp([
   "^authorizing the commissioner of public property\\b",
   "^authorizing the (philadelphia )?(land bank|redevelopment authority)\\b",
   "^approving the redevelopment (contract|proposal)",
+  // One property's permission to build or keep something on the sidewalk: a sidewalk café, a newsstand's conduits.
+  "^(authorizing|granting)\\b.{0,160}\\b(construct|install|place)\\b.{0,40}\\b(own|use),? and maintain",
+  "^legalizing\\b.{0,60}\\bencroachment",
+  "^regulating the placement of\\b.{0,60}\\bloading zone",
+  // District land: lots conveyed to the Redevelopment Authority or Land Bank, and urban-renewal contracts.
+  "deeds? conveying|redevelopment (contract|proposal)|urban renewal|land bank to dispose|\\blots? or pieces of ground",
 ].join("|"), "i");
 export function outputGroup(b: Bill): OutputGroup | null {
   const k = b.work_kind, t = (b.title ?? "").replace(/\s+/g, " ").trim();
