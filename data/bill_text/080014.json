@@ -1,0 +1,34 @@
+{
+ "file_number": "080014",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-300 of The Philadelphia Code, entitled \"Compensation,\" by revising the ranges of salaries the Mayor may specify for certain appointed City officers.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232227&GUID=94E4D268-F8EA-4BC2-BEE9-029ABD73DB46&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08001400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196919&GUID=3E456D3C-6A74-4FF1-9AAE-380E5FBD0B9A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-303",
+  "20-308"
+ ],
+ "sections_cited": [
+  "20-305",
+  "3-600"
+ ],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Geneva;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Geneva;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 20-300 of The Philadelphia Code, entitled Compensation, by revising the ranges of salaries the Mayor may specify for certain appointed City officers.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 20-300 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 20-300. COMPENSATION.\n\r\n\n* * *\n\r\n\n§20-303. Salaries of Specified Officers.\n\r\n\n\r\n\n{+(1) The annual salary of the appointed officers listed in Section 3-600 of the Philadelphia Home Rule Charter shall be $100,000 or such higher amount as is set forth in Section 3-600 or the Mayor may from time to time specify with respect to each individual officer.+}\n\r\n\n\r\n\n[(1) Subject to the cost of living provisions set forth in § 20-308, the annual salary of the following officers shall be a minimum of $110,000 or such higher amount as the Mayor may from time to time specify with respect to each individual officer, but not to exceed a maximum of $135,000:\n\r\n\n\r\n\n(a) Managing Director;\n\r\n\n\r\n\n(b) Director of Finance;\n\r\n\n\r\n\n(c) City Solicitor; and\n\r\n\n\r\n\n(d) City Representative and Director of Commerce.\n\r\n\n\r\n\n(2) Subject to the cost of living provisions set forth in § 20-308, the annual salary of the following officers shall be a minimum of $100,000 or such higher amount as the Mayor may from time to time specify with respect to each individual officer, but not to exceed a maximum of $120,000:\n\r\n\n\r\n\n(a) Police Commissioner;\n\r\n\n\r\n\n(b) Health Commissioner;\n\r\n\n\r\n\n(c) Fire Commissioner;\n\r\n\n\r\n\n(d) Street Commissioner;\n\r\n\n\r\n\n(e) Human Services Commissioner; and\n\r\n\n\r\n\n(f) Water Commissioner.\n\r\n\n\r\n\n(3) Subject to the cost of living provisions set forth in § 20-308, the annual salary of the following officers shall be a minimum of $85,000 or such higher amount as the Mayor may from time to time specify with respect to each individual officer, but not to exceed a maximum of $100,000:\n\r\n\n\r\n\n(a) Recreation Commissioner;\n\r\n\n\r\n\n(b) Commissioner of Public Property;\n\r\n\n\r\n\n(c) Commissioner of Licenses and Inspections;\n\r\n\n\r\n\n(d) Commissioner of Records;\n\r\n\n\r\n\n(e) Revenue Commissioner;\n\r\n\n\r\n\n(f) Procurement Commissioner;\n\r\n\n\r\n\n(g) Personnel Director; and\n\r\n\n\r\n\n(h) City Treasurer.]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§20-308. Cost of Living Adjustments.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(2) The minimum and maximum salaries set forth in §20-303 shall be adjusted on the Date of Adjustment by multiplying each then existing minimum and maximum salary (as those minimums and maximums may have been adjusted pursuant to this section from time to time) by the lesser of the Tax Revenue Multiplier and the CPI Multiplier.]\n\r\n\n\r\n\n[(3)] {+(2)+} The salaries of the elected officials whose salary is set forth in § 20-305 (except for the salary of the District Attorney) shall be adjusted on the Date of Adjustment by multiplying the then existing salary (as it may have been adjusted pursuant to this section from time to time) by the CPI Multiplier, unless the CPI Multiplier is less than one, in which case no change to such salaries shall be made on the Date of Adjustment.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "6274464956424ed6f48e13de58834b7b9f88c147160f0f74773a93a45cf9096d"
+}

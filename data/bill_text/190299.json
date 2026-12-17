@@ -1,0 +1,37 @@
+{
+ "file_number": "190299",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "6/13/2019",
+ "title": "Proposing an amendment to the Philadelphia Home Rule Charter to revise City procurement procedures.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3917795&GUID=44AC5C29-4EC0-4897-A983-6139806D1B4D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Resolution No. 19029901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7286264&GUID=3A10A1A2-46B8-4FEB-BE49-8CB4EEBE37C0"
+  },
+  {
+   "name": "Signature19029901",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7314806&GUID=1B70D268-ADB2-475C-A190-73A6722CAE8C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "8-200"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 4,
+ "italic_runs": 16,
+ "strike_runs": 4,
+ "markup": "Title\n\nProposing an amendment to the Philadelphia Home Rule Charter to revise City procurement procedures.\n\nBody\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to The Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now, therefore, be it\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to the Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\nARTICLE VIII\n\nPROVISIONS OF GENERAL APPLICATION\n\n* * *\n\nCHAPTER 2\n\nCONTRACTS, PROCUREMENT, PROPERTY AND RECORDS\n\n§ 8-200. Contracts.\n\n(1) Except in the purchase of unique articles or articles which for any other reason cannot be obtained in the open market, competitive bids shall be secured before any purchase, by contract or otherwise, is made or before any contract is awarded for construction, alterations, repairs or maintenance or for rendering any services to the City other than professional services and, except as provided in subsection (5) below, the purchase shall be made from or the contract shall be awarded to the lowest responsible bidder {+and in conformity with any procedure established by the Procurement Department by regulation, designed to appropriately maximize accessibility by vendors, maximize transparency to the public, and minimize costs to the City+}; provided, however, that City Council may, by ordinance, prescribe bid preferences for businesses located in or doing business in Philadelphia, and provided further that Council may, by ordinance, regulate the process by which purchases and contracts not subject to the lowest responsible bidder requirement of this paragraph are awarded, and may require that contracts with agencies (as that term is defined in subsection 6-400(c) of this Charter) or with other entities include provisions obligating such agencies or entities to comply with any process established by Council under the authority of this subsection, except that such regulations may not require Council authorization of a contract unless Council authorization is required by some other provision of this Charter.\n\n(2) Except as authorized by Section {+8-200(2.1) and+} 8-200(4), if any purchase or contract required to be awarded to the lowest responsible bidder involves an expenditure of more than [-twenty-five thousand dollars ($25,000), -]{+seventy-five thousand dollars ($75,000),+} which amount shall be adjusted every [-five (5) -]fiscal [-years-]{+year+} as rounded to the nearest one thousand dollars ($1,000) to reflect the percentage change in the most recently published Consumer Price Index for All Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, United States Department of Labor, Bureau of Labor Statistics, the following procedure shall be applicable:\n\n* * *\n\n{+(2.1) In lieu of compliance with Section 8-200(2), the Procurement Department may establish a procedure for the award of contracts to or the purchase from businesses located or doing business in Philadelphia, as defined by ordinance, subject to the following:+}\n\n{+(a) The purchase or contract requires an expenditure of less than $100,000, which amount shall be adjusted every fiscal year, as rounded to the nearest one thousand dollars ($1,000), to reflect the percentage change in the most recently published Consumer Price Index for All Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, United States Department of Labor, Bureau of Labor Statistics.+}\n\n{+(b) The contract is not for the erection, remodeling or alteration of, or addition to, any building or structure.+}\n\n{+(c) All applicants for the contract have submitted such bid security or annual bond as the Procurement Department determines is sufficient.+}\n\n{+(d) For contracts or purchases involving an expenditure in excess of the amount set forth at Section 8-200(2), as adjusted: compliance with subsections (c) (security), (d) (contract) and (e) (bond) of Section 8-200(2).+}\n\n* * *\n\n______________________\n\nExplanation:\n\n[-Strikethrough-] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a6508ac5b921deab692b2f50d1b3c6883ec1db7c76a4237d62fe6894d53513da"
+}

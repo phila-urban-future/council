@@ -1,0 +1,30 @@
+{
+ "file_number": "130073",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to Article VIII, Chapter 5 of The Philadelphia Home Rule Charter, entitled \"Referenda Approved by the Voters,\" by adding a new section providing that the citizens of Philadelphia urge the United States Congress to propose, and the Pennsylvania General Assembly to ratify, an amendment to the United States Constitution that would defend democracy from the corrupting effects of undue corporate power by overturning the decision of the United States Supreme Court in Citizens United v. Federal Election Commission.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1283345&GUID=B20A5137-7450-4A0E-9AF6-BE2D3EE3FB12&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 13007300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2308605&GUID=4D879D78-8133-4468-8D08-567E15FDA679"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "8-504"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nProposing an amendment to Article VIII, Chapter 5 of The Philadelphia Home Rule Charter, entitled Referenda Approved by the Voters, by adding a new section providing that the citizens of Philadelphia urge the United States Congress to propose, and the Pennsylvania General Assembly to ratify, an amendment to the United States Constitution that would defend democracy from the corrupting effects of undue corporate power by overturning the decision of the United States Supreme Court in {+Citizens United v. Federal Election Commission+}.\n\r\n\nBody\n\r\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to the Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now, therefore,\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, THAT the following amendment to Article VIII of The Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the elctors of the City on an election date designated by ordinance:\n\r\n\n\r\n\nARTICLE VIII\n\r\n\nPROVISIONS OF GENERAL APPLICATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 5 REFERENDA APPROVED BY THE VOTERS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§8-504. Constitutional Amendment to Defend Democracy from the Corrupting Effects of Undue Corporate Power+}\n\r\n\n\r\n\n{+We, the citizens of Philadelphia, call upon the United States Congress to pass, and the Pennsylvania General Assembly to ratify, a constitutional amendment that would overturn the Supreme Court decision in Citizens United v. Federal Election Commission by allowing limits to be placed on political campaign spending, reducing the influence of money in politics, and establishing that corporations are not people with constitutional rights. All appropriate City, State and Federal officials are hereby vested with the duty and the responsibility to take all appropriate steps, to the fullest extent allowable under law, to promote and defend the will and mandate of the people.+}\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "74c26924a6054740e9b3bf473c6b7be9c7f5edc2e202c2678939a7882430ac51"
+}

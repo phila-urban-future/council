@@ -1,0 +1,32 @@
+{
+ "file_number": "240186",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2024",
+ "title": "Establishing parking regulations in the vicinity of: Pacific street and N. Broad street; N. 13th street and Allegheny avenue; Marlborough street and Thompson street; N. 4th street and Master street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6575499&GUID=0B86293A-F0D4-4CFA-8AB8-051B66D07BE3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24018600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12769429&GUID=929EDAB9-799A-48F3-965D-85C416DE3552"
+  },
+  {
+   "name": "CertifiedCopy24018600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12913626&GUID=AEFBA623-1B48-4301-8271-1024E93A735E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Pacific street and N. Broad street; N. 13th street and Allegheny avenue; Marlborough street and Thompson street; N. 4th street and Master street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday - Saturday\n\nExcept RPP #16\n\nPacific street, north side, N. Broad street to N. 15th street.\n\nSECTION 2. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP #13/30\n\nN. 13th street, east side, Allegheny avenue to Clearfield street.\n\nSECTION 3. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nMarlborough street, both sides, Thompson street to Belgrade street.\n\nSECTION 4. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nN. 4th street, both sides, Master street to Thompson street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d0ee2209aacc67f830eba4a4b84c947f5a2293b8c915c26625f39afcb4c0c557"
+}

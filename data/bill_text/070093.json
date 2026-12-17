@@ -1,0 +1,32 @@
+{
+ "file_number": "070093",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending provisions related to businesses with a drive-thru, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231149&GUID=55DA877D-3067-4E82-A624-23B41BAC1599&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07009300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195958&GUID=06252C41-4053-44BA-9095-EC35FF31FD4E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-102",
+  "14-303",
+  "14-312"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 14 of The Philadelphia Code, entitled Zoning and Planning, by amending provisions related to businesses with a drive-thru, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 14-102 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§14-102. Definitions.\n\r\n\n* * *\n\r\n\n{+Canopy. A permanent roofed over structure which may be a completely open sided structure attached or detached from the main structure and used in conjunction with the principle use.+}\n\r\n\n\r\n\nSECTION 2. Section 14-303 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§14-303. C-2 Commercial District\n\r\n\n* * *\n\r\n\n{+(t) Businesses with a Drive-thru. Drive-thru's for financial institutions and retail drug stores shall be permitted provided they are not located between the main building and the front street line and that a dedicated lane is provided for such use.+}\n\r\n\n\r\n\nSECTION 3. Section 14-312 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§14-312. Commercial District Rules and Exceptions for All Districts.\n\r\n\n\r\n\n{+(3) Canopies. Canopies for drive-thru's listed in §14-303(t) and gas pumps that are permitted as part of a gas station shall be permitted in accordance with the area regulations of the district in which it is located.+}\n\r\n\n\r\n\n\r\n\n\r\n\nSECTION 4. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n________________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f0b67a9e0c9c9c3e4512ff27cd6eaecca99cec99c980b39ba1cddee3fd3a9231"
+}

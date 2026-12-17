@@ -1,0 +1,41 @@
+{
+ "file_number": "070016-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/15/2007",
+ "title": "Amending Title 11 of The Philadelphia Code, entitled \"Streets,\" by prohibiting the construction or establishment of curb cuts for vehicular access to certain shopping areas, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231072&GUID=630163E4-79C9-4D8A-AA2B-B74BF9BB9CCB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 07001601,  As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195996&GUID=C76F82B5-42FB-4892-9EE8-651AE42B62B1"
+  },
+  {
+   "name": "CertifiedCopy070016-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196076&GUID=99D4344A-0CF2-4754-B0BE-3BBAFE1BB5EE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-104"
+ ],
+ "sections_cited": [
+  "12-102",
+  "14-309"
+ ],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: TimesNewRomanPSMT;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: TimesNewRomanPS-ItalicMT;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: TimesNewRomanPSMT;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 11 of The Philadelphia Code, entitled Streets, by prohibiting the construction or establishment of curb cuts for vehicular access to certain shopping areas, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 11 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 11. STREETS.\n\r\n\n\r\n\nCHAPTER 11-100. GENERAL PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§11-104. Curb Cuts.+}\n\r\n\n\r\n\n{+(1) Definitions.+}\n\r\n\n\r\n\n{+(a) City Street. A street on the City Plan, other than a State or Federal+}\n\r\n\n{+Highway.+}\n\r\n\n\r\n\n\r\n\n{+(2) Prohibited curb cuts. No person shall construct or establish, within sixty-five (65) feet of any residential property, a curb cut for the purpose of vehicular or delivery truck access from a City Street to any lot zoned Area Shopping Center District under Section 14-309, where such lot measures six hundred twenty-five thousand (625,000) square feet or more in area, unless:+}\n\r\n\n\r\n\n{+(a) such curb cut would provide the only vehicular access to and from an off-street parking area; or.+}\n\r\n\n\r\n\n{+(b) such curb cut would provide access only to authorized emergency vehicles as defined in Section 12-102 or to other vehicles used in providing public services, including but not limited to, vehicles used in providing water, gas, electric or telephone service.+}\n\r\n\n\r\n\n{+The distance from any residential property shall be determined by measuring from the point at which the center line of the driveway intersects with the property line of the Area Shopping Center District.+}\n\r\n\n* * *\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5256e56933dcf00a9cf975ba9ee4eccfd17c45c5a03cd42d649daec2d28e1170"
+}

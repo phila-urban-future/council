@@ -1,0 +1,35 @@
+{
+ "file_number": "090148",
+ "type": "Resolution",
+ "status": "ENACTED",
+ "final_action": "3/26/2009",
+ "title": "Appointing Al Grafstom to the Board of Directors of the South Street/Headhouse District of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233334&GUID=FD5796D4-ABFA-4525-940A-957C4E033D52&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Resolution No. 09014800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197766&GUID=F3E94B9F-A5CC-4447-9F43-9D9F36C5FED3"
+  },
+  {
+   "name": "Signature09014801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197836&GUID=692DA719-A4CE-4261-B8FA-A0574A3045C7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAppointing Al Grafstom to the Board of Directors of the South Street/Headhouse District of Philadelphia.\n\r\n\nBody\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA,\n\r\n\n\r\n\nTHAT Al Grafstom is hereby appointed as a member of the Board of Directors of the South Street/Headhouse District of Philadelphia, to serve in the term ending December 31, 2010.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "23a584d13fb6d4eff3e6bb9b309c866def0fe27cc70a4b3c7965bfe03716277a"
+}

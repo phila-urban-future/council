@@ -1,0 +1,32 @@
+{
+ "file_number": "230003",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Establishing a no truck parking regulation on both sides of North Parkside Avenue between Wynnefield Avenue and Monument Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6000601&GUID=B5899071-D016-418D-922D-3B15BB243FE1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23000300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11595878&GUID=1BB99122-7E63-4182-A5E4-A239901F34EB"
+  },
+  {
+   "name": "CertifiedCopy23000300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11902488&GUID=756D2540-2216-4F6D-AE76-BB8E75E54E62"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of North Parkside Avenue between Wynnefield Avenue and Monument Road.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of North Parkside Avenue between Wynnefield Avenue and Monument Road.\n\nSECTION 2. This Ordinance will take effect upon postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "491f87711915efb101285a73fbd8701d0164810891e6ebcb6acf6db84151c4c1"
+}

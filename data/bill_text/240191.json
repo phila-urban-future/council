@@ -1,0 +1,32 @@
+{
+ "file_number": "240191",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/23/2024",
+ "title": "Establishing parking regulations in the vicinity of Norris street between Belgrade street and Gaul Street; Ritter street between Dauphin street and Norris street; York street between Mercer street and Thompson street; Hagert street between Cedar street and Gaul street; Wishart street between Frankford avenue and Emerald street; Delancey street between S. 2nd street and Front street; Front street between Spruce St and Pine street; Spruce street between S. 2nd street and S. 3rd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6575515&GUID=C748FA61-0FBB-42AB-8A32-6C0FB9853FAB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24019100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12769434&GUID=EFD465BF-89F1-4BF2-BBE1-33D5735C902D"
+  },
+  {
+   "name": "CertifiedCopy24019100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13022695&GUID=0501653A-157A-414B-B06F-53EC1EB13DAE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of Norris street between Belgrade street and Gaul Street; Ritter street between Dauphin street and Norris street; York street between Mercer street and Thompson street; Hagert street between Cedar street and Gaul street; Wishart street between Frankford avenue and Emerald street; Delancey street between S. 2nd street and Front street; Front street between Spruce St and Pine street; Spruce street between S. 2nd street and S. 3rd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 8:00PM\n\nMonday - Sunday\n\nExcept RPP# 25\n\nNorris street, both sides, Belgrade street to Gaul street\n\nSECTION 2. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP# 25\n\nRitter street, east side, Dauphin street to Norris street\n\nSECTION 3. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 2:00 AM\n\nMonday - Sunday\n\nExcept RPP# 25\n\nYork street, south side, Mercer street to Thompson street\n\nSECTION 4. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 25\n\nHagert street, both sides, Cedar street to Gaul street\n\nSECTION 5. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 6:00PM\n\nMonday - Friday\n\nExcept RPP# 25\n\nWishart street, both sides, Frankford avenue to Emerald street\n\nSECTION 6. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 8:00 PM\n\nMonday - Sunday\n\nOne Hour Parking\n\n8:00PM - 2:00AM\n\nThursday - Sunday\n\nExcept RPP# 5\n\nDelancey street, both sides, S. 2nd street to Front street\n\nSECTION 7. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 8:00 PM\n\nMonday - Sunday\n\nOne Hour Parking\n\n8:00 PM- 2:00AM\n\nThursday - Sunday\n\nExcept RPP# 5\n\nFront street, west side, Spruce street to Pine street\n\nSECTION 8. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 8:00 PM\n\nMonday - Sunday\n\nOne Hour Parking\n\n8:00 PM- 2:00AM\n\nThursday - Sunday\n\nExcept RPP# 5\n\nSpruce street, north side, S. 2nd street to S. 3rd street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5811fcfa71c18cca58eeb44f88c93e94032f2e69457febef8f58ee23a44335fb"
+}

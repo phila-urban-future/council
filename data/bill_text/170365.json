@@ -1,0 +1,32 @@
+{
+ "file_number": "170365",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Santander Bank, National Association, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3031820&GUID=D65DFB99-D6A1-45ED-B103-048172C59E2D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17036500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5132752&GUID=246E97F9-46B6-44E0-BCCA-97A39E3A2B12"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled “City Funds – Deposits, Investments, Disbursements,” by amending Section 19-201, entitled “City Depositories,” by authorizing the City Treasurer to deposit funds in Santander Bank, National Association, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-201. City Depositories.\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\n* * *\n\n(j) U.S. Bank[.]{+;+}\n\n{+(k) Santander Bank, N. A.+}\n\n{+* * *+}\n\nSECTION 2. This ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a20fe220f0fe72c9eb40bbd865aef74b894ba3e5a87129ebcbfeab70be28d068"
+}

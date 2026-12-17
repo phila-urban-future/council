@@ -1,0 +1,28 @@
+{
+ "file_number": "130005",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Montrose street, north side, 23rd street to 22nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1275113&GUID=0C52C647-1CA5-43A4-A397-09CDAECC8A68&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13000500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2290204&GUID=449EB00D-0547-4A4B-87A6-16F7917CE408"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Montrose street, north side, 23rd street to 22nd street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nMonday to Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\nMontrose street, north side, 23rd street to 22nd street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9edae3374442c6e8dc155d931e0a6d53c7f976837e9d251df01035015bbec393"
+}

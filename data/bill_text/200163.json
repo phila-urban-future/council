@@ -1,0 +1,35 @@
+{
+ "file_number": "200163",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2020",
+ "title": "Establishing no truck parking regulations on Belfield Avenue between North 20th Street and Wister Street, and Ogontz Avenue between West Somerville Avenue and Lindley Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4339862&GUID=E05DC0E0-9FE1-4306-9172-C049F40C248B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20016301, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8860181&GUID=A3204FDA-143F-4DA9-8969-00748DCFF960"
+  },
+  {
+   "name": "CertifiedCopy20016301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8911602&GUID=B400987C-0FF4-4FFA-92E7-3A1EAA6DF381"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing no truck parking regulations on Belfield Avenue between North 20th Street and Wister Street, and Ogontz Avenue between West Somerville Avenue and Lindley Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBelfield Avenue, both sides, between North 20th Street and Wister Street.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4919aab03d64ff9f912e6172bccac03b175c87121ba4744a583b576ac4292f48"
+}

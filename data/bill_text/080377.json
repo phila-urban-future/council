@@ -1,0 +1,30 @@
+{
+ "file_number": "080377",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2008",
+ "title": "To amend the Institutional Development District Master Plan of LaSalle University by allowing for the expansion of Holroyd Hall.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232591&GUID=3AE3653A-E149-4C12-B760-0965AAF1A210&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08037700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197295&GUID=932A309B-9A82-48EA-A4AB-67F06A0A5286"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1107"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Institutional Development District Master Plan of LaSalle University by allowing for the expansion of Holroyd Hall.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-1107(c) of The Philadelphia Code, The Institutional Development District Master Plan of LaSalle University is hereby amended by allowing for the expansion of Holroyd Hall as set forth in Exhibit “A”, on file with the Chief Clerk’s Office.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nExhibit “A”\n\nEnd",
+ "certified_version": "",
+ "sha256": "1a902ccea58e3d4a530c516f2ed695462c8d705a01bd1f0bae8b35a17dd2f677"
+}

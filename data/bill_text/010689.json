@@ -1,0 +1,28 @@
+{
+ "file_number": "010689",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2001",
+ "title": "Authorizing the City Solicitor, on behalf of the City, to enter into a multi-year contract with a provider of codification and editing services to produce printed and electronic versions of the 8th edition of The Philadelphia Code and periodic supplements, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225944&GUID=399E4B21-87F5-41BC-9C4F-CFD7B74A97DB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01068900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198612&GUID=D36DCB76-5C1C-46CA-A03E-A62A51E4AACA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the City Solicitor, on behalf of the City, to enter into a multi-year contract with a provider of codification and editing services to produce printed and electronic versions of the 8th edition of The Philadelphia Code and periodic supplements, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The City Solicitor is hereby authorized to enter into a contract with a provider of codification and editing services to produce printed and electronic versions of the 8th edition of The Philadelphia Code and periodic supplements. Such contract may be for a term in excess of one year, but not for a term in excess of four years. The City's total annual payment under the contract shall not exceed $40,000. The City Solicitor shall include in such contract such other terms and conditions as he deems necessary or appropriate in the interests of the City.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2cc7c3f64e905d05fd46cdee1c5e3ff008a9abed7c3bb4a407dd821a5e7207fa"
+}

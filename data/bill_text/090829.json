@@ -1,0 +1,35 @@
+{
+ "file_number": "090829",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 12-800, entitled \"Bicycle Regulations and Penalties,\" by increasing the fines for certain violations of that Chapter, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234017&GUID=20BB277F-EE2F-4228-A877-2C9A832E23D5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09082900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200856&GUID=F4DBBEC8-AF42-4662-B9B9-350AB6D43B48"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-808",
+  "12-811",
+  "12-812"
+ ],
+ "sections_cited": [
+  "12-807",
+  "12-809"
+ ],
+ "n_additions": 6,
+ "n_deletions": 4,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-800, entitled Bicycle Regulations and Penalties, by increasing the fines for certain violations of that Chapter, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-800 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 12-800. BICYCLE REGULATIONS AND PENALTIES.\n\r\n\n* * *\n\r\n\n§ 12-808. Riding on Sidewalks.\n\r\n\n* * *\n\r\n\n[(5) Notwithstanding the provisions of Section 12-811 of this Chapter, the penalty for violation of this Section shall be a fine of $10, together with the costs of prosecution.]\n\r\n\n* * *\n\r\n\n[§12-811. Penalty.\n\r\n\n(1) Any person violating any of the provisions of Chapter 12-800 (other than Section 12-807) shall, upon summary conviction before a Magistrate, pay a fine of three (3) dollars together with costs of prosecution.]\n\r\n\n[§12-812] {+§12-811+}. Use of Audio Headphones.\n\r\n\n(1) No person shall operate a bicycle on a street or highway while wearing headphones connected to an audio device.\n\r\n\n[(2) Notwithstanding the provisions of Section 12-811 of this Chapter, the penalty for violation of this Section shall be a minimum fine of fifty dollars ($50) and no more than one hundred dollars ($100) for each violation, together with the costs of prosecution, or, in default thereof, imprisonment of not more than ten (10) days.]\n\r\n\n{+§12-812. Penalties.+}\n\r\n\n{+(1) The penalty for a violation of this Chapter shall be a fine of fifty dollars ($50), except as follows:+}\n\r\n\n{+(a) The penalty for violations of §12-808 (riding on the sidewalk) and §12-811 (use of headphones) shall be a fine of not less than one hundred dollars ($100) nor more than three hundred dollars ($300).+}\n\r\n\n{+(b) The penalty for violations of §12-809(2) (equipping a bicycle with a brake) shall be a fine of one thousand dollars ($1,000).+}\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "fad963bba1ab3326597cfc05900ad65322a6682beb62454d5e8200985efd0851"
+}

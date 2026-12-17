@@ -1,0 +1,30 @@
+{
+ "file_number": "030161",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/15/2003",
+ "title": "Authorizing the paving of Markoe street, Aspen street, Forty-fifth street, and portions of Forty-seventh street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227018&GUID=8C9E0310-1DCB-41DF-BF12-C4E65F82DBB6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03016100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198953&GUID=AFF5399B-E1A1-4377-909C-61925233D5BD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Markoe street, Aspen street, Forty-fifth street, and portions of Forty-seventh street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of the following streets:\n\r\n\n\r\n\n(a) Markoe street from Fairmount avenue to Brown street.\n\r\n\n(b) Aspen street from Forty-fourth street to Forty-seventh street.\n\r\n\n(c) Forty-fifth street from Fairmount avenue to Brown street.\n\r\n\n(d) Forty-seventh street from former Meredith street to former Folsom street.\n\r\n\n(e) The easternmost five (5) foot wide portion of Forty-seventh street from Fairmount avenue to Meredith street.\n\r\n\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave at his sole cost and expense, Markoe street, Aspen street, Forty-fifth street, and portions of Forty-seventh street, in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within sixty (60) days after this Ordinance becomes law.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1ef359e9457195c49d0642087c8c37797be326e8946942cce7fac1df80df8294"
+}

@@ -1,0 +1,37 @@
+{
+ "file_number": "230698",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "To approve amendments to the Temple University Master Plan in the area bounded by Norris Street, Broad Street, Montgomery Avenue and 15th Street related to Klein College of Media and Communications and Center for the Performing and Cinematic Arts building at 1830 N Broad Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6380560&GUID=EEFEA527-0581-44CB-9234-7330FA39566D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "230698 - Exhibit Set, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12472266&GUID=902AB69D-E7C8-4EBC-BBFE-0B3CDCF1365E"
+  },
+  {
+   "name": "CertifiedCopy23069801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12561062&GUID=6F3E776B-4DD5-4B53-B848-AE9F5EC69007"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo approve amendments to the Temple University Master Plan in the area bounded by Norris Street, Broad Street, Montgomery Avenue and 15th Street related to Klein College of Media and Communications and Center for the Performing and Cinematic Arts building at 1830 N Broad Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, Temple University Master plan is hereby amended, as set forth in attached Exhibit “A” Master Plan dated August 2023 along with Exhibit “B” Master Plan Zoning Calculation Chart, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "44215f97fd940cacd4f70de6b58db61cd65fd40c55a5c42e797cb1119818580c"
+}

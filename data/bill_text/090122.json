@@ -1,0 +1,30 @@
+{
+ "file_number": "090122",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Amending Section 9-604 of The Philadelphia Code, entitled \"Refuse Collection,\" by increasing the annual license fee for the various licenses required by that Section, including the Private Garbage Collection License, the Waste Collection License, and the Recyclable Material Collection License, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233308&GUID=6AD76EC0-C37E-4F55-8BCB-6D7F3EC1EFDE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09012200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200048&GUID=5B3E0128-819C-47CE-BB95-45AAD2372C0A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-604"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAmending Section 9-604 of The Philadelphia Code, entitled Refuse Collection, by increasing the annual license fee for the various licenses required by that Section, including the Private Garbage Collection License, the Waste Collection License, and the Recyclable Material Collection License, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-604 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§ 9-604. Refuse Collection.\n\r\n\n* * *\n\r\n\n(5) Private Garbage Collection.\n\r\n\n* * *\n\r\n\n(b) No Garbage Collection License shall be issued unless the applicant:\n\r\n\n* * *\n\r\n\n(.2) pays an annual license fee of [fifty (50.00) dollars] {+five hundred dollars ($500.00)+} for the Garbage Collection License;\n\r\n\n* * *\n\r\n\n(6) Private Waste Collection.\n\r\n\n* * *\n\r\n\n(b) No Waste Collection License shall be issued unless the applicant:\n\r\n\n* * *\n\r\n\n(.3) pays an annual license fee of [$50.00] {+five hundred dollars ($500.00)+} for the Waste Collection License;\n\r\n\n* * *\n\r\n\n(7) Recyclable Material Collection.\n\r\n\n* * *\n\r\n\n(b) No Recyclable Material Collection License shall be issued unless the applicant:\n\r\n\n* * *\n\r\n\n(.3) pays an annual fee of [$50.00] {+five hundred dollars ($500.00)+} for the Recyclable Material Collection License;\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2c8ae5037f2aabcb9560ed3314849c25c203662b1bf885e7fa3e2d3e6fa5b1ce"
+}

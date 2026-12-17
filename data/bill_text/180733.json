@@ -1,0 +1,32 @@
+{
+ "file_number": "180733",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2018",
+ "title": "Establishing parking regulations in the vicinity of: Wharton street and 16th street; Rosewood street and Mifflin street; Porter street and Broad street; Iseminger street and Oregon avenue; Montrose street and 19th street; Catharine street and Bambrey street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678662&GUID=C656206A-8628-4277-8027-B3AFC8710038&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18073300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6625590&GUID=88210CE8-DFB2-46B5-BEC3-930DBF993831"
+  },
+  {
+   "name": "CertifiedCopy18073300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6865632&GUID=6CABEF3C-30CB-4EBB-ADA1-C22263C79797"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Wharton street and 16th street; Rosewood street and Mifflin street; Porter street and Broad street; Iseminger street and Oregon avenue; Montrose street and 19th street; Catharine street and Bambrey street.\n\nBody\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM – 12:00AM\n\nMonday – Saturday\n\nExcept RPP#26\n\nWharton street, both sides, 16th street to 17th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00AM – 12:00AM\n\nMonday – Saturday\n\nExcept RPP #27\n\nRosewood street, west side, Mifflin street to Moore street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00AM – 8:00PM\n\nMonday – Friday\n\nExcept RPP #27\n\nPorter street, both sides, Broad street to 15th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n7:00AM – 11:00PM\n\nMonday – Sunday\n\nExcept RPP #29\n\nIseminger street, west side, Oregon avenue to Johnston street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM – 12:00AM\n\nMonday – Saturday\n\nExcept RPP# 1\n\nMontrose street, north side, 19th street to 20th street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM – 12:00AM\n\nMonday – Friday\n\nExcept RPP# 1\n\nCatharine street, north side, Bambrey street to Taney street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b7661bd15e395f46dc0ebc7084e27628cf586b832cfd3c3f1001e69eabbb3add"
+}

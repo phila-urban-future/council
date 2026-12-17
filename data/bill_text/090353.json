@@ -1,0 +1,41 @@
+{
+ "file_number": "090353",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates and credits for the business privilege tax, by amending the provisions providing a credit for contributions to community development corporations to allow two businesses to apply jointly for the credit, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233539&GUID=7C01516F-9A04-42EB-8E4D-6B466035D39E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 09035301, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197996&GUID=20000D49-9D9D-4ECD-831A-16101B99CF3F"
+  },
+  {
+   "name": "CertifiedCopy09035301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198136&GUID=ACBC2F45-EF8C-4130-8346-677F0FAFBF45"
+  },
+  {
+   "name": "Bill No. 09035301, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197997&GUID=BABE2E12-5042-4E13-8275-CF5218596402"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 5,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-2604 of The Philadelphia Code, relating to tax rates and credits for the business privilege tax, by amending the provisions providing a credit for contributions to community development corporations to allow two businesses to apply jointly for the credit, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-2604 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(6) Credit for Contributions to Community Development Corporations.\n\r\n\n\r\n\n(a) Definitions. For purposes of this subsection, the following definitions shall apply:\n\r\n\n\r\n\n(.1) Qualifying CDC. A community development corporation undertaking economic development activities within the City of Philadelphia.\n\r\n\n\r\n\n(b) [A] {+Subject to the provisions of subsection (6)(f), a+} business shall receive a tax credit of $100,000 per year against business privilege tax liability for each year the business contributes $100,000 in cash to a Qualifying CDC under the terms and conditions of this subsection (6).\n\r\n\n\r\n\n(c) [The] {+Subject to the provisions of subsection (6)(f), the+} tax credit under this subsection (6) shall be available to up to thirty (30) businesses that enter into a contribution agreement with the City under which the business agrees to contribute $100,000 in cash per year for ten consecutive years to a Qualifying CDC designated by the business. No tax credit shall be given for any contributions made by a business to a Qualifying CDC other than pursuant to a contribution agreement with the City executed under the terms and conditions of this subsection (6).\n\r\n\n\r\n\n(d) The Revenue Department shall provide application forms for businesses that wish to apply for tax credits under this Section, and it shall enter into contribution agreements under this Section with up to thirty (30) applicants on a first come-first served basis. The Revenue Department shall when necessary randomly choose among applicants that apply on the same date.\n\r\n\n\r\n\n(e) [A] {+Subject to the provisions of subsection (6)(f), a+} business may terminate its contribution agreement with the City at any time. A business that terminates a contribution agreement will not lose any tax credits it has taken for contributions made under the contribution agreement, but the business will not be eligible to apply for any future tax credits under this subsection. If a business terminates its contribution agreement, a new business may apply to receive tax credits under this subsection, provided that such tax credits shall be limited to the number of years that were remaining on the terminating business' contribution agreement, and further provided that the new business must enter into a contribution agreement with the City under which it agrees to make contributions of $100,000 per year to the same Qualifying CDC which was the recipient under the terminating business' contribution agreement, and for the number of years that remained under that agreement.\n\r\n\n\r\n\n{+(f) Two businesses may apply jointly for the tax credit provided under this subsection (6). In that case, both businesses shall be parties to the contribution agreement with the City, and the contribution agreement shall specify how much of the total $100,000 annual contribution to the designated Qualifying CDC each business is obligated to contribute. The $100,000 annual tax credit shall be divided between the two businesses in proportion to each business' contribution as specified in the contribution agreement. Either business may terminate the contribution agreement with the City at any time, in which case the other business shall be given the option of applying for tax credits under the provisions of subsection (6)(e) before any other business (or two businesses applying jointly) may apply.+}\n\r\n\n\r\n\n[(f)] {+(g)+} The Revenue Department shall by [December 31] {+July 1+} of each year submit a written report to the Mayor, with a copy to the President and Chief Clerk of Council, summarizing the City's experience during the prior year with the tax credit provided under this Section.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "6d7123e976f52db783dd3cecb79910479ddd154682c489fb8d801afa0c95372d"
+}

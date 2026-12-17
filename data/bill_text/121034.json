@@ -1,0 +1,34 @@
+{
+ "file_number": "121034",
+ "type": "Bill",
+ "status": "WITHDRAWN WHILE IN COMMITTEE",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Miller Street, Madison Street, Belgrade Street and Allegheny Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1264335&GUID=99EB5C72-DF14-4901-9637-619DE1FA0746&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "121034 Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2259915&GUID=0E1D56BE-2FF1-493A-A00D-92B5C27C626F"
+  },
+  {
+   "name": "Bill No. 12103400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2261652&GUID=9D263C1C-3C62-4904-B689-F6015A71D37E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Miller Street, Madison Street, Belgrade Street and Allegheny Avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Miller Street, Madison Street, Belgrade Street and Allegheny Avenue, from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "554fca8fb4a8d0a8df562cb2e69e0dbd97cfdb3be0a421d242444c362d2e245e"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "090827",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/17/2009",
+ "title": "Amending Section 9-605 of The Philadelphia Code, entitled \"Towing,\" to provide a private right of action for persons aggrieved by certain violations of that Section, including, but not limited to, the provisions establishing maximum charges for towing services, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234015&GUID=777BAF6D-B331-45D0-836F-7AA22D70734F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09082701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200994&GUID=067E646B-820C-40DF-8A9D-0CFF3EFBAB4A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-605"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-605 of The Philadelphia Code, entitled Towing, to provide a private right of action for persons aggrieved by certain violations of that Section, including, but not limited to, the provisions establishing maximum charges for towing services, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 9-605 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§9-605. Towing.\n\r\n\n* * *\n\r\n\n{+(16) Private Rights of Action.+}\n\r\n\n{+(a) Any person who is charged fees by a towing company in excess of the fees set forth in the fee schedule filed pursuant to subsection (3)(c)(.1), or in excess of the maximum fees set forth in subsections (6), (11)(b) or (15), shall have a right of action against such towing company in a court of competent jurisdiction, and may recover for each such violation:+}\n\r\n\n{+(i) Actual damages;+}\n\r\n\n{+(ii) Exemplary damages of $2,000;+}\n\r\n\n{+(iii) Reasonable attorney's fees and court costs;+}\n\r\n\n{+(iv) Such other relief, including injunctive relief, as the court may deem appropriate.+}\n\r\n\n{+(b) The right of action provided in subsection 9-605(16)(a) shall not apply to fees regulated by subsections (3)(c)(.1) or (6)(a) to the extent that those subsections provide for limits on towing charges to persons who contract for towing of a vehicle that they own or otherwise legally control, to be towed with their consent.+}\n\r\n\n{+(c) Nothing in this subsection shall limit the right of an aggrieved person to recover damages under any other applicable law or legal theory, nor shall it limit the right of the City to seek license suspension, penalties, or other remedies for violations of this Section 9-605, except that any penalty imposed by the City for a violation of this Section shall be reduced by the amount of exemplary damages, if any, finally awarded pursuant to subsection (16)(a)(ii) for the same violation.+}\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "6ec95e3d8cf5372f26e36d6e74a84b11d6818122ecf1e8ab015aaa9b250997c1"
+}

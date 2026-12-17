@@ -1,0 +1,31 @@
+{
+ "file_number": "080935",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors and Section 9-205 relating to Sidewalk Sales, by prohibiting street and sidewalk vending on certain portions of Spring Garden Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233151&GUID=0A60242D-A593-418F-94DD-0142FA383FC9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08093500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197609&GUID=33C056F5-5BF7-464A-8CB9-94625205EEDA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-203",
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Arial;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors and Section 9-205 relating to Sidewalk Sales, by prohibiting street and sidewalk vending on certain portions of Spring Garden Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-203. Street Vendors.\n\r\n\n\r\n\n* * *\n\r\n\n(7) Prohibited Conduct{+.+} No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n(o) stop, stand or park his vehicle or conveyance for the purpose of selling any goods, wares and merchandise on the following roadways:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+Spring Garden Street, from 16th Street to 18th Street.+}\n\r\n\n{+(Note: Street vending will be allowed on the West side of 17th Street, from Callowhill Street to within five feet of the southern most end of the stairway entrance to Community College of Philadelphia's Winnet Student Life Building.)+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+Spring Garden Street, from 16th Street to 18th Street.+}\n\r\n\n{+(Note: Sidewalk sales will be allowed on the West side of 17th Street, from Callowhill Street to within five feet of the southern most end of the stairway entrance to Community College of Philadelphia's Winnet Student Life Building.)+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2a0eb447bff481fb8df3d53917dfd05fec4be8c6473f021b0b626398e81efcf7"
+}

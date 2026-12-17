@@ -1,0 +1,31 @@
+{
+ "file_number": "210639",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades, and Professions,” by creating a new Chapter 9-5600, entitled “Automotive Repair & Care Shop Parking,” to regulate the parking operations of Automobile Repair & Care Shops within the City of Philadelphia, in certain circumstances, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5007833&GUID=EB1980F4-25D7-4371-9725-3A42B3906C4C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21063900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9900517&GUID=D4CA924C-4ADC-4D25-B73B-B73AC46E8A75"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-5601",
+  "9-5602"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades, and Professions,” by creating a new Chapter 9-5600, entitled “Automotive Repair & Care Shop Parking,” to regulate the parking operations of Automobile Repair & Care Shops within the City of Philadelphia, in certain circumstances, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” is amended as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\n{+CHAPTER 9-5600. AUTOMOTIVE REPAIR & CARE SHOP PARKING+}\n\n* * *\n\n{+§ 9-5601 Definitions.+}\n\n{+In this Chapter, the following definitions apply:+}\n\n{+(1) “Automotive Repair & Care Shop.” Any facility being used or intended to be used for the inspections, repairs, maintenance, washing, or cleaning of motor vehicles, trailers, and parts thereof.+}\n\n{+§ 9-5602 Operation Automotive Repair & Care Shop Parking.+}\n\n{+(1) No Automotive Repair & Care Shop may park vehicles that they are servicing, have serviced, or intend to service on a public street or roadway in the City of Philadelphia.+}\n\n{+(2) Vehicles parked in the street by Automotive Repair & Care Shops shall be towed at the expense of the business that parked the vehicle, not at the expense of the vehicle’s owner.+}\n\nSECTION 2: This Ordinance is effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "981a28e096a509424d78db2d51e8713284b88445169463e7dbe5850303e23280"
+}

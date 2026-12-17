@@ -1,0 +1,28 @@
+{
+ "file_number": "100724",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2010",
+ "title": "Renaming and designating Franklintown Park located between N. 18th Street and N. 19th Street and between Hamilton Street and Shamokin Street as \"Matthias Baldwin Park\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234867&GUID=11AB52DA-5217-4192-AF11-BE0BDAD0A26F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10072400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201694&GUID=238F89B9-32A1-45EB-9812-25EBDAE04B85"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating Franklintown Park located between N. 18th Street and N. 19th Street and between Hamilton Street and Shamokin Street as Matthias Baldwin Park.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Franklintown Park located between N. 18th Street and N. 19th Street and between Hamilton Street and Shamokin Street is hereby renamed and designated as Matthias Baldwin Park.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "71c41930ff77ea7f62be25c3f0d6f285e638c9ab5e6443d97cfff1025b751520"
+}

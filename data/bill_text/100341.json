@@ -1,0 +1,36 @@
+{
+ "file_number": "100341",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2010",
+ "title": "Amending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by amending Chapter 17-1600, entitled \"Economic Opportunity Plans,\" by expanding the definition of \"Covered Project or Contract,\" to include certain projects and contracts that require resolutions of Council to proceed.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234483&GUID=7CF5A2F1-3A6D-43C3-9E01-D7BE6D084E91&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10034101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201445&GUID=71CBC383-25DB-4376-B050-8683EE2BC186"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1601"
+ ],
+ "sections_cited": [
+  "17-1101",
+  "17-1401"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 17 of The Philadelphia Code, entitled Contracts and Procurement, by amending Chapter 17-1600, entitled Economic Opportunity Plans, by expanding the definition of Covered Project or Contract, to include certain projects and contracts that require resolutions of Council to proceed.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\r\n\nSECTION 1. Title 17 of The Philadelphia Code, entitled Contracts and Procurement, is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 17. CONTRACTS AND PROCUREMENT.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 17-1600. ECONOMIC OPPORTUNITY PLANS.\n\r\n\n\r\n\n§17-1601. Definitions.\n\r\n\n\r\n\n(1) Covered Project or Contract. Any of the following, so long as the total value of such contract, development project or financial assistance is reasonably anticipated to exceed $1,000,000 (notwithstanding any other dollar or percentage minimums set forth in any incorporated definition):\n\r\n\n\r\n\n(a) Grant of financial assistance, as defined in Section 17-1401.\n\r\n\n\r\n\n(b) A Non-Competitively Bid Contract, as defined in Section 17-1401.\n\r\n\n\r\n\n(c) A City-Funded Development Project, as defined in Section 17-1101.\n\r\n\n\r\n\n(d) A development project or contract that requires an ordinance of Council in order to proceed{+; or a development project or contract, other than one for the development exclusively of a single family home, that requires a resolution of Council in order to proceed+}.\n\r\n\n\r\n\n(e) A development project or contract that requires an action of the Zoning Board of Adjustment pursuant to section 14-1801(1)(b) through (1)(e).\n\r\n\n{+* * *+}\n\r\n\n\r\n\n{+___________+}\n\r\n\n{+Bold Italics+} indicates new matter added\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "680d551b90446ddbe5e3851d4aed1762b362d0be5c09bbacef21f3d13bf0bc19"
+}

@@ -1,0 +1,39 @@
+{
+ "file_number": "090672-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2009",
+ "title": "Amending Chapter 17-1600 of The Philadelphia Code, entitled \"Economic Opportunity Plans,\" by providing that Economic Opportunity Plans be included on all development projects or contracts bid pursuant to federal stimulus funds allocated to the City of Philadelphia pursuant to the American Recovery and Reinvestment Act.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233859&GUID=27299475-1464-4FA1-BA3F-E3CDFE834228&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy090672-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201005&GUID=18517D30-D0E0-4CDF-B4D5-9C2FA82F0BDD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1601",
+  "17-1602"
+ ],
+ "sections_cited": [
+  "17-1101",
+  "17-1401",
+  "8-200",
+  "8-201"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 17-1600 of The Philadelphia Code, entitled Economic Opportunity Plans, by providing that Economic Opportunity Plans be included on all development projects or contracts bid pursuant to federal stimulus funds allocated to the City of Philadelphia pursuant to the American Recovery and Reinvestment Act.\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nCHAPTER 17-1600. ECONOMIC OPPORTUNITY PLANS.\n\r\n\n§ 17-1601. Definitions.\n\r\n\n(1) Covered Project or Contract. Any of the following, so long as the total value of such contract, development project or financial assistance is reasonably anticipated to exceed $1,000,000 (notwithstanding any other dollar or percentage minimums set forth in any incorporated definition):\n\r\n\n(a) Grant of financial assistance, as defined in Section 17-1401.\n\r\n\n(b) A Non-Competitively Bid Contract, as defined in Section 17-1401.\n\r\n\n(c) A City-Funded Development Project, as defined in Section 17-1101.\n\r\n\n(d) A development project or contract that requires an ordinance of Council in order to proceed.\n\r\n\n(e) A development project or contract that requires an action of the Zoning Board of Adjustment pursuant to section 14-1801(1)(b) through (1)(e).\n\r\n\n{+(f) A development project or contract bid pursuant to funds allocated to the City pursuant to the American Recovery and Reinvestment Act and which is reasonably anticipated to cost the City more than $250,000.+}\n\r\n\n{+* * *+}\n\r\n\n§ 17-1602. Economic Opportunity Plan Required.\n\r\n\n(1) No Covered Project or Contract, shall be approved by City Council unless the Covered Project or Contract contains (a) an Economic Opportunity Plan that comports with the provisions of this Chapter; and (b) a commitment by the applicable contractor, developer or recipient of City financial assistance to comply with the terms of such Plan.\n\r\n\n(2) No bidder on a contract that meets the following requirements shall be considered responsible, or eligible for such contract, unless such bidder agrees to abide by the terms of an Economic Opportunity Plan:\n\r\n\n(a) Any contract for the purchase of services, including any public works contract, for which the Procurement Department solicits sealed bids under Section 8-200(2) of the Home Rule Charter and which is reasonably anticipated to cost the City more than $1,000,000.\n\r\n\n(b) Any City concession contract for which the Procurement Department solicits sealed bids under Section 8-201 of the Home Rule Charter and which is reasonably anticipated to produce revenue to the City of more than $1,000,000.\n\r\n\n(c) {+A development project or contract bid pursuant to funds allocated to the City pursuant to the American Recovery and Reinvestment Act and which is reasonably anticipated to cost the City more than $250,000.+}\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Bold Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cead854c06810a569b296cf2f3e520a3ae71c2e242719a46525b978ab7fbfcb7"
+}

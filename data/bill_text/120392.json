@@ -1,0 +1,35 @@
+{
+ "file_number": "120392",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/28/2012",
+ "title": "Authorizing the Chief Innovation Officer to enter into up to two multi-year contracts for access to online research services and online legal publications, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236367&GUID=68CFBABD-AF0A-42FB-9CF1-07D5930EED69&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "120392 Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202898&GUID=B78E9927-47DF-4C57-8CCC-A2E308296235"
+  },
+  {
+   "name": "CertifiedCopy12039201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203015&GUID=2FE6DCA6-D803-4FC2-BEDE-E3590B0BCFA3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Chief Innovation Officer to enter into up to two multi-year contracts for access to online research services and online legal publications, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Chief Innovation Officer is hereby authorized to enter into up to two multi-year contracts with a provider or providers of research services and legal publications, for online access to such research services and legal publications. Such contracts shall not be for a term in excess of four years.\n\r\n\n\r\n\nSECTION 2. No contract authorized under Section 1 shall be entered into unless such contract incorporates an Economic Opportunity Plan in substantially the form attached hereto as Exhibit A.\n\r\n\n\r\n\nSECTION 3. The City Solicitor may include in any contract authorized by this Ordinance such terms and conditions as she deems necessary or appropriate in the interests of the City.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "539c46f6c36381739058c55afd6f24cdeb53bd8f983bd2b55e78738bb1c57a6f"
+}

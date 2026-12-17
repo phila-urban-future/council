@@ -1,0 +1,30 @@
+{
+ "file_number": "230700",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses Trades and Professions,” to add a new Chapter creating penalties for trespassing in retail establishments, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6380562&GUID=ABFDEF25-CB95-47E0-9119-9D9090D1A067&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy23070000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12541449&GUID=548B80F8-3C13-4341-AAC1-28BEC6EC5951"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-6200"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses Trades and Professions,” to add a new Chapter creating penalties for trespassing in retail establishments, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-6200 of The Philadelphia Code hereby reads as follows:\n\n{+* * *+}\n\n{+§ 9-6200. Trespassing in Retail Establishments+}\n\n{+(1) No individual shall trespass in a retail establishment after they have been prohibited from entering by a business owner.+}\n\n{+(2) The fine for trespassing shall be one thousand dollars ($1,000).+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "20e945f706d33583888b9526b5599f6ba2c6114c1aee4d94f7c9553904b18488"
+}

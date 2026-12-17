@@ -1,0 +1,28 @@
+{
+ "file_number": "170679",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the transfer in appropriations for Fiscal Year 2017 within the General Fund, from the Department of Finance, to support the Capital Consortium in the Commerce Department, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3088279&GUID=1635C0E1-0BB1-4FCD-9CA7-BBB7DC0D2904&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17067900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5285898&GUID=D0CF7198-2FAC-4A11-A14F-311217DC71CD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the transfer in appropriations for Fiscal Year 2017 within the General Fund, from the Department of Finance, to support the Capital Consortium in the Commerce Department, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Director of Finance is hereby authorized to make the following transfer in appropriations for Fiscal Year 2017 within the General Fund.\n\nFROM: GENERAL FUND\n\n2.39 THE DEPARTMENT OF FINANCE\n\nPurchase of Services $ 60,000\n\nTotal $ 60,000\n\nTotal “FROM” Section $ 60,000\n\nTO: GENERAL FUND\n\n249 THE DIRECTOR OF COMMERCE\n\nPurchase of Services $ 60,000\n\nTotal $ 60,000\n\nTotal “TO” Section $ 60,000\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8713afb447cbd8549c702b4bd0619b74f659cbc2d10e8d15b48c78c66dff43a5"
+}

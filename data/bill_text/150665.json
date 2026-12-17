@@ -1,0 +1,28 @@
+{
+ "file_number": "150665",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2015",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Millbrook Road and Kipling Lane.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456378&GUID=1175AFCA-34F8-48F8-B6BC-019D0F736201&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15066500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4115340&GUID=7166D951-57FB-4490-B30F-4D462CC0CE0E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAuthorizing the installation of all-way stop signs at the intersection of Millbrook Road and Kipling Lane.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\n(a) Millbrook Road and Kipling Lane.\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\nEnd",
+ "certified_version": "",
+ "sha256": "22dd7bd4cf7c3ea528e4a5da4daa37e4fa95f1346c672c3a62a2a46123cb6c93"
+}

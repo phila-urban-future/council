@@ -1,0 +1,30 @@
+{
+ "file_number": "210741",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of a certain area of land located within an area bounded by 20th Street, Arch Street, Cuthbert Street and 21st Street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5146625&GUID=EFC561B0-33B9-4529-8944-95FE53D836F9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21074100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9848461&GUID=00674B1D-6EE3-4173-8CB5-CA47E6E8587B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of a certain area of land located within an area bounded by 20th Street, Arch Street, Cuthbert Street and 21st Street; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of a certain area of land within an area bounded by 20th Street, Arch Street, Cuthbert Street and 21st Street from the existing zoning designation indicated on Map “A” set forth below to the zoning designation indicated on Map “B” set forth below through and including March 31, 2024.\n\nSECTION 2. Pursuant to Section 14-106 of The Philadelphia Code, effective April 1, 2024 the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of a certain area of land within an area bounded by 20th Street, Arch Street, Cuthbert Street and 21st Street from the existing zoning designation indicated on Map “B” set forth below to the zoning designation indicated on Map “A” set forth below.\n\nSECTION 3. This Ordinance shall become effective immediately.\n\nMAP A EXISTING ZONING\n\nMAP B PROPOSED ZONING\n\nEnd",
+ "certified_version": "",
+ "sha256": "7ac95818bb733503fb5e5adff199f72b022fec0d377956e64cfd8b75b9c5e1bc"
+}

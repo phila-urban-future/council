@@ -1,0 +1,28 @@
+{
+ "file_number": "040852",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing and directing the installation of traffic control devices at the intersection of Lombard street and Sixth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228578&GUID=DDE1593E-D4CA-4199-9C1F-DD8DE22A3967&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04085200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194974&GUID=A44E1CD3-FF1A-4CFD-8D19-4096201CBFA7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing and directing the installation of traffic control devices at the intersection of Lombard street and Sixth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A traffic control device, for vehicles traveling east on Lombard street, shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Lombard and Sixth streets.\n\r\n\n\r\n\nSECTION 2. A traffic control device, for vehicles traveling south on Sixth street, shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Lombard and Sixth streets.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9c767958f2370b3f4916a70cbc38759b57724626b373d3efedc95d3a6772e0f2"
+}

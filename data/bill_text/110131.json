@@ -1,0 +1,30 @@
+{
+ "file_number": "110131",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by regulating vending along the South side of Market Street between 48th Street and 49th Street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235167&GUID=A2FC050B-BCF9-4AEF-AF3B-60C5BC965F19&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11013100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201780&GUID=0A7464CF-F68D-478C-858D-2B9AA4ED94F1"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 23,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled Sidewalk Sales, by regulating vending along the South side of Market Street between 48th Street and 49th Street; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n{+( ) The south side of Market Street between 48th Street and 49th Street except under the following terms and conditions:+}\n\r\n\n\r\n\n{+(a) vendors shall not vend within thirty (30) feet of another sidewalk vendor location;+}\n\r\n\n\r\n\n{+(b) vendors shall not vend on any portion of a sidewalk within thirty (30) feet of any building entrance;+}\n\r\n\n\r\n\n{+(c) vendors shall not vend more than eighteen (18) inches from the curb line;+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n{+______________________+}\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "97bc465000b89bab342333dbeea3514bd16d0773f08b00f19beb622e0b02a4f3"
+}

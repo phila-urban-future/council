@@ -1,0 +1,34 @@
+{
+ "file_number": "220144",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/10/2022",
+ "title": "Amending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, by prohibiting street vending on certain portions of Market Street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5458691&GUID=ED6904BA-FF70-48DB-A609-380E4FB04A5A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22014400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10537271&GUID=ED5EFD69-9CB1-4528-811C-F28700907AD1"
+  },
+  {
+   "name": "CertifiedCopy22014400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10680448&GUID=564CA2E1-6DC2-4DBD-8882-AE024FE90295"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, by prohibiting street vending on certain portions of Market Street; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-203. Street Vendors.\n\n* * *\n\n(7) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(o) stop, stand or park his vehicle or conveyance for the purpose of selling any goods, wares and merchandise on the following roadways:\n\n* * *\n\n{+(.8) Market street, both sides, from 33rd street to 34th street.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "4b93abb80740d7df4a63f6730e6ac4bda44d029aab8010a0286b7e5a7d241bcb"
+}

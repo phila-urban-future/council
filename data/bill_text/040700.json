@@ -1,0 +1,28 @@
+{
+ "file_number": "040700",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Bill No. 020480, entitled \"An Ordinance authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development (\"PAID\"), without consideration, a deed conveying fee simple title to a certain tract of City-owned land with the buildings and improvements thereon situated at the northwest corner of Fifth and Huntingdon streets, subject generally to the terms and conditions of the Philadelphia Industrial and Commercial Development Agreement among the City, PAID, and the Philadelphia Industrial Development Corporation; and further au",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228426&GUID=4E8FF5F0-29C6-4289-8A8F-2239D9AA0F0E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04070000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195208&GUID=FD8FEA70-C5C0-4996-A331-447B2DE5A810"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Bill No. 020480, entitled “An Ordinance authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development (“PAID”), without consideration, a deed conveying fee simple title to a certain tract of City-owned land with the buildings and improvements thereon situated at the northwest corner of Fifth and Huntingdon streets, subject generally to the terms and conditions of the Philadelphia Industrial and Commercial Development Agreement among the City, PAID, and the Philadelphia Industrial Development Corporation; and further authorizing PAID, notwithstanding any contrary requirements of the Philadelphia Industrial and Commercial Development Agreement, to convey such land and property to the Associacion de Musicos Latinos Americanos for a nominal consideration; all under certain terms and conditions,” to extend the period of time the Associacion is granted to obtain financing.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Section 2 of Bill No. 020480, entitled “An Ordinance authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development (“PAID”), without consideration, a deed conveying fee simple title to a certain tract of City-owned land with the buildings and improvements thereon situated at the northwest corner of Fifth and Huntingdon streets, subject generally to the terms and conditions of the Philadelphia Industrial and Commercial Development Agreement among the City, PAID, and the Philadelphia Industrial Development Corporation; and further authorizing PAID, notwithstanding any contrary requirements of the Philadelphia Industrial and Commercial Development Agreement, to convey such land and property to the Associacion de Musicos Latinos Americanos for a nominal consideration; all under certain terms and conditions,” approved December 3, 2002, is amended as follows:\n\nSection 2. The authorization set forth in Section 1 is conditioned upon the Associacion de Musicos Latinos Americanos (“AMLA”) obtaining financing to develop, rehabilitate, and/or improve part or all of the property by [June 30, 2004] {+June 30, 2006.+}\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "402c61a23d5995b343e613bbc02a1fd21cfec3a801873d89acbf30c4bb6e15c9"
+}

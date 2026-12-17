@@ -1,0 +1,30 @@
+{
+ "file_number": "010619",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/20/2001",
+ "title": "Amending Section 9-403 of The Philadelphia Code, entitled \"Motor Buses,\" by adding a provision which prohibits the loading and unloading of passengers at off-street locations on City avenue, from Forty-seventh street to Belmont avenue, east side.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225874&GUID=04C18D6F-936D-433F-915A-AD54E664521C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01061900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198593&GUID=979C7F55-8865-411A-A3BB-BD2125B4248C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-403"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-403 of The Philadelphia Code, entitled \"Motor Buses,\" by adding a provision which prohibits the loading and unloading of passengers at off-street locations on City avenue, from Forty-seventh street to Belmont avenue, east side.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-403 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-403. Motor Buses.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(6) Passenger Loading and Unloading. No motor bus, unless operated under the direction and control of the Southeastern Pennsylvania Transportation Authority (SEPTA), shall load or unload passengers at off-street locations in the following designated areas:+}\n\r\n\n\r\n\n{+(a) City avenue, from Forty-seventh street to Belmont avenue, east side.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "406775ab5506b7332591bca10b988d85da7bf231bebb18124777970e25a83c22"
+}

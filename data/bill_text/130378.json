@@ -1,0 +1,41 @@
+{
+ "file_number": "130378",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2013",
+ "title": "To amend the Institutional Development District Master Plan of the University of Pennsylvania, located at 461 University Avenue and 3300 Chestnut Street for the construction of the new College House Dormitory and the new Neural and Behavioral Sciences Building.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1426254&GUID=BFB70A58-4A65-4499-BC65-A2888D4FAA0A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "130378 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2561642&GUID=52B069CE-A8CF-4C42-BF27-D2EA69467515"
+  },
+  {
+   "name": "130378 - EOP, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2535420&GUID=AC76B6A7-BF80-415F-8F2F-18C351D3B669"
+  },
+  {
+   "name": "CertifiedCopy13037801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2556113&GUID=4BEF46E1-E8D5-41A7-8C3B-DF8F1CDC7904"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 20pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of the University of Pennsylvania, located at 461 University Avenue and 3300 Chestnut Street for the construction of the new College House Dormitory and the new Neural and Behavioral Sciences Building.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, The Institutional Development District Master Plan of the University of Pennsylvania is hereby amended by allowing for the construction of a two new buildings resulting in approximately 184,693 net gross floor area total, one to be used as the new College House Dormitory, and one to be used as the new Neural and Behavioral Sciences Building, as set forth in attached Exhibit A, which is on file with the Chief Clerk's Office, and a copy of which is attached hereto for reference.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n\r\n\nExhibit A",
+ "certified_version": "",
+ "sha256": "5f6c1231b7ffb9bc492a2034c7dfdc37cbef3bb6b1e105b01beeb7b8df045798"
+}

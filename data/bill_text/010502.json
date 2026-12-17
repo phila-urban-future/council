@@ -1,0 +1,30 @@
+{
+ "file_number": "010502",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1800 of The Philadelphia Code, entitled \"School Tax Authorization,\" by rescinding the authorization for the Board of Education of the School District of Philadelphia to impose the current single rate tax on land and improvements, and by authorizing the Board of Education to impose a tax on land or a split rate tax on land and improvements; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225757&GUID=756BB21D-E0AA-4FE4-9AC9-9997921CF94F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01050200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199244&GUID=5CCBFFC8-C66C-487B-84D4-968E2B67AE89"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1800 of The Philadelphia Code, entitled School Tax Authorization, by rescinding the authorization for the Board of Education of the School District of Philadelphia to impose the current single rate tax on land and improvements, and by authorizing the Board of Education to impose a tax on land or a split rate tax on land and improvements; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1800 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION\n\r\n\n\r\n\n§9-1801. Authorization of Tax.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(34) The tax imposed by the Board of Education of the School District of Philadelphia shall be at such rate as the Council shall determine on each one hundred dollars ($100) of assessed value of taxable land as returned by the Board of Revisions of Taxes as the assessment made in the year 2002 for the imposition of tax for the year 2003.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall not become effective until the Council enacts an Ordinance providing for a rate of taxation on land based upon a comprehensive reassessment of all land and improvements in the City performed by the Board of Revision of Taxes. Such rate shall be set so as to achieve as closely as possible revenue neutrality with respect to the current single rate tax on land and improvements.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "50b3bdedde083aec1f2234cafdb84ace8076b3fbfa2d7b67157fbba3ed8afc5d"
+}

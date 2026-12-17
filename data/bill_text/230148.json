@@ -1,0 +1,35 @@
+{
+ "file_number": "230148",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2023",
+ "title": "Amending Chapter 19-2800 of The Philadelphia Code, entitled “Pennsylvania Intergovernmental Cooperation Authority Tax on Wages and Net Profits,” to provide for the continuation of the tax and to make other conforming changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048730&GUID=CC780125-929E-4FCA-AF56-CC07DB6883DB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23014800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11698898&GUID=9355C07E-19BA-4433-8CA3-63C7B59ADC08"
+  },
+  {
+   "name": "CertifiedCopy23014800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12117063&GUID=1686D54A-9951-4C40-BC67-ADDC0AE32F16"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2801",
+  "19-2804"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2800 of The Philadelphia Code, entitled “Pennsylvania Intergovernmental Cooperation Authority Tax on Wages and Net Profits,” to provide for the continuation of the tax and to make other conforming changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2800 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 19-2800. PENNSYLVANIA INTERGOVERNMENTAL COOPERATION AUTHORITY TAX ON WAGES AND NET PROFITS\n\n§ 19-2801. Legislative Acknowledgements.\n\n(1) The General Assembly of the Commonwealth of Pennsylvania has enacted the Pennsylvania Intergovernmental Cooperation Authority Act for Cities of the First Class (Act of June 5, 1991, P.L. 9, No. 6){+, as amended most recently by Act of July 7, 2022, P.L.440, No.36+}.\n\n* * *\n\n(3) The stated intent of the General Assembly for enacting the Act is to:\n\n(a) provide cities of the first class with the legal tools with which cities of the first class can eliminate deficits that render them unable to perform essential municipal services;\n\n(b) create an authority that will enable cities of the first class to access capital markets for deficit elimination and seasonal borrowings to avoid default on existing obligations and chronic cash shortages that will disrupt the delivery of municipal [services;] {+services and to maintain and enhance the sound financial planning and budgetary practices that the authority has fostered;+}\n\n(c) foster sound financial planning and budgetary practices that will address the underlying problems which result in such deficits; and {+that will allow for the maintenance and enhancement of the sound fiscal status of such cities of the first class;+}\n\n* * *\n\n(e) remedy the fiscal emergency confronting cities of the first class through the implementation of sovereign powers of the Commonwealth with respect to taxation, indebtedness and matters of State-wide concern {+and to ensure that such an emergency does not repeat itself+}. To safeguard the rights of the citizens to the electoral process and home rule, the General Assembly intends to exercise its power in a cooperative manner with the elected officers of cities of the first class as contemplated by the Constitution of Pennsylvania;\n\n* * *\n\n(4) In enacting the Act the General Assembly of the Commonwealth inter alia found:\n\n* * *\n\n{+(v) That the authority and the City have demonstrated the soundness and effectiveness of the tools provided for by the General Assembly in maintaining and enhancing the fiscal soundness of the City and that the continued existence and use of such tools will allow the City to further maintain and enhance fiscal soundness.+}\n\n{+(w) That the City has ongoing critical infrastructure and other capital needs and the ability of the City to access the capital markets at favorable interest rates through bonds issued by the authority will maintain and enhance the ability of the City to meet its capital needs.+}\n\n* * *\n\n§ 19-2804. City Pledge; Duration of Taxes.\n\n(1) The city pledges and agrees with each and every obligee of the authority acquiring bonds secured by an authority pledge of taxes imposed by this Chapter that the city will not repeal the tax or reduce the rate of the tax imposed for the authority until all bonds so secured by the pledge of the authority, together with the interest thereon, are fully paid or provided for. The revenues from the taxes imposed by this Chapter shall be revenues and property of the authority and shall not be revenues or property of the city. The taxes shall be collected by the Department of Revenue of the Commonwealth and shall not be subject to appropriation by the City Council or by the General Assembly.\n\n[ (2) The taxes imposed under this Chapter shall continue in effect until all bonds of the authority which are secured by the authority's pledge of such tax revenues are no longer outstanding. For as long as any such bonds remain outstanding, City Council pledges not to repeal this Chapter or reduce the rate of tax imposed for the authority under this Chapter. ]\n\n* * *\n\nSECTION 2. This Ordinance shall be effective upon certification by the City Treasurer to the Chief Clerk of Council that all bonds secured by the pledge of the city set forth in Philadelphia Code Section 19-2804 prior to 2023, together with the interest thereon, have been fully paid or provided for.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a4c8987e157f9e4761c3073f605e5caf77cd1ac83b957e09bf72db55b4878142"
+}

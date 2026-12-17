@@ -1,0 +1,30 @@
+{
+ "file_number": "030382",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code entitled \"Zoning and Planning,\" by adding a new section requiring a Zoning Board of Adjustment Certificate for any new construction of a commercial or retail building of a certain size; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227239&GUID=37496023-4CFB-48AF-8A03-EBA27C254281&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03038200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199430&GUID=88793C8F-188D-46C4-8D64-15EDFD187807"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1605"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code entitled \"Zoning and Planning,\" by adding a new section requiring a Zoning Board of Adjustment Certificate for any new construction of a commercial or retail building of a certain size; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is amended as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§14-1605.2 Large Commercial and Retail Buildings.+}\n\r\n\n\r\n\n{+(1) With respect to new construction for which a building permit application is filed after January 1, 2004, at any location where the operation of commercial or retail business is otherwise permitted by this Code, no commercial or retail use shall be a permitted use in any building with a gross floor area in excess of 180,000 square feet, without first obtaining a Zoning Board of Adjustment Certificate.+}\n\r\n\n\r\n\n{+(2) The above provision shall not apply to any building in which the total gross floor area designated for commercial or retail business does not exceed 10,000 square feet.+}\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "501a62db4d844fe0483d2d9ba6d839fb37026e20fba24a75902a33bb3e581e11"
+}

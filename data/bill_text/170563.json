@@ -1,0 +1,30 @@
+{
+ "file_number": "170563",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-300 of The Philadelphia Code, entitled \"Compensation and Benefits,\" to require the provision of coverage of egg freezing, in vitro fertilization and related procedures under City health insurance plans; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3059146&GUID=B4357916-C8C8-45B5-B5EE-ED03C4CCFEB3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17056300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5190555&GUID=98D4BC91-CB03-4346-AC50-DE641A691503"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 20-300 of The Philadelphia Code, entitled “Compensation and Benefits,” to require the provision of coverage of egg freezing, in vitro fertilization and related procedures under City health insurance plans; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 20-300 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 20. OFFICERS AND EMPLOYEES.\n\n* * *\n\nCHAPTER 20-300. COMPENSATION AND BENEFITS.\n\n* * *\n\n{+§ 20-310. In Vitro Fertilization and Related Procedures.+}\n\n{+(1) Every health insurance plan offered by the City to officers and employees of the City shall include coverage for oocyte cryopreservation (egg freezing), in vitro fertilization and related medically-approved procedures for establishing pregnancy. The coverage required under this Section shall be provided in each plan on terms consistent with the overall scheme of such plan, and consistent with sound administration of health benefits. The City shall commence providing the coverage required under this Section no later than January 1, 2018.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d79ba0b0c5e16c95f9189d8e0d1acac88f80fbc5ede284e3197a4ebaba197a2b"
+}

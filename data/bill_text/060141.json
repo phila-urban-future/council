@@ -1,0 +1,33 @@
+{
+ "file_number": "060141",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2006",
+ "title": "Amending Section 9-204 of The Philadelphia Code by permitting vending on the west side of 10th Street, from Market Street to Ludlow Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230214&GUID=1007CFF1-F2F8-46D9-87F5-B81B3B528038&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06014101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194594&GUID=CDADCE1C-39BF-429B-9C22-B2FC29BBD593"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-204 of The Philadelphia Code by permitting vending on the west side of 10th Street, from Market Street to Ludlow Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-204 of The Philadelphia Code, relating to Sidewalk Vendors in Center City is amended to read as follows:\n\r\n\n\r\n\n§9-204. Sidewalk Vendors in Center City.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Vending Locations.\n\r\n\n\r\n\n(a) The following vendor locations are hereby designated as locations from which vending shall be permitted, provided Council shall not ever designate more than 300 such locations in all of Center City:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n10th\n\r\n\nCHESTNUT\n\r\n\nSANSOM\n\r\n\nEAST\n\r\n\n1\n\r\n\n\r\n\n\r\n\n10th\n\r\n\nSANSOM\n\r\n\nWALNUT\n\r\n\nEAST\n\r\n\n1\n\r\n\n\r\n\n\r\n\n{+10th+}\n\r\n\n{+MARKET+}\n\r\n\n{+LUDLOW+}\n\r\n\n{+WEST+}\n\r\n\n{+1+}\n\r\n\n\r\n\n\r\n\n10th\n\r\n\nWALNUT\n\r\n\nLOCUST\n\r\n\nWEST\n\r\n\n1\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0a6b039ad353230625eab3270d8416d57b476e06a35533ef272b3579a7bcd58b"
+}

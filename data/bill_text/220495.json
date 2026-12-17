@@ -1,0 +1,34 @@
+{
+ "file_number": "220495",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on Grays Ferry avenue from 34th street to Washington avenue, and making associated changes to parking regulations within the same limits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663681&GUID=1C1233CC-BFB4-45EA-9DE1-59B33D68A877&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22049500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10924835&GUID=4294C05B-955D-4F3B-AB75-1370DF66A654"
+  },
+  {
+   "name": "CertifiedCopy22049500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246947&GUID=E040D622-F295-48BD-BA84-8A4DC86E775E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on Grays Ferry avenue from 34th street to Washington avenue, and making associated changes to parking regulations within the same limits, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Grays Ferry Avenue, from 34th street to Washington avenue: One bicycle lane in each direction, and the removal of a parking lane on the south side of the street within the same limits.+}\n\nSECTION 2. All existing street specific parking regulations on the following street is hereby terminated:\n\nGrays Ferry avenue, south side, from 34th Street to Washington avenue.\n\nSECTION 3. The following parking regulations are hereby established:\n\nGrays Ferry avenue, south side, from 34th Street to Washington avenue.\n\nNO STOPPING ANYTIME\n\nSECTION 4: This Ordinance shall take effect as follows:\n\n(a) Section 1: Immediately.\n\n(b) Section 2: Upon replacement of parking signage consistent with this Ordinance.\n\n(c) Section 3: Upon replacement of parking signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "c2429e7135a3937853a3d33e6c846a30da1548c603665566bd2ed78655412878"
+}

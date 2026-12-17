@@ -1,0 +1,33 @@
+{
+ "file_number": "020496-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/13/2003",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting sidewalk sales on portions of Eighteenth street and Callowhill street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226512&GUID=9BBD4B4F-6A8C-4308-9E83-0AEC5B1D9C1E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy020496-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198789&GUID=27228365-691C-45C0-9B5D-671862AA18E1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled Sidewalk Sales, by prohibiting sidewalk sales on portions of Eighteenth street and Callowhill street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\r\n\nProhibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nexhibit, display, offer for sale or sell any goods, wares or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n{+( ) North side of Callowhill street, between Seventeenth and Eighteenth streets+}\n\r\n\n\r\n\n{+( ) East side of Eighteenth street, between Callowhill street and Spring Garden street+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9b33a135bd0be39fc233b3e7fe1ec0ff1d0091f535ecda09d5b8225905be9720"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "160975",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipt Taxes,\" by conditioning receipt and retention of commercial activities licenses on abiding by the Fair Practices Ordinance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2877140&GUID=F73B2FE7-1A19-4C15-B789-4CB24CE1B028&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16097500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4767690&GUID=F556DE2F-84D8-4EE7-91E8-683BD3A9B3D4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2602"
+ ],
+ "sections_cited": [
+  "10-722",
+  "9-604"
+ ],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipt Taxes,” by conditioning receipt and retention of commercial activities licenses on abiding by the Fair Practices Ordinance, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPT TAXES.\n\n* * *\n\n§ 19-2602. Licenses.\n\n* * *\n\n(4) Every person required to procure a license under this Section shall as a condition to the receipt or retention of the license:\n\n* * *\n\n(g) Operate his business in compliance with Section 10-722, entitled \"Use of Dumpsters\" and Section 9-604, entitled \"Refuse Collection\".\n\n{+(h) Refrain from violating any provision of Chapter 9-1100 of The Philadelphia Code, entitled “Fair Practices Ordinance: Protections Against Unlawful Discrimination”.+}\n\n[(h)]{+(i)+} The Department of Licenses and Inspections is authorized to deny or revoke a commercial activity license for failure to comply with the requirements of this subsection. Any person who has been denied a license or whose license has been revoked shall have the right to appeal to the Board of License and Inspection Review within ten (10) days after receipt of the notice of denial or revocation.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "aba8d36b6e41632c7da9d92ff14fae62269289bb265475c6e0470be608c84bc7"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "020689",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, relating to \"Zoning and Planning,\" by amending Chapter 14-1600, entitled \"Miscellaneous,\" by adding a new Section 14-1626, entitled \"Logan Square Special District Controls\"; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226705&GUID=6E39FDC3-EFA7-40BB-BD1B-778C74F12AEF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02068900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199335&GUID=66A6B48A-1144-400D-B98A-A6BD58439524"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1626"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 23,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, relating to “Zoning and Planning,” by amending Chapter 14-1600, entitled “Miscellaneous,” by adding a new Section 14-1626, entitled “Logan Square Special District Controls”; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\n* * *\n\n{+§14-1626. Logan Square Special District Controls.+}\n\n{+(1) Legislative Findings. The Council finds that:+}\n\n{+(a) Major public and private investments have been made and continue to be made in and around the Logan Square section of the City to enhance visual aesthetics, prevent declining property values, encourage investment, promote single-family residential uses and protect this section of Philadelphia;+}\n\n{+(b) Public expenditures have included street and sidewalk improvements, and improvements to the neighboring park;+}\n\n{+(c) Private investment within and immediately adjacent to Logan Square includes a number of new facilities for Community College;+}\n\n{+(d) Logan Square is a unique neighborhood consisting of modern single-family dwellings;+}\n\n{+(e) Higher density development may change the character of this community and may over burden local streets with additional vehicular traffic;+}\n\n{+(f) Therefore, special height controls are needed to promote and protect the integrity of this area, and is in the best interest of the property owners, Logan Square residents, and the City of Philadelphia.+}\n\n{+(2) District Boundaries. For the purposes of this Section, the Logan Square Special District Controls shall apply to all residentially zoned properties within an area bounded by the west side of Eighteenth street between Callowhill street and Spring Garden street, the south side of Spring Garden street between Eighteenth street and Twentieth street, the east side of Twentieth street between Callowhill street and Spring Garden street, and the north side of Callowhill street between Eighteenth street and Twentieth street.+}\n\n{+(3) Maximum Height. The maximum height of any building or structure within the area subject to the Logan Square Special District Controls shall not exceed fifty (50) feet in height above the average ground level at the base of the building or structure.+}\n\n{+(4) Conflicting Regulations. When the provisions of this Section conflict with other provisions of this Title, the more restrictive provisions shall control.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "203dbf54b04ef8f7df39936f58a8a0975c1257c003f2b04f4460a0682c0606cf"
+}

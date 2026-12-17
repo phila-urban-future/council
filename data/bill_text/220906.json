@@ -1,0 +1,32 @@
+{
+ "file_number": "220906",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Establishing a no truck parking regulation on both sides of 67th Street between Callowhill Street and Girard Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5922715&GUID=D6D6D44F-ECE4-4661-8C31-C62D42E364D2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22090600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11447293&GUID=A1C700E6-E1D6-4557-BD84-F52F67157FA0"
+  },
+  {
+   "name": "CertifiedCopy22090600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11902388&GUID=765446FA-25B9-432F-8EE7-F9FC65EDBD8A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of 67th Street between Callowhill Street and Girard Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of 67th Street between Callowhill Street and Girard Avenue.\n\nSECTION 2. This regulation will take effect upon the postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "6d05831cad91f94e8d3c2dc393ab3d4857b9900c0a18d43478c560e5cc549b29"
+}

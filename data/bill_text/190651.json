@@ -1,0 +1,30 @@
+{
+ "file_number": "190651",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/3/2019",
+ "title": "Amending Chapter 9-1100 of The Philadelphia Code, entitled “Fair Practices Ordinance: Protections Against Unlawful Discrimination,” by revising the definitions of gender identity and sexual orientation.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133864&GUID=0F507551-4F73-4644-BFFA-199CCDBB1AE4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy19065100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7815077&GUID=3AEE6D65-90B6-499F-A3B7-A7B7606E1907"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-1102"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-1100 of The Philadelphia Code, entitled “Fair Practices Ordinance: Protections Against Unlawful Discrimination,” by revising the definitions of gender identity and sexual orientation.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-1100. FAIR PRACTICES ORDINANCE: PROTECTIONS AGAINST UNLAWFUL DISCRIMINATION.\n\n* * *\n\n§ 9-1102. Definitions.\n\n* * *\n\n(k) Gender Identity. [Self-perception, or perception by others, as male or female, and shall include an individual’s appearance, behavior, or physical characteristics, that may be in accord with, or opposed to, one’s physical anatomy, chromosomal sex, or sex assigned at birth; and shall include, but not be limited to, individuals who are undergoing or have completed sex reassignment.] {+An individual’s internal sense of gender, or one’s gender as perceived by others, that may or may not align with one’s physical anatomy, chromosomal sex, or sex assigned at birth. Examples include, but are not limited to, man, woman, non-binary, genderfluid, and agender.+}\n\n* * *\n\n(aa) Sexual Orientation. [Male or female homosexuality, heterosexuality and bisexuality, by preference, practice or as perceived by others.] {+An individual’s romantic, physical, sexual, or emotional attraction to others, or a lack of attraction to others, by preference, practice, or as perceived by others. Examples include, but are not limited to, heterosexual, bisexual, gay, lesbian, and pansexual.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "dbfea419c4cfa009f4015d5ece565e53e3348afa42ffae27c7534145b8da2b9c"
+}

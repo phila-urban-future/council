@@ -1,0 +1,34 @@
+{
+ "file_number": "250711",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/16/2025",
+ "title": "Regulating the direction of movement of traffic on Preston Street, between Spring Garden and Haverford, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7658549&GUID=A891BF86-3659-4981-8D44-60A34EA340EA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25071100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14782276&GUID=5F83C091-7683-4D5E-BAD6-8276530A63A6"
+  },
+  {
+   "name": "CertifiedCopy25071100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14898511&GUID=DB48BB59-ED37-4CFC-BF72-A4FBEF487DB9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on Preston Street, between Spring Garden and Haverford, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way\n\nregulations are hereby established:\n\nPreston Street, between Spring Garden and Haverford, southbound.\n\nSECTION 2. This Ordinance shall take effect upon placement of signage consistent with this\n\nOrdinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0e1ccc1fcc55665114dbc599ebbb27764702caa7fc1823cb1bb9be4bd7258848"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "220115",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-2500 of The Philadelphia Code, entitled “Fire Suppression System Workers,” to modify licensing requirements applicable to Fire Suppression System Workers.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5452281&GUID=6EB45C96-3F90-4359-B065-09EFC9279A0A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22011500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10527989&GUID=53AEBCDE-D6C9-4D25-9DA3-A7E8A50FE8D6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-2501",
+  "9-2507",
+  "9-2510",
+  "9-2511"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 5,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-2500 of The Philadelphia Code, entitled “Fire Suppression System Workers,” to modify licensing requirements applicable to Fire Suppression System Workers.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows.\n\nCHAPTER 9-2500. FIRE SUPPRESSION SYSTEM WORKERS.\n\n§ 9-2501. Definitions.\n\n* * *\n\n(7) Registered Fire Suppression System Apprenticeship Program. A program of apprenticeship training approved by and registered with the United States Department of Labor or a State Apprenticeship Council pursuant to 29 C.F.R. § 29.1 through § 29.13 consisting of at least 8,000 hours of documented practical experience in the installation or maintenance of fire suppression systems and at least [800] {+576+} hours of classroom, shop or related instruction in the fire suppression system trade.\n\n* * *\n\n§ 9-2507. Fire Suppression System Apprentice Permitting.\n\n* * *\n\n(2) The Department shall issue a fire suppression system apprentice permit to any person who:\n\n(a) completes an application for such a permit established by the Department; and\n\n(b) {+participates+} [is enrolled] in a registered fire suppression system apprenticeship program{+, sufficient proof of which shall include without limitation a program application or a letter from a sponsor or educational institution attesting to the permit applicant’s participation, neither of which shall require a permit applicant to provide an apprentice identification number+}\n\n(3) [A fire suppression system apprentice permit issued by the Department shall be valid only for such time as the holder is enrolled in a registered fire suppression system apprenticeship program in accordance with this Chapter.\n\n(4)] Nothing in this Chapter shall be construed to prohibit a fire suppression system apprentice who is issued a permit pursuant to this Chapter from engaging in work regulated by this Chapter, provided the apprentice is working under the supervision of a fire suppression system certificate holder certified in the relevant classification of work.\n\n* * *\n\n§ 9-2510. Expiration of Permits and Certificates.\n\n* * *\n\n(6) An applicant seeking the renewal of an apprentice permit shall provide proof [that he or she is currently enrolled] {+of participation, as defined by § 9-2507,+} in a registered fire suppression system apprenticeship program.\n\n* * *\n\n§ 9-2511. Penalties.\n\n* * *\n\n(3) The Department may revoke or suspend a certificate or apprentice permit for any violation of this Chapter [or regulation adopted by the Department under this Chapter or upon a finding of technical incompetence.]\n\n* * *\n\nSECTION 2. The Department shall, no later than 15 days after this ordinance becomes effective, issue or reinstate, under all original terms and conditions including but not limited to expiration date, a fire suppression apprentice permit for any person whose permit was revoked, suspended, or subject to a notice of intent to revoke or a request for documentation since January 1, 2021, based in whole or in part upon a notice of intent that references whether the applicant is enrolled in a registered apprenticeship program or demonstrated 800 hours of instruction, or based on any other provision inconsistent with this Ordinance. The issuance or reinstatement of permits pursuant to this Section 2 shall be automatic and shall not require such persons entitled to issuance or reinstatement herein to take any action including without qualification the production of a United States Department of Labor Apprenticeship Apprenticeship Agreement (Form 671) or Registered Training Instruction (RTI) report. The Department shall correct the registry of fire suppression system certificate and permit holders to provide that such persons entitled to issuance or reinstatement pursuant to this Section 2 hold permits or certificates that were issued and not revoked. The Department shall also reimburse all such persons for related penalties.\n\nSECTION 3. This Ordinance shall be effective immediately.\n\n____________\n\n{+Italics+} indicate matter added.\n\n[Brackets] indicate matter deleted.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cd8226f122988fa5ed2cade82656fe74f399f7a38f7c6bbfdbb59bf0340a1d05"
+}

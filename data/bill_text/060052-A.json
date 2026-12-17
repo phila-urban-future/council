@@ -1,0 +1,40 @@
+{
+ "file_number": "060052-A",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-201 of The Philadelphia Code, entitled \"City Depositories,\" by revoking the depository status of Wachovia Bank, and revising the list of City depositories, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230125&GUID=9E9EB404-24AB-456E-8C64-D6726FDD80AF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "TextFile06005201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195954&GUID=C12912D6-3489-45CC-BFC5-7A331D7FCBA6"
+  },
+  {
+   "name": "Bill No. 060052-A02, as Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196078&GUID=DB9AAF6F-EE83-4363-AB4B-0F873D2F7454"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-201 of The Philadelphia Code, entitled City Depositories, by revoking the depository status of Wachovia Bank, and revising the list of City depositories, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Subsection 1 of Section 19-201of The Philadelphia Code is hereby repealed in its entirety, and a new subsection is added that reads as follows:\n\r\n\n\r\n\n\r\n\n§ 19-201. City Depositories.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n{+(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:+}\n\r\n\n\r\n\n{+(a) PNC Bank, N.A.;+}\n\r\n\n{+(b) Citizens Bank;+}\n\r\n\n{+(c) Commerce Bank/Pennsylvania, N.A.;+}\n\r\n\n{+(d) United Bank of Philadelphia;+}\n\r\n\n{+(e) Mellon Bank;+}\n\r\n\n{+(f) Bank of America;+}\n\r\n\n{+(g) Advance Bank;+}\n\r\n\n{+(h) Republic First Bank+}\n\r\n\n{+(i) Sovereign Bank+}\n\r\n\n{+(j) Citibank, N.A.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "7b9fa7dac48e1008b9fa58d7007328960208423809ab9ad8d7a588aff5910890"
+}

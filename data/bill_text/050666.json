@@ -1,0 +1,28 @@
+{
+ "file_number": "050666",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2005",
+ "title": "Establishing a parking regulation on Venango street, both sides, 15th street to 16th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229494&GUID=AD47DDF1-C037-4C7B-BA94-4D6B5CBF148C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05066600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194184&GUID=E3B30A70-D5FD-486A-B275-8A8FD3459C6F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Venango street, both sides, 15th street to 16th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nVenango street, both sides, 15th street to 16th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8765974068ace1d97e85d22910465db6fbd127a99ecfc46abe41a064778827f1"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "020538-A",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1800 of The Philadelphia Code, entitled \"School Tax Authorization,\" by providing that real estate taxes imposed by the Board of Education of the School District of Philadelphia on a property shall not increase in any one year by more than a specified percentage as the result of an increase in the assessed value of the property as returned by the Board of Revision of Taxes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226554&GUID=456B566C-4AE4-4748-9F64-EBC1FDEC16B0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 020538-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199322&GUID=20B2EA97-E0B6-4728-AE96-BFDA7797E1C5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1801",
+  "19-1802"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 2,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1800 of The Philadelphia Code, entitled “School Tax Authorization,” by providing that real estate taxes imposed by the Board of Education of the School District of Philadelphia on a property shall not increase in any one year by more than a specified percentage as the result of an increase in the assessed value of the property as returned by the Board of Revision of Taxes, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1800 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION\n\n§19-1801. Authorization of Tax.\n\n* * *\n\n(34) {+For tax year 2003, the+} [The] tax imposed by the Board of Education of the School District of Philadelphia shall be at the rate of three dollars and eleven and one-half cents ($3.115) on each one hundred dollars ($100) of [assessed value of taxable real property as returned by the Board of Revision of Taxes as the assessment made in the year 2002 for the imposition of tax for the year 2003] {+the Taxable Assessed Value of the property, calculated as follows:+}\n\n{+(a) For tax year 2003, \"Taxable Assessed Value\" shall equal the lesser of (i) the assessed value of a property as returned by the Board of Revision of Taxes during 2002, or (ii) the sum of 110% of the assessed value of the property as returned by the Board of Revision of Taxes during 2001 plus any increase in the assessed value of the property as returned by the Board of Revision of Taxes during 2002 that is solely attributable to the construction of new buildings or structures or to new improvements made to existing buildings and structures.+}\n\n{+(b) Nothing in this subsection (34) shall affect the manner in which any eligible property is afforded a tax abatement authorized by any other provision of this Code, and the Board of Revision of Taxes shall continue to administer the abatement programs in the same manner in which it currently administers those programs. The Board of Revision of Taxes and the Department of Revenue shall promulgate any necessary regulations to effectuate Council’s intent as expressed in this subsection.+}\n\n{+(35) For tax years 2004 and thereafter, the tax imposed by the Board of Education of the School District of Philadelphia shall be at the rate of three dollars and eleven and one-half cents ($3.115) on each one hundred dollars ($100) of assessed value of taxable real property as returned by the Board of Revision of Taxes in the preceding year.+}\n\n§19-1802. Administration and Enforcement.\n\n* * *\n\n{+(2) Any real estate taxes imposed by the Board of Education for tax year 2003, whether authorized by this Code or otherwise, shall be imposed on the Taxable Assessed Value of property calculated in accordance with the provisions of §19-1801(34).+}\n\n* * *\n\n____________________________\n\nExplanation:\n\n[Brackets] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9e72488ac5454258d4f1af47d8918bada8fdc7bad8b274129ef86f87348577c3"
+}

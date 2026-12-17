@@ -1,0 +1,34 @@
+{
+ "file_number": "250267",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/29/2025",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane and removal of a travel lane on 47th Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7283479&GUID=44D300D6-84F2-4FC8-850F-AA3F84DE399C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25026700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13990493&GUID=BF4F03E5-FB64-4B3F-B383-B690F736318F"
+  },
+  {
+   "name": "CertifiedCopy25026700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14292278&GUID=58029413-5DBA-434F-91B5-F97853F55142"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane and removal of a travel lane on 47th Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-700. BICYCLE LANES\n\n* * *\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) 47th Street, from Chestnut street to Kingsessing avenue, and removal of a travel lane within the same limits.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "680798c06e048fa7e45884f5e5480f3999e6caeeddebc93e320920275995532a"
+}

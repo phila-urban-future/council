@@ -1,0 +1,30 @@
+{
+ "file_number": "000018",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/16/2000",
+ "title": "Establishing a no truck parking regulation on Arrott street, both sides from Leiper street to Oakland street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224455&GUID=3A54A325-CA25-4052-A5E0-548DAD1DEDB7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "certified_copy_pdf",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00001800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198184&GUID=5EADEC17-4B09-4C57-80C5-5B1E9ADD287C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "(Bill No. 000018)\nAN ORDINANCE\nEstablishing a no truck parking regulation on Arrott street, both\nsides from Leiper street to Oakland street.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. The following no truck parking regulation is established:\nNO TRUCK PARKING ANYTIME\nArrott street, both sides from Leiper street to Oakland street.\n{+City of Philadelphia+} -1-\n\nCERTIFICATION: This is a true and correct copy of the original Bill, Passed by\nthe City Council on March 16, 2000. The Bill was Signed by the Mayor on March\n30, 2000.\nPatricia Rafferty\nChief Clerk of the City Council\n{+City of Philadelphia+} -2-",
+ "certified_version": "",
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2198184&GUID=5EADEC17-4B09-4C57-80C5-5B1E9ADD287C",
+ "web_version_differs": false,
+ "sha256": "2a15f7ef5b72e5f863e223ff99b5904d1983f57e703ece3de601cabb8ab0aaf2"
+}

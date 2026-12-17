@@ -1,0 +1,30 @@
+{
+ "file_number": "110479",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1301 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by revising the real estate tax rate, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235516&GUID=15B83E4A-B39F-428A-B0A2-CE6609F5C795&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11047900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202040&GUID=A5DF853F-8259-4838-8CE2-DF478E90FDE4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1301 of The Philadelphia Code, entitled Real Estate Taxes, by revising the real estate tax rate, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1301 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-1301. Real Estate Taxes.\n\r\n\n\r\n\n(1) For each of the following years, a tax is hereby levied at the following respective rates on each one hundred (100) dollars of the assessed value of taxable real property returned by the Board of Revision of Taxes in the year immediately preceding the stated year:\n\r\n\n\r\n\nYear of Tax Tax Rate\n\r\n\n\r\n\n* * * * * *\n\r\n\n\r\n\n2008 through 2010 $3.305\n\r\n\n\r\n\n2011 [through 2012] $4.123\n\r\n\n\r\n\n{+2012 $4.473+}\n\r\n\n\r\n\n2013 and each year thereafter $3.305\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "bd0e300caf3d7e8926a99c733d899fdccd902c3bab73dcad2254145aff3475ad"
+}

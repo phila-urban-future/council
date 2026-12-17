@@ -1,0 +1,32 @@
+{
+ "file_number": "160137",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/17/2016",
+ "title": "Amending Bill No. 150162 (approved June 18, 2015), entitled \"An Ordinance to adopt a Capital Program for the six Fiscal Years 2016-2021 inclusive,\" as amended by Bill No. 150611 (approved October 20, 2015), as amended by Bill No. 150790 (approved December 1, 2015), by adding and revising certain projects, amounts and sources, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2573589&GUID=D6A3E65A-13C1-470B-91BC-73DC3E16A821&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "160137 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4256472&GUID=14300167-0F94-4BA3-89DC-04151707B784"
+  },
+  {
+   "name": "CertifiedCopy16013700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4352952&GUID=C641D766-FC05-4C8B-970E-A954744645F9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 4,
+ "italic_runs": 5,
+ "strike_runs": 4,
+ "markup": "Title\n\nAmending Bill No. 150162 (approved June 18, 2015), entitled “An Ordinance to adopt a Capital Program for the six Fiscal Years 2016-2021 inclusive,” as amended by Bill No. 150611 (approved October 20, 2015), as amended by Bill No. 150790 (approved December 1, 2015), by adding and revising certain projects, amounts and sources, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of Bill No. 150162 (approved June 18, 2015), as amended, is hereby further amended to read as follows (matter added by amendment is in {+italics+}; matter deleted by amendment is in [-strikethrough-]):\n\nSECTION 1. A Capital Program for the six Fiscal Years 2016 to 2021, inclusive, totaling eight billion nine hundred ninety-[-two-] {+five+} million three hundred forty-seven thousand [-(8,992,347,000)-] {+(8,995,347,000)+} dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\nSECTION 2. Exhibit A of Bill No. 150162-A (approved June 18, 2015), as amended, is hereby further amended to read as follows (matter added by amendment is in {+italics+}; matter deleted by amendment is in [-strikethrough-]):\n\n(See attached for amendments)\n\nEnd",
+ "certified_version": "",
+ "sha256": "6e6f4b9c9f6f1835cb3ed4adc3563ef6325c0b05c37cbb1153232660aa8ed16a"
+}

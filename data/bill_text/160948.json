@@ -1,0 +1,33 @@
+{
+ "file_number": "160948",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2016",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting vending on both sides of the 200-400 block of West Allegheny Avenue between N. 2nd Street and N. 5th Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2868472&GUID=81D0BCC2-3AD4-463B-8712-0DCBD8596CE3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16094801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4884123&GUID=45741217-3C25-4D65-865E-FFF6D72F6BBE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by prohibiting vending on both sides of the 200-400 block of West Allegheny Avenue between N. 2nd Street and N. 5th Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n{+(.395) The south side of West Allegheny Avenue between N. 2nd Street and N. 5th Street; and the north side of West Allegheny Avenue between N. 2nd Street and N. 3rd Street.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "db5bcbe8c9727b6ee4ed0eb715e69cf0f16503980a0539c92c249f67d8b36e6c"
+}

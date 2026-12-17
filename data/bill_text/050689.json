@@ -1,0 +1,28 @@
+{
+ "file_number": "050689",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Establishing a parking regulation on Catharine street, north side, 11th street to 12th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229517&GUID=3A73A5B9-E216-43B0-8D63-C2A80B3B0AAE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05068900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194311&GUID=C257982F-DBE9-40FB-BC64-E65B6FD88F2B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Catharine street, north side, 11th street to 12th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nCatharine street, north side, 11th street to 12th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a3ccdb9848499833639925025b933e666d285a6dd9ca97beec8c769f3b46a14a"
+}

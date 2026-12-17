@@ -1,0 +1,34 @@
+{
+ "file_number": "260164",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes and the removal of travel lanes on portions of Ridge Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7940533&GUID=CF38FFCD-FA87-4A56-992B-C0E4BE20B82B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26016400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15301931&GUID=B1A4C555-C765-40A6-B431-FBDE722D4E93"
+  },
+  {
+   "name": "CertifiedCopy26016400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15650656&GUID=9D2A19F8-5DF2-4293-94FF-596579D94A5E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes and the removal of travel lanes on portions of Ridge Avenue, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-700. BICYCLE LANES\n\n* * *\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to construct a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Ridge Avenue northbound, from Grakyn Lane to Bells Mill Road, and the removal of a travel lane within the same limits.+}\n\n{+(*) Ridge Avenue southbound, from Grakyn Lane to Cathedral Road, and the removal of a travel lane within the same limits.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_____________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ae30d917bd096703469bf360c1700cf91ddc474144935c14486bc6e651a2818b"
+}

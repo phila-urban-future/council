@@ -1,0 +1,31 @@
+{
+ "file_number": "070469",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, relating to \"Zoning and Planning\", by amending Chapter 14-1400, entitled \"Parking and Loading Facilities\", by exempting mechanical access parking garages from certain requirements, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231525&GUID=CFA0B169-BB5C-432B-9684-3F1F427CD61F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07046900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196242&GUID=31A73FC1-805E-4482-830D-1A5A89F6AA3F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1402",
+  "14-1403"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: NewCenturySchlbk;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: NewCenturySchlbk;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, relating to \"Zoning and Planning\", by amending Chapter 14-1400, entitled \"Parking and Loading Facilities\", by exempting mechanical access parking garages from certain requirements, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 14-1400 of The Philadelphia Code, relating to \"Parking and Loading Facilities\", is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1400. PARKING AND LOADING FACILITIES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-1402. Parking in Residential Districts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Area Per Parking Spaces.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(b) The provisions of paragraphs §14-1402(4)(a), (.1) and (.2) above shall not apply in connection with a mechanical-access parking garage, as defined in Section 406.3.2 of the Philadelphia Building Code.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-1403. Parking in Commercial Districts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Area of Parking Space.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(b) The provisions of paragraphs §14-1403(3)(a) and (.1) above shall not apply in connection with a mechanical-access parking garage, as defined in Section 406.3.2 of the Philadelphia Building Code.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9e30955e9cce688c03e41157768e7b1a6fea2c1a354883b1a5eaa581079de0f8"
+}

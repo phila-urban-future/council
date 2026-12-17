@@ -1,0 +1,28 @@
+{
+ "file_number": "090192",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Renaming and designating the park located at the intersection of Germantown Avenue, York Street, and N. 8th Street as the \"Danny Boyle Community Park\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233378&GUID=58AF58E2-AD33-4279-8CE2-E3262138AA0E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09019200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198124&GUID=7F8C10B3-AE11-46F2-824D-15E3F54E2E2F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating the park located at the intersection of Germantown Avenue, York Street, and N. 8th Street as the \"Danny Boyle Community Park\".\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The park located at the intersection of Germantown Avenue, York Street, and N. 8th Street is hereby renamed and designated as the \"Danny Boyle Community Park.\"\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d01d7f224bb1018e73e78bb76de035e4fc298fdb19080b94055716627356e310"
+}

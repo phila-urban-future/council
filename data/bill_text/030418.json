@@ -1,0 +1,30 @@
+{
+ "file_number": "030418",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2003",
+ "title": "Amending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" by authorizing City employee payroll deductions for payments to the administrator of any City-approved program under which City employees may make pre-tax payment of certain qualified transportation expenses as authorized under Section 132 of the Internal Revenue Code, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227275&GUID=EA78C862-15D5-4009-80EF-DE2F4ABAD553&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03041800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199041&GUID=8C782BE9-C5D4-4BD6-8329-9C74423538D6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-203 of The Philadelphia Code, entitled Payroll Deductions, by authorizing City employee payroll deductions for payments to the administrator of any City-approved program under which City employees may make pre-tax payment of certain qualified transportation expenses as authorized under Section 132 of the Internal Revenue Code, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-203 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-203. Payroll Deductions.\n\r\n\n* * *\n\r\n\n\r\n\n(4) Payroll deductions may be authorized by City employees for:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(aa) The administrator of any City-approved program under which City employees may make pre-tax payment of certain qualified transportation expenses as authorized under Section 132 of the Internal Revenue Code.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4aa15389b40328b9a2745988f18829a6998384cb128fd0eba70e820197d3e196"
+}

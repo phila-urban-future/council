@@ -1,0 +1,38 @@
+{
+ "file_number": "060766",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2006",
+ "title": "Amending Chapter 19-1500 of The Philadelphia Code, entitled \"Wage and Net Profits Tax,\" and Chapter 19-2800 of The Philadelphia Code, entitled \"Pennsylvania Intergovernmental Cooperation Authority Tax on Wages and Net Profits,\" by excluding certain tuition reduction benefits from the definition of taxable compensation, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230839&GUID=0BAAE49F-BD12-4BDA-94B8-876F866B4FD3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 06076601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195784&GUID=668940F5-866E-43A0-9386-0E4816922923"
+  },
+  {
+   "name": "CertifiedCopy06076601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195859&GUID=0BB86EF4-F8F1-4729-8340-8D80BE3FBFA1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1501",
+  "19-2802"
+ ],
+ "sections_cited": [],
+ "n_additions": 17,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1500 of The Philadelphia Code, entitled “Wage and Net Profits Tax,” and Chapter 19-2800 of The Philadelphia Code, entitled “Pennsylvania Intergovernmental Cooperation Authority Tax on Wages and Net Profits,” by excluding certain tuition reduction benefits from the definition of taxable compensation, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-1500. WAGE AND NET PROFITS TAX.\n\n* * *\n\n§19-1501. Definitions.\n\n(8) Salaries, Wages, Commissions and Other Compensation. All salaries, wages, commissions, bonuses, incentive payments, fees and tips that may accrue or be received by an individual, whether indirectly or through an agent and whether in cash or in property, for services rendered, but excluding:\n\n* * *\n\n{+(g) Certain tuition benefits, as follows:+}\n\n{+(.1) Qualified tuition reduction benefits.+}\n\n{+(.2) Tuition benefits that:+}\n\n{+(A) Are provided to its employees by a not-for-profit healthcare system and its not-for-profit affiliates that are wholly (100%) owned and controlled, directly or indirectly, by a not-for-profit university; and+}\n\n{+(B) Would qualify as qualified tuition reduction benefits if such not-for-profit healthcare system and its not-for-profit affiliates were part of such university.+}\n\n{+(.3) Reimbursements by an employer of an employee’s educational expenses relating to education required by the employer to maintain the employee’s employment status or compensation level, including any education required by the Commonwealth to retain a professional license or certification relating to the employee’s position. The employer must certify any such requirement in such manner as the Department shall determine.+}\n\n{+(.4) For purposes of this subsection (g), the following definition applies:+}\n\n{+(A) Qualified tuition reduction benefits. As defined in § 117(d) of the Internal Revenue Code (26 U.S.C.A § 117(d)), as amended from time to time.+}\n\n* * *\n\nCHAPTER 19-2800. PENNSYLVANIA INTERGOVERNMENTAL COOPERATION\n\nAUTHORITY TAX ON WAGES AND NET PROFITS\n\n* * *\n\n§ 19-2802. Definitions.\n\n* * *\n\n(11) Salaries, Wages, Commissions and Other Compensation. All salaries, wages, commissions, bonuses, incentive payments, fees and tips that may accrue or be received by an individual, whether indirectly or through an agent and whether in cash or in property, for services rendered, but excluding:\n\n* * *\n\n{+(g) Certain tuition benefits, as follows:+}\n\n{+(.1) Qualified tuition reduction benefits.+}\n\n{+(.2) Tuition benefits that:+}\n\n{+(A) Are provided to its employees by a not-for-profit healthcare system and its not-for-profit affiliates that are wholly (100%) owned and controlled, directly or indirectly, by a not-for-profit university; and+}\n\n{+(B) Would qualify as qualified tuition reduction benefits if such not-for-profit healthcare system and its not-for-profit affiliates were part of such university.+}\n\n{+(.3) Reimbursements by an employer of an employee’s educational expenses relating to education required by the employer to maintain the employee’s employment status or compensation level, including any education required by the Commonwealth to retain a professional license or certification relating to the employee’s position. The employer must certify any such requirement in such manner as the Department shall determine.+}\n\n{+(.4) For purposes of this subsection (g), the following definition applies:+}\n\n{+(A) Qualified tuition reduction benefits. As defined in § 117(d) of the Internal Revenue Code (26 U.S.C.A § 117(d)), as amended from time to time.+}\n\nSECTION 2. Effective date. This Ordinance hall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2a71e57628ad8691f05b9eab83483f7c7afe2025102e34f3adf0ccea8ef4c106"
+}

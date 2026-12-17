@@ -1,0 +1,30 @@
+{
+ "file_number": "070050",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing and directing the revision of lines and grades on a portion of City Plan No. 323 by striking from the City Plan and vacating the southwesterly most 10 feet of Hegerman Street and reserving and placing on the City Plan a right-of-way for drainage purposes, water main purposes, gas main purposes and public utility purposes in the portion of former Hegerman Street being stricken and vacated under authority of this ordinance, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231106&GUID=D625786D-7951-411C-85B1-995453B7D7EE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07005000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195913&GUID=857914E0-34C1-4868-A82D-727BFDFC6995"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-405"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing and directing the revision of lines and grades on a portion of City Plan No. 323 by striking from the City Plan and vacating the southwesterly most 10 feet of Hegerman Street and reserving and placing on the City Plan a right-of-way for drainage purposes, water main purposes, gas main purposes and public utility purposes in the portion of former Hegerman Street being stricken and vacated under authority of this ordinance, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-405 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is authorized and directed to revise the lines and grades on a portion of City Plan No. 323 by:\n\r\n\n\r\n\n(a) Striking from the City Plan and vacating the southwesterly most 10 feet of Hegerman Street.\n\r\n\n\r\n\n(b) Reserving and placing on the City Plan a right-of-way for drainage purposes, water main purposes, gas main purposes and public utility purposes in the portion of former Hegerman Street being stricken and vacated under authority of this Ordinance.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4eb4d27d2cc2b1e4b1593060337346445299d7b9536d1f04a16a5a3fcc4e468b"
+}

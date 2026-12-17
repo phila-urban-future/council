@@ -1,0 +1,30 @@
+{
+ "file_number": "060244",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/25/2006",
+ "title": "Amending Chapter 22-300 of The Philadelphia Code, entitled \"Retirement Benefits,\" by amending Section 22-306, entitled \"Retirement and Survivorship Benefit Options,\" by providing for benefits to be paid to certain trusts for disabled children, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230317&GUID=856B3651-A8D0-4CAE-BF21-BFB3BFB2BD15&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06024400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194765&GUID=B5E60541-21F6-4C1E-A5F1-1665FB25149F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-306"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 22-300 of The Philadelphia Code, entitled \"Retirement Benefits,\" by amending Section 22-306, entitled “Retirement and Survivorship Benefit Options,” by providing for benefits to be paid to certain trusts for disabled children, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 22-300 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 22-300. RETIREMENT BENEFITS.\n\n* * *\n\n§22-306. Retirement and Survivorship Benefit Options.\n\n(1) Election of options. Any member may at any time prior to retirement elect in writing one of the following options pursuant to which retirement benefits and survivorship benefits will be paid.\n\n* * *\n\nOption 4 - With respect to a member of Plan D, Plan J or Plan X only, the retired member will receive retirement benefits in the form of an annuity for life. If the retired member elected this option or dies without having elected any option, one-half of the amount of the member’s retirement benefit, without reduction, shall be paid to the member’s surviving spouse, provided that they were married at least two (2) years before retirement or the date on which a separated member became eligible to apply for retirement benefits.\n\nUpon the death of the surviving spouse, or if there is no surviving spouse who qualifies under the previous paragraph, the retirement benefit shall be paid to the dependent children, either natural or adopted, of the deceased member until each child attains age eighteen (18) or, if any such child remains dependent because of physical or mental infirmity, the duration of the infirmity. If there is no eligible child, the retirement benefit shall be paid to the dependent parent or parents of the deceased. {+Upon election of the member at any time during the member’s life, any benefit otherwise payable after the member’s death to a child who remains dependent at the time of the member’s death because of physical or mental infirmity may instead be paid to a trust for the benefit of that child, so long as the trust meets the following conditions:+}\n\n{+(a) The beneficiary of the trust shall be irrevocable no later than the date of the election or death of the member, whichever occurs first,+}\n\n{+(b) The trust must be a valid trust under Pennsylvania law or would be but for the fact that there is no trust corpus,+}\n\n{+(c) The trust must be irrevocable,+}\n\n{+(d) The beneficiaries of the trust must be identifiable from the trust instrument,+}\n\n{+(e) A copy of the trust must be provided to the Pension Board within thirty (30) days of the date of the member's submission of the document designating the trust as a survivor, and+}\n\n{+(f) In the case of an annual benefit to be paid monthly \"for life\" under this Ordinance, the determining life shall be the lifetime of the irrevocable beneficiaries of the trust.+}\n\nIf there is no surviving spouse, dependent child or parent who qualifies, and the member dies before receiving retirement benefits equal to his or her member contributions, the balance shall be paid to the member’s beneficiary.\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5ca1bbac37609d8bea60569ddf92834ecc14ecdb3c865a14250a45c69d6721e6"
+}

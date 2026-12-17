@@ -1,0 +1,28 @@
+{
+ "file_number": "030712",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/4/2003",
+ "title": "Authorizing the construction of a sewer and appurtenant work, required to alleviate unsanitary conditions, in a portion of McCallum Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227569&GUID=F9256CAD-7314-46C1-9B64-6B3B965D1EB8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03071200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199096&GUID=5F455D82-A43F-40D1-BCEB-B232265ED403"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of a sewer and appurtenant work, required to alleviate unsanitary conditions, in a portion of McCallum Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a sanitary sewer and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide a public sanitary sewer, in the following location:\n\r\n\n\r\n\nMcCallum Street from Lincoln Drive to Westview Avenue.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bf90f7e96e74c9a6fa7a8a97e69e05c20dc440ba8729f46fba92b297c40925a5"
+}

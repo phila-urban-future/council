@@ -1,0 +1,34 @@
+{
+ "file_number": "260458",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/4/2026",
+ "title": "Amending Section 17-103 of The Philadelphia Code, entitled “Bonds Relating to Procurement Contracts” to amend requirements related to performance and payment bonds on certain contracts and providing for disclosure and monitoring of the bond acquisition cost, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8006949&GUID=136652B3-8D94-4FBC-8E7C-3C46157AE009&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26045800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15471709&GUID=47552CEC-A045-4BA5-92A2-DED7D47720C3"
+  },
+  {
+   "name": "CertifiedCopy26045800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15652010&GUID=8878BF1D-1C24-441D-889D-BBD4F1590581"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-103"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 6,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 17-103 of The Philadelphia Code, entitled “Bonds Relating to Procurement Contracts” to amend requirements related to performance and payment bonds on certain contracts and providing for disclosure and monitoring of the bond acquisition cost, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 17-103 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 17-103. Bonds Relating to Procurement Contracts.\n\n(1) The Procurement Department, with the consent of the Law Department, may permit the reduction of a contractor’s bond or the substitution of a new bond in smaller amount whenever a contractor has satisfactorily performed [his] {+the contractor’s+} basic obligation to perform duties of maintenance or repair as to work done or goods supplied.\n\n(2) [Labor and Materials] {+Performance and Payment Bonds+}. The Procurement Department shall, in accordance with the {+Act of December 20, 1967, P.L. 869 (8 P.S. § 191 et seq., as amended)+} [Acts of June 22, 1931, P.L. 880 and P.L. 881, 53 P.S. §§ 523 et seq.,] require [labor and materials bonds] performance and payment bonds, or such other financial security as allowed by the Act, before work is commenced under any contract for the construction, erection, installation, completion, alteration, repair, or addition to, any public work or improvement of any kind where the amount of the contract is in excess of [one] {+five+} thousand dollars [($1,000).] {+($5,000)+}.\n\n{+(3) Disclosure and Monitoring of Bond Acquisition Costs. Prospective bidders shall disclose the cost for the acquisition of the performance and payment bonds. The Procurement Department shall collect, maintain, and analyze information provided by bidders about bond costs.+}\n\nEnd",
+ "certified_version": "0",
+ "sha256": "3273773a5ec371b77b50251b37fb7aa72f3c9c079791fa383c3382a93bfcf35c"
+}

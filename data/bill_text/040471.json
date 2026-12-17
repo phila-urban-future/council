@@ -1,0 +1,34 @@
+{
+ "file_number": "040471",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/3/2004",
+ "title": "Amending Chapter 12-900 of the Philadelphia Code entitled \"Parking Regulations and Penalties\" specifically Section 12-917 entitled \"Valet Parking Zones\" by amending subsection \"(6)\" relating to off-street parking of vehicles and also amending Section 12-2809 entitled \"Civil Penalties and Costs\" by increasing the fine for violation of section 12-917(6) and amending the title of the same.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228197&GUID=93484F98-14E4-4296-BEF3-D97FD94A12D5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04047101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7187404&GUID=89D1970A-5C11-4283-A2BF-2BFD962CE735"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809",
+  "12-917"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-900 of the Philadelphia Code entitled Parking Regulations and Penalties specifically Section 12-917 entitled Valet Parking Zones by amending subsection (6) relating to off-street parking of vehicles and also amending Section 12-2809 entitled Civil Penalties and Costs by increasing the fine for violation of section 12-917(6) and amending the title of the same.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\r\n\n\r\n\n§12-917. Valet Parking Zones.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(6) Valet parking operators must expeditiously remove vehicles from the valet parking zone [to] {+and must park all vehicles in+} a licensed off-street parking facility.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 12-2800 ADMINISTRATIVE ADJUDICATION OF PARKING VIOLATIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n§12-2809. Civil Penalties and Costs.\n\r\n\n\r\n\n12-917(6) [$25.00] {+$100+}\n\r\n\nOvertime Valet Zone{+; Off-Street Parking+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e4cbcaf0a4f3e6ee7c6fefb2b1c37e0c737d94f50a89b925ad33db8ab2bbaf9c"
+}

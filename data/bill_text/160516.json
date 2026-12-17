@@ -1,0 +1,40 @@
+{
+ "file_number": "160516",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Henry Avenue, Coulter Street, School House Lane, Wissahickon Avenue, and Lincoln Drive, and certain areas of land located within an area bounded by Henry Avenue, Warden Drive, Calumet Street, Merrick Street, Gypsy Lane, and School House Lane. Further to adopt the Master Plan for Philadelphia University; and approving various construction projects.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2732862&GUID=4DEDFA46-2163-448E-9AC2-280282F9A174&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "160516 - Exhibit Set, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4486211&GUID=B760D74D-3E7F-48EE-A9CD-5973473BCE53"
+  },
+  {
+   "name": "Bill No. 16051601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4486212&GUID=EBF5A0E3-C8AE-4C52-AC3A-DFEEF7BA9135"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106",
+  "14-304",
+  "14-510",
+  "14-704"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Henry Avenue, Coulter Street, School House Lane, Wissahickon Avenue, and Lincoln Drive, and certain areas of land located within an area bounded by Henry Avenue, Warden Drive, Calumet Street, Merrick Street, Gypsy Lane, and School House Lane. Further to adopt the Master Plan for Philadelphia University; and approving various construction projects.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Lincoln Drive, Wissahickon Avenue, School House Lane, The Oak Road, Midvale Avenue, Cresson Street and Gypsy Lane, from the existing zoning designations indicated on Maps “A1” and “A2” set forth below to the zoning designations indicated on Maps “B1” and “B2” set forth below.\n\nSECTION 2. Pursuant to Section 14-304(4) of The Philadelphia Code, the master plan for the Institutional (Special Purpose) District for Philadelphia University is hereby adopted and various construction projects are approved, as set forth in attached Exhibit “A”, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference; provided, however, that nothing in this Ordinance or approval is intended to supersede the requirements of Section 14-510 (Wissahickon Watershed Overlay District) or Section 14-704(2) (Steep Slope Protection Ordinance), the requirements of which continue to apply in full.\n\nSECTION 3. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "75630da8bccc889a26cd8ae115b5144d6dbaf5f67097f7dff188ce98e10e0eba"
+}

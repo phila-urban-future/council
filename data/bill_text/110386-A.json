@@ -1,0 +1,34 @@
+{
+ "file_number": "110386-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2011",
+ "title": "Amending Chapter 10-600 of The Philadelphia Code, entitled \"Public Places - Prohibited Conduct,\" by amending Section 10-611, entitled \"Sidewalk Behavior,\" by amending the process to be followed prior to taking coercive action for violations of the Section, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235422&GUID=E35BD218-C5FF-4FB1-B339-A5162DCB22AC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy110386-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202163&GUID=1A19222F-61B4-44CA-8277-1198F2608DE6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-611"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: MetaNormal-Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-600 of The Philadelphia Code, entitled Public Places - Prohibited Conduct, by amending Section 10-611, entitled Sidewalk Behavior, by amending the process to be followed prior to taking coercive action for violations of the Section, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 10-611 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§10-611. Sidewalk Behavior.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Enforcement.\n\r\n\n\r\n\n(a) [No] {+Except as set forth in §10-611(7)(e), no+} law enforcement officer shall issue a notice of violation or take any coercive action against any person in violation of this Section, unless, prior to issuing such notice or taking such action, the officer or his or her designated representative:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(e) The provisions of §10-611(7)(a) shall not apply to disorderly conduct in violation of 18 Pa. C.S. § 5503.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nItalics indicated new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6488801835234d1c15c499f8b5e2d3f3c64a89e0aa49bd2a8eddc3699cf9a655"
+}

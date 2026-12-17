@@ -1,0 +1,36 @@
+{
+ "file_number": "181000",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2018",
+ "title": "Amending Bill No. 180163-A (approved June 21, 2018), entitled \"An Ordinance to adopt a Fiscal 2019 Capital Budget.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3756188&GUID=FEC93CAA-2003-4C53-8310-CAA3DAC1AB13&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "181000 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6792180&GUID=ACB74FD4-41A8-4F87-B529-6256FB8FC887"
+  },
+  {
+   "name": "Bill No. 18100000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6792188&GUID=208B97A8-0083-4F39-9BF2-B6D01FC0B73D"
+  },
+  {
+   "name": "CertifiedCopy18100000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6956642&GUID=537B1B2F-F882-49C0-81AC-1D5EA724F4AD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 1,
+ "strike_runs": 1,
+ "markup": "Title\n\nAmending Bill No. 180163-A (approved June 21, 2018), entitled “An Ordinance to adopt a Fiscal 2019 Capital Budget.”\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Exhibit “A” to Bill No. 180163-A (approved June 21, 2018) is amended to read as set forth in Exhibit “A” attached hereto.\n\nKey: [-Strikethrough-] denotes deletion.\n\nBold denotes addition.\n\nOnly pages being amended are shown here.\n\nEnd",
+ "certified_version": "",
+ "sha256": "71024b920a7f11a686034e87934d2d9c400ace2b7b2bb5ff318caa63f59aa5e6"
+}

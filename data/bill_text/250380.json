@@ -1,0 +1,30 @@
+{
+ "file_number": "250380",
+ "type": "Bill",
+ "status": "IN COUNCIL",
+ "final_action": "",
+ "title": "Amending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7354299&GUID=6919961C-4F48-4948-A11B-FC97E9CBEDF3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25038000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14124134&GUID=145DFC86-C865-473B-A304-6B77C324E9A3"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1301.1 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-1301.1. Homestead Exclusion.\n\n* * *\n\n(2.4) [Commencing in] {+For+} tax year 2025, [and continuing thereafter,] a homestead exclusion is hereby provided in the amount of one hundred thousand dollars ($100,000).\n\n{+(2.5) Commencing in tax year 2026, and continuing thereafter, a homestead+}\n\n{+exclusion is hereby provided in the amount of one hundred and ten thousand dollars ($110,000).+}\n\n* * *\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "08ea2d614ce0db6c1eae0c1b807daad276950085e0a62861595d4f462395a4ec"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "150010",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/12/2015",
+ "title": "Amending Chapter 17-1600 of The Philadelphia Code, entitled \"Economic Opportunity Plans\", to require that certain Economic Opportunity Plans incorporate the requirements of the First Source Jobs Policy contained in Chapter 17-2000 of The Philadelphia Code; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2141912&GUID=7ADF8320-237E-449C-A284-840547AE0D65&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15001000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3638975&GUID=F3E27A2C-1469-4243-BDF7-797F814B6C2F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1603"
+ ],
+ "sections_cited": [
+  "17-1606",
+  "17-1607",
+  "17-2002"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 17-1600 of The Philadelphia Code, entitled Economic Opportunity Plans, to require that certain Economic Opportunity Plans incorporate the requirements of the First Source Jobs Policy contained in Chapter 17-2000 of The Philadelphia Code; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 17-1600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 17-1600. ECONOMIC OPPORTUNITY PLANS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§17-1603. Economic Opportunity Plan: Contents.\n\r\n\n\r\n\n(1) ***\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(h) First Source Jobs Policy. The plan for any covered project or contract that includes financial assistance reasonably anticipated to exceed $250,000 shall include a statement acknowledging the requirements of the First Source Jobs Policy contained in Chapter 17-2000; and certification from the certifying agency that the recipient of financial assistance has entered into, or has committed to enter into, a First Source Employment Agreement required by Section 17-2002. When signed, such agreement shall be appended to, and made part of, the certified Economic Opportunity Plan. The City department or agency designated as responsible for the implementation and enforcement of the First Source Jobs Policy shall coordinate its efforts with those of the Economic Opportunity Review Committee established in Section 17-1607. Non-compliance with the requirements of the First Source Jobs Policy shall be considered a failure to comply with the provisions of this Chapter, subject to the penalties of Section 17-1606 in addition to any other applicable penalties.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "593ab6c5f39f9847228e3b42d83f122b5ff69c6793377676607ae19f070fca17"
+}

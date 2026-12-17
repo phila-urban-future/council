@@ -1,0 +1,30 @@
+{
+ "file_number": "210903",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by amending Section 14-303(15) to convey standing upon District Councilmembers to file appeals to the courts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5205128&GUID=0F746D49-1AA7-4290-A734-5C10C139A8A5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21090300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9952513&GUID=24D09322-966A-4414-A8AE-A5620EBCE8EC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-303"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by amending Section 14-303(15) to convey standing upon District Councilmembers to file appeals to the courts, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” is amended as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-300. Administration and Procedures\n\n* * *\n\n§ 14-303. Common Procedures and Requirements.\n\n(15) Appeals.\n\n* * *\n\n(b) Appeals to the Courts.\n\n(.1) A final decision made by the Zoning Board or the Commission pursuant to this Zoning Code may be appealed to a Pennsylvania Court of Common Pleas by any aggrieved party, {+by the District Councilmember whose Councilmanic District includes the subject property+} or by City Council pursuant to Act 193 of 2004 (Act of November 30, 2004, P.L. 1523, 53 P.S. § 13131.1.) within 30 days of the decision or such other time as may be provided by law.\n\n* * *\n\nSECTION 2: This Ordinance is effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2526b85bcbc02155e365ad6fb3f50f6a6551eca4df9ea07e0d94994046301db2"
+}

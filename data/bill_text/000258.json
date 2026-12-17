@@ -1,0 +1,32 @@
+{
+ "file_number": "000258",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/8/2000",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds-Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Sovereign Bank, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224695&GUID=88073E9F-0C34-4D4A-B1E1-1D196F95A0AD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00025800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198244&GUID=6B9F2E50-4545-4AAC-B075-95B52062804C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds-Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Sovereign Bank, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-201. City Depositories.\n\r\n\n\r\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following bank or institutions:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(cc) Sovereign Bank+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6a59ea83122609727acdcfe380d031803ba30d892e58f8f1e9943925cdcb6fbe"
+}

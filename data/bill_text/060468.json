@@ -1,0 +1,34 @@
+{
+ "file_number": "060468",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2006",
+ "title": "Authorizing the paving of Epiphany Place, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230541&GUID=1C25EA06-F2B2-46F1-A260-2B04EA210274&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06046800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194718&GUID=E40F384A-7B72-4B70-95C4-C84183BEFB48"
+  },
+  {
+   "name": "CertifiedCopy06046800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195524&GUID=1AAB1433-94D9-4F5F-91F8-461DAE36A678"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Epiphany Place, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Epiphany Place.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Epiphany Place at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the costs thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a178f2080538fed309d680f6666c70c94a02e5612aed7e3c4c9623ba5a7a74f4"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "200209",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2020",
+ "title": "Establishing parking regulations in the vicinity of: Green street and N. 11th street; N. 13th street and Mount Vernon street; Allen street and Germantown avenue; Wallace street and N. 12th street; Lawrence street and Poplar street; Brandywine street and N. 10th street; Berks street and Girard avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4388118&GUID=18CB7BB5-BE86-49F2-B574-BFE3F34D2BA0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20020900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8184130&GUID=BFA1777C-A664-4B62-91B5-9EF1F86C4B7E"
+  },
+  {
+   "name": "CertifiedCopy20020900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8911608&GUID=198A23EA-AE8B-45BB-BA83-00BEF91D3DFF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Green street and N. 11th street; N. 13th street and Mount Vernon street; Allen street and Germantown avenue; Wallace street and N. 12th street; Lawrence street and Poplar street; Brandywine street and N. 10th street; Berks street and Girard avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 5:00 PM\n\nMonday -Friday\n\nExcept RPP #10\n\nGreen street, both sides, N. 11th street to N. 12th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday -Friday\n\nExcept RPP #10\n\nN. 13th street, both sides, Mount Vernon street to Wallace street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday -Sunday\n\nExcept RPP #10\n\nAllen street, north side, Germantown avenue to Hope street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday -Friday\n\nExcept RPP #10\n\nWallace street, both sides, N. 12th street to N. 13th street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n6:00 PM- 12:00 AM\n\nMonday -Sunday\n\nExcept RPP #10\n\nLawrence street, east side, Poplar street to Brown street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Saturday\n\nExcept RPP #10\n\nBrandywine street, north side, N. 10th street to N. 11th street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday -Friday\n\nExcept RPP #10/25\n\nBerks street, both sides, Girard avenue to Wildey street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f5ae280b5b5a31bb7de657a63201b0bbe21db085e7ea80126a4e388374d6a4b6"
+}

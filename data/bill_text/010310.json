@@ -1,0 +1,30 @@
+{
+ "file_number": "010310",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting sidewalk sales on all streets in the area bounded by Girard avenue on the north, Laurel street on the south, Front street on the east, and Third street on the west.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225565&GUID=4AD27EA9-EE54-4F0A-9693-4AF111D23630&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01031000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199231&GUID=0540F779-5BD5-4FA1-9FF9-5E60841BCAF9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting sidewalk sales on all streets in the area bounded by Girard avenue on the north, Laurel street on the south, Front street on the east, and Third street on the west.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No person or vendor shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) The area bounded by Girard avenue on the north, Laurel street on the south, Front street on the east, and Third street on the west, including both sides of the streets making up the boundary of such area.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9fab7650e20c03bdd46977c4761ffb1e9dd330ac96019023078a9f2be1996b41"
+}

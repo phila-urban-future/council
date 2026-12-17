@@ -1,0 +1,33 @@
+{
+ "file_number": "040017",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by amending the definition of \"Net Operating Loss\" with respect to carryforward period for net operating losses.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227743&GUID=843A02D8-66B7-4EE5-BA33-0A64D7997987&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 04001701, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199526&GUID=C9AA6873-A83A-4E71-9CB9-B25B8C9BBE80"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2601"
+ ],
+ "sections_cited": [],
+ "n_additions": 32,
+ "n_deletions": 2,
+ "italic_runs": 39,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by amending the definition of Net Operating Loss with respect to carryforward period for net operating losses.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of the Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n\r\n\n§ 19-2601 Definitions.\n\r\n\n\r\n\nIn addition to the definitions provided in the Act of May 30, 1984, P.L. 345, No. 69, known as the First Class City Business Tax Reform Act, as amended, and Chapter 19-500 of this Title, the following definitions shall apply:\n\r\n\n\r\n\n* * *\n\r\n\nNet Operating Loss.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) {+With respect to losses incurred in taxable years prior to January 1, 2004,+} [A] {+a+} net operating loss incurred in another tax period may be carried over for three tax years{+,+} following the year in which it was incurred. The earliest net loss shall be carried over to the earliest taxable year to which it may be carried.\n\r\n\n\r\n\n{+(3) Commencing with losses incurred in taxable years beginning on or after January 1, 2004, a net operating loss incurred in another tax period may only be carried forward pursuant to the following schedule:+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+Available+}\n\r\n\n\r\n\n\r\n\n{+Taxable Year+}\n\r\n\n{+Carryforward+}\n\r\n\n\r\n\n\r\n\n{+2004+}\n\r\n\n{+2001 - 2003+}\n\r\n\n\r\n\n\r\n\n{+2005+}\n\r\n\n{+2002 - 2004+}\n\r\n\n\r\n\n\r\n\n{+2006+}\n\r\n\n{+2003 - 2005+}\n\r\n\n\r\n\n\r\n\n{+2007+}\n\r\n\n{+2004 - 2006+}\n\r\n\n\r\n\n\r\n\n{+2008+}\n\r\n\n{+2004 - 2007+}\n\r\n\n\r\n\n\r\n\n{+2009+}\n\r\n\n{+2004 - 2008+}\n\r\n\n\r\n\n\r\n\n{+2010+}\n\r\n\n{+2004 - 2009+}\n\r\n\n\r\n\n\r\n\n{+2011+}\n\r\n\n{+2004 - 2010+}\n\r\n\n\r\n\n\r\n\n{+2012+}\n\n{+2013+}\n\n{+2014+}\n\n{+2015 and thereafter+}\n\r\n\n{+2004 - 2011+}\n\n{+2004 - 2012+}\n\n{+2004 - 2013+}\n\nThe prior ten years\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nSECTION 2. This [act] {+Ordinance+} shall apply to losses incurred in taxable years beginning on or after January 1, 2004.\n\r\n\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c5843138866e25d7aac18ccd8d1ccca6daf14988e7260f97d8a7a225ef5be42e"
+}

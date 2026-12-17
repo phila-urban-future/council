@@ -1,0 +1,31 @@
+{
+ "file_number": "020098",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/4/2002",
+ "title": "Authorizing the construction of a water main and appurtenant work in portions of Sigel street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226114&GUID=47A2643A-993E-400B-94B8-E2F0A7CEF5D0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "0",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02009800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198661&GUID=AC699314-407C-497A-AE0D-F90FFBC0B028"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of a water main and appurtenant work in portions of Sigel street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a water main and appurtenant work, in accordance with Chapter 13-300 of The Philadelphia Code, required to provide a public water main, in the following location:\n\r\n\n\r\n\nSigel street from Eleventh street to a dead-end approximately 204 feet west of Eleventh street\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f918f8acba16e76c9a4eda6fb70cc6f07225f5c267d53316d422bf451bed7a9e"
+}

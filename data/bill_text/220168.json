@@ -1,0 +1,34 @@
+{
+ "file_number": "220168",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/26/2022",
+ "title": "Amending Section 2-305 of The Philadelphia Code, entitled “Office of Property Assessment; Chief Assessment Officers; Powers and Duties,” by further providing with respect to the manner in which assessments are determined for certain properties that are subject to resale restrictions; and by providing for additional reporting requirements with respect to such properties; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5465758&GUID=CC377741-A7BA-44ED-91EC-0F328F4F89DE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22016800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10563025&GUID=002F1650-171E-4C80-8C53-3A88FBF0842D"
+  },
+  {
+   "name": "CertifiedCopy22016800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10960000&GUID=D3DD7CDE-8669-41B7-A3C5-688A8703C79E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "2-305"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 2-305 of The Philadelphia Code, entitled “Office of Property Assessment; Chief Assessment Officers; Powers and Duties,” by further providing with respect to the manner in which assessments are determined for certain properties that are subject to resale restrictions; and by providing for additional reporting requirements with respect to such properties; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 2-305 of The Philadelphia Code is amended to read as follows:\n\n§2-305. Office of Property Assessment; Chief Assessment Officer; Powers and Duties.\n\n* * *\n\n(2) Except as Council may ordain from time to time, the Chief Assessment Officer shall:\n\n* * *\n\n(d) Promulgate and make available on the City's official website Assessment Standards and Practices Regulations that with respect to assessments made in calendar year 2011 and thereafter:\n\n(.1) Set forth a methodology for the valuation of properties for taxation purposes. The methodology employed shall be made available to the public, including an explanation of the extent to which the methodology employed conforms to nationally recognized assessment standards such as those approved by the International Association of Assessing Officers (IAAO) for mass appraisals of real property. The Government of the District of Columbia's document \"Appraiser's Reference Materials\", attached as Appendix \"1\", shall serve as a point of reference.\n\n* * *\n\n{+(.b) With respect to properties subject to resale restrictions, the methodology used to calculate actual value shall explicitly provide for consideration of the impact on the actual value of each property subject to the applicable resale restrictions imposed upon the property under federal, state, or local programs and the actual value of the property shall not exceed the resale value permitted by the aforementioned restrictions. All such properties shall be separately identified along with relevant supporting data, documentation, and methodology.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n__________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0e964516e41c82a585d8d24a93079fe63f0e4ea21c2f2231b8a465af5fccbd2e"
+}

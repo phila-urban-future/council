@@ -1,0 +1,28 @@
+{
+ "file_number": "110075",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Authorizing the construction of a sewer and appurtenant work, required to alleviate unsanitary conditions in a portion of Asbury Terrace.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235111&GUID=BCBDD2D2-D1C1-4DCE-B6F1-93048A6E1AE5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10077500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201888&GUID=4FCA1E40-4091-4E82-A279-13334907930B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of a sewer and appurtenant work, required to alleviate unsanitary conditions in a portion of Asbury Terrace.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewers to alleviate unsanitary conditions, in the following locations:\n\r\n\n\r\n\n800 Block of Asbury Terrace.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "686b5fe9c6f1e816a0e5072ae9aff1ac1708c35bc906952ec205712657a04a19"
+}

@@ -1,0 +1,37 @@
+{
+ "file_number": "210672",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/9/2021",
+ "title": "Amending Section 9-207 of The Philadelphia Code, entitled “Motor Vehicle Repairs,” to prohibit the use of City streets for the sale or storage of motor vehicles, and revising penalties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5143662&GUID=58D7A68B-FFA2-475D-92CE-F960A8695F39&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 21067201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10310662&GUID=CAADBE65-B4A7-493A-B615-A6ED8023FDD4"
+  },
+  {
+   "name": "CertifiedCopy21067201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10429711&GUID=741F4C18-1AC0-4097-8292-D386EC21D28D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-207"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-207 of The Philadelphia Code, entitled “Motor Vehicle Repairs,” to prohibit the use of City streets for the sale or storage of motor vehicles, and revising penalties, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-207 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\n{+CHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.+}\n\n* * *\n\n§ 9-207. Motor Vehicle [Repairs] {+Repair, Sale or Temporary Placement on City Streets+}.\n\n(1) Prohibitive Conduct. No person who owns, operates or controls or who is employed in the business of repairing motor vehicles shall use any portion of City sidewalks or streets{+, including parking spaces,+} for the repair{+, sale or temporary placement+} of motor vehicles. {+The prohibitions of this Section apply whether or not the person engaged in such conduct is lawfully authorized or licensed to repair vehicles.+}\n\n(2) Exemptions. The provisions of this Section shall not apply to emergency road service performed more than 500 feet from premises used for the repair of motor vehicles.\n\n(3) Penalty. The penalty for violation of this Section shall be a fine of [fifty dollars ($50)] {+three hundred dollars ($300) per vehicle, per day+}, plus costs.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "ebf09d772445e0eafdccf9f94f7921cc76c5ce1c76a41f617556f0433d128a69"
+}

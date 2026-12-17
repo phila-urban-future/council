@@ -1,0 +1,31 @@
+{
+ "file_number": "070678",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/25/2007",
+ "title": "Regulating the direction of movement of traffic on 30th Street between Market Street to Walnut Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231733&GUID=9887AF19-D70B-41A4-8ECC-A5EFBE3416D1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07067801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196652&GUID=FDC7246B-BB21-4FE9-BA77-10EB87FEBBBE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: TimesNewRomanPSMT;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: TimesNewRomanPSMT;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on 30th Street between Market Street to\n\r\n\nWalnut Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following two-way regulation is hereby established:\n\r\n\n\r\n\n30th Street between Chestnut Street and Walnut Street two-way northbound and southbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect ninety (90) days after becoming law\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2afd46abaf46b1a9332de2fd4334000b060aac162b0dd6d131eb0a82d884e3a7"
+}

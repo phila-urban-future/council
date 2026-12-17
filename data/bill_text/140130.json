@@ -1,0 +1,30 @@
+{
+ "file_number": "140130",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, by amending Section 9-212 relating to newsstands by prohibiting newsstands in the area bounded by Spring Garden Street, Broad Street, Callowhill Street, and 16th Street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1673664&GUID=F70728A7-9F1F-4FC0-B0A4-309BAC6BED86&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14013000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2927553&GUID=AA2679E0-0835-4F13-BCC2-2020139CC965"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, by amending Section 9-212 relating to newsstands by prohibiting newsstands in the area bounded by Spring Garden Street, Broad Street, Callowhill Street, and 16th Street; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-212. Newsstands.\n\r\n\n* * *\n\r\n\n\r\n\n(4) Location of Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(e) There shall be no newsstand in the following locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.10) The area bounded by the north side of Spring Garden Street, the south side of Callowhill Street, the east side of Broad Street, and the west side of 16th Street. Any newsstand licensed to operate within this area prior the enactment of this provision shall be exempt;+}\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c0a4e0ddd9f948a795ebbb13b541863ec49264d2e5f8dd79098d4b26c90307ba"
+}

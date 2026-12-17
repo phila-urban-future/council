@@ -1,0 +1,31 @@
+{
+ "file_number": "070366",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Section 14-102, entitled \"Definitions,\" and creating a new Section 14-114 of The Philadelphia Code, entitled \"Sustainable Zoning,\" to require certain buildings to have a green roof, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231422&GUID=251AAED0-51AB-40C5-A567-83F611EB697A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07036600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196196&GUID=D8BB91AE-B98B-4D73-9F87-EE3FF7C8A65E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-102",
+  "14-114"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by amending Section 14-102, entitled “Definitions,” and creating a new Section 14-114 of The Philadelphia Code, entitled “Sustainable Zoning,” to require certain buildings to have a green roof, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\nSECTION 1. Section 14-102 of The Philadelphia Code, entitled “Definitions,” is hereby amended to add the following definitions, the existing definitions to be renumbered accordingly:\n\n§14-102. Definitions.\n\nIn Chapters 14-100 through 14-1800 inclusive, the following general definitions shall apply: In this section, the following definitions apply:\n\n* * *\n\n{+( ) Building Area. The greatest horizontal area of a building above grade within the outside surface of exterior walls.+}\n\n{+* * *+}\n\n{+( ) Eligible Roof Top Space. The total space on top of a building available to support a Green Roof, as certified by a structural engineer.+}\n\n* * *\n\n{+( ) Green Roof. An addition to a roof that supports living vegetation and includes a synthetic, high quality waterproof membrane, drainage layer, soil layer and light weight medium plants.+}\n\n* * *\n\nSECTION 2. A new Section 14-114 of The Philadelphia Code, entitled “Sustainable Zoning”, is hereby enacted, to read as follows:\n\n{+§14-114. Sustainable Zoning.+}\n\n{+(1) A building occupying a minimum Building Area of 90,000 square feet shall have a Green Roof that covers at least 75% of the eligible roof top space, regardless of the class of district where the building is located.+}\n\n{+(2) No variance shall be granted from this Section except where the denial of a variance would affect an unconstitutional taking.+}\n\nSECTION 3. Effective Date. This Ordinance shall take effect immediately upon final approval.\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2c06b8cfcaf01edc51fc23c80ffa1378106c490c030f036a99bb627c2d0d03a8"
+}

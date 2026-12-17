@@ -1,0 +1,28 @@
+{
+ "file_number": "070201",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/3/2007",
+ "title": "Establishing a no truck parking regulation on Robbins Avenue, between Algard Street and Cottage Street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231257&GUID=13D62CEE-E266-4476-854D-88E201A6808F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07020100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196233&GUID=F5D0A1DC-5A38-4215-A760-E2293BCB78A7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Robbins Avenue, between Algard Street and Cottage Street, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nRobbins Avenue between Algard Street and Cottage Street, both sides.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b99250c38e704511c882201bc8e23a525b723731aea8cf60afaa3bdcf36fed5d"
+}

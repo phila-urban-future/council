@@ -1,0 +1,33 @@
+{
+ "file_number": "000164",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Amending Title 10 of the Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity,\" prohibiting concealed identities in certain instances.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224601&GUID=D88483FF-520E-4F91-83C0-1B5EF7D03CFE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00016401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198221&GUID=728866DA-73AC-48A6-8E4B-A3976C855FDB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-612"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 10 of the Philadelphia Code, entitled Regulation of Individual Conduct and Activity, prohibiting concealed identities in certain instances.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 10 of the Philadelphia Code, entitled Regulation of Individual Conduct and Activity, is amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 10-600 PUBLIC PLACES - PROHIBITED CONDUCT\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§10-612 Concealed Identities.+}\n\r\n\n\r\n\n{+(1) No person shall, with the specific intent to intimidate or threaten another person, or with the specific intent to hide one's identity during the commission of unlawful activity, wear a mask, hood, or other device or means of hiding, concealing, or covering any portion of the face for the purpose of concealing their identity on public property or private property in this City without the express written permission of the owner or occupier of the property.+}\n\r\n\n\r\n\n{+(2) This Section shall not be construed to punish constitutionally protected speech.+}\n\r\n\n\r\n\n{+(3) A person who violates this Section shall be fined not less than $75.00.+}\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2441e193ea4b4a0db691e785621fa52828a2eb25224cb900a59bb4685109f513"
+}

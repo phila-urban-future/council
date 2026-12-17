@@ -1,0 +1,35 @@
+{
+ "file_number": "210509",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by creating a new Chapter 12-3500, entitled “Personal Delivery Devices,” to regulate the operation of Personal Delivery Devices within the City of Philadelphia, in certain circumstances, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4967767&GUID=25F30733-578B-4138-B31B-422E380B42FA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21050900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9460170&GUID=72C3C308-0A6B-4614-9E82-BCF2495AA867"
+  },
+  {
+   "name": "CertifiedCopy21050900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9675930&GUID=FFB8E755-375E-4E49-B339-2AF003A731C2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3501",
+  "12-3502"
+ ],
+ "sections_cited": [],
+ "n_additions": 23,
+ "n_deletions": 0,
+ "italic_runs": 37,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by creating a new Chapter 12-3500, entitled “Personal Delivery Devices,” to regulate the operation of Personal Delivery Devices within the City of Philadelphia, in certain circumstances, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: Title 12 of The Philadelphia Code, entitled “Traffic Code,” is amended as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\n{+CHAPTER 12-3500. Personal Delivery Devices+}\n\n* * *\n\n{+§ 12-3501 Definitions.+}\n\n{+In this Chapter, the following definitions apply:+}\n\n{+(1) “Authorized Entity.” Any holder of “PPD authorization,” as that term is defined in 75 Pa.C.S. Section 8511.+}\n\n{+(2) “Commissioner.” The Commissioner of the Department of Streets, or Commissioner of Streets’ designee.+}\n\n{+(3) “Hazard.” A potential for harm to person or property.+}\n\n{+(4) “Personal Delivery Device” or “PDD.” As defined in 75 Pa.C.S. Section 8511, a ground delivery device that: (1) is manufactured for transporting cargo or goods; (2) is operated by a driving system that allows remote or autonomous operation, or both; and (3) weighs 550 pounds or less without cargo or goods.+}\n\n{+§ 12-3502 Operation of Personal Delivery Devices in the Right-of-Way.+}\n\n{+(1) Consistent with 75 Pa.C.S. Section 8517, no authorized entity may operate a+}\n\n{+PPD on the Right-of-Way unless such authorized entity has provided notice to the Commissioner of the authorized entity’s intent to operate the PDD in Philadelphia at least thirty (30) days prior to the date on which the authorized entity intends to begin such operations. Such notice shall specify, at a minimum:+}\n\n{+(a) The areas of Philadelphia the authorized entity intends to operate the PDD.+}\n\n{+(b) Sufficient information concerning the PDD and the areas of Philadelphia that+}\n\n{+the authorized entity intends to operate the PPD for the Department to evaluate whether the operation of the PDD constitutes a hazard, including information relevant to the Department’s determination+}\n\n{+(2) The Department is authorized to prohibit the operation of a PDD in any part of+}\n\n{+the Right-of-Way where the Department determines that the operation of such PDD constitutes or would constitute a hazard after consultation with the appropriate authorized entity or entities.+}\n\n{+(3) In making a determination under subsection (2), the Department shall+}\n\n{+consider the following factors, as applicable:+}\n\n{+(a) Whether any condition of or on the Right-of-Way has or reasonably has+}\n\n{+the potential to cause injury to persons or property when used by a PDD.+}\n\n{+(b) Whether any characteristics of the PDD reasonably has the potential to cause injury to persons or property when used on the Right-of-Way, including but not limited to: the PDD’s equipment, operation, safety features, maintenance, crash-worthiness, weather-related precautions, or cargo, or the authorized entity’s fleet size.+}\n\n{+(c) Such other similar factors as the Department determines are appropriate to evaluate whether operation of PDD generally, or a particular PDD, would constitute a hazard in a particular area of the Right-of-Way.+}\n\n(4) {+The Commissioner shall provide notice to all authorized entities affected by a determination made by the Department under subsection (2).+}\n\n{+(5) The Department is authorized to promulgate regulations to interpret and implement this Chapter 12-3500.+}\n\nSECTION 2: This Ordinance is effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "799fd54da8bb79200cde8c0e3a54763bc691ea67fc4edb5d79b0c27a75bf4807"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "010314",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2001",
+ "title": "Establishing a parking regulation on Green street, both sides, Third street to Fourth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225569&GUID=06E7A02B-05C3-41D1-8922-6D5390D9C8BA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01031400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198490&GUID=8B7DBCE0-CE57-4E5B-8F44-1A1E48E7FC81"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Green street, both sides, Third street to Fourth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to Midnight\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nGreen street, both sides, Third street to Fourth street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7a55ce4e2e33d3bf317098d9d28dbe1b33c176b1e30c60d79933d6ec42aadf20"
+}

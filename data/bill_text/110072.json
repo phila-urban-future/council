@@ -1,0 +1,34 @@
+{
+ "file_number": "110072",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/14/2011",
+ "title": "Amending Section 20-606 of The Philadelphia Code, entitled \"Board of Ethics,\" by further providing for administrative adjudication, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235108&GUID=53A6B7D0-8AEB-455D-868D-F5E129660C81&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11007200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201917&GUID=8FDA6942-502C-435B-B1DB-673A912C8576"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-606"
+ ],
+ "sections_cited": [
+  "10-102",
+  "10-109",
+  "20-612"
+ ],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 20-606 of The Philadelphia Code, entitled Board of Ethics, by further providing for administrative adjudication, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 20-606 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\n§ 20-606. Board of Ethics.\n\r\n\n\r\n\n(1) Powers and Duties.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(h) Adjudication. The Board shall, by regulation, provide for adjudication of alleged violations of [this Chapter,] {+this Chapter; or Section 10-102, 10-105 or 10-107 of the Home Rule Charter (relating to City Officers and Employees; Gratuities; and Political Activities);+} insuring {+in each case+} that notice and an opportunity to be heard are provided prior to any final decision by the Board. If the Board finds that there has been a violation of this Chapter it may impose penalties pursuant to Section 20-612. {+If the Board finds that there has been a violation of Section 10-102, 10-105 or 10-107 of the Charter, it may impose penalties pursuant to Section 10-109 of the Charter (relating to Penalties), provided that no penalty set forth in Section 10-109 other than a monetary penalty shall be issued in an adjudication under this subsection (h)+}. Findings and decisions of the Board on any actions taken by the Board shall be final and there shall be no further appeal other than to court as provided by law.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1e3d747aa665d4a5e33f6831784d155827981eef93a22743cd96687b38a5b044"
+}

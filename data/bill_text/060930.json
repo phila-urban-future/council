@@ -1,0 +1,32 @@
+{
+ "file_number": "060930",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/22/2007",
+ "title": "Regulating the direction of movement of traffic on Cederbrook Avenue between Phil-Ellena Street to Greenwood Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231003&GUID=FD7EACCE-8798-4863-BAED-CEBF96EA3AB7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06093000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195799&GUID=C25BC067-51AE-4458-9ABB-91D966F0436B"
+  },
+  {
+   "name": "CertifiedCopy06093000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196032&GUID=6D031C85-8B0A-4F3C-AFD2-178148C78A3C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on Cederbrook Avenue between Phil-Ellena Street to Greenwood Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following one way regulation is hereby established:\n\r\n\n\r\n\nCEDARBROOK AVENUE, FROM PHIL-ELLENA STREET TO GREENWOOD STREET, WESTBOUND.\n\r\n\n\r\n\nSection 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3a86090cfa52f6ec28432ff3beb82b4e159ce616b84cffa1b16c1b54e9f8fcb1"
+}

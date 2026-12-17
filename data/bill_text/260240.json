@@ -1,0 +1,32 @@
+{
+ "file_number": "260240",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/7/2026",
+ "title": "Removing the parking lane and prohibiting stopping on the south side of Cinnaminson Street, from Mitchell Street to Pechin Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7955675&GUID=13CC980F-9CE9-4664-A085-908A5A0BE09C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26024000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15333074&GUID=9B66E882-7D22-4785-BFD4-BE19F8BC3D6E"
+  },
+  {
+   "name": "CertifiedCopy26024000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15518310&GUID=C9FFED3A-888D-49C8-B74D-0ADA4286CCD6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRemoving the parking lane and prohibiting stopping on the south side of Cinnaminson Street, from Mitchell Street to Pechin Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nRemoval of the parking lane and prohibition of all stopping on the south side of Cinnaminson Street, from Mitchell Street to Pechin Street.\n\nSECTION 2. This Ordinance shall take effect upon placement of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d0d3667624d8b013952873111cad7c3ab8e438a3a8e25c2298847b181f2302ab"
+}

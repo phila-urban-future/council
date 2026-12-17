@@ -1,0 +1,35 @@
+{
+ "file_number": "060776",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "11/16/2006",
+ "title": "Confirming the appointment of Stella M. Tsai, Esquire as a member of the Board of Ethics, to serve in the term ending November 16, 2007.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230849&GUID=1C24F8C3-1D98-4D6A-805C-65AB9843162C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Resolution No. 06077601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195707&GUID=72DFE6DC-008E-416E-B298-998048317C62"
+  },
+  {
+   "name": "Resolution No. 06077601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195745&GUID=DA01526D-B5C4-49AC-80B3-702839AC6B6B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\ntitle\n\r\n\nThis is the tile\n\r\n\nbody\n\r\n\nThis is the body",
+ "certified_version": "",
+ "sha256": "b2f2ac83a6e40cc964e9e7b2ea9ac661e7e96e1e3a3e2023a9afbdaeda1fd933"
+}

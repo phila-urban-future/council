@@ -1,0 +1,31 @@
+{
+ "file_number": "070275-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2007",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled \"Health Code,\" by adopting certain provisions of the National Fire Protection Association Standard on Fire Department Occupational Safety and Health Program, NFPA 1500, related to hearing protection measures for Firefighters and Paramedics, with amendments thereto, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231331&GUID=37AD6834-72D4-46D3-AA18-7567811AD7CB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy070275-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196701&GUID=B34F76E1-8C30-4661-B2F3-041191DD2C4D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 1,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 6 of The Philadelphia Code, entitled Health Code, by adopting certain provisions of the National Fire Protection Association Standard on Fire Department Occupational Safety and Health Program, NFPA 1500, related to hearing protection measures for Firefighters and Paramedics, with amendments thereto, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Additions to the Code made by this ordinance are set forth herein in Bold. Deletions from the Code made by this Ordinance are set forth in [-Strikethrough-].\n\r\n\n\r\n\nSection 2. Title 6 of The Philadelphia Code, entitled Health Code, is hereby amended to read as follows:\n\r\n\n\r\n\nTitle 6. Health Code.\n\r\n\nChapter 6-400. Miscellaneous Standards and Requirements.\n\r\n\nChapter 6-401. Occupational and Industrial Hygiene.\n\r\n\n\r\n\n* * * * *\n\r\n\n(3) Hearing Protection for Firefighters and Paramedics.\n\r\n\n\r\n\n(a) The City of Philadelphia shall provide hearing protection that must be used by all Fire Department members operating or riding on fire apparatus and subject to noise in excess of 85 dBA.\n\r\n\n\r\n\n(b) The City of Philadelphia shall provide hearing protection that must be used by all Fire Department members when exposed to noise in excess of 85 dBA that is caused by power tools or equipment, other than in situations where the use of such protective equipment would create an additional hazard to the user.\n\r\n\n\r\n\n(c) Hearing protective equipment provided pursuant to this section shall be limited to ear muffs that provide effective sound attenuation and rapid donning, and that are equipped with built-in speakers and volume controls to enable radio and intercom communications.\n\r\n\n\r\n\n(d) The Fire Department shall engage in a hearing conservation program to identify and reduce or eliminate potentially harmful sources of noise in the work environment.\n\r\n\n\r\n\nSection 3. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "79eb8dfb85aef362d944e69b3aaf92c564e93855be232d25767e3cc37dc6b352"
+}

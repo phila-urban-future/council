@@ -1,0 +1,39 @@
+{
+ "file_number": "200016",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/27/2020",
+ "title": "Amending Section 19-1508 of The Philadelphia Code, entitled “Refunds and Forgiveness for Poverty Income,” to revise the tax rate, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4314033&GUID=C1246253-66A2-40FE-99A0-C4CF6007E626&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20001600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8033450&GUID=87F4C653-8508-40CE-8467-A143B8B6A91F"
+  },
+  {
+   "name": "CertifiedCopy20001601",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8200247&GUID=B14D1FA4-8452-435E-9701-452F6369F193"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1508"
+ ],
+ "sections_cited": [
+  "19-1502"
+ ],
+ "n_additions": 17,
+ "n_deletions": 2,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1508 of The Philadelphia Code, entitled “Refunds and Forgiveness for Poverty Income,” to revise the tax rate, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1508 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-1508. Refunds and Forgiveness for Poverty Income.\n\n(1) {+Low Income Residents.+}\n\n{+(a)+} Beginning with the calendar year January 1, 2015 through December 31, 2015, and for each calendar year [thereafter,] {+through June 30, 2020,+} the rate of tax imposed on Low Income Residents under § 19-1502(1)(a) and (2)(a) shall be one half of one percent (0.5%) less than the rate of tax imposed upon Residents during such periods.\n\n{+(b) Beginning January 1, 2020, the rate of tax imposed on Low Income Residents under § 19-1502(1)(a) (tax on salaries, wages, etc.) shall be as follows:+}\n\n{+(.1) From January 1, 2020, through June 30, 2020: 1.8712%.+}\n\n{+(.2) For the fiscal year July 1, 2020, through June 30, 2021, and thereafter: zero.+}\n\n{+(c) Beginning January 1, 2020, the rate of tax imposed on Low Income Residents under § 19-1502(2)(a) (tax on net profits) shall be as follows:+}\n\n{+(.1) For the calendar year January 1, 2020, through December 31, 2020, and thereafter: zero.+}\n\n(2) {+Low Income Non-Residents.+}\n\n{+(a)+} Beginning with the calendar year January 1, 2015 through December 31, 2015, and for each calendar year [thereafter,] {+through June 30, 2020,+} the rate of tax imposed on Low Income Non-Residents under § 19-1502(1)(b) and (2)(b) shall be one half of one percent (0.5%) less than the rate of tax imposed upon Non-Residents during such periods.\n\n{+(b) Beginning January 1, 2020, the rate of tax imposed on Low Income Non-Residents under § 19-1502(1)(b) (tax on salaries, wages, etc.) shall be as follows:+}\n\n{+(.1) From January 1, 2020, through June 30, 2020: 2.9481%.+}\n\n{+(.2) For the fiscal year July 1, 2020, through June 30, 2021, and thereafter: 1.50%; provided that, this rate shall be reduced to zero when the tax imposed pursuant to Chapter 19-2800 (“Pennsylvania Intergovernmental Cooperation Authority Tax on Wages and Net Profits”) expires.+}\n\n{+(c) Beginning January 1, 2020, the rate of tax imposed on Low Income Non-Residents under § 19-1502(2)(b) (tax on net profits) shall be as follows:+}\n\n{+(.1) For the calendar year January 1, 2020, through December 31, 2020, and thereafter: 1.50%; provided that, this rate shall be reduced to zero when the tax imposed pursuant to Chapter 19-2800 (“Pennsylvania Intergovernmental Cooperation Authority Tax on Wages and Net Profits”) expires.+}\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "c1082d2731593764c8b469bd260332d20a8691972edf896bdb256855ded51403"
+}

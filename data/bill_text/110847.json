@@ -1,0 +1,45 @@
+{
+ "file_number": "110847",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2011",
+ "title": "To amend the Institutional Development District Master Plan of the Aria Health System - Torresdale Campus (formerly Frankford Hospital), located at 10800 Knights Road, by allowing for the construction of a building addition to be used for emergency and outpatient services.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235884&GUID=AA81A9DC-674B-4ADF-AE5B-C8A8F106945B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "110847 - Exhibit A.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202374&GUID=3226027A-3524-424C-ADD6-AA4874B539B1"
+  },
+  {
+   "name": "110847 - EOP and Letter, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202402&GUID=D5A048B0-E5D8-44B6-ABE6-9A288BF6E7BC"
+  },
+  {
+   "name": "Bill No. 11084701, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202403&GUID=0C7AEC13-D914-472B-8894-1DE29580D6FE"
+  },
+  {
+   "name": "CertifiedCopy11084701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202487&GUID=4080DF2E-B43F-490B-918A-4E73FC28431A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1107"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of the Aria Health System - Torresdale Campus (formerly Frankford Hospital), located at 10800 Knights Road, by allowing for the construction of a building addition to be used for emergency and outpatient services.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-1107(c) of The Philadelphia Code, The Institutional Development District Master Plan of the Aria Health System - Torresdale Campus (formerly Frankford Hospital) is hereby amended by allowing for the construction of a 5-story structure to be used for emergency and outpatient services, as set forth in attached Exhibit A, which is on file with the Chief Clerk's Office, and a copy of which is attached hereto for reference.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6de2c09d721319a5a50621bc85a19406fee1b00d5a84cf21c8903ef7449664b3"
+}

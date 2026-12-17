@@ -1,0 +1,30 @@
+{
+ "file_number": "070336",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by adding a new Section, entitled \"Prohibited Possession, Sale and Transfer of Firearms by Persons Subject to Protection From Abuse Orders.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231392&GUID=BE8B300C-757E-4E67-92DD-A0D81A8C49CD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07033600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196187&GUID=6FF56EB9-F577-4516-8480-0AD29D24CC68"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-835"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-800 of The Philadelphia Code, entitled “Safety,” by adding a new Section, entitled “Prohibited Possession, Sale and Transfer of Firearms by Persons Subject to Protection From Abuse Orders.”\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-800 of The Philadelphia Code, entitled “Safety,” is amended by adding a new Section 10-835 to read as follows:\n\n§10-835. Prohibited Possession, Sale and Transfer of Firearms by Persons Subject to Protection From Abuse Orders.\n\n(a) Prohibitions Relating to Acquiring or Purchasing Firearms. No person who is the subject of an active protection from abuse order, issued pursuant to 23 Pa. C.S.A. §6108 (relating to relief), shall acquire or purchase any firearm during the period of time in which the order is in effect. This prohibition shall terminate upon the expiration or vacation of an active protection from abuse order.\n\n(b) Prohibitions Relating to Possessing Firearms. No person who is the subject of an active protection from abuse order, issued pursuant to 23 Pa. C.S.A. §6108 (relating to relief), shall possess, use, control, manufacture or obtain a license to possess, use, control or manufacture any firearm during the period of time in which the order is in effect. This prohibition shall terminate upon the expiration or vacation of an active protection from abuse order.\n\n(c) Permissible Transfers to Eligible Persons. A person who is prohibited from possessing, using, controlling or manufacturing a firearm under paragraph (b) shall have a reasonable period of time, not to exceed 72 hours from the date such protection from abuse order takes effect, in which to sell or transfer that person's firearms to another eligible person who is not a member of the prohibited person's household. All sales and transfers by prohibited persons under this subsection shall be reported to the Police Department within 24 hours of each sale or transfer.\n\n(d) Hearings. Within seventy-two (72) hours after service of a temporary protection from abuse order arising out of an ex parte proceeding conducted pursuant to 23 Pa. C.S.A. §6107(b), a person subject to such temporary order shall have the right to petition the Philadelphia Court of Common Pleas for an emergency hearing to challenge the application of this Section to such person. The filing of a petition for an emergency hearing shall act to toll the time limitations imposed under subsection (c).\n\n(e) Penalties. The penalty for violation of this Section shall be a fine of not more than three hundred dollars ($300.00), or imprisonment of not more than ninety (90) days, or both. The fine may be imposed through the confiscation of the illegally obtained or possessed firearm by the City of Philadelphia Police Department, said weapon to be melted down or rendered inoperable thereafter.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a1aa9e2ce65d8914834ce20d36699a50dbd21cd68cf6f7dcdb13bdce7f3ad683"
+}

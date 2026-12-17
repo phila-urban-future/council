@@ -1,0 +1,32 @@
+{
+ "file_number": "190098",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Establishing a parking regulation on 13th street, west side, Master street to Jefferson street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3862031&GUID=68409A7E-1152-4AFE-9970-5E195A97B0E9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19009800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7042642&GUID=34A38FD1-BFFD-47E1-AAF1-F8F8558501FF"
+  },
+  {
+   "name": "CertifiedCopy19009800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7554042&GUID=9CCCF32F-8291-45BC-90DB-69ECFF5121FF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on 13th street, west side, Master street to Jefferson street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 8:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #30\n\n13th street, west side, Master street to Jefferson street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "e10c95c5b90ca00aa6ae15848e8adf3119607f7fa65ade90114d736333f33d81"
+}

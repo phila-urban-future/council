@@ -1,0 +1,30 @@
+{
+ "file_number": "160114",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by amending Section 19-1303, entitled \"Discounts and Additions to Tax,\" by revising the discount percentage for real estate taxes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2569338&GUID=CA525D90-7855-4A74-A4DA-A121946A0BB3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16011400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4247392&GUID=74FEA966-5ED5-481B-80E5-8075B2E231F3"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "aTitle\nAmending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by amending Section 19-1303, entitled \"Discounts and Additions to Tax,\" by revising the discount percentage for real estate taxes, under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n* * *\n\n§19-1303. Discounts and Additions to Tax.\n\nUnless otherwise provided by special ordinance:\n\n(1) Upon all real estate taxes paid up to and including the last day of February of the year in which such taxes shall be assessed and payable, or within twenty (20) days of the date of mailing of the tax bill, a discount of [one percent (1%)] one-half percent (1/2 %) shall be allowed.\n\nSECTION 2. Effective Date. This Ordinance shall take effect 30 days after it becomes law.\n\n______________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "655e19e8f7d92c83645dcc9ae05390c260453b71215f9fca5a07171d0f3bb972"
+}

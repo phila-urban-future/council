@@ -1,0 +1,28 @@
+{
+ "file_number": "180817",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Establishing parking regulations in the vicinity of: 16th street and Oxford street; Aspen street and 25th street; Aspen street and 23rd street; Aspen street and 24th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3682212&GUID=DC12F5B6-80B2-4E2F-896D-1CA0F588126A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18081700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6730145&GUID=6457E7BF-6F0D-4F44-A2F8-E3C43912EC7F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: 16th street and Oxford street; Aspen street and 25th street; Aspen street and 23rd street; Aspen street and 24th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\n16th street, both sides, Oxford street to Cecil B. Moore avenue.\n\nTwo Hour Parking\n\n8:00 AM– 11:00 PM\n\nMonday – Sunday\n\nExcept RPP# 17\n\nSECTION 2. The following parking regulation is hereby established:\n\nAspen street, both sides, 25th street to 26th street.\n\nFour Hour Parking\n\n8:00 AM– 8:00 PM\n\nMonday – Friday\n\nExcept RPP# 17\n\nSECTION 3. The following parking regulation is hereby established:\n\nAspen street, south side, 23rd street to a point 150 feet east of 23rd street.\n\nTwo Hour Parking\n\n8:00 AM– 8:00 PM\n\nMonday – Sunday\n\nExcept RPP# 17\n\nSECTION 4. The following parking regulation is hereby established:\n\nAspen street, both sides, 24th street to 25th street.\n\nTwo Hour Parking\n\n8:00 AM– 8:00 PM\n\nMonday – Friday\n\nExcept RPP# 17\n\nEnd",
+ "certified_version": "",
+ "sha256": "876c58b56c20843cc6adf9e2ccf8b872c98c7a20e7b4de592ce51164feaf0bb1"
+}

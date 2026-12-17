@@ -1,0 +1,32 @@
+{
+ "file_number": "030558",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-1200 of The Philadelphia Code (\"Posting of Temporary Signs\"), by amending Section 10-1207 (\"Penalties\") to revise the penalties applicable to the unlawful posting and placement of temporary signs, posters and stickers; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227415&GUID=AEE8BD20-1921-4B6D-B72C-1F005BC64385&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03055800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199488&GUID=DED10307-038A-4419-A361-3C9CAB99CE06"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-1207"
+ ],
+ "sections_cited": [
+  "10-1202"
+ ],
+ "n_additions": 5,
+ "n_deletions": 6,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-1200 of The Philadelphia Code (“Posting of Temporary Signs\"), by amending Section 10-1207 (\"Penalties\") to revise the penalties applicable to the unlawful posting and placement of temporary signs, posters and stickers; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-1200 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 10-1200. POSTING OF TEMPORARY SIGNS.\n\n* * *\n\n§10-1207. Penalties.\n\n(1) Any person who erects signs, stickers or posters in a manner contrary to the provisions of this Chapter [, except subsection 10-1202(6), shall upon summary conviction,] {+shall+} be subject to a fine or penalty not exceeding [fifty (50) dollars] {+three hundred (300) dollars.+}\n\n(2) [Any person who violates subsection 10-1202(6) shall be subject to a fine of not more than three hundred (300) dollars.] The erection of each individual sign, sticker or poster in violation of [subsection 10-1202(6)] {+this Chapter+} shall constitute a separate offense for which a separate penalty may be imposed.\n\n(3) Repeat Offenders. A person who violates, on more than one occasion, any provision of this Chapter [, except Section 10-1202(6),] shall be guilty of a separate offense of Repeat Violation, and for each such Repeat Violation, shall be subject to a fine of not more than {+three hundred (300) dollars.+} [fifty (50) dollars, or imprisonment for not more than thirty (30) days, or both. Any person who violates, on more than one occasion, Section 10-1202(6) of this Chapter, shall be guilty of a separate offense of Repeat Violation, and for each such Repeat Violation, shall be subject to a fine of not more than three hundred (300) dollars, or imprisonment for not more than ninety (9|10�13|) days, or both] A person shall be guilty of a Repeat Violation regardless whether the second or subsequent violation occurs before or after a judicial finding of a first or previous violation. Each violation, after the first, shall constitute a separate Repeat Violation offense.\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "419740ad9199c02d902f6004ebb831e47d08a967be3c383c3dee0591e32371d0"
+}

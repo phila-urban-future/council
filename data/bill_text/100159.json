@@ -1,0 +1,33 @@
+{
+ "file_number": "100159",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2010",
+ "title": "Amending Chapter 21-1100 of The Philadelphia Code, entitled \"Community Development,\" by amending Section 21-1108, entitled \"Economic Development,\" to increase the percentage of funds that must be allocated to economic development, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234301&GUID=9595BEDB-D644-4505-A7D3-B78E2D7101E1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10015901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201433&GUID=64058B76-9330-4D12-9BFC-E58D9426BFD5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1108"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 21-1100 of The Philadelphia Code, entitled \"Community Development,\" by amending Section 21-1108, entitled \"Economic Development,\" to increase the percentage of funds that must be allocated to economic development, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 21-1100 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 21-1100. COMMUNITY DEVELOPMENT.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§21-1108. Economic Development.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(6) At least five percent (5%) of the annual Community Development Block Grant entitlement as provided by the federal department of Housing and Urban Development shall be allocated to economic development for mixed-use projects on or around commercial corridors.+}\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect beginning in Fiscal Year 2012, with the submission of the Year 37 Consolidated Plan.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9bda4bf1f3b845f8a6ab63718ea726c8b36eb93baf77c8142e3a9ed558886457"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "190939",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by providing an exception to the vending prohibition encompassing the vicinity of the intersection of Lindbergh boulevard and 84th street, all under certain terms and conditions",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4249512&GUID=F43BD350-543F-4A8C-BAD0-335C27922ACA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19093900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7919507&GUID=B3B43E26-BB9B-4966-B09B-18F61A988B86"
+  },
+  {
+   "name": "CertifiedCopy19093900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8006824&GUID=81ABBBEF-014C-438F-B284-23FE53F8AB94"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by providing an exception to the vending prohibition encompassing the vicinity of the intersection of Lindbergh boulevard and 84th street, all under certain terms and conditions\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§ 9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n(.368) Within the area beginning on the north corner at the intersection of 65th street and Elmwood avenue, thence extending southeastward along 65th street to Eastwick avenue; thence extending southward along Eastwick avenue to Lindbergh boulevard; thence extending southward along Lindbergh boulevard to 70th street; thence extending southward along 70th street to Holstein avenue; thence extending southward by Holstein avenue to Bartram avenue; thence extending westward along Bartram avenue to 86th street; thence extending northwestward along 86th street (extended) to the city boundary; thence extending northward along the city boundary to Elmwood avenue (extended); thence extending northeastward along Elmwood avenue (extended to the first mentioned point and place of beginning; including both sides of any street bounding this area{+, with the exception of vending of fresh fruits and vegetables in the vicinity of the northeast corner of the intersection of Lindbergh boulevard and 84th street+}.\n\nSECTION 2. This Ordinance will take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5d9e323af255a132a8235ddb4aa4f47b37458bb233dd9f6fd1679ee1226ec9ff"
+}

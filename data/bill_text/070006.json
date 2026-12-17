@@ -1,0 +1,30 @@
+{
+ "file_number": "070006",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1605 of The Philadelphia Code, entitled \"Regulated Uses,\" by adding \"Licensed Gaming Facilities\" as a regulated use, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231062&GUID=16FCFC71-3B88-40F1-86CA-F4337542B546&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07000600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195885&GUID=4EA8A040-E97E-4281-B807-891EE2AFB8E9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1605"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Ssection 14-1605 of The Philadelphia Code, entitled Regulated Uses, by adding Licensed Gaming Facilities as a regulated use, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-1605. Regulated Uses.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(v) \"Licensed Gaming Facility.\" Any facility as authorized by the Commonwealth of Pennsylvania, pursuant to 4 Pa. C.S., Part II, the Pennsylvania Race Horse Development and Gaming Act.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) The following uses are designated as regulated uses:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(s) Licensed Gaming Facilities.+}\n\r\n\n\r\n\n* * *\n\r\n\n__________________________\n\r\n\nExplanation\n\r\n\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f05b98989fae767cd185575ad9da9a73cac97abdafb2d074e8343cc9e9a569b7"
+}

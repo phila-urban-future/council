@@ -1,0 +1,28 @@
+{
+ "file_number": "130384",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/14/2013",
+ "title": "Authorizing the termination of parking regulations on Buist Avenue, from 69th Street to 68th Street, south side.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1426311&GUID=A68F428C-3453-4820-B869-4A7C38947005&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13038400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2745965&GUID=1DA1169F-D36D-4C05-8CBF-1CC3579729D8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the termination of parking regulations on Buist Avenue, from 69th Street to 68th Street, south side.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulations, currently in effect are hereby\n\r\n\nterminated:\n\r\n\n\r\n\nTWO HOUR PARKING\n\r\n\n(EXCLUDING SATURDAY AND SUNDAY)\n\r\n\n8:00 A.M. - 7:00 P.M.\n\r\n\n\r\n\nBuist Avenue, from 69th Street to 68th Street, south side.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "96d6ee73fd97dc6496239e63372dc9435e33597e46ef2b5decc60fb777935995"
+}

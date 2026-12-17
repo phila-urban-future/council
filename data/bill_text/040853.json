@@ -1,0 +1,30 @@
+{
+ "file_number": "040853",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2004",
+ "title": "Amending Section 9-204 of The Philadelphia Code relating to Sidewalk Vendors in Center City to prohibit propulsion of growers' and producers' stands by internal combustion engine at farmers' markets, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228579&GUID=82643ACF-381A-4716-96BA-6A083BA2E821&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04085300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194973&GUID=68225AB9-D448-4536-9D4D-C89F01EF3CDE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-204 of The Philadelphia Code relating to Sidewalk Vendors in Center City to prohibit propulsion of growers' and producers' stands by internal combustion engine at farmers' markets, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-204 of The Philadelphia Code, relating to Sidewalk Vendors in Center City is amended to read as follows:\n\r\n\n\r\n\n§9-204. Sidewalk Vendors in Center City.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(13) Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Design and Maintenance of Stands. Growers and producers selling products at a farmers' market shall be exempt from the provisions of §9-204(9) relating to permitted stand designs and required stand maintenance. All growers' and producers' stands must:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.4) provide at least a twenty (20) gallon capacity trash storage receptacle; and\n\r\n\n\r\n\n{+(.5) not be propelled by an internal combustion engine.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "727cbeb4b84602db8c3a9bb04cd8309aed156826164a45827bfca54bd8328bc1"
+}

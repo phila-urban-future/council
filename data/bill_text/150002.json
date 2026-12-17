@@ -1,0 +1,32 @@
+{
+ "file_number": "150002",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements\", by revising the list of City depositories; under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2141904&GUID=4598328F-B43C-4BB3-B900-02282673DBFA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15000200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3457949&GUID=E8E8DDE4-8162-4EF9-BBED-1DB7146DE038"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 4,
+ "n_deletions": 5,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by revising the list of City depositories; under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, On July 26, 2013, the City of Philadelphia filed suits against nine major banks including Bank of America and Citibank for their manipulation of the London Interbank Offer Rate (LIBOR), which artificially suppressed its returns on interest rate swap agreements; and\n\r\n\n\r\n\nWHEREAS, The complaint says, As a result of this conduct, municipal entities like the City of Philadelphia were paid lower amounts during the life of their swaps, and they were subjected to huge — and sometimes devastating — financial penalties when they terminated the investments, which were artificially inflated by defendants' misconduct; and\n\r\n\n\r\n\nWHEREAS, Council does not believe the City of Philadelphia should deposit or invest taxpayer funds in these institutions who have conspired to manipulate rates and defraud our institutions; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-201. City Depositories.\n\r\n\n\r\n\r\n\nPursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n\r\n\n(a) Wells Fargo Bank, N.A.;\n\r\n\n\r\n\n(b) PNC Bank, N.A.;\n\r\n\n\r\n\n(c) United Bank of Philadelphia;\n\r\n\n\r\n\n(d) TD Bank, National Association;\n\r\n\n\r\n\n(e) Citizens Bank;\n\r\n\n\r\n\n[(f) Bank of America;]\n\r\n\n\r\n\n[(g)] {+(f)+} Republic First Bank;\n\r\n\n\r\n\n[(h) Citibank, N.A.;]\n\r\n\n\r\n\n[(i)] {+(g)+} Bank of New York Mellon;\n\r\n\n\r\n\n[(j)] {+(h)+} U.S. Bank.\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "798fcd5606eae3aa6b9af91a20b7988b48f8bf7a0a6a46464006aaad6e3e9be5"
+}

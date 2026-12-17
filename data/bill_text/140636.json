@@ -1,0 +1,28 @@
+{
+ "file_number": "140636",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on the 5600 to 7200 blocks of Rising Sun Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1906043&GUID=1C99F35C-0212-457A-8182-93379D55C587&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14063600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3257288&GUID=B7B1FEC3-25C3-4646-AC30-CCF4A8F50163"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on the 5600 to 7200 blocks of Rising Sun Avenue, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING\n\r\n\n\r\n\nThe 5600 to 7200 blocks of Rising Sun Avenue, both sides.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5d03af683c1ebfc0c7c4995cdfb809040288a0f4f540ba074e81932e4f1bb1c5"
+}

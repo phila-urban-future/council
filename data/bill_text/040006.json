@@ -1,0 +1,30 @@
+{
+ "file_number": "040006",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/26/2004",
+ "title": "Amending Title 9 of The Philadelphia Code by amending Section 9-205 (Sidewalk Sales), by prohibiting vending on certain portions of Chester Avenue, Kingsessing Avenue, 53rd Street and 54th Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227732&GUID=8CAB09F9-C802-4721-B058-3905F424F459&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04000600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194994&GUID=E8D6AAB3-DAD3-4F63-8D84-A4E5B7CEC6B1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code by amending Section 9-205 (Sidewalk Sales), by prohibiting vending on certain portions of Chester Avenue, Kingsessing Avenue, 53rd Street and 54th Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) Chester Avenue, both sides, between 52nd and 54th Streets;+}\n\r\n\n\r\n\n{+( ) Kingsessing Avenue, both sides, between 53rd and 54th Streets;+}\n\r\n\n\r\n\n{+( ) 53rd Street, both sides, between Chester and Kingsessing Avenues;+}\n\r\n\n\r\n\n{+( ) 54th Street, both sides, between Chester and Kingsessing Avenues.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7084eaf83458f5b5e27cd479bd96c7108c4b4012a13b87919b308e27f2522b80"
+}

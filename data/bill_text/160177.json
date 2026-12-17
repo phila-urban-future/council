@@ -1,0 +1,30 @@
+{
+ "file_number": "160177",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 14-300 of The Philadelphia Code, entitled \"Administration and Procedures,\" by adding certain provisions regarding Registered Community Organizations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2595908&GUID=D187ED0E-CACC-4EA5-8D67-37E67DDCDDA9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16017700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4290264&GUID=22DE0984-B970-4F90-A329-8A2A407224CF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-303"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 14-300 of The Philadelphia Code, entitled “Administration and Procedures,” by adding certain provisions regarding Registered Community Organizations, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 14-300 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-300. ADMINISTRATION AND PROCEDURES.\n\n* * *\n\n§ 14-303. Common Procedures and Requirements.\n\n* * *\n\n(11A) Registered Community Organizations.\n\nAn organization that seeks recognition as a Registered Community Organization (“RCO”) for purposes of § 14-303(12) (“Neighborhood Notice and Meetings”) must first register with the Commission in accordance with the provisions of this § 14-303(11A).\n\n* * *\n\n{+(f) The Commission is authorized to promulgate regulations to implement the provisions of this § 14-303(11A). Such regulations shall include standards of conduct concerning the operation of RCOs. Upon a determination by the Commission that an organization has failed to operate within such standards of conduct, the Commission may, in accordance with its regulations, suspend or revoke an organization’s RCO registration.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "584e4135fd858cec8f4e715e274d841223623c386d5218e2537fb5f1d4526ae3"
+}

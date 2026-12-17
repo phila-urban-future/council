@@ -1,0 +1,31 @@
+{
+ "file_number": "161056",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9 of Subcode \"A\" (The Philadelphia Administrative Code) of Title 4 of The Philadelphia Code (The Philadelphia Building Construction and Occupancy Code), entitled \"Fees,\" and Chapter 14-1000 of The Philadelphia Code, entitled \"Historic Preservation,\" to provide for fees for review by the Historical Commission of certain permit and other applications and requests for approvals; and requiring reporting on fees collected; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2898502&GUID=CA84754D-E55D-4A71-8C8B-281FCCBB7736&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16105600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4820952&GUID=14130688-F440-4200-AA00-BA70932F6966"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1009",
+  "A-902"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9 of Subcode “A” (The Philadelphia Administrative Code) of Title 4 of The Philadelphia Code (The Philadelphia Building Construction and Occupancy Code), entitled “Fees,” and Chapter 14-1000 of The Philadelphia Code, entitled “Historic Preservation,” to provide for fees for review by the Historical Commission of certain permit and other applications and requests for approvals; and requiring reporting on fees collected; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9 of Subcode A of Title 4 of The Philadelphia Code is amended to read as follows:\n\nTITLE 4. THE PHILADELPHIA BUILDING\n\nCONSTRUCTION AND OCCUPANCY CODE\n\n* * *\n\nSUBCODE \"A\" (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\n* * *\n\nCHAPTER 9\n\nFEES\n\n* * *\n\nSECTION A-902 BUILDING, FUEL GAS AND MECHANICAL CODE FEES\n\nA-902.1 General: Fees for permits, appeals, certificates and administrative services related to activity regulated by the Building, Fuel Gas and Mechanical Codes, {+and for reviews pursuant to Chapter 14-1000 (“Historic Preservation”),+} shall be as set forth in this Section.\n\nA-902.2 Construction: Permit fees for new construction, additions, alterations, demolition, occupancy and repairs shall be as set forth in Sections A-902.2.1, except as otherwise specified in Sections A-902.2.2 through A-902.2.10. {+Fees for Historical Commission review in connection with permitting for new construction, additions, alterations and demolition shall be as set forth in Section A-902.2.11.+}\n\n* * *\n\n{+A-902.2.11 Historical Commission Review. The fee for Historical Commission review in connection with permitting for new construction, additions, alterations and demolition shall be 25% of the amount of the associated building or demolition permit, provided that the minimum fee shall be $50.00 and the maximum fee shall be $10,000.00, and further provided that such amount shall be rounded to the next lower $5.00 increment.+}\n\n{+Exceptions:+}\n\n{+1. Where construction or demolition work is limited to the interior portion of a building, and no public interior portion of the building has been designated as historic under this Chapter, the fee shall be 50.00, provided that if the cost of the construction or demolition work is $10,000.00 or less there shall be no fee.+}\n\n{+2. The fee shall be waived when an exemption is granted pursuant to subsection 14-1005(6)(e)(.7) based in part on the financial circumstances of the applicant.+}\n\n{+3. Applications seeking a determination that the building, structure, site, or object cannot be used for any purpose for which it is or may be reasonably adapted under subsection 14-1005(6)(d) in connection with an application for a demolition permit shall be subject to a surcharge fee of $10,000.00, in addition to the review fee under the this Section.+}\n\n* * *\n\nSECTION 2. Chapter 14-1000 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 14-1000. HISTORIC PRESERVATION.\n\n* * *\n\n{+§ 14-1009. Fees.+}\n\n{+(1) Historical Commission reviews of permits for new construction, additions, alterations and demolition construction shall be subject to the fees set forth in Chapter 9 of Subcode “A” (The Philadelphia Administrative Code) of Title 4 (The Philadelphia Building Construction and Occupancy Code).+}\n\n{+(2) No approval shall be considered final until the designated fee has been paid.+}\n\n{+(3) The Director of Finance or his designee shall by September 1 of each year submit to the Mayor, with a copy to the President and Chief Clerk of Council, a written report summarizing the fees collected for Historical Commission review in connection with permitting for each of the following categories in the previous fiscal year, along with the total number of fee payers in each category: new construction; additions and alterations; and demolition.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "403d793ba80999445e8faf0c42c06abd9f395cdf047c96a85afbd7ab9a68dfcd"
+}

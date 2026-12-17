@@ -1,0 +1,30 @@
+{
+ "file_number": "090666",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2009",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" to prohibit vending on both sides of Aramingo Avenue and within a one block radius on all streets intersecting Aramingo Avenue, between Lehigh Avenue and Duncan Street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233853&GUID=5F42077A-68E7-468E-A2CC-425B31F6925F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09066600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200700&GUID=66B9DEBA-1AA6-4C82-8701-D7AEB89D90CF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" to prohibit vending on both sides of Aramingo Avenue and within a one block radius on all streets intersecting Aramingo Avenue, between Lehigh Avenue and Duncan Street; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9 -205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) Both sides of Aramingo Avenue, between Lehigh Avenue and Duncan Street and within a one block radius on all streets which intersect with Aramingo Avenue between Lehigh Avenue and Duncan Street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+City of Philadelphia+}\n\r\n\n- 2 -",
+ "certified_version": "",
+ "sha256": "a9a54d24ac0063cf8f5b9f234cc0cf2a5ff27c4070fe02f344a0868f3e8c993b"
+}

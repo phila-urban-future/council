@@ -1,0 +1,37 @@
+{
+ "file_number": "120421",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Authorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a parcel of land generally situate at 3129 South 70th Street, for further conveyance, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236397&GUID=DDFF8355-3A17-4D4C-82BF-FCAF9A693468&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "120421 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202896&GUID=B2B9EAFA-5AA5-4906-958F-28362F13BF72"
+  },
+  {
+   "name": "CertifiedCopy12042101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203044&GUID=08749AAC-C039-4165-AEFD-E79AC290F430"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a parcel of land generally situate at 3129 South 70th Street, for further conveyance, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID), a parcel of land generally situate at 3129 South 70th Street, as shown on the map attached here to as Exhibit A, and any improvements on such parcel, for further conveyance.\n\r\n\n\r\n\nSECTION 2. Conveyance of the property to PAID shall be conditioned upon a commitment by PAID to require an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code, as amended.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to impose such terms and conditions on the transaction authorized by this Ordinance as the City Solicitor deems necessary and proper to protect the interests of the City, and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "030d08cb70d2c365a899510c95eafb71fc2ac1546aeb041182541ebe2f75ac7f"
+}

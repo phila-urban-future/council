@@ -1,0 +1,30 @@
+{
+ "file_number": "140746",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by creating a new Mayfair/NCA Overlay district, the requirements of which shall apply to all commercially zoned properties in the area bounded by Frankford Avenue (both sides), Meridian Street, Rowland Avenue, Rhawn Street, Lexington Avenue, Solly Avenue, Revere Street, Holme Avenue, Roosevelt Boulevard, Bustleton Avenue, Lardner Street, Leonard Street, Lardner Street, Revere Street, and Benner Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1935639&GUID=B4F19180-7583-4148-8031-B55CE317F82F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14074600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3276354&GUID=FE20B1E0-FB2F-400B-82BD-5BA82AEB1435"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-503"
+ ],
+ "sections_cited": [],
+ "n_additions": 24,
+ "n_deletions": 0,
+ "italic_runs": 51,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #222222; background-color: #ffffff;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by creating a new Mayfair/NCA Overlay district, the requirements of which shall apply to all commercially zoned properties in the area bounded by Frankford Avenue (both sides), Meridian Street, Rowland Avenue, Rhawn Street, Lexington Avenue, Solly Avenue, Revere Street, Holme Avenue, Roosevelt Boulevard, Bustleton Avenue, Lardner Street, Leonard Street, Lardner Street, Revere Street, and Benner Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§14-503. /NCA, Neighborhood Commercial Overlay.+}\n\r\n\n\r\n\n{+(10) Mayfair.+}\n\r\n\n\r\n\n{+(a) Applicability.+}\n\r\n\n\r\n\n{+The requirements of this Mayfair /NCA Overlay district apply to all commercially zoned properties in the area bounded by Frankford Avenue (both sides), Meridian Street, Rowland Avenue, Rhawn Street, Lexington Avenue, Solly Avenue, Revere Street, Holme Avenue, Roosevelt Boulevard, Bustleton Avenue, Lardner Street, Leonard Street, Lardner Street, Revere Street, and Benner Street.+}\n\r\n\n\r\n\n{+(b) Prohibited Uses in the Mayfair Commercial Corridor:+}\n\r\n\n\r\n\n{+(.1) The following uses shall be prohibited:+}\n\r\n\n\r\n\n{+(.a) Barbers, Hair and Nail Salons;+}\n\r\n\n\r\n\n{+(.b) Car Wash;+}\n\r\n\n\r\n\n{+(.c) Consignment or Thrift Shops;+}\n\r\n\n\r\n\n{+(.d) Distributor of Malt or Brewed Beverages;+}\n\r\n\n\r\n\n{+(.e) Fortune Telling Service;+}\n\r\n\n\r\n\n{+(.f) Group Daycare and Daycare Centers;+}\n\r\n\n\r\n\n{+(.g) Laundromat, hand laundry, self-service dry cleaning, or dry cleaning pick-up agency;+}\n\r\n\n\r\n\n{+(.h) Personal Credit Establishments;+}\n\r\n\n\r\n\n{+(.i) Private Clubs;+}\n\r\n\n\r\n\n{+(.j) Retail Sales of Beauty Products and/or Wigs;+}\n\r\n\n\r\n\n{+(.i) Retail Sales of Telecommunications Equipment as a main use;+}\n\r\n\n\r\n\n{+(.k) Retail Sales or rental of Used Appliances or Furniture;+}\n\r\n\n\r\n\n{+(.l) Retail Sales of Variety/General Store Merchandise, when located in a space with less than 7,500 sq.ft;+}\n\r\n\n\r\n\n{+(.m) Tobacco or Pipe Sales as a main use; and,+}\n\r\n\n\r\n\n{+(.n) Vehicle and Vehicular Equipment Sales and Services.+}\n\r\n\n\r\n\n{+(c) Prohibition of Building Setbacks.+}\n\r\n\n\r\n\n{+Notwithstanding the front, side, and rear yard requirements of the base zoning districts, for properties with street frontage along Frankford Avenue, all new construction must be built to the street line of Frankford Avenue.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3890c0edd45e37786072314b1f51a806d787c006fb21a8d078ead2de09a3d43f"
+}

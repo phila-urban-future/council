@@ -1,0 +1,32 @@
+{
+ "file_number": "260133",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Section 14-303 of the Philadelphia Code entitled \"Common Procedures and Requirements,” by further clarifying exceptions to lapse of permits issued without construction documents, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7932233&GUID=600278A0-FB49-4F1F-9586-033A4217DFCE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26013300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15281419&GUID=6A052A7B-F56F-4E33-B5FB-07A27D86CA3B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-303"
+ ],
+ "sections_cited": [
+  "14-1005"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-303 of the Philadelphia Code entitled \"Common Procedures and Requirements,” by further clarifying exceptions to lapse of permits issued without construction documents, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of the Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-300. ADMINISTRATION AND PROCEDURES.\n\n* * *\n\n§ 14-303. Common Procedures and Requirements.\n\n(10) Lapse of Permits and Approvals.\n\n(a) Except as specifically stated in any other section of this Zoning Code, an approval or permit granted under this Zoning Code, including approvals by the Historical Commission pursuant to § 14-1005 (Regulation), shall expire if construction or operation pursuant to the permit or approval has not begun within three years after the date the permit or approval was granted.\n\n(b) As exceptions to § 14-303(10)(a) above:\n\n(.1) A conditional zoning approval (see § 14-303(6)(c) (Optional Conditional Zoning Approval Process)) shall be valid for a period of one year after the date the Conditional Zoning Approval was granted; and\n\n(.2) {+Zoning permits issued without construction documents and+} Use registration permits shall be valid for a period of six months unless an application for a Certificate of Occupancy is submitted for that use within such period {+and granted by the Department+}.\n\n(c) If a permit expires, an applicant may apply for a new permit, and the application will be subject to all provisions as if the original permit had never been issued.\n\n* * *\n\nSECTION 2. This Ordinance will take effect immediately.\n\nExplanation:\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "",
+ "sha256": "0ad31e2d9317eb9a582bc28b991aa1a118f6b3daeab964373e35f242e6bfbe35"
+}

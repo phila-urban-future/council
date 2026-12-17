@@ -1,0 +1,28 @@
+{
+ "file_number": "080880",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2008",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of 22nd Street and Cherry Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233096&GUID=03E7D81F-2C38-4AEF-9E64-2031518A07E6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08088000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197655&GUID=3B182DEB-FA5C-4BC3-A063-233B22C1D00D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of 22nd Street and Cherry Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) 22nd Street and Cherry Street\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "42a669ca3df27c0edcb3d46adff97a61f7ca12464086dd1cbe9279d8b28b5f3d"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "210674",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-4400 of The Philadelphia Code, entitled “Responsible Business Operations,” to revise what constitutes nuisance behavior, expand business owner liability and expand potential mitigation measures, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5143664&GUID=CE1556C8-5BBF-4360-8A26-2A244D9A5DF4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21067400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9836498&GUID=0507EA87-B941-4F89-82E5-A2EA208172A8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-4401",
+  "9-4402",
+  "9-4404"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-4400 of The Philadelphia Code, entitled “Responsible Business Operations,” to revise what constitutes nuisance behavior, expand business owner liability and expand potential mitigation measures, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-4400 of The Philadelphia Code is hereby amended to read as follows:\n\n{+CHAPTER 9-4400. RESPONSIBLE BUSINESS OPERATIONS.+}\n\n* * *\n\n§ 9-4401. Definitions.\n\n* * *\n\n(3) Nuisance Behavior. Behavior that significantly interferes with the health, safety and welfare of the community, including, but not limited to, the following violations:\n\n(k.1) {+Playing music or sound from a vehicle at a volume in violation of Chapter 10-400 of the Code (“Noise and Excessive Vibration”), in a parking lot associated with the business.+}\n\n* * *\n\n§ 9-4402. Business Owner Liability\n\n(1) Any person authorized to enforce the relevant ordinance or statute shall issue the owner of a business a violation notice for nuisance behavior that takes place during {+or after+} the business's operating hours inside the business or on the sidewalk or street {+or a parking lot+} abutting the business, provided that the owner shall not be subject to penalties in connection with an individual incident of nuisance behavior under this Chapter unless the owner was personally responsible for such behavior:\n\n* * *\n\n§ 9-4404. Nuisance Abatement Activities\n\n(1) Measures that may be taken to reduce, eliminate or prevent future recurrence of nuisance behavior, or that may be required as part of an agreement on a nuisance abatement plan, may include the following:\n\n* * *\n\n(f) Installing and maintaining surveillance cameras at each point of entry to and exit from the business, in designated common areas and in interior spaces, illuminated in such a manner so as to identify persons entering and exiting the business and maintaining recordings from such cameras for not less than 30 days after the recording occurs{+, in particular, cameras that are enrolled in the City's SafeCam program or are otherwise available to review by the Police Department+};\n\n* * *\n\n(m) Changing business operations or products sold in a manner designed to reduce the likelihood of nuisance behavior; [and]\n\n[(n) Any other measures deemed likely to abate or prevent the recurrence of the nuisance behavior;]\n\n{+(n) Speed calming measures in parking lots, such as speed bumps or rumble strips;+}\n\n{+(o) Onsite security to monitor and secure parking areas during times that the business is not in operation; and+}\n\n{+(p) Any other measures deemed likely to abate or prevent the recurrence of the nuisance behavior.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "df594e4e0122b0de4b92e2b47bddd9370313c269b8202efc9fdb5eb63d30d312"
+}

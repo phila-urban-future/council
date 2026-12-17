@@ -1,0 +1,30 @@
+{
+ "file_number": "080800",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by providing for standards for actions to collect bail forfeitures, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233016&GUID=FD709F7B-1219-4ED1-8038-B8BD7B5EACA5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08080000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197515&GUID=6E45B508-B981-41FB-A688-66FE6ACDE774"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-511"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 19 of The Philadelphia Code, entitled Finance, Taxes and Collections, by providing for standards for actions to collect bail forfeitures, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 19-500. TAXES AND RENTS - GENERAL.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 19-511. Collection of Bail Forfeitures.+}\n\r\n\n\r\n\n{+(1) The Law Department shall take no action to collect forfeited bail if the action will impose severe financial hardship on the defendant or surety, including but not limited to forfeiture of the defendant's or surety 's primary residence. Notwithstanding the foregoing, the Law Department may take such action if the Law Department determines that the defendant or surety is unwilling to enter into a reasonable payment schedule or the nature of the underlying offense for which bail was forfeited justifies the action. Nothing herein is intended to preclude the Law Department from placing liens on the defendant's or surety's property in the amount of the forfeiture or filing appropriate reports of delinquencies to credit reporting agencies.+}\n\r\n\n\r\n\n§ [19-511] {+19-512+}. Construction. * * *\n\r\n\n\r\n\n§ [19-512] {+19-513+}. Administration and Enforcement. * * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5562b3874e6cef5cfeb95ec9005e9ac0f342fde4d68832a79bb06dc20e2e5786"
+}

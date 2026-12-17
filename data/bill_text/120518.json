@@ -1,0 +1,35 @@
+{
+ "file_number": "120518",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding as a permissible location a portion of the sidewalks and curb lanes of both sides of the 3500 block of Ryan Avenue beginning at Frankford Avenue, and making conforming amendments to Section 9-205, entitled \"Sidewalk Sales,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236494&GUID=EC4C0255-0D1B-4E0C-B0AD-A93D4A54E698&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12051801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203037&GUID=DB742EC2-6B60-4D68-96F9-0F00F7578AB8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [
+  "9-205"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding as a permissible location a portion of the sidewalks and curb lanes of both sides of the 3500 block of Ryan Avenue beginning at Frankford Avenue, and making conforming amendments to Section 9-205, entitled Sidewalk Sales, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read\n\r\n\nas follows:\n\r\n\n\r\n\n§9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Permissible Locations. Farmers' Markets at the following locations shall be permitted:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) The sidewalks and curb lanes of both sides of the 3500 block of Ryan Avenue from Frankford Avenue and extending 156 feet northwest of the northwest line of Frankford Avenue, provided the hours of operation shall be Sundays from 9:30 AM to 3:30 PM, from April 1st through October 31st.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 3. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "70100f644cb32c851862b3628126bcb0ee56c4032397ccb60b463acbd30ad115"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "050674",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2005",
+ "title": "Establishing a parking regulation on Christian street, both sides, 7th street to 8th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229502&GUID=C7C39D01-6120-4D5E-A1AE-FFADAEE8A5DF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05067400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194179&GUID=4ECB28CA-A6C9-4CF8-A6D0-29CAB33095AF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Christian street, both sides, 7th street to 8th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nChristian street, both sides, 7th street to 8th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "591cde539d4268b084330b8369dfbc533ecdabdc7b517517d4bbf37b84aeced9"
+}

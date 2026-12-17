@@ -1,0 +1,33 @@
+{
+ "file_number": "200083",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by enacting a new Chapter 9-1800, entitled \"Youth Residential Facility,\" to require an Opening Plan to be approved by an officer or department designated by the Mayor prior to the opening or operation of any residential facility housing youth, all to ensure the health, safety and welfare of the youth, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4319931&GUID=DAE6201F-E3B7-4EF5-9559-B40C4AF893DE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20008300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8058401&GUID=FC105D91-9EB0-438D-9F61-D6F29251561A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-1801",
+  "9-1802",
+  "9-1803",
+  "9-1804"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 1,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by enacting a new Chapter 9-1800, entitled \"Youth Residential Facility,\" to require an Opening Plan to be approved by an officer or department designated by the Mayor prior to the opening or operation of any residential facility housing youth, all to ensure the health, safety and welfare of the youth, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-1800. [Reserved.] {+YOUTH RESIDENTIAL HOUSING FACILITY+}\n\n{+§ 9-1801. Definitions.+}\n\n{+(1) Youth Residential Housing Facility. A facility that is designed primarily for the housing of individuals under the age of eighteen (18) and that is subject to licensure pursuant to 55 Pa. Code § 20.2.+}\n\n{+§ 9-1802. Opening plan required.+}\n\n{+(1) No person shall open or operate any Youth Residential Housing Facility without first obtaining the approval of an Opening Plan from such officer or department as designated by the Mayor (\"Mayor's Designee\") pursuant to this Chapter.+}\n\n{+§ 9-1803. Approval process.+}\n\n{+(1) No later than one hundred and eighty (180) days prior to the anticipated opening of a Youth Residential Housing Facility, the owner or operator shall provide to the Mayor's Designee, in form satisfactory to the Mayor's Designee, a proposed Opening Plan.+}\n\n{+(2) The Mayor's Designee shall approve a proposed Opening Plan if and only if the Mayor 's Designee is satisfied that the Plan adequately provides for the health, safety and welfare of the resident youth.+}\n\n{+(3) The Mayor's Designee shall promulgate regulations setting out the standards to be used in determining whether to approve an Opening Plan and setting out the information that an owner or operator must provide to the Department in such Plan. Such regulations shall require the Mayor's Designee to consider, in determining whether to approve a Plan, among other things, the owner or operator's performance history with respect to other facilities serving youth or other residential facilities, including any regulatory violations, regulatory closures, or civil or criminal judgments.+}\n\n{+§ 9-1804. Enforcement.+}\n\n{+(1) Upon a determination by the Mayor's Designee that a Youth Residential Housing Facility is operating in violation of this Chapter or in a manner inconsistent with an approved Opening Plan, the Mayor's Designee may request the Law Department to take appropriate action against such Facility.+}\n\nSECTION 2. This Ordinance shall be effective upon the promulgation of implementing regulations by the Mayor's Designee and shall apply to any facility that opens after the adoption of such regulations.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "75f4c9bae693156f1b8971cb58cd244f949adf0d0036c483d33b667e14b4b13b"
+}

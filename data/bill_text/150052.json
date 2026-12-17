@@ -1,0 +1,28 @@
+{
+ "file_number": "150052",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Naming and designating the City of Philadelphia owned playground on the 200 block of East Indiana Avenue, located on the corner of \"A\" St. and East Indiana Avenue, as \"Hope Park.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2160729&GUID=9CEB0486-FDBE-467D-A759-DFAD260B884F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15005200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3848423&GUID=07215B1B-BE9A-48D9-B696-AA3B7207F79C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nNaming and designating the City of Philadelphia owned playground on the 200 block of East Indiana Avenue, located on the corner of A St. and East Indiana Avenue, as Hope Park.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, The residents of the 200 block of East Indiana Avenue have committed themselves to making this playground a clean and safe place for the children of this community to recreate; and\n\r\n\n\r\n\nWHEREAS, The residents have chosen the name Hope Park as an expression of the diverse and unified nature of this community; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Playground located on the 200 block of East Indiana Avenue is designated and shall be named Hope Park.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7213f93152cdd6a45505898c8405a2e12ffbff73cb5e99aa0539d2580d960084"
+}

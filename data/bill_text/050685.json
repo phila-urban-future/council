@@ -1,0 +1,28 @@
+{
+ "file_number": "050685",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2005",
+ "title": "Establishing a parking regulation on Brown street, both sides, 2nd street to 3rd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229513&GUID=5E25CDC0-15E4-4955-82C6-EE0907F59B11&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05068500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194173&GUID=70FC2F7E-C20F-4791-8C99-D00971ACBA05"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Brown street, both sides, 2nd street to 3rd street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nBrown street, both sides, 2nd street to 3rd street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "880fdff05d02d9080864d3ad1dc6471b45fb45ad5f48213c0142d05bccb251d1"
+}

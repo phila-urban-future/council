@@ -1,0 +1,36 @@
+{
+ "file_number": "220054",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” and Chapter 19-4100 of The Philadelphia Code, entitled “Sugar-Sweetened Beverage Tax,” by revising the effective date of the Sugar-Sweetened Beverage Tax, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5396415&GUID=A6CBA696-D984-4DB1-84B1-B4498206F8CD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22005400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10506595&GUID=F0E4ED60-71B9-4EED-8199-68AB195EF532"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-4102",
+  "19-4103",
+  "19-4104"
+ ],
+ "sections_cited": [
+  "19-4105",
+  "19-4107",
+  "19-506"
+ ],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 5,
+ "strike_runs": 3,
+ "markup": "Title\n\nAmending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” and Chapter 19-4100 of The Philadelphia Code, entitled “Sugar-Sweetened Beverage Tax,” by revising the effective date of the Sugar-Sweetened Beverage Tax, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-4100. SUGAR-SWEETENED BEVERAGE TAX.\n\n* * *\n\n§ 19-4102. Distributor Registration; Purchases from Registered Distributors.\n\n(1) No dealer may sell at retail, or hold out or display for sale at retail, any sugar-sweetened beverage acquired by the dealer on [-or after -]January 1, 2017 {+until June 30, 2022+}, unless:\n\n(a) The sugar-sweetened beverage was acquired by the dealer from a registered distributor; and\n\n(b) The dealer has complied with the notification requirements of Section 19-4104; and received confirmation from the registered distributor of such notification, as well as confirmation that the distributor is a registered distributor, all in form prescribed by the Department.\n\n* * *\n\n§ 19-4103. Imposition and Rate of the Sugar-Sweetened Beverage Tax.\n\n(1) Effective January 1, 2017[-, and thereafter,-] {+until June 30, 2022,+} a tax is imposed upon each of the following: the supply of any sugar-sweetened beverage to a dealer; the acquisition of any sugar-sweetened beverage by a dealer; the delivery to a dealer in the City of 0an00y sugar-sweetened beverage; and the transport of any sugar-sweetened beverage into the City by a dealer. The tax is imposed only when the supply, acquisition, delivery or transport is for the purpose of the dealer's holding out for retail sale within the City the sugar-sweetened beverage or any beverage produced therefrom. The tax is to be paid as provided in Section 19-4105 (liability for payment of tax) and Section 19-4107 (waivers).\n\n* * *\n\n§ 19-4104. Notification of Dealer Status.\n\n(1) Effective January 1, 2017 {+until June 30, 2022+}, no dealer shall accept any sugar-sweetened beverage from a registered distributor, for purpose of holding out for retail sale in the City such sugar-sweetened beverage or any beverage produced therefrom, without first notifying the registered distributor that such dealer is a dealer subject to this Chapter. Notice shall be provided in the form of a Commonwealth of Pennsylvania sale for purpose of resale exemption certificate, so long as such certificate clearly indicates that the dealer is located in Philadelphia; or in such other form as the Department may provide. Every dealer shall maintain copies of any notices provided to a registered distributor, as provided in Code Section 19-506.\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________\n\nExplanation:\n\n[-Strikethrough-] indicate matter deleted.\n\n{+Bold Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5e0d78e07dd0bb58aa6ebce07b68da9b1137ccb869fd5dca43f57350a16d2ac4"
+}

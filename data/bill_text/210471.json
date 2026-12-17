@@ -1,0 +1,34 @@
+{
+ "file_number": "210471",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Authorizing non-accessory parking on the premises located at 4422-24 Ridge Avenue, Philadelphia, Pennsylvania, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4959825&GUID=17983753-C070-4234-BA46-782C9C0120CB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21047100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9432086&GUID=38C8876F-AF5E-44B1-B755-DDE6E0BB93D7"
+  },
+  {
+   "name": "CertifiedCopy21047100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9675925&GUID=17B5BD5A-21D4-4652-90A2-4A94DB3869AB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-407"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing non-accessory parking on the premises located at 4422-24 Ridge Avenue, Philadelphia, Pennsylvania, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-407(3)(a) of The Philadelphia Code, non-accessory parking is hereby authorized on the premises located at 4422-24 Ridge Avenue, Philadelphia, Pennsylvania. This authorization shall expire if the premises no longer is owned by the City of Philadelphia.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "72db5ecc846537da74951e427c92caa5817717627a19d06ceab0894ea866ba57"
+}

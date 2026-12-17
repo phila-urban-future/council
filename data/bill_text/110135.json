@@ -1,0 +1,35 @@
+{
+ "file_number": "110135",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2011",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2012-2017 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235171&GUID=AA1598F0-1B73-402A-A355-A2655A3A4510&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "110135 Amended Exhibit A - FY12_17_CapPgmOrdinance110135_062111rev.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202082&GUID=9511F4AF-9C4D-4CF6-A8A9-0D1543F9BD74"
+  },
+  {
+   "name": "CertifiedCopy11013501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202110&GUID=9E2A1F05-55CD-4619-BC69-88A41B87378C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000; background-color: #ffff00;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo adopt a Capital Program for the six Fiscal Years 2012-2017 inclusive.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A Capital Program for the six Fiscal Years 2012 to 2017, inclusive, totaling eight billion nine-hundred-eighty-three million nine-hundred eighty-three thousand (8,983,983,000) dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "903ba4cedcee9a0466d200ea5e2e7ccfad8ecbfbea9f57487246807576952b3c"
+}

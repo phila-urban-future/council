@@ -1,0 +1,30 @@
+{
+ "file_number": "200594",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 14-500 of the Philadelphia Zoning Code, entitled “Overlay Zoning Districts,” by creating a new subsection, entitled “Multi-Modal Logistics Center Overlay District,” all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4681879&GUID=5FE18590-BC53-4FE8-B10D-5B4D664D83D9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20059400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8892448&GUID=FEDB6ACA-481A-43F1-BDBE-A8E9620B11DB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-526"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 14-500 of the Philadelphia Zoning Code, entitled “Overlay Zoning Districts,” by creating a new subsection, entitled “Multi-Modal Logistics Center Overlay District,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of the Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n§ 14-526. /MML, Multi-Modal Logistics Center Overlay District.\n\n(1) Reserved.\n\nSECTION 2. Economic Opportunity Plan. The Economic Opportunity Plan as approved by the Office of Economic Opportunity pursuant to Chapter of 17-1600 of the Philadelphia Code is attached.\n\nSECTION 3. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2572b12c245b3672c69d0f8cfadb3e4188a5bad3079a07cf4b3201d99bf7b71b"
+}

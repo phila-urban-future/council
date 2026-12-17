@@ -1,0 +1,30 @@
+{
+ "file_number": "120344",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/7/2012",
+ "title": "Amending Section 9-407 of The Philadelphia Code, entitled \"Tour Passenger Carriers,\" by providing for an additional Tour Passenger Loading Zone on the west side of 12th Street between Market and Filbert Streets, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236320&GUID=2739780A-C30C-4D57-8777-1ABE8EC0B6BF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12034400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202980&GUID=459C5D0B-0424-41BD-BA2C-5C8EE4AD6BD3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-407"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-407 of The Philadelphia Code, entitled Tour Passenger Carriers, by providing for an additional Tour Passenger Loading Zone on the west side of 12th Street between Market and Filbert Streets, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-400. CARRIERS.\n\r\n\n\r\n\n* * *\n\r\n\n§9-407. Tour Passenger Carriers.\n\r\n\n\r\n\n* * *\n\r\n\n(8) Tour Passenger Loading Zone Locations.\n\r\n\n\r\n\n(a) The Department may approve tour passenger loading zones only on the following blockfaces and only where the Department finds that the location is safe and does not unreasonably hinder traffic flow:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.2) The west side of Twelfth Street between Market and Filbert streets. No more than [two] {+three+} tour passenger loading zones may be approved.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n{+___________________+}\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "06e09b2424cafc4311eb5b8227a05a5b78e7927b2cf5c26fe03829c6bc829c92"
+}

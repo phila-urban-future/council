@@ -1,0 +1,40 @@
+{
+ "file_number": "240013-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2024",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses”, by adding a new section regulating the hours of operation of certain establishments and providing for penalties within an area bounded by East Lehigh Avenue, Kensington Avenue, D Street, E Tioga Street and Frankford Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6496749&GUID=285B20F3-DCE6-48C0-B4DF-EDEA0CE3AF80&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 240013-A02, As Amended on Floor",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12775017&GUID=0618967F-069A-40D8-92C2-B9C897731C41"
+  },
+  {
+   "name": "CertifiedCopy240013-A02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12830268&GUID=A182FFE9-2FF9-4647-A706-8E8C735D2EF7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-630"
+ ],
+ "sections_cited": [
+  "6-102"
+ ],
+ "n_additions": 10,
+ "n_deletions": 1,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses”, by adding a new section regulating the hours of operation of certain establishments and providing for penalties within an area bounded by East Lehigh Avenue, Kensington Avenue, D Street, E Tioga Street and Frankford Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n§9-630. [Reserved] {+Seventh District Commercial Business Hour Restriction.+}\n\n{+(1) Definitions.+}\n\n{+(a)+} {+Commercial Establishment. An establishment involved in the buying and selling of goods where consumers primarily purchase goods intended for consumption or use off premises, including a Food Establishment as defined in Code Section 6-102, provided however that any Food Establishment with a Restaurant Liquor License shall not be covered by this section,+}\n\n{+(2) Prohibited Conduct. Notwithstanding any other provision of this Code, no Commercial Establishment shall be open to the public between 11 p.m. and 6 a.m. at the following streets or any other location which Council shall from time to time ordain:+}\n\n{+(a)+} {+The area bounded by East Lehigh Ave, Kensington Ave, D St, E Tioga St and Frankford Ave. This bounded area will include all businesses located on both sides of the boundary blocks.+}\n\n{+(3) Penalties. The penalty for a violation of this Section shall be a fine of $500 for each offense for each day the violation continues.+}\n\n{+(4) Sunset Provision. The provisions of this § 9-630 shall expire January 1, 2028.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_____________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "967b752c14ac038062f2aca061161a20010b3a4f051b01b08af748fc1e60e6db"
+}

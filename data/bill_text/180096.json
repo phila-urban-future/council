@@ -1,0 +1,32 @@
+{
+ "file_number": "180096",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/5/2018",
+ "title": "Amending Chapter 19-1400 of The Philadelphia Code, entitled \"Realty Transfer Tax,\" by excluding from the tax a transfer of property between the Philadelphia Housing Authority (PHA) and a Pennsylvania Limited Partnership (PLP) whose General Partner PHA owns and controls; and a transfer of property from PHA or a PHA-controlled PLP to a wholly owned subsidiary of PHA; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3345388&GUID=7960DC4D-B911-4389-9A9D-0D0C4ABF5623&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18009600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6204115&GUID=17FCD468-17B2-4CEA-ADC9-C12A5C225698"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1405"
+ ],
+ "sections_cited": [
+  "19-1403"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1400 of The Philadelphia Code, entitled “Realty Transfer Tax,” by excluding from the tax a transfer of property between the Philadelphia Housing Authority (PHA) and a Pennsylvania Limited Partnership (PLP) whose General Partner PHA owns and controls; and a transfer of property from PHA or a PHA-controlled PLP to a wholly owned subsidiary of PHA; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1400 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1400. REALTY TRANSFER TAX.\n\n* * *\n\n§19-1405. Excluded Transactions.\n\nThe tax imposed by Section 19-1403 shall not be imposed upon:\n\n* * *\n\n{+(29) A transfer between the Philadelphia Housing Authority (PHA) and a Pennsylvania Limited Partnership (PLP) whose General Partner PHA owns and controls (PLP), including both (a) a transfer from PHA to the PLP and (b) any subsequent transfer from the PLP to PHA; and a transfer from PHA or a PLP controlled by PHA to a wholly owned subsidiary of PHA.+}\n\n* * *\n\n______________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d06aa1327de2fec974bdb8d8f9fd46c2751982c9a3094a84aae62d482b642137"
+}

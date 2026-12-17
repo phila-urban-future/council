@@ -1,0 +1,28 @@
+{
+ "file_number": "020567",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Establishing a parking regulation on Montrose street, north side, Second street to Third street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226583&GUID=1DB74C5F-8EE8-4BAC-BD45-57E89B7B4F3B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02056700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198823&GUID=5E10F874-12C3-4CE4-8EB7-B065E412ED1A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Montrose street, north side, Second street to Third street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 10:00PM\n\r\n\n(Monday through Wednesday)\n\r\n\n8:00AM to Midnight\n\r\n\n(Thursday through Saturday)\n\r\n\n\r\n\nMontrose street, north side, Second street to Third street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c75901b6d2692b43eee8cd04d3506895a615bf0885dae5deb562c28b30248226"
+}

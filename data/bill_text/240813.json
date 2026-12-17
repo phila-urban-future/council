@@ -1,0 +1,34 @@
+{
+ "file_number": "240813",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2024",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on Woodland Avenue from Chester Avenue to South 42nd Street and make associated changes to parking regulations within the same limits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6876333&GUID=E6AE41FC-F63D-4F01-B803-0B376ADBC3F8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24081300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13342114&GUID=B54B120B-80FF-4BE7-ADAD-060928776704"
+  },
+  {
+   "name": "CertifiedCopy24081300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13548337&GUID=12C0BA67-C998-427D-8FCE-3365BB0F198F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on Woodland Avenue from Chester Avenue to South 42nd Street and make associated changes to parking regulations within the same limits, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-700. BICYCLE LANES\n\n* * *\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Woodland Avenue, from Chester Avenue to South 42nd Street: One bicycle lane in each direction, and the removal of a parking lane on the south side of the street within the same limits.+}\n\n* * *\n\nSECTION 2. All existing street specific parking regulations on the following street is hereby terminated:\n\nWoodland Avenue, south side, from Chester Avenue to South 42nd Street.\n\nSECTION 3. The following parking regulations are hereby established:\n\nWoodland Avenue, south side, from Chester Avenue to South 42nd Street.\n\nNO STOPPING ANYTIME\n\nSECTION 4: This Ordinance shall take effect as follows:\n\n(a) Section 1: Immediately.\n\n(b) Section 2: Upon placement of parking signage consistent with this Ordinance.\n\n(c) Section 3: Upon placement of parking signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5c7988e3a4f44dd31ba7ab3ba986101ed6f0eeb4b9d6a5eaa6a159ad2b0a6f4f"
+}

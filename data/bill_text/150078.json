@@ -1,0 +1,30 @@
+{
+ "file_number": "150078",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/26/2015",
+ "title": "Amending Subsection 19-2604(8) of The Philadelphia Code, entitled \"'Green Roofs' Tax Credit,\" to change the requirements for the credit and make other technical changes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2166599&GUID=942373A2-C18C-46CC-9D11-74F4D354BC78&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15007800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3696651&GUID=F132DAD2-9728-40DB-B99D-7AFCBB5FD59F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subsection 19-2604(8) of The Philadelphia Code, entitled 'Green Roofs' Tax Credit, to change the requirements for the credit and make other technical changes; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) \"Green Roofs\" Tax Credit.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) Granting of Credits.\n\r\n\n\r\n\r\n\nAfter the applicant and the Revenue Department have executed the commitment letter, the applicant, after certifying to the Revenue Department that it has completed the green roof in accordance with the plans set forth in the commitment letter, may claim a tax credit of [twenty-five]{+fifty+} percent ([25]{+50+}%) of all costs actually incurred to construct the green roof, provided that total tax credits for a green roof may not exceed $100,000. Such tax credit shall be applied against the applicant's total business income and receipts tax liability for the Tax Year during which the applicant certifies completion of the green roof, provided that any unused credits may be carried forward until fully used.\n\r\n\n\r\n\n\r\n\r\n\nA business may receive only one {+set of+} green roof tax credit{+s+} per building, but may receive green roof tax credits for each building it owns.\n\r\n\n\r\n\n\r\n\r\n\n{+In the event that the aggregate amount of tax credits under this subsection (8) to which all businesses are entitled in any tax year under subsection (8)(d)(i) would exceed $1,000,000, the amount of tax credit awarded to any business under subsection (8)(d)(i) shall instead be computed as follows: (A) obtaining a reduction factor by dividing $1,000,000 by the aggregate amount of all tax credits sought in that year under subsection (8)(d)(i); and (B) multiplying the amount of the tax credit to which a business would be entitled under subsection (8)(d)(i) by the reduction factor.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect for Tax Year 2016.\n\r\n\n\r\n\n\r\n\n________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "110614c23d61d00b044f9c5142f4c6080aeebab2746dac676b8c4680344d6f68"
+}

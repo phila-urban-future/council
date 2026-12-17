@@ -1,0 +1,28 @@
+{
+ "file_number": "040565",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2004",
+ "title": "Requiring the Philadelphia Water Department to include with all monthly billing statements to customers information regarding the portion of the customer's bill attributable to the cost of service provided or to be provided to other customers for which the Department has determined it cannot or will not be able to collect payment.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228291&GUID=205DB318-9092-4142-847E-FD8B6843E117&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04056500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195235&GUID=5ED10BF7-1983-4AF9-AC30-009651C8EE74"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRequiring the Philadelphia Water Department to include with all monthly billing statements to customers information regarding the portion of the customer's bill attributable to the cost of service provided or to be provided to other customers for which the Department has determined it cannot or will not be able to collect payment.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Philadelphia Water Department shall include with all monthly billing statements to customers information regarding the portion of the customer's bill attributable to the cost of service provided or to be provided to other customers for which the Department has determined it cannot or will not be able to collect payment.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "06fd3c9163a23a5a63b3aaa1731f557746602281744cd89bc0cc3aded935891f"
+}

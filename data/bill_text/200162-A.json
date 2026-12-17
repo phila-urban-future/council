@@ -1,0 +1,37 @@
+{
+ "file_number": "200162-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/3/2020",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a buffered bicycle lane on Spruce Street, from 2nd Street to 22nd Street and on Pine Street, from Front Street to 18th Street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4339800&GUID=4D03D3BE-F3E5-4D25-AAEB-59D26CA26A00&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20016200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8090691&GUID=D952E5AE-E203-4A3A-8B02-48B5E6517800"
+  },
+  {
+   "name": "CertifiedCopy200162-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9078909&GUID=E46950B7-3ABB-4149-BC69-E148411C8D0F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a buffered bicycle lane on Spruce Street, from 2nd Street to 22nd Street and on Pine Street, from Front Street to 18th Street; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(s) One buffered bike lane on the south side of Spruce Street from 2nd Street to 22nd Street and on the north side of Pine Street from Front Street to 18th Street, and, except for such blocks with dedicated left side motor-vehicle turning lanes, eight flexible delineator posts, or another form of an approved traffic control device, at the end of each block within 60 feet of the crosswalk.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "",
+ "sha256": "7d36b7e8e195c7cc62ef5e63e97310fd6ffe703d5ed87e5f0eb0aa2c4e874cb9"
+}

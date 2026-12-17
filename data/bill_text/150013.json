@@ -1,0 +1,35 @@
+{
+ "file_number": "150013",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/16/2015",
+ "title": "Amending Chapter 12 of The Philadelphia Code regarding towing and immobilization of a vehicle for which registration information cannot be obtained.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2141915&GUID=1B3FCC32-F4C4-4BD9-9C62-5372822DA099&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15001301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3724723&GUID=A029E933-E449-44C7-8533-8D57F8DE8D60"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2405"
+ ],
+ "sections_cited": [
+  "12-3007"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12 of The Philadelphia Code regarding towing and immobilization of a vehicle for which registration information cannot be obtained.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-2400. TOWING AND IMMOBILIZATION OF PARKED OR ABANDONED VEHICLES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-2405. Removal or Immobilization of Parked Vehicles; Notice.\n\r\n\n\r\n\n(1) Any vehicle may be removed, by means of towing to the nearest Official Towing Station or immobilized for up to seventy- two (72) hours by means of applying a boot and then towed to the nearest Official Towing Station if not reclaimed, by or under the direction of a member of the Department, or its designated agent whenever any vehicle is:\n\r\n\n\r\n\n(a) abandoned on the highway;\n\r\n\n\r\n\n(b) parked in a towing zone; or\n\r\n\n\r\n\n(c{+.1+}) parked on a public street and has any combination of three or more delinquent parking tickets or violation notices issued pursuant to Section 12-3007, relating to an automated red light enforcement system for which appropriate notice has been sent to the registered owner; provided that a boot may be applied only after a delinquency notice on the third such ticket or notice has been issued for at least thirty days {+(for purposes of determining whether three tickets have been issued to a vehicle for this subsection, all tickets issued to the same owner shall be counted.); or+}\n\r\n\n\r\n\n{+(c.2) parked on a public street, has three or more delinquent parking tickets, and for which the Department or its designated agent has been unable to obtain a correct address for the owner; provided that such a vehicle may be towed or booted under this subsection only after at least thirty days have passed since the issuance of the third such ticket and at least one such ticket included notice of this provision; or+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect in thirty (30) days.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "297980e2755dfb3fd88359de57d541c773df081472f9ee885a3b63f2b38f1168"
+}

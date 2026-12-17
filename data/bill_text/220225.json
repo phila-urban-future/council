@@ -1,0 +1,38 @@
+{
+ "file_number": "220225",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/7/2022",
+ "title": "Authorizing the Chief Information Officer for the City of Philadelphia, on behalf of the City of Philadelphia, to purchase licenses for email, cloud services, enterprise software, data services, security software, and other related computing products and services, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5521753&GUID=F182EA92-1854-457E-9D8F-B0F9C22FB5B5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L220225 -  Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10642589&GUID=9FD95A20-290B-4467-B333-A28600EFE508"
+  },
+  {
+   "name": "Bill No. 22022500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10652854&GUID=85890DB2-FF85-40F6-9F0B-A11A1CA08A39"
+  },
+  {
+   "name": "CertifiedCopy22022500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10843849&GUID=B8471655-641F-404C-9B18-AEBBBD5E1D0C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "8-200"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Chief Information Officer for the City of Philadelphia, on behalf of the City of Philadelphia, to purchase licenses for email, cloud services, enterprise software, data services, security software, and other related computing products and services, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Chief Information Officer for the City of Philadelphia, on behalf of the City of Philadelphia and through its Office of Innovation & Technology, is hereby authorized to enter into an agreement with a vendor or re-seller (the “Agreement”) to purchase email, cloud services, enterprise software, data services, security software, and other related computing products and services (collectively referred to as “Licensed Products”).\n\nSECTION 2. The Agreement authorized by this Ordinance shall substantially incorporate the provisions set forth in “Exhibit A” to this Ordinance and include Licensed Products similar to the products and services listed in “Exhibit B” to this Ordinance.\n\nSECTION 3. The City Solicitor is hereby authorized to review and to approve, prior to execution, all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\nEXHIBIT A\n\nLicensor Agreement Term Sheet\n\n1. Parties. The City of Philadelphia acting through its Office of Innovation & Technology (the “City”) and a provider or re-seller of Licensed Products (“Licensor”).\n\n2. Term. The Term of the Agreement, upon City Council authorization, may be up to sixty (60) months, commencing on or around July 1, 2022. The exact length of the Term will be determined prior to signing the Agreement. The City, in accordance with Section 8-200(3) of the Philadelphia Charter, shall have the right to terminate the Agreement, at the City’s sole option, at any time after the expiration of four years.\n\n3. Licensor Duties. Licensor shall provide Licensed Products similar to the products listed in “Exhibit B.” Exhibit B is merely an example of the types of Licensed Products the City may purchase. The final quantity, price, or license type may differ from the examples listed in Exhibit B.\n\n4. License Fees. The City will purchase Licensed Products similar to the products listed in Exhibit B. However, the pricing of the Licensed Products may differ from the examples listed in Exhibit B.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "6bcca4951e1df924860aeb724a474db08e5881b7a87a0fc363a07b46b32edca6"
+}

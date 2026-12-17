@@ -1,0 +1,32 @@
+{
+ "file_number": "100118",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,' by adding a new Chapter 19-3600, entitled \"Sugar-Sweetened Beverage Tax,\" under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234260&GUID=9126E72B-B761-47E5-A0F5-E21D760D50FD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10011800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201088&GUID=B31DA0D7-405A-4BB7-8DB3-22242C30FAAE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-3601",
+  "19-3602",
+  "19-3603"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 27,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 19 of The Philadelphia Code, entitled Finance, Taxes and Collections,' by adding a new Chapter 19-3600, entitled Sugar-Sweetened Beverage Tax, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 19-3600. SUGAR-SWEETENED BEVERAGE TAX.+}\n\r\n\n\r\n\n{+§ 19-3601. Definitions.+}\n\r\n\n\r\n\n{+In this Chapter, the following words and phrases shall have the meanings given to them in this Section, unless the context clearly indicates otherwise:+}\n\r\n\n\r\n\n{+(1) Sugar-sweetened beverage. Any non-alcoholic beverage which lists any form of sugar, including high fructose corn syrup, as a listed ingredient; or which is prepared at the point of sale by mixing water with any syrup which lists any form of sugar, including high fructose corn syrup, as a listed ingredient; except that sugar-sweetened beverages shall not include baby formula. Sugar-sweetened beverages include, but are not limited to, soda; non-100%-fruit drinks; sports drinks; flavored water; energy drinks; and pre-sweetened tea. Sugar-sweetened beverages do not include unsweetened drinks to which a purchaser can add, or can request that a seller add, sugar, at the point of sale. The Department of Public Health is authorized to promulgate regulations to clarify the inclusion or exclusion of particular products.+}\n\r\n\n\r\n\n{+§ 19-3602. Imposition and Rate of the Sugar-Sweetened Beverage Tax.+}\n\r\n\n\r\n\n{+(1) There is hereby imposed a tax on the privilege of selling at retail any sugar-sweetened beverage, including but not limited to sales of pre-packaged beverages, sales of fountain beverages, sales at restaurants, and sales from vending machines.+}\n\r\n\n\r\n\n{+(2) The rate of tax shall be two cents ($.02) per ounce sold of pre-packaged beverage; and 18 cents ($.18) per ounce of syrup used for sales of fountain drinks; all subject to the following adjustments:+}\n\r\n\n\r\n\n{+(a) The rate for each calendar year (or such other accounting year allowed by the Department) commencing on or after January 1, 2011, shall be certified by the Department to the Chief Clerk of Council no later than the immediately preceding December 15. The Department shall calculate the rate by multiplying the then-current rate by the CPI Multiplier. The CPI Multiplier shall equal the ratio of the most recently published Consumer Price Index for All Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, United States Department of Labor, Bureau of Labor Statistics (CPI), on December 15 to the most-recently published CPI on the immediately preceding December 15. The rate shall be expressed in dollars per ounce, rounded to the nearest one-ten-thousandth of a dollar (four decimal places).+}\n\r\n\n\r\n\n{+(3) For administrative convenience, a retail seller of sugar-sweetened beverages may claim a presumption that the amount of sugar-sweetened beverages or syrup purchased by the retailer for resale equals the amount sold at retail.+}\n\r\n\n\r\n\n{+§ 19-3603. Payment of Tax.+}\n\r\n\n\r\n\n{+(1) Every retail seller of sugar sweetened beverages shall submit annually, or on such other schedule as the Department shall determine by regulation, a return and payment, in such form as the Department shall provide.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective July 1, 2010, and shall apply in addition to any other applicable tax, including any tax under Chapter 19-2600 of The Philadelphia Code.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "657b956204a21aed2e016726a3717bff9ad65cf9dd6b29b5162835db204c27fa"
+}

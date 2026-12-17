@@ -1,0 +1,34 @@
+{
+ "file_number": "060471",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2006",
+ "title": "Authorizing and directing the revision of lines and grades on a portion of City Plan No. 307 bounded by Broad Street, Race Street, Thirteenth Street and Arch Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230544&GUID=DEA83A36-12A1-4CFE-A230-1E7423AE4D7E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06047100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194721&GUID=34E21FC2-BE02-489E-ABF3-73C203A8E466"
+  },
+  {
+   "name": "CertifiedCopy06047100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195526&GUID=6F63EED1-02FB-4B27-95DB-784D74CB4446"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-405"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing and directing the revision of lines and grades on a portion of City Plan No. 307 bounded by Broad Street, Race Street, Thirteenth Street and Arch Street, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-405 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is authorized and directed to revise the lines and grades on a portion of City Plan No. 307 by:\n\r\n\n\r\n\n(a) Striking from the City Plan and vacating Cherry Street from Broad Street to Thirteenth Street.\n\r\n\n\r\n\n(b) Striking from the City Plan and vacating Juniper Street from Arch Street to Race Street.\n\r\n\n\r\n\n(c) Striking from the City Plan and vacating Watts Street from Cherry Street to Race Street.\n\r\n\n\r\n\n(d) Striking from the City Plan and vacating Quarry Street from Juniper Street to Thirteenth Street.\n\r\n\n\r\n\n(e) Striking from the City Plan and vacating Clarion Street from Cherry Street to Quarry Street.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interest of the City.\n\r\n\n\r\n\nSECTION 3. This authorization is conditional upon confirmation by the Board of Surveyors.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d518f72f516c6bf09fc0ff95b5ba10ea5f92290e1e254ef87e8296acee730a5e"
+}

@@ -1,0 +1,36 @@
+{
+ "file_number": "260214",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/30/2026",
+ "title": "To amend Bill No. 250197 (approved June 13, 2025), entitled “An Ordinance To adopt a Fiscal 2026 Capital Budget,” by revising various appropriation amounts and totals, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7958319&GUID=0ECAFD48-B8DD-41C6-9360-1301E1ABEB6D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26021400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15422620&GUID=AF0304F7-85B3-4ADA-A0DC-AA6BFFA8BD90"
+  },
+  {
+   "name": "L260214 - Exhibit Pages FY26 Capital Amendment Bill",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15333842&GUID=902C81E1-BB33-4F56-8A67-EED73CB73841"
+  },
+  {
+   "name": "CertifiedCopy26021400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15471313&GUID=A10C721B-9B68-40D6-9F53-C6379565CE22"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 3,
+ "italic_runs": 1,
+ "strike_runs": 3,
+ "markup": "Title\n\nTo amend Bill No. 250197 (approved June 13, 2025), entitled “An Ordinance To adopt a Fiscal 2026 Capital Budget,” by revising various appropriation amounts and totals, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSection 1. Section 1 of Bill No. 250197 (approved June 13, 2025) is hereby amended as follows (deletions in [-Strikethrough -]and additions in Bold):\n\nSECTION 1. A Capital Budget for the Fiscal Year 2026, totaling [-six billion, five hundred fifty-one million, seven hundred ninety-eight thousand dollars ($6,551,798,000)-] six billion, seven hundred thirteen million, two hundred eighty-seven thousand dollars ($6,713,287,000), is hereby adopted as set forth in the attached Exhibit “A.”\n\nSection 2. The existing pages of Exhibit “A” to Bill No. 250197 are amended as shown on the pages attached hereto, with deletions in [-Strikethrough -]and additions in Bold.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0781e8420ab0cb5b70616039f17b9604cbf576ef326c69f63d2484b60a5c797e"
+}

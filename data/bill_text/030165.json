@@ -1,0 +1,32 @@
+{
+ "file_number": "030165",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1500 of The Philadelphia Code, entitled \"Wage and Net Profits Tax,\" by adding a new Section 19-1508, entitled \"Tax and Other Funding Assistance,\" to provide that any new tax or other funding assistance provided to the City or School District of Philadelphia as the result of the Commonwealth of Pennsylvania's enactment of legislation to provide for \"local property tax reform\" shall be used to reduce the amount of wage and net profits tax liability for resident and non-resident taxpayers.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227022&GUID=D704C454-191C-4D36-8B42-9B82F6B1151F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03016500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199354&GUID=DAB78B57-9769-4505-8507-3931B34C1308"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1508"
+ ],
+ "sections_cited": [
+  "19-1801"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1500 of The Philadelphia Code, entitled Wage and Net Profits Tax, by adding a new Section 19-1508, entitled Tax and Other Funding Assistance, to provide that any new tax or other funding assistance provided to the City or School District of Philadelphia as the result of the Commonwealth of Pennsylvania's enactment of legislation to provide for local property tax reform shall be used to reduce the amount of wage and net profits tax liability for resident and non-resident taxpayers.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1500 of The Philadelphia Code, entitled Wage and Net Profits Tax, is hereby amended to enact a new section to read as follows:\n\r\n\n\r\n\n{+§19-1508. Tax and Other Funding Assistance.+}\n\r\n\n\r\n\n{+(1) The City's receipt of any revenues, grants or other funding as a result of the Commonwealth of Pennsylvania's enacting legislation to provide real estate tax relief throughout the Commonwealth shall be contingent upon those revenues being dedicated to a proportional reduction in the rates of the Wage and Net Profits taxes owed by resident and non-resident taxpayers pursuant to this Chapter.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective upon the enactment by the Commonwealth of Pennsylvania of legislation to provide additional revenues, grants or other funding to Counties, School Districts or other local taxing authorities contingent upon those taxing authorities reducing the rate or rates of real estate taxes. In no event shall this Ordinance take effect if legislation approved by the Commonwealth requires the City to reduce the rate of tax imposed by Chapter 19-1500 of The Philadelphia Code for City purposes or authorized by Section 19-1801 of The Philadelphia Code for School District purposes.\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "799a8b9f058fefc512ff5628c29e0f6698ed9485c9d452c52d5cc55aa9233100"
+}

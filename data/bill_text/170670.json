@@ -1,0 +1,28 @@
+{
+ "file_number": "170670",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing an amended parking regulation on 48th Street, both sides, Spruce Street to Pine Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3088270&GUID=FE75F359-B9C3-4440-9E6D-F871940906AE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17067000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5285879&GUID=3E90765E-A99A-4BBA-8BCD-9F62D615AE42"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing an amended parking regulation on 48th Street, both sides, Spruce Street to Pine Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby changed:\n\nOLD:\n\nOne – Hour Parking\n\n8:00 A.M. – 6:00 P.M.\n\nMonday through Saturday\n\nNEW:\n\nThree – Hour Parking\n\n8:00 A.M. – 6:00 P.M.\n\nMonday through Saturday\n\n300 block of South 48th Street, both sides, Spruce Street to Pine Street\n\nEnd",
+ "certified_version": "",
+ "sha256": "9c5825a96730be4332331c6f64703965c0d76e80c611dd96162d69818e1972e3"
+}

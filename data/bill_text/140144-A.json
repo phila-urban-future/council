@@ -1,0 +1,39 @@
+{
+ "file_number": "140144-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2014",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2015-2020 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1682175&GUID=3D715657-B383-4CC2-8C86-AAEFAB894A57&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "140144 - Exhibit A, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3122246&GUID=E6BC0E35-66B5-4544-BBCC-72226F1A4012"
+  },
+  {
+   "name": "Bill No. 140144-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3122247&GUID=72DDF74E-942D-444A-B13D-8DF660E60EE8"
+  },
+  {
+   "name": "CertifiedCopy140144-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3142996&GUID=AA7716E1-97C8-4C08-A8FD-94E957EC547C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New York;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000; background-color: #ffff00;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo adopt a Capital Program for the six Fiscal Years 2015-2020 inclusive.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A Capital Program for the six Fiscal Years 2015 to 2020, inclusive, totaling nine billion four-hundred-six million nine-hundred-sixty-three thousand (9,406,963,000) dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "37026f4234b3d322d9c044a4ca1bae3282f145b29c9798d9fc3e08584e2f9a3b"
+}

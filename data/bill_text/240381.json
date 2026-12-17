@@ -1,0 +1,30 @@
+{
+ "file_number": "240381",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Section 14-104 of the Philadelphia Code entitled “Non-Confirming Structures and Uses,” by providing further provisions on changes from non-conforming uses; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6655502&GUID=6E732CD0-B5BD-40D1-80B3-CF29FF0F7E8B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24038100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12908622&GUID=61B0F130-6A6C-47B8-BC20-78CD5A79CA1C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-104"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-104 of the Philadelphia Code entitled “Non-Confirming Structures and Uses,” by providing further provisions on changes from non-conforming uses; all under certain terms and conditions.\n\nBody\n\n§ 14-104. Non-Conforming Structures and Uses.\n\nIt is the purpose of this Section to discourage and eventually eliminate non-conforming uses and structures because they are detrimental to the orderly development of the City.\n\n* * *\n\n(4) Change from Non-conforming Uses.\n\n* * *\n\n{+(c) A non-conforming use shall cease to be considered as such whenever such use is discontinued and a new use is established, with or without the grant of a zoning permit, and shall not be reinstated.+}\n\n___________________________\n\nExplanation: {+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "275c25fa42743cfb450a60ad73ceb11dab7d3b857cd5040fc89e66edf5070254"
+}

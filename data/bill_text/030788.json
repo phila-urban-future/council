@@ -1,0 +1,28 @@
+{
+ "file_number": "030788",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/18/2003",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to purchase fee simple title to a certain parcel of land with the buildings and improvements thereon, situated on the Northwest side of Algon Avenue at Fox Chase Road, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227645&GUID=1C5ADA16-51B9-4875-8633-B5D4F17FBF4E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03078800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199131&GUID=C2F0198B-1D51-44D5-BD88-28EA4176676D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to purchase fee simple title to a certain parcel of land with the buildings and improvements thereon, situated on the Northwest side of Algon Avenue at Fox Chase Road, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to purchase from Jane W. Hoff, Henry R. Waddington, and Robert Waddington, in consideration for $335,000, fee simple title to a certain parcel of land with the buildings and improvements thereon situated on the Northwest side of Algon Avenue at Fox Chase Road, more particularly described in Exhibit A attached hereto.\n\r\n\n\r\n\nSECTION 2. The parcel described in Exhibit A shall, upon acquisition by the City, be incorporated into Pennypack Park under the jurisdiction of the Fairmount Park Commission.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f4ef34f5c6aeda6139f3b96bb1c0e6aec640e77fdb1b6d45c59ca27fcdd6cdc1"
+}

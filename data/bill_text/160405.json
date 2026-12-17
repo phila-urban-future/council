@@ -1,0 +1,30 @@
+{
+ "file_number": "160405",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting vending on both sides of Castor Avenue between Glenwood Avenue and Aramingo Avenue; on both sides of Amber Street, between Tioga Street and Castor Avenue; on both sides of Butler Street, between Frankford Avenue and Aramingo Avenue; and on both sides of Frankford Avenue, between Venango Street and Butler Street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2711139&GUID=0C472847-3498-450D-B58B-852C5836CAE4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16040500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4549545&GUID=0AFDC1E3-2B06-48CC-B2C3-815762A5341D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by prohibiting vending on both sides of Castor Avenue between Glenwood Avenue and Aramingo Avenue; on both sides of Amber Street, between Tioga Street and Castor Avenue; on both sides of Butler Street, between Frankford Avenue and Aramingo Avenue; and on both sides of Frankford Avenue, between Venango Street and Butler Street; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n{+(.390) Both sides of Castor avenue, between Glenwood avenue and Aramingo avenue.+}\n\n{+(.391) Both sides of Amber street, between Tioga street and Castor avenue.+}\n\n{+(.392) Both sides of Butler street, between Frankford avenue and Aramingo avenue.+}\n\n{+(.393) Both sides of Frankford avenue, between Venango street and Butler street.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\n___________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd\n\n{+City of Philadelphia+}\n\n- -",
+ "certified_version": "",
+ "sha256": "aaabb6532196b63839f3787ed33ce32b6e734419ac191af92a1e1226afba358e"
+}

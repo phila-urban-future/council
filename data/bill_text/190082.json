@@ -1,0 +1,34 @@
+{
+ "file_number": "190082",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/28/2019",
+ "title": "Establishing a one-way regulation on Montgomery Avenue, from Second Street to Front Street, eastbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3856252&GUID=252703FF-3D19-4B5E-BDB8-96612F9FE0A0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19008200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7032840&GUID=3101F38D-26DD-40E8-8B84-38D60F5323EA"
+  },
+  {
+   "name": "CertifiedCopy19008200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7180235&GUID=CCF75D6B-6670-4810-B9A9-C64E16568511"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a one-way regulation on Montgomery Avenue, from Second Street to Front Street, eastbound.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation is hereby established:\n\nMontgomery Avenue, from Second Street to Front Street, eastbound.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "94c79656557ecd331d1b107d9867eeed876297aea5afb86cc9b7a824a537243e"
+}

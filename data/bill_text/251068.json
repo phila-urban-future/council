@@ -1,0 +1,34 @@
+{
+ "file_number": "251068",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/26/2026",
+ "title": "Amending Chapter 12-3000 of The Philadelphia Code, entitled “Use of an Automated Red Light Enforcement System to Prevent Red Light Violations,” by authorizing the installation of red light enforcement systems at the intersection of School House Lane & Henry Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7772654&GUID=A62DE01B-6154-4A0F-BB86-AE0A3FEB2FBC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25106800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15017096&GUID=BBB7D2E6-0602-4598-B13A-114C98296217"
+  },
+  {
+   "name": "CertifiedCopy25106800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15384899&GUID=5802EDEB-B619-4311-948C-30995B99FD8D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3005"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-3000 of The Philadelphia Code, entitled “Use of an Automated Red Light Enforcement System to Prevent Red Light Violations,” by authorizing the installation of red light enforcement systems at the intersection of School House Lane & Henry Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-3000 of the Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-3000. USE OF AN AUTOMATED RED LIGHT ENFORCEMENTSYSTEM TO PREVENT RED LIGHT VIOLATIONS\n\n* * *\n\n§12-3005. Intersections at Which This Chapter Applies.\n\n(1) Automated red light enforcement systems that are approved by the Pennsylvania Department of Transportation may be used to enforce this Chapter only at the following intersections, and as this list may be amended from time to time by ordinance, subject to the designation of such intersections by agreement of the System Administrator and the Pennsylvania Secretary of Transportation:\n\n* * *\n\n{+(tt) School House Lane & Henry Avenue+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n_________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ad04756c9aa7514989e2a041dbe0f2c20ec0159bb6f4297d409f66bc1687e1e5"
+}

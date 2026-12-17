@@ -1,0 +1,33 @@
+{
+ "file_number": "120387",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/20/2014",
+ "title": "Amending Section 17-109 of The Philadelphia Code, entitled \"Local Bidding Preferences,\" by adjusting the local bidding preference for City contracts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236362&GUID=938864D6-559A-434E-8DEE-F94D7948F053&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12038701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2931038&GUID=499551E0-2D0D-40DE-B8BE-C167200A20D3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-109"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 17-109 of The Philadelphia Code, entitled Local Bidding Preferences, by adjusting the local bidding preference for City contracts, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 17-109 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§ 17-109. Local Bidding Preferences.\n\r\n\n\r\n\n* * *\n\r\n\n(5) Award of City Contracts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) The amount of the bid preference shall be as follows:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.2) For all bids of One Million Dollars ($1,000,000.00) or less: ten percent (10%);+}\n\r\n\n\r\n\n[(.2)] {+(.3)+} For all other contracts: five percent (5%).\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c60864b0c0c4d340a52103a5b215e67d90b770b42524a27937fc5a746f265178"
+}

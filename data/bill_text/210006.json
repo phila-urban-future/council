@@ -1,0 +1,32 @@
+{
+ "file_number": "210006",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/18/2021",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled “City Funds - Deposits, Investments, Disbursements,” by amending Section 19-201, entitled “City Depositories,” by authorizing the City Treasurer to deposit funds in Santander Bank, National Association, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4769928&GUID=760DB3D7-911E-42D7-8663-E8133ED5C8F3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21000600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9213864&GUID=9066B996-DBEF-4CC2-A55C-8F5A050D161B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled “City Funds - Deposits, Investments, Disbursements,” by amending Section 19-201, entitled “City Depositories,” by authorizing the City Treasurer to deposit funds in Santander Bank, National Association, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-200. CITY FUNDS - DEPOSITS, INVESTMENTS, DISBURSEMENTS\n\n§ 19-201. City Depositories.\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\n* * *\n\n(l) JPMorgan Chase Bank, N.A.{+;+}\n\n{+(m) Santander Bank, N. A.+}\n\n{+* * *+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d55a428b64cf54a6564199572a64357d16bd9a4cd7c998c6ee2c42dd99438940"
+}

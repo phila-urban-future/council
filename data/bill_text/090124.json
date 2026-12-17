@@ -1,0 +1,37 @@
+{
+ "file_number": "090124",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/30/2009",
+ "title": "Approving the dental amalgam brochure adopted by the Board of Health pursuant to Section 9-3102 of The Philadelphia Code.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233310&GUID=700A72B6-A08F-4F76-9FBE-D785B9DAB286&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 09012401, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197894&GUID=92F49BD8-4EFB-41E9-926A-3B1C1F5F147D"
+  },
+  {
+   "name": "CertifiedCopy09012401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197986&GUID=3FBAE208-9C71-4908-B594-15118C241518"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "9-3102"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nApproving the dental amalgam brochure adopted by the Board of Health pursuant to Section 9-3102 of The Philadelphia Code.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The dental amalgam brochure adopted by the Board of Health pursuant to Section 9-3102 of The Philadelphia Code, by regulation, is hereby approved.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall not take effect until the regulation has become law.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f309326a45d0749d196bf3cc028ae07d6afdf281ad1ba4373427cfcc95eee9cf"
+}

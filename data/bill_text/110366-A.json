@@ -1,0 +1,37 @@
+{
+ "file_number": "110366-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2011",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by adding a new Section, authorizing the Department of Streets to promulgate regulations regarding the proper disposal of refuse, rubbish, garbage and recyclable materials set out for collection and to issue notices of violation for the improper disposal of such items, and establishing standards of review for hearings on violations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235402&GUID=3883A7E9-67F4-4435-A256-27652DA98ED0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy110366-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202161&GUID=39BFABBA-7D4F-43A5-9791-7DDEBCA0736C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-726"
+ ],
+ "sections_cited": [
+  "10-710",
+  "10-718"
+ ],
+ "n_additions": 11,
+ "n_deletions": 1,
+ "italic_runs": 26,
+ "strike_runs": 2,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled Refuse and Littering, by adding a new Section, authorizing the Department of Streets to promulgate regulations regarding the proper disposal of refuse, rubbish, garbage and recyclable materials set out for collection and to issue notices of violation for the improper disposal of such items, and establishing standards of review for hearings on violations, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-726. [Reserved.] {+Disposal of Curbside Refuse, Rubbish, Garbage and Recyclable Materials.+}\n\r\n\n\r\n\n{+(1) Regulations. The Department of Streets may promulgate regulations for the proper disposal of refuse, rubbish, garbage and recyclable materials, set out at curbside or other pick-up locations for collection by the City or any other collector. This Section is not intended to apply to disposal or collection regulated under Section 10-710 (Dumping of Debris and Short Dumping), 10-722 (Use of Dumpsters) or 10-724 (Commercial Sector Waste Management and Recycling).+}\n\r\n\n\r\n\n{+(2) Enforcement. Enforcement of this Section shall be pursuant to Section 10-718, except as follows:+}\n\r\n\n\r\n\n{+(a) All notices of violation shall bear, in addition to the requirements of Section 10-718(2), a statement indicating whether evidence containing the address of the property in violation was found among the refuse, rubbish, garbage or recyclable materials.+}\n\r\n\n\r\n\n{+(b) Proof of Violation. In determining whether a violation has occurred, the following factors shall be considered in any judicial enforcement proceeding conducted pursuant to Section 10-718 and in any review process conducted prior thereto by the Office of Administrative Review or any other City agency:+}\n\r\n\n\r\n\n{+(i) The manner in which the refuse, rubbish, garbage or recyclable materials were set out for collection and whether they were in appropriate containers or bags;+}\n\r\n\n\r\n\n{+(ii) Whether the refuse, rubbish, garbage or recyclable materials were sitting at the curbside or other pick up location for the property that received the notice of violation;+}\n\r\n\n\r\n\n{+(iii) Whether a writing or other evidence, containing the address of the property in receipt of the notice of violation, was found among the refuse, rubbish, garbage or recyclable materials and whether such evidence or a photograph thereof was submitted;+}\n\r\n\n\r\n\n{+(iv) The timeliness of the issuance of any notice of violation; and+}\n\r\n\n\r\n\n{+(v) Such other evidence as appropriate.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately upon becoming law.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "bd123a0d81a16b33dd6cd5eecbc3953252cb8ac817c976578667ffdc81686703"
+}

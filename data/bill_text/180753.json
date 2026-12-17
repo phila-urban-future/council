@@ -1,0 +1,30 @@
+{
+ "file_number": "180753",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location on Germantown Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678682&GUID=C388638E-A6CF-48B6-AC13-BA6C9BE11631&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18075300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6732625&GUID=88E96E87-F331-4210-AAAF-BDCC8DC9E1E9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by adding a permissible location on Germantown Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-213. Farmers’ Markets.\n\n* * *\n\n(7) Permissible Locations. Farmers’ Markets at the following locations shall be permitted:\n\n* * *\n\n{+(kkk) The sidewalk and curb lane of the east side of Germantown Avenue between East Church Lane and East School House Lane.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "581ec2b01ca4348f4d5a75d2a5f0a9cd894e94a47d8a738383d990b6f4433854"
+}

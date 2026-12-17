@@ -1,0 +1,32 @@
+{
+ "file_number": "190381",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Establishing parking regulations in the vicinity of: N. 17th street and Francis street; Willington street and Jefferson street; Thompson street and N. 16th street; Parrish street and Taney street; N. 23rd street and Aspen street; N. 23rd and Brown street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3943384&GUID=F884A838-0F9B-4637-81A2-B67DFFB4AD77&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19038100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7223996&GUID=CA28D0F4-710A-4169-A919-994EB9B69D7F"
+  },
+  {
+   "name": "CertifiedCopy19038100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7556865&GUID=6C1CBBA6-E5AD-411A-A956-C45B84A0DA62"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: N. 17th street and Francis street; Willington street and Jefferson street; Thompson street and N. 16th street; Parrish street and Taney street; N. 23rd street and Aspen street; N. 23rd and Brown street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 11:00 PM\n\nMonday - Saturday\n\nExcept RPP #17\n\nN. 17th street, both sides, Francis street to Brown street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP #17\n\nWillington street, west side, Jefferson street to Oxford street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Sunday\n\nExcept RPP #17\n\nThompson street, north side, N. 16th street to N. 15th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP #17\n\nParrish street, both sides, N. Taney street to N. 26th Street\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #17\n\nN. 23rd street; both sides, Brown street to Aspen street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nOne-Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP #17\n\nN. 23rd street, west side, Aspen street to Olive street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5c4fbe17ecab5f5e124953aa84b491dfc0129da0c124b202563b8bdc56ceb37a"
+}

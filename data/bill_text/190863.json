@@ -1,0 +1,32 @@
+{
+ "file_number": "190863",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled “Health Code,” to require the distribution of certain educational material related to opioid prescriptions and substance use disorder treatment, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4211518&GUID=26488AEF-32C7-41EB-85BB-1C5665893812&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19086300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7851372&GUID=814F31AC-CCFE-4146-ABBB-38DCF6B96EAA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-202"
+ ],
+ "sections_cited": [
+  "6-103"
+ ],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 6 of The Philadelphia Code, entitled “Health Code,” to require the distribution of certain educational material related to opioid prescriptions and substance use disorder treatment, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE\n\n* * *\n\n§ 6-202. Responsibilities of Physicians, Osteopaths, Veterinarians, and Other Persons.\n\n* * *\n\n{+(4) Any physician, osteopath, or dentist who prescribes opioids to a patient shall provide the patient with educational material on opioids prepared by the Department and adopted by regulation of the Board of Health, which shall, at a minimum, provide information concerning non-opioid alternatives to control pain, the addictive properties of opioid medication, and where and how to purchase naloxone.+}\n\n{+(5) Any physician or osteopath who authorizes the discharge of a patient who has received inpatient medical care as the result of a drug overdose, or for symptoms of withdrawal as the result of drug use, shall provide the patient with educational material on substance use disorder treatment options prepared by the Department and adopted by regulation of the Board. Such educational material shall, at a minimum, include descriptions and contact information for substance use disorder treatment providers. For the purpose of this subsection (5), inpatient medical care shall mean medical care, excluding substance use disorder treatment, provided in a hospital or other institution that requires at least one overnight stay.+}\n\n[(4)] {+(6)+} Every person shall render such information and reports to the Department as may be required by this Title or by such regulations as the Board may prescribe to insure the proper control of communicable diseases or to aid in the formulation and review of municipal programs for the promotion of the health of the public. The regulations of the Board may limit the release of such information where such restrictions are necessary to encourage persons to render and report the information.\n\n{+(7) Penalties. Any person that violates the provisions of this Section 6-202 shall be subject to the applicable penalties imposed by Section 6-103 of this Title.+}\n\nSECTION 2. This Ordinance shall be effective upon a date set forth in regulations of the Board of Health, not less than sixty (60) days after such regulations become effective.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3480d2fec81974d55c497d12134574235cb03121c48e544a3ee65366ca40d8da"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "040514",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2004",
+ "title": "Amending Title 12 of The Philadelphia Code, by amending Section 12-2809 relating to Civil Penalties and Costs, to increase the civil penalty for violations of Section 12-1126 relating to Excessive Noise, and Section 12-1127(1), (2), and (3) relating to Excessive Idling of or Noise from Motor Vehicles.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228240&GUID=2C62887E-B1AE-42B0-91C0-9B1F9C4C1359&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04051400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195174&GUID=908512FE-EE05-46DB-9799-FAE541D8BD65"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809"
+ ],
+ "sections_cited": [
+  "12-1126",
+  "12-1127"
+ ],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, by amending Section 12-2809 relating to Civil Penalties and Costs, to increase the civil penalty for violations of Section 12-1126 relating to Excessive Noise, and Section 12-1127(1), (2), and (3) relating to Excessive Idling of or Noise from Motor Vehicles.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-2809. Civil Penalties and Costs.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Any person violating the following provisions of Title 12 shall, upon a final finding of liability pursuant to this Chapter 12-2800, be liable for payment of the civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCode Provision Violation Description Penalty\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n12-1126 Excessive Noise [$75.00] {+$100.00+}\n\r\n\n12-1127(1)(2)(3) Excessive Idling of or Noise from Motor Vehicles [$75.00] {+$100.00+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "351bf06bfd1d55eded4cf201f819d355c9694011e8f4282ede86db83d4a092eb"
+}

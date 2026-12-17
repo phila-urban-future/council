@@ -1,0 +1,28 @@
+{
+ "file_number": "120414",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Authorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a parcel of land generally situate at 1849 Frankford Avenue, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236390&GUID=A18D55B1-A953-4D8B-BAF6-26B5963254A8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12041400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203033&GUID=85DB3777-6561-4215-B026-376DD4B6050F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a parcel of land generally situate at 1849 Frankford Avenue, for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID), a parcel of land generally situate at 1849 Frankford Avenue, for further conveyance.\n\r\n\n\r\n\nSECTION 2. The instruments and documents necessary to effectuate the transaction authorized by this Ordinance shall contain such terms and conditions as the City Solicitor deems necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8475b2da48b5726ceb7a66d5d0683195ee602d8a0539a62cdc4297eb73adea54"
+}

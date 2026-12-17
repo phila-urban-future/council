@@ -1,0 +1,30 @@
+{
+ "file_number": "000122",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2000",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Section 22-1303, entitled \"Exemption from Attachment,\" to add the German American Police Association to the list of designated payees to whom a member may direct deductions from benefits payments, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224559&GUID=4BC3940F-3610-4EBD-9ABF-B3F1B576C1E3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00012200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198212&GUID=71F6EA1C-1332-4AD4-81D3-E47822540AA8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 22 of the Philadelphia Code, entitled Public Employees Retirement Code, by amending Section 22-1303, entitled Exemption from Attachment, to add the German American Police Association to the list of designated payees to whom a member may direct deductions from benefits payments, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 22 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 22-1300. MISCELLANEOUS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§22-1303. Exemption From Attachment.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nDesignated payees. The Director of Finance is authorized, when directed in writing by any member, survivor or beneficiary, to pay from that person's benefits, such sum or sums as that person may authorize to any designated payee or representative thereof among the following organizations:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\n{+German American Police Association+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d9a246880da6aeee3e204265f5e5b2a4c1a80f98fb2884ddcb01db3f84abfb4e"
+}

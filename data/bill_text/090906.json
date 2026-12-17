@@ -1,0 +1,30 @@
+{
+ "file_number": "090906",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2010",
+ "title": "Establishing a one-way regulation on Greene Street, from Roberts Avenue to Windrim Avenue, northbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234094&GUID=2171602F-4D9C-4073-8927-B837808D6A79&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09090600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201378&GUID=01DFCEBB-F40A-45FE-ABAA-D311574B0CA2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on Greene Street, from Roberts Avenue to Windrim Avenue, northbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nGreene Street, from Roberts Avenue to Windrim Avenue, northbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9cddfa2fa1a15a33c4f40ce436ab81a9ff57e16954ad4d236c3bf831c2f290b6"
+}

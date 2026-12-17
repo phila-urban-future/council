@@ -1,0 +1,41 @@
+{
+ "file_number": "240331",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/23/2024",
+ "title": "Amending Section 9-215 of The Philadelphia Code, entitled “Streeteries,” modifying requirements related to the City’s revised standards and requirements associated with the use of portions of the Right-of-Way for outdoor dining.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6647939&GUID=677CBF5B-780E-4DEB-A269-AB2BEEF9FD57&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24033100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12889170&GUID=08BA89C6-C375-4639-A3A8-2CE0AEE7D8E2"
+  },
+  {
+   "name": "Bill No. 24033101, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12948176&GUID=C40BD009-63F4-420A-9EB6-F999DDA144E3"
+  },
+  {
+   "name": "CertifiedCopy24033101",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13023621&GUID=979E6E97-2C86-4089-A95A-8D354FA60270"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-215"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-215 of The Philadelphia Code, entitled “Streeteries,” modifying requirements related to the City’s revised standards and requirements associated with the use of portions of the Right-of-Way for outdoor dining.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-215. Streeteries.\n\n* * *\n\n(1) The Department of Licenses and Inspection and the Department of Streets are hereby authorized to establish, by regulations not inconsistent herewith, standards and procedures for the issuance and enforcement of licenses for use of portions of the Right-of-Way for outdoor dining, including closure of part or all of the street, such as on-street parking spaces.\n\n(2) Occupancy of the Right-of-Way for the purposes of outdoor dining pursuant to such licenses are referred to in this section as “Streeteries,” which term also refers to all furniture, structures, platforms or protective barriers associated with any Streetery.\n\n(3) Such regulations shall provide for standards concerning license issuance and standards of operation that are designed to protect public safety and the orderly, safe and efficient use of the Right-of-Way by pedestrians and vehicles and shall include, at a minimum, the standards set forth in this Section 9-215.\n\n* * *\n\n(b) Streeteries shall be no wider than 6 feet and are only permissible in connection with eating establishments that primarily are engaged in the business of food preparation on the premises for sale to customers substantially for on-premises consumption and that maintain at least three tables for indoor dining on a regular basis.\n\n(c) A Streetery shall only be operated for business between the hours of 7 a.m. and 10 p.m. Sunday through Thursday and 7 a.m. until 11 p.m. on Friday and Saturday.\n\n(d) A Streetery shall not be located in a travel lane of any type, including a bicycle lane, unless located as part of a closure of an entire street.\n\n(e) The number of Streetery dining seats may not exceed the total number of dining seats located in the interior dining locations of the restaurant.\n\n(f) No Streetery is permissible without the written agreement of the property owner of the abutting {+or adjacent+} property or the property owner’s designee.\n\n(g) A Streetery may only be located in the parking lane portion of the Right-of-Way directly abutting the restaurant in connection with which the license is obtained, {+or in the parking lane portion of the Right-of-Way abutting a property adjacent to that restaurant, pursuant to standards established by regulation, including concerning required authorizations related to the adjacent property.+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "264ce33b951c3f3b14610372e3f149988a11b18ae1d99c90178b990ef5c699c3"
+}

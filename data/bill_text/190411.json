@@ -1,0 +1,32 @@
+{
+ "file_number": "190411",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Regulating the direction of movement of traffic on certain portions of 85th and 86th Streets, Eastwick Avenue, and Harley and Luther Places, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3950162&GUID=B4AE98A2-46CF-4533-893D-F20341672FEF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19041100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7238428&GUID=407A3EB8-37FE-4308-98DF-8747695BADA6"
+  },
+  {
+   "name": "CertifiedCopy19041100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7553804&GUID=3F71FD0D-A807-420B-982A-92F00E6239A3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on certain portions of 85th and 86th Streets, Eastwick Avenue, and Harley and Luther Places, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. The following one-way regulations are hereby established:\n\n(a) 86th Street, between Eastwick Avenue and Luther Place one-way Southbound.\n\n(b) 85th Street, between Eastwick Avenue and Luther Place one-way Northbound.\n\n(c) Eastwick Avenue, between 85th Street and 86th Street one-way Eastbound.\n\n(d) Harley Place, between 85th Street and 86th Street one-way Westbound\n\n(e) Luther Place, between 85th Street and 86th Street one-way Westbound\n\nSECTION 2. This Ordinance shall take effect thirty days after it becomes law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0842551d78db226794543999792540858184d7c7ecaa2b1f142b774f5b619aad"
+}

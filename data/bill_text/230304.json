@@ -1,0 +1,28 @@
+{
+ "file_number": "230304",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Discontinuing a no truck parking regulation on both sides of N. 75th Street between Brookhaven Road and Brentwood Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6176542&GUID=6FADFFBD-BA37-4FC0-8516-7A262F29A9BD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23030400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11916778&GUID=879445D8-FBB6-4CEE-8125-305B59AB45B5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nDiscontinuing a no truck parking regulation on both sides of N. 75th Street between Brookhaven Road and Brentwood Road.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation in hereby discontinued:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of N. 75th Street between Brookhaven Road and Brentwood Road.\n\nSECTION 2. This Ordinance will take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "72eacbedea8aa9990fbac711b9b97f4d919bbf32f85fb33d1613a87db6689373"
+}

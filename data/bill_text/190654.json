@@ -1,0 +1,30 @@
+{
+ "file_number": "190654",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 4 of The Philadelphia Code (The Philadelphia Building Construction and Occupancy Code), Subcode A (The Philadelphia Administrative Code), by increasing the fine for conducting certain construction related activities without a permit, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133867&GUID=2DEFA9F0-5484-493F-A61D-DE3055040CB1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19065400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712251&GUID=11943124-D839-49F2-BF23-F088FD2B5B9C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "A-601"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 4 of The Philadelphia Code (The Philadelphia Building Construction and Occupancy Code), Subcode A (The Philadelphia Administrative Code), by increasing the fine for conducting certain construction related activities without a permit, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 4. THE PHILADELPHIA BUILDING\n\nCONSTRUCTION AND OCCUPANCY CODE.\n\n* * *\n\nCHAPTER 4-200.0 TEXT OF SUBCODES.\n\n* * *\n\nSUBCODE “A” (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\n* * *\n\nA-601.3 Fines for Class III offenses: Notwithstanding subsection A-601.1, any person who violates any of the following provisions shall have committed a Class III offense and shall be subject to the fines set forth in subsection 1-109(3) of The Philadelphia Code:\n\n* * *\n\n1. [A-301.1.5 (Zoning and Use Registration Permits)] {+A-301.1 (Permits Required)+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective January 1, 2020.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b5373c9f5e00985d71830139b3450c7a926de33182350d2502e9b91697693f22"
+}

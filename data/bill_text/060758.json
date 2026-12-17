@@ -1,0 +1,30 @@
+{
+ "file_number": "060758",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by extending the exclusion for the receipts of information technology companies, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230831&GUID=D31AD1CD-C150-4BF8-8540-EEAC4CCD49AF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06075800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195634&GUID=6E7687B8-B1DD-4196-BC13-7AB42FF870AA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2601"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by extending the exclusion for the receipts of information technology companies, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code, is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n\r\n\n§19-2601. Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nReceipts. * * * Receipts of any business shall exclude:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(11) For the tax year 2001 through and including tax year [2006] {+2011+}, any receipts, or a portion of receipt, from the specific business conducted by an information technology company.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "caf3339a46d332163b4320be01796bf5fdf891cd8d1b7ae67b2fde6483857820"
+}

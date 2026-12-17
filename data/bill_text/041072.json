@@ -1,0 +1,30 @@
+{
+ "file_number": "041072",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/17/2005",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by providing for the calculation of the credit against net profits tax based upon net income tax liability, where a credit is received against net income tax for contributions to community development corporations undertaking economic development activities within the City of Philadelphia; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228798&GUID=CA4D4C01-E113-42AD-84A5-C950E34DAAFE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04107200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194906&GUID=E954BEE4-3153-4333-A1F7-995D3D46A3BA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by providing for the calculation of the credit against net profits tax based upon net income tax liability, where a credit is received against net income tax for contributions to community development corporations undertaking economic development activities within the City of Philadelphia; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n\r\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Calculation.\n\r\n\n\r\n\n* * *\n\r\n\n(5) {+The credit against net profits tax liability, provided under §19-2604(4), shall be calculated without regard to any reduction in tax provided under §19-2604(6), relating to Credit for Contributions to Community Development Corporations.+}\n\r\n\n\r\n\n***\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "044aa6df422ed6609ad98871940f94441ccdb08558849b21d3942b12f1c10891"
+}

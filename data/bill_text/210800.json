@@ -1,0 +1,33 @@
+{
+ "file_number": "210800",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled “Parking Regulations and Penalties,” to add a new section entitled “Parking for Qualified School Employees,” to provide parking for certain school employees at certain locations; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5161931&GUID=E54EBC9B-BF77-4273-B6C7-4088F2364433&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 21080001, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10564939&GUID=E9D14D4F-871F-4896-855F-1310178F8078"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-922"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Parking Regulations and Penalties,” to add a new section entitled “Parking for Qualified School Employees,” to provide parking for certain school employees at certain locations; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is amended to read as follows:\n\n* * *\n\nCHAPTER 12-900\n\nPARKING REGULATIONS AND PENALTIES\n\n* * *\n\n{+§ 12-922. Parking for Qualified School Employees.+}\n\n{+(1) The term Qualified School Employee shall mean an employee of Samuel Powel School (“Powel”), or Science Leadership Academy Middle School (“SLAMS”), located at 3610 Warren Street, that has been designated by the principal of Powel as an employee authorized to utilize School Parking.+}\n\n{+(2) Notwithstanding existing rules to the contrary, no person, other than a Qualified School Employee, shall stop, stand or park a vehicle on portions of the 3500 and 3400 blocks of Warren street, both sides, from 7 A.M to 4 P.M. where signs are erected giving notice thereof.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect upon placement of parking signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2db9572d8d4000879f83adcd6c579b64942a5e8fbe6c1d6f4e1be9210a7e8d69"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "130812",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2013",
+ "title": "To amend the Institutional (Special Purpose) District Master Plan of the Philadelphia Presbytery Homes and Services for the Aging for the construction of an addition to house the Witherspoon Senior Apartments.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1502895&GUID=8A6AC7FC-FF57-429D-9A42-103A9A130E4D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130812 Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2717668&GUID=22D6EE2E-E040-4F6D-AE7E-16BF769B2A88"
+  },
+  {
+   "name": "CertifiedCopy13081200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2857397&GUID=95A772A4-CBDA-43AD-BEE7-F93E9B8EBD2E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 20pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional (Special Purpose) District Master Plan of the Philadelphia Presbytery Homes and Services for the Aging for the construction of an addition to house the Witherspoon Senior Apartments.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, Institutional (Special Purpose) Master Plan of the Philadelphia Presbytery Homes and Services for the Aging is hereby amended by allowing for the construction of a 2-story addition, resulting in approximately 73,122 net gross floor area total, to be used for apartments for low income seniors, as set forth in attached Exhibit A, which is on file with the Chief Clerk's Office, and a copy of which is attached hereto for reference.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n\r\n\nExhibit A\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7f0d2339ca8e8039d56775470c8a2ef56fab60adad0372a7d30a88939b097e27"
+}

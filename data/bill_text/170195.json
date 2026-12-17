@@ -1,0 +1,39 @@
+{
+ "file_number": "170195",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2017",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2018-2023 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2978195&GUID=7FA64446-155A-42BB-B06A-6BF6F9C946C6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "170195 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5197738&GUID=924424B7-ABC5-4802-9DC1-7E45B7B16321"
+  },
+  {
+   "name": "Bill No. 17019501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5197739&GUID=ACCC6D22-A8E6-4742-B0F8-802B03BD1AB0"
+  },
+  {
+   "name": "CertifiedCopy17019501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5284657&GUID=747308F4-161A-48B5-A8A0-344DFC00A6AA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo adopt a Capital Program for the six Fiscal Years 2018-2023 inclusive.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. A Capital Program for the six Fiscal Years 2018 to 2023, inclusive, totaling nine billion, five hundred sixty-five million, five hundred and forty-eight thousand dollars ($9,565,548,000) in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6f1924d1d7d28cfa365978b4d3c2c3f7968625e6544d4b140a99601d17d58bea"
+}

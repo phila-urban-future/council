@@ -1,0 +1,30 @@
+{
+ "file_number": "060501",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Repealing Bill No. 050059 (approved July 8, 2005), entitled \"An Ordinance adding Chapter 21-1600 of The Philadelphia Code, entitled 'Housing Trust Fund,' to create the Philadelphia Housing Trust Fund and establish the purposes for which monies in the Fund may be used; creating ongoing funding for the Fund by amending Section 10-1001 of The Philadelphia Code, entitled 'Fees of Commissioner of Records,' by increasing certain fees for the recording of deeds and mortgages and related documents; and calling for the Creation of the Housing Trust Fund Oversight Board,\" all under certain terms and con",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230574&GUID=EBFA3A0F-792C-42E5-9CE9-93C9F8BCD929&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06050100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194727&GUID=4256F0CA-C5E5-41F2-A8AC-6F24CC2F6A8A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "10-1001"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRepealing Bill No. 050059 (approved July 8, 2005), entitled An Ordinance adding Chapter 21-1600 of The Philadelphia Code, entitled 'Housing Trust Fund,' to create the Philadelphia Housing Trust Fund and establish the purposes for which monies in the Fund may be used; creating ongoing funding for the Fund by amending Section 10-1001 of The Philadelphia Code, entitled 'Fees of Commissioner of Records,' by increasing certain fees for the recording of deeds and mortgages and related documents; and calling for the Creation of the Housing Trust Fund Oversight Board, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Bill No. 050059 (approved July 8, 2005), entitled An Ordinance adding Chapter 21-1600 of The Philadelphia Code, entitled 'Housing Trust Fund,' to create the Philadelphia Housing Trust Fund and establish the purposes for which monies in the Fund may be used; creating ongoing funding for the Fund by amending Section 10-1001 of The Philadelphia Code, entitled 'Fees of Commissioner of Records,' by increasing certain fees for the recording of deeds and mortgages and related documents; and calling for the Creation of the Housing Trust Fund Oversight Board; all under certain terms and conditions, is hereby repealed.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8b0d9f9352dc166c5d9eb49f6513960456c744fedd80fb4849da1596eb388fbb"
+}

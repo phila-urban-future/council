@@ -1,0 +1,32 @@
+{
+ "file_number": "220514",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Establishing no truck parking regulations on 53rd street, both sides, between Whitby avenue and Broomall street; and on Whitby avenue, both sides, between 53rd street and 52nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663700&GUID=D1F8513C-C087-46F6-B2B5-C737D0B7777C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22051400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10924981&GUID=D39A9A51-72BE-4056-B19F-12633ED61E40"
+  },
+  {
+   "name": "CertifiedCopy22051400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246952&GUID=6E2D8254-D2F7-4BB2-8437-496A680D1BA0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing no truck parking regulations on 53rd street, both sides, between Whitby avenue and Broomall street; and on Whitby avenue, both sides, between 53rd street and 52nd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\n53rd street, both sides, between Whitby avenue and Broomall street.\n\nSECTION 2. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nWhitby avenue, both sides, between 53rd street and 52nd street.\n\nSECTION 3. This Ordinance shall take effect upon placement of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1054afc2ec94990fb206694ff618b9986c562a4ae6b77482ead6cf9cfd915edf"
+}

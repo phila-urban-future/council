@@ -1,0 +1,34 @@
+{
+ "file_number": "181061",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/28/2019",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting vending on both sides of 56th Street between Haverford Avenue and Vine Street, 57th Street between Haverford Avenue and Vine Street, and Vine street between 56th Street and 57th Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3774099&GUID=8ACCB108-7EBF-4CB3-9BD0-5921958BF754&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18106100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6828882&GUID=C8D5BADB-50DA-419C-8460-75426DA59EEE"
+  },
+  {
+   "name": "CertifiedCopy18106100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7171515&GUID=2B58B216-0F03-453A-9725-3CC6DD293C3F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by prohibiting vending on both sides of 56th Street between Haverford Avenue and Vine Street, 57th Street between Haverford Avenue and Vine Street, and Vine street between 56th Street and 57th Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n{+(.399) Both sides of 56th Street, between Haverford Avenue and Vine Street.+}\n\n{+(.400) Both sides of 57th Street, between Haverford Avenue and Vine Street.+}\n\n{+(.401) Both sides of Vine street, between 56th Street and 57th Street.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "17c8b9b51f12d530e6dd9b3726d33e9937661bbfab27ee1e2aad799c9abce963"
+}

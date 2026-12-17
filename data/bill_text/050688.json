@@ -1,0 +1,28 @@
+{
+ "file_number": "050688",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2005",
+ "title": "Establishing a parking regulation on Jackson street, south side, 11th street to 12th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229516&GUID=9A198895-4F2B-402E-A8B3-9081FA8CE896&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05068800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194171&GUID=978440F7-6D46-476E-906F-02587664F45F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Jackson street, south side, 11th street to 12th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n7:00 A.M. to 10:00 P.M.\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nJackson street, south side, 11th street to 12th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1309469ddb1d1af2fdf4426ddb5c292b3f6ef84e8088901d2bdd0c9d9828da48"
+}

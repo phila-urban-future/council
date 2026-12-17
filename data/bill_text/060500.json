@@ -1,0 +1,28 @@
+{
+ "file_number": "060500",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2006",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 010268) approved August 31, 2001 entitled, \"An Ordinance authorizing the vacating of River Road, from a point approximately ten (10) feet southwest of the Philadelphia and Montgomery County Line, northeastwardly to the Philadelphia and Montgomery County Line,\" as amended, by extending the time for compliance with the authorization conditions therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230573&GUID=CB8376D8-5DEE-4683-B429-BF762200C683&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06050000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196411&GUID=AB37171B-81C1-4A7C-BC15-6F3B04CB9512"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 010268) approved August 31, 2001 entitled, \"An Ordinance authorizing the vacating of River Road, from a point approximately ten (10) feet southwest of the Philadelphia and Montgomery County Line, northeastwardly to the Philadelphia and Montgomery County Line,\" as amended, by extending the time for compliance with the authorization conditions therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 010268) approved August 31, 2001, as amended by Bill No. 020350, and as amended by Bill No. 030672, is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements [by August 31, 2003] {+by August 31, 2007.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a12a5e6f740df3030cf67278fe7025121f8f9ff12f423e41b6e597bac7a78339"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "130414",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/20/2013",
+ "title": "Regulating the direction of movement of traffic on Hutchinson street between Thompson street and Girard avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1430159&GUID=8B25E9BA-B05B-42ED-9208-634A657B62CD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13041400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2558007&GUID=33F7FA9C-FD6B-4068-B794-AF23521F7F85"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on Hutchinson street between Thompson street and Girard avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation is hereby terminated:\n\r\n\n\r\n\nHutchinson street from Girard avenue to Thompson street, southbound.\n\r\n\n\r\n\nThe following two-way regulation is hereby established:\n\r\n\n\r\n\nHutchinson street from Girard avenue to Thompson street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective upon the construction of new curbs and sidewalks on the easterly side of Hutchinson street from Girard avenue to Thompson street.\n\r\n\n.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f029ec04772b640421e1907bfb64d3720a1a9c38d3e684636581af76b35fa436"
+}

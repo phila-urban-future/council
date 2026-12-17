@@ -1,0 +1,30 @@
+{
+ "file_number": "130490",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2013",
+ "title": "Amending Chapter 9-400 of The Philadelphia Code, entitled \"Carriers,\" by further providing with respect to Multi-Seat Pedalcycles, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1442916&GUID=3D958BD7-4599-4EDC-B08C-26EBB83ECAEF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13049000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2665261&GUID=8DD74A8E-48F1-427D-8D6C-D628E0C2A75F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-408"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-400 of The Philadelphia Code, entitled \"Carriers,\" by further providing with respect to Multi-Seat Pedalcycles, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-400. CARRIERS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-408. Multi-Seat Pedalcycles.\n\r\n\n\r\n\n(1) Definitions.\n\r\n\n\r\n\n(a) {+Multi-Seat Pedalcycle.+} A vehicle propelled [solely] {+primarily+} by human-powered pedals, equipped with four or more seats and sets of pedals, on which one person (the \"driver\") controls the steering and braking systems. {+A multi-seat pedalcycle may have a motor, not to exceed twenty-five (25) horsepower, which can assist the operator.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n______________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "98ca3ca5782277ca34d25048c0aca588a3b85d564e334799d04e0696bea4762b"
+}

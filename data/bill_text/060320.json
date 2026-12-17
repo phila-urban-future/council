@@ -1,0 +1,31 @@
+{
+ "file_number": "060320",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/1/2006",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" to include violations issued pursuant to an automated red light camera enforcement system as a basis for immobilization and impoundment of vehicle; provide for fees for additional fees for failure to respond to violations issued pursuant to an automated red light camera enforcement system.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230393&GUID=5FE1CB90-8A4C-45CA-AB19-94C63495880A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06032000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194795&GUID=1ACEC9D2-1C41-4C4A-A5BA-00F966EA9C20"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2405",
+  "12-3007"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 1,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, entitled Traffic Code, to include violations issued pursuant to an automated red light camera enforcement system as a basis for immobilization and impoundment of vehicle; provide for fees for additional fees for failure to respond to violations issued pursuant to an automated red light camera enforcement system.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-2405. Removal or Immobilization of Parked Vehicles; Notice.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nAny vehicle may be removed, by means of towing to the nearest Official Towing Station or immobilized for up to seventy-two (72) hours by means of applying a boot and then towed to the nearest Official Towing Station if not reclaimed, by or under the direction of a member of the Department, or its designated agent whenever any vehicle is:\n\r\n\n\r\n\n(c) parked on a public street and has {+any combination of+} three or more delinquent parking tickets {+or violation notices issued pursuant to Section 12-3007, relating to an automated red light enforcement system+} for which appropriate notice has been sent to the registered owner: provided that a boot may be applied only after a delinquency notice on the third such {+ticket or notice+} [parking ticket] has been issued for at least thirty days; or\n\r\n\n\r\n\n\r\n\n§12-3007. Notification Of Violation.\n\r\n\n\r\n\n(1) The System Administrator shall prepare and mail a notice of violation addressed to the registered owner of a vehicle identified in a photograph produced by an automated red light enforcement system as evidence of a violation of section 3112(a)(3) of the Motor Vehicle Code and this Chapter.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( 7 ) The total sum of costs and additional fees payable by a person who fails to answer a notice of violation issued pursuant to this chapter shall be:+}\n\r\n\n\r\n\n{+(i) twenty dollars ($20.00) for each notice which remains unappealed or unpaid for more than thirty (30) days from issuance; and+}\n\r\n\n\r\n\n{+(ii) twenty-five dollars ($25.00) for each notice which remains unappealed or unpaid for more than sixty (60) days from issuance; and+}\n\r\n\n\r\n\n{+(iii) thirty dollars ($30.00) for each notice which remains unappealed or unpaid for more than ninety (90) days from issuance.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Bracket} indicate matter deleted.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d153114aeb430fa8290f9cbe710453dc8847c09cd03dadae341b6ae7707950e6"
+}

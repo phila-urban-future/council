@@ -1,0 +1,30 @@
+{
+ "file_number": "090880",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2010",
+ "title": "Establishing a one-way regulation on Old York Road, from 66th Avenue to 65th Avenue, southbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234068&GUID=FE5F482E-45F7-4B42-B833-670B0EED0413&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09088000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201394&GUID=C0C4B33E-BB83-4D30-9CFB-E2B681F73B8A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on Old York Road, from 66th Avenue to 65th Avenue, southbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nOld York Road, from 66th Avenue to 65th Avenue, southbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c16a8956a376836cf1cbe54530fc4ac0ede69444f7b10910ee0e1ab935d03c58"
+}

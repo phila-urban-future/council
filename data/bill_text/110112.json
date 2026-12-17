@@ -1,0 +1,28 @@
+{
+ "file_number": "110112",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Establishing a parking regulation on Girard avenue, both sides, Broad street to 15th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235148&GUID=5EA2ED02-2112-4A6E-A5C4-5F925A137C73&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11011200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201894&GUID=F1FA584B-3F2A-4255-A1B2-4F91B6B60801"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Girard avenue, both sides, Broad street to 15th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\n(Monday thru Sunday)\n\r\n\n\r\n\nGirard avenue, both sides, Broad street to 15th street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "eb2e04f52dc815cc49a6590bf44eb82551382e52a34cbd30b53e555d2abf8d23"
+}

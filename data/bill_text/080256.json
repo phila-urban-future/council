@@ -1,0 +1,33 @@
+{
+ "file_number": "080256",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/10/2008",
+ "title": "To amend the Institutional Development District Master Plan of Community College of Philadelphia by allowing for the construction of an addition to an already existing building to be used for additional classroom and educational space at the College.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232469&GUID=A6C81A1A-A473-46A1-ABEF-E33858A1339C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08025601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197203&GUID=044D83EE-150D-46E9-8AE5-A00174EF1F09"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1107"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of Community College of Philadelphia by allowing for the construction of an addition to an already existing building to be used for additional classroom and educational space at the College.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-1107(c) of The Philadelphia Code, The Institutional Development District Master Plan of Community College of Philadelphia is hereby amended by allowing for the construction of a one-story, 5,219-square-foot addition to the College's already existing Bonnell Building on 17th Street between Spring Garden and Callowhill Streets, as set forth in attached Exhibit B, to be used for additional classroom and educational space.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b21148fd99188783dacc87849bd750e9739a1efd68868f1e8458dc79fc9ce6cd"
+}

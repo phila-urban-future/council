@@ -1,0 +1,26 @@
+{
+ "file_number": "020029",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/2/2002",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2003-2008 inclusive. IMPORTANT NOTE: DUE TO COMPLEX FORMATTING CONTAINED WITHIN THIS DOCUMENT, ALL PRINTED VERSIONS OF THIS DOCUMENT SHOULD BE PRINTED USING THE FILES LINKED TO THE ATTACHMENT BUTTON (TextFile02002900.doc ONLY!! THIS IS THE ONLY VERSION WHICH IS PROPERLY FORMATTED FOR PRINTING.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226045&GUID=7AAB06BD-1E6A-4AF1-B4AE-B7848476C4AB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nTo adopt a Capital Program for the six Fiscal Years 2003-2008 inclusive.",
+ "certified_version": "",
+ "sha256": "6472400b6bef46a7f0bc3ac200af292d153b33d211b1f2cfd916c3f588ceb687"
+}

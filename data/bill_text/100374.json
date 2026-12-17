@@ -1,0 +1,28 @@
+{
+ "file_number": "100374",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2010",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to execute and deliver to the Philadelphia Authority for Industrial Development a deed conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate 1244 N. 4th Street in the City of Philadelphia, for further conveyance.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234516&GUID=5D57E3E6-FA3B-465E-B6AC-E92B0742A170&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10037400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201421&GUID=630BFBF8-8838-49B7-A9B2-29B70EE56358"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to execute and deliver to the Philadelphia Authority for Industrial Development a deed conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate 1244 N. 4th Street in the City of Philadelphia, for further conveyance.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development a deed conveying fee simple title to a certain tract of City-owned land, with the buildings and improvements thereon, situate 1244 N. 4th Street, for further conveyance.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interest of the City.\n\r\n\n\r\n\nSECTION 3. Net proceeds from the sale of this property shall be deposited in the City's General Fund.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b08b353ac10842c098974d43615df47fcb6d77c0d21fb4cca6396200e63059b9"
+}

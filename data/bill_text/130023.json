@@ -1,0 +1,30 @@
+{
+ "file_number": "130023",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to The Philadelphia Home Rule Charter to require that term renewals and extensions of City contracts that result in the contract term exceeding one year shall require Council approval, all under certain terms and conditions; and providing for the submission of the amendment to the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1282783&GUID=76DEDB6B-F076-4ACC-85D8-851AF00CD25C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 13002300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2344740&GUID=9B8177E4-1208-4F1D-8A67-DEFA76A87E23"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "8-200"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 1,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nProposing an amendment to The Philadelphia Home Rule Charter to require that term renewals and extensions of City contracts that result in the contract term exceeding one year shall require Council approval, all under certain terms and conditions; and providing for the submission of the amendment to the electors of Philadelphia.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to The Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now therefore\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to The Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\r\n\n\r\n\n{+Bold italics+} indicates matter added by this amendment.\n\r\n\n[-Strikethrough-] indicates matter deleted by this amendment.\n\r\n\n\r\n\n\r\n\nARTICLE VIII\n\r\n\nPROVISIONS OF GENERAL APPLICATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 2\n\r\n\nCONTRACTS, PROCUREMENT, PROPERTY AND RECORDS\n\r\n\n\r\n\n§ 8-200. Contracts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n(3) Contracts may be made for the leasing of real estate and for personal property to be supplied or services to be rendered over a period of more than one year only when permitted by ordinance. {+Renewal or extension of the term of a contract that results in the total contract term exceeding one year, shall require council approval by resolution.+} Otherwise no contract shall be binding upon the City unless there is an appropriation available for its payment. When the term of a contract exceeds four years, there shall be inserted a clause reserving to the City the right to terminate it at the option of the City at any time after the expiration of four years without liability to the other party for damages or loss of profits which would have been realized had the contract not been terminated. The limitations of this paragraph shall not apply to any contract entered into between the City and any authority.\n\r\n\n\r\n\n* * *\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "1656068815d4b0baf310f4621305d1d701db9c44e3a6cb2bfab8e84c9f98f2db"
+}

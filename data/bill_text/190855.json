@@ -1,0 +1,36 @@
+{
+ "file_number": "190855",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/21/2019",
+ "title": "Amending Bill No. 190153 (approved June 19, 2019), entitled “An Ordinance to adopt a Fiscal 2020 Capital Budget.”",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4211494&GUID=27A8ABD6-292B-4683-8ADB-526DA47EB5C9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "190855 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7843569&GUID=AB51CB4B-6619-4D13-B738-B839DE2556C9"
+  },
+  {
+   "name": "Bill No. 19085500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7851362&GUID=2F8F9440-73D9-4FCE-BA51-D9CD69E47ABF"
+  },
+  {
+   "name": "CertifiedCopy19085500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7977205&GUID=6E03B427-A7CD-41BB-AFE6-8468CA4655B5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 7,
+ "italic_runs": 1,
+ "strike_runs": 7,
+ "markup": "Title\n\nAmending Bill No. 190153 (approved June 19, 2019), entitled “An Ordinance to adopt a Fiscal 2020 Capital Budget.”\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of Bill No. 190153 (approved June 19, 2019) is amended as follows (deletions in [-Strikethrough-]; additions in Bold):\n\nSECTION 1. A Capital Budget for the Fiscal Year 2020, totaling two billion, [-seven -]eight hundred and [-forty two -]six million, [-three -]six hundred and [-sixty two -]thirty seven thousand dollars ([-$2,742,362,000 -]$2,806,637,000), is hereby adopted as set forth in the attached Exhibit A.\n\nSECTION 2. Exhibit “A” to Bill No. 190153 (approved June 19, 2019) is amended as set forth in Exhibit “A” attached hereto. (Deletions in [-Strikethrough-]; additions in Bold.) Only pages being amended are shown here.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "35b9686c0427a1f23c6c90c9c8b8512eeab15c8371517f19b34ab8579e22115a"
+}

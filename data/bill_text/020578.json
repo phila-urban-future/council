@@ -1,0 +1,30 @@
+{
+ "file_number": "020578",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting sidewalk sales on portions of Vine street, Eighteenth street, Nineteenth street, and Twentieth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226594&GUID=F1BEB26F-FDA0-4B5E-B7CD-3F107C2D4956&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02057800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199327&GUID=1AD3E0C3-B38F-4038-87A4-95E95AEF7C2A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting sidewalk sales on portions of Vine street, Eighteenth street, Nineteenth street, and Twentieth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) Both sides of Vine street, between Eighteenth street and Twentieth street+}\n\r\n\n\r\n\n{+( ) West side of Eighteenth street, between Vine street and Callowhill street+}\n\r\n\n\r\n\n{+( ) Both sides of Nineteenth street, between Vine street and Callowhill street+}\n\r\n\n\r\n\n{+( ) East side of Twentieth street, between Vine street and Callowhill street+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "aea4c6abc35ac908319523e0f77418d2a9f0c4a9fa060e3e5ad0118486f4c931"
+}

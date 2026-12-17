@@ -1,0 +1,32 @@
+{
+ "file_number": "220844",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2022",
+ "title": "Establishing a no truck parking regulation on both sides of Haverford Avenue between N. 67th Street and N. 68th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5892360&GUID=78ADFDED-F9CE-45A5-895E-3BEC9484AB5C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22084400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11358090&GUID=1D7A7E4E-F36A-4C84-A81C-D82A74E0ABE5"
+  },
+  {
+   "name": "CertifiedCopy22084400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11581579&GUID=220F7FED-E03D-4894-9EC0-94594C9616FD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Haverford Avenue between N. 67th Street and N. 68th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of Haverford Avenue between N. 67th Street and N. 68th Street.\n\nSECTION 2. This regulation will take effect upon the postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1b67e6bb29f28a3e53ca09cad6eb299df4375825c309ffb1f636df2e9d907441"
+}

@@ -1,0 +1,41 @@
+{
+ "file_number": "221018",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/4/2023",
+ "title": "Amending Chapter 7-200 of The Philadelphia Code, entitled “Preservation of Affordable Housing,” to provide for a City directory of affordable housing subsidies and their duration, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5969579&GUID=17C19E32-8442-4435-AFF7-FEB4DBA7FC4C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 22101801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11923393&GUID=DCE741E6-1A77-4DBD-AB9D-85F07AF031C3"
+  },
+  {
+   "name": "CertifiedCopy22101801",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12030766&GUID=E76E8C0F-A043-4D51-93CB-9411601A2AC6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "7-201",
+  "7-205"
+ ],
+ "sections_cited": [
+  "21-1102",
+  "7-203"
+ ],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 7-200 of The Philadelphia Code, entitled “Preservation of Affordable Housing,” to provide for a City directory of affordable housing subsidies and their duration, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 7-200 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 7. HOUSING CODE\n\n* * *\n\nCHAPTER 7-200. PRESERVATION OF AFFORDABLE HOUSING\n\n* * *\n\n§ 7-201. Purpose.\n\nThe purpose of this Chapter 7-200 is to preserve and retain as a long-term resource, privately-owned, {+City-, state- and+} federally- assisted affordable rental housing for low- and moderate-income households.\n\n* * *\n\n{+§ 7-205. Records of Affordable Housing Properties.+}\n\n{+(1) The Department is authorized and directed to establish and quarterly update a directory of affordable housing properties as defined in section 7-202(1) organized by property name, address, year placed in service, funding stream, ownership, ownership structure, ownership contact information, unit count by number of bedrooms, bedroom count, target population, average rent at the property, average rent in surrounding area, earliest subsidy end date, and date of notice of intent to take a protected action under Section 7-203, pursuant to the availability of these items.+}\n\n{+(2) The Department may also publish any analysis or early warning assessment developed to estimate which Affordable Housing Properties are at greatest risk of expiration or nonrenewal based on factors such as market rents, Market Value Analysis, or Displacement Risk Ratio in the same Census tract as each Affordable Housing Property.+}\n\n{+(3) The Department may provide public access to the directory and quarterly update established pursuant to subsection (1) to support local affordable housing preservation efforts. Data may be posted on the Department’s website, or the City’s official online data repository, and provided in a variety of formats, including but not limited to tabular spreadsheets, geospatial data, and public-facing visualization. The Division of Housing and Community Development shall include the directory established pursuant to subsection (1) and the analysis set forth in subsection (2) in the annual Consolidated Plan set forth in Section 21-1102. The Housing Advisory Board may review such directory and analysis and provide advice and recommendations on affordable housing availability to the Division of Housing and Community Development consistent with the powers and duties outlined in section 4-608 of the Philadelphia Home Rule Charter.+}\n\n{+(4) The Department is authorized and directed to keep records according to its established retention schedule of any notice of intent to take a protected action provided by the owner of an affordable housing property as provided in section 7-203. The Department may consider such notices when making decisions regarding funding allocations for affordable housing production and preservation.+}\n\nEnd",
+ "certified_version": "1",
+ "sha256": "037ebb7cd1326211994f8e6f086935d5bd94f8e95cb6afff645ab538ada21458"
+}

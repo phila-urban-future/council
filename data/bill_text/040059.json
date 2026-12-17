@@ -1,0 +1,34 @@
+{
+ "file_number": "040059",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-500 of The Philadelphia Code, entitled \"Taxes and Rents--General,\" by providing for time limitations on examinations and assessments, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227785&GUID=CFDCEC56-9417-4714-97C4-3A1E052DED74&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04005900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195022&GUID=2B18B19A-F86E-4A5C-A5BF-098D3C1976FE"
+  },
+  {
+   "name": "Bill No. 04005900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195023&GUID=B663345F-F5AE-4C43-8BB2-D98D7B67D51D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-512"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-500 of The Philadelphia Code, entitled Taxes and Rents--General, by providing for time limitations on examinations and assessments, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-500 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-500. TAXES AND RENTS--GENERAL.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-512. Administration and Enforcement.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(2) Examinations of taxpayers by the Revenue Commissioner shall be limited to the most recent three years (3) years unless a substantial understatement exists in any of the three years examined in which case the examination shall be limited to the most recent six years. Examinations of taxpayers by the Revenue Commissioner shall not be subject to any time limitation where the taxpayer failed to file a tax return for the applicable tax period or where the taxpayer committed fraud. A substantial understatement exists where the understatement in tax for the year exceeds 20% of the tax required to be shown on the return. A return shall also include an annual wage tax reconciliation, or any other annual trust tax reconciliation.+}\n\r\n\n\r\n\n* * *\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "105e4133580d84e3d55923af221f29a140f1ff2b3c29e9297798f5b25d89df7d"
+}

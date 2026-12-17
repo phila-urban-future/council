@@ -1,0 +1,30 @@
+{
+ "file_number": "110714",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a one way regulation on West Loudon Street, from North 5th Street to North 6th Street, westbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235751&GUID=DC5D77C2-7ECF-4D6C-9F5A-12562FF539EE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11071400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202238&GUID=CFDA2459-C505-4312-8311-A5D7980341E0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one way regulation on West Loudon Street, from North 5th Street to North 6th Street, westbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one way regulation, heretofore established on a trial basis, is hereby established. West Loudon Street, from North 5th Street to North 6th Street, westbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cfbe92181ff8910776d94e9026f0281ae100f4511ac6c3d66fac7916b2dc389e"
+}

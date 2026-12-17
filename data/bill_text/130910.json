@@ -1,0 +1,28 @@
+{
+ "file_number": "130910",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/6/2014",
+ "title": "Establishing a parking regulation on Winton street, north side, 10th street to 11th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1530090&GUID=3B2B7ED5-8E7E-4D54-BC1B-E52A4BED6E37&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13091000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2921887&GUID=AEB6FD7E-9CE8-4176-A698-3AF025A8F404"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Winton street, north side, 10th street to 11th street.\n\r\n\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #24\n\r\n\n\r\n\nWinton street, north side, 10th street - 11th street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d73ed63f25e00ec6401de2476037ae605493a394bfcaa9eef1ca5a524435ad52"
+}

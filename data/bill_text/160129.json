@@ -1,0 +1,42 @@
+{
+ "file_number": "160129",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Amending Chapter 17-1600 of The Philadelphia Code, entitled \"Economic Opportunity Plans,\" by amending certain definitions; and amending Chapter 17-2000 of The Philadelphia Code, entitled \"First Source Jobs Policy,\" by designating the Economic Opportunity Review Committee to oversee implementation and enforcement of the City's First Source Jobs Policy; requiring a report of executed First Source Jobs Agreements; modifying certain definitions; providing penalties; and providing for certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2573574&GUID=9B29BE42-FFA4-468C-B06D-47D2012439FD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16012901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4659854&GUID=C008C4EF-D11A-4E70-8FAC-5A558A9D57B3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1603",
+  "17-1608",
+  "17-2001",
+  "17-2003",
+  "17-2009"
+ ],
+ "sections_cited": [
+  "17-1606",
+  "17-1607",
+  "17-2002",
+  "8-200"
+ ],
+ "n_additions": 10,
+ "n_deletions": 2,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1600 of The Philadelphia Code, entitled “Economic Opportunity Plans,” by amending certain definitions; and amending Chapter 17-2000 of The Philadelphia Code, entitled “First Source Jobs Policy,” by designating the Economic Opportunity Review Committee to oversee implementation and enforcement of the City’s First Source Jobs Policy; requiring a report of executed First Source Jobs Agreements; modifying certain definitions; providing penalties; and providing for certain technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 17 of The Philadelphia Code is amended as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT.\n\n* * *\n\nCHAPTER 17-1600. ECONOMIC OPPORTUNITY PLANS.\n\n* * *\n\n§ 17-1603. Economic Opportunity Plan: Contents.\n\n(1) For a Covered Project or Contract subject to City Council approval (other than a Covered Project or Contract subject to Section 8-200(2) or 8-201 of the Home Rule Charter), an Economic Opportunity Plan prototype shall be produced by the certifying agency in conjunction with Council, and serve as the primary form for submission and compliance procedures in accordance with the provisions of this chapter:\n\n* * *\n\n(h) First Source Jobs Policy. The plan for any covered project or contract that includes financial assistance reasonably anticipated to exceed [$250,000] {+the amount specified in subsection 17-1601(1)+} shall include a statement acknowledging the requirements of the First Source Jobs Policy contained in Chapter 17-2000; and certification from the certifying agency that the recipient of financial assistance has entered into, or has committed to enter into, a First Source Employment Agreement required by Section 17-2002. When signed, such agreement shall be appended to, and made part of, the certified Economic Opportunity Plan. The City department or agency designated as responsible for the implementation and enforcement of the First Source Jobs Policy shall coordinate its efforts with those of the Economic Opportunity Review Committee established in Section 17-1607. {+The Economic Opportunity Review Committee established in Section 17-1607 shall be responsible for reviewing the implementation and enforcement of the First Source Jobs Policy with respect to any covered project or contract that includes financial assistance reasonably anticipated to exceed the amount specified in subsection 17-1601(1).+} Non-compliance with the requirements of the First Source Jobs Policy shall be considered a failure to comply with the provisions of this Chapter, subject to the penalties of Section 17-1606 in addition to any other applicable penalties.\n\n* * *\n\n§ 17-1608. Annual Disparity Assessment of Workforce Diversity.\n\n(1) For purposes of this Section, workforce diversity means a workforce that includes {+Philadelphia residents,+} African Americans, Hispanic Americans, Asian Americans, Native Americans, women and disabled persons (\"Diverse Workforce\").\n\n* * *\n\nCHAPTER 17-2000. FIRST SOURCE JOBS POLICY.\n\n§ 17-2001. Definitions.\n\n* * *\n\n(5) {+Designated Department.+} The City department or agency designated by the Mayor to be responsible for the overall implementation and enforcement of the \"First Source Jobs Policy\" as set forth in this Chapter{+, provided that, pursuant to subsection 17-1603(1)(h) of Chapter 17-1600 (Economic Opportunity Plans), the Economic Opportunity Review Committee (EORC) established in Section 17-1607 shall be responsible for reviewing the implementation and enforcement of the First Source Jobs Policy with respect to any covered project or contract that includes financial assistance reasonably anticipated to exceed the amount specified in subsection 17-1601(1). The City department or agency designated by the Mayor pursuant to this subsection (5) and the EORC shall coordinate their efforts+}.\n\n* * *.\n\n(11) {+First Source Period.+} A period of [ten (10) business] {+thirty (30) calendar+} days following notice by Beneficiary to the Designated Department of new, entry-level jobs projected or created as a direct or indirect result of Financial Assistance.\n\n* * *\n\n§ 17-2003. Duties of the Designated Department.\n\nThe Designated Department, working in conjunction with other City departments, agencies and Community Referral Agencies, as necessary, shall be authorized to:\n\n* * *\n\n(3) Approve and execute First Source Employment Agreements {+required by §17-2002 and §17-1603(1)(h) of The Philadelphia Code, and report on Agreements executed during the quarter at the EORC quarterly meetings required by § 17-1607(3) of The Philadelphia Code.+}\n\n* * *\n\n§ 17-2009. Penalties.\n\nIf the Designated Department determines that a Beneficiary has not complied with one or more of the provisions set forth in this Chapter, it may recommend that the City exercise, through appropriate channels, one or more of the following remedies:\n\n(1) Withhold payment(s) or any part thereof related to the Financial Assistance pending corrective action.\n\n(2) Require reimbursement of an appropriate amount of the Financial Assistance already provided to the Beneficiary.\n\n(3) Suspend a Beneficiary from bidding on and/or participating in future City contracts for up to three (3) years.\n\n{+(4) Impose fines or penalties pursuant to §17-1603(1)(h).+}\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f57126cf52394297e6d2a1219ecb764a2d6e7443fa3fc54c79f7b4017432d88c"
+}

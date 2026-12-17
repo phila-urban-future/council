@@ -1,0 +1,33 @@
+{
+ "file_number": "140717",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/20/2014",
+ "title": "Amending Chapter 19-3900 of The Philadelphia Code, entitled \"Tax Exemptions for Longtime Owner-Occupants of Residential Properties,\" by specifying certain circumstances sufficient to demonstrate equitable ownership of a property under the Longtime Owner Occupants Program, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1913479&GUID=29BDDE20-C0D3-4DF9-B35B-7E198F37B326&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14071701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3400574&GUID=5FEA648D-91F8-4593-9B54-0D49B59AD0B9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-3902"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 3,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-3900 of The Philadelphia Code, entitled Tax Exemptions for Longtime Owner-Occupants of Residential Properties, by specifying certain circumstances sufficient to demonstrate equitable ownership of a property under the Longtime Owner Occupants Program, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-3900 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-3900. TAX EXEMPTIONS FOR LONGTIME OWNER-OCCUPANTS OF RESIDENTIAL PROPERTIES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-3902. Definitions.\n\r\n\n* * *\n\r\n\n\r\n\n(3) \"Owner.\"\n\r\n\n(a) The owner of record, as recorded with the Department of Records; or\n\r\n\n(b) An equitable owner, defined as a person{+, other than the owner of record,+} who has inherited an interest in the property from the deceased owner of record; a person who has entered into an installment land contract to purchase the property from the owner of record; a person who was the owner of record before a fraudulent conveyance of the property occurred; or a person who can demonstrate some other ownership interest in the property;\n\r\n\n(c) Where the owner of record either is deceased or cannot be located, a person who has registered his or her name with the Department as the person to whom tax bills should be sent and who has been paying such bills for at least the preceding ten years.\n\r\n\n(d) Where the owner of record {+or equitable owner+} acquired the property from a spouse, due to death or divorce, or from a life partner, due to death or termination of the life partnership, th[e]{+at+} owner [of record] shall be deemed to have been the owner [of record] throughout the period of ownership of the transferring spouse or life partner.\n\r\n\n{+(e) Where the owner of record or equitable owner (i) acquired the property from a spouse, life partner, parent, stepparent, child, brother, sister, aunt, uncle, grandparent or step-grandparent, (ii) as of July 1 of the year immediately preceding the tax year, has been resident in the property for at least ten years, and (iii) has paid the majority of the expenses - including property taxes, maintenance and utilities bills - for the property during those ten years, that owner shall be deemed to have been the owner throughout the period of his or her residence in the property.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4b2fb2f6d024836fcfc4753da25a2f2187827d9e496033a1dd427051fdc126e8"
+}

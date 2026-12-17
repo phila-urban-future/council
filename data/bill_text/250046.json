@@ -1,0 +1,39 @@
+{
+ "file_number": "250046",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/6/2025",
+ "title": "Authorizing the opening of a right of way to the public on land near the intersection of the southeasterly side of Bath Street and southwesterly side of Victoria Streets, all being land owned by the City.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7114078&GUID=D612C2B9-6180-4CFB-A7D8-A367285BC807&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25004600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13768940&GUID=70310FDC-E48A-4A60-AB22-56E22546DE32"
+  },
+  {
+   "name": "Bill No. 250046, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13903998&GUID=8C51D76C-A358-4347-BBC7-8E2B9C596CAB"
+  },
+  {
+   "name": "CertifiedCopy25004601",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13948668&GUID=895388F2-5754-4EB2-A9C7-E001EF5B3F3B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the opening of a right of way to the public on land near the intersection of the southeasterly side of Bath Street and southwesterly side of Victoria Streets, all being land owned by the City.\n\nBody\n\nWHEREAS Bill No. 100679 authorized, among other things, changes to the City Plan including vacating, abandoning, relocating, and revising the lines and grades of intersecting and adjacent streets, roads, avenues and rights of way near the Delaware Expressway (I-95), and the intersection of the southeasterly side of Bath Street and the southwesterly side of Victoria Streets is in the vicinity of the Delaware Expressway, and\n\nWHEREAS, legally opening a right of way to the public on portions of City owned land near the intersection of the southeasterly side of Bath Street and the southwesterly side of Victoria Street will support public traffic and construction of the Delaware Expressway for many years; and\n\nWHEREAS, the City is the record owner and the abutting owner of the said portion of land near the intersection of the southeasterly side of Bath Street and the southwesterly side of Victoria Street; now, therefore,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Board of Surveyors of the Department of Streets is hereby authorized to adopt a resolution declaring portions of land near the intersection of the southeasterly side of Bath and southwesterly side of Victoria Street, all being land owned by the City of Philadelphia, to be legally open to the public as a right of way.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "446afee8aa84c4f1e907114bf7710554b3f1ce4855d72674751a07f4d0d7fc7a"
+}

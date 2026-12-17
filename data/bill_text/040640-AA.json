@@ -1,0 +1,35 @@
+{
+ "file_number": "040640-AA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/4/2004",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by establishing a program under which a Job Creation Tax Credit will be given to certain businesses creating new jobs in the City of Philadelphia; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228366&GUID=3A474BF2-A606-48A3-B94E-57C5DC7D674B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "3",
+ "versions": [
+  "0",
+  "1",
+  "2",
+  "3"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy040640-AA03.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195213&GUID=3E287473-7CF7-4AEB-B6BD-08B64D00BED7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by establishing a program under which a Job Creation Tax Credit will be given to certain businesses creating new jobs in the City of Philadelphia; all under certain terms and conditions.\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Legislative Findings.\n\nA. The City of Philadelphia has been losing jobs for several decades. It is therefore vitally important that the City position itself to attract employers in order to compete in the national economy and stimulate the economy of the City of Philadelphia and the region as a whole. An increase in jobs will have a ripple effect, positively impacting the real estate market, the retail and hospitality sectors and even the industrial economy of the greater Philadelphia area and Pennsylvania. An increase in the number of jobs in the City of Philadelphia can significantly improve the economy and quality of life of the entire City of Philadelphia and surrounding region.\n\nB. The Philadelphia region is faced with the challenge of competing in a global, increasingly knowledge-based economy. Preserving the character of the City and its surrounding counties is integral to maintaining the region's uniqueness and attractiveness as a tourist destination. Therefore, the economic growth necessary to maintain the region's vitality must be first directed towards the City, which has the resources and infrastructure appropriate for sustaining that development.\n\nC. With excellent highway and transit access the City of Philadelphia is extraordinarily well positioned to attract and retain the jobs necessary for revitalizing the Philadelphia regional economy and creating jobs for residents of city neighborhoods.\n\nSECTION 2. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES\n\n* * *\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n* * *\n(7) Credit for New Job Creation.\n\n* * *\n\n(d) Tax Credits.\n\n(1) Maximum Amount. A business may claim a tax credit [of]\nin an amount equal to two percent of the annual wages paid for each new job, or $1,000 per new job created, whichever is higher, up to the maximum job creation amount specified in the commitment letter. The Department shall establish by regulation a methodology by which the annual wages paid by each new job are to be determined.\n\n* * *\n__________________\nExplanation:\n[Brackets] indicate matter deleted\nItalics indicate new matter added\nEnd",
+ "certified_version": "",
+ "sha256": "8902b9f653b101d9d725e3191261bbc596ffc3fe3a770c6aa82628949622b1b8"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "230203",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing parking regulations in the vicinity of: George street and N. 4th street; George street and N. 2nd street; Shackamaxon street and Girard avenue; Ridge avenue and Mount Vernon street; American street and Poplar street; N. 4th street and Poplar street; Mount Vernon street and N. 11th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6068322&GUID=0A6B28B8-0D36-4C9C-9EC6-B32C4A080F11&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23020300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11748810&GUID=8D7395A6-E26A-4ED2-BBC6-2C6F3EEEF3EC"
+  },
+  {
+   "name": "CertifiedCopy23020300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12178434&GUID=A7C3764F-9929-405F-B309-0C7BEB6F7D79"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: George street and N. 4th street; George street and N. 2nd street; Shackamaxon street and Girard avenue; Ridge avenue and Mount Vernon street; American street and Poplar street; N. 4th street and Poplar street; Mount Vernon street and N. 11th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n6:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nGeorge street, north side, N. 4th street to N. 5th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nGeorge street, north side, N. 2nd street to American street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #10/25\n\nShackamaxon street, both sides, Girard avenue to Wildey street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Saturday\n\nExcept RPP #10/25\n\nShackamaxon street, both sides, Girard avenue to Frankford avenue.\n\nSECTION 5. The following parking regulation is hereby established:\n\nOne-Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP #10\n\nRidge avenue, west side, Mount Vernon street to Green street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nAmerican street, both sides, Poplar street to Wildey street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n6:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP #10\n\nN. 4th street, both sides, Poplar street to Brown street.\n\nSECTION 8. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Sunday\n\nExcept RPP #10\n\nMount Vernon street, both sides, N. 11th street to N. 12th street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ce0a9c55e712379a4120a3afb9756472e74209f3fe532d93b13e396bbbe473f4"
+}

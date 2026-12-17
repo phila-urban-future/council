@@ -1,0 +1,34 @@
+{
+ "file_number": "190450",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Authorizing the revision of lines and grades on a portion of City Plan No. 15-S by placing on the City Plan Alter Street from Seventeenth Street to Eighteenth Street in order to conform more closely with existing conditions, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3955902&GUID=9BF15247-2D07-41ED-9414-5506BA130BDB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19045000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7272416&GUID=96EC7236-D0FF-48AC-983E-4CBABBE6C3D5"
+  },
+  {
+   "name": "CertifiedCopy19045000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7544149&GUID=5755AD32-881D-4CF3-B714-E8F54A05AC6F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-402"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the revision of lines and grades on a portion of City Plan No. 15-S by placing on the City Plan Alter Street from Seventeenth Street to Eighteenth Street in order to conform more closely with existing conditions, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 11-402 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized to revise the lines and grades on a portion of City Plan No. 15-S by placing on the City Plan Alter Street from Seventeenth Street to Eighteenth Street in order to conform more closely with existing conditions.\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements within two (2) years from the date this Ordinance becomes law:\n\na) The filing of an agreement, satisfactory to the City Solicitor, by the party in interest, to release, indemnify, and defend the City from all damages or claims for damages that may arise by reason of the City Plan changes authorized herein.\n\nb) The payment by the party in interest of the cost of advertising the public hearing by the Board of Surveyors on the City Plan changes authorized by this Ordinance.\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward costs thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5862b97d755ef7e3233cab4a1b0e60d4e26d5c398d533533e63c774d307a52c3"
+}

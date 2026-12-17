@@ -1,0 +1,30 @@
+{
+ "file_number": "090909",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled \"Service and Other Businesses,\" by adding a new Section 9-614, entitled \"Mandatory Recycling of Disposable Shopping Bags,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234097&GUID=BD38E899-EA54-481C-ACEF-587DCC78F467&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09090900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200915&GUID=E05E9C9C-8A5C-4759-B76A-480A5855E450"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-614"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 1,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled Service and Other Businesses, by adding a new Section 9-614, entitled Mandatory Recycling of Disposable Shopping Bags, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-614. [Reserved.] {+Mandatory Recycling of Disposable Shopping Bags.+}\n\r\n\n\r\n\r\n\n{+Definitions.+}\n\r\n\n\r\n\n\r\n\n{+(a) Department. The department designated by the Mayor to administer the provisions of this Section.+}\n\r\n\n\r\n\n{+(b) Disposable shopping bag. A bag of any material, commonly kraft paper or plastic film, designed for one-time use to carry customer purchases from a store. \"Disposable shopping bag\" does not include: bags used by customers inside stores to package bulk items such as fruit, vegetables, nuts, grains, candy, or small hardware items, such as nails and bolts; bags used to contain or wrap frozen foods, meat or fish, whether prepackaged or not, flowers or potted plants, or other items where dampness may be a problem; bags used to protect prepared foods or bakery goods; bags provided by pharmacists to contain prescription drugs; recyclable paper bags, compostable plastic bags, or newspaper bags, door-hanger bags, laundry-dry cleaning bags, or bags sold in packages containing multiple bags intended for use as garbage, pet waste, or yard waste bags.+}\n\r\n\n\r\n\n{+(2) Mandatory Recycling. No retail establishment shall provide disposable shopping bags unless such establishment implements a program, approved by the Department, that permits customers to return disposable shopping bags to the retail establishment for recycling. The Department may adopt regulations to implement this Section.+}\n\r\n\n\r\n\n{+(3) Exemptions. Retail establishments charging not less than ten cents ($.10) but not more than twenty-five cents ($.25) per disposable bag shall be exempt from this Section.+}\n\r\n\n\r\n\n{+(4) Penalties. The penalty for violating any provision of this Section shall be a fine of one hundred (100) dollars for the first offense, three hundred (300) dollars for the second offense within a year of an earlier offense and five hundred (500) dollars for each subsequent offense within a year of an earlier offense.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect one hundred eighty (180) days after it becomes law, provided that the Department is authorized to promulgate any regulations and take any other actions needed to prepare for implementation of this Ordinance immediately after this Ordinance becomes law including, but not limited to, undertaking educational programs, after consulting with retailers and environmental advocacy groups, to explain the requirements of this Ordinance to affected businesses and consumers.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "27052bf17dc5bf0cc4dab02f1bd123c3a1f33005532b44bd5ec95d3169b4d64c"
+}

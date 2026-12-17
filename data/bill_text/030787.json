@@ -1,0 +1,33 @@
+{
+ "file_number": "030787",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of the Philadelphia Code relating to \"Zoning and Planning\" by amending Chapter 14-1700, entitled \"Administration and Enforcement\" by establishing when a Bill to amend the Philadelphia Zoning Maps or Code shall be considered a pending ordinance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227644&GUID=CB6727A8-B065-4D4C-AC34-D9644189442A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03078700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199518&GUID=5BEDACBE-2D5C-4D55-B5A8-2FE5A2BD161A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-102",
+  "14-1702",
+  "14-1703",
+  "14-1708"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 14 of the Philadelphia Code relating to \"Zoning and Planning\" by amending Chapter 14-1700, entitled \"Administration and Enforcement\" by establishing when a Bill to amend the Philadelphia Zoning Maps or Code shall be considered a pending ordinance, under certain terms and conditions.\nBody\nWHEREAS, The Courts of this Commonwealth have consistently held the zoning power to be a vital part of the police power of municipalities, and to be wholly legislative in nature; and\n\nWHEREAS, In recognition of the importance of the zoning power, Courts have developed the \"pending ordinance doctrine\" which recognizes that even before a zoning ordinance is passed, a municipality may deem it desirable for it to be made binding once it has been advertised for a public hearing; and\n\nWHEREAS, The Courts have held that the application of the pending ordinance doctrine is completely a subject of legislative discretion; and\n\nWHEREAS, In the City of Philadelphia the pending ordinance doctrine has been applied without the benefit of legislation but rather by tradition; and\n\nWHEREAS, In the City of Philadelphia the time for triggering the effectiveness of the pending ordinance doctrine begins well after the threshold date established by the Courts; and\n\nWHEREAS, The Council desires to establish by enactment of this Ordinance, to codify what the law already provides, i.e., that the pending ordinance doctrine renders a zoning bill effective according to its terms no later than the date that such bill is advertised for public hearing; now therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-100. GENERAL PROVISIONS.\n\n* * *\n\n§14-102. Definitions.\n\n* * *\n\n(85A) Pending Ordinance. A Bill amending this Title for which a public hearing has been duly scheduled and advertised.\n\n* * *\n\nCHAPTER 14-1700. ADMINISTRATION AND ENFORCEMENT.\n\n* * *\n§14-1702. Duties and Powers of The Department of Licenses and Inspections.\n\n* * *\n\n(2) The Department shall maintain a map or maps showing the current zoning classifications, including all classifications established by pending ordinances, of all land in the City.\n\n* * *\n\n§14-1703. Permits.\n\n* * *\n\n(2) No zoning or use registration permits shall be issued unless:\n\n* * *\n\n(b) Such plan is approved by the Department as showing compliance with the applicable provisions of this Title, and of all pending ordinances;\n\n* * *\n\n§14-1708. Procedure for the enactment of Ordinances.\n\n* * *\n\n(2) Pending Ordinances.\n(a) A bill amending this Title for which a public hearing has been duly scheduled and advertised shall be considered a pending ordinance;\n(b) The pending ordinance doctrine shall render a zoning bill effective according to its terms no later than the date that such bill is advertised for a public hearing;\n(c) No bill shall retain the status of pending ordinance for more than one year after the date of the advertisement of the public hearing.\n\nSECTION 2. If any provision, sentence, or clause of this Ordinance is held invalid, the remainder of the Ordinance and all other applications shall not be affected thereby.\n\nSECTION 3. This Ordinance shall take effect immediately.\n\n_____________________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "48ff99765262f443e0b5442a78d198e092d1ed2484629f8efaa550b34b86420a"
+}

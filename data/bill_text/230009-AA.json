@@ -1,0 +1,42 @@
+{
+ "file_number": "230009-AA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/20/2023",
+ "title": "Amending Chapter 12-2800 of The Philadelphia Code, entitled “Administrative Adjudication of Parking Violations,” by further providing with respect to monetary penalties for on-street parking of semitrailers and truck tractors, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6000606&GUID=D663B289-E67D-437E-B9A6-78B328E3742F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 230009-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11886747&GUID=954D4E0A-8E19-48F9-B6B4-0F979DA9AFAF"
+  },
+  {
+   "name": "Bill No. 230009-AA02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11903513&GUID=A098415D-A2ED-42AB-9C6D-D57210588D2D"
+  },
+  {
+   "name": "CertifiedCopy230009-AA02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11941294&GUID=BE804AE0-836D-4527-AAC4-C6A840DA36C4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 3,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-2800 of The Philadelphia Code, entitled “Administrative Adjudication of Parking Violations,” by further providing with respect to monetary penalties for on-street parking of semitrailers and truck tractors, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Chapter 12-2800 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-2800. ADMINISTRATIVE ADJUDICATION OF PARKING VIOLATIONS.\n\n* * *\n\n§ 12-2809. Civil Penalties and Costs.\n\n* * *\n\n(2) Basic Penalties.\n\n(a) Any person violating the following provisions of Title 12, shall, upon a final finding of liability pursuant to this Chapter 12-2800, and except as set forth in subsection 12-2809(2)(b), be liable for payment of the civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\nCode Provision\n\nViolation Description\n\nPenalty\n\n* * *\n\n* * *\n\n* * *\n\n12-919(a)\n\nParking Boat, Motor Home, Truck Camper or Vending Cart for more than [30 days] {+15 days+}\n\n[$300] {+$500+}\n\n12-919(b)\n\nOn Street Parking of Semitrailers and Truck Tractors\n\n[$300] {+$500+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "57310b215eca9cf98511f08a0c0b6fa415b630e543f3aab2237b330397ced9cf"
+}

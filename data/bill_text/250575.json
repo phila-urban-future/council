@@ -1,0 +1,32 @@
+{
+ "file_number": "250575",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/16/2025",
+ "title": "Regulating the direction of movement of traffic on Gorgas Lane between Ridge Avenue and Lawnton Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7419273&GUID=6742759A-7CF2-41B4-BB0C-8D350610F365&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25057500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14263024&GUID=5AF9396B-8F30-4A2B-A549-77D8CE7C6C3E"
+  },
+  {
+   "name": "CertifiedCopy25057500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14898213&GUID=D5D74874-B249-4D28-A3F4-E26ED35A673D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on Gorgas Lane between Ridge Avenue and Lawnton Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following two-way regulation is hereby established:\n\nGorgas Lane, between Ridge Avenue and Lawnton Street, eastbound.\n\nSECTION 2. This Ordinance shall take effect upon placement of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "af3d98577e69ff36b342da1db9dc245afab9eb6d62acc3a0f3fb4af1329178b5"
+}

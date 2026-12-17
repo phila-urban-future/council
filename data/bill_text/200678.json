@@ -1,0 +1,36 @@
+{
+ "file_number": "200678",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 6-200 of The Philadelphia Code, entitled “Preventive Medicine,” by imposing duration limitations on emergency control measures, requiring Council approval of emergency control measures in certain circumstances, and to make technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4710957&GUID=0E4F1921-AA57-4E61-9D22-6C2DE66FDC78&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20067801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9215398&GUID=E81B6E8D-6486-4DA2-86EE-E17DABBD2807"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-205",
+  "6-206"
+ ],
+ "sections_cited": [
+  "8-407"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 6-200 of The Philadelphia Code, entitled “Preventive Medicine,” by imposing duration limitations on emergency control measures, requiring Council approval of emergency control measures in certain circumstances, and to make technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 6-200 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 6-200. PREVENTIVE MEDICINE.\n\n* * *\n\n§ 6-205. Emergency Epidemic Control.\n\n(1) Where a communicable disease which constitutes a serious danger to health is spreading either in the City or in the communities surrounding the City, and threatens to reach epidemic proportions unless immediately controlled; where the danger thereof is such that the Board does not have time to list the said disease as quarantinable and issue regulations for its effective control; and where the Mayor of the City has suspended the requirements of Section 8-407 of the Charter, the Department shall have the authority to issue orders, which shall be effective until the Board may meet and promulgate regulations, listing said disease as a quarantinable disease and providing for quarantine or isolation of persons who have, or are reasonably suspected of having, or have been exposed to such disease, providing for the control of animals, the control of environmental sanitation, and for such other measures as are necessary to prevent the spread of said disease. {+Any such orders or regulations issued with respect to the control of COVID-19 shall be subject to Council review 90 days after issuance. The Department shall appear before Council and request a continuance of such orders and regulations and provide the reasons for the extension. Council shall have the authority to deny such extension through the adoption of a corresponding resolution. For any such orders and regulations already in effect upon approval of this ordinance, the above report requirement shall also exist, 90 days after the effective date of this ordinance. The above 90-day reporting requirement shall be in effect after every extension of such orders and regulations. The 90-day reporting requirement shall not pertain to any orders and regulations with respect to listing COVID-19 as a reportable and quarantinable disease, or for orders and regulations pertaining to the quarantine or isolation of persons who have or are reasonably suspected of having the disease.+}\n\n§ 6-206. Prevention of Congregation of Persons.\n\n(1) Whenever an epidemic of a listed quarantinable disease or whenever an emergency as described in subsection 6-205(1) is found to exist or to be seriously threatened, the Department may in accordance with the regulations of the Board, or by order, as the case may be, forbid congregation of persons at schools, theaters, swimming places, or any public place where such measure is necessary to prevent the spread of such disease. {+Any such orders and regulations issued with respect to the control of COVID-19 concerning the congregation of persons shall be subject to Council review 90 days after issuance. The Department shall appear before Council and request a continuance of such orders or regulations and provide the reasons for the extension. Council shall have the authority to deny such extension through the adoption of a corresponding resolution. For any such orders and regulations already in effect upon approval of this ordinance, the above report requirement shall also exist, 90 days after the effective date of this ordinance. The above 90-day reporting requirement shall be in effect after every extension of such orders and regulations.+}\n\n{+(2) If measures restricting or regulating behavior to control the spread of COVID-19, including preventing the congregation of persons as deemed necessary to prevent the spread of the disease, but not including orders and regulations for the quarantine or isolation of persons who have or are reasonably suspected of having the disease, are promulgated by the Department by order or regulation of the Board in accordance with regulations of the Board are still in effect 90 days after issuance, the Department shall appear before Council and request a continuance of such orders and regulations, providing the reasons for the extension. Council shall have the authority to deny such extension through the adoption of a corresponding resolution. For any such orders and regulations already in effect upon approval of this ordinance, the above report requirement shall also exist, 90 days after the effective date of this ordinance. The above 90-day reporting requirement shall be in effect after every extension of such orders and regulations.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6fd60e13a42fc0685b5993f9f06c52d4b28228d157bea51d7eadd16da000c634"
+}

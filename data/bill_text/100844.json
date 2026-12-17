@@ -1,0 +1,30 @@
+{
+ "file_number": "100844",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Amending Section 11-505 of The Philadelphia Code, entitled \"Sidewalk Paving and Other Improvements by Property Owners,\" by providing further specifications for sidewalk paving, in particular, permitting the use of sustainable products and materials for the construction of sidewalks, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234992&GUID=CDB066B6-F83A-446D-94FC-09302F1633AF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10084400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201887&GUID=4B7AAF4E-CF07-4DFA-9178-F7B21B80DA98"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-505"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 11-505 of The Philadelphia Code, entitled Sidewalk Paving and Other Improvements by Property Owners, by providing further specifications for sidewalk paving, in particular, permitting the use of sustainable products and materials for the construction of sidewalks, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 11-505 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§11-505. Sidewalk Paving and Other Improvements by Property Owners.\n\r\n\n\r\n\n(1) The sidewalks of the all public streets, and the roadways and sidewalks of all private streets, shall be graded, curbed, paved and kept in repair at the expense of the owners of the land fronting thereon, except as otherwise provided in this Section. {+The Streets Department shall permit the use of sustainable products and materials for the construction of sidewalks, wherever practicable+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5735c9771e49f2e14225f013ac5076a40fd0f75bf5446fbb9aebafab5ed7b839"
+}

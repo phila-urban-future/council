@@ -1,0 +1,30 @@
+{
+ "file_number": "010422",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Section 14-1605, entitled \"Regulated Uses,\" by expanding the list of regulated uses to include off track betting facilities, as defined, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225677&GUID=76199159-1CBD-4E7E-9BA9-F67DDE586630&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01042200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199236&GUID=B15DFB7B-E6CF-4F05-893D-189F6F8466C0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1605"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Section 14-1605, entitled \"Regulated Uses,\" by expanding the list of regulated uses to include off track betting facilities, as defined, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-1605. Regulated Uses.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Definitions:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(v) Off Track Betting Facility. Any facility which, as a portion of its operation, receives or solicits bets or wagers for events which do not occur on the premises of that facility.+}\n\r\n\n\r\n\n{+(w) Bet or wager. The staking or risking, by any person, of something of value upon the outcome of a contest of any nature or a future contingent event not under the control or influence of the person, upon an agreement or understanding that the person or another person will receive something of value in the event of a certain outcome.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Application. The following uses are designated as regulated uses:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(s) Off Track Betting Facilities.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "40e217d4f73c38132ac928ef63d1ffc2ea0f745baeef13d04acc717ed036a48c"
+}

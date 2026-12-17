@@ -1,0 +1,35 @@
+{
+ "file_number": "090499",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 12-900 of The Traffic Code, entitled \"Parking Regulations and Penalties,\" and amending Chapter 9-600 of The Philadelphia Code, entitled \"Service and Other Businesses,\" to increase the available off-street options for the parking of motor-driven cycles; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233685&GUID=347BC332-E4D0-435F-922F-1859FAC8AE16&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09049900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198057&GUID=E8F9C6B7-0BAE-472D-8A48-228D088C3672"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-913",
+  "12-920",
+  "9-601"
+ ],
+ "sections_cited": [
+  "12-807",
+  "12-921"
+ ],
+ "n_additions": 7,
+ "n_deletions": 2,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-900 of The Traffic Code, entitled Parking Regulations and Penalties, and amending Chapter 9-600 of The Philadelphia Code, entitled Service and Other Businesses, to increase the available off-street options for the parking of motor-driven cycles; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-900 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-913. Prohibitions in Specified Places.\n\r\n\n\r\n\n(1) Except when necessary to avoid conflict with other traffic or to protect the safety of any person or vehicle or in compliance with law or the directions of a police officer or official traffic-control device, no person shall:\n\r\n\n\r\n\n(a) Stop, stand or park a vehicle:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(ii) On a sidewalk except that a bicycle may be parked as provided in Section 12-807 {+and that a motor-driven cycle may be parked as provided in Section 12-920+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 12-920. Parking of Motor-Driven Cycles on Sidewalks.+}\n\r\n\n\r\n\n{+A person may park and secure a motor-driven cycle upon the sidewalk in a rack designed to support a motor-driven cycle, or against a building or at the curb, in such a manner as to afford the least obstruction to pedestrian traffic.+}\n\r\n\n\r\n\n[§ 12-920]{+§ 12-921+}. Penalty.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Chapter 9-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-601. Garages, Parking Lots, Sales Lots and Sales Showrooms.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Public Garages.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(h) Parking of Certain Vehicles Refused. Any licensee shall have the right to refuse to accept for parking any vehicle which could, in the opinion of the licensee or his employees constitute a hazard, nuisance or danger to other vehicles or persons or property within the parking lot.]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(10) Parking of Certain Vehicles Refused.+}\n\r\n\n\r\n\n{+Any Public Parking Lot, Public Garage, Valet Parking Operator or Employer-Provided Parking Facility shall have the right to refuse to accept for parking any vehicle which could, in the opinion of the Public Parking Lot, Public Garage, Valet Parking Operator, Employer-Provided Parking Facility or his employees constitute a hazard, nuisance or danger to other vehicles or persons or property within the parking lot or garage; provided that no Public Parking Lot, Public Garage, Valet Parking Operator or Employer-Provided Parking Facility shall categorically refuse to accept for parking motorcycles or motor-driven cycles.+}\n\r\n\n\r\n\nSECTION 3. Section 1 of this Ordinance shall take effect only upon the enactment of authorizing legislation by the Pennsylvania General Assembly. Section 2 of this Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n___________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "45279e9cafec4326a423150e987a282a06168abd64a21e9a921e1fc9f7b6ccfb"
+}

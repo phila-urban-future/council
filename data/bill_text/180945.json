@@ -1,0 +1,32 @@
+{
+ "file_number": "180945",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/28/2019",
+ "title": "Establishing a parking regulation on Marlborough street, west side, Wildey street to Richmond street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3710588&GUID=14F03507-B177-4600-B1CB-7329217C249D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18094500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6701914&GUID=03B98BB9-5524-4027-867F-4B181B0BDAE5"
+  },
+  {
+   "name": "CertifiedCopy18094500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7171463&GUID=A566E46F-495E-4B38-92ED-0D99F8D2C04B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on Marlborough street, west side, Wildey street to Richmond street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n24 hours\n\nMonday to Sunday\n\nExcept #10\n\nMarlborough street, west side, Wildey street to Richmond street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "72716cd7a0743a1eabb9e653b05fb50673318e24c388affbeec51936e6f1f8f8"
+}

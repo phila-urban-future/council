@@ -1,0 +1,34 @@
+{
+ "file_number": "180909",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2018",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipts Taxes,\" by extending the period that Net Operating Losses can be carried, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3706279&GUID=B0763092-A935-4E08-A296-5CA28BB6C6C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18090902",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7002103&GUID=3150F48B-A4F0-4882-9CC2-E729F10E846F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2601"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,\" by extending the period that Net Operating Losses can be carried, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES\n\n§ 19-2601. Definitions.\n\n* * *\n\n{+Net Operating Loss.+}\n\n* * *\n\n(2) Net operating losses incurred in another tax period may be carried over for [three (3)] {+twenty (20)+} tax years following the year in which [it was] {+they were+} incurred{+, provided that this authorization applies only to losses incurred on or after the date that the ordinance enacting this clause becomes effective. Net operating losses incurred prior to such effective date may be carried over for three (3) tax years following the year in which they were incurred+}. The earliest net loss shall be carried over to the earliest taxable year to which it may be carried.\n\n* * *\n\nSECTION 2. Effective Date. This ordinance shall take effect upon the enactment of authorizing legislation by the Pennsylvania General Assembly.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "2",
+ "sha256": "a3515c96142938de9bc827e083d8482a7abdd0a8a8a43a74d8702887393fd74f"
+}

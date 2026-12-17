@@ -1,0 +1,41 @@
+{
+ "file_number": "220357",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2022",
+ "title": "To approve amendments to the Temple University Master Plan in the area bounded by Montgomery Avenue, 13th Street, Polett Walk and 12th Street, related to the new College of Health building at 1801-59 North 13th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5570925&GUID=B2CC6180-CEAD-4E18-8A6A-1510BAE575AC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "220357 - Exhibit Set, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11000408&GUID=C42A3699-9B58-45C3-886E-9C99B005F0BF"
+  },
+  {
+   "name": "Bill No. 22035701, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11000409&GUID=554800E9-1D6C-42F8-9D1A-F3B6214BAEF2"
+  },
+  {
+   "name": "CertifiedCopy22035701",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11052384&GUID=26B8FD04-6B1A-456A-8984-325D0131DD57"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo approve amendments to the Temple University Master Plan in the area bounded by Montgomery Avenue, 13th Street, Polett Walk and 12th Street, related to the new College of Health building at 1801-59 North 13th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, the Temple University Master Plan is hereby amended, as set forth in the attached Exhibit “A” Master Plan dated February, 2022 along with Exhibit “B” Master Plan Zoning Calculation Chart, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "67201893c58e3ade63c7b36c0d3a6d5518c7e2609aaaef1e49b77eb318d69885"
+}

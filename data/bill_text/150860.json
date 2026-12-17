@@ -1,0 +1,33 @@
+{
+ "file_number": "150860",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" to prohibit sidewalk vending on the southern side of Hunting Park Avenue between Stokely and 30th Street to include Bakers Square Center shopping center, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2515968&GUID=591D5B49-BFB5-41CF-8AD2-2AD7186DC0E9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15086001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4187864&GUID=96A4C915-227A-4877-92E5-088D88F91E3B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 4,
+ "italic_runs": 6,
+ "strike_runs": 4,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” to prohibit sidewalk vending on the southern side of Hunting Park Avenue between Stokely and 30th Street to include Bakers Square Center shopping center, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§ 9-205. Street Vendors.\n\n* * *\n\n(.376) Southern side of Hunting Park [-avenue-] {+Avenue+} between Stokely [-street-] {+Street+} and [-24th street-] {+30th Street.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[-Strikethrough-] indicates deleted matter.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d9259fa42abb3ba443ba6468bbc86d97fd8c2b36bbeda65bb4d8641ef2b7d8e7"
+}

@@ -1,0 +1,39 @@
+{
+ "file_number": "250571",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” to modify exceptions and provide for reporting and recordkeeping in connection with invocation of such exceptions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7419295&GUID=3E7C778B-DCA8-4E2D-928E-DC929846FE27&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25057100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14262934&GUID=08F2967C-9208-453D-8B84-9125AB8B546B"
+  },
+  {
+   "name": "CertifiedCopy25057100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14295520&GUID=0342C0EF-531E-40FC-AA24-FB908C902125"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1403",
+  "17-1406",
+  "17-1408",
+  "17-1409"
+ ],
+ "sections_cited": [
+  "17-1400"
+ ],
+ "n_additions": 19,
+ "n_deletions": 12,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” to modify exceptions and provide for reporting and recordkeeping in connection with invocation of such exceptions, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT\n\n* * *\n\nCHAPTER 17-1400. NON-COMPETITIVELY BID CONTRACTS; FINANCIAL ASSISTANCE\n\n* * *\n\n§ 17-1403. Public Information; Reporting.\n\n* * *\n\n(3) On January 31, April 30, July 31 and October 31 of each year, a written report, signed by the Mayor, shall be filed by the Mayor with the President and Chief Clerk of Council, with a copy to the Department of Records and a copy published on the City's official website, setting forth for each Non-Competitively Bid Contract (except for contracts awarded by Council) under which goods were provided or services were rendered to the City during the three month period ending one month prior to the date the report must be filed, and for each contract for which reporting is required by subsection [17-1406(1)(d):] {+17-1406(6):+}\n\n(a) The parties to the contract and the subject matter of the contract;\n\n(b) The term of the contract and the length of the term remaining;\n\n(c) The total dollar amount of the contract and the total of all payments that have been made under such contract to date; [and]\n\n(d) A copy of any disclosure forms filed in compliance with the requirement of subsection 17-1402(1)(e) since the date of the last [report.] {+report; and+}\n\n{+(e) Identification of any of the exceptions or other provisions set forth in subsection 17-1406 (Sole Source Contracts, Exigency and Other Exceptions) that were invoked in connection with the contract.+}\n\nThe report shall also detail each provision of Financial Assistance made during the reporting period, and for each provision of Financial Assistance: (i) the City Agency providing such assistance; (ii) the type of Financial Assistance awarded; (iii) the recipient of such assistance; and (iv) the dollar amount of such assistance.\n\n* * *\n\n§ 17-1406. Sole Source Contracts, [Emergencies,] {+Exigency+} and Other Exceptions\n\n* * *\n\n(3) The provisions of subsections 17-1402(1)(a) and (1)(c) shall not apply to a Non-Competitively Bid Contract [if the Finance Director] {+if, upon request by a contracting department, office or other agency, such City officer as the Mayor has assigned responsibility for oversight of overall City compliance with this Section 17-1400 and the City Solicitor,+} or, [the Council President for] {+in the case of+} contracts entered into by Council, {+the Council President,+} [certifies] {+certifies+} in writing that {+full compliance with subsections 17-1402(1)(a) and (1)(c) would cause+} delay in the award of such contract {+that, in turn,+} would cause a [material] {+significant+} threat to [public] {+the+} health{+,+} [or safety] {+welfare or safety of one or more members of the public, including but not limited to child placement services where a child’s welfare or safety is determined to be at risk; provided, however, that compliance with subsections 17-1402(1)(a) and (1)(c) is excused only to the extent necessary to alleviate the significant threat, and+} [All] {+all+} other provisions of this Chapter{+, including the provisions of subsections 17-1402(1)(a) and (1)(c), to the extent possible without posing a significant threat,+} shall apply to such contracts, except that the disclosures required by subsection 17-1402(1)(b) need not be filed until fourteen days after a contract is executed.\n\n* * *\n\n§ 17-1408. City-Related Agencies.\n\n(1) Any contract, lease, grant or other agreement (\"City agreement\") entered into by the City with any City- related Agency shall contain a provision requiring that the City-related Agency abide by the provisions of this Chapter in awarding any contracts pursuant to its City agreement, as though such contracts were directly subject to the provisions of this Chapter, except that the exception set forth in subsection 17-1406(8){+, as that provision was in effect on June 30, 2025,+} shall apply to such City-related Agency as if such City-related agency were listed in that subsection. Each City agreement shall also include a provision detailing how the City-related Agency is to carry out its duties under this Section, including, but not limited to, specifying who at the City-related Agency is responsible for carrying out duties that this Chapter assigns to City officers and employees.\n\n* * *\n\n§ 17-1409. Procedures Applicable to the Awarding of Contracts to Non-City Providers of Vaccine Doses for COVID-19 and Related Variants.\n\n* * *\n\n(7) Waiver Prohibited. The requirements of this Section 17-1409 shall not be waived and in particular shall apply even if the procedural requirements of subsections 17-1402(1)(a) and (1)(c) do not apply pursuant to Section 17-1406 (\"Sole Source Contracts, [Emergencies,] {+Exigency+} and Other Exceptions\").\n\n* * *\n\nSECTION 2. This Ordinance shall become effective on July 1, 2025.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1eb5e529a2676c2a6bc06be35480e9719e3fe76690db3ca95abe4a26dcf12656"
+}

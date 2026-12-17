@@ -1,0 +1,28 @@
+{
+ "file_number": "040615",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2004",
+ "title": "Authorizing the Chief Information Officer of the Mayor's Office of Information Services, on behalf of the City, to enter into multi-year contracts with one or more providers of on-line legal research services to be used by various City and City-funded agencies, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228341&GUID=703D865D-142E-4D48-877A-1814F547C26B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04061500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195215&GUID=66C2B5FB-9650-4A8B-B0F5-4075E9FDC1CA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Chief Information Officer of the Mayor's Office of Information Services, on behalf of the City, to enter into multi-year contracts with one or more providers of on-line legal research services to be used by various City and City-funded agencies, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Chief Information Officer of the Mayor's Office of Information Services is hereby authorized to enter into a contract on behalf of the City with one or more providers of on-line legal research services to be used by various City and City-funded agencies. Such contracts may be for terms in excess of one year, but not for terms in excess of four years, and shall include such terms and conditions as the Chief Information Officer and the City Solicitor deem necessary or appropriate in the interest of the City. The City's total annual payment under all such contracts shall not exceed $600,000.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d867a5f06e3c1269ddd3795abfa6137b1d2b720addc6adb02f994ec3d79f48d8"
+}

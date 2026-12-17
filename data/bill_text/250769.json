@@ -1,0 +1,34 @@
+{
+ "file_number": "250769",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/12/2026",
+ "title": "Amending Title 20 of The Philadelphia Code, entitled “Officers and Employees,” by changing the compensation of members of the Zoning Board of Adjustment, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7664637&GUID=AEE72034-C1BD-4BF9-9D3D-FBC57049D2D8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25076900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14796068&GUID=BBB1068C-CAFD-4EE7-A0D3-01438006A9D8"
+  },
+  {
+   "name": "CertifiedCopy25076900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15341428&GUID=DF00C7F0-547C-48CB-89EF-3520187C530E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-304"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 20 of The Philadelphia Code, entitled “Officers and Employees,” by changing the compensation of members of the Zoning Board of Adjustment, all under certain terms and conditions. \n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS: \n\nSECTION 1.   Title 20 of The Philadelphia Code is hereby amended to read as follows: \n\n* * * \n\nTITLE 20.  OFFICERS AND EMPLOYEES \n\n* * * \n\nCHAPTER 20-300.  COMPENSATION AND BENEFITS\n\n \n\n* * * \n\n \n\n§ 20-304.  Compensation for Members of Boards, Commissions, Committees and Councils. \n\n \n\n* * * \n\n4. Zoning Board of Adjustment. Each member of the Zoning Board of Adjustment shall receive one hundred dollars ($100) as compensation for each meeting of the Board which [he] {+the member+} attends; provided, that the total compensation paid to each member in any year shall not exceed [twenty-two thousand dollars ($22,000)] {+twenty-seven thousand dollars ($27,000)+}.\n\n* * * \n\nSECTION 2.   This Ordinance shall become effective immediately. \n\nEnd",
+ "certified_version": "0",
+ "sha256": "d8a0e22ae1b6db70c2fa4ad7fb53dc8452e63c979ecf69eb1cc4235fa5a65aaf"
+}

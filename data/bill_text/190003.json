@@ -1,0 +1,30 @@
+{
+ "file_number": "190003",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-637 of The Philadelphia Code, entitled “Opioid Antidote Availability,” to revise certain provisions relating to the form of naloxone available and technical changes to the penalties for not complying with provisions of this law, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3847144&GUID=1B6F62B5-CA6E-4475-90B4-B1975357B238&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19000300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7007008&GUID=ED71F1A5-1442-46DD-8ABD-E3D771470114"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-637"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-637 of The Philadelphia Code, entitled “Opioid Antidote Availability,” to revise certain provisions relating to the form of naloxone available and technical changes to the penalties for not complying with provisions of this law, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 is hereby amended to read as follows:\n\nCHAPTER 9-600 SERVICE AND OTHER BUSINESSES\n\n***\n\n§9-637. Opioid Antidote Availability\n\n***\n\n(2) {+Opioid Antidote Stocking Requirement.+} Retail Pharmacies shall maintain a pharmaceutical stock sufficient to fill at least two (2) requests for Opioid Antidotes made pursuant to Pennsylvania Department of Health Standing Order DOH-001-2018, “Naloxone Prescription for Overdose Prevention,” another applicable standing order for Opioid Antidotes, or an individual prescription for a single-use dose of an Opioid Antidote.\n\n(a) The following shall in any case constitute a sufficient stock of Opioid Antidotes for purposes of this subsection (2): two (2) NARCANä nasal spray, {+or any other form of naloxone+}, cartons containing two blister packages each with single 4 mg dose of naloxone in a 0.1 mL intranasal spray.\n\n(b) It shall be an affirmative defense to this subsection (2) to demonstrate either:\n\n***\n\n{+(.3) A pharmacy, upon request, provides proof of purchase that an order for NARCANä, or any other form of naloxone, has been placed and is awaiting delivery to a given pharmacy.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "30cdf7f041eaed4f8c1701cc387dfb29bfbe4b092be29d935152008627551c41"
+}

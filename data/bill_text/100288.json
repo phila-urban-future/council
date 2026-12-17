@@ -1,0 +1,35 @@
+{
+ "file_number": "100288",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/30/2010",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled \"Service and Other Businesses,\" by amending Section 9-613, entitled \"Junk Dealers,\" by requiring Junk Dealers to obtain from each customer a photocopy of valid government issued photo identification pursuant to each business transaction.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234430&GUID=B2CEE93A-8363-40F0-A834-403DEA119441&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10028801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201532&GUID=7E6BF127-4054-4B55-A936-DA89A25F9D1B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-613"
+ ],
+ "sections_cited": [
+  "9-105"
+ ],
+ "n_additions": 12,
+ "n_deletions": 3,
+ "italic_runs": 23,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled Service and Other Businesses, by amending Section 9-613, entitled Junk Dealers, by requiring Junk Dealers to obtain from each customer a photocopy of valid government issued photo identification pursuant to each business transaction.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-613. Junk Dealers.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n(2) Records Required.\n\r\n\n\r\n\n(a) All junk dealers shall maintain adequate records of all business transactions pertaining to bronze, copper, all plumbing fixtures such as pipes, bathtubs, toilets, sinks and all similar material, as well as any other items of which they may be required to keep a record in accordance with certain regulations promulgated by the Department of Licenses and Inspections.\n\r\n\n\r\n\n(.1) Such records shall include information stating the name, address and business privilege license number of the person and/or company with whom the junk dealer is transacting business; the type and amount of material involved in the transaction; the date of the transaction; and such other information and regulations as the Department of Licenses and Inspections shall from time to time promulgate.\n\r\n\n\r\n\n{+(.2) No junk dealer may conduct any business transaction described in Section 9-613(2)(a) without first securing adequate customer identification. For purposes of this subsection, securing adequate customer identification means that at the time of the transaction, the dealer obtains a photocopy of one of the following types of identification from the customer:+}\n\r\n\n\r\n\n{+(i) A valid identification document that contains a photograph and is issued by the federal government or a state government;+}\n\r\n\n\r\n\n{+(ii) A valid motor vehicle operator's license issued by any state and containing a photograph;+}\n\r\n\n\r\n\n{+(iii) A valid military identification card containing a photograph;+}\n\r\n\n\r\n\n{+(iv) A valid passport;+}\n\r\n\n\r\n\n{+(v) A valid alien registration card containing a photograph;+}\n\r\n\n\r\n\n{+(vi) A valid government-issued senior citizen identification card containing a photograph;+}\n\r\n\n\r\n\n[(.2)] {+(.3)+} The records of a junk dealer shall be retained for a period of two (2) years after the date of a transaction.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nPenalties and Cease Operations Orders. [In addition to the penalties provided in Section 9-105, a]{+A+}ny junk dealer who violates any [provisions] {+provision+} of this Section {+commits a Class II offense, and+} shall have his license and any license possessed under Title 5 revoked for ninety (90) days for the first offense and for a period of one (1) year upon each succeeding offense.\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8626b845cb78cd4982eceb5af4e3626cdc79273bd6d7077d19177dfee753147d"
+}

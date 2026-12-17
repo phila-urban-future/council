@@ -1,0 +1,41 @@
+{
+ "file_number": "090708",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2010",
+ "title": "Authorizing the Commissioner of the Department of Parks and Recreation to enter into a license agreement between PECO Energy Company as Licensor and the City of Philadelphia as Licensee for a certain strip of land located near the intersection of Nixon Street and Port Royal Avenue to be used as a connector for the Schuylkill River recreational trail.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233895&GUID=DA3DD791-B458-4440-A5B1-2DDD9D8AF9D9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Exhibit A to Council Ordinance.Nixon Street license.final (090708).pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200427&GUID=84D9552C-613F-4815-B9C0-E5D78C51FEA4"
+  },
+  {
+   "name": "090708 Exhibit B as introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200428&GUID=D0CD13F8-2E78-4088-98E9-1EB035E815B7"
+  },
+  {
+   "name": "CertifiedCopy09070801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201403&GUID=FB01A800-BB19-4389-A2D1-3E6C6C361D8A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "8-200"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of the Department of Parks and Recreation to enter into a license agreement between PECO Energy Company as Licensor and the City of Philadelphia as Licensee for a certain strip of land located near the intersection of Nixon Street and Port Royal Avenue to be used as a connector for the Schuylkill River recreational trail.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. The Commissioner of the Department of Parks and Recreation is hereby authorized to enter into a License Agreement between PECO Energy Company as Licensor and the City of Philadelphia as Licensee for a certain 16 foot wide strip of land located near the intersection of Nixon Street and Port Royal Avenue (as more fully described in Exhibit A) to be used as a connector for the Schuylkill River recreational trail.\n\r\n\n\r\n\nSECTION 2. The License Agreement shall be for a term of 25 years.\n\r\n\n\r\n\nSECTION 3. The License Agreement shall be substantially in the form set forth in Exhibit A to this ordinance. The City Solicitor is authorized by this ordinance to include in the License Agreement such terms and provisions as the City Solicitor deems necessary or appropriate to protect the interests of the City and that are consistent with the License Agreement as set forth in Exhibit A, including any terms and provisions necessary to conform with the requirements of Section 8-200(3) of the Philadelphia Home Rule Charter. The City Solicitor may structure the License Agreement to include the Philadelphia Authority for Industrial Development (PAID).\n\r\n\n\r\n\nSECTION 4. The Chief Clerk of City Council is directed to keep on file and make available to the public for inspection during regular office hours the exhibit referred to in this Ordinance.\n\r\n\n\r\n\nEXHIBIT A\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "06bbf65f09cc450ebeff337592d0d29643bda10e1a088607c2b5326ecb9a0c1d"
+}

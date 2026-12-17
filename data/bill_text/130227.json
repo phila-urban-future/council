@@ -1,0 +1,36 @@
+{
+ "file_number": "130227",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2013",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Bank of New York Mellon, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1323539&GUID=D55A5A06-C8A2-436B-8257-3DFFBB9FBA31&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13022700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2550151&GUID=DCAD3194-EAD1-43C4-9C2B-62D2C5C6EFBF"
+  },
+  {
+   "name": "CertifiedCopy13022700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2550152&GUID=B5D8C1DC-BEB2-45D9-BB03-65012015C75C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by amending Section 19-201, entitled City Depositories, by authorizing the City Treasurer to deposit funds in Bank of New York Mellon, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 19-201. City Depositories.\n\r\n\n\r\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\n{+Bank of New York Mellon+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics indicate new matter added.+}\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "59458f93b9fe27ddddf2e09e87f47c59c94d26495f2e6c6825ca092b5a7011e3"
+}

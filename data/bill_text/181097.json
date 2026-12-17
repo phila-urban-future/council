@@ -1,0 +1,32 @@
+{
+ "file_number": "181097",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/21/2019",
+ "title": "Establishing a parking regulation on Haverford avenue, both sides, 31st street - 32nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3780759&GUID=35F5FF58-F28B-42F0-BF36-1C448743B235&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18109700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6899571&GUID=63487C5E-81C5-4FD6-B727-768C8238754A"
+  },
+  {
+   "name": "CertifiedCopy18109700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7082258&GUID=2A48D669-A633-4B34-B2E6-68B84210881E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on Haverford avenue, both sides, 31st street - 32nd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 6:30 P.M.\n\n(Except Saturday and Sunday)\n\nExcept #3\n\nHaverford avenue, both sides, 31st street - 32nd street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a7c751c577363cbc874dd464606ba74206d1c442fecbdba3ef9e3481b2b09932"
+}

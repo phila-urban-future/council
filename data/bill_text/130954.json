@@ -1,0 +1,30 @@
+{
+ "file_number": "130954",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/24/2014",
+ "title": "Establishing a one-way regulation on Conlyn Street, from North 21st Street to Kemble Avenue, eastbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1533631&GUID=8C547B17-307E-4232-A4AA-F685B0B8DF0C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13095400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3072091&GUID=53214472-3A41-48B8-AEBC-A038882A394F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on Conlyn Street, from North 21st Street to Kemble Avenue, eastbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nConlyn Street, from North 21st Street to Kemble Avenue, eastbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9bc5d4a68baf792f3c2e759abd827fbc569b87198c157e1b22d4cb1bba1be671"
+}

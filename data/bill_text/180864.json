@@ -1,0 +1,37 @@
+{
+ "file_number": "180864",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2019",
+ "title": "Amending Chapter 17-1500 of The Philadelphia Code, entitled \"Annual Disparity Study and Participation Goals,\" by providing for further detail relating to, among other things, North American Industry Classification System (\"NAICS\") Codes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3693923&GUID=947F11D9-0D89-4A3A-B6F7-706842090456&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18086400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6665413&GUID=F634349A-92AD-4A86-9713-F9EF223F3B57"
+  },
+  {
+   "name": "CertifiedCopy18086400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7148037&GUID=4020E6BC-0FD3-4941-BE11-F642D13D9CAE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1502",
+  "17-1504"
+ ],
+ "sections_cited": [
+  "6-109"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1500 of The Philadelphia Code, entitled “Annual Disparity Study and Participation Goals,” by providing for further detail relating to, among other things, North American Industry Classification System (“NAICS”) Codes, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-1500 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 17-1500. ANNUAL DISPARITY STUDY AND PARTICIPATION GOALS\n\n* * *\n\n§ 17-1502. DBE Categories That Must Be Separately Considered.\n\n* * *\n\n{+(3) In conducting the Annual Disparity Study and devising the Annual Participation Goals as required by Section 6-109 of The Philadelphia Home Rule Charter, the Finance Director shall separately consider, to the extent practicable, individual service categories identified by North American Industry Classification System (“NAICS”) Codes.+}\n\n* * *\n\n§ 17-1504. Other Matters That Must Be Included in Annual Report.\n\n(1) The Finance Director's annual report required by Section 6-109 of The Philadelphia Home Rule Charter shall, in addition to the Annual Disparity Study and the Annual Participation Goals, include the following related matters:\n\n* * *\n\n{+(e) A breakdown, by NAICS Code, of the various types and dollar value of services provided to the City (whether by prime contract or by subcontract) by disadvantaged business enterprises.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "972602436696bf9192bfb9cc6615f645a0e617dcd69a812f71b8e411e3f04353"
+}

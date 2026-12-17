@@ -1,0 +1,37 @@
+{
+ "file_number": "200710",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Amending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by amending the boundaries for certain permit parking districts, and by establishing a new permit parking district, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4730230&GUID=81AD50E7-BAF3-4A90-AB81-B1989840EC5C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20071001, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9502906&GUID=F2CF66F2-AB07-4250-8A2C-F45B4335F004"
+  },
+  {
+   "name": "CertifiedCopy20071001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9833588&GUID=11F59496-35BD-4D34-A791-00EF2E93F993"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2703"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by amending the boundaries for certain permit parking districts, and by establishing a new permit parking district, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-2700 of The Philadelphia Code is amended to read as follows.\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICTS.\n\n* * *\n\n§12-2703. Designation of Permit Parking Districts.\n\n* * *\n\n(2) Permit parking districts enumerated.\n\n* * *\n\n(z) District 25 -\n\n* * *\n\n(ee) District 30 -\n\n* * *\n\n(mm) {+District 38 - The Streets Department, by regulation, shall determine the boundaries for permit parking District 38, which shall consist of portions of current permit parking District 25 and current permit parking District 30. The Streets Department, by regulation, shall alter the boundaries of current permit parking District 25 and current permit parking District 30 to create permit parking District 38.+}\n\n{+(nn)+} District 39 - The area bounded by the south side of Erie avenue on the north; east side of Front street on the west; northwest side of Kensington avenue.\n\n* * *\n\nSECTION 2. Effective date. This Ordinance shall become effective 180 days after it becomes law.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "746a70f82e8860c5c27ce736cbdb94b3fa56ad45c20d11e034fac073742e246e"
+}

@@ -1,0 +1,41 @@
+{
+ "file_number": "250890",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/20/2025",
+ "title": "Amending Section 10-503 of The Philadelphia Code to prohibit the unlawful trading, theft, and trafficking of catalytic converters and motor vehicle parts containing precious metals, and to increase penalties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7705574&GUID=C01F0D52-C748-4C36-AEA1-9341E5E09416&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25089000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14877966&GUID=354480A3-A546-4A4D-A5AF-41A2EBA9817A"
+  },
+  {
+   "name": "Bill No. 25089001, As Amended in Committee",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14959755&GUID=81AC3DFD-D72D-4E00-91F8-CDDAC12CB000"
+  },
+  {
+   "name": "CertifiedCopy25089001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15002240&GUID=751594C8-8F9E-4A67-9170-14662E87A59E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-503"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 1,
+ "markup": "Title\n\nAmending Section 10-503 of The Philadelphia Code to prohibit the unlawful trading, theft, and trafficking of catalytic converters and motor vehicle parts containing precious metals, and to increase penalties, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\n* * *\n\nCHAPTER 10-500. PROPERTY - DAMAGING, DEFACING AND INTERFERING WITH\n\n* * *\n\n§ 10-503. Unlawfully Trading in the Business of Salvaging, Dismantling, Recycling, or Repairing Motor Vehicles or Motor Vehicle Parts.\n\n(1) Theft of Catalytic Converters. Whoever steals or knowingly and unlawfully takes, carries away, or conceals a catalytic converter from another person's motor vehicle, or knowingly purchases such a catalytic converter, with the intent to distribute, sell, or dispose of such catalytic converter, {+any piece or part of a catalytic converter,+} or any precious metal removed therefrom in interstate or foreign commerce shall be fined two thousand dollars $2,000 for each violation under this Title or imprisoned not more than 90 days, or both.\n\n(2) Trafficking in Motor Vehicle Parts Containing Precious Metals. Whoever buys, receives, possesses, or obtains control of, with intent to sell or otherwise dispose of, a catalytic converter, including a de-canned catalytic converter, {+or any piece or part of a catalytic converter,+} shall be fined two thousand dollars $2,000 for each violation under this title or imprisoned not more than 90 days, or both.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\n[-Strikethrough-] indicates matter deleted\n\nEnd",
+ "certified_version": "1",
+ "sha256": "5b8538538e9ea6c0a45f3fff54a8484efe3ee8d874bb17765ad1f9d2f7feb0c0"
+}

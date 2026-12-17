@@ -1,0 +1,30 @@
+{
+ "file_number": "100758",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/9/2010",
+ "title": "Establishing a two-way regulation on Spruce Street, from 38th Parallel Place to 2nd Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234901&GUID=3EF4BE60-CA76-4DB3-9050-E02596F4F0BB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10075800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201689&GUID=E4FDFA9D-FFC0-4FC1-98DF-B8606885FBF8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a two-way regulation on Spruce Street, from 38th Parallel Place to 2nd Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following two-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nSpruce Street, from 38th Parallel Place to 2nd Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d85e53c735380dcdf39985b1f811d37590ed6287c1872fbfa71640c13a149115"
+}

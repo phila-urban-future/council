@@ -1,0 +1,35 @@
+{
+ "file_number": "240100",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2024",
+ "title": "Establishing parking regulations, one-way regulations and a closure of the public right-of-way to motor traffic regulation in the vicinity of Washington Avenue from 4th Street to Water Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6516573&GUID=D937DBD7-1BE8-43CF-8186-A160C0D7E4AD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24010000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12670091&GUID=861C28EA-E81B-4B96-8601-BD7CA5F3455C"
+  },
+  {
+   "name": "CertifiedCopy24010000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13053858&GUID=8F3F0734-4FF3-4C8C-B22F-C0BA3218701E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-700",
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations, one-way regulations and a closure of the public right-of-way to motor traffic regulation in the vicinity of Washington Avenue from 4th Street to Water Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nNO STOPPING ANYTIME\n\nTOW AWAY ZONE\n\nThe southerly marginal access roadway of Washington Avenue, South side, Front Street to 2nd Street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nNO STOPPING ANYTIME\n\nTOW AWAY ZONE\n\nThe southerly marginal access roadway of Washington Avenue, South side, Moyamensing Avenue to 3rd Street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nNO STOPPING ANYTIME\n\nTOW AWAY ZONE\n\nThe southerly marginal access roadway of Washington Avenue, North side, 2nd Street to Moyamensing Avenue.\n\nSECTION 4. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation is hereby established:\n\nThe southerly marginal access roadway of Washington Avenue, Water Street to Front Street, Eastbound.\n\nSECTION 5. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation is hereby established:\n\nThe southerly marginal access roadway of Washington Avenue, Moyamensing Avenue to 3rd Street, Westbound.\n\nSECTION 6. The following no parking regulations are hereby established, pursuant to section 12-203 of the Philadelphia Code:\n\nNO PARKING ANYTIME\n\nThe southerly marginal access roadway of Washington Avenue, 3rd Street to 4th Street, both sides.\n\nSECTION 7. The following no parking regulations are hereby established, pursuant to section 12-203 of the Philadelphia Code:\n\nNO PARKING ANYTIME\n\nThe southerly marginal access roadway of Washington Avenue, North side, 2nd Street to Moyamensing Avenue.\n\nSECTION 8. The following no parking regulations are hereby established, pursuant to section 12-203 of the Philadelphia Code:\n\nNO PARKING ANYTIME\n\nThe southerly marginal access roadway of Washington Avenue, South side, Front Street to 2nd Street.\n\nSECTION 9. Pursuant to Section 11-700 of The Philadelphia Code, the following closure of the public right-of-way to motor traffic regulation is hereby established:\n\nThe southerly marginal access roadway of Washington Avenue, 3rd Street to 4th Street, both sides.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "3c0159c2b3045a34fee168281a0e64f47d7354bf8c2bdaede58ab1a9fa906f01"
+}

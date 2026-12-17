@@ -1,0 +1,32 @@
+{
+ "file_number": "181065",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/21/2019",
+ "title": "Establishing parking regulations on Germantown Avenue, East Hortter Street to Gorgas Lane, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3774112&GUID=24B79A68-8DD9-4945-9CCA-050ECF6E3801&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18106500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6828941&GUID=84E3B35F-01BB-413C-97F6-BF319ADD3500"
+  },
+  {
+   "name": "CertifiedCopy18106500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7082257&GUID=FA02EFD5-30BE-478F-A024-D22158145DC5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations on Germantown Avenue, East Hortter Street to Gorgas Lane, both sides.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo – Hour Parking\n\n8:00 AM – 6:00 PM\n\nMonday through Saturday\n\nGermantown Avenue, West Phil-Ellena Street to Westview Street, west side\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo – Hour Parking\n\n8:00 AM – 6:00 PM\n\nMonday through Friday\n\nGermantown Avenue, Westview Street to Carpenter Lane, west side\n\nGermantown Avenue, East Hortter Street to Gorgas Lane, east side\n\nEnd",
+ "certified_version": "0",
+ "sha256": "f3fab85b29ba7b490a14a7d89565ca2b686f7c7e6e432e4bb57403acb8be2719"
+}

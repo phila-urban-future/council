@@ -1,0 +1,28 @@
+{
+ "file_number": "030385",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2003",
+ "title": "Regulating the direction of the movement of traffic on Haddington lane, from Fifty-Ninth street to Felton street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227242&GUID=5790D060-A84F-41B1-A7E4-A8D59A6D7996&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03038500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199029&GUID=4DFE6A92-66BE-491B-B572-125E0D6C9B97"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of the movement of traffic on Haddington lane, from Fifty-Ninth street to Felton street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following one way regulation is hereby established:\n\r\n\n\r\n\nHaddington lane, from Fifty-ninth street to Felton street, westbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8c260d68d675b7645273904b6693e31103ed163666859520bc1171f90126d718"
+}

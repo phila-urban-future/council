@@ -1,0 +1,35 @@
+{
+ "file_number": "070019",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/8/2007",
+ "title": "Authorizing transfers in appropriations for Fiscal Year 2007 within the General Fund from certain or all City offices, departments, boards and commissions to certain or all City offices, departments, boards and commissions, to enable the purchase, installation and maintenance of additional public safety video surveillance cameras.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231075&GUID=4B9CCE22-3863-4DF7-864D-8C6C2FA208BB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 07001901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195909&GUID=B1426A5C-BD5F-4CC4-AE6D-5E17FFC22EEF"
+  },
+  {
+   "name": "CertifiedCopy07001901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195975&GUID=CB7DDB0B-CFFE-412F-B132-F15A2C848CF3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing transfers in appropriations for Fiscal Year 2007 within the General Fund from certain or all City offices, departments, boards and commissions to certain or all City offices, departments, boards and commissions, to enable the purchase, installation and maintenance of additional public safety video surveillance cameras.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Director of Finance is hereby authorized to make the following transfers in appropriations for Fiscal Year 2007 within the General Fund.\n\r\n\n\r\n\nFROM:\n\r\n\n\r\n\n2.40 TO THE DIRECTOR OF FINANCE - FRINGE BENEFITS\n\r\n\n\r\n\nPersonal Services - Employee Benefits $ 5,000,000\n\r\n\n\r\n\nTotal $5,000,000\n\r\n\n\r\n\nTotal \"FROM\" Section $5,000,000\n\r\n\n\r\n\n\r\n\n\r\n\nTO:\n\r\n\n\r\n\n2.23 TO THE DEPARTMENT OF PUBLIC PROPERTY\n\r\n\n\r\n\nPurchase of Services $ 5,000,000\n\r\n\n\r\n\nTotal $5,000,000\n\r\n\n\r\n\nTotal \"TO\" Section $5,000,000\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "68c330b861d42c45cdb7575fc41fe2629aca116f53de956081c589fff973bc7c"
+}

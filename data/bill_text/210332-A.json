@@ -1,0 +1,41 @@
+{
+ "file_number": "210332-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2021",
+ "title": "Amending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, by prohibiting street vending on certain portions of East Passyunk Avenue and surrounding areas.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4915400&GUID=95B47025-A6BD-4CF0-8924-38669A1ABD16&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 21033200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9325584&GUID=A563D324-6541-4078-BDD1-0BAEF2BE5FD1"
+  },
+  {
+   "name": "Bill No. 210332-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9479403&GUID=817EEE14-04E8-430C-A138-4E0ECFE8FEDE"
+  },
+  {
+   "name": "CertifiedCopy210332-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9673402&GUID=E1EAB0F7-F895-44B2-8187-D7E2D731D2CE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, by prohibiting street vending on certain portions of East Passyunk Avenue and surrounding areas.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-203. Street Vendors.\n\n* * *\n\n(7) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(o) stop, stand or park his vehicle or conveyance for the purpose of selling any goods, wares and merchandise on the following roadways:\n\n* * *\n\n{+(.7) East Passyunk Avenue, from Federal Street to Broad Street, both sides. Reed Street, from East Passyunk Avenue to the point 100 feet east of East Passyunk Avenue, both sides. Reed Street, from East Passyunk Avenue to the point 115 feet west of East Passyunk Avenue, both sides. S. 10th Street, from Reed Street to the point 60 feet north of Reed Street, both sides. S. 10th Street, from East Passyunk Avenue to the point 140 feet south of East Passyunk Avenue, both sides. S. 11th Street, from East Passyunk Avenue to Tasker Street, both sides. S. 11th Street, from Tasker Street to the point 30 feet south of Tasker Street, both sides. Tasker Street, from S. 11th Street to East Passyunk Avenue, both sides. Morris Street, from East Passyunk Avenue to the point 100 feet east of East Passyunk Avenue, both sides. Morris Street, from East Passyunk Avenue to the point 65 feet west of East Passyunk Avenue, both sides. S. 12th Street, from Morris Street to the point 175 feet south of Morris Street, both sides. S. 13th Street, from East Passyunk Avenue to the point 100 feet north of East Passyunk Avenue, both sides. S. 13th Street, from East Passyunk Avenue to Mifflin Street, both sides. S. 13th Street, from Mifflin Street to the point 40 feet south of Mifflin Street, both sides. Mifflin Street, from S. 13th Street to the point 175 feet west of S. 13th Street, both sides. Juniper Street, from East Passyunk Avenue to the point 100 feet south of East Passyunk Avenue, both sides. McKean Street, from Broad Street to Juniper Street, both sides. Broad Street, from Mifflin Street to Snyder Avenue, both sides.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "8be7ed15a34c5f2904d6fe1cf0374025cc5cb1ee040aa72908caeff5b9ef9737"
+}

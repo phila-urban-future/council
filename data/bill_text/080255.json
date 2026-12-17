@@ -1,0 +1,33 @@
+{
+ "file_number": "080255",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/10/2008",
+ "title": "To amend the Institutional Development District Master Plan of Community College of Philadelphia by allowing for the construction of a new building to be used for additional classroom space, dining and educational space at the College.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232468&GUID=9DF77B54-9C04-4BAF-8C3E-6BBCB5FA7043&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08025501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197200&GUID=E77FE02F-2767-46F2-84D8-678883A1DD0C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1107"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n..Title\n\r\n\nTo amend the Institutional Development District Master Plan of Community College of Philadelphia by allowing for the construction of a new building to be used for additional classroom space, dining and educational space at the College.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-1107(c) of The Philadelphia Code, The Institutional Development District Master Plan of Community College of Philadelphia is hereby amended by allowing for the construction of a two-story, 37,776-square-foot building called the Pavilion Building that will be located adjacent to the College's already existing West Building at 17th and Spring Garden Streets, as set forth in attached Exhibit A, to be used for additional classroom space, dining and educational space.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f487de8de6aa2c2eb67564fc570630563b4a43e238231a448877e96e0a35f451"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "090329",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location on the sidewalk of the west side of 18th Street between Walnut Street and Locust Street abutting Rittenhouse Square.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233515&GUID=7A00ED3E-18C4-47F3-9FCD-F9A0C338577D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09032900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198095&GUID=A040E067-D0A3-4621-9718-9087F06306C0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding a permissible location on the sidewalk of the west side of 18th Street between Walnut Street and Locust Street abutting Rittenhouse Square.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Permissible Locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(a) The sidewalk of the south side of Walnut Street {+and the west side of 18th Street between Walnut Street and Locust Street+} abutting Rittenhouse Square.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Bold Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "342133da3cea7108a6ded01b9596d6348f042b935b116c248afc12aaeab0dba1"
+}

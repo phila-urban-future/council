@@ -1,0 +1,28 @@
+{
+ "file_number": "020542",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/31/2002",
+ "title": "Establishing a parking regulation on Preston street, both sides, Filbert street to Powelton avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226558&GUID=0DAF3008-71F6-4079-B184-DD99B324B068&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02054200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198801&GUID=FDC52710-E669-43EA-BD9B-248AD8EFC74F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Preston street, both sides, Filbert street to Powelton avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nPreston street, both sides, Filbert street to Powelton avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c2c9a8119be3bf92928bd7dc671d655bf123cbfbca4c04172c50dd1ad683e020"
+}

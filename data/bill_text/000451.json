@@ -1,0 +1,33 @@
+{
+ "file_number": "000451",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Amending Chapter 19-2800 of The Philadelphia Code, entitled \"Pennsylvania Intergovernmental Cooperation Authority Tax on Wages And Net Profits,\" by exempting certain stock options from the tax, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224889&GUID=33D8CB66-5CD6-4A59-940E-CC70A72EF2BC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00045101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198312&GUID=1B62E9A7-0AEC-4EA9-82AF-E8C0C125C427"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2802"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2800 of The Philadelphia Code, entitled “Pennsylvania Intergovernmental Cooperation Authority Tax on Wages And Net Profits,” by exempting certain stock options from the tax, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2800 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2800. PENNSYLVANIA INTERGOVERNMENTAL COOPERATION AUTHORITY TAX ON WAGES AND NET PROFITS\n\n* * *\n\n§19-2802. Definitions.\n\n* * *\n\n(11) “Salaries, Wages, Commissions and Other Compensation.” All salaries, wages, commissions, bonuses, incentive payments, fees and tips that may accrue or be received by an individual, whether indirectly or through an agent and whether in cash or in property, for services rendered, but excluding:\n\n* * *\n\n{+(f) Stock options which do not have a readily ascertainable fair market value, as defined by 26 C.F.R. §1.83-7(b), on the date the stock option is granted. Stock options which do have a readily ascertainable fair market value on the date the stock option is granted shall be considered as compensation in the amount of such value and received on such date. If an employee is offered the choice of receiving compensation in cash or compensation in stock options, and chooses stock options, then such stock options shall be deemed to have a readily ascertainable fair market value equal to the amount of cash that was offered. Any amount that would otherwise be considered as compensation arising from the exercise, exchange, sale or disposition of stock options, whether or not they had a readily ascertainable fair market value when granted, shall not be taxable under this Chapter.+}\n\n* * *\n\nSECTION 2. The provisions of subsection 19-2802(11)(f) of The Philadelphia Code, as added by Section 1 of this Ordinance, exempting certain stock options from tax, shall apply to only to stock options that are granted after the date this Ordinance takes effect, and to stock options that are exercised, exchanged, sold or otherwise disposed of, on or after the date this Ordinance takes effect.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "",
+ "sha256": "435a2ff918d2d25a5289e58d95bad5d7712f0b1aeb4d0357262b8488e5c1df22"
+}

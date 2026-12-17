@@ -1,0 +1,32 @@
+{
+ "file_number": "210805",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/10/2022",
+ "title": "Establishing parking regulations in the vicinity of: Sulis street and N. 2nd street; Ashdale street and N. 4th street; Rittenhouse street to Wissahickon street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5161936&GUID=A50289A2-0326-4173-8D39-421B263ACA66&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21080500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9876719&GUID=05ABF984-F9F8-47F3-BFA0-3796C2A9948F"
+  },
+  {
+   "name": "CertifiedCopy21080500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10680415&GUID=1A4906D6-2390-4E00-BF16-C216B4A797B5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Sulis street and N. 2nd street; Ashdale street and N. 4th street; Rittenhouse street to Wissahickon street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n10:00 AM - 4:00 AM\n\nMonday - Sunday\n\nExcept RPP#18\n\nSulis street, north side, N. 2nd street to N. 3rd street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP#18\n\nAshdale street, both sides, N. 4th street to N. 5th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n2:00 PM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP#18\n\nRittenhouse street, south side, Wissahickon avenue to Morris street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a3c9c2264d19fd18f84311c5c7f1883ba31c19c074cf2638ebfafd598823abde"
+}

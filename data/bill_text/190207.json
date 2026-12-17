@@ -1,0 +1,32 @@
+{
+ "file_number": "190207",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Commonwealth of Pennsylvania, all or a portion of a parcel or parcels of land in and about the area bounded by Tacony Street, Levick Street, Milnor Street and Barnett Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3895790&GUID=283FB8ED-9F2C-4087-B158-46FF6F358386&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19020700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7118952&GUID=30EFD550-2337-425E-BC71-02A62524DA32"
+  },
+  {
+   "name": "CertifiedCopy19020700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7514581&GUID=2507A1F9-6ECA-431B-B7FE-5DC0B90CF9D7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Commonwealth of Pennsylvania, all or a portion of a parcel or parcels of land in and about the area bounded by Tacony Street, Levick Street, Milnor Street and Barnett Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to convey to the Commonwealth of Pennsylvania some or all of the parcels of land located in and about the area bounded by Tacony Street, Levick Street, Milnor Street and Barnett Street, as more particularly identified in Exhibit “A”.\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve, prior to execution, all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\nEXHIBIT A\n\nEnd",
+ "certified_version": "0",
+ "sha256": "831bf452bbf07bd89810b3ea8d7406e9969a4d582bce4cf1d1dfbfefe54450c4"
+}

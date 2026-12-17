@@ -1,0 +1,32 @@
+{
+ "file_number": "240189",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2024",
+ "title": "Establishing parking regulations in the vicinity of: S. 12th street between Jackson street and Wolf Street; Emily street between S. 6th street and S. 5th street; Winton street between S. 5th street and S. 6th street; Mercy street between S. 5th street and S. 6th street; Sigel street between S. 5th street and S. 6th street; S 4th street between Mifflin street and McKean St; McKean street between S. 5th street and S. 6th street; Sigel street between S. 5th street and S. 4th street; S. 3rd street between Mifflin street and McKean street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6575502&GUID=292FAD7B-E2FA-42A1-921E-768AF99596CA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24018900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12769432&GUID=7C45D18F-0C69-4D75-9E18-E81F9ADCFF56"
+  },
+  {
+   "name": "CertifiedCopy24018900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12913628&GUID=3BFA402B-BF53-4028-A636-9D551C40DB87"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: S. 12th street between Jackson street and Wolf Street; Emily street between S. 6th street and S. 5th street; Winton street between S. 5th street and S. 6th street; Mercy street between S. 5th street and S. 6th street; Sigel street between S. 5th street and S. 6th street; S 4th street between Mifflin street and McKean St; McKean street between S. 5th street and S. 6th street; Sigel street between S. 5th street and S. 4th street; S. 3rd street between Mifflin street and McKean street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 9:00PM\n\nMonday - Friday\n\nExcept RPP#34\n\nS. 12th street, both sides, Jackson street to Wolf street\n\nSECTION 2. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#34\n\nEmily street, south side, S. 6th street to S. 5th street\n\nSECTION 3. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n2:00 PM- 10:00 PM\n\nMonday - Sunday\n\nExcept RPP#34\n\nWinton street, north side, S. 5th street to S. 6th street\n\nSECTION 4. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nSunday - Friday\n\nExcept RPP#34\n\nMercy street, north side, S. 5th street to S. 6th street\n\nSECTION 5. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 2:00 AM\n\nMonday - Sunday\n\nExcept RPP#24/34\n\nSigel street, south side, S. 5th street to S. 6th street\n\nSECTION 6. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#34\n\nS 4th street, both sides, Mifflin street to McKean street\n\nSECTION 7. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#24/34\n\nMcKean street, both sides, S. 5th street to S. 6th street\n\nSECTION 8. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n6:00 PM- 2:00 AM\n\nMonday - Saturday\n\nExcept RPP#34\n\nSigel street, south side, S. 5th street to S. 4th street\n\nSECTION 9. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#34\n\nS. 3rd street, east side, Mifflin street to McKean street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "e36fb8f651915b8a06234c7c0d2606d8e865b59b5f8107c3e61923cca1168a59"
+}

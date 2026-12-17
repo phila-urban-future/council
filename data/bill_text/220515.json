@@ -1,0 +1,34 @@
+{
+ "file_number": "220515",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by adding a permissible location on Baltimore avenue, between 58th street and 59th street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663701&GUID=BDD3D849-D9C0-452D-B021-47EC6F178536&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22051500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10924982&GUID=8787E941-6738-4E8A-B6A0-AC0DCDDC7121"
+  },
+  {
+   "name": "CertifiedCopy22051500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246953&GUID=758977EA-52B0-4D0F-95FC-C939B955B405"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by adding a permissible location on Baltimore avenue, between 58th street and 59th street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-213. Farmers’ Markets.\n\n* * *\n\n(7) Permissible Locations. Farmers’ Markets at the following locations shall be permitted:\n\n* * *\n\n{+(qqq) The sidewalk and the curb lane of the north side of Baltimore avenue, between 58th street and 59th street.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1320ce215509e9dbef0254c7eb098d92ce7e426eb4de8e12a7b3ca310ceaa2a1"
+}

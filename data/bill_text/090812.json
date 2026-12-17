@@ -1,0 +1,35 @@
+{
+ "file_number": "090812",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/17/2009",
+ "title": "Amending Section 9-203 of The Philadelphia Code, entitled \"Street Vendors,\" by permitting street vending on designated streets and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234000&GUID=A5396062-B2F2-4EC8-BB01-B92E3DB9E1F0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09081201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200992&GUID=D8183E14-262C-4B94-A936-3A8E9E9A27CA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203"
+ ],
+ "sections_cited": [
+  "9-205"
+ ],
+ "n_additions": 15,
+ "n_deletions": 3,
+ "italic_runs": 34,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-203 of The Philadelphia Code, entitled Street Vendors, by permitting street vending on designated streets and making certain technical changes, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-203 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-203. Street Vendors.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(9) Street Vending on Designated Streets.+}\n\r\n\n\r\n\n{+(a) Street vending shall be permitted on the following streets only from Monday through Saturday, and only between the hours of 10:00 AM and 4:00 PM, with the additional limitations set forth below:+}\n\r\n\n\r\n\n{+(.1) The east side of North 58th Street, between Callowhill Street and Vine Street, for up to two (2) vending locations;+}\n\r\n\n\r\n\n{+(.2) The east side of North 77th Street, between City Line Avenue and Overbrook Avenue, for one (1) vending location;+}\n\r\n\n\r\n\n{+(.3) The west side of the 300 block of North 63rd Street for one (1) vending location;+}\n\r\n\n\r\n\n{+(.4) The east side of the 2400 block of Bryn Mawr Avenue for one (1) vending location; and+}\n\r\n\n\r\n\n{+(.5) The east side of North 54th Street, between Columbia Avenue and Lebanon Avenue, for one (1) vending location.+}\n\r\n\n\r\n\n{+(b) The Department shall designate the exact location for each individual vendor. No street vendor may vend on any street listed in subsection (9)(a) of this Section unless such vendor has been assigned by the Department to a particular location on that street. Such permitted location is non-transferable and may only be used by the specific vendor assigned to that location.+}\n\r\n\n\r\n\n{+(c) The Department shall promulgate regulations devising procedures to choose among applicants for a particular location, including but not limited to, preference based upon seniority. Applicants for vendor sites shall be selected by the Department in accordance with such regulations.+}\n\r\n\n\r\n\n{+(d) Street vendors permitted under subsection (9)(a) shall be subject to all provisions applicable to street vendors generally, as provided in this Section and any other provision of this Code or other applicable law, except that such vendors shall be exempt from the provisions of Section 9-203(7)(e) and Section 9-205(8)(p)(.328) to the extent that those sections prohibit street vending on the streets designated in Section 9-203(9)(a).+}\n\r\n\n\r\n\n[(9)] {+(10) * * *+}\n\r\n\n\r\n\n[(10)] {+(11)+} * * *\n\r\n\n\r\n\n[(11)] {+(12)+} * * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n{+__________________+}\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "76994fecaa9b95ef27054e5388e6106ef1f200e3248122a1b9f98e33d93ff854"
+}

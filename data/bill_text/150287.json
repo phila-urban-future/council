@@ -1,0 +1,31 @@
+{
+ "file_number": "150287",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/14/2015",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" to provide for the removal of inoperable abandoned bicycles located within the public right-of-way.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259800&GUID=B635BD4C-C61F-47F0-A2BB-5349C1CDC14D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15028700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3814120&GUID=87E48D02-5D42-491A-804C-C29636643018"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-102",
+  "12-813"
+ ],
+ "sections_cited": [],
+ "n_additions": 11,
+ "n_deletions": 1,
+ "italic_runs": 25,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, entitled Traffic Code, to provide for the removal of inoperable abandoned bicycles located within the public right-of-way.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code is amended as follows:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 12-100. GENERAL PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-102. Definitions.\n\r\n\n\r\n\nIn this Title the following definitions apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(7.1) Inoperable Bicycle. A bicycle or portion of a bicycle determined to be inoperable due to two or more of the following: missing wheel and tire; significantly bent or corroded wheel; missing tire without missing wheel; significantly corroded and flat tire; missing seat; missing handlebars; missing pedals; missing, broken or inoperable chain; or broken or significantly bent frame.+}\n\r\n\n\r\n\n[(7)] {+(7.2)+} Laned Roadway. * * *\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 12-800. BICYCLE REGULATIONS AND PENALTIES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 12-813. Removal of Abandoned Inoperable Bicycles.+}\n\r\n\n\r\n\n{+(1) No person shall leave an Inoperable Bicycle in the public right-of-way for more than ten days.+}\n\r\n\n\r\n\n{+(2) An Inoperable Bicycle left in the public right-of-way for more than ten days shall be deemed an Abandoned Inoperable Bicycle.+}\n\r\n\n\r\n\n{+(3) An Abandoned Inoperable Bicycle may be removed from the right-of-way and treated as abandoned property or refuse pursuant to the following procedure:+}\n\r\n\n\r\n\n{+(a) An Inoperable Bicycle shall be identified by any officer authorized to enforce ordinances with a tag of a bright color stating that the bicycle: has been determined to be an Inoperable Bicycle pursuant to the City Traffic Code; will be deemed an Abandoned Inoperable Bicycle on the 11th day after it has been tagged; and will be removed and discarded by the City any time thereafter.+}\n\r\n\n\r\n\n{+(b) he tag shall also state that the bicycle owner may contest the determination that the bicycle is inoperable and shall provide a telephone number for a City officer the owner may call in that regard.+}\n\r\n\n\r\n\n{+(c) If no call is received by the 11th day after it has been tagged, or a call has been made but the Officer has affirmed the determination that the bicycle is inoperable, the bicycle may be removed and treated as abandoned property or refuse.+}\n\r\n\n\r\n\n{+(d) If the City Officer called determines that the determination of inoperability was in error, the owner may remove the tag and the bicycle shall not be removed by the City.+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d448f44be80e626e6e4af2fb15d304e8afe30844187e2975f89a5e36045bb27e"
+}

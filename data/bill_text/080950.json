@@ -1,0 +1,30 @@
+{
+ "file_number": "080950",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/5/2009",
+ "title": "Authorizing the paving of Cross Street from Gates Street to Hermitage Street and Gates Street from Silverwood Street to Cross Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233166&GUID=B0EC230E-A11A-4DD9-8502-91C821327994&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08095000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197745&GUID=290EA036-2712-4A35-894C-74370E27718E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Cross Street from Gates Street to Hermitage Street and Gates Street from Silverwood Street to Cross Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Cross Street from Gates Street to Hermitage Street and Gates Street from Silverwood Street to Cross Street.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the City Solicitor and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Cross Street from Gates Street to Hermitage Street and Gates Street from Silverwood Street to Cross Street at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "1d1d5a192c70df42c0e9335679c540787eb34363904aff651eb02ffd942deb56"
+}

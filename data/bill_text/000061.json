@@ -1,0 +1,36 @@
+{
+ "file_number": "000061",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/4/2000",
+ "title": "Amending Title10 of the Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity\" requiring the retention of video surveillance tapes in commercial businesses for thirty days after use of those tapes and regulating the quality of tapes.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224497&GUID=399127A4-0755-4088-9AF2-48F49CB0B767&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00006100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198191&GUID=ADB57E9E-D44F-42E7-AA79-8C042FF8B53B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-1701",
+  "10-1702",
+  "10-1703",
+  "10-1704",
+  "10-1705"
+ ],
+ "sections_cited": [
+  "19-2600"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title10 of the Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity\" requiring the retention of video surveillance tapes in commercial businesses for thirty days after use of those tapes and regulating the quality of tapes.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of the Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity\" is hereby amended to read:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\nChapter 10-1700. Use of Surveillance Tapes in Commercial Businesses.\n\n§10-1701. Legislative Findings.\n\nThe Council of the City of Philadelphia hereby finds:\n\n(1) The Police Department may from time to time utilize the tapes of video surveillance systems in public places to assist in the investigation of a crime;\n\n(2) Many times, because of overuse and low quality, the tapes are grainy and not useable by law enforcement;\n\n(3) It is the intent of this section to require the retention of surveillance tapes and that those tapes be of a kind and quality determined by the department through regulation.\n\n§10-1702. Definitions.\n\nIn this Chapter, the following definitions apply:\n\n(1) Department - The Police Department of the City of Philadelphia\n\n(2) Business- For the purpose of this Ordinance the definition of business in Chapter 19 Finance, Taxes, and Collections, Section 19-2600 Business Privilege Taxes shall apply.\n\n(3) Video Surveillance System - Any video recording system utilized by a business for the purpose of:\n\n(a) Monitoring and maintaining security; or\n\n(b) Preventing theft or criminal activity within that store.\n\n§10-1703. Requirements.\n\n(1) All businesses utilizing video surveillance systems shall maintain and not recycle surveillance videotapes from that system for a period of thirty days after their initial use or for a period determined by the department.\n\n(2) The department may through regulation require businesses to use a type or quality of videotape for the purpose of meeting the requirements of this Ordinance.\n\n§10-1704. Penalties.\n\n(1) The penalty for violating the provisions of 10-1703 (1) and 10-1703 (2) shall be a minimum fine of twenty- five dollars ($25.00).\n\n(2) Each day a violation continues or is allowed to continue shall constitute a separate offense for which a separate penalty may be imposed.\n\n§10-1705. Severability.\n\n(1) If any provision or application of this Chapter is held invalid the remainder of the Chapter and all other applications shall not be affected thereby.\n\n_______________________________\nExplanation:\n\nItallics indicate new matter added",
+ "certified_version": "",
+ "sha256": "c1b7c9102c2de8e98b27da2347e057d6e7025023f378673ffdf899fd22871684"
+}

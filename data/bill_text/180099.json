@@ -1,0 +1,34 @@
+{
+ "file_number": "180099",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Master Street, 28th Street, Thompson Street, and 27th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3345442&GUID=4DACEB0A-CBAB-4189-9EF4-15C3CC43D8F2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "180099 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5807096&GUID=1DE9DDA4-D101-4695-AB22-AF62FB101BA7"
+  },
+  {
+   "name": "CertifiedCopy18009900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6230875&GUID=A91FF01F-13D3-4E5F-BC30-EE42DF20639E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Master Street, 28th Street, Thompson Street, and 27th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Master Street, 28th Street, Thompson Street, and 27th Street, from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ca101a5543783be62a72275ffa50032189a7a85566825226ce7de7a93dbb496d"
+}

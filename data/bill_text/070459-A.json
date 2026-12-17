@@ -1,0 +1,31 @@
+{
+ "file_number": "070459-A",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Providing for the submission to the qualified electors of the City of Philadelphia of an amendment to the Philadelphia Home Rule Charter creating the office of the Inspector General, as approved by Resolution of the City Council; fixing the date of a special election for such purpose; prescribing the form of ballot questions to be voted on; and authorizing the appropriate officers to publish notice and to make arrangements for the special election.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231515&GUID=97F6316B-2C8E-4813-836D-7627B250092D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 070459-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196470&GUID=0343059F-A1E6-4590-8DC8-74A6F0AC95C4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nProviding for the submission to the qualified electors of the City of Philadelphia of an amendment to the Philadelphia Home Rule Charter creating the office of the Inspector General, as approved by Resolution of the City Council; fixing the date of a special election for such purpose; prescribing the form of ballot questions to be voted on; and authorizing the appropriate officers to publish notice and to make arrangements for the special election.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADLEPHIA HEREBY ORDAINS:+}\n\nSECTION 1. There shall be submitted for the approval or disapproval of the qualified electors of the City of Philadelphia at the election to be held April 22, 2008, an amendment to the Philadelphia Home Rule Charter creating the office of the Inspector General. The proposed amendment is contained in Resolution No. 070474 approved by Council on __________, 2007, and filed in the office of the Clerk of Council.\n\nSECTION 2. There shall be placed on the ballot the following question to be answered “Yes” or “No” by the qualified electors participating in the election:\n\nShall the Philadelphia Home Rule Charter be amended to create the office of the Inspector General who shall receive complaints, or on the inspector general’s own initiative, investigate criminal and/or serious integrity-related complaints of fraud, corruption, and abuse involving City employees/officials and contractors/vendors/consultants doing business with the City; and concerning misconduct, inefficiency and waste within the City government?\n\nSECTION 3. The Clerk of Council is hereby directed to have printed in pamphlet form, in sufficient number for general distribution, the proposed amendment to the Philadelphia Home Rule Charter as set forth in Resolution No. 070474, together with the ballot question set forth in Section 2 of this Ordinance.\n\nSECTION 4. The Clerk of Council is hereby directed to cause to be published in three (3) newspapers of general circulation in the City and in the legal Intelligencer the proposed amendment to the Philadelphia home Rule Charter, together with the ballot question set forth in Section 2 of this Ordinance, once a week during the three (3) weeks preceding the election on April 22, 2008; and further, at such other time and in such other manner as she may consider desirable.\n\nSECTION 5. The Mayor is hereby authorized and directed to issue a proclamation giving at least thirty (30) days’ notice of such election. The Clerk of Council shall cause a copy of the proclamation to be published, together with the notice provided for in Section 4 of this Ordinance.\n\nSECTION 6. The appropriate officers are authorized and directed to take such action as may be required for the holding of an election on the ballot question set forth in Section 2 of this Ordinance as provided for by the laws of the Commonwealth of Pennsylvania.\n\nEnd",
+ "certified_version": "",
+ "sha256": "422917e030a4552b84f716d86168951644e173184578b51cdc7f5ab2ccfcd9c5"
+}

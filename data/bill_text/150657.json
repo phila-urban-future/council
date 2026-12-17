@@ -1,0 +1,28 @@
+{
+ "file_number": "150657",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing parking regulations in the vicinity of: 18th street and Bainbridge street; Bainbridge street and 17th street; Carlisle street and Porter street; and Carpenter street and 20th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456370&GUID=63B6814C-8E06-4E66-82FE-6101F10D1CE6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15065700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4018783&GUID=DF72B01E-D1D5-4115-9E9F-6BC4C92BCB54"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: 18th street and Bainbridge street; Bainbridge street and 17th street; Carlisle street and Porter street; and Carpenter street and 20th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nBainbridge street, north side, 18th street to 17th street.\n\nTwo_Hour Parking\n\n8:00 A.M. to 6:30 P.M.\n\nMonday - Saturday\n\nExcept #1\n\nSECTION 2 The following parking regulation is hereby established:\n\n18th street, both sides, Bainbridge street to Fitzwater street.\n\nTwo_Hour Parking\n\n8:00 A.M. to 8:00 P.M.\n\nMonday - Saturday\n\nExcept #1\n\nSECTION 3. The following parking regulation is hereby established:\n\nCarlisle street, west side, Porter street to Shunk street.\n\nTwo_Hour Parking\n\n8:00 A.M. to 6:30 P.M.\n\nMonday - Friday\n\nExcept RPP #27\n\nSECTION 4. The following parking regulation is hereby established:\n\nCarpenter street, both sides, 20th street to 19th street.\n\nTwo_Hour Parking\n\n8:00 A.M. to Midnight\n\nMonday - Saturday\n\nExcept RPP #1\n\nEnd",
+ "certified_version": "",
+ "sha256": "9363cdfaba3779a4ac4fa5cb329500c8fb14176335b22258b884a190527d81e7"
+}

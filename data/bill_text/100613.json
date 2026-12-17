@@ -1,0 +1,33 @@
+{
+ "file_number": "100613",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2011",
+ "title": "Amending Chapter 9-2800 of The Philadelphia Code, entitled \"Universities, Property Owners or Managers and Students,\" by amending Section 9-2805, entitled \"Zoning Compliance,\" by providing for additional penalties for certain violations with respect to properties located within Educational Housing Districts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234756&GUID=33283EAA-3B7E-406E-A046-ED0E23D568E2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10061301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202156&GUID=53288EC0-6FEE-4CEE-BD9F-BB01DF8DFA08"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-2805"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-2800 of The Philadelphia Code, entitled Universities, Property Owners or Managers and Students, by amending Section 9-2805, entitled Zoning Compliance, by providing for additional penalties for certain violations with respect to properties located within Educational Housing Districts, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-2800 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-2800. UNIVERSITIES, PROPERTY OWNERS OR\n\r\n\nMANAGERS AND STUDENTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-2805. Zoning Compliance.\n\r\n\n\r\n\n(1) No student may live in an Educational Housing District in any dwelling which is in violation of the Zoning {+Code or lacks any license or certificate required by PM-102.0 (relating to licensing),+} including any dwelling in which more than three unrelated persons are living as a single household unit. Nothing in this Section shall relieve a property owner from any liability or duty to comply with any applicable provision of the Zoning Code {+or PM-102.0,+} and whenever a student is served with a notice of violation pursuant to this subsection, the property owner shall also be served with a notice of violation.\n\r\n\n\r\n\n{+(2) Notwithstanding any other provision of this Code, if a property owner is finally determined to have violated the provisions of this Section with respect to a property two or more times within any three year period, any (a) subsequent violation of this Section with respect to such property; (b) failure to pay any fine or cost imposed for a prior violation of this Section with respect such property; or (c) failure to comply with a remedial order under this Section with respect to such property; shall result in the immediate revocation of all licenses and certificates issued for such property pursuant to PM-102.0. For purposes of this subsection (2), a final determination refers to payment of the fine for a violation, a default or a final adjudication on the merits from which no timely direct appeal is available. No license or certificate under PM-102.0 shall be issued with respect to such property for three years after revocation under this subsection (2), except to a subsequent owner of the property who presents proof of payment of City and state realty transfer tax on the transaction in which such subsequent owner obtained the property. Review of the revocation of a license or certificate pursuant to this subsection (2) shall be pursuant to Section A-801 of the Administrative Code.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f4720caf973c0bb8c2540243186cb8cef192eb762ad29c5f5aef222355a6b63a"
+}

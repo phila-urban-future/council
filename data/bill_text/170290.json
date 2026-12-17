@@ -1,0 +1,33 @@
+{
+ "file_number": "170290",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 10-720 of The Philadelphia Code, entitled \"Snow Removal from Sidewalks,\" by adding provisions relating to clearance of sidewalks abutting City-owned properties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2990628&GUID=782FA30E-56CA-4756-8AF4-17C851518B58&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17029000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5033583&GUID=EFA85730-67FE-4747-8D8D-64047FBB3EAA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-720"
+ ],
+ "sections_cited": [
+  "10-718",
+  "10-719"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 10-720 of The Philadelphia Code, entitled “Snow Removal from Sidewalks,” by adding provisions relating to clearance of sidewalks abutting City-owned properties, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 10-720 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 10-720. Snow Removal from Sidewalks.\n\n* * *\n\n(3) Any person who violates this Section shall be subject to the provisions and penalties set forth in § 10-718 and § 10-719. {+No notice of violation shall be issued pursuant to § 10-718 until the sidewalks abutting all City-owned parks, recreation centers and libraries have been cleared in compliance with this Section 10-720.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b221040b2db808ec5861b053868008ea3a755bb4a43891e0d0930cb575f1094e"
+}

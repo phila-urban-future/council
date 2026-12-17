@@ -1,0 +1,34 @@
+{
+ "file_number": "250844",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/26/2026",
+ "title": "Regulating the direction of movement of traffic on West Lippincott Street, between 22nd Street and 23rd Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7697601&GUID=05C76D45-A5F6-4FFB-96F5-BF0724260BFC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25084400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14862290&GUID=FA5B1904-378F-4CBB-B5AD-A40D31C55334"
+  },
+  {
+   "name": "CertifiedCopy25084400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15384863&GUID=6E149F0A-F985-406B-A142-55D577E9D4BF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on West Lippincott Street, between 22nd Street and 23rd Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way\n\nregulation is hereby established:\n\nWest Lippincott Street, between 22nd Street and 23rd Street, westbound.\n\nSECTION 2. This Ordinance shall take effect upon placement of signage consistent with this\n\nOrdinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "fc81d6470dc90d828691470bff0a36fd34b01b7634645077af70d2cfa95b25ca"
+}

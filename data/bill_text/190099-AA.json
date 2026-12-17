@@ -1,0 +1,41 @@
+{
+ "file_number": "190099-AA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/20/2019",
+ "title": "Amending Chapter 16-300 of The Philadelphia Code, entitled “Maintenance and Supervision,” by adding a new section requiring that all City buildings and facilities install and maintain life sustaining medical equipment including Automated External Defibrillators (AEDs) and advanced first aid kits; and requiring the installation of Automated External Defibrillators in connection with capital projects, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3862032&GUID=D4C2886A-4974-4C18-9377-72F178405887&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "3",
+ "versions": [
+  "0",
+  "1",
+  "2",
+  "3"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 190099-AA03, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7319437&GUID=A281510D-E467-474F-A178-6E371F19017D"
+  },
+  {
+   "name": "CertifiedCopy190099-AA03",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7710231&GUID=8E4C5B9D-9B23-44F4-9BD9-6B2CD9D465DD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-311"
+ ],
+ "sections_cited": [
+  "17-111"
+ ],
+ "n_additions": 15,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 16-300 of The Philadelphia Code, entitled “Maintenance and Supervision,” by adding a new section requiring that all City buildings and facilities install and maintain life sustaining medical equipment including Automated External Defibrillators (AEDs) and advanced first aid kits; and requiring the installation of Automated External Defibrillators in connection with capital projects, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 16 of The Philadelphia Code is amended to read as follows:\n\nTITLE 16. PUBLIC PROPERTY\n\n* * *\n\nCHAPTER 16-300. MAINTENANCE AND SUPERVISION\n\n* * *\n\n{+§16-311. Life Sustaining Medical Equipment in City Buildings and Facilities.+}\n\n{+(1) Definitions.+}\n\n{+(a) Advanced First Aid Kit. A collection of medical equipment including, at a minimum, the following:+}\n\n{+(.1) A tourniquet+}\n\n{+(.2) Two pairs of latex free gloves+}\n\n{+(.3) Two emergency bandages+}\n\n{+(.4) Two rolls of gauze+}\n\n{+(b) Automated External Defibrillator or AED. A portable device that uses electric shock to restore a stable heart rhythm to an individual in cardiac arrest.+}\n\n{+(2) Maintenance of Emergency Medical Equipment.+}\n\n{+(a) The Office of Risk Management, or its designee(s), shall purchase, install and maintain AEDs and advanced first aid kits in all City-owned buildings and facilities, including but not limited to administrative buildings, city-owned health centers, recreation centers, parks, and playgrounds, provided that no such equipment need be installed at any facility that does not have an enclosed building.+}\n\n{+(b) AEDs and advanced first aid kits shall be placed in prominent and accessible locations within each building and in areas available to the public during hours of access to the public. Each device and kit shall be accompanied by signage identifying its location and availability. The Office of Risk Management shall promulgate regulations detailing the height, spacing, and location of each device and kit and the type of signage that shall accompany each device and kit.+}\n\n{+(c) The Office of Risk Management shall ensure that all AEDs and advanced first aid kits are inspected regularly, no less than once per year, and kept in good working order.+}\n\n{+(d) There shall be made public a document that details the location of each AED maintained by the Office of Risk Management. The document shall be maintained, updated and reported to City Council on an annual basis.+}\n\n{+(3) Installation of AEDs and Advanced First Aid Kits with Capital Projects. AEDs and advanced first aid kits shall be installed in connection with every Major Renovation that includes the Expenditure of Primarily City Capital Dollars, as those terms are defined in §17-111 of this Code.+}\n\nSECTION 2. This Ordinance shall take effect in 90 days.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "3",
+ "sha256": "5e818dd3f19f03613cbb0f3a360b0be8ab0ea44a14db64bf81c9a48fc4fbce0a"
+}

@@ -1,0 +1,37 @@
+{
+ "file_number": "220239",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/15/2022",
+ "title": "Amending Chapter 21-1800 of The Philadelphia Code, entitled “Foster Care,” to add new provisions related to screening and application for benefits for foster youth; limiting the use of Social Security, Supplemental Security Income, Veterans or other various benefits; and providing notice to the foster child for certain actions taken with respect to Social Security and other benefits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5528161&GUID=765F26F6-4913-4E73-AD1F-D5892723C561&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 22023901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11004757&GUID=FB228022-139C-45FD-BD9B-0A2307C361F2"
+  },
+  {
+   "name": "CertifiedCopy22023901",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11282642&GUID=252CA3AD-B3D3-4017-83DB-C2BA8E614ABD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1803"
+ ],
+ "sections_cited": [],
+ "n_additions": 13,
+ "n_deletions": 0,
+ "italic_runs": 28,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 21-1800 of The Philadelphia Code, entitled “Foster Care,” to add new provisions related to screening and application for benefits for foster youth; limiting the use of Social Security, Supplemental Security Income, Veterans or other various benefits; and providing notice to the foster child for certain actions taken with respect to Social Security and other benefits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 21-1800 is hereby amended to read as follows:\n\nCHAPTER 21-1800. FOSTER CARE\n\n* * *\n\n{+§ 21-1803. Foster Youth Benefits.+}\n\n{+(1) This section applies to children committed to the custody of the Philadelphia Department of Human Services.+}\n\n{+(2) Screening and Application for Benefits. The Department of Human Services, or such other City department or office as the Mayor may designate, is authorized to develop and implement procedures to:+}\n\n{+(a) Ensure all children are screened for potential eligibility for Social Security, Supplemental Security Income, Veterans or other various benefits within 60 days of being committed to DHS custody;+}\n\n{+(b) Apply for the benefits, in cooperation with the child’s attorney or guardian ad litem, if the screening results in a determination that the child is potentially eligible for any of such benefits;+}\n\n{+(c) Identify, in cooperation with the child’s attorney or guardian ad litem, a representative payee of the beneficiary’s highest priority in accordance with the established categories of preferred payees in 20 C.F.R. §§ 404.2021 and 416.621, and apply to become the representative payee if there is no other suitable candidate available;+}\n\n{+(d) Support the maintenance of benefits for youth who are transitioning out of foster care or reach the age of legal adulthood.+}\n\n{+(3) Conservation and Use of Benefits. To the full extent of Council’s legislative authority and provided compliance would not violate 55 Pa. Code Chapter 3140 or any other requirements for financial reimbursement of county services by the Pennsylvania Department of Human Services, when the Department serves as a representative payee for a child receiving Social Security, Supplemental Security Income, Veterans or other various benefits, the Department shall:+}\n\n{+(a) Use or conserve the benefits in the specific child’s interest, as determined in cooperation with the child and the child’s attorney or guardian ad litem, including using the benefits for services or needs not otherwise provided by the Department or covered by health insurance (e.g., disability aids, a car, or tools of the trade for employed youth) or conserving the benefits for the child’s reasonably foreseeable future needs;+}\n\n{+(b) Ensure that for every child in the Department’s custody, the child’s benefits are not used to reimburse the City or County for the costs of care for the child or other payments made by the City or County to cover any other cost or expense for an individual in DHS custody;+}\n\n{+(c) Monitor any federal asset or resource limit for the benefits and ensure that the specific child’s best interest is served by using or conserving the benefits in a way that avoids violating any federal asset or resource limit, including conserving funds by establishing individual financial accounts in accordance with 20 C.F.R. § 416.645.+}\n\n{+(4) Notice. The Department is authorized to ensure notification to the child through the child’s attorney or guardian ad litem of any application, decision, communication, or appeal related to the child’s Social Security, Supplemental Security Income, Veterans or other various benefits.+}\n\n{+(5) Annual Reporting. The Department of Human Services, or such other City department or office as the Mayor may designate, shall collect, maintain, and provide data relating to the application, use, and conservation of federal benefits for foster youth in DHS custody in an annual report provided to the public.+}\n\nEnd",
+ "certified_version": "1",
+ "sha256": "5f22f2a61389e6b088ef9ed955e73d2a1fd65a66f611abf7fdd06846c4e8f807"
+}

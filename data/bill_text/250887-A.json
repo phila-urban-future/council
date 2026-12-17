@@ -1,0 +1,44 @@
+{
+ "file_number": "250887-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/4/2025",
+ "title": "Authorizing the City of Philadelphia to construct, own, and maintain right-of-way encroachments in various parts of the City, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7705547&GUID=137504DF-D175-4E6C-983C-D5816D969AC6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25088700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14877316&GUID=E58FFDF9-0135-4BEA-B1AE-D371D3168AD2"
+  },
+  {
+   "name": "Bill No. 250887 As Amended in Committee",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14922533&GUID=341AC5E5-8CA4-4CCD-B2D8-7DD737377984"
+  },
+  {
+   "name": "Bill No. 250887-A, As Amended on the Floor",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14980134&GUID=400F0BE1-B1AC-477C-8FE3-D96673DC76D9"
+  },
+  {
+   "name": "CertifiedCopy250887-A02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15034537&GUID=B512ACBF-E080-46FA-B4FF-BB211490EAC3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the City of Philadelphia to construct, own, and maintain right-of-way encroachments in various parts of the City, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The City is hereby authorized to install and maintain right-of-way encroachments (collectively, the “Encroachment”) in the locations more fully described in Exhibit A, pursuant to standards and procedures established by the Department of Streets by regulation.\n\nSECTION 2. The Encroachments authorized by this ordinance include, but are not limited to, benches, planters, banners, lighting, and decorative fixtures all for the purpose of the 2026 Semiquincentennial celebrations.\n\nSECTION 3. Permission to install and maintain any such Encroachments is subject to existing laws of the City concerning encroachments generally and the Department of Streets shall incorporate such terms in implementing regulations as the Department of Licenses and Inspections, Law Department, and Art Commission shall deem necessary to protect the interests of the City.\n\nSECTION 4. Permission to install and maintain any such Encroachments in the right-of-way on private property shall require authorization of the property owner as may be required by law.\n\nSECTION 5. The City’s responsibility for ownership, construction, use, and maintenance of the Encroachments shall only be extinguished by the permanent removal of the Encroachments or by termination of any agreement between the City and the owner of the property where the Encroachment is located.\n\nSECTION 6. The City shall not install any new encroachments pursuant to this bill after December 31, 2026. After that date, the City may only maintain, replace, or remove encroachments that were installed for the 2026 Semiquincentennial celebrations pursuant to this bill on or before December 31, 2026.\n\nSECTION 7. This Ordinance is effective immediately.\n\nExhibit A: Encroachment Locations\n\nDistrict\n\nCorridor\n\n1st\n\nS. 9th Street, 900 block through 1100 block.\n\n1st\n\nArch Street, 900 block and 1000 block. 10th Street, Filbert Street to Race Street\n\n2nd\n\nPoint Breeze Avenue, 1200 block, 1300 block, 1400 block, 1500 block.\n\n2nd\n\nWoodland Avenue, 6000 block through 6700 block.\n\n3rd\n\n52nd Street, Arch Street to Locust Street\n\n3rd\n\nLancaster Avenue, 3900 block through 4300 block.\n\n4th\n\nRidge Avenue, 5700 block to 6300 block.\n\n4th\n\nHaverford Avenue, from City Line Avenue to Brookhaven Avenue The intersection of Haverford Avenue and Rhoads Street\n\n4th\n\nMain Street, from Ridge Avenue to Leverington Avenue\n\n5th\n\nBroad Street, from Spring Garden Street to Fairmount Avenue\n\n5th\n\nRidge Avenue, 2100 block through 2500 block.\n\n6th\n\nFrankford Avenue, 7100 block through 7300 block.\n\n6th\n\nTorresdale Avenue, 6700 block through 7000 block.\n\n7th\n\nNorth 5th Street, 2600 block through 3800 block. The intersection of 5th Street and Lehigh Avenue\n\n7th\n\nKensington Avenue, 3100 block through 3400 block\n\n8th\n\nThe intersection of Germantown Avenue and Chelten Avenue 50 - 200 W. Chelten Avenue\n\n8th\n\nGermantown Avenue, 7100 block and 7200 block.\n\n9th\n\nThe intersection of Cheltenham Avenue and Ogontz Avenue 7100 to 7600 block of Ogontz Avenue\n\n9th\n\nThe intersection of Wadsworth Avenue and Michener Avenue Wadsworth Avenue, 1500 block and 1600 block.\n\n10th\n\nOxford Avenue, from Borbeck Avenue to Burholme Avenue Oxford Avenue, from Rhawn Street to Rockwell Avenue\n\n10th\n\nThe intersection of Bustleton Avenue and Byberry Avenue Bustleton Avenue, 11700 block through 12000 block.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "f5980b667dcb37f123a1ca7f1ab45cea0f7c6b0d74d762c00d3c7796432c2fab"
+}

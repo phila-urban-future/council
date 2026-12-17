@@ -1,0 +1,36 @@
+{
+ "file_number": "260689",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/3/2026",
+ "title": "Amending?Section 14-705?of The Philadelphia Code, entitled?“Landscape and Trees”?by revising heritage tree removal requirements,?all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8216632&GUID=1FD38F9C-4076-48A8-8BF7-AAF480AE8A0B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26068900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15929984&GUID=DC5871B9-2F14-4DE2-A6A3-43A43B8EC5B5"
+  },
+  {
+   "name": "CertifiedCopy26068900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16216830&GUID=22403DF5-215F-4C87-B57E-E97B5E79206A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "14-705"
+ ],
+ "sections_cited": [
+  "14-303"
+ ],
+ "n_additions": 12,
+ "n_deletions": 10,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-705 of The Philadelphia Code, entitled “Landscape and Trees” by revising heritage tree removal requirements, all under certain terms and conditions. \n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS: \n\nSECTION 1.   Title 14 of The Philadelphia Code is hereby amended to read as follows: \n\n* * * \n\nTITLE 14.  ZONING AND PLANNING \n\n* * * \n\nCHAPTER 14-700.  DEVELOPMENT STANDARDS \n\n* * * \n\n§ 14-705.  Landscape and Trees. \n\n(1) On-Site Landscape and Tree Requirements.\n\n* * * \n\n(f) Preservation of Heritage Trees.\n\nThe location, DBH, and species of all existing trees shall be included in a landscape and tree plan. Heritage trees may not be removed from any property unless the applicant meets the standards of § 14-705(1)(f)(.1) or obtains a [special exception approval] {+waiver+} in accordance with § 14-705(1)(f)(.2).\n\n(.1) A heritage tree may be removed from a property [without a special exception approval], provided that the applicant replaces the removed heritage tree in accordance with § 14-705(1)(g) (Tree Replacement Requirements); and one of the following conditions applies:\n\n(.a) The heritage tree's location meets each of the following conditions:\n\n(i) The lot is less than 70 acres in total size; is zoned I-1, I-2, I-3, or I-P; has a principal Industrial or Wholesale, Distribution, and Storage Use; and includes no Residential uses;\n\n(ii) The tree is at least 75 feet from the nearest street, as measured from the closest point on the tree's trunk at 4.5 feet in height; and\n\n(iii) The tree is at least 75 feet from the nearest lot that is in a Residential (RSD, RSA, RTA, RM, RMX), Commercial (CA), Commercial Mixed-Use (CMX), Special Purpose (SP), or IRMX district, as measured from the closest point on the tree's trunk at 4.5 feet in height.\n\n[(.b) One or both of the following applies to the heritage tree:\n\n(i) a certified arborist report, meeting Planning Commission regulations, that has determined that the tree is dead, damaged, diseased, to such an extent that the tree poses or a threat to public health or safety, or a potential danger to life or property; or\n\n(ii) the Streets Department has determined that the tree interferes with the provision of public services or constitutes a hazard to traffic, bicyclists, or pedestrians.]\n\n[(.c)]{+(.b)+} The lot is held by the Philadelphia Authority for Industrial Development subject to City requirements pertaining to the Industrial and Commercial Development Fund.\n\n(.2) If the standards of § 14-705(1)(f)(.1) are not met, a heritage tree may not be removed from any property unless the applicant obtains a [special exception approval] {+waiver in accordance with § 14-705(1)(c)(.8) from the City Planning Commission.+} The [Zoning Board] {+City Planning Commission+} shall grant a [special exception] {+waiver+} to remove a heritage tree if {+it meets both conditions below+}:\n\n[(.a) The applicant replaces the removed heritage tree in accordance with § 14-705(1)(g) (Tree Replacement Requirements);]\n\n[(.b) It determines that the criteria of § 14-303(7) (Special Exception Approval) have been met; and]\n\n[(.c) The applicant has demonstrated that the proposed development cannot be practically redesigned to protect the heritage tree.]\n\n{+(.a) The applicant has demonstrated that no feasible alternative exists that preserves the tree; and+}\n\n{+(.b) The applicant has submitted a Tree Replacement Plan in accordance with § 14‑705(1)(g), and an In-Lieu Fee in accordance with § 14-705(1)( c)(.9) approved by the City Planning Commission.+}\n\n{+(.3)   If the standards of § 14-705(1)(f)(.1) or § 14-705(1)(f)(.2) are not met, a heritage tree may not be removed from any property unless one or both of the following applies to the heritage tree:+}\n\n{+(.a)   A certified arborist report, meeting City Planning Commission regulations, has determined that the tree is dead, damaged, diseased, to such an extent that the tree poses or a threat to public health or safety, or a potential danger to life or property; or+}\n\n{+(.b)   The Streets Department has determined that the tree interferes with the provision of public services or constitutes a hazard to traffic, bicyclists, or pedestrians.+}\n\n \n\nSECTION 2.   This Ordinance shall become effective immediately. \n\n____________________________ \n\nExplanation: \n\n{+Italics+} indicate new matter added. \n\n[Brackets] indicate matter deleted.",
+ "certified_version": "0",
+ "sha256": "b9082c65f543a8adc03a9f0096b99f00c7483f5f90e9d0ff15054ed4253dee02"
+}

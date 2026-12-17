@@ -1,0 +1,28 @@
+{
+ "file_number": "170203",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/11/2017",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of 57th Street and Wyalusing Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2978203&GUID=9333245A-7198-4404-A776-2B2B4BE04BF4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17020300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5190525&GUID=5D4B2E5E-0403-4BDC-8ACA-F8C534B6BC77"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the installation of all-way stop signs at the intersection of 57th Street and Wyalusing Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\n(a) 57th Street and Wyalusing Avenue\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c53573e646a129140e6b8c4bd01e22233408f180a13cb8a1277340ef6d83a840"
+}

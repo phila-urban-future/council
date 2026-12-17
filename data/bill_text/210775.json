@@ -1,0 +1,30 @@
+{
+ "file_number": "210775",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-4400 of The Philadelphia Code, entitled “Responsible Business Operations,” to expand property owner liability, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5153258&GUID=587F5462-86B1-47B3-B5CF-2A9A0EBFFBE7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21077500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9865870&GUID=EB73E88B-8137-4910-99C1-E1504AF3A433"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-4402"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-4400 of The Philadelphia Code, entitled “Responsible Business Operations,” to expand property owner liability, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-4400 of The Philadelphia Code is hereby amended to read as follows:\n\n{+CHAPTER 9-4400. RESPONSIBLE BUSINESS OPERATIONS.+}\n\n* * *\n\n§ 9-4402. Business Owner Liability\n\n{+(3) Where there is nuisance behavior occurring in a parking lot shared by more than one business, any person authorized to enforce the relevant ordinance or statute shall issue the owner of the property on which the parking lot is located a violation notice for nuisance behavior that takes place at any time on their parking lot that is shared by more than one business, provided that the property owner shall not be subject to penalties in connection with an individual incident of nuisance behavior under this Chapter unless the property owner was personally responsible for such behavior.+}\n\n{+(4) The property owner of a parking lot shared by more than one business that is a chronic nuisance, as defined in this Chapter, shall be subject to the remedies set forth in this Chapter.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3d891e24cf27142106f3fb8716467b47cabedcde6e431f9614864fdbf66fb2ba"
+}

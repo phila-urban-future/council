@@ -1,0 +1,32 @@
+{
+ "file_number": "050746",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2005",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Bank of America, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229574&GUID=5840E70C-F9D6-4132-97E9-BA4BAAD256C6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05074600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194305&GUID=156237FC-0777-4BF5-83D8-C3C4A587D4CF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 2,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by amending Section 19-201, entitled City Depositories, by authorizing the City Treasurer to deposit funds in Bank of America, under certain terms and conditions.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nSection 19-201. City Depositories.\n\r\n\n\r\n\r\n\nPursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n* * *\n\r\n\n(g) [-Fleet Bank -] {+Bank of America+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[-Strikethough-] indicates matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7ac8a67d77925492886343bb8466de081924f0bdc0b0c946bc1a383339525f19"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "010525",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/11/2001",
+ "title": "Establishing a parking regulation on Murdoch street, between Pickering avenue and Cheltenham avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225780&GUID=ADEB4E3F-F14C-4EAB-B383-8F5A4E12F1A2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01052500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198564&GUID=1BF1DEA2-2A80-479F-B1CA-FD52923D0314"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Murdoch street, between Pickering avenue and Cheltenham avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADLEPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\n\r\n\nNO TRUCK PARKING\n\r\n\n\r\n\n\r\n\nMurdoch street, the 1600 block, from Pickering avenue to Cheltenham avenue.\n\r\n\n\r\n\n\r\n\nSection 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "20fd4c8be6992a6f0fb57078903d99d4653808bbd08bf28282f0abb6344d9dd0"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "190848",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Amending Chapter 19-3200 of The Philadelphia Code, entitled “Keystone Opportunity Zone, Economic Development District, and Strategic Development Area,” to provide for additional extensions of certain benefits, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4211487&GUID=0FA77209-E40D-4F20-AD39-C690555D1812&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19084800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7851354&GUID=F0B60BFF-6CFB-4AF2-A7B6-1ED4543E74DB"
+  },
+  {
+   "name": "CertifiedCopy19084800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8005303&GUID=38A813AA-5013-4980-8A2E-065256859F36"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-3203"
+ ],
+ "sections_cited": [],
+ "n_additions": 13,
+ "n_deletions": 0,
+ "italic_runs": 20,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-3200 of The Philadelphia Code, entitled “Keystone Opportunity Zone, Economic Development District, and Strategic Development Area,” to provide for additional extensions of certain benefits, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-3200 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-3200. KEYSTONE OPPORTUNITY ZONE, ECONOMIC DEVELOPMENT DISTRICT, AND STRATEGIC DEVELOPMENT AREA\n\n* * *\n\n§ 19-3203. Authorization of Exemption, Abatement or Credits from Certain Taxes.\n\n* * *\n\n(5) The benefits provided for in subsection (1)(j) shall apply to:\n\nStreet Address OPA Account Number\n\n* * *\n\n{+(G1) 4101-23 Market Street+} {+885129504+}\n\n{+(H1) 225 North 38th Street+} {+885631800+}\n\n{+(I1) 3400 Market Street+} {+885646662+}\n\n{+(J1) 3800-14 Market Street+} {+774688300+}\n\n{+(K1) 3816-40 Market Street+} {+885045600+}\n\n{+(L1) 1325 Beach Street+} {+884351717+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective upon approval by the Commonwealth Department of Community and Economic Development of an application for the extension of benefits with respect to certain parcels, and only with respect to such parcels for which an extension is granted, and only for such period of time as the Commonwealth provides for exemptions, abatements or credits with respect to sales and use tax, personal income tax, corporate net income tax and capital stock franchise tax for businesses and residents on such parcels, all as set forth in Section 301.3(a)(1)(iii) of the Act of October 6, 1998 (P.L. 705, No. 92), known as the Keystone Opportunity Zone, Keystone Opportunity Expansion Zone and Keystone Opportunity Improvement Zone Act, and related legislation.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "7a21ea1f8b7155427382dfcfddb8ad8b22d305927d78f64722684186203f580b"
+}

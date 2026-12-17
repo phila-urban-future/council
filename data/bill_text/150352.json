@@ -1,0 +1,32 @@
+{
+ "file_number": "150352",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipts Taxes,\" to add a new subsection, \"School District Sponsorship Credit,\" providing a credit for certain contributions; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2264613&GUID=560FAFBE-A681-4177-8359-EA81A0032681&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15035200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3712573&GUID=0E987910-4602-4AAA-B09E-18E2C35C81D8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [
+  "19-2600"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Section 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipts Taxes,\" to add a new subsection, \"School District Sponsorship Credit,\" providing a credit for certain contributions; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES.\n\n* * *\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n* * *\n\n(17) School District Sponsorship Credit.\n\n(a) Definitions. For purposes of this subsection, the following definitions shall apply:\n\n(.1) \"District.\" The Philadelphia School District.\n\n(b) A business shall receive a tax credit of one dollar ($1.00) per year against business income and receipts tax liability for every five dollars ($5.00) of cash the business contributes to the District under the terms and conditions of this subsection (17). The contribution must be made in the year for which the credit is sought. Any unused credit may be carried forward for three years from the year of the contribution to the District.\n\n(c) The tax credit under this subsection (17) shall be available to businesses that enter into a contribution agreement with the City under which the business agrees to contribute at least $25,000 in cash to the District. No tax credit shall be given for any contributions made by a business to the District other than pursuant to a contribution agreement with the City executed under the terms and conditions of this subsection (17).\n\n(d) The Revenue Department shall provide application forms for businesses that wish to apply for tax credits under this Section, and it shall enter into contribution agreements under this Section with applicants on a \"first come-first served\" basis until the total amount of credits for a particular year reaches five million dollars ($5,000,000). The Revenue Department shall when necessary randomly choose among applicants that apply on the same date and may enter into an agreement for less than the full contribution originally proposed by the applicant.\n\n(e) Subject to the provisions of subsection (17), a business may terminate its contribution agreement with the City at any time. A business that terminates a contribution agreement will not lose any tax credits it has taken for contributions made under the contribution agreement, but the business will not be eligible to apply for any future tax credits under this subsection. If a business terminates its contribution agreement, the Department may award the credits to the next applicant from a waiting list of applications received after the program closed for that tax year.\n\n(f) The Revenue Department shall by July 1 of each year submit a written report to the Mayor, with a copy to the President and Chief Clerk of Council, summarizing the City's experience during the prior year with the tax credit provided under this Section.\n\nSECTION 2. This Ordinance shall apply to tax years 2015 and thereafter. Nothing in this Ordinance shall affect the amount of estimated business income and receipts tax payments required to be paid for estimated Tax Year 2015 liabilities, and such estimated tax payments shall be calculated as if this Ordinance were not in effect for Tax Year 2015.\n\n___________________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "258cab61fa4e65c01e1b6eede465011fa1a7f31c64994461cd3cdcf785c6bd54"
+}

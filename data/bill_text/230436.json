@@ -1,0 +1,32 @@
+{
+ "file_number": "230436",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing parking regulations in the vicinity of: Randolph street and Cambridge street; Parrish street and N. 13th street; Orianna street and Poplar street; Orianna street and George street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6229662&GUID=5104473D-388B-4DEF-9D53-4B6D3BCBD78E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23043600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12027640&GUID=8CFCF8F0-0108-4869-8D8A-A4C79737697F"
+  },
+  {
+   "name": "CertifiedCopy23043600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12195131&GUID=B4541B0F-3914-4D18-929E-5C51B1EA46FB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Randolph street and Cambridge street; Parrish street and N. 13th street; Orianna street and Poplar street; Orianna street and George street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #10/30\n\nRandolph street, west side, Girard avenue to Cambridge street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nRandolph street, both sides Cambridge street to Poplar street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Friday\n\nExcept RPP #10/6\n\nParrish street, both sides, N. 13th street to Broad street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nOrianna street, east side, Poplar street to Wildey street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nOrianna street, east side, George street to Cambridge street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f6075bc2c9056b69d2fff9378a40f277b905dda91077a041c1f113c2f9a3ac8e"
+}

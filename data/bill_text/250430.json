@@ -1,0 +1,34 @@
+{
+ "file_number": "250430",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Authorizing the striking from City Plan No. 123 and abandonment of a certain right-of-way reserved for water main purposes located north of Montgomery Avenue and extending from Broad Street to Fifteenth Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7370642&GUID=35C955F7-A931-4675-8C47-522A67246586&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25043000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14157815&GUID=C059C166-5B91-43DA-A882-B8ED5E83F7C8"
+  },
+  {
+   "name": "CertifiedCopy25043000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14329477&GUID=AFA65233-C76C-4597-819F-B613386CBFCF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-403"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the striking from City Plan No. 123 and abandonment of a certain right-of-way reserved for water main purposes located north of Montgomery Avenue and extending from Broad Street to Fifteenth Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 11-403 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized to strike from City Plan No. 123 and abandon a certain right-of-way reserved for water main purposes located approximately five-hundred feet north of Montgomery Avenue and extending from Broad Street to Fifteenth Street.\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements within two (2) years from the date this Ordinance becomes law:\n\na) The filing of an agreement, satisfactory to the City Solicitor, by the owner(s) of property affected thereby, to release the City from all damages or claims for damages which may arise by reason of the City Plan changes authorized herein; in lieu thereof, only after the party in interest has demonstrated best efforts to obtain such agreements and such efforts are unsuccessful, the party in interest shall file an agreement and a bond, with corporate surety, satisfactory to the City Solicitor or an irrevocable letter of credit satisfactory to the City Solicitor, to release the City as aforesaid.\n\nb) The filing of an agreement, satisfactory to the City Solicitor, by the party in interest, to release, indemnify, and defend the City from all damages or claims for damages that may arise by reason of the City Plan changes authorized herein.\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward costs thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a6104996de9f2583199c01bab2cb0854b694534752977bde74f8d2a1475ecec2"
+}

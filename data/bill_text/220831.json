@@ -1,0 +1,32 @@
+{
+ "file_number": "220831",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2022",
+ "title": "Establishing parking regulations in the vicinity of: Page street and N. 18th street; Monument street and N. 17th street; Diamond street and N. 17th street; N. 16th street and Cecil B. Moore avenue; Bouvier street and Cecil B. Moore avenue; Bouvier street and Montgomery avenue; N. 18th street and Cecil B. Moore avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5873810&GUID=BD2859E6-F260-4066-A0B4-8E19D184865E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22083100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11335624&GUID=852560F3-8AB4-4BB4-BD6F-B60EA6A24D8D"
+  },
+  {
+   "name": "CertifiedCopy22083100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11497720&GUID=4451AE8D-922E-460F-9154-C967249E2AAF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Page street and N. 18th street; Monument street and N. 17th street; Diamond street and N. 17th street; N. 16th street and Cecil B. Moore avenue; Bouvier street and Cecil B. Moore avenue; Bouvier street and Montgomery avenue; N. 18th street and Cecil B. Moore avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP #9\n\nPage street, south side, N. 18th street to N. 17th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP #9\n\nMonument street, north side, N. 17th street to N. 18th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #9\n\nDiamond street, both sides, N. 17th street to N. 18th street\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n9:00 AM - 9:00 PM\n\nMonday - Saturday\n\nExcept RPP #9/17\n\nN. 16th street, both sides, Cecil B. Moore avenue to Montgomery avenue\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP #9/17\n\nBouvier street, east side, Cecil B. Moore avenue to Montgomery avenue\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #9/17\n\nBouvier street, east side, Montgomery avenue to Berks street\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 9:30 PM\n\nMonday - Sunday\n\nExcept RPP #9/17\n\nN. 18th street, both sides, Cecil B. Moore avenue to Montgomery avenue\n\nEnd",
+ "certified_version": "0",
+ "sha256": "72db53926fc413da3168a6acd7c4f52d7442f8d5d12175153d0b36470a49eced"
+}

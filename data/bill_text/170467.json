@@ -1,0 +1,37 @@
+{
+ "file_number": "170467",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/7/2019",
+ "title": "Amending Title 2 of The Philadelphia Code, entitled \"City-County Consolidation,\" by amending the Chief Assessment Officer's authorization to set standards for the valuation of properties for taxation purposes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3046105&GUID=FEE5983D-2D90-4BD7-99AF-BE4418C10F7F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17046700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6211428&GUID=941FE532-8294-4B83-B26C-44C11E0CD2CF"
+  },
+  {
+   "name": "CertifiedCopy17046700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7047422&GUID=6B087AAD-936A-48CD-84F1-128621FFFF6E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "2-305"
+ ],
+ "sections_cited": [
+  "19-1303",
+  "19-303"
+ ],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 2 of The Philadelphia Code, entitled “City-County Consolidation,” by amending the Chief Assessment Officer’s authorization to set standards for the valuation of properties for taxation purposes; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 2 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 2. CITY-COUNTY CONSOLIDATION.\n\n* * *\n\nCHAPTER 2-300. PROPERTY ASSESSMENT.\n\n* * *\n\n§ 2-305. Office of Property Assessment; Chief Assessment Officer; Powers and Duties.\n\n* * *\n\n(2) Except as Council may ordain from time to time, the Chief Assessment Officer shall:\n\n* * *\n\n(d) Promulgate and make available on the City's official website Assessment Standards and Practices Regulations that with respect to assessments made in calendar year 2011 and thereafter:\n\n* * *\n\n(ii) Set standards for property assessments that shall include, at a minimum, an acceptable limit on the deviation of the Common Level Ratio from the Predetermined Ratio, an acceptable limit on the Coefficient of Dispersion, [and] an acceptable range for the Price-Related Differential, {+and an adjustment based upon the market value of any exemption or abatement under §19-1303(2) or §19-303(4).+} The measurements against the standards shall be calculated following nationally recognized practices.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n____________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicates new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "4e43d649290eaad82f80791e22ad6a1ea94dd46a8ecc670cce87d1c71163cf5c"
+}

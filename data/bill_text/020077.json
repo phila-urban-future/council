@@ -1,0 +1,30 @@
+{
+ "file_number": "020077",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1303(5) of The Philadelphia Code, entitled \"Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Convert Deteriorated Industrial, Commercial or Other Business Property to Commercial Residential Use,\" by deleting the \"sunset\" provision under which the provisions of that Section are scheduled to terminate on June 30, 2002, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226093&GUID=05295B2C-9C0A-424D-9998-9EA1D5292ED8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02007700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199278&GUID=59B2E3DF-F634-4988-B13A-2BDF6205BE03"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1303(5) of The Philadelphia Code, entitled \"Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Convert Deteriorated Industrial, Commercial or Other Business Property to Commercial Residential Use,\" by deleting the \"sunset\" provision under which the provisions of that Section are scheduled to terminate on June 30, 2002, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1303(5) of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-1303(5). Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Convert Deteriorated Industrial, Commercial or Other Business Property to Commercial Residential Use.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[H. Termination Date. The provisions of this Section shall terminate as of June 30, 2002. Any application for exemption received after June 30, 2002 shall be ineffective.]\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c40c0c0cc8b4e7403eadc58bda94a906a6f865a87e63b900b9c8f95e90c7b6f8"
+}

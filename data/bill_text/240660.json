@@ -1,0 +1,41 @@
+{
+ "file_number": "240660",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/17/2024",
+ "title": "Amending Section 19-1301.2 of The Philadelphia Code, entitled “Homestead Exclusion,” to revise the deadline by which applications for designation of property as homestead property are due, and making conforming changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6851288&GUID=8295C953-41DC-4205-BB04-1987E6B1C472&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24066000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13292831&GUID=3F5A4C4A-FA81-4B01-A49D-D6F5C2FFF95A"
+  },
+  {
+   "name": "Bill No. 240660, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13369578&GUID=1F8BCBBE-476A-410F-B099-FCB01E0CACB9"
+  },
+  {
+   "name": "CertifiedCopy24066001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13507920&GUID=9D4B513F-7472-4FED-B2BB-8E9F08E88595"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 12,
+ "italic_runs": 14,
+ "strike_runs": 2,
+ "markup": "Title\n\nAmending Section 19-1301.2 of The Philadelphia Code, entitled “Homestead Exclusion,” to revise the deadline by which applications for designation of property as homestead property are due, and making conforming changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n* * *\n\n§ 19-1301.2. Homestead Exclusion.\n\n* * *\n\n(4) Administration and procedure.\n\n(a) Except as otherwise provided in this subsection, no later than [September 13] {+December 1+} of the year prior to the year in which the tax is due, the owner or owners of real property may apply to the OPA for designation of property as homestead property. Such application shall be in such form as the OPA shall prescribe, consistent with any form mandated by the Department of Community and Economic Development.\n\n[(.1) In the event that a property transfer takes place after the deadline specified in subsection (4)(a) or within 30 days prior to such deadline, the owner or owners of real property may apply to the OPA for a designation of the property as homestead property within 30 days of the date on which said property is transferred into the new owner or owners' name(s), provided that such application is received by OPA no later than [-[-]December 1[-]-] of the year prior to the year in which the tax is due.]\n\n[(.2) With respect to applications received by the OPA pursuant to subsection (.1), if it is impracticable for the Department to include the homestead exclusion in the tax bill, the taxpayer shall pay the full amount set forth in the tax bill and the Department, by no later than May 31 of the tax year, shall refund to the taxpayer the amount of tax subject to the homestead exclusion. No refund application shall be required.]\n\n[(.3)] {+(.1)+} The OPA is authorized{+, at its discretion,+} to grant exceptions to the deadline provided in subsection (a) upon provision by an owner of real property of evidence of hardship or evidence of other good cause [, at its discretion,] but in no case shall such an extension be beyond [December 1] {+December 31+} of the year prior to the year in which the tax is due. {+For purposes of this subsection, good cause may include circumstances in which the transfer of a property occurs either within 30 days before or after the deadline specified in subsection (4)(a).+}\n\n{+(.2) With respect to exceptions granted pursuant to applications received by the OPA pursuant to subsection (.1), if it is impracticable for the Department to include the homestead exclusion in the tax bill, the taxpayer shall pay the full amount set forth in the tax bill and the Department, by no later than May 31 of the tax year, shall refund to the taxpayer the amount of tax subject to the homestead exclusion. No refund application shall be required.+}\n\n{+(.3)+} The OPA shall promulgate such regulations and forms as are deemed necessary to effectuate the purpose of this subsection. The Board of Revision of Taxes is authorized to review any adverse final determination by the OPA relating to an individual's application for an exception in a manner consistent with the provisions for appeal of assessments. Appeals under this subsection shall be limited to whether the OPA abused its discretion in denying the exception to the deadline.\n\n* * *\n\n(c) An application shall be deemed approved unless the OPA provides, by no later than the date set out below, a written statement setting out all reasons for any denial, in whole or in part, of an application.\n\n(.1) For applications timely filed on or before [September 13] {+December 1+} of the year prior to the year in which the tax is due: [November 30] {+January 15+} of the year [prior to the year] in which the tax is due.\n\n(.2) For applications timely filed, pursuant to subsection (4)(a)(.1) above, after [September 13] {+December 1+} of the year prior to the year in which the tax is due: [January 31] {+February 28+} of the year in which the tax is due.\n\n* * *\n\n__________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "21c0dbfbf144305f8ee950bd914784b4d7c4aa3baf39fbf037b55c6729d15f8e"
+}

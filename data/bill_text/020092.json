@@ -1,0 +1,30 @@
+{
+ "file_number": "020092",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2002",
+ "title": "Amending Chapter 19-1500 of The Philadelphia Code, entitled \"Wage and Net Profits Tax,\" by decreasing the rates of the tax and by making technical amendments, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226108&GUID=12152414-0238-42F8-9359-3627BCD20F76&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02009200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198655&GUID=73F23223-B8EB-4536-A34F-493E6D74613D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1502"
+ ],
+ "sections_cited": [],
+ "n_additions": 52,
+ "n_deletions": 0,
+ "italic_runs": 57,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1500 of The Philadelphia Code, entitled “Wage and Net Profits Tax,” by decreasing the rates of the tax and by making technical amendments, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1502 of The Philadelphia Code, entitled “Imposition of Tax,” which is a section of Chapter 19-1500 of the Code, entitled “Wage and Net Profits Tax,” is hereby repealed in it entirety, and a new Section 19-1502 is added to the Code as follows:\n\n{+§19-1502. Imposition of Tax.+}\n\n{+(1) Tax On Salaries, Wages, Commissions And Other Compensation.+}\n\n{+(a) Residents. An annual tax on salaries, wages, commissions and other compensation earned by residents of Philadelphia is imposed for general revenue purposes for the following periods at the following rates:+}\n\n{+January 1, 1950 through December 31, 1956+}\n\n{+1.25%+}\n\n{+January 1, 1957 through December 31, 1960+}\n\n{+1.50%+}\n\n{+January 1, 1961 through December 31, 1965+}\n\n{+1.625%+}\n\n{+January 1, 1966 through June 30, 1968+}\n\n{+2.00%+}\n\n{+July 1, 1969 through June 30, 1971+}\n\n{+3.00%+}\n\n{+July 1, 1971 through June 30, 1976+}\n\n{+3.3125%+}\n\n{+July 1, l976 through June 30, 1983+}\n\n{+4.3125%+}\n\n{+July 1, 1983 through June 30, 1991+}\n\n{+4.96%+}\n\n{+July 1, 1991 through December 31, 1995+}\n\n{+3.46%+}\n\n{+January 1, l996 through June 30, 1996+}\n\n{+3.36%+}\n\n{+July 1, 1996 through June 30, 1997+}\n\n{+3.34%+}\n\n{+July 1, 1997 through June 30, 1998+}\n\n{+3.29%+}\n\n{+July 1, 1998 through June 30, 1999+}\n\n{+3.1869%+}\n\n{+July 1, 1999 through June 30, 2000+}\n\n{+3.1135%+}\n\n{+July 1, 2000 through June 30, 2001+}\n\n{+3.0635%+}\n\n{+July 1, 2001 through June 30, 2002+}\n\n{+3.0385%+}\n\n{+July 1, 2002 through June 30, 2003+}\n\n{+3.00%+}\n\n{+July 1, 2003 through June 30, 2007+}\n\n{+The rate provided under §19-1502(3)+}\n\n{+July 1, 2007 and thereafter+}\n\n{+The rate at which the tax was imposed on June 30, 2007+}\n\n{+(b) Non-Residents. An annual tax on salaries, wages, commissions and other compensation earned by non-residents of Philadelphia for work done or services performed or rendered in Philadelphia is imposed for general revenue purposes for the following periods at the following rates:+}\n\n{+January 1, 1950 through December 31, 1956+}\n\n{+1.25%+}\n\n{+January 1, 1957 through December 31, 1960+}\n\n{+1.50%+}\n\n{+January 1, 1961 through December 31, 1965+}\n\n{+1.625%+}\n\n{+January 1, 1966 through June 30, 1968+}\n\n{+2.00%+}\n\n{+July 1, 1969 through June 30, 1971+}\n\n{+3.00%+}",
+ "certified_version": "",
+ "sha256": "de036a5c617a0e20e0139acb0fb68de070a9d9bfd63e9523b235e467d6391947"
+}

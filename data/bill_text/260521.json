@@ -1,0 +1,47 @@
+{
+ "file_number": "260521",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by modifying the circumstances when certain City of Philadelphia employees are entitled to service-connected death benefits, all under certain terms and conditions",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8028962&GUID=48F4E1D3-87B8-45C6-BBF4-556A51960684&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 26052100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15493826&GUID=C9DDA25A-5B79-4F52-A146-86F7A085E4B4"
+  },
+  {
+   "name": "Bill No. 260521, Proposed Amendments in Committee, 6-3-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15569970&GUID=37AF9D2F-28ED-45C5-A043-BF197084A693"
+  },
+  {
+   "name": "Bill No. 26052101, As Amended in Committee, 6-3-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15569050&GUID=1E0E97A7-5854-42F0-9C9F-6983D14362FC"
+  },
+  {
+   "name": "CertifiedCopy26052101",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15881674&GUID=D64F15DD-6A66-4C6A-B3A0-B5C0A225C066"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-501"
+ ],
+ "sections_cited": [
+  "22-105"
+ ],
+ "n_additions": 18,
+ "n_deletions": 1,
+ "italic_runs": 35,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by modifying the circumstances when certain City of Philadelphia employees are entitled to service-connected death benefits, all under certain terms and conditions\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 22 of The Philadelphia Code, entitled “Public Employees Retirement Code” is amended as follows:\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE\n\n* * *\n\nCHAPTER 22-500. DEATH BENEFITS\n\n§ 22-501. Service-Connected Death and Health Care Benefits.\n\n(1) Death due solely to performance of member's duties. If the Board determines that the death of a member resulted solely from the performance of the duties of such member's position and was not caused by the member's own wrongful conduct, a service-connected death benefit shall become payable. The Board shall avail itself of the services of the Medical Panel in making its determination whether the member died solely as a result of the performance of the duties of the member's position. This subsection (1) does not apply to death benefits payable under subsection [(1.1).] {+(1.1) or (1.2).+} Members awarded death benefits under subsection{+s+} (1.1) {+or (1.2)+} are not eligible to receive death benefits under this subsection (1).\n\n* * *\n\n{+(1.2) Death by suicide after experiencing a traumatic event in the line of duty.+}\n\n{+(a) If the Board determines that a first responder’s experience of one or more traumatic events in the line of duty was a substantial factor in connection with such first responder’s suicide on or after July 1, 2016, a service-connected death benefit shall become payable.+}\n\n{+(b) Definitions. The following terms have the following meanings in this Section (1.2).+}\n\n{+(.1) First responder. Any uniformed member of the Fire Department, as defined in Section 22-105, or any uniformed officer or investigatory member of the Police Department, as defined in Section 22-105, or of the District Attorney's Office of the City.+}\n\n{+(.2) Traumatic event. An incident or exposure:+}\n\n{+(.a) resulting in serious bodily injury or death to an individual;+}\n\n{+(.b) involving a minor who has been injured, killed, abused or exploited;+}\n\n{+(.c) involving an immediate threat to the life of the claimant or another individual; or+}\n\n{+(.d) involving mass casualties+}\n\n{+(c) Presumption. For the purpose of this subsection 22-501(1.2), there shall be a rebuttable presumption that a suicide occurred because of experiencing a traumatic event in the line of duty if:+}\n\n{+(.1) The individual had a psychiatric disorder diagnosed by a licensed medical or mental health professional, such as a post-traumatic stress injury, acute stress disorder, or trauma and stress-related disorder, due in significant part to exposure to one or more traumatic events in the line of duty; or+}\n\n{+(.2) The individual dies by suicide within 45 days after exposure to a traumatic event in the line of duty.+}\n\n{+(d) Medical Panel. The Board shall avail itself of the services of the Medical Panel in making its determination whether such first responder’s experience of one or more traumatic events in the line of duty was a substantial factor in connection with such first responder’s suicide, taking into consideration the presumptions in subsection (1.2)(c).+}\n\n{+___________________________________+}\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "44928b4038a642bf5441f3680f35ded46a3654661a6ac64dbd10cf5d5505dab8"
+}

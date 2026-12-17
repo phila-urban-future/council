@@ -1,0 +1,34 @@
+{
+ "file_number": "200482",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "9/24/2020",
+ "title": "Authorizing the Philadelphia Land Bank to dispose of 1906 N. 24th Street located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4645833&GUID=51E9AD98-9E9F-4C08-976E-55197E129D87&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 20048200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8799333&GUID=15C03002-37E0-4FBB-9E3C-FE01AAE838C0"
+  },
+  {
+   "name": "Signature20048200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8812467&GUID=858879F6-2004-458F-9C20-14E8D5818DD0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "16-706"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Philadelphia Land Bank to dispose of 1906 N. 24th Street located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code.\n\nBody\n\nWHEREAS, Section 16-706 of The Philadelphia Code authorizes the Philadelphia Land Bank (“Land Bank”) to convey, exchange, sell, transfer, lease, grant or mortgage interests in real property of the Land Bank in accordance with the requirements of 16-400 of the Philadelphia Code; now, therefore, be it\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, AS FOLLOWS\n\nSECTION 1. The Philadelphia Land Bank is hereby authorized to transfer title to 1906 N. 24th Street pursuant to Chapter 16-700 of The Philadelphia Code and Act 153 of 2012, 68 Pa. C.S.A. § 2101, {+et seq+}.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5d3e3cc8fffacb307e672ecb73b2f0e77a9cf8a4574e69b37a84073708e166e0"
+}

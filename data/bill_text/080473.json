@@ -1,0 +1,30 @@
+{
+ "file_number": "080473",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by York Street, Thompson Street, the former Thompson Street, Hagert Street, Moyer Street and Aramingo Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232688&GUID=A736161E-A79E-49E9-A8E6-A2F2AE6AE1CF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08047300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197220&GUID=1AACA80C-A9FD-47CB-BF80-CC90048FA931"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by York Street, Thompson Street, the former Thompson Street, Hagert Street, Moyer Street and Aramingo Avenue.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by York Street, Thompson Street, the former Thompson Street, Hagert Street, Moyer Street and Aramingo Avenue, from the zoning designations indicated on Map \"A\" set forth below to the zoning designations indicated on Map \"B\" set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.",
+ "certified_version": "",
+ "sha256": "a12f5d92395c40a30c922935e7436de89097deeae96498fd0689b46d27d0c45a"
+}

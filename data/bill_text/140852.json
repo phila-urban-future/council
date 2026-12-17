@@ -1,0 +1,34 @@
+{
+ "file_number": "140852",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity,\" by adding a new Chapter 10-2300, entitled \"Unmanned Aircraft Systems,\" to regulate the use of unmanned aircraft systems, and create penalties for improper use of said systems, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1988444&GUID=DC86A695-C7D3-48ED-8060-492E4A0B9C38&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14085200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3308062&GUID=4591CEEB-0679-4AE0-89EB-A08ED15CF6F9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-2301",
+  "10-2302"
+ ],
+ "sections_cited": [
+  "1-112",
+  "10-2202"
+ ],
+ "n_additions": 21,
+ "n_deletions": 0,
+ "italic_runs": 43,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, by adding a new Chapter 10-2300, entitled Unmanned Aircraft Systems, to regulate the use of unmanned aircraft systems, and create penalties for improper use of said systems, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Title 10 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nTitle 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 10-2300. UNMANNED AIRCRAFT SYSTEMS.+}\n\r\n\n\r\n\n{+§ 10-2301. Definitions.+}\n\r\n\n\r\n\n{+(1) Unmanned aircraft. A powered aircraft that is operated without the possibility of human intervention from within or on the aircraft.+}\n\r\n\n\r\n\n{+(2) Unmanned aircraft systems. An unmanned aircraft and associated elements including communication links and components that control the unmanned aircraft that are required for the pilot in command to operate safely and efficiently in the national airspace system.+}\n\r\n\n\r\n\n\r\n\n{+§ 10-2302. Use of Unmanned Aircraft Systems.+}\n\r\n\n\r\n\n{+(1) Except as otherwise provided, no person, entity, or City agency shall use an unmanned aircraft or unmanned aircraft system to do any of the following:+}\n\r\n\n\r\n\n{+(a) Conduct surveillance of an individual or dwelling owned by an individual without the individual's written consent.+}\n\r\n\n\r\n\n{+(b) Operate the unmanned aircraft or unmanned aircraft system above or in proximity to a gathering of people in public or private.+}\n\r\n\n\r\n\n{+(2) Notwithstanding the provisions of § 10-2202 (1), the Philadelphia Police Department or other authorized law enforcement agency is permitted to use unmanned aircraft or unmanned aircraft systems operated by a certified professional:+}\n\r\n\n\r\n\n{+(a) To conduct surveillance that would not require a warrant if conducted by a manned aircraft;+}\n\r\n\n\r\n\n{+(b) If the agency first obtains a search warrant authorizing the use of the unmanned aircraft or unmanned aircraft system;+}\n\r\n\n\r\n\n{+(c) To facilitate the search for a missing person;+}\n\r\n\n\r\n\n{+(d) To facilitate operations of the Philadelphia Fire Department during a fire;+}\n\r\n\n\r\n\n{+(e) To photograph or video record public gatherings on public land.+}\n\r\n\n\r\n\n{+(3) Penalties.+}\n\r\n\n\r\n\n{+(a) The penalty for a violation of the Section shall be imprisonment of up to thirty (30) days or a monetary fine of up to one thousand dollars ($1000).+}\n\r\n\n\r\n\n{+(b) Forfeiture of the unmanned aircraft, unmanned aircraft system, and any controller type equipment used to operate the unmanned aircraft.+}\n\r\n\n\r\n\n{+(4) Enforcement.+}\n\r\n\n\r\n\n{+(a) Persons found in violation of this Section shall be issued a Notice of Violation by a Philadelphia Police Officer or other authorized law enforcement officer.+}\n\r\n\n\r\n\n{+(b) A Notice of Violation issued according to this Chapter 10-2200 shall be enforced in accordance with the procedures established by the Police Department for summary violations. The procedures set forth in § 1-112 of this Code shall not apply to violations of this Section.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ae59be1236e003ff028eae95f24ad98de8c509a0f3cb18b0c47b037cb2fb5d65"
+}

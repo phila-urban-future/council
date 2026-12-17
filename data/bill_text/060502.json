@@ -1,0 +1,32 @@
+{
+ "file_number": "060502",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by adding certain definitions to Section 14-207 relating to the \"R-11\", \"R-11A\", \"R-12\" and \"R-13\" Residential Districts.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230575&GUID=C1762488-B92F-44E6-BA43-9E9B54B1D197&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06050200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194728&GUID=ED40E0DD-DFDC-480C-8B13-A3F57DFDAB14"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-207"
+ ],
+ "sections_cited": [
+  "14-102"
+ ],
+ "n_additions": 8,
+ "n_deletions": 3,
+ "italic_runs": 20,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 18pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by adding certain definitions to Section 14-207 relating to the R-11, R-11A, R-12 and R-13 Residential Districts.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-207. R-11, R-11A, R-12, R-13 Residential Districts.\n\r\n\n\r\n\r\n\n{+Definitions.+}\n\r\n\n\r\n\n\r\n\r\n\n{+Court. Any court as defined in §14-102, extending to any open area of the lot;+}\n\r\n\n\r\n\n\r\n\r\n\n{+Group Dwellings. One or more structures intended for single family, two family, or multiple family occupancy on a lot;+}\n\r\n\n\r\n\n\r\n\r\n\n{+Structure. Any space enclosed within continuous walls.+}\n\r\n\n\r\n\n\r\n\n\r\n\n[(1)]{+(2)+} Distances from Lot Lines to Structures.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(2)]{+(3)+} Spacing of Structures.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(3)]{+(4)+} Courts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "873be4a1046fcfff577117921eada96e30cc35eddf1ed7bf11321beb2109492f"
+}

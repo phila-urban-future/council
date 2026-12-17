@@ -1,0 +1,38 @@
+{
+ "file_number": "190704-A",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Chestnut Street, 30th Street, Walnut Street, and 31st Lower Level Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4142277&GUID=B30AF635-2B49-4241-9501-7BFFA3371F74&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "190704 - Map Set, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7892922&GUID=E62482E5-2CD4-4E17-9CC2-053F9469A51B"
+  },
+  {
+   "name": "Bill No. 190704-A02, As Amended on Floor",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7912060&GUID=83D018D1-5CA8-4CE0-9CB1-23A309818D10"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Chestnut Street, 30th Street, Walnut Street, and 31st Lower Level Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Chestnut Street, 30th Street, Walnut Street, and 31st Lower Level Street from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ff9d4101c096e260108efc14fdf34ef2634cc628f2a207be92159b4c336971b0"
+}

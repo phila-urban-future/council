@@ -1,0 +1,35 @@
+{
+ "file_number": "160012",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/17/2016",
+ "title": "Amending Chapter 19-3900 of The Philadelphia Code, entitled \"Tax Exemptions for Longtime Owner-Occupants of Residential Properties,\" by extending the time for which such exemptions are available, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2554763&GUID=F1CB6188-9714-41FD-82A5-A6AAFB71B289&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16001201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4367086&GUID=50D183B1-209C-4FFE-B91C-6ABCFE6713A4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-3902",
+  "19-3903",
+  "19-3905"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 6,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 19-3900 of The Philadelphia Code, entitled \"Tax Exemptions for Longtime Owner-Occupants of Residential Properties,\" by extending the time for which such exemptions are available, under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-3900 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-3900. TAX EXEMPTIONS FOR LONGTIME OWNER-OCCUPANTS OF RESIDENTIAL PROPERTIES.\n\n* * *\n\n§ 19-3902. Definitions.\n\n* * *\n\n(6) \"Income.\" As defined at 24 Code of Federal Regulations (CFR) Section 5.609 (referred to as \"Part 5 annual income\").\n\n(7) \"Low-income longtime owner-occupant.\" A longtime owner-occupant whose total household income is less than or equal to eighty percent (80%) of the Area Median Income, adjusted for household size, as established by the U.S. Department of Housing and Urban Development in its most recent publication for Philadelphia County.\n\n§ 19-3903. Eligibility for Exemption of Real Property Taxes.\n\n(1) Real property shall be eligible for the exemptions provided for under this Chapter if it meets all of the following conditions:\n\n* * *\n\n(f) [The] For the first ten years, the total household income is less than or equal to one hundred fifty percent (150%) of the Area Median Income, adjusted for household size, as established by the U.S. Department of Housing and Urban Development in its most recent publication for Philadelphia County. For any tax year after the first ten years, the long-time owner-occupant must qualify as a low-income longtime owner-occupant.\n\n* * *\n\n§ 19-3905. Benefit Determinations.\n\n(1) For purposes of calculating City and School District real estate taxes, upon application pursuant to subsection (2), below, if the certified market value of an eligible property for any tax year, minus any homestead exclusion, is more than three times the certified market value of such property for the immediately preceding tax year, then the certified market value of such property for such tax year shall be deemed to equal three times the certified market value of such property for the immediately preceding tax year, and no further homestead exclusion shall be allowed. The foregoing deemed certified market value shall remain the deemed certified market value until such property is sold, transferred or is no longer the principal residence of the eligible [taxpayer, but in no event for more than ten years] taxpayer. That deemed certified market value shall not continue for more than ten years, unless the taxpayer qualifies as a low-income longtime owner-occupant.\n\n* * *\n\n(3) Except as otherwise provided in this subsection, no later than February 17 of each tax year, the owner of any property that meets the criteria set forth in Section 19-3903 and who wishes to participate in the program must apply to the OPA for certification as a participant in the program.\n\n* * *\n\n(b) Extended deadline for [first year of] the program. An owner of property who would have been eligible for the exemption of real property taxes beginning in Tax Year 2014, but who failed to submit an application by February 17, 2014, shall be deemed to have submitted a timely application if such application is submitted no later than February 17, [2015] 2017, subject to the following:\n\n(.i) The owner must be eligible for the exemption as of the date the application is actually submitted;\n\n(.ii) If the OPA approves an application pursuant to this subsection (b), the resulting \"deemed certified market value\" shall first take effect with respect [Tax Year 2015] taxes due on or after the date a timely application is filed and shall remain the deemed certified market value no longer than an exemption applied for on or before February 17, 2014;\n\n(.iii) If the total City and School District taxes exempted pursuant to this subsection (b) for any tax year, as certified by the Department no later than forty-five days after the deadline for applications under this subsection, when added to the total City and School District taxes already exempted [for Tax Year 2014] pursuant to this Chapter for such tax year, exceeds twenty million dollars ($20,000,000), the exemptions allocated pursuant to this subsection (b) shall be allocated among all eligible taxpayers on a pro rata basis so that the total taxes exempted for such tax year do not exceed $20,000,000; and\n\n(.iv) Each exemption authorized pursuant to this subsection (b) shall in all other respects be subject to the requirements of this Chapter.\n\n(4) The OPA shall promulgate such rules, regulations, schedules or procedures as it deems necessary for the submission and establishment of proof of the eligibility of the taxpayer for the real property tax exemption provisions of this Chapter. This may include requiring recertification of income eligibility under Section 19-3903(1)(f).\n\n* * *\n\n___________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6b0d4b7f6a2f96b7e2fe9600191e3551d16069bb1f6a9fb615184888bd54f0f7"
+}

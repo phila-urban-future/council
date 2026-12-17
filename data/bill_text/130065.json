@@ -1,0 +1,33 @@
+{
+ "file_number": "130065",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2013",
+ "title": "Amending Title 16 of The Philadelphia Code, entitled \"Public Property,\" by providing for a prohibition on firearms and deadly weapons in or around City-owned or City-occupied facilities, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1283258&GUID=AF61EBF3-3C88-4C57-AF07-8A40EE6D1E3A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13006500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2404071&GUID=F769BB5C-8B89-4742-B5E9-DC2628C614D6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-306"
+ ],
+ "sections_cited": [
+  "1-109",
+  "1-112"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 16 of The Philadelphia Code, entitled Public Property, by providing for a prohibition on firearms and deadly weapons in or around City-owned or City-occupied facilities, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, The City of Philadelphia is responsible for the orderly operation, service, repair and maintenance of its public buildings, including City Hall, One Parkway Building, the Municipal Services Building, the Criminal Justice Center, Police Headquarters and district facilities, and all Fire Stations and facilities, totaling around 4.5 million square feet; and\n\r\n\n\r\n\nWHEREAS, The City of Philadelphia is also responsible for properly managing approximately 10,000 acres of open space consisting of athletic fields, parks, pools, ice skating rinks and other recreational areas, many of which are frequented by children; and\n\r\n\n\r\n\nWHEREAS, It is the duty of the City Philadelphia to ensure that these public buildings and facilities are managed in an orderly fashion to maximize their functionality and use by City employees, vendors, visitors and the general public; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 16 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 16. PUBLIC PROPERTY\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 16-300. MAINTENANCE AND SUPERVISION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 16-306. Firearms and Deadly Weapons in Public Buildings and Facilities.+}\n\r\n\n\r\n\n{+(1) The Commissioner of Public Property and the Commissioner of Parks and Recreation are called upon to promulgate regulations prohibiting the carrying of any firearm or deadly weapon in or around any City-owned or City-occupied facility; and to post prominently signs at appropriate locations setting out this prohibition. The regulations shall provide for appropriate exceptions, including for any duly-authorized law enforcement officer.+}\n\r\n\n\r\n\n{+(2) Penalties and enforcement. Any violation of any regulations issued under this Section shall be a Class III offense, subject to the penalties set forth in § 1-109. The provisions of Section 1-112 (relating to Notices of Violation) shall not be applicable.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n__________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "72910ddb5af4e925b12eefcf4b504176e184d90585637418a7e9bce8393e44e7"
+}

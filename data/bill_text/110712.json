@@ -1,0 +1,38 @@
+{
+ "file_number": "110712",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Chapter 6-600 of The Philadelphia Code, entitled \"Asbestos Projects,\" by providing that no person or affiliated persons, as defined, may be both a licensed asbestos contractor and a certified asbestos project inspector, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235749&GUID=57681762-CC85-4AD9-9631-0A034311AF98&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 11071201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202390&GUID=E9646538-C00E-43C9-8A39-830FA5C70D70"
+  },
+  {
+   "name": "CertifiedCopy11071201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202517&GUID=A1B53864-504D-46E8-BDA3-B2FFF0F2E507"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-601",
+  "6-604"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 6-600 of The Philadelphia Code, entitled Asbestos Projects, by providing that no person or affiliated persons, as defined, may be both a licensed asbestos contractor and a certified asbestos project inspector, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 6-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 6-600. ASBESTOS PROJECTS.\n\r\n\n\r\n\n§6-601. Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(46) Affiliate. A person that is associated with, controls, is controlled by, or is under common control with, another person, including, but not limited to, a parent or subsidiary, or an employer or employee.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 6-604. Certification.\n\r\n\n\r\n\nIn order to ensure that asbestos work is properly performed so as to protect occupants of buildings and private residences and the general public from exposure to asbestos, asbestos workers, asbestos project inspectors, asbestos investigators and analytical testing laboratories shall be certified as competent by the Department of Licenses and Inspections.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Asbestos Project Inspectors.\n\r\n\n\r\n\n(a) Asbestos project inspectors employed or retained by building owners to perform air sampling and visual inspections on major asbestos projects shall be certified annually by the Department of Licenses and Inspections, after approval by the Department.\n\r\n\n\r\n\n(b) The Board shall establish criteria for approval of asbestos project inspectors.\n\r\n\n\r\n\n{+(c) An individual who is a certified asbestos project inspector, who performs air sampling, visual inspection, or other continuous monitoring on major asbestos projects as required by this Chapter, shall not be an affiliate of an asbestos contractor.+}\n\r\n\n\r\n\n[(c)] {+(d)+} Certification shall be valid for one (1) year. The annual fee shall be one hundred and fifty dollars ($150.00).\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "ba5a8d9c28cb8e54072746884d0849729cbf38661fb8d5b396a27d9baf6c1456"
+}

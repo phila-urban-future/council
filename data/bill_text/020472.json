@@ -1,0 +1,28 @@
+{
+ "file_number": "020472",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2002",
+ "title": "Establishing a parking regulation on Fitzwater street, both sides, Twenty-first street to Twenty-second street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226488&GUID=7FCB27B2-D583-4416-AEC8-927EB781677F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02047200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198774&GUID=9D19F314-C465-4F33-ADF9-E7AA2E3EA71A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Fitzwater street, both sides, Twenty-first street to Twenty-second street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:30PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nFitzwater street, both sides, Twenty-first street to Twenty-second street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "006ea1a4d3a72ff13e16031214cf7c1fc8c5f63b8762c6c22ff9ab862a11448d"
+}

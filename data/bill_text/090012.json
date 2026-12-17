@@ -1,0 +1,33 @@
+{
+ "file_number": "090012",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by providing for the \"New Philadelphia Job Creation Tax Credit,\" under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233198&GUID=4C200CA3-78CE-48AD-ADD8-1ADCC4D6CF57&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09001201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198121&GUID=088AE018-66C3-40A4-883D-FD9D3A113C2A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by providing for the New Philadelphia Job Creation Tax Credit, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n* * *\n\r\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n* * *\n\r\n\n(7) Credit for New Job Creation.\n\r\n\n\r\n\n* * *\n\r\n\n(d) Tax Credits.\n\r\n\n\r\n\n(1) {+(i) Basic+} Maximum Amount. A business may claim a tax credit in an amount equal to two percent of the annual wages paid for each new job, or $1,000 per new job created (or $5,000 per new job created in the case of new employment opportunities for ex-offenders), whichever is higher, up to the maximum job creation amount specified in the commitment letter. The Department shall establish by regulation a methodology by which the annual wages paid by each new job are to be determined.\n\r\n\n\r\n\n{+(ii) Special Tax Credit Opportunity for Job Creation in 2010 and 2011. In connection with any application for a Job Creation Tax Credit filed after the effective date of this subparagraph, a business may claim a tax credit in the amount of $3,000 or the amount permitted under subparagraph (i), whichever is higher, for each new job created in 2010 or 2011, up to the maximum job creation amount specified in the commitment letter.+}\n\r\n\n* * *\n\r\n\n(g) The Department of Revenue shall by [December 31] {+July 1+} of each year submit a written report to the Mayor, with a copy to the President and Chief Clerk of Council, summarizing the City's experience during the prior year with the tax credit provided under this Section.\n\r\n\n\r\n\n_____________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2ccbed73f4f4d59849faf9f52e7abaef3b1cb0659f6f020f8acb53d778c768d6"
+}

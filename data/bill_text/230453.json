@@ -1,0 +1,36 @@
+{
+ "file_number": "230453",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2023",
+ "title": "Authorizing the City to enter into an Intergovernmental Cooperation Agreement with the Pennsylvania Intergovernmental Cooperation Authority, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6229685&GUID=A5C52827-6E7E-4784-A605-E9982E2ECF58&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L230453 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12023878&GUID=7F4A2A84-67F6-4F12-94B9-625A915ED689"
+  },
+  {
+   "name": "Bill No. 23045300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12054127&GUID=01ECB37D-ECBA-4E87-9AE3-EFDEBEF11839"
+  },
+  {
+   "name": "CertifiedCopy23045300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12117067&GUID=381618D1-9EEF-4D4C-8F96-76790155F3CC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the City to enter into an Intergovernmental Cooperation Agreement with the Pennsylvania Intergovernmental Cooperation Authority, under certain terms and conditions.\n\nBody\n\nWHEREAS, the Pennsylvania Intergovernmental Cooperation Authority Act was revised and updated by the General Assembly by Act No. 36 of 2022 (as revised and updated, the “Act”); and\n\nWHEREAS, the Act provides for continuing oversight of and assistance to the City by the Pennsylvania Intergovernmental Cooperation Authority (the “Authority”); and\n\nWHEREAS, the Act calls for the City and the Authority to enter into an Intergovernmental Cooperation Agreement, setting out the respective rights and responsibilities of the parties; and\n\nWHEREAS, the Act requires that any such Agreement is subject to approval by this Council; now, therefore,\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. The Mayor, or such other officer of the City as the Mayor shall designate, is hereby authorized to enter into, on behalf of the City, an Intergovernmental Cooperation Agreement with the Pennsylvania Intergovernmental Cooperation Authority substantially in the form as set forth in Exhibit “A” hereto.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a4d2bef26da85804166d70f3ae4505257d3f37f75a59102a353b5f269f9a9ee5"
+}

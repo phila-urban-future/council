@@ -1,0 +1,30 @@
+{
+ "file_number": "090013",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/2/2009",
+ "title": "Amending Section 12-918 of The Philadelphia Code, entitled \"Parking for Car Sharing Organizations,\" by adding locations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233199&GUID=D37801F2-A823-41A1-9734-4F57A2EBFE78&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09001300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197880&GUID=DC1DD7AE-B266-412B-9F5A-DF248A9567F0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-918"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-918 of The Philadelphia Code, entitled Parking for Car Sharing Organizations, by adding locations, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 12-918 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\n§12-918. Parking for Car Sharing Organizations.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) One or more parking space{+s+} may be reserved for vehicles owned by car sharing organizations on each of following blockfaces, at specific locations to be designated by the Philadelphia Parking Authority:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(t) 200 Moore Street, south side+}\n\r\n\n\r\n\n{+(u) 1100 Catharine Street, north side+}\n\r\n\n\r\n\n{+(v) 700 McClellan Street, north side+}\n\r\n\n\r\n\n* * *\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "38417ee8a63ee662d03cc4740ff391a51cc95992520fe945e202f4e92ec84c2a"
+}

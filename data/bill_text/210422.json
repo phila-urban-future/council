@@ -1,0 +1,34 @@
+{
+ "file_number": "210422",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Regulating the direction of movement of traffic on certain portions of Paul Street, Meadow Street, Tackawanna Street, Worth Street, Pear Street, Gillingham Street, Josephine Street, Blair Street, and East Montgomery Avenue, and making associated changes to parking regulations within the same limits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4938342&GUID=6AA97A0C-8849-4F99-9526-5E735412C8F1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21042200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9384463&GUID=DB20B611-EA41-4CF7-90F6-0ED20B1379FC"
+  },
+  {
+   "name": "CertifiedCopy21042200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9537038&GUID=F985B6FA-79DC-429C-A3C1-C1B0D8D643A8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on certain portions of Paul Street, Meadow Street, Tackawanna Street, Worth Street, Pear Street, Gillingham Street, Josephine Street, Blair Street, and East Montgomery Avenue, and making associated changes to parking regulations within the same limits, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulations are hereby established:\n\n(a) Paul Street, between Church Street and Meadow Street, Northbound.\n\n(b) Meadow Street, between Frankford Avenue and Tackawanna Street, Eastbound.\n\n(c) Tackawanna Street, between Gillingham Street and Church Street, Southbound.\n\n(d) Worth Street, between Church Street and Orthodox Street, Northbound.\n\n(e) Pear Street, between Tackawanna Street and Mulberry Street, Westbound.\n\n(f) Gillingham Street, between Mulberry Street and Worth Street, Eastbound.\n\n(g) Josephine Street, between Church Street and Kinsey Street, Northbound.\n\n(h) Blair Street, between East Montgomery Avenue and Norris Street, Northbound.\n\n(i) East Montgomery Avenue, between Blair Street and Frankford Avenue, Westbound.\n\nSECTION 2. All existing parking regulations on the following streets are hereby terminated:\n\nPaul Street, between Church Street and Meadow Street, East side.\n\nSECTION 3. This Ordinance shall take effect upon replacement of parking signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2ba592cde261a65d04ff591c4c23f51f52bb8d49068671781f947fc48fabf9b5"
+}

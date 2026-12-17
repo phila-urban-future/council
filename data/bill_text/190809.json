@@ -1,0 +1,33 @@
+{
+ "file_number": "190809",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by providing for a tax credit against real estate taxes for parents serving as the primary caretaker for their children; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4197257&GUID=6D26695A-4E36-4346-B23E-F8E151E2CD4B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19080900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7816338&GUID=6D967DED-CCB6-44DA-A37E-4F3EC1C30D3D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1310"
+ ],
+ "sections_cited": [
+  "19-1301",
+  "19-1507"
+ ],
+ "n_additions": 13,
+ "n_deletions": 0,
+ "italic_runs": 25,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by providing for a tax credit against real estate taxes for parents serving as the primary caretaker for their children; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n* * *\n\n{+§ 19-1310. Tax Credit for Parents Serving As The Primary Caretaker For Their children.+}\n\n{+(1) Definitions.+}\n\n{+a. Tax year. The calendar year in which the real estate tax imposed by § 19-1301 is due.+}\n\n{+(2) Any parent that can reasonably show that they are the primary caretaker for their biological or legal child and reside in the City of Philadelphia, as determined by the Department of Revenue, shall be eligible for the Parent-Childcare Tax Credit.+}\n\n{+(3) The Parent-Childcare Tax Credit. The tax credit provided for in this section shall be a credit against the tax imposed by § 19-1301, as follows:+}\n\n{+a. The credit shall apply only with respect to property that is the principle residence of the parent who claims the credit.+}\n\n{+b. For a given Tax year, the credit shall equal up to eighty percent (80%) of the parent’s total real estate taxes, with a maximum credit of thirty-eight hundred-dollars ($3,800) per tax year.+}\n\n{+c. Any unused credit that the parent is eligible for in a given year, may carry-over to the next subsequent tax year.+}\n\n{+d. In order to receive the tax credit provided for in Section 19-1310, the parent must apply via a form provided by the Department of Revenue. Only one parent may claim a child and receive the credit at a time.+}\n\n{+e. The tax credit provided for in this section shall solely be used for assisting working parents in paying for programs related to the care of the child while the parent is working including, but not limited to; daycare, afterschool care, summer school, and summer camp.+}\n\n{+f. The Department of Revenue is authorized to promulgate such regulations as are necessary and appropriate to implement the provisions of this Section.+}\n\n{+(4) If a parent applies for and receives tax credits from the Parent-Childcare Tax Credit provided for in this section, and the Working Parent Tax Credit provided for in section § 19-1507; they may only receive up to a maximum credit of thirty-eight hundred-dollars ($3,800) per tax year.+}\n\nSECTION 2. This Ordinance shall take effect July 1st, 2020.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2b304b4fd21131915d9f0dfe00cf6e2c97ffe8e0c079b4ebad5cb8a4a559c5fa"
+}

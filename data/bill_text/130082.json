@@ -1,0 +1,30 @@
+{
+ "file_number": "130082",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-1000 of The Philadelphia Code, entitled \"Political Contributions and Expenditures,\" by further providing for disclosure of contributions and expenditures, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1284167&GUID=E8B726CD-4BD1-4540-AC00-A8E1A7D76CC6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13008200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2314542&GUID=96AFE684-3199-4B90-8B36-07678983AF94"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-1006"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 3,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 20-1000 of The Philadelphia Code, entitled Political Contributions and Expenditures, by further providing for disclosure of contributions and expenditures, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 20-1000 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 20-1000. POLITICAL CONTRIBUTIONS AND EXPENDITURES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 20-1006. Campaign Finance Disclosure.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(2) If a person or political committee directly or indirectly makes an expenditure or contribution for the publication or dissemination of any material that includes a candidate's name in a favorable light or in a negative light, such person or political committee shall file with the Board of Ethics a disclosure statement setting forth the amount of the expenditure or contribution and the names of all persons or political committees that have made any contributions within the previous twelve (12) months to the person or political committee making the expenditure or contribution, and the amounts contributed by each such person or political committee. If the expenditure or contribution was made exclusively out of a segregated account, the person or political committee making the expenditure or contribution need only disclose the names of any person or political committee that made contributions to the segregated account.+}\n\r\n\n\r\n\n{+(a) The disclosure statements required by subparagraph (2) shall be filed in such form and at such times as shall be established by the Board of Ethics, provided that, with respect to any publication or dissemination of material within sixty (60) days prior to any general or primary election, the statement shall be filed no later than five (5) days after the making of the expenditure or contribution or the publication or dissemination of the material, whichever is earlier.+}\n\r\n\n\r\n\n{+(b) The provisions of this subparagraph (2) shall only apply with respect to expenditures or contributions of one hundred dollars ($100) or more.+}\n\r\n\n\r\n\n[(2)] {+(3)+} * * *\n\r\n\n\r\n\n[(3)] {+(4)+} * * *\n\r\n\n\r\n\n[(4)] {+(5)+} * * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective _________________.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f5941218409661723e63a3aee90fce2676c436ebee35985b1e0efe2bee1a2db8"
+}

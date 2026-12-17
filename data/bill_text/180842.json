@@ -1,0 +1,32 @@
+{
+ "file_number": "180842",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-904 of The Philadelphia Code, entitled \"Accessory Sign Controls,\" to provide for sign controls in the area bounded by Market Street, 11th Street, Chestnut Street, and 12th Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3691047&GUID=EC26D0B4-2520-4C35-83E5-F6338F25A097&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18084200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6654082&GUID=32A3C918-C271-4D3B-BC7E-07033F289335"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-904"
+ ],
+ "sections_cited": [
+  "14-906"
+ ],
+ "n_additions": 5,
+ "n_deletions": 5,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-904 of The Philadelphia Code, entitled “Accessory Sign Controls,” to provide for sign controls in the area bounded by Market Street, 11th Street, Chestnut Street, and 12th Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 14-904 of The Philadelphia Code is hereby amended to read as follows:\n\nKey: In Tables and Table Notes, deletions shall be denoted by {squiggly brackets}, and not by [square brackets].\n\n§ 14-904. Accessory Sign Controls.\n\n* * *\n\n(2) Controls Applicable to Specific Zoning Districts.\n\n* * *\n\n(a) Sign Controls Table 14-904-1.\n\nAdditional sign regulations applicable to specific zoning districts are shown in the following tables, collectively labeled Table 14-904-1.\n\n* * *\n\nTable 14-904-1: Accessory Sign Controls for Specific Zoning Districts\n\n* * *\n\nCMX-4/5\n\nPermitted Sign Types:\n\nWall, Projecting, and Marquee\n\nFreestanding\n\nStandards\n\nMaximum Number\n\nN/A\n\n1 per frontage\n\nMaximum Area\n\n2 sq. ft. per lin. ft. of ground floor frontage; 100 sq. ft. per sign {+[1]+}\n\n50 sq. ft./face; up to 4 faces\n\nMaximum Height\n\nThe lower of the roof line or second floor window sill {+[2]+}\n\n10 ft.\n\nAdditional Requirements\n\nNotwithstanding § 14-904(1)(d), projecting signs shall not extend more than 24 in. over any public right-of-way\n\nN/A\n\nPermitted Sign Characteristics\n\nStatic Illumination\n\nYes\n\nYes\n\nAnimated Illumination: Digital Sign\n\nWall: Yes\n\nOthers: No\n\nYes\n\nAnimated Illumination: Electronic Message Sign\n\nWall: Yes\n\nOthers: No\n\nYes\n\nAnimated Illumination: Accessory Digital News Ticker\n\nAs provided in § 14-906(6)\n\nAs provided in § 14-906(6)\n\nMechanical Motion\n\nYes\n\nYes\n\n{+Table Notes:+}\n\n{+[1] In the area bounded by Market Street, 11th Street, Chestnut Street, and 12th Street, an additional 2 sq. ft. per lin. ft. of second floor frontage shall be permitted.+}\n\n{+[2] In the area bounded by Market Street, 11th Street, Chestnut Street, and 12th Street, signs shall be permitted up to the lower of the roof line or the top of the second floor.+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c9c9ba28d7ef627a6e80ccfa5d6507ece7d78eb00a2ec29a19a19cbb5a5d4d4e"
+}

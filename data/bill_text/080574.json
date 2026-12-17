@@ -1,0 +1,30 @@
+{
+ "file_number": "080574",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/6/2008",
+ "title": "Amending Section 9-212 of The Philadelphia Code by prohibiting newsstands on both sides of 5th Street between Ludlow and Market Streets.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232789&GUID=CDA8849C-9048-4FB8-9C76-ECE59B09E49B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08057400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197600&GUID=B8FEAA19-7066-41F4-9C88-0D7911935B6D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-212 of The Philadelphia Code by prohibiting newsstands on both sides of 5th Street between Ludlow and Market Streets.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-212 of The Philadelphia Code, relating to Newsstands is amended to read as follows:\n\r\n\n\r\n\n§9-212. Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Location of Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(e) There shall be no newsstand in the following locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.8) both sides of 5th Street between Ludlow and Market Streets. This location shall be exempt from the provisions of subsection 9-212(4)(f).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c2772a9d771f892a1dd2ceedd797eadc10414f4d2d613a057e77030cb7f9fd14"
+}

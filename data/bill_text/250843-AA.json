@@ -1,0 +1,54 @@
+{
+ "file_number": "250843-AA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/19/2026",
+ "title": "Amending Chapter 10-700 of the Philadelphia Code, entitled “Refuse and Littering,” to require locking dumpsters; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7697600&GUID=5583574A-F574-4650-BA57-05191E268DCE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25084300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14862289&GUID=6D9D14FA-EBD7-4499-9B8A-0750C522607C"
+  },
+  {
+   "name": "Bill No. 250843, Proposed Amendment, 3-5-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15299261&GUID=564221DE-D67C-4F35-82E0-91F994337A24"
+  },
+  {
+   "name": "Bill No. 250843-A, As Amended on the Floor, 3-5-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15299280&GUID=90F4A31E-4FDB-4A97-81AC-6A371239D437"
+  },
+  {
+   "name": "Bill No. 250843-A, Proposed Amendment, 3-12-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15318779&GUID=90C59DD9-A0D0-4823-BDA6-9144FA68C14C"
+  },
+  {
+   "name": "Bill No. 250843-AA, As Amended on the Floor, 3-12-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15321376&GUID=605B694F-4269-4288-8609-80C7F55A0913"
+  },
+  {
+   "name": "CertifiedCopy250843-AA02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15352458&GUID=96B79B0F-9643-4BBB-8430-9E7117E7F855"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-722"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-700 of the Philadelphia Code, entitled “Refuse and Littering,” to require locking dumpsters; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT\n\n* * *\n\nCHAPTER 10-700. REFUSE AND LITTERING\n\n* * *\n\n§ 10-722. Use of Dumpsters.\n\n* * *\n\n(4) Duties of Licensees.\n\n* * *\n\n(c) Dumpster Maintenance.\n\n* * *\n\n(.2) Licensees shall keep dumpster lids tightly secured except when in use, or when the dumpster must be open to accommodate a trash chute, and shall keep the area around the dumpster clean and free of any refuse, non-grindable garbage, spillage or overflow.\n\n{+(.a) In the case of metal dumpsters with a capacity of two or four cubic yards that are automated for pick-up by specialized garbage trucks, the dumpsters shall be secured by means of a lock. The Department of Streets is authorized to issue regulations with respect to this Subsection, including but not limited to regulations providing for a pilot program or phased roll-out, as appropriate.+}\n\n* * *\n\nSECTION 2. This Ordinance will take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "5ceab75b2ef8bd06caeb6792237fe6361c7d5f5cc0ddd8aa9918b3e7837f08dc"
+}

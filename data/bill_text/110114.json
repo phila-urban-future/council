@@ -1,0 +1,28 @@
+{
+ "file_number": "110114",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Establishing a parking regulation on 21st street, both sides, Wallace street to Mt. Vernon street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235150&GUID=46DCEAB8-169D-4984-8E0B-5131C6BDB544&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11011400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201896&GUID=C791FD1E-10BE-4657-8008-3134333C9ED5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 21st street, both sides, Wallace street to Mt. Vernon street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\n(Monday thru Saturday)\n\r\n\n\r\n\n21st street, both sides, Wallace street to Mt. Vernon street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a7f2b5b5ad729afe8219092dbd526e412efcddf4443a46d71ae9ccd319b8aaaa"
+}

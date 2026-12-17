@@ -1,0 +1,33 @@
+{
+ "file_number": "100212",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/22/2010",
+ "title": "Amending Section 20-304, entitled \"Compensation for Members of Boards, Commissions, Committees and Councils,\" by revising the compensation for members of the Board of Revision of Taxes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234354&GUID=043127BC-E231-4AAB-A4F9-9E97471BEFCF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10021201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201176&GUID=D02F6CA7-D765-466A-BAE4-41457BD63209"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-304"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 3,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 20-304, entitled Compensation for Members of Boards, Commissions, Committees and Councils, by revising the compensation for members of the Board of Revision of Taxes, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 20-304 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\n§ 20-304. Compensation for Members of Boards, Commissions, Committees and Councils.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Board of Revision of Taxes. [Each member of the Board of Revision of Taxes shall receive an annual salary of seventy thousand ($70,000) dollars.] The Secretary {+of the Board of Revision of Taxes+} shall receive an annual salary of [seventy two thousand ($72,000)] {+forty-five thousand+} dollars {+($45,000)+}. The Chairman of the Board of Revision of Taxes shall receive an annual salary of [seventy five thousand ($75,000)] {+fifty thousand+} dollars {+($50,000)+}. {+Each remaining member of the Board shall receive one hundred and fifty dollars ($150) as compensation for each day the member attends a Board meeting or hearing or both, or such higher amount as required by law, but in no case more than forty-thousand dollars ($40,000) per year.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0ce6d1c5d19347c6f4bf17473209a3cec36a4caf72fd5d4dfd8fe4748ac427ce"
+}

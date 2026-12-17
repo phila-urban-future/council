@@ -1,0 +1,33 @@
+{
+ "file_number": "040019",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2004",
+ "title": "Amending Chapter 19-500 of The Philadelphia Code, entitled \"Taxes and Rents-General,\" by providing for uniform time limitations on collections, examinations and assessments, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227745&GUID=9B1AA5EB-DCD9-48A9-B78D-F5557DA8188B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04001901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195005&GUID=D2517A28-2FC2-4851-9E38-2C643ABF3734"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1402"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1400 of The Philadelphia Code, entitled “Realty Transfer Taxes,” by amending the definition of “Value” to include deeds in lieu of foreclosure.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1400 of the Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1400. REALTY TRANSFER TAX.\n\n* * *\n\n§ 19-1402. Definitions.\n\n* * *\n\n(14) Value.\n\n(b) In the case of a gift of real estate where the transfer is not arms length, sale by execution upon a judgment or upon the foreclosure of a mortgage by a judicial officer, {+or upon a deed in lieu of foreclosure,+} transactions without consideration or for consideration less than the actual monetary worth of the real estate, a lease subject to tax pursuant to § 19-1402(12)(b), an occupancy agreement, a leasehold or possessory interest, any exchange of properties, a transfer by merger, consolidation, or acquisition, a transfer effectuated pursuant to a plan of liquidation and dissolution, or the real estate of an acquired real estate company or family farm corporation, the actual monetary worth of the real estate as determined by adjusting the assessed value of the real estate, as determined by the Board of Revision of Taxes for City real estate tax purposes, for the common level ratio factor for the City as established by the State Tax Equalization Board: Provided, that the value of real estate transferred pursuant to a plan of liquidation and dissolution of a corporation or an association shall not include the proportionate value of the real estate which is attributable to securities or shares owned by persons who filed a Certificate of Transfer and paid Realty Transfer Tax upon the acquisition of the securities and shares;\n\n* * *\n\nSECTION 2. This ordinance shall take effect commencing with transfers occurring on or after January 1, 2005.\n\n______________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4ae7daebca9feab499daf3c0e1192e4954839782f89324c62802cda8da310d4b"
+}

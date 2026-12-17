@@ -1,0 +1,33 @@
+{
+ "file_number": "080005",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/6/2008",
+ "title": "Amending Title 13 of The Philadelphia Code, entitled \"Water and Sewer,\" by adding a new Chapter regarding termination of water and sewer service and prohibiting the termination of such service on certain days, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232218&GUID=9D2E204C-340C-462A-A2C7-7D319E95FBE5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08000501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197081&GUID=0ADB927F-F4A8-40B6-AB0F-F8CC2C9A2708"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "13-901"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 13 of The Philadelphia Code, entitled Water and Sewer, by adding a new Chapter regarding termination of water and sewer service and prohibiting the termination of such service on certain days, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 13 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 13. WATER AND SEWER.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 13-900. TERMINATION OF WATER AND SEWER SERVICE.+}\n\r\n\n\r\n\n{+§ 13-901. Termination Restrictions. The Water Department shall not itself, nor by contract, terminate the water and sewer service of any residential property on any of the following days of the week for failure to pay for such service: Fridays, Saturdays, Sundays, legal holidays or any day immediately preceding a legal holiday. This Section is not intended to prohibit the Water Department from otherwise engaging in collection activity on such days nor to apply to the termination of service otherwise permitted by this Title.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately after enactment.\n\r\n\n\r\n\n_______________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0eb8ed87c6234bcc3b43b1f7145860da7498ecfda44ca2dc2469fd890295d476"
+}

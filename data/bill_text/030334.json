@@ -1,0 +1,35 @@
+{
+ "file_number": "030334",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 6-301 of The Philadelphia Code, entitled \"Food Establishments,\" by providing for compliance with certain minimum requirements relating to the operation of take-out restaurants as a condition of obtaining or renewing a food establishment license for a take-out restaurant, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227191&GUID=BCA8B5DB-065B-408D-9AE1-56A768322C23&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03033400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199370&GUID=E52E35DC-4ED2-487A-B623-3ADE555CBF88"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-301"
+ ],
+ "sections_cited": [
+  "14-102",
+  "6-305",
+  "6-503",
+  "9-2002"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 6-301 of The Philadelphia Code, entitled Food Establishments, by providing for compliance with certain minimum requirements relating to the operation of take-out restaurants as a condition of obtaining or renewing a food establishment license for a take-out restaurant, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 6-301 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\n§6-301. Food Establishments.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Except as hereinafter provided in §6-305(1)(g), no person shall conduct, maintain, or operate any food establishment selling food unless he has obtained a license as provided in §6-503.\n\r\n\n\r\n\n(3) Every person applying for such license shall supply such information and shall permit such inspection and examination of his food establishment and the food and persons handling food therein as the Board may by regulation prescribe to protect the health of ultimate consumers.\n\r\n\n\r\n\n{+(a) No food establishment license shall be issued to a take-out restaurant, as that term is defined in the Zoning Code, Section 14-102, and no food establishment license shall be renewed for any such establishment, unless and until the Health Department certifies that the establishment, at the time of license issuance, meets all requirements set forth in Section 9-2002(1)(a)-(f), relating to Sale of Malt or Brewed Beverages, regardless whether the establishment sells any malt or brewed beverages.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "92fc50b9730bc3f85843e5ad010ad3716987a4f5b419bc4564cb1c8a6c800645"
+}

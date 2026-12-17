@@ -1,0 +1,30 @@
+{
+ "file_number": "140610",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding the corner of Byberry Road and Barbary Road, in the parking lot of the Third Reformed Presbyterian Church, as a permissible location, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1821451&GUID=36B2DD68-5376-4B5A-BC08-7E094F5E9F20&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14061000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3135688&GUID=FEA51AC9-11C2-419D-B23E-AA2C7FA1338D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding the corner of Byberry Road and Barbary Road, in the parking lot of the Third Reformed Presbyterian Church, as a permissible location, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Permissible Locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(zz) The corner of Byberry Road and Barbary Road, in the parking lot of the Third Reformed Presbyterian Church located at 3024 Byberry Road.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7b9c9e52a94e1c640661b469c59ade5e2547f241f2aa7e411ee1cb6d1f32614e"
+}

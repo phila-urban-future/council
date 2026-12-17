@@ -1,0 +1,32 @@
+{
+ "file_number": "230002",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Establishing a no truck parking regulation on both sides of North 57th Street between Lansdowne Avenue and Media Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6000600&GUID=B7FD9AFB-60E1-4C02-B3F8-97DB7461A8CE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23000200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11595877&GUID=1F873E8C-F80E-4E3D-8C42-9D886C6C3B24"
+  },
+  {
+   "name": "CertifiedCopy23000200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11902446&GUID=C9A676D4-8775-4B72-AC2F-41FAAFB7A5E7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of North 57th Street between Lansdowne Avenue and Media Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of North 57th Street between Lansdowne Avenue and Media Street.\n\nSECTION 2. This Ordinance will take effect upon postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a0863905e7d64ea9e2679d08c59c49aaa257c11f0a2837f0a44c8f4dabad2b0a"
+}

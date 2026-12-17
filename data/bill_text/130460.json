@@ -1,0 +1,36 @@
+{
+ "file_number": "130460",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2013",
+ "title": "Authorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a 90 foot wide strip of land located between Roosevelt Boulevard and 2700 Southampton Road, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1433009&GUID=6913ADA4-2300-442D-8CEB-495493B29FC3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130460 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2517503&GUID=76D9AF0E-BA19-498B-81DF-5E420F8BA355"
+  },
+  {
+   "name": "CertifiedCopy13046000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2556142&GUID=612F2AC4-6B94-42B6-8BCC-A08AE359587F"
+  },
+  {
+   "name": "CertifiedCopy13046000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2556143&GUID=9C70CB14-3C7E-4A89-B9B2-4D83B07D9739"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a 90 foot wide strip of land located between Roosevelt Boulevard and 2700 Southampton Road, for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID), a 90 foot wide strip of land located between Roosevelt Boulevard and 2700 Southampton Road, as more particularly shown on Exhibit A attached hereto, for further conveyance.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to impose such terms and conditions on the transaction authorized by this Ordinance, and to prepare all additional agreements, in each case as the City Solicitor deems necessary and proper to protect the interests of the City, and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "caba17320e0ba2115d080dc5b8767bafbaa1827b68c0c267c52d2d6622c05330"
+}

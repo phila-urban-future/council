@@ -1,0 +1,28 @@
+{
+ "file_number": "180689",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Authorizing the construction of a sewer and appurtenant work, required to provide public sewer service, in a portion of the 4800 block of Trinity Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3537103&GUID=A9EF917B-8B2C-41BE-9437-805494C01A57&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18068900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6717049&GUID=E25DD68F-084A-4465-BA24-ACCD52AE2BDE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the construction of a sewer and appurtenant work, required to provide public\n\nsewer service, in a portion of the 4800 block of Trinity Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a public sewer and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewer service, in the following location:\n\nThe 4800 Block of Trinity Street\n\nEnd",
+ "certified_version": "",
+ "sha256": "482617e94349ca8f72a16910d336197760171a01a8345e5b8d71eb71ee080612"
+}

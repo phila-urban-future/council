@@ -1,0 +1,32 @@
+{
+ "file_number": "260642",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 10-700 (“Refuse and Littering”) of The Philadelphia Code to revise penalties related to dumpsters, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8068306&GUID=6A713110-630D-4C9A-8D36-6BC4A7D5516E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26064200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15610082&GUID=14629D5B-DEA8-43CB-A8A0-614CC011F0A6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-719"
+ ],
+ "sections_cited": [
+  "10-722"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-700 (“Refuse and Littering”) of The Philadelphia Code to revise penalties related to dumpsters, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-700. REFUSE AND LITTERING\n\n* * *\n\n§ 10-719. Penalties.\n\n* * *\n\n(6) The penalty for a violation of Section 10-722 shall be {+as follows:+}\n\n{+(a) For a Licensee,+} a fine of at least three hundred dollars ($300) and no more than one thousand five hundred dollars ($1,500) for each violation.\n\n{+(b) For a Provider, a fine of three hundred dollars ($300) for the first offense, five hundred dollars ($500) for the second offense, one thousand dollars ($1,000) for the third offense, and two thousand dollars ($2,000) for all subsequent violations.+}\n\n{+(c)+} A violation shall subject the violator to such equitable remedy as the Court may deem proper, including, without limitation, an order to remove or clean a dumpster.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "dda24cb535b60079d55f41e3ea77b423e948f3cf86ca2b0a76f790107e657b52"
+}

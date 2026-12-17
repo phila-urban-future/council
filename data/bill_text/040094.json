@@ -1,0 +1,30 @@
+{
+ "file_number": "040094",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending The Philadelphia Code relating to students living in \"Educational Housing Districts\" by amending section 10-1800 by adding to the definition of \"Educational Housing District\" the area within the Fifth Councilmanic District bounded on the north by Susquehanna Avenue, extending south to Girard Avenue, and on the east by Ninth Street extending west to Eighteenth Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227820&GUID=215090D6-A7C2-4C6D-AA30-6DB6B735616E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04009400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195038&GUID=981F6898-4776-490D-8DBA-0F2D2B22A469"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending The Philadelphia Code relating to students living in Educational Housing Districts by amending section 10-1800 by adding to the definition of Educational Housing District the area within the Fifth Councilmanic District bounded on the north by Susquehanna Avenue, extending south to Girard Avenue, and on the east by Ninth Street extending west to Eighteenth Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-1801. Definitions\n\r\n\n\r\n\n(1) Educational Housing District. Shall mean the following geographic\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n{+(b) The area within the Fifth Councilmanic District bounded on the north by Susquehanna Avenue, extending south to Girard Avenue, on the east by Ninth Street extending west to Eighteenth Street.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8f5d0cccb8bc452e027efb4f4ff244bda96277944e02ff366c966cf693a70fbf"
+}

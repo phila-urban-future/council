@@ -1,0 +1,36 @@
+{
+ "file_number": "260213",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/30/2026",
+ "title": "To amend Bill No. 250198 (approved June 13, 2025), entitled “An Ordinance To adopt a Capital Program for the six Fiscal Years 2026-2031 inclusive,” by revising various appropriation amounts and totals, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7948859&GUID=9368443C-B9CE-43F8-ABD1-98448DDC9936&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26021300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15326180&GUID=6403A5C0-59E9-4855-A718-8BFE0F0424C6"
+  },
+  {
+   "name": "L260213 - Exhibit  030926 capital program spring myt",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15426658&GUID=36A9ADD8-8F28-4354-9DD4-6EFB1F905E23"
+  },
+  {
+   "name": "CertifiedCopy26021300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15452833&GUID=EF19ADE8-63DE-4C22-890D-5423BB8C60FB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 3,
+ "italic_runs": 1,
+ "strike_runs": 3,
+ "markup": "Title\n\nTo amend Bill No. 250198 (approved June 13, 2025), entitled “An Ordinance To adopt a Capital Program for the six Fiscal Years 2026-2031 inclusive,” by revising various appropriation amounts and totals, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSection 1. Section 1 of Bill No. 250198 (approved June 13, 2025) is hereby amended as follows (deletions in [-Strikethrough -]and additions in Bold):\n\nSECTION 1. A Capital Program for the six Fiscal Years 2026 to 2031, inclusive, totaling [-seventeen billion, nine hundred twenty-five million, one hundred twenty-two thousand dollars ($17,925,122,000)-] eighteen billion, eighty-six million, six hundred eleven thousand dollars ($18,086,611,000), in estimated costs, is hereby adopted as set forth in the attached Exhibit “A.”\n\nSection 2. The existing pages of Exhibit “A” to Bill No. 250198 are amended as shown on the pages attached hereto, with deletions in [-Strikethrough -]and additions in Bold.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "991d6126ff9355fbf25f859edaf2f4d9568e747915408a7a1305a8f0458f17e5"
+}

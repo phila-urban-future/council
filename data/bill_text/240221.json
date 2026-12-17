@@ -1,0 +1,32 @@
+{
+ "file_number": "240221",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/23/2024",
+ "title": "Authorizing the Procurement Commissioner to enter into a contract for the construction of a sewer and appurtenant work required to provide public sewer service in the 600 and 700 blocks of Hendren Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6601459&GUID=20084E90-3BB5-4656-93CB-B6D9ADDEDBDD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24022100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12809599&GUID=67942355-CA5A-4067-A2FF-616685B19926"
+  },
+  {
+   "name": "CertifiedCopy24022100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13022787&GUID=0C68F144-CC1E-4E56-A134-054B303E989E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Procurement Commissioner to enter into a contract for the construction of a sewer and appurtenant work required to provide public sewer service in the 600 and 700 blocks of Hendren Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a public sewer and appurtenant work required to provide public sewer service, in accordance with Chapter 13-400 of The Philadelphia Code, in the following location:\n\nThe 600 and 700 blocks of Hendren Street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "620c7775feb10898a33bc22f2dc5465960afe508550c2b33e98aae3ef974802d"
+}

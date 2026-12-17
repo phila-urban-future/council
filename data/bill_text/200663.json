@@ -1,0 +1,30 @@
+{
+ "file_number": "200663",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2020",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Bicycle Lanes,” by authorizing the Department of Streets to designate a bicycle lane, in the southbound direction, on North 8th Street, from Vine Street to Race Street, and to remove a travel lane, in the southbound direction, on North 8th Street, from Vine Street to Race Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4700097&GUID=15C172AB-8F57-485D-A1B7-AA48D299EC0E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20066300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9079435&GUID=2C8C3135-4C68-4F6B-96D7-CEA18A8D8C5C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Bicycle Lanes,” by authorizing the Department of Streets to designate a bicycle lane, in the southbound direction, on North 8th Street, from Vine Street to Race Street, and to remove a travel lane, in the southbound direction, on North 8th Street, from Vine Street to Race Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n(1) A bicycle lane that requires removal of a parking lane, a travel lane, or both, may be designated upon a street only when authorized by subsection (2) of this Section.\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) North 8th Street, southbound, from Vine Street to Race Street, and the removal of a travel lane on North 8th Street, southbound, from Vine Street to Race Street.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "47626dfe270cae8d6d2248db49676af4935595a790d458c908e25609de7c1202"
+}

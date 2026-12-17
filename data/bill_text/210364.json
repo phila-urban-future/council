@@ -1,0 +1,35 @@
+{
+ "file_number": "210364",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Amending various chapters of The Philadelphia Code to address matters related to the availability of feminine hygiene products in City facilities, and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4920849&GUID=3941FFA5-9B32-46CB-B4CE-9C8D262CB80C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21036401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9536689&GUID=FBA6B84E-4AD4-4475-B63F-1D3386031706"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "15-502",
+  "15-705",
+  "6-710"
+ ],
+ "sections_cited": [],
+ "n_additions": 16,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending various chapters of The Philadelphia Code to address matters related to the availability of feminine hygiene products in City facilities, and making certain technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 6-700 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 6-700. MAINTENANCE AND OPERATION OF DISTRICT HEALTH CENTERS\n\n{+* * *+}\n\n{+§ 6-710. Availability of Feminine Hygiene Products.+}\n\n{+(1) Definition. For purposes of this Section, the term “feminine hygiene products” shall mean the tampons and sanitary napkins for use in connection with the menstrual cycle.+}\n\n{+(2) Availability of feminine hygiene products. District Health Centers shall provide feminine hygiene products to be used at the facility, either by use of a dispenser or to individuals upon their request.+}\n\n{+* * *+}\n\nSECTION 2. Chapter 15-500 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 15-500. LIBRARIES\n\n{+* * *+}\n\n{+§ 15-502. Availability of Feminine Hygiene Products.+}\n\n{+(1) Definition. For purposes of this Section, the term “feminine hygiene products” shall mean the tampons and sanitary napkins for use in connection with the menstrual cycle.+}\n\n{+(2) Availability of feminine hygiene products. Libraries shall provide feminine hygiene products to be used at the facility, either by use of a dispenser or to individuals upon their request.+}\n\n{+* * *+}\n\nSECTION 3. Chapter 15-700 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 15-700. RECREATION CENTERS\n\n{+* * *+}\n\n{+§ 15-705. Availability of Feminine Hygiene Products.+}\n\n{+(1) Definition. For purposes of this Section, the term “feminine hygiene products” shall mean the tampons and sanitary napkins for use in connection with the menstrual cycle.+}\n\n{+(2) Availability of feminine hygiene products. Staffed recreation centers shall provide feminine hygiene products to be used at the facility, either by use of a dispenser or to individuals upon their request.+}\n\n{+* * *+}\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "db0770c82e10e1edff042b2f05612a280a33835fbbe5a6029c8b2420da439d7d"
+}

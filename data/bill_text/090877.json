@@ -1,0 +1,35 @@
+{
+ "file_number": "090877",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/17/2009",
+ "title": "Amending Section 9-203 of The Philadelphia Code, entitled \"Street Vendors,\" and Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting street and sidewalk vending within the area bounded by Broad street, Oxford street, 13th street and Jefferson street, including both sides of any street bounding this area; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234065&GUID=5DE16613-819F-495D-B711-F293EC895C4C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09087701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200998&GUID=4FFCB82D-FFAE-434C-B118-A764CAB70FF1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [
+  "9-203"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAmending Section 9-203 of The Philadelphia Code, entitled Street Vendors, and Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting street and sidewalk vending within the area bounded by Broad street, Oxford street, 13th street and Jefferson street, including both sides of any street bounding this area; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) Within the area bounded by Broad street, Oxford street, 13th street and Jefferson street, including both sides of any street bounding this area;+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "20f1de455d802afce16b8ba551f515d0cb92bd3d45f7172a2f41575320f53775"
+}

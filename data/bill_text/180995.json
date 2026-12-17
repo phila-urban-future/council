@@ -1,0 +1,32 @@
+{
+ "file_number": "180995",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2018",
+ "title": "Establishing parking regulations in the vicinity of: Brandywine street and N. 33rd street; Larchwood street and S. 45th street; S. 44th street and Spruce street; Cedar avenue and S. 54th street; Sloan street and Baring street; Belmont avenue to Girard avenue; Hamilton street to N. 38th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3756183&GUID=3AF20016-82A2-4B07-B4AA-9954E6875082&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18099500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6792167&GUID=B26C4F3D-44B8-438F-99C1-A59C088FA898"
+  },
+  {
+   "name": "CertifiedCopy18099500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6970634&GUID=48727D4C-6FB4-448F-852E-4EA2C47842C3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Brandywine street and N. 33rd street; Larchwood street and S. 45th street; S. 44th street and Spruce street; Cedar avenue and S. 54th street; Sloan street and Baring street; Belmont avenue to Girard avenue; Hamilton street to N. 38th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 6:00 PM\n\nMonday – Friday\n\nExcept RPP# 3\n\nBrandywine street, south side, N. 33rd street to N. 34th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n7:00 AM – 12:00 AM\n\nMonday – Sunday\n\nExcept RPP #2\n\nLarchwood street, both sides, S. 44th street to S. 45th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 6:00 PM\n\nMonday – Friday\n\nExcept RPP# 2\n\nS. 44th street, both sides, Spruce street to Pine street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 10:00 PM\n\nMonday – Sunday\n\nExcept RPP# 2\n\nCedar avenue, both sides, S. 54th street to Yewdall street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM – 6:00 PM\n\nMonday – Friday\n\nExcept RPP #3\n\nSloan street, west side, Baring street to Spring Garden street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n7:00 AM – 6:00 PM\n\nMonday – Friday\n\nExcept RPP #3\n\nBelmont avenue, east side, Girard avenue to Mantua avenue.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM – 6:30 PM\n\nMonday – Friday\n\nExcept RPP #3\n\nHamilton street, both sides, N. 38th street and Lancaster avenue.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "7c63d74da8393db0c956e92d7f05d67b31712c2820fafe5b4ea41d3a6c470611"
+}

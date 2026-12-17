@@ -1,0 +1,36 @@
+{
+ "file_number": "000021",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/18/2000",
+ "title": "Amending Chapter 10-600 of The Philadelphia Code, entitled \"Public Places --- Prohibited Conduct,\" by adding new sections prohibiting gambling and conducting gambling operations on a public right-of-way, or on property owned by the City or other public agency; prohibiting individual or group observation of such activity or operation, and providing penalties for violations, all under terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224458&GUID=16078B5E-B61E-40CA-864F-87C7A08D31D1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00002101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198175&GUID=384721C1-4D3E-4DA9-964D-51853CDCE387"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-611"
+ ],
+ "sections_cited": [
+  "10-1604",
+  "10-612"
+ ],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 24,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Paramount;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Paramount;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Paramount;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-600 of The Philadelphia Code, entitled Public Places --- Prohibited Conduct, by adding new sections prohibiting gambling and conducting gambling operations on a public right-of-way, or on property owned by the City or other public agency; prohibiting individual or group observation of such activity or operation, and providing penalties for violations, all under terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-600. PUBLIC PLACES --- PROHIBITED CONDUCT\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§10-611. Sidewalk Behavior.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Penalties. A person found in violation of this Section shall be subject to penalty, as follows:\n\r\n\n\r\n\n(a) For a violation of subsections (2)(a), relating to parking a motorized vehicle on the sidewalk; (2)(b), relating to gambling on the sidewalk; (2)(g), relating to lying on the sidewalk; (2)(c), relating to riding a bicycle on the sidewalk; (2)(d), relating to riding a scooter, roller skates or skateboard on the sidewalk; (2)(h), relating to sitting on the sidewalk; (2)(l), relating to unreasonable obstructions on the sidewalk; and (2)(m), relating to unattended belongings on the sidewalk, a fine of twenty (20) dollars.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(h) For a violation of subsection (2)(b), relating to gambling on the sidewalk, the penalty shall be that contained in Section 10-612.+}\n\r\n\n\r\n\n§{+10-612 Gambling.+}\n\r\n\n\r\n\n{+(1) No person shall gamble or set up, establish or conduct a gambling operation on any street, sidewalk, alleyway, passageway, or other public right-of-way, or on any property owned by the City or other public agency. For purposes of this Section, to gamble shall include, but not be limited to, playing for money (or any other thing of value) any of the following: three card monte, blackjack, spades, or other card game; and craps or other dice game; causing or attempting to cause dog fights (for financial gain or profit).+}\n\r\n\n\r\n\r\n\n{+No person shall attempt to gamble, incite others to gamble, or attempt to set up, establish or conduct a gambling operation on any street, sidewalk, alleyway, passageway, or other public right-of-way, or on any property owned by the City or other public agency.+}\n\r\n\n\r\n\n\r\n\n{+(3) Penalties+}\n\r\n\n\r\n\n{+(a) The penalty for a violation of this Section shall be a fine not exceeding $300.00.+}\n\r\n\n\r\n\n{+(b) Repeat Offenders. Any person who commits, on more than one occasion, a violation of this Section shall be guilty of a separate offense of Repeat Violation, and for each such Repeat Violation, shall be subject to a fine of not more than three hundred (300) dollars, or imprisonment for not more than ninety (90) days, or both. A person shall be guilty of a Repeat Violation regardless whether the second or subsequent violation occurs before or after a judicial finding of a first or previous violation. Each violation, after the first, shall constitute a separate Repeat Violation offense.+}\n\r\n\n\r\n\n{+(c) Notwithstanding the foregoing, any person authorized to enforce ordinances may, at their discretion, seize any monies, in plain sight and identifiable as a profit of the gambling, at the time of the violation. Such monies, not exceeding $300.00, shall be forfeited. Any monies seized shall be processed and directed to the Director of Finance and the Bureau of Administrative Adjudication pursuant to § 10-1604.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately upon enactment.\n\r\n\n\r\n\n\r\n\n____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "41836ca7eef9d28d53380c98ca331387e15faaee6e4ab063b6b6d3317d8b89b6"
+}

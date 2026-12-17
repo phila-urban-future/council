@@ -1,0 +1,34 @@
+{
+ "file_number": "250202",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Section 19-1806 of The Philadelphia Code, entitled “Authorization of Realty Use and Occupancy Tax,” to eliminate certain exemptions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7261018&GUID=75EB3F8B-D238-456D-959C-0C4BB369685D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25020200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13938855&GUID=BAC419FF-A181-48DA-941E-7542945D1447"
+  },
+  {
+   "name": "CertifiedCopy25020200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14295299&GUID=AEDAE96D-745F-4126-910D-12BB9AED5499"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1806"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1806 of The Philadelphia Code, entitled “Authorization of Realty Use and Occupancy Tax,” to eliminate certain exemptions, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION\n\n* * *\n\n§ 19-1806. Authorization of Realty Use and Occupancy Tax.\n\n* * *\n\n(4) Rate and Computation of Tax.\n\n* * *\n\n(c) Computation for Tax Years beginning on or after July 1, 2013. The tax to be paid by the user or occupier, for the tax year beginning July 1, 2013, and for all tax years thereafter, shall be computed as follows:\n\n* * *\n\n(.4) For purposes of this subsection (c):\n\n* * *\n\n(.b) The Exemption Amount shall be as follows:\n\n[Tax Year Beginning]\n\n{+Applicable Period+} Exemption Amount\n\nJuly 1, 2013 $177,000 per property\n\nJuly 1, 2014 $177,000 per property\n\nJuly 1, 2015 [and thereafter]\n\n{+to December 31, 2025+} $165,300 per property\n\n{+January 1, 2026 and thereafter+} {+$0 per property+}\n\nWhere there are multiple taxpayers using or occupying a property, the Exemption Amount shall be allocated equally among all such taxpayers, so that each taxpayer's Exemption Amount shall be the Exemption Amount per property divided by the number of taxpayers using or occupying the property. Every landlord shall provide to the tenants of a property the number of users or occupiers of the property.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "70e3d28c37c9245ffe7075784485a6a78c9664902148280bcb2b1255fda72b5f"
+}

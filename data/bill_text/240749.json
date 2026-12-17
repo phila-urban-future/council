@@ -1,0 +1,35 @@
+{
+ "file_number": "240749",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2024",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to add provisions related to parking prohibitions in specific places, and to change certain penalties related thereto, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6862885&GUID=05E67D2E-9C26-41AD-968B-93E96159F989&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24074900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13320836&GUID=595AB205-CD34-4A94-9725-1E8DD2B0D67C"
+  },
+  {
+   "name": "CertifiedCopy24074900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13548335&GUID=AB334C67-1391-46D2-90DC-33096BB3FCBE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809",
+  "12-913"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to add provisions related to parking prohibitions in specific places, and to change certain penalties related thereto, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\n* * *\n\n§ 12-913. Prohibitions in Specified Places.\n\n* * *\n\n(1) Except when necessary to avoid conflict with other traffic or to protect the safety of any person or vehicle or in compliance with law or the directions of a police officer or official traffic-control device, no person shall:\n\n(a) Stop, stand or park a vehicle:\n\n* * *\n\n(.1) On the roadway side of any vehicle stopped or parked at the edge or curb of a street.\n\n{+(.* ) In the travel lane within 20 feet of an open adjacent space in the parking lane or a designated loading zone.+}\n\n* * *\n\nCHAPTER 12-2800. ADMINISTRATIVE ADJUDICATION OF PARKING VIOLATIONS\n\n* * *\n\n§ 12-2809. Civil Penalties and Costs.\n\n* * *\n\n(2) Basic Penalties\n\n(a) Any person violating the following provisions of Title 12, shall, upon a\n\nfinal finding of liability pursuant to this Chapter 12-2800, and except as set forth in subsection\n\n12-2809(2)(b), be liable for payment of the civil penalty indicated, in addition to the costs and\n\nfees set forth in subsection 12-2809(1):\n\n* * *\n\nCode Provision Violation Description Penalty\n\n* * *\n\n12-913(1)(a) Standing, Stopping, Parking - Prohib Place\n\n* * *\n\n{+(. *) Double Parking within 20 feet of Open Parking Space or+}\n\n{+Loading Zone+} {+($150)+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n__________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "03b009bf5ae4afea8748df121844e4d50e0e11de077c1d0fa3748a2d7aaa18e0"
+}

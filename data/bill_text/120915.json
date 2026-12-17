@@ -1,0 +1,32 @@
+{
+ "file_number": "120915",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2012",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" to provide an exception to membership in the Retirement System for participants in certain grant-funded programs, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1239907&GUID=16107B32-E151-44A2-AFF3-99AD75D48749&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12091500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2306870&GUID=9ED7FDA2-DBA9-4544-A2A5-D73B6E18AC6E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-201"
+ ],
+ "sections_cited": [
+  "22-203"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 22 of The Philadelphia Code, entitled Public Employees Retirement Code, to provide an exception to membership in the Retirement System for participants in certain grant-funded programs, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 22 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 22-200. MEMBERSHIP\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 22-201. Membership Upon Employment.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Employees first hired on or after January 8, 1987. All employees who are hired, rehired, or first elected on or after January 8, 1987, shall be members of Plan A, Plan B, Plan L, or Plan Y of the Retirement System, except to the extent that they are afforded other options pursuant to § 22-203 (Membership After Reemployment) or are Police or Fire employees covered by subsection (3) or (5), or are municipal employees covered by subsection (4) or (5). Of these employees:\n\r\n\n\r\n\n(a) All Municipal Employees are members of Plan Y which covers members of the Municipal Division New as soon as they are employed by the City, except the following:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.3) All persons who are grant program participants with respect to whom the payment of Retirement System contributions from federal or state grant funds would violate 20 C.F.R. § 641.565(b)(2)(iii)(A), or a similar provision. Such grant program participants are not members of the Retirement System, do not pay contributions to the Retirement System for their service in the grant program, and do not accrue credit for service in the grant program.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0b17b5a7f0c3b3f8d2b0d723b51cc7d6e798054f7646f4483eb3901244068b19"
+}

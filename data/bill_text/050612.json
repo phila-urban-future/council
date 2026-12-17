@@ -1,0 +1,30 @@
+{
+ "file_number": "050612",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" to require City depositories to install systems that permit immediate audio connection to 911 emergency service in certain automated teller machines.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229440&GUID=FA05DD8F-90DC-4651-BD6B-8A0E9B4BF5BE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05061200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193491&GUID=3F8AD2F9-4DEE-4143-BD95-3E6CA0823D06"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" to require City depositories to install systems that permit immediate audio connection to 911 emergency service in certain automated teller machines.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is amended as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-200. CITY FUNDS--DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\n§19-201. City Depositories.\n\n* * *\n\n(8) ATM 911 Connection Requirement.\n\n(a) For purposes of this subsection:\n\n(.1) an \"unattended ATM\" is an automated teller machine that is located on the outside of a building or structure, or within a building or structure that is accessible at times when the business to which the machine is appurtenant, whether a bank or other business, is not open;\n\n(.2) an \"access device\" is a card, code or other means of access to a consumer's account, or any combination thereof, that may be used by the consumer for the purpose of initiating transactions through an automated teller machine.\n\n(b) On July 1, 2006, and thereafter, every unattended ATM operated by a City depository must be equipped with a functioning system permitting immediate two-way audio connection to 911 emergency service, by pressing a button or through a similar device, that is activated upon utilization of an access device.\n\n(c) City depositories shall display in a conspicuous place in the area of every such automated teller machine a notice as to the availability of the 911 connection system and a warning that connecting the system to 911 under false pretenses is an offense subject to prosecution.\n\n(d) Notwithstanding the listing of a bank or other institution in subsection (1) of this Section, no bank or institution shall be used as a City depository after July 1, 2006 unless and until such bank or institution certifies to the Finance Director that it is in compliance with the requirements of this subsection.\n\n_____________________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd\n??\n\n??\n\n??\n\n??\n\n|10\u000213|",
+ "certified_version": "",
+ "sha256": "bf698234b5c96a96de16825fdf8a19c81d1838866931b7aaa5c4c5b0ea771787"
+}

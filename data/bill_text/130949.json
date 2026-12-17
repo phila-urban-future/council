@@ -1,0 +1,30 @@
+{
+ "file_number": "130949",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 12-1005 of The Philadelphia Code, entitled \"Use of Parking Meters,\" by increasing the designated fee for one hour of parking required by that Section, to one (1) dollar.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1533609&GUID=76D7C9B1-9D29-4638-97F7-BDA6DA41D01B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13094900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2764762&GUID=CC226AF6-2270-4ACD-B2B8-E69687D741A6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-1005"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-1005 of The Philadelphia Code, entitled Use of Parking Meters, by increasing the designated fee for one hour of parking required by that Section, to one (1) dollar.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-1005 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 12-1005. Use of Parking Meters.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Except in areas otherwise provided for in this Section or expressly provided for by special ordinances, the designated fee to be deposited in all parking meters shall be up to [fifty (.50) cents] {+one (1) dollar+} for one (1) hour of parking. {+All moneys deposited in all parking meters above fifty (.50) cents per hour shall be allocated to the School District of Philadelphia.+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "e0adbf851e9ab98839736e81de0dd91e95304adea1d99354b2038126d37fc8ee"
+}

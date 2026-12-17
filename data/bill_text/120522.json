@@ -1,0 +1,28 @@
+{
+ "file_number": "120522",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Establishing a parking regulation on Carpenter street, both sides, 11th street to 12th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236498&GUID=15E0A80C-886F-4D9B-99C3-BCCA59004464&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12052200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203040&GUID=5ABDC658-ACC7-4214-9B4A-584039E29845"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Berylium;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Carpenter street, both sides, 11th street to 12th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #22\n\r\n\n\r\n\nCarpenter street, both sides, 11th street to 12th street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "44b922bbb0a6cbb3cbf33b9def98e1afabfb7bfe0e8e5fe821072a81f424b60a"
+}

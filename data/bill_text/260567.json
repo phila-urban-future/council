@@ -1,0 +1,32 @@
+{
+ "file_number": "260567",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2026",
+ "title": "Renaming and designating Girard Fountain Park located on the 300 block of Arch Street as “Janet Kalter Park”.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8042516&GUID=44FFCFFA-9C77-4C33-A6C0-1FC6C0EA36DB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26056700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15559242&GUID=90BB3B86-1EE0-47BF-B9D2-53E5AA3FF835"
+  },
+  {
+   "name": "CertifiedCopy26056700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16145010&GUID=4E72B6B2-A783-44C0-B5BF-274562E4453A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRenaming and designating Girard Fountain Park located on the 300 block of Arch Street as “Janet Kalter Park”.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Girard Fountain Park located on the 300 block of Arch Street is hereby renamed and designated as the “Janet Kalter Park”.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1d64fcfdf47adbe77313499fd41054ee3914dadbd1c9a620666e3a92a1b2caa1"
+}

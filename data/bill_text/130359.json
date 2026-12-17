@@ -1,0 +1,33 @@
+{
+ "file_number": "130359",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "5/29/2013",
+ "title": "Amending Title 15 of The Philadelphia Code, entitled \"Parks And Recreation,\" Chapter 15-500, entitled \"Libraries,\" by requiring the imposition of fines by the Free Library of Philadelphia for the loss or late return of borrowed materials for all patrons including adults and children, and the Free Library of Philadelphia to spend the net revenues from such fines collected by children for the benefit enhancing technology and youth specific programming.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1423853&GUID=9DC8E367-EA5B-4BBF-BA11-A8B907D47EEE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 13035901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2519113&GUID=E297892B-B200-4895-A5D3-3A6564C571F7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "15-501"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 14pt;\r\ncolor: #365f91;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 18pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st6 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st7 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st8 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 15 of The Philadelphia Code, entitled Parks And Recreation, Chapter 15-500, entitled Libraries, by requiring the imposition of fines by the Free Library of Philadelphia for the loss or late return of borrowed materials for all patrons including adults and children, and the Free Library of Philadelphia to spend the net revenues from such fines collected by children for the benefit enhancing technology and youth specific programming.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, The Administration desires to eliminate the imposition of fines on children for the loss or late return of borrowed materials from the Free Library of Philadelphia; and\n\r\n\n\r\n\nWHEREAS, It's an important that all patrons, especially including the young, learn that there are consequences for irresponsible behavior such as the loss or late return of borrowed materials; and\n\r\n\n\r\n\nWHEREAS, The Free Library of Philadelphia currently has administrative policies that prevent the use of borrowing books and utilizing other library resources when a patron owes fines, however, in the case of children's fines, this policy can be changed to allow the use of resources within the library while still preventing the borrowing of additional books until all fines have been paid; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 15 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 15. PARKS AND RECREATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 15-500. LIBRARIES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n{+§ 15-501. Imposition of Fines.+}\n\r\n\n\r\n\r\n\n{+Reasonable fines shall be assessed and collected by the Free Library of Philadelphia for the loss or late return of borrowed materials.+}\n\r\n\n\r\n\n\r\n\r\n\n{+The net revenues from the collection of fines for the loss or late return of borrowed materials by children, after subtracting the expenses for the collection of such fines, shall be deposited in a separate account to be disbursed equally amongst each of the branches citywide to be spent for enhancing technology resources and youth specific programming that will benefit the Free Library of Philadelphia and its patrons.+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "351a2f0820460cd4456e2fa1ca0547b429de4bd52369cd654194813f5d6e6ca3"
+}

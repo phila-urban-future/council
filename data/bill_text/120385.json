@@ -1,0 +1,32 @@
+{
+ "file_number": "120385",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 20 of The Philadelphia Code, entitled \"Officers and Employees,\" by allowing persons offered employment with the City to enter into payment agreements for debts owed to the City or City agencies without a down payment, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236360&GUID=10DD1EDA-D90C-4E17-A05A-9491D6693E11&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12038500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202797&GUID=CFD48EB4-B6DD-4D87-839B-B3F0FEEE6F28"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-103"
+ ],
+ "sections_cited": [
+  "5-1100"
+ ],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 20 of The Philadelphia Code, entitled Officers and Employees, by allowing persons offered employment with the City to enter into payment agreements for debts owed to the City or City agencies without a down payment, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSECTION 1. Title 20 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 20. OFFICERS AND EMPLOYEES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 20-100. GENERAL PROVISIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n{+§20-103. New-Hire Payment of Debts Owed to the City.+}\n\r\n\n\r\n\n{+(1) As a condition of employment with the City, any person offered employment shall be required to certify that such person is either fully current on any and all debts owed to the City, the Philadelphia Gas Works or the Philadelphia Parking Authority, or has voluntarily entered into a Payment Agreement with the City, the Philadelphia Gas Works or the Philadelphia Parking Authority. Where the new-hire has agreed to allow the City, the Philadelphia Gas Works or the Philadelphia Parking Authority to withhold from the new-hire's paycheck (not to exceed 20% of the new-hire's bi-weekly gross pay), installment payments required under the Payment Agreement, no down-payment shall be required for the new-hire to enter into the Payment Agreement.+}\n\r\n\n\r\n\n§20-[103] {+104+}. Facsimile Signature.\n\r\n\n\r\n\n(1) The Administrative Board may authorize any officer or employee to execute or attest any plans, agreements, contracts, bonds or other City records, as defined in Section 5-1100 of the Charter, by facsimile signature in lieu of manual signature. Such facsimile signature shall have the same effect as a manual signature.\n\r\n\n\r\n\n\r\n\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "eae5bb0146c352a804c7055ee12e4a7c00f9f4fe343e66aa093536058c401776"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "020561",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2002",
+ "title": "Establishing a parking regulation on Juniper street, west side, Moyamensing avenue to Oregon avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226577&GUID=B92BBAC4-67C7-4F5D-91B7-76AFF3A04458&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02056100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198817&GUID=E64D0186-9AB9-470D-9FA2-C04BA2F8CA66"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Juniper street, west side, Moyamensing avenue to Oregon avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nJuniper street, west side, Moyamensing avenue to Oregon avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "86243101cedd05c3403c243a5dec3cf5b301c097a2632917b980831f6e5ff1dd"
+}

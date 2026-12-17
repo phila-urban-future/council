@@ -1,0 +1,30 @@
+{
+ "file_number": "010130",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2001",
+ "title": "Authorizing the paving of Meadowbrook drive, Peach Tree lane, Apple Blossom way, Cherry Blossom way, Apple Blossom drive, Rose Petal way and Rose Petal drive, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225385&GUID=DBA75087-AA08-42FD-9434-1F9E4F262AA6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01013000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198439&GUID=29964A76-7A9B-4DE7-9DAF-07AE535B4CA3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Meadowbrook drive, Peach Tree lane, Apple Blossom way, Cherry Blossom way, Apple Blossom drive, Rose Petal way and Rose Petal drive, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of the following streets: Meadowbrook drive, Peach Tree lane, Apple Blossom way, Cherry Blossom way, Apple Blossom drive, Rose Petal way and Rose Petal drive.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave, at his sole cost and expense, Meadowbrook drive, Peach Tree lane, Apple Blossom way, Cherry Blossom way, Apple Blossom drive, Rose Petal way and Rose Petal drive, in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within sixty (60) days after this Ordinance becomes law.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ea75e3c2b247461e25f14c6a6aa7a06e2ef2613cb99c4efaf41194068ac7d06d"
+}

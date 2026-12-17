@@ -1,0 +1,28 @@
+{
+ "file_number": "020476",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a \"No Truck Parking\" regulation on Orthodox street between Trenton street and James street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226492&GUID=9F950EE3-8CE3-427B-805A-38C9703CDAEB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02047600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199313&GUID=BA8C91C6-3578-4094-BA2C-98DA7A59D997"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a No Truck Parking regulation on Orthodox street between Trenton street and James street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following No Truck Parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nOrthodox street between Trenton street and James street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8421ead7bb2da310e0e11e2cb4198bfa10fce41c547280cf3d1620d74466db7a"
+}

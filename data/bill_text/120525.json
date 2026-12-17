@@ -1,0 +1,28 @@
+{
+ "file_number": "120525",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2013",
+ "title": "Establishing a parking regulation on Mollbore street, both sides, 8th street to Beulah street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236501&GUID=5D011466-2248-4491-83B7-F477770DB015&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12052500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2403940&GUID=9C4706B1-CFA8-4CA7-8862-287DC47BA143"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Mollbore street, both sides, 8th street to Beulah street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nMonday - Sunday\n\r\n\nExcept #29\n\r\n\n\r\n\n\r\n\n\r\n\nMollbore street, both sides, 8th street to Beulah street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "36f0740492dc3570feb827090410d5ed980a99fa14a6ac8bdbdc6d4f87387e50"
+}

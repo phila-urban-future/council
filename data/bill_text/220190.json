@@ -1,0 +1,34 @@
+{
+ "file_number": "220190",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/28/2022",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by revising the annual fee for neighborhood sanitation and cleaning services and exempting owner-occupied duplexes from the annual neighborhood sanitation and cleaning services fee requirements; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5475786&GUID=9AAD4060-D13A-46CD-A491-661C92A07BB5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22019000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10621442&GUID=657A7252-7918-4657-BB7E-695841182113"
+  },
+  {
+   "name": "CertifiedCopy22019000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10886215&GUID=C186A09E-AA02-4487-A2E5-DABF710954E2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-717"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 4,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by revising the annual fee for neighborhood sanitation and cleaning services and exempting owner-occupied duplexes from the annual neighborhood sanitation and cleaning services fee requirements; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\n* * *\n\nCHAPTER 10-700. REFUSE AND LITTERING\n\n* * *\n\n§ 10-717.1. Eligibility for Municipal Collection and Fees for Neighborhood Sanitation and Cleaning Services.\n\n* * *\n\n(2) There is hereby imposed on all owners of residential or commercial properties eligible for City curbside waste collection an annual fee of [three] {+five+} hundred dollars [($300)] {+($500)+} per property for neighborhood sanitation and cleaning services, including the collection of refuse, waste and recyclable materials and related cleaning services. Upon a determination by the Department that costs of neighborhood sanitation and cleaning services justify an increase in the fee, the Department may increase the fee, as appropriate, by regulation.\n\nExemptions: The following are exempt [or partially exempt] from the fee:\n\n* * *\n\n(d) Collection from a duplex (two-family dwelling) in connection with which the property owner demonstrates, to the satisfaction of the Department, that the owner resides in one of the living {+units.+} [units, provided that the exemption shall apply to fifty percent (50%) of the fee imposed pursuant to subsection (2).]\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "2b8b67bf093961ba1dc560083e8b31e119edbeda73a5400e938d71b86e5a9cbc"
+}

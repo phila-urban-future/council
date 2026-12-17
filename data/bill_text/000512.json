@@ -1,0 +1,28 @@
+{
+ "file_number": "000512",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 980444) approved June 25, 1998, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 58 by striking from the City Plan and vacating Reno street from Broad street to Thirteenth street, Camac street from Brown street to Parrish street, and a portion of Ogden street from Watts street to a point approximately eighty-five (85) feet east of Watts street, and by placing on the City Plan Park avenue from Brown street to Parrish street; by relocating Camac street from Brown street to Parrish street and by reservin",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224950&GUID=99216408-4D66-4A99-8412-326B6E869F22&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00051200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199186&GUID=5B4483EA-3167-4D95-9618-0C14E7D9848E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 980444) approved June 25, 1998, entitled An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 58 by striking from the City Plan and vacating Reno street from Broad street to Thirteenth street, Camac street from Brown street to Parrish street, and a portion of Ogden street from Watts street to a point approximately eighty-five (85) feet east of Watts street, and by placing on the City Plan Park avenue from Brown street to Parrish street; by relocating Camac street from Brown street to Parrish street and by reserving and placing on the City Plan a right-of-way for drainage purposes and water main purposes within the portion of Ogden street being stricken from the City Plan and vacated by this Ordinance, and the dedication to the City of the unopened portions of Park avenue and Camac street, all under certain terms and conditions, by extending the time for compliance with the conditions stated therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 980444) approved June 25, 1998 is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements [within two (2) years from the date this Ordinance becomes law] {+by June 25, 2001.+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e153d1ef29dd1ed06b0bd928270a4c7c0711df8aed90e50a35ed8e9e1865623a"
+}

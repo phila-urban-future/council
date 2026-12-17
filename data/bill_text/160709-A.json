@@ -1,0 +1,35 @@
+{
+ "file_number": "160709-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2016",
+ "title": "Amending Chapter 17-100 of The Philadelphia Code, entitled \"Procurement Contracts,\" by further providing with respect to the Local Bidding Preference, including but not limited to provisions concerning penalties, requirements necessary for certification and re-certification, and further providing for the relationship between prime contractors and subcontractors, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2831219&GUID=E1D51B93-9892-4C33-B225-FF2877D10B38&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy160709-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4820950&GUID=A53A6FBA-0070-42EE-89FA-6E9960FD7C3D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-109"
+ ],
+ "sections_cited": [
+  "19-506"
+ ],
+ "n_additions": 10,
+ "n_deletions": 2,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-100 of The Philadelphia Code, entitled “Procurement Contracts,” by further providing with respect to the Local Bidding Preference, including but not limited to provisions concerning penalties, requirements necessary for certification and re-certification, and further providing for the relationship between prime contractors and subcontractors, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-100 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 17-100. PROCUREMENT CONTRACTS.\n\n* * *\n\n§17-109 Local Bidding Preference\n\n* * *\n\n(3) Certification.\n\n(a) A Business Entity that seeks to be certified as a Local Business Entity shall make application to the Commissioner on a form provided by the Department. Such application shall not be considered by the Commissioner unless the Business Entity files with the Commissioner:\n\n(i) A written certificate that the Business Entity is not delinquent in the payment of any City or School District of Philadelphia taxes, charges, fees, rents or claims, or that the Business Entity has entered into an agreement to pay any such delinquency and is abiding by the terms of such agreement; and\n\n(ii) A written waiver of the provisions of Section 19-506(2) to expressly authorize the Revenue Department to share with the Department all information in its possession concerning the Business Entity, including any information that would otherwise be confidential.\n\n(b) The Commissioner shall certify a Business Entity as a Local Business Entity if the Commissioner determines:\n\n(i) That the Business Entity, during the preceding 12 months, has filed a business income and receipts tax return with the City establishing that the contractor conducted business within the City within the calendar year preceding the filing of the return.\n\n(ii) That during the preceding eighteen (18) months the Business Entity:\n\n(A) Has continuously maintained a valid commercial activity license and all other licenses and permits necessary to conduct business with the City;\n\n(B) Has continuously occupied{+, staffed and conducted business in+} an office within the City[, where business is conducted]; and\n\n{+(.1) The Business Entity’s principal place of business is located in the City; or+}\n\n{+(.2) The Business Entity continuously during the preceding eighteen (18) months satisfies at least two of the three following requirements;+}\n\n{+(.i)+} {+More than sixty percent of the Business Entity's full-time employees are reported as Philadelphia Residents on the City of Philadelphia Annual Reconciliation of Employer Wage Tax;+}\n\n{+(.ii) More than half of the Business Entity's full-time employees work in the City at least sixty percent (60%) of the time; or+}\n\n{+(.iii) More than three quarters of the Business Entity’s gross receipts are reported on the Entity’s business and income receipts tax return as Philadelphia receipts.+}\n\n[(C) Satisfies at least one of the following requirements:\n\n(.1) More than half of the Business Entity's full-time employees work in the City at least sixty percent of the time;\n\n(.2) More than fifty of the Business Entity's full-time employees work in the City at least sixty percent of the time; or\n\n(.3) The Business Entity's principal place of business is located in the City.]\n\n* * *\n\n{+(10) Ineligibility.+}\n\n{+(a) The Department, through regulations, shall provide for the ineligibility of a contractor for a local business preference for up to three years upon a finding of any intentional misstatements or noncompliance with any certification relating to LBE status.+}\n\nSECTION 2. Effective Date. This Ordinance shall take effect January 1st, 2017.\n\n________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\n[Brackets] indicate matter deleted\n\nEnd",
+ "certified_version": "",
+ "sha256": "864aca9d103ab2d3d5c65471f864ee29319b2433d7d801b3182ff35e55b9febf"
+}

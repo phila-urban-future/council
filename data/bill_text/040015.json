@@ -1,0 +1,30 @@
+{
+ "file_number": "040015",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of the Philadelphia Code entitled \"Real Estate Taxes\" to mandate a phase-in of equal percentages of the Target Tax Billings to be imposed upon lands and buildings for real estate tax purposes.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227741&GUID=8D689953-31FF-467B-A5C8-B09A8E0C7E7B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04001500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195002&GUID=2E313611-78F4-4D12-A85A-4C0BDC78C13D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 19-1300 of the Philadelphia Code entitled \"Real Estate Taxes\" to mandate a phase-in of equal percentages of the Target Tax Billings to be imposed upon lands and buildings for real estate tax purposes.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1301(A) of the Philadelphia Code is hereby created to read as follows:\n\nCHAPTER 19. REAL ESTATE TAXES.\n\n* * *\n\n§19-1301(A). Levy and Rate on Land and Improvements for Real Estate Taxes.\n\n(1) For fiscal years 2005 and thereafter, a tax is hereby levied on lands to be imposed at one rate upon all assessed lands and a tax is hereby levied on improvements to be imposed at a second rate upon all assessed improvements. The tax rate for land and improvements shall be imposed pursuant to subsections (2) and (3) of this section 19-1301(A).\n\n(2) Effective with fiscal year 2005, a ten-year transition period shall commence during which the percentages of the proportionate tax burdens borne by lands and improvements will gradually equalize at 50 percent effective with tax year 2014 and thereafter, and with interim percentages determined pursuant to the Land-Value Tax Phase-In Schedule in subsection (3)(e) of this section 19-1301(A), producing a Land-Value Tax Rate applicable to the Certified Assessed Land Value and a Improvements-Value Tax Rate applicable to the Certified Assessed Improvements Value.\n\n(3) City-Wide Taxable Assessed Land Value and City-Wide Taxable Assessed Improvements Value Definitions:\n\n(a) Target Land-Value Tax Billings and Target Improvements-Value Tax Billings for fiscal years 2005 through 2013:\n\n(b) The Target Land-Value Tax Billings shall be the percentage of Target Tax Billings, as defined above in section 19-1301(2)(a)(vi), to be derived from the City-Wide Taxable Assessed Land Value, as defined above in section 19-1301(2)(a)(iii), to be determined according to the Land-Value Tax Phase-in Schedule in subsection (3)(e) of this section 19-1301(A).\n\n(c) The Target Improvements-Value Tax Billings shall be the percentage of Target Tax Billings, as defined above in section 19-1301(2)(a)(vi), to be derived from the City-Wide Taxable Assessed Land Value, as defined above in section 19-1301(2)(a)(iii), to be determined according to the Land-Value Tax Phase-in Schedule in subsection (3)(e) of this section 19-1301(A).\n\n(d) Land and Improvements Tax Billings for fiscal year 2014, and thereafter:\n(i) The Target Land-Value Tax Billings shall be fifty percent (50%) of the Target Tax Billings.\n\n(ii) The Target Improvements-Value Tax Billings shall be fifty percent (50%) of the Target Tax Billings.\n\n(e) Land-Value Tax Phase-In Schedule\n\nFiscal Year\nTarget Land-Value Tax Billings\nTarget Improvements-Value Tax Billings\n2005\n25.25%\n74.75%\n2006\n28.00%\n72.00%\n2007\n30.75%\n69.25%\n2008\n33.50%\n66.50%\n2009\n36.25%\n63.75%\n2010\n39.00%\n61.00%\n2011\n41.75%\n58.25%\n2012\n44.50%\n55.50%\n2013\n47.25%\n52.75%\n2014\n50.00%\n50.00%\n\nSECTION 2. This ordinance shall take effect for fiscal years 2005 and thereafter.\n_____________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\nEnd\n\n??\n\n??\n\n??\n\n??",
+ "certified_version": "",
+ "sha256": "f11848c40db5e0ec181c95da39a8397452c633fd2d39a23abb78ecfaa9d0a96a"
+}

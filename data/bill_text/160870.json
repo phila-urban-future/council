@@ -1,0 +1,28 @@
+{
+ "file_number": "160870",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on both sides of Greenwich Street, from 2nd Street to 3rd Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2854071&GUID=1FAC7284-6AEF-423E-9236-EFBB8666CE82&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16087000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4716798&GUID=91D0E8D3-2326-4BCC-9654-0E7BDD21B660"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Greenwich Street, from 2nd Street to 3rd Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Greenwich Street from 2nd Street to 3rd Street.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "17b4ef874cbde1e3885642ee36a34405053d42e4773b556d19dd782e1d46aa72"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "160782",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on both sides of Cedar Street, from Ann Street to Clearfield Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2838458&GUID=4552BA25-9229-4020-9D69-CD98FFB73F49&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16078200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4684748&GUID=3F387403-C2F6-4796-B20B-CC8868F54605"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Cedar Street, from Ann Street to Clearfield Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Cedar Street from Ann Street to Clearfield Street.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5998668d2116b3d2294e44be87c947d7a0d1d6ce8a21c427020625f5081723a9"
+}

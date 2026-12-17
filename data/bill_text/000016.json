@@ -1,0 +1,31 @@
+{
+ "file_number": "000016",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/16/2000",
+ "title": "Establishing a no parking regulation on both sides of the 4300 block of Belgrade street, from 100 feet south of Gillingham street to where Belgrade street dead-ends south of Gillingham street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224453&GUID=D55567D0-CE3A-4B55-A21A-CCEA3B0087C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "0",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00001600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198182&GUID=F662F506-BB2F-4F93-A44A-55FBDC74FD28"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on both sides of the 4300 block of Belgrade street, from 100 feet south of Gillingham street to where Belgrade street dead-ends south of Gillingham street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nNO PARKING\n\r\n\n6:00 P.M. to 6:00 A.M.\n\r\n\n\r\n\n4300 block of Belgrade street, from 100 feet south of Gillingham street to where Belgrade street dead-ends south of Gillingham street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d7fbe5356a3dad5d17fd17367d06e9c7d807a65863b8cfa093f2be341a42bb8a"
+}

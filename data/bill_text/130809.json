@@ -1,0 +1,28 @@
+{
+ "file_number": "130809",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Regulating the direction of traffic on Baldwin Street, from Phil-Ellena Street to Sharpnack Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1502877&GUID=75828E74-B3C6-4A48-9DA4-05648A1CB08A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13080900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2717589&GUID=2E8EE503-025E-48CF-A887-95853C140372"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of traffic on Baldwin Street, from Phil-Ellena Street to Sharpnack Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following two-way regulation is hereby established:\n\r\n\n\r\n\nBaldwin Street, from Phil-Ellena Street to Sharpnack Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall not take effect until the Department of Streets has inspected and approved all operational and physical changes needed to effect the change from one-way to two-way operation.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "3f5e4fdc6a93a9eaac9edfc2b6c4609077915575798889388cb8242616c7ac61"
+}

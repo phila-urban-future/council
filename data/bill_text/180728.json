@@ -1,0 +1,30 @@
+{
+ "file_number": "180728",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Amending Section 9-212 of The Philadelphia Code by prohibiting newsstands on the north side of Arch Street, between 18th Street and 19th Street; all under certain terms and conditions",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678657&GUID=62415D75-F944-437C-B4F1-4FD328D9C467&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18072800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6732549&GUID=8AA95167-9B9A-4300-9257-640A60544B9C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-212 of The Philadelphia Code by prohibiting newsstands on the north side of Arch Street, between 18th Street and 19th Street; all under certain terms and conditions\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-212 of The Philadelphia Code, relating to Newsstands is amended\n\nto read as follows:\n\n§9-212. Newsstands.\n\n* * *\n\n(4) Location of Newsstands.\n\n* * *\n\n(e) There shall be no newsstand in the following locations:\n\n* * *\n\n{+(.10) the north side of Arch Street, between 18th Street and 19th Street+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "312afc48a37ae1f457fa27b1f40ea17da565550fd01e9cf7353442601f702731"
+}

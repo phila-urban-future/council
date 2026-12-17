@@ -1,0 +1,30 @@
+{
+ "file_number": "130389",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-402 of The Philadelphia Code, entitled \"Animal Drawn Carriages,\" by changing the permitted hours of operation; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1426269&GUID=E2B4BACA-363E-4073-A576-F3D14B880462&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13038900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2508876&GUID=5266FE25-EB9A-4889-B0E8-91789B6F4F7A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-402"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-402 of The Philadelphia Code, entitled Animal Drawn Carriages, by changing the permitted hours of operation; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-402 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-402. Animal Drawn Carriages.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) License Requirements. Every person licensed to engage in the business of operating an animal drawn carriage shall, as a condition of retaining such license, comply with each of the following:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(f) Routes and hours of operation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.2) No carriage shall be permitted on any street (whether the carriage is parked or in operation) during the following hours:\n\r\n\n\r\n\n(.a) From April 1 to October 31:\n\r\n\n\r\n\n(i) Monday through Friday, from 7:00 a.m. to 9:30 a.m., [from 3:30 p.m. to 6:00 p.m.] or after 10:30 p.m.\n\r\n\n\r\n\n(ii) On Saturdays and Sundays, after 10:30 p.m.\n\r\n\n\r\n\n(.b) From November 1 to March 31:\n\r\n\n\r\n\n(i) Monday through Friday, from 7:00 a.m. to 9:30 a.m., from 3:30 p.m. to 6:00 p.m., or after 9:00 p.m.\n\r\n\n\r\n\n(ii) On Saturdays and Sundays, after 9:00 p.m.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "2a45b0e41e38f5460826261031168e82eb47224ec7d22096bd0c123400287b86"
+}

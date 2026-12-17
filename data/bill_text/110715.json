@@ -1,0 +1,28 @@
+{
+ "file_number": "110715",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on Kinsey Street, between Hedge Street and Paul Street, north side.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235752&GUID=1F77A839-C008-47D9-9DA6-328479A95D1C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11071500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202239&GUID=20B904C5-6E94-4CB1-816B-037BA535B8C3"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Kinsey Street, between Hedge Street and Paul Street, north side.\n\r\n\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nKinsey Street between Hedge Street and Paul Street, north side.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e80b84ccabf81b52e06742b86599fa325bacec0d9db8adb6d3181c3627361ffd"
+}

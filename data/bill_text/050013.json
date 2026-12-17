@@ -1,0 +1,28 @@
+{
+ "file_number": "050013",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "PROPOSED AMENDMENT TO BILL 040918 Strikethrough indicates matter deleted from the bill. Bold indicates new matter added to the bill. AN ORDINANCE Amending Section 2 of an Ordinance (Bill No. 010713) approved April 17, 2002, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 194 by striking from the City Plan and vacating Bodine Street from Diamond Street to Susquehanna Avenue, under certain terms and conditions,\" by extending the time for compliance with the conditions stated therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228841&GUID=83FCEC0E-362E-4D0C-9A02-B7A377EAABB8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05001300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193551&GUID=20CDFD09-7409-4BD5-8026-E4215E503906"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 4,
+ "italic_runs": 9,
+ "strike_runs": 5,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nPROPOSED AMENDMENT TO BILL 040918\n\r\n\n[-Strikethrough-] indicates matter deleted from the bill.\n\r\n\nBold indicates new matter added to the bill.\n\r\n\n\r\n\n\r\n\nAN ORDINANCE\n\r\n\n\r\n\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 010713) approved April 17, 2002, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 194 by striking from the City Plan and vacating Bodine Street from Diamond Street to Susquehanna Avenue, under certain terms and conditions, by extending the time for compliance with the conditions stated therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 010713) approved April 17, 2002 is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements [within one [-(1) year-] (2) years from the date this Ordinance becomes law] {+by April 17, [-2004-] 2006:+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[-SECTION 2. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the costs thereof, is paid into the City Treasury within sixty (60) days after this Ordinance becomes law.-]\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted from Bill No. 010713.\n\r\n\n{+Italics+} indicate new matter added to Bill No. 010713.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "929b909afe78ccae1effd7c009b56ae2cbb428330ab027a960d87c3c19436f49"
+}

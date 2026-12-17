@@ -1,0 +1,34 @@
+{
+ "file_number": "190864",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled “Health Code,” by amending Chapter 6-200, entitled “Preventive Medicine,” to require the reporting of information related to substance use treatment, drug overdose treatment, and related information, to the Department of Public Health, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4211519&GUID=9CFA0778-0515-46D4-8C75-3C12B7D55C5F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19086400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7851373&GUID=AF8F860F-A9D6-4B5A-B15B-9B56DA0FB7F6"
+  },
+  {
+   "name": "CertifiedCopy19086400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8005330&GUID=7020A9B2-1639-4D2D-B7E1-AC3C1118AAA2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-215"
+ ],
+ "sections_cited": [],
+ "n_additions": 15,
+ "n_deletions": 0,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 6 of The Philadelphia Code, entitled “Health Code,” by amending Chapter 6-200, entitled “Preventive Medicine,” to require the reporting of information related to substance use treatment, drug overdose treatment, and related information, to the Department of Public Health, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE\n\n* * *\n\nCHAPTER 6-200. PREVENTIVE MEDICINE\n\n* * *\n\n{+§ 6-215. Drug Overdose Reporting Requirements+}\n\n{+(1) Each emergency room or department that treats one or more persons for a drug overdose, or for symptoms of withdrawal as the result of drug use, within the quarterly reporting period shall report the following to the Department on a quarterly basis:+}\n\n{+(a) aggregated information on all such occurrences, and+}\n\n{+(b) a narrative description of substance use disorder treatment resources the+}\n\n{+emergency department provided to such patients.+}\n\n{+(2) The report required by subsection 6-215(1) shall be in such form and substance as the Board may by regulation prescribe, and the aggregated information required by paragraph 6-215(1)(a) shall, at a minimum, include the number of patients who, within the reporting period, were treated in the emergency department either for a drug overdose, symptoms of withdrawal as the result of drug use, or both. The report shall also include the number of such patients who, at the time of discharge, were:+}\n\n{+(a) Provided the substance use disorder treatment resources identified by the+}\n\n{+emergency department pursuant to paragraph 6-215(1)(b).+}\n\n{+(b) Scheduled to attend an initial appointment with a substance use treatment+}\n\n{+provider that has agreed to provide treatment to such patient and such patient has agreed to attend for the purpose of receiving treatment.+}\n\n{+(c) Provided a take-home dose of naloxone.+}\n\n{+(3) The report required by subsection 6-215(1) shall include such other aggregated information related to the treatment and discharge of patients for a drug overdose, or for symptoms of withdrawal as the result of drug use, as the Board by regulation may direct. Such information may include, but need not be limited to, aggregated information related to the treatment provided to such patients in the emergency room, information and prescriptions provided to such patients on discharge, and the specific types of substance use disorder treatment such patients are scheduled to attend upon discharge.+}\n\n{+(4) Aggregated patient information that references a group of fewer than ten (10) patients shall be confidential and shall not be subject to public disclosure or disclosure outside the Department.+}\n\n{+(5) The Health Commissioner shall submit on a quarterly basis a written report to the Chief Clerk of Council stating the number of emergency rooms and departments that have submitted reports to the Department pursuant to this Section 6-215 during the immediately preceding quarterly reporting period.+}\n\n{+(6) Penalties. Any emergency room or department that violates the provisions of this Section 6-215 shall be subject to the applicable penalties imposed by section 6-103 of this Title.+}\n\nSECTION 2. This Ordinance shall be effective upon a date set forth in regulations of the Board of Health, not less than sixty (60) days after such regulations become effective.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5840a18a4d389486408e150d02a3d50285df3e68b581261836b5085d271c7158"
+}

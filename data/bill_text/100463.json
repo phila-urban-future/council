@@ -1,0 +1,28 @@
+{
+ "file_number": "100463",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on Townsend Road from Southampton Road to McNulty Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234605&GUID=3A399E2D-F25A-486D-A62A-23EB674C9A29&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10046300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201299&GUID=7945D519-D777-4D0E-A995-7507BCF15376"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Townsend Road from Southampton Road to McNulty Road.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\nTOW-AWAY ZONE\n\r\n\n\r\n\nEast side of Townsend Road from Southampton Road to McNulty Road.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c7bf8ca52666280ddeb6a5314158faa6cfe8fab4e06761ad7db2cddaaa681551"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "220740-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2022",
+ "title": "Establishing parking regulations in the vicinity of: Webster street and Broad street; S. 11th street and Bainbridge street; Kimball street and S. 11th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5848945&GUID=23FFAA7D-C371-44AE-A916-89FC4B4BAD4D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 220740-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11468899&GUID=20ACFA02-8D41-46E6-BC96-396B7360560D"
+  },
+  {
+   "name": "CertifiedCopy220740-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11553892&GUID=F0145BB9-9836-4AFE-B5FB-E0F12649D2F6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Webster street and Broad street; S. 11th street and Bainbridge street; Kimball street and S. 11th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Wednesday\n\n8:00 AM - 12:00 AM\n\nThursday - Saturday\n\nExcept RPP#22\n\nWebster street, south side, Broad street to S. 13th street.\n\nSection 2. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP#22\n\nS. 11th street, west side, Bainbridge street to Fitzwater street\n\nSection 3. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#22/23\n\nKimball street, north side, S. 11th street to S. 12th street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e99c8b8870507b63ff50545e4b64255ecddc972680ff0fed6096b2215beb3a6f"
+}

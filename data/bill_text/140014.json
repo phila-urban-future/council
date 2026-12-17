@@ -1,0 +1,37 @@
+{
+ "file_number": "140014",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/8/2014",
+ "title": "Amending Title 2 of The Philadelphia Code to provide for the powers and duties of the Department of Prisons created under Section 3-100 of the Home Rule Charter; and further amending Title 20 of The Philadelphia Code to provide for the salary of the Commissioner of Prisons, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1638665&GUID=99FFAB2D-B69A-472F-BAB7-821F1013F31A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14001401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3102535&GUID=A7047BCF-8181-4CB7-B819-E8F13E94A733"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "2-104",
+  "2-107",
+  "2-112"
+ ],
+ "sections_cited": [
+  "3-100"
+ ],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 2 of The Philadelphia Code to provide for the powers and duties of the Department of Prisons created under Section 3-100 of the Home Rule Charter; and further amending Title 20 of The Philadelphia Code to provide for the salary of the Commissioner of Prisons, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 2-100 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 2-100. CITY-COUNTY CONSOLIDATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 2-104. Board of Inspectors of the Philadelphia County Prison.\n\r\n\n\r\n\n(1) The Board of Inspectors of the Philadelphia County Prison is abolished.\n\r\n\n\r\n\n(2) All powers and duties previously exercised and performed by the {+former+} Board of Inspectors of the Philadelphia County Prison are transferred to [the Board of Trustees of Philadelphia Prisons.] {+the Department of Prisons.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 2-107. [Board of Trustees of Philadelphia Prisons.\n\r\n\n\r\n\n(1) There is hereby created a Board of Trustees of Philadelphia Prisons which shall be a departmental board attached to the Department of Public Welfare. It shall consist of seven persons appointed by the Mayor and shall be organized and shall function as other departmental boards under the Charter.\n\r\n\n\r\n\n(2) The Board of Trustees of Philadelphia Prisons shall exercise all the powers and perform all the duties previously exercised and performed by the Board of Inspectors of the Philadelphia County Prisons.] {+Reserved.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 2-112. City Commissioners.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(5) The following powers, duties and functions of the office of the City Commissioners are transferred as follows:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) All matters relating to payment to the Commonwealth for the care of prisoners, to the Department of [Public Welfare;] {+Prisons;+}\n\r\n\n\r\n\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall be effective upon approval by the voters, at the Special Election of November 4, 2014, of the amendment to The Philadelphia Home Rule Charter proposed in Resolution 140035.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0e4668ae4907fdea96fb16d7a3ff2106a6ce9c152aa537af80cc76b5c56c27df"
+}

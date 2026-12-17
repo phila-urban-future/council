@@ -1,0 +1,34 @@
+{
+ "file_number": "080104",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to the Philadelphia Home Rule Charter to create an independent Police Advisory Commission and provide for its funding, and to empower Council to provide by ordinance for the appointment, powers and duties of such Commission, and providing for the submission of the proposed amendment to the qualified electors of the City of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232317&GUID=BA20E6DA-8831-4252-BA98-BD49E499C2CD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 08010400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196973&GUID=E4B7C3AE-6DCA-47AD-8981-88A72391D12E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "2-300",
+  "3-100",
+  "3-807"
+ ],
+ "sections_cited": [
+  "8-409"
+ ],
+ "n_additions": 13,
+ "n_deletions": 1,
+ "italic_runs": 23,
+ "strike_runs": 0,
+ "markup": "Title\n\nProposing an amendment to the Philadelphia Home Rule Charter to create an independent Police Advisory Commission and provide for its funding, and to empower Council to provide by ordinance for the appointment, powers and duties of such Commission, and providing for the submission of the proposed amendment to the qualified electors of the City of Philadelphia.\n\nBody\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to the Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now, therefore,\n\n{+RESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA,+}\n\nTHAT the following amendment to the Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the qualified electors of the City of Philadelphia on an election date designated by ordinance:\n\nARTICLE II – LEGISLATIVE BRANCH\n\n* * *\n\nCHAPTER 3\n\nLEGISLATION\n\n* * *\n\n§2-300. The Annual Operating Budget Ordinance.\n\n* * *\n\n(4) In every annual operating budget ordinance:\n\n* * *\n\n{+(f) The amount appropriated to the Police Advisory Commission shall be adequate to enable the Commission to perform its powers and duties. Should the Council fail to make an adequate appropriation to the Police Advisory Commission, the Commission may petition any Court of Common Pleas of Philadelphia County for a mandamus to the Council to perform its duty under this section.+}\n\n* * *\n\nARTICLE III - EXECUTIVE AND ADMINISTRATIVE BRANCH –\n\nORGANIZATION\n\n* * *\n\nCHAPTER 1\n\nOFFICERS, DEPARTMENTS, BOARDS,\n\nCOMMISSIONS AND OTHER AGENCIES\n\n§3-100. Executive and Administrative Officers, Departments, Boards, Commissions and Agencies Designated. The executive and administrative work of the City shall be performed by:\n\n* * *\n\n(e) The following independent boards and commissions, which, except for the Board of Trustees of the Free Library of Philadelphia, are hereby created:\n\n* * *\n\nZoning Code Commission[.]; and\n\n{+Police Advisory Commission.+}\n\n* * *\n\nCHAPTER 8\n\nINDEPENDENT BOARDS AND COMMISSIONS\n\n* * *\n\n{+§3-807. Police Advisory Commission.+}\n\n{+(a) Council shall have the power by ordinance to provide for the appointment, powers and duties of an independent Police Advisory Commission (“Commission”).+}\n\n{+(b) The powers and duties which Council shall assign to the Commission shall include, but are not limited to, the following:+}\n\n{+(1) Advising the Managing Director and the Police Commissioner on policies and actions of the Police Department, with the purpose of improving the ability of Police personnel to carry out their duties and improving the relationship between the Police Department and the community.+}\n\n{+(2) Reviewing the performance of the Police Department in individual incidents, whether in response to complaints filed by individuals or otherwise.+}\n\n{+(3) Conducting hearings and investigations into actions of the Police Department, with full access to interview Police Department personnel and to review relevant documents, and with the power to issue subpoenas to the full extent authorized by §8-409.+}\n\n{+(4) Retaining its own legal counsel, either as employees or by contract.+}\n\n{+(c) All employees within the Executive and Administrative branch shall fully cooperate with the Commission by promptly producing any documents and any other information that the Commission may request, and by making themselves available, on request of the Commission, to meet with and be interviewed by the Commission or its representatives, and to testify before the Commission.+}\n\n{+(d) Council shall by ordinance provide for the confidentiality of documents obtained by the Commission, of the information those documents contain, and of the findings of the Commission.+}\n\n{+(e) Council shall by ordinance require the Managing Director, Police Commissioner or other officials in the Executive and Administrative branch to respond in writing to recommendations of the Commission.+}\n\nEnd\n\n--",
+ "certified_version": "",
+ "sha256": "dfb7a86cbb4de6a457f700ada932574daec84f19d5e629693a67fa912a6683d2"
+}

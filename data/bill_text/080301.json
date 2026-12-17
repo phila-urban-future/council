@@ -1,0 +1,30 @@
+{
+ "file_number": "080301",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2008",
+ "title": "Amending Section 9-613 of The Philadelphia Code, entitled \"Junk Dealers,\" by prohibiting junk dealers from transacting business with respect to certain items, making certain technical changes and providing for penalties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232515&GUID=B25ACF1F-E983-4BD8-B9B0-46389431D6CE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08030100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197333&GUID=24CB3FFF-D545-4DCF-B82E-107A9017B466"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-613"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-613 of The Philadelphia Code, entitled Junk Dealers, by prohibiting junk dealers from transacting business with respect to certain items, making certain technical changes and providing for penalties, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-613 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-613. Junk Dealers.\n\r\n\n\r\n\n(1) Definitions.\n\r\n\n\r\n\n(a) * * *\n\r\n\n\r\n\n{+(b) Utility cover. A cover made of metal or similar material that secures an area on the street or sidewalk in connection with gas, electric, water or other utility service.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(3) Prohibited Conduct. No junk dealer shall handle, store, buy, sell, sort, pick or otherwise process any utility cover.+}\n\r\n\n\r\n\n[(3)] {+(4) Penalties and Cease Operations Orders.+} * * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n_______________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cdb4a441f6b5db1cb2eecfd71894764e32965fb6658b28d32b5b561a32d6cfe1"
+}

@@ -1,0 +1,39 @@
+{
+ "file_number": "240302",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/23/2024",
+ "title": "Establishing a no parking regulation on the south side of Wises Mill Road between Henry Avenue and Forbidden Drive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6641199&GUID=82F77FFB-E5E6-40D2-AECB-6491C4AD41E8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24030200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12872337&GUID=6B5AE22C-C5D9-4FD3-9B66-BC089C09FCF8"
+  },
+  {
+   "name": "Bill No. 24030201, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12948237&GUID=C2C50DE9-759A-4044-9C8A-A4A72B3778F0"
+  },
+  {
+   "name": "CertifiedCopy24030201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13023619&GUID=07FBF3D9-0436-4991-8343-F3B53E0F2595"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no parking regulation on the south side of Wises Mill Road between Henry Avenue and Forbidden Drive.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: The following no parking regulation is hereby established:\n\nNO PARKING ANYTIME\n\nOn the south side of Wises Mill Road between Henry Avenue and Forbidden Drive.\n\nSECTION 2: This Ordinance will take effect upon postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "e013267b13fdbd0bb81b34673d927ede390f6298fa39ccb1f21c94750d97619b"
+}

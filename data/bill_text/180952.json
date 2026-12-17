@@ -1,0 +1,32 @@
+{
+ "file_number": "180952",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2018",
+ "title": "Establishing parking regulations in the vicinity of: Fitzwater street and S. 23rd street; Fitzwater street and S. 12th street; Carpenter street and S. 18th street; Christian street and Grays Ferry avenue; Christian street and S. 20th street; Christian street and Grays Ferry avenue; Christian street and S. 20th street; Christian street and S. 21st street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3710613&GUID=8CFD2A1C-2886-4F9A-B77D-C57E16347F42&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18095200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6701946&GUID=B7D99A97-DD52-477D-83B9-799F861A84FA"
+  },
+  {
+   "name": "CertifiedCopy18095200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6923989&GUID=3E55CE8D-A338-4EBE-9C9D-6DCE47778D3A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Fitzwater street and S. 23rd street; Fitzwater street and S. 12th street; Carpenter street and S. 18th street; Christian street and Grays Ferry avenue; Christian street and S. 20th street; Christian street and Grays Ferry avenue; Christian street and S. 20th street; Christian street and S. 21st street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 10:00 P.M.\n\nMonday - Saturday\n\nExcept RPP #1\n\nFitzwater street, both sides, S. 23rd street to Grays Ferry avenue\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 10:00 P.M.\n\nMonday - Friday\n\nExcept RPP #22\n\nFitzwater street, both sides, S. 12th street to S. 13th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 10:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #1\n\nCarpenter street, both sides, S. 18th street to S. 19th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n7:00 A.M. to Midnight\n\nMonday - Friday\n\nExcept RPP #1\n\nChristian street, both sides, Grays Ferry avenue to Taney street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to Midnight\n\nMonday - Sunday\n\nExcept RPP #1\n\nChristian street, both sides, S. 20th street to S. 21st street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 10:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #1\n\nChristian street, both sides, S. 21st street to S. 22nd street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "56a6aaa774f9fd54c2fb9a48e3fb395d05bfd0d4eb597ffd2c078a733fc0ddca"
+}

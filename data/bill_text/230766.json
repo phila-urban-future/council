@@ -1,0 +1,31 @@
+{
+ "file_number": "230766",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Amending Bill No. 230145, entitled “An Ordinance To adopt a Fiscal 2024 Capital Budget,” by revising various appropriation amounts and totals, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6401081&GUID=CFB2D180-E411-4B29-87C5-A3560CE5CE6D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy23076601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12561830&GUID=9DEF555E-1279-483C-9644-78797A371AD9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 1,
+ "strike_runs": 1,
+ "markup": "Title\n\nAmending Bill No. 230145, entitled “An Ordinance To adopt a Fiscal 2024 Capital Budget,” by revising various appropriation amounts and totals, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Bill No. 230145, entitled “An Ordinance To adopt a Fiscal 2024 Capital Budget” (approved June 23, 2023), is hereby amended as reflected in the attached pages of such ordinance, with deletions shown in [-Strikethrough-] and additions shown in Bold.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7b296c17c45561a5025fdd113c5f100ca6f3875a019a901b5f99046f2026b91d"
+}

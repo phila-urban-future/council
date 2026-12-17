@@ -1,0 +1,31 @@
+{
+ "file_number": "110440",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" by adding a new Chapter, entitled \"Bicycle Lanes,\" requiring the designation of bicycle lanes by ordinance, adding definitions to Section 12-102, and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235477&GUID=7F6BF5A7-BF70-411A-AF46-82D61C1A9EF2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11044000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202015&GUID=14F74102-7BCB-4DC3-A05C-78469083BE13"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-102",
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 1,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, entitled Traffic Code, by adding a new Chapter, entitled Bicycle Lanes, requiring the designation of bicycle lanes by ordinance, adding definitions to Section 12-102, and making certain technical changes, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE.\n\r\n\n\r\n\nCHAPTER 12-100. GENERAL PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-102. Definitions.\n\r\n\n\r\n\nIn this Title the following definitions apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(1.1) Bicycle Lane. The portion of a street set aside exclusively for bicycle travel.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 12-700. [RESERVED] {+BICYCLE LANES.+}\n\r\n\n\r\n\n{+§ 12-701. Designation of Bicycle Lanes.+}\n\r\n\n\r\n\n{+(1) No bicycle lane shall be designated upon any street except for bicycle lanes listed in subsection (2) of this Section.+}\n\r\n\n\r\n\n{+(2) A bicycle lane shall be designated upon the following streets and shall be installed in a manner consistent with PennDOT regulations:+}\n\r\n\n\r\n\n{+(a) (Reserved)+} * * *\n\r\n\n\r\n\n{+(3) Any bicycle lane lawfully in existence prior to the date this Section was added to the Code may continue in existence until otherwise determined by the Department of Streets.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n_______________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "821fee5b98a3bd6a66e23f1d212bfccd26217d83b82a9da11c87c266e8cbae5c"
+}

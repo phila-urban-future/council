@@ -1,0 +1,28 @@
+{
+ "file_number": "090024",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/2/2009",
+ "title": "Establishing a parking regulation on Packer avenue, north side, 16th street to 17th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233210&GUID=56034042-53A7-43D6-AADC-F213BEFDDC22&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09002400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197893&GUID=CBD601D7-47C3-446D-8BEB-6551BA5336F7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Packer avenue, north side, 16th street to 17th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nPacker avenue, north side, 16th street to 17th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1679bbd86667b9d841606b182ef677abe3dc63e2f3d941dfa49a3c59934be628"
+}

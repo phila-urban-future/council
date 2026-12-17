@@ -1,0 +1,32 @@
+{
+ "file_number": "240188",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2024",
+ "title": "Establishing parking regulations in the vicinity of: Montrose street between S.7th street and S. 8th street; Montrose street between S. 9th street and S. 10th street; Montrose street between S. 10th street and S. 11th street; Beulah street between Montrose street and Carpenter street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6575501&GUID=E68B85BD-C390-4953-A1B3-469989BE6CED&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24018800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12769431&GUID=D846263C-4579-488B-8BD8-9FEC0D19B90E"
+  },
+  {
+   "name": "CertifiedCopy24018800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12913627&GUID=69DC51C9-2584-4309-A83E-97CE7DAB925C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Montrose street between S.7th street and S. 8th street; Montrose street between S. 9th street and S. 10th street; Montrose street between S. 10th street and S. 11th street; Beulah street between Montrose street and Carpenter street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 10:00PM\n\nMonday - Saturday\n\nExcept RPP#22\n\nMontrose street, north side, S. 10th street to S. 11th street\n\nSECTION 2. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#22\n\nMontrose street, north side, S. 8th street to S. 7th street\n\nSECTION 3. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#22\n\nBeulah street, west side, Montrose street to Carpenter street\n\nSECTION 4. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n6:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#22\n\nMontrose street, south side, S. 9th street to S. 10th street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "9caf81d3b12e3f9b5476ded1c77969907167117df26ba51653f07895fb141dce"
+}

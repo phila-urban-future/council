@@ -1,0 +1,32 @@
+{
+ "file_number": "210929",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2021",
+ "title": "Establishing parking regulations in the vicinity of: Day street and Wildey street; Thompson street and Columbia avenue; Oxford street and Belgrade street; E. Montgomery street and Thompson street; Columbia avenue and Belgrade street; Crease street and Thompson street; Belgrade street and Oxford street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5219267&GUID=AEBBCB18-315E-425D-97B8-FC056735138C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21092900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10235109&GUID=D736DCD8-50DC-485E-8DCA-A5DE2952ABD8"
+  },
+  {
+   "name": "CertifiedCopy21092900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10429721&GUID=FBB660AC-0EB0-4956-A3E1-DE417EBE62D9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Day street and Wildey street; Thompson street and Columbia avenue; Oxford street and Belgrade street; E. Montgomery street and Thompson street; Columbia avenue and Belgrade street; Crease street and Thompson street; Belgrade street and Oxford street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #10/25\n\nDay street, west side, Wildey street to Girard avenue.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nThompson street, both sides, Columbia avenue to Frankford avenue.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nOxford street, south side, Belgrade street to Thompson street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nE. Montgomery street, both sides, Thompson street to Belgrade street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nColumbia avenue, both sides, Belgrade street to Thompson street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nCrease street, west side, Thompson street to Belgrade street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP #25\n\nBelgrade street, south side, Oxford street to Columbia avenue.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "e93ebd924f85bfc795a11f67b56e9ebfda7c5a9c496372e05be6dfd421899c29"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "250721",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts,” by amending Section 14-515, entitled “Northeast Overlay District,” and making related changes all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7658559&GUID=2CE00560-25DE-41A0-8F27-8336109D5D9A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25072100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14782356&GUID=EE44694D-108A-4EA1-A73A-A94816928F40"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-515"
+ ],
+ "sections_cited": [
+  "14-500"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts,” by amending Section 14-515, entitled “Northeast Overlay District,” and making related changes all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n§ 14-515. /NE, Northeast Overlay District.\n\n* * *\n\n(2) Use Regulations.\n\n* * *\n\n{+(e) Personal Care Home and Group Living uses are prohibited in RSD-1, RSD-2, RSD-3, RSA-1, RSA-2, RSA-3, RSA-4, RSA-5, RSA-6, AND RTA-1 districts.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "77bbe7591b31b29a6e49339740780ecf795f2d5ffb18f39959acb6499a378221"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "050829",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2005",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Wachovia Bank, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229657&GUID=57F89734-E0A2-4AA2-A98D-0E9919C0916F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05082900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194293&GUID=1BE52B5E-CB40-4F3F-850F-ECE8CBC04B0B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 5,
+ "strike_runs": 2,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by amending Section 19-201, entitled City Depositories, by authorizing the City Treasurer to deposit funds in Wachovia Bank, under certain terms and conditions.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nSection 19-201. City Depositories.\n\r\n\n\r\n\r\n\nPursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(a) [-First Union National Bank-] {+Wachovia Bank+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[-Strikethrough-] indicates matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ba3b48228f12a6dd9bf0dec24ce3f20e60dfa741f128885f6e3c6079277ee2e5"
+}

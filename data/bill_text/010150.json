@@ -1,0 +1,28 @@
+{
+ "file_number": "010150",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2001",
+ "title": "Establishing a parking regulation on the 5800 block of Rising Sun avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225405&GUID=10EB173B-18B9-4303-AD08-BCF16DF7A97A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01015000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198440&GUID=0F58B195-AA8D-4509-8C21-DF94A317B684"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on the 5800 block of Rising Sun avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n\r\n\n9:00 AM -- 6:00 PM\n\r\n\n(Except Sunday)\n\r\n\n\r\n\n5800 block of Rising Sun avenue, from Cheltenham avenue to VanKirk avenue, both sides.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "73ac47d6a00d151002d103331835d8bd1fcff5b8e6f774dbb10a052f3d3cedd4"
+}

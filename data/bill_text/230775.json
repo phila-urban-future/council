@@ -1,0 +1,30 @@
+{
+ "file_number": "230775",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Authorizing the plotting upon City Plan Nos. 157 and 226 of two certain drainage areas, located on either side of Erie Avenue between Third Street and Lawrence Street, and the relocation of portions of the curblines of said Erie Avenue, all in order to conform with conditions established by the Commonwealth of Pennsylvania.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6401090&GUID=0AC0B057-04B7-4B71-899C-FD92C65C30F7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy23077500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12552347&GUID=63C0F2D7-E744-49B7-AFC7-92C829BBF407"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-402"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the plotting upon City Plan Nos. 157 and 226 of two certain drainage areas, located on either side of Erie Avenue between Third Street and Lawrence Street, and the relocation of portions of the curblines of said Erie Avenue, all in order to conform with conditions established by the Commonwealth of Pennsylvania.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 11-402 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized to plot upon City Plan Nos. 157 and 226 two certain drainage areas, located on either side of Erie Avenue between Third Street and Lawrence Street, and to relocate portions of the curblines of said Erie Avenue, all in order to conform with conditions established by the Commonwealth of Pennsylvania Department of Transportation.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "cc0dfa8292c3406c00393ed6c9eb4deb7492a36d4fe8fd9a31bddbb7d6ae40a9"
+}

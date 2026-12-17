@@ -1,0 +1,30 @@
+{
+ "file_number": "090163",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 1-112 of The Philadelphia Code, entitled \"Notices of Violation,\" by authorizing duly designated employees of the Philadelphia Parking Authority (\"Authority\") to issue notices of violation to enforce provisions of The Philadelphia Code or regulations adopted thereunder, and delegating to the Authority the power to carry out such function, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233349&GUID=A5ADD5F0-E6D3-483B-AFCB-B48E5AB3998D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09016300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197779&GUID=F138DB4A-DC1D-482C-8D29-32CF1F59A593"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "1-112"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 1-112 of The Philadelphia Code, entitled Notices of Violation, by authorizing duly designated employees of the Philadelphia Parking Authority (Authority) to issue notices of violation to enforce provisions of The Philadelphia Code or regulations adopted thereunder, and delegating to the Authority the power to carry out such function, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 1-112 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§1-112. Notices of Violation.\n\r\n\n(1) For the purposes of enforcing any provision of the Code, or any regulation adopted under any provision of the Code, notices of violation may be issued by police officers or any other person authorized to enforce ordinances. {+An employee of the Philadelphia Parking Authority (Authority) shall be considered to be a person authorized to enforce ordinances for purposes of this Section or any other Section of this Code, if such employee has been duly designated by the Authority to perform such duty, and the City hereby delegates to the Authority the power to carry out such function.+}\n\r\n\n* * *\n\r\n\nSECTION 2. This Ordinance shall take effect upon the enactment of authorizing legislation by the General Assembly.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "47ae5e7e3761f0ceb9216da21c0cbae43142edca3f3ad0d081a434a4953b49b6"
+}

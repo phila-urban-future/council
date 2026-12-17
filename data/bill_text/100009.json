@@ -1,0 +1,30 @@
+{
+ "file_number": "100009",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/11/2010",
+ "title": "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates and credits for the business privilege tax, by amending the credit for contributions to community development corporations to allow a business that terminated a contribution agreement to remain eligible for future tax credits under the provision that permits two businesses to apply jointly for the tax credit, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234151&GUID=4804A4BD-842F-4B66-B45B-7C4486D4E34D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10000900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201119&GUID=DD28D9BF-5FDF-4B67-A04E-111615000F5D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-2604 of The Philadelphia Code, relating to tax rates and credits for the business privilege tax, by amending the credit for contributions to community development corporations to allow a business that terminated a contribution agreement to remain eligible for future tax credits under the provision that permits two businesses to apply jointly for the tax credit, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-2604 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n* * *\n\r\n\n\r\n\n(6) Credit for Contributions to Community Development Corporations.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(e) Subject to the provisions of subsection (6)(f), a business may terminate its contribution agreement with the City at any time. A business that terminates a contribution agreement will not lose any tax credits it has taken for contributions made under the contribution agreement, but the business will not be eligible to apply for any future tax credits under this subsection {+except as one of two businesses applying jointly for the tax credit under the provisions of subsection (6)(f)+}. If a business terminates its contribution agreement, a new business may apply to receive tax credits under this subsection, provided that such tax credits shall be limited to the number of years that were remaining on the terminating business' contribution agreement, and further provided that the new business must enter into a contribution agreement with the City under which it agrees to make contributions of $100,000 per year to the same Qualifying CDC which was the recipient under the terminating business' contribution agreement, and for the number of years that remained under that agreement.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "c4210183c6e5cc4fbd98e19327ad2713c3b6fe36db5393d46acd91e5d890bbeb"
+}

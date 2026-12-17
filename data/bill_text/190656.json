@@ -1,0 +1,32 @@
+{
+ "file_number": "190656",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2019",
+ "title": "Establishing parking regulations in the vicinity of: Dickinson street from Moyamensing avenue to S. 5th street; Greenwich street from S. 6th street to S. 4th street; Wharton street and S. Front street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133869&GUID=32D51826-F555-4635-9A07-C5C67511C1F5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19065600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712253&GUID=F5562D55-19BE-4067-8084-58A7BFCAAA9F"
+  },
+  {
+   "name": "CertifiedCopy19065600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7836767&GUID=697A0405-EE7B-408D-A779-E48E0B2725D8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Dickinson street from Moyamensing avenue to S. 5th street; Greenwich street from S. 6th street to S. 4th street; Wharton street and S. Front street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#33\n\nDickinson street, both sides, S. 4th street to Moyamensing avenue.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 33\n\nDickinson street, both sides, S. 4th street to S. 5th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 33/23\n\nGreenwich street, north side, S. 5th street to S. 6th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#33\n\nGreenwich street, north side, S. 4th street to S. 5th street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 33\n\nWharton street, both sides, S. Front street to Hancock street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "651a4e38f48d499b703dccfc31d44cea7d7b7f6d1bc967eb435ee17edb4735f6"
+}

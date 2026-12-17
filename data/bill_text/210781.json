@@ -1,0 +1,32 @@
+{
+ "file_number": "210781",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/2/2021",
+ "title": "Establishing parking regulations in the vicinity of: Franklin street and Ritner street; S. 10th street and Mifflin street; Mifflin street and S. 9th street; Dudley street and S. 10th street; Mckean street and S. 9th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5153264&GUID=60087EDC-99D3-4F7E-AA3C-C953BAF1A016&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21078100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9866042&GUID=8EC74B43-592F-4492-BFD2-F3C982A18B2E"
+  },
+  {
+   "name": "CertifiedCopy21078100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10364316&GUID=3B2BB4E4-1406-4D0C-93F1-87C96D3AFEA4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Franklin street and Ritner street; S. 10th street and Mifflin street; Mifflin street and S. 9th street; Dudley street and S. 10th street; Mckean street and S. 9th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n9:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #24\n\nFranklin street, east side, Ritner street to Wolf street.\n\nSECTION 2 The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 8:00 P.M.\n\nMonday - Friday\n\nExcept #24\n\nS. 10th street, both sides, Mifflin street to McKean street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 12:00 A.M.\n\nMonday - Friday\n\nExcept #24\n\nMifflin street, both sides, S. 9th street to S. 10th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #24\n\nDudley street, south side, S. 10th street to S. 9th street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #24\n\nMckean street, both sides, S. 9th street to S. 10th street.",
+ "certified_version": "0",
+ "sha256": "ecf2b4c314ca02cde34c62992493c735f107dd385605197a2d5ddac9e5e41f8c"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "020357",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2002",
+ "title": "Authorizing the installation of stop signs on Krewstown road at the intersection of Layton road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226373&GUID=AC3582E5-C7A2-43D7-935D-184E0F9D611E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02035700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198744&GUID=6BBFB4A7-6B58-4E23-844A-A434F52946CD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of stop signs on Krewstown road at the intersection of Layton road.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Stop signs shall be placed and maintained at the following location in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) on Krewstown road at the intersection of Layton road.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "454f9ef468a4ffff73a6210d5d432f5b5832e5eb1eb70815f164a275d090bb91"
+}

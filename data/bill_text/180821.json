@@ -1,0 +1,30 @@
+{
+ "file_number": "180821",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 22-310 of The Philadelphia Code, entitled \"Deferred Retirement Option Plan (DROP),\" with respect to eligibility of new employees, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3682216&GUID=5ADB3E16-DB0D-45EB-B528-857492D38525&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18082100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6646112&GUID=D3764973-0609-4780-B628-D729B97F120D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 22-310 of The Philadelphia Code, entitled “Deferred Retirement Option Plan (DROP),” with respect to eligibility of new employees, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 22-310 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 22-310. Deferred Retirement Option Plan (DROP).\n\n* * *\n\n(4) Eligibility. * * *\n\n{+(b) Eligibility of new employees. No employee first hired or appointed on or after the date set forth below shall be eligible to participate in the DROP. This provision shall be applicable as follows:+}\n\n{+(.1) With respect to employees not represented by a union, on or after January 1, 2019.+}\n\n{+(.2) With respect to employees represented by a union, on or after certification by the City Solicitor to the Chief Clerk and the executive director of the Board that such union has accepted the non-eligibility of new employees or that applicable State law allows the imposition of this provision without union acceptance.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1d972098c3f25e776614fd14b9737c7136b9a3cadbcc81363c87e5ecca191210"
+}

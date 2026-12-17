@@ -1,0 +1,34 @@
+{
+ "file_number": "051066",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/25/2006",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Section 22-105(9) relating to the definition of \"compensation,\" and repealing a previous ordinance that added the language now to be deleted, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229894&GUID=E9E11A1D-5606-4208-A149-505179E687FA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "0",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05106600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194758&GUID=569F5718-4A76-4F1A-97E7-3FC3319190BF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-105"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 2,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 22 of The Philadelphia Code, entitled Public Employees Retirement Code, by amending Section 22-105(9) relating to the definition of compensation, and repealing a previous ordinance that added the language now to be deleted, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 22 of The Philadelphia Code, entitled Public Employees Retirement Code, is hereby amended as follows:\n\r\n\n\r\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE\n\r\n\n\r\n\nCHAPTER 22-100. GENERAL PROVISIONS\n\r\n\n* * *\n\r\n\n\r\n\n§22-105. Definitions.\n\r\n\n* * *\n\r\n\n\r\n\n(9) Compensation.\n\r\n\n* * *\n\r\n\n(b) In cases where the City is ordered to pay a fee by state legislation, a court, or a court's delegate, the fee [is not] may be included in the compensation calculation, provided that the burden of proving the amount of any such fees paid is on the employee, and subject to compliance with any regulations by the Board of Pensions and Retirement. For example, transcript fees [are not] may be included in the compensation of a court stenographer. The Board shall, by regulation, provide for any requirements for proof of fees paid, such as deadlines and type of documents acceptable as form of proof and payment of applicable employee contributions. Under no circumstances shall the Board be required to accept proof of transcript fees and adjust pension amount for an employee after the effective date of the employee's retirement, nor after any deadline set forth in regulations adopted by the Board.\n\r\n\n\r\n\nSECTION 2. Repealer. To the extent that it is inconsistent with Section 1 of this ordinance, the Ordinance of May 7, 1981 (Bill No. 612), amending Section 201.1(aa)(1) of the Retirement System Ordinance, is hereby repealed.\n\r\n\n\r\n\nSECTION 3. Effective Date. This Ordinance shall be effective immediately.\n\r\n\n\r\n\nExplanation:\n\r\n\nUnderlining indicates new matter added.\n\r\n\n[Brackets] indicate matter to be deleted.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c427264a7d22f2a57398dc4af3a9c385a7d1bc5b42b1d8f43a855f7653ccf82d"
+}

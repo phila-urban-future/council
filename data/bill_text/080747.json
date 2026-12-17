@@ -1,0 +1,30 @@
+{
+ "file_number": "080747",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 17-107 of The Philadelphia Code, entitled \"Contractors: Labor-Management Relationships,\" to transfer certain occupational classifications from the definition of Service Contracts to the definition of building or construction work, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232963&GUID=9968A84B-6960-4317-BB99-3604860E1905&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08074700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197486&GUID=46AFE0B8-8238-406D-B3C2-E90917F97439"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-107"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Arial;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 17-107 of The Philadelphia Code, entitled Contractors: Labor-Management Relationships, to transfer certain occupational classifications from the definition of Service Contracts to the definition of building or construction work, all under certain terms and conditions.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\r\n\nSECTION 1. Section 17-107 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§17-107. Contractors: Labor-Management Relationships.\n\r\n\n\r\n\n(1) Definitions. In this section, the following definitions apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) City-Work. All building or construction work under a contract with the City, for compensation that exceeds two thousand dollars ($2000), including repair, alteration and remodeling done on behalf of the City under a contract awarded by the City; and all offsite fabrication of sheet metal ducts or similar sheet metal products for heating, ventilating, and air-conditioning systems produced as non-standard items for such work{+; and including all demolition, stucco and roof capping+}; and all other non-professional service contracts with the City for compensation that exceeds two hundred thousand dollars ($200,000), including building service contracts except that such contracts need only exceed one hundred thousand dollars ($100,000).\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(h) Service Contracts. Contracts for the provision of the following services only: landscaping; building care and maintenance; custodial/janitorial housekeeping; security guard service; [demolition;] snow removal; [stucco; roof capping;] furniture moving; locking systems and repairs; mechanical/HVAC maintenance and repairs; elevators, escalators, and electrical maintenance and repair.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n[brackets] indicate matter deleted\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "62718edc512584da6317c945aaae0b2dc52ff9972ebddfbf4dfefe9a6d648766"
+}

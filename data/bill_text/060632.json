@@ -1,0 +1,34 @@
+{
+ "file_number": "060632",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2006",
+ "title": "Amending Section 9-212 of The Philadelphia Code by prohibiting newsstands within an area bounded by Passyunk Avenue, 13th Street and Mifflin Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230705&GUID=E36C6090-4835-4FF0-8662-6E140AB346AE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06063200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195489&GUID=5F60647E-4865-406E-A7A5-CA05AF5C0D1C"
+  },
+  {
+   "name": "CertifiedCopy06063200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195722&GUID=3DB0E364-9EA3-47BD-9C4F-77224BF7FA63"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-212 of The Philadelphia Code by prohibiting newsstands within an area bounded by Passyunk Avenue, 13th Street and Mifflin Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-212 of The Philadelphia Code, relating to Newsstands is amended to read as follows:\n\r\n\n\r\n\n§9-212. Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Location of Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(e) There shall be no newsstand in the following locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.7) within the area bounded by Passyunk Avenue, 13th Street and Mifflin Street, including both sides of Passyunk Avenue and Mifflin Street. This location shall be exempt from the provisions of subsection 9-212(4)(f).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d03580bab8a4e15554cf35608021c316ab4eb9d859b4fe8c537c1f5034f0784d"
+}

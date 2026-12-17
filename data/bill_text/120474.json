@@ -1,0 +1,30 @@
+{
+ "file_number": "120474",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-3100, entitled \"Attorney Fees in Collection Matters; Retention of Private Attorneys,\" by giving the office of the Inspector General jurisdiction over delinquent accounts suspected of involving fraud or tax evasion, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236427&GUID=BD697282-D47C-4F66-94FC-DB22E26269C6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12047400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202839&GUID=E586C6A6-7072-4A59-916B-DA3332BD0CBF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-3102"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-3100, entitled Attorney Fees in Collection Matters; Retention of Private Attorneys, by giving the office of the Inspector General jurisdiction over delinquent accounts suspected of involving fraud or tax evasion, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-3100 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-3100. ATTORNEY AND OTHER COLLECTION FEES IN COLLECTION MATTERS; {+OFFICE OF THE INSPECTOR GENERAL JURISDICTION OVER DELINQUENT ACCOUNTS SUSPECTED OF INVOLVING FRAUD OR TAX EVASION;+} RETENTION OF PRIVATE ATTORNEYS AND OTHER COLLECTORS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-3102. {+Office of the Inspector General Jurisdiction over Delinquent Accounts Suspected of Involving Fraud or Tax Evasion and+} Retention of Private Attorneys and Collection Agencies in Collection Matters.\n\r\n\n\r\n\n{+(1) The Office of the Inspector General shall have jurisdiction over delinquent accounts suspected of involving fraud or tax evasion. The Revenue Commissioner shall at the direction of the Inspector General refer said accounts to the Office of the Inspector General for investigation, forensic audit, collections and other appropriate enforcement actions to uncover and collect amounts owed to the City. To aid the Office of the Inspector General in discharging the responsibilities conferred herein, it shall in its discretion, retain appropriate professional service providers, including but not limited to, forensic auditors, private investigators and information technology specialists.+}\n\r\n\n\r\n\n{+(2)+} [(1)] When the Law Department retains private attorneys or collection agencies to handle to completion the collection of delinquent taxes and municipal claims, and for related matters, such contracts may be made on a contingent fee or hourly rate basis and shall be for such term and contain such conditions as the City Solicitor deems necessary or desirable in the interest of the City.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nItalics indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c6fc460c483acf5c5c019f6c381770de307840ea186417503b6809c25c08b31e"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "121035",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Orthodox Street, Garden Street, Lefevre Street, Richmond Street, Buckius Street and the Delaware River.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1264336&GUID=6791688C-A501-4D70-880E-CA42A01DC061&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "121035 Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2259954&GUID=B33D7D3C-7619-4347-9636-8A5B2F83C077"
+  },
+  {
+   "name": "Bill No. 12103500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2261654&GUID=F10EB275-1647-4546-A90F-8DA449A22256"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Orthodox Street, Garden Street, Lefevre Street, Richmond Street, Buckius Street and the Delaware River.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Orthodox Street, Garden Street, Lefevre Street, Richmond Street, Buckius Street and the Delaware River, from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "74c9b9259aacde99e051cc1da12d05299318faad07da68f1bdfc5ae93f26338a"
+}

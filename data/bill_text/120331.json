@@ -1,0 +1,30 @@
+{
+ "file_number": "120331",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding as permissible locations the southwest quadrant of Norris Square Park (the area of land bounded by west Susquehanna Avenue, north Howard Street, Diamond Street and north Hancock Street), and the sidewalk of the south side of Lehigh Avenue between North Lawrence Street and 4th Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236307&GUID=D7EBC23C-1867-4116-990F-284DD6529AC8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12033100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203032&GUID=96A13C04-0BAF-43AE-88A1-C2A3D7D3FCA5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st6 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding as permissible locations the southwest quadrant of Norris Square Park (the area of land bounded by west Susquehanna Avenue, north Howard Street, Diamond Street and north Hancock Street), and the sidewalk of the south side of Lehigh Avenue between North Lawrence Street and 4th Street, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read\n\r\n\nas follows:\n\r\n\n\r\n\n§9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n(7) Permissible Locations. Farmers' Markets at the following locations shall be permitted:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(l) The [northeast] {+southwest+} quadrant of Norris Square Park (the area of land bounded by west Susquehanna Avenue, north Howard Street, Diamond Street and north Hancock Street).\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) The sidewalk of the south side of Lehigh Avenue between North Lawrence Street and 4th Street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "98430fea442987602013398a3257a39291f7cbd52e32c32701b4f6c14aa4aaee"
+}

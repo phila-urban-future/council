@@ -1,0 +1,32 @@
+{
+ "file_number": "210930",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2021",
+ "title": "Amending Section 5 of an Ordinance (Bill No. 200423) approved November 10, 2020, entitled “An Ordinance authorizing Keystone Property Group (‘Owner’) to construct, own, and maintain a proposed exterior building ramp at 100 South Independence Mall West, Philadelphia, PA 19106 (‘Property’), all under certain terms and conditions,” by extending the period for compliance with the terms and conditions stated therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5219268&GUID=9557DDD4-E8CC-4CB0-8ED3-8C15BE85DB3E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21093000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10235110&GUID=81C44F1E-8665-4069-92F2-A42DD6C52C76"
+  },
+  {
+   "name": "CertifiedCopy21093000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10423851&GUID=8E084008-BF50-4A6E-97B0-52CDC32B2A16"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 5 of an Ordinance (Bill No. 200423) approved November 10, 2020, entitled “An Ordinance authorizing Keystone Property Group (‘Owner’) to construct, own, and maintain a proposed exterior building ramp at 100 South Independence Mall West, Philadelphia, PA 19106 (‘Property’), all under certain terms and conditions,” by extending the period for compliance with the terms and conditions stated therein.\n\nBody\n\nWHEREAS, an Ordinance (Bill No. 200423) approved November 10, 2020 was conditional upon certain requirements being complied with within one (1) year from the date of approval; and\n\nWHEREAS, it is desirable to extend the timeframe in which such requirements may be met; now, therefore,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 5 of an Ordinance (Bill No. 200423) approved November 10, 2020 is hereby amended to read as follows:\n\nSECTION 5. The permission granted to Owner to construct the Encroachment described in Section 1 shall expire without any further action by the City of Philadelphia if Owner has not entered into an Agreement and satisfied all requirements of the Agreement that are listed in Section 3 of this Ordinance [within one (1) year after this Ordinance becomes law.] {+by November 10, 2022.+}\n\nSECTION 2. This Ordinance shall not become effective unless the sum of two-hundred dollars ($200.00), toward costs thereof, is paid into the City Treasury within one-hundred twenty (120) days after this Ordinance becomes law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "dea371f94f7bd8fdd762e6f0f6a7de367a07cff2214f60ee9703b829375384a1"
+}

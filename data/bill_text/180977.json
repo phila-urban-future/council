@@ -1,0 +1,30 @@
+{
+ "file_number": "180977",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by East Luzerne Street, G Street, Erie Avenue, and Whitaker Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3716683&GUID=62860837-48EA-431B-868B-61AA772B5353&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18097700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6721202&GUID=B5B1B256-B54E-4F10-AACF-0C5B713DFEFC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by East Luzerne Street, G Street, Erie Avenue, and Whitaker Avenue.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by East Luzerne Street, G Street, Erie Avenue, and Whitaker Avenue from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "289569150d61cf4850e59bd46085249a1d547feacf140daf12cdbe5ab2566440"
+}

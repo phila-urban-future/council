@@ -1,0 +1,34 @@
+{
+ "file_number": "220420",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on Lindbergh boulevard between 58th street and 65th street; and making associated changes to lanes of travel within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5651384&GUID=FED07DCE-AE7D-4F6C-8588-C453C239891E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22042000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10897006&GUID=845B2CD5-285C-4954-A713-8B08E6D78B34"
+  },
+  {
+   "name": "CertifiedCopy22042000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246944&GUID=EF6C5961-B0EA-4A61-BCBF-EF4BB58E0DEF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on Lindbergh boulevard between 58th street and 65th street; and making associated changes to lanes of travel within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(1) A bicycle lane that requires the removal of a travel lane may be designated upon a street only when authorized by subsection (2) of this Section.\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Lindbergh boulevard, from 58th street to 65th street: One bicycle lane in each direction and the removal of a travel lane in each direction.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ffc7fcd3ae0697b6cd5303098abcda68fe7d63f9579a568a0de4e1bf5f6ddb79"
+}

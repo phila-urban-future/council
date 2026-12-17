@@ -1,0 +1,30 @@
+{
+ "file_number": "110551",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/6/2011",
+ "title": "Authorizing the revision of lines and grades on a portion of City Plan No. 278 by closing to vehicular traffic a portion of Unruh Avenue extending from a point approximately one-thousand seventy-seven feet southeast of Wissinoming Street southeastwardly to the Pierhead Line of the Delaware River, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235588&GUID=0926A771-A521-4475-8017-33299E9746BB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11055100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202245&GUID=A1FD6DE9-A624-47B3-AEFB-44D5E9A1279C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-404"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 16pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the revision of lines and grades on a portion of City Plan No. 278 by closing to vehicular traffic a portion of Unruh Avenue extending from a point approximately oneseventyseven feet southeast of Wissinoming Street southeastwardly to the Pierhead Line of the Delaware River, under certain terms and conditions.\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-404 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized to revise the lines and grades on a portion of City Plan No. 278 by closing to vehicular traffic a portion of Unruh Avenue extending from a point approximately oneseventyseven feet southeast of Wissinoming Street southeastwardly to the Pierhead Line of the Delaware River by establishing and placing on the City Plan a curbline extending across the cartway of said Unruh Avenue at the said closing point.\n\r\n\n\r\n\nSECTION 2. Confirmation of the City Plan action authorized herein shall not affect the status of Unruh Avenue as a public right-of-way and will not vacate or extinguish any rights of the public or the City in the portion of Unruh Avenue being closed other than use or access by vehicular traffic.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c0f901b86e1fcc211b5cdb6dc9a0ddc836ab64ceb67eca61c8fc5c1144523161"
+}

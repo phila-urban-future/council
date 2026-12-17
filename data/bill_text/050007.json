@@ -1,0 +1,32 @@
+{
+ "file_number": "050007",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1200 of The Philadelphia Code, entitled \"Parking Tax,\" by establishing a rate of taxation on parking transactions for Fiscal Year 2006 and thereafter and making such rate contingent on certain decreases in business privilege tax rates.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228835&GUID=1686BE6F-462E-4B4A-BBAD-BDE32EBAD9BB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05000700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193549&GUID=523171F9-7ED1-41EB-AD9C-FC4EF1B80E32"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1202"
+ ],
+ "sections_cited": [
+  "19-2604"
+ ],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1200 of The Philadelphia Code, entitled Parking Tax, by establishing a rate of taxation on parking transactions for Fiscal Year 2006 and thereafter and making such rate contingent on certain decreases in business privilege tax rates.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1200 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 19-1200. PARKING TAX.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-1202. Imposition and Rate of Tax.\n\r\n\n\r\n\n(1) * * *\n\r\n\n\r\n\n(b) There is hereby imposed upon every person parking or storing a motor vehicle in or on any parking facility in the City [on] {+between+} July 1, 1989 [and thereafter] {+and June 30, 2005, inclusive+}, a tax of fifteen percent (15%) of the amount charged for the transaction, {+and on July 1, 2005 and thereafter, a tax of twenty percent (20%) of the amount charged for the transaction,+} which tax shall be collected by the operator from the person parking or storing the vehicle, and shall be paid over to the City as provided herein.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Effective date. This Ordinance shall be effective with respect to Fiscal Year 2006 and thereafter upon the enactment of an Ordinance reducing the receipts portion of the business privilege tax set forth at Section 19-2604(1) of The Philadelphia Code to a rate of 1.50 mills for tax years 2006 and 2007.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4945dbafd5511fd6ac5c93b5aa902347c2a7316589de1c4a7106f1a0155914a5"
+}

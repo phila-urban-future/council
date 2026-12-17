@@ -1,0 +1,30 @@
+{
+ "file_number": "130273",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipts Taxes,\" by extending the duration of the Philadelphia Internship Tax Credit, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1347262&GUID=44EF2A6C-D812-464C-B299-51BE06C9EA71&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13027300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2411453&GUID=EB801D47-4885-440C-92B6-9486C100B7BA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipts Taxes,\" by extending the duration of the Philadelphia Internship Tax Credit, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(11) Philadelphia Internship Tax Credit.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Philadelphia Internship Tax Credit. For tax years 2012 [and 2013] {+through 2014+}, a business may claim a credit against business income and receipts tax liability in an amount equal to the lesser of $600 or 40 percent of the compensation paid to an intern employed by the business, as follows:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ccf0d2eb63404a293aa996b37979abe29d62080d6fe890cb1123f7e1cd265553"
+}

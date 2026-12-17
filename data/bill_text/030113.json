@@ -1,0 +1,33 @@
+{
+ "file_number": "030113",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" to add a section requiring a Zoning Board of Adjustment Certificate to operate a telemarketing business, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226970&GUID=22D2CF6D-49DC-4487-880B-ABDAB73354DD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 03011300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199351&GUID=C0EAC384-3701-460D-A562-156E11D45EAD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1605"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" to add a section requiring a Zoning Board of Adjustment Certificate to operate a telemarketing business, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is amended as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§14-1605.1 Telemarketing Businesses.+}\n\r\n\n\r\n\n{+(1) At any location where the operation of a telemarketing business is otherwise permitted by this Code, no person shall establish, maintain or operate a telemarketing business, as that term is defined in Section 2 of the Telemarketing Registration Act, Act of December 4, 1996, P.L. 911, No. 147, without first obtaining a Zoning Board of Adjustment Certificate.+}\n\r\n\n\r\n\n{+(2) This Section shall not apply to:+}\n\r\n\n\r\n\n{+(a) any person excluded from the registration requirement of Section 3(a) of the Telemarketing Registration Act;+}\n\r\n\n\r\n\n{+(b) any Charitable Organization, as that term is defined under Section 3 of The Solicitation of Funds for Charitable Purposes Act, Act of December 19, 1990, P.L. 1200, No. 202; or+}\n\r\n\n\r\n\n{+(c) any organization specifically excluded from the definition of Charitable Organization in Section 3 of The Solicitation of Funds for Charitable Purposes Act, Act of December 19, 1990, P.L. 1200, No. 202.+}\n\r\n\n\r\n\n{+(d) any location within the Fifth Councilmanic District.+}\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b9c01b8954da3a3455226607314608d38503205b25ecc9f5ffe5f0f259e36800"
+}

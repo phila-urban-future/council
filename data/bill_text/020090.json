@@ -1,0 +1,28 @@
+{
+ "file_number": "020090",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/4/2002",
+ "title": "Establishing a no truck parking regulation on the 8200 block of Temple road both sides, from Mt. Airy avenue to Mt. Pleasant avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226106&GUID=DE208501-AC43-496A-A1B1-AAC52EB5C0DC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02009000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198653&GUID=D54E48BB-0EC0-4265-8E55-7025C09E9F67"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on the 8200 block of Temple road both sides, from Mt. Airy avenue to Mt. Pleasant avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING\n\r\n\n\r\n\n8200 block of Temple road, both sides, from Mt. Airy avenue to Mt. Pleasant avenue\n\r\n\n\r\n\nSECTION 2. This Ordinance will take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "aa4db0a2bb10094b4c0b5bafb1caf0fbc6d3c706f95b80be079f3d4e4f1c0b1a"
+}

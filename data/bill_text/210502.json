@@ -1,0 +1,34 @@
+{
+ "file_number": "210502",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on North 13th Street, from Spring Garden Street to Green Street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4967760&GUID=C51DC215-D69E-4FBD-AC72-FABFE9C36DD4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21050200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9445506&GUID=EA1844B1-59E3-4BDD-9DF8-CF19EB43D08A"
+  },
+  {
+   "name": "CertifiedCopy21050200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9675928&GUID=2EAC1BE9-1E21-4C13-9E00-2CC1CEE7AE89"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on North 13th Street, from Spring Garden Street to Green Street; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) North 13th Street, west side, from Spring Garden Street to Green Street.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "9ed2b1526b489bf3ed699ff40e93789bbfe8b9303d845f1109fc2cf0912f3f7a"
+}

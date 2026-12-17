@@ -1,0 +1,34 @@
+{
+ "file_number": "200186",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2020",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes in the Third Council District in the vicinity of South 49th Street, from Paschall Avenue to Grays Avenue; Grays Avenue, from 49th Street to Lindbergh Boulevard; and Lindbergh Boulevard, from Grays Avenue to Elmwood Avenue; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4345797&GUID=7D5CD932-DF8B-41C0-9C40-525577F4ACB0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20018600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8158682&GUID=77C09523-C768-4F69-B010-64856375E3C0"
+  },
+  {
+   "name": "CertifiedCopy20018600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8911606&GUID=648AA3D1-D4B4-44D2-B368-D342EC2281D8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes in the Third Council District in the vicinity of South 49th Street, from Paschall Avenue to Grays Avenue; Grays Avenue, from 49th Street to Lindbergh Boulevard; and Lindbergh Boulevard, from Grays Avenue to Elmwood Avenue; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) South 49th Street, from Paschall Avenue to Grays Avenue: one bicycle lane in each direction and the removal of a parking lane, east side.+}\n\n{+(*) Grays Avenue, from South 49th Street to Lindbergh Boulevard: one bicycle lane in each direction and the removal of a parking lane, south side.+}\n\n{+(*) Lindbergh Boulevard, from Grays Avenue to Elmwood Avenue: one bicycle lane in each direction and the removal of a parking lane, south side.+}\n\nSECTION 2. All existing street specific parking regulations on the following streets are hereby terminated:\n\nSouth 49th Street, from Paschall Avenue to Grays Avenue, east side\n\nGrays Avenue, from 49th Street to Lindbergh Boulevard, south side\n\nLindbergh Boulevard, from Grays Avenue to Elmwood Avenue, south side\n\nSECTION 3. The following parking regulations are hereby established:\n\nNo Parking Any Time\n\nSouth 49th Street, from Paschall Avenue to Grays Avenue, east side.\n\nNo Parking Any Time\n\nGrays Avenue, South 49th Street to Lindbergh Boulevard, south side.\n\nNo Parking Any Time\n\nLindbergh Boulevard, Grays Avenue to Elmwood Avenue, south side.\n\nSECTION 4. This Ordinance shall take effect as follows:\n\n(a) Section 1: Immediately.\n\n(b) Sections 2 and 3: Upon replacement of parking signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4fdcd7dc09b664f6a53f26e50d1899aca0d1a9ae8717f8fccc156a4fb783be8d"
+}

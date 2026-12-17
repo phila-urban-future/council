@@ -1,0 +1,33 @@
+{
+ "file_number": "080148",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2008",
+ "title": "Amending Section 17-107 of The Philadelphia Code, entitled \"Contractors: Labor-Management Relationships,\" to change the method by which the prevailing wage and prevailing working conditions are calculated for certain occupational classifications, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232361&GUID=4F6E7D08-EE4E-4C96-BCF3-DA0D11D5B3F7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08014801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197339&GUID=7D1AA5E3-B9F9-4BD3-9859-FBAD79E34E87"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-107"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 4,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 17-107 of The Philadelphia Code, entitled “Contractors: Labor-Management Relationships,” to change the method by which the prevailing wage and prevailing working conditions are calculated for certain occupational classifications, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\nSECTION 1. Section 17-107 of The Philadelphia Code is hereby amended to read as follows:\n\n§17-107.Contractors: Labor-Management Relationships.\n\n(1) {+Definitions.+} In this section, the following definitions apply:\n\n* * *\n\n(m) Prevailing Wages.\n\n(.1) With respect to each classification of building service employee, as follows: The aggregate of (a) {+the greater of (i)+} the wage paid to the majority (more than 50 percent) of workers in the classification at similar locations in the City of Philadelphia, or, if the same wage is not paid to a majority of those employed in the classification, the average of the wages paid weighted by the total employed in the classification at similar locations; provided that the Director is authorized to determine a reasonable approximation of the foregoing[, and in doing so may, but need not, rely on] {+or (ii)+} the wages determined by the Secretary of Labor under the Service Contract Act, 41 U.S.C. § 351 or other related acts {+for that classification+}; and (b) the additional benefits, for which a monetary equivalent may be determined, and which are given building service employees pursuant to a bona fide collective bargaining agreement for such services in City of Philadelphia, or the monetary equivalent of such benefits. [Similar locations means commercial office buildings of at least 25,000 square feet and residential buildings of at least twenty-five (25) dwelling units, whether owned or rented by the occupants thereof.]\n\n* * *\n\n(.3) With respect to all other occupational classifications, as follows: The aggregate of (a) {+the greater of (i)+} the wage paid to the majority (more than 50 percent) of the workers in the classification on similar projects in the Philadelphia area, or, if the same wage is not paid to a majority of those employed in the classification, the average of the wages paid weighted by the total employed in the classification; provided that the Director is authorized to determine a reasonable approximation of the foregoing[, and in doing so may, but need not, rely on] {+or (ii)+} the wages determined by the Secretary of Labor under the Service Contract Act, 41 U.S.C. § 351 or other related acts {+for that classification+}; and (b) the additional benefits, for which a monetary equivalent may be determined, and which are given employees pursuant to a bona fide collective bargaining agreement for such service in the Philadelphia area, or the monetary equivalent of such benefits.\n\n{+(.4) With respect to the calculation of prevailing wage rates for occupational classifications defined in subsection (.2) above, the Director may ascertain and consider the wage rates and employee benefits established by collective bargaining agreements. Where such collective bargaining agreements establish a series of wage rates over multiple years, the Director shall issue a multi-year wage determination with respect to wages for the corresponding classification of employees for each year covered by the terms of the relevant collective bargaining agreements.+}\n\n* * *\n\n{+(s) Similar Locations. With respect to building service employees working primarily in commercial office buildings, all commercial office buildings of at least 25,000 square feet located in the City of Philadelphia. With respect to building service employees working primarily in residential buildings, all residential buildings of at least twenty-five (25) dwelling units located in the City of Philadelphia, whether such residential buildings are owned or rented by the occupants thereof.+}\n\n(2) Contracts.\n\n(a) The specifications for all city-work contracts shall contain a provision stating the minimum wages to be paid for each occupational classification of employees. Such minimum wages shall be the prevailing wages as defined herein for the corresponding classification of employees. {+If, prior to the execution of the city work contract, the Director has issued a multi-year wage determination for the corresponding classification of employees, the city work contract shall also contain a provision mandating that the contractor and each subcontractor shall pay each affected worker any new prevailing wage rate, as of the first date on which the new prevailing wage rate is effective.+}\n\n* * *\n\nSECTION 2. Effective Date. This ordinance shall take effect immediately upon final approval.\n\nExplanation:\n\n[brackets] indicate matter deleted\n\n{+Italics+} indicate new matter added\n\nEnd",
+ "certified_version": "",
+ "sha256": "d4323a8f317e6980836bcf2e62810f33a06cf6bf2725a16d9ac08c78ea56e7c5"
+}

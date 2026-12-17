@@ -1,0 +1,32 @@
+{
+ "file_number": "200285",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/25/2020",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2021-2026 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4432623&GUID=91D6EF04-000E-4677-9EEB-20EED0465D2E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "200285 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8292319&GUID=2CF7E451-CBA8-4A80-B587-D6B93B93CAB8"
+  },
+  {
+   "name": "CertifiedCopy20028500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8638111&GUID=963D0BE6-6DC2-47A7-83B3-2A3D620DBF86"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo adopt a Capital Program for the six Fiscal Years 2021-2026 inclusive.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. A Capital Program for the six Fiscal Years 2021 to 2026, inclusive, totaling eleven billion, two hundred and ninety million, four hundred and forty seven thousand dollars ($11,290,447,000) in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\nEnd",
+ "certified_version": "",
+ "sha256": "97bf80def025aa9230d92e54de59260eafd512bed015fc8316da4ad0bdca0f0c"
+}

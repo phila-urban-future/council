@@ -1,0 +1,33 @@
+{
+ "file_number": "080021",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/17/2008",
+ "title": "Amending Chapter 17-1300 of The Philadelphia Code, entitled \"Philadelphia 21st Century Minimum Wage Standard,\" by amending the minimum wage standard that regulates the wages employers subject to that Chapter must pay to employees covered by that Chapter, and by requiring such employers to provide certain benefits to such employees, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232234&GUID=E246F8A9-59E7-47BE-838B-AFD4F25F2CB0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08002101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197199&GUID=321E51C5-EC83-47C9-916F-6F0AE26CEF18"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1305"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 17-1300 of The Philadelphia Code, entitled Philadelphia 21st Century Minimum Wage Standard, by amending the minimum wage standard that regulates the wages employers subject to that Chapter must pay to employees covered by that Chapter, and by requiring such employers to provide certain benefits to such employees, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 17-1300 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 17-1300. PHILADELPHIA 21ST CENTURY MINIMUM WAGE {+AND BENEFITS+} STANDARD.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§17-1305. Compensation Required to be Paid to Employees.\n\r\n\n\r\n\nExcept as otherwise provided in this Chapter, an Employer subject to this Chapter shall provide its covered Employees the following minimum compensation:\n\r\n\n\r\n\n(1) Minimum Wage Standard. The Employer shall pay each Employee an hourly wage, excluding benefits, at least 150% of the federal [or state] minimum wage[, whichever is higher].\n\r\n\n\r\n\n{+(2) Minimum Benefits Standard. To the extent the employer provides health benefits to any of its employees, the Employer shall provide each full-time, non-temporary, non-seasonal covered Employee health benefits at least as valuable as the least valuable health benefits that are provided to any other full-time employees of the Employer.+}\n\r\n\n\r\n\n[(2)] {+(3)+} Additional compensation permissible. Nothing in this Chapter shall be construed to limit an employer's discretion to provide greater wages or benefits to its employees.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect July 1, 2009.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "18ae76e96107eba044ea28418057f91708f1b03ea826fd90374e87e837573bf3"
+}

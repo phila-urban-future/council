@@ -1,0 +1,33 @@
+{
+ "file_number": "171125",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/17/2018",
+ "title": "Amending Section 10-602 of The Philadelphia Code, entitled \"Smoking,\" by adding smoking restrictions at certain bus stops; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3294896&GUID=A562E896-7671-4288-9CCA-7C7822C57657&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17112501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6294881&GUID=410321D6-D3A7-4E78-B211-E959DB7AC8CC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-602"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 10-602 of The Philadelphia Code, entitled “Smoking,” by adding smoking restrictions at certain bus stops; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 10-602 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 10-602. Smoking.\n\n* * *\n\n(3) Smoking Prohibited.\n\n(a) Beginning on January 8, 2007, no person shall smoke in any of the following places, except as provided in subsection 10-602(3)(b):\n\n* * *\n\n(.2) In any vehicle of public transportation{+, in any bus stop with a roof and at least one enclosed side,+} or in any fare-paid area of commuter rail or other transit stations or terminals owned, operated or controlled by the Southeastern Pennsylvania Transportation Authority, except in an indoor area within such stations or terminals where such conduct may be specifically designated by the Authority to be permitted.\n\n* * *\n\n(5) Duties of Persons in Control of Premises.\n\n* * *\n\n{+(c) Bus stops protected under this section shall be posted with “No Smoking” signs in accordance with regulations promulgated by the City.+}\n\n____________________________\n\nExplanation:\n\n[Brackets] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d62d5bc256663495d50a068495fd3d07f77e15ca0a72449b8faec5dd2cfb01ae"
+}

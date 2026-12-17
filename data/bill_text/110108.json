@@ -1,0 +1,28 @@
+{
+ "file_number": "110108",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Tabor road, both sides, 5th street to 6th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235144&GUID=63AA9673-F5C5-4685-9834-E076DCC60B4B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11010800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201761&GUID=48E56526-2F83-457D-AC05-7EC006549740"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Tabor road, both sides, 5th street to 6th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nTabor road, both sides, 5th street to 6th street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "118871087e60b75fcad7fc52abb0ecb308a822375e730bd62b009df37ef1c806"
+}

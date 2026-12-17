@@ -1,0 +1,28 @@
+{
+ "file_number": "020474",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Establishing a parking regulation on Carlisle street, west side, Shunk street to Oregon avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226490&GUID=8EB19627-C240-42C6-ABE1-8F4DF91FA300&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02047400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198776&GUID=E738DC8E-3E82-4ED1-9200-6A8170623246"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Carlisle street, west side, Shunk street to Oregon avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nCarlisle street, west side, Shunk street to Oregon avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d74f147a49fb9e8aa2513d48913d81fdca23cdade71741c5b2adc2b49a6fda91"
+}

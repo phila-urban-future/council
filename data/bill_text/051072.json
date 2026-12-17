@@ -1,0 +1,28 @@
+{
+ "file_number": "051072",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no parking regulation on Hamilton street between 15th street and 16th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229900&GUID=8537A829-129A-4ADC-A7C5-F95545069E65&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05107200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194161&GUID=61F77B8D-26A7-4C23-9E6E-F015D0822A6D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on Hamilton street between 15th street and 16th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nNo Parking on the North side of Hamilton street between 15th street and 16th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0abc6e0f2d9b649d148c839db95b6a32701955c087c8a9b5ddee8cd3c89154e2"
+}

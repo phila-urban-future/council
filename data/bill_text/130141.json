@@ -1,0 +1,36 @@
+{
+ "file_number": "130141",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2013",
+ "title": "Amending Chapter 19-2900 of The Philadelphia Code, entitled \"Senior Citizen Special Tax Provisions,\" by providing for those circumstances where a participant in the tax freeze program authorized by that Chapter would owe less taxes as a result of a reduction in the tax rate or the assessed value of the taxpayer's property but for his or her prior enrollment in the program; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1307311&GUID=EC494B40-73D2-4029-977E-A683DC4F2226&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13014100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2550149&GUID=7F59D087-1E5A-477A-B016-35D65AB43603"
+  },
+  {
+   "name": "CertifiedCopy13014100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2550150&GUID=B402D980-A047-403A-8030-CE638C408B3E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2908"
+ ],
+ "sections_cited": [
+  "19-1301"
+ ],
+ "n_additions": 11,
+ "n_deletions": 0,
+ "italic_runs": 24,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2900 of The Philadelphia Code, entitled Senior Citizen Special Tax Provisions, by providing for those circumstances where a participant in the tax freeze program authorized by that Chapter would owe less taxes as a result of a reduction in the tax rate or the assessed value of the taxpayer's property but for his or her prior enrollment in the program; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2900 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2900. SENIOR CITIZEN SPECIAL TAX PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 19-2908. Effect of Reduction in Tax Rates or Property Assessment.+}\n\r\n\n\r\n\n{+(1) As used in this Section:+}\n\r\n\n\r\n\n{+(a) Program refers to the low income senior citizen tax freeze authorized by this Chapter.+}\n\r\n\n\r\n\n{+(2) If a reduction in tax rates or a reassessment of property for the next calendar year would cause the taxes owed by a current participant in the program to be lower in the next calendar year than the level at which such taxes are currently frozen but for the freeze, then the participant's application on file with the Department shall be deemed a re-application to participate in the program beginning the next calendar year at the lower amount of tax. No additional application shall be required for the purpose of benefiting from the reduced tax rate or reassessment.+}\n\r\n\n\r\n\n{+(3) With respect to a taxpayer whose real estate taxes have been frozen for the current calendar year pursuant to this Chapter: Before sending such taxpayer a bill for real estate taxes due for the next calendar year, the Department shall compare the amount of taxes due for the current calendar year under the program to the amount that would be due for the next calendar year as if the taxpayer were first applying to participate in the program for the next year, and shall bill the taxpayer for the lesser amount.+}\n\r\n\n\r\n\n{+(a) In performing this calculation, the Department shall take into account the homestead exemption authorized by § 19-1301.1. If the taxpayer has not filed an application for that exemption, the Department shall, for the purposes of determining the taxes due under this Chapter, treat the most recently approved application for the tax freeze authorized by this Chapter as a completed homestead exemption application.+}\n\r\n\n\r\n\n{+(4) The Department shall provide taxpayers with the following information:+}\n\r\n\n\r\n\n{+(a) A clear explanation of the provisions in subsection (2) and the calculation performed pursuant to subsection (3);+}\n\r\n\n\r\n\n{+(b) An explanation that, so long as the taxpayer remains an active, approved participant in the tax freeze program authorized under this Chapter, if he or she receives a notice of an increased property assessment, that increase will not trigger an increase in taxes due; and+}\n\r\n\n\r\n\n{+(c) Notification that the taxpayer should formally apply for the homestead exclusion provided for in § 19-1301.1 if he or she has not already done so, along with a copy of the application.+}\n\r\n\n\r\n\nSECTION 2. The requirements of this Ordinance shall apply with respect to Tax Year 2014 and each year thereafter.\n\r\n\n_____________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ee460f2e6df99acc5b039225fef87c1490a7c0e7aa671f9f04b3b806a3b7397c"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "000136",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 1 of an Ordinance (Bill No. 960823-AAA) approved June 1, 1998, entitled, \"An Ordinance amending Title 17 of The Philadelphia Code entitled 'Contracts and Procurement,' by amending Section 17-107, entitled 'Contractors: Labor -Management Relationships,' by revising the prevailing wage ordinance, including extending the prevailing wage requirements to certain service contracts, revising administrative and reporting requirements, providing for payment to persons who file complaints and prohibiting discrimination against persons who file complaints, imposing costs for filing appe",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224573&GUID=9CF299E9-AA58-472D-B7DD-2B16C6690131&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00013600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199156&GUID=56B5075F-DDD9-4270-84A3-292358480C9C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-107"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 1 of an Ordinance (Bill No. 960823-AAA) approved June 1, 1998, entitled, “An Ordinance amending Title 17 of The Philadelphia Code entitled ‘Contracts and Procurement,’ by amending Section 17-107, entitled ‘Contractors: Labor –Management Relationships,’ by revising the prevailing wage ordinance, including extending the prevailing wage requirements to certain service contracts, revising administrative and reporting requirements, providing for payment to persons who file complaints and prohibiting discrimination against persons who file complaints, imposing costs for filing appeals, providing for enforcement by withholding certain sums due on contracts, providing for interest on underpayments of wages, and providing for increased penalties, all under certain terms and conditions.”\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of an Ordinance (Bill No. 960823-AAA) approved June 1, 1998 is hereby amended as follows:\n\nSECTION 1. Title 17 of The Philadelphia Code relating to “Contracts and Procurement” is hereby amended to read as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT\n\n* * *\n\n§17-107. Contractors: Labor-Management Relationships\n\n* * *\n\n(9) Penalties\n\n(a) No Contract for City work shall be awarded to any contractor or subcontractor, or any principal, affiliate, successor, or assignee of any contractor or subcontractor, who has been found to have intentionally violated any provision of this Section with respect to more than one city-work contract or sub-contract within the past three years, until three years have elapsed from the date of the determination of such violation unless the Procurement Commissioner, after reviewing the recommendation of the Director, or the Board of Labor Standards on appeal, shall fix a shorter period in view of extenuating circumstances relating to the particular violation.\n\n(b) A fine of [three hundred dollars ($300)] {+one hundred dollars ($100)+} for each violation committed against every employee on each project shall be imposed upon any contractor who:\n\n(.1) Violates subsection [5 (b),] {+6 (b),+} relating to retaliation.\n\n(.2) Is found, after audit by the Unit, to have paid any employees less than the prevailing wage or provided to the employee less than the prevailing working conditions.\n\n(.3) Is found, after audit by the Unit, to have paid any employee less than the prevailing wage or provided to the employee less than the prevailing working conditions, and subsequently fails to make timely remedy to the employee.\n\n(c) A fine of [twenty-five dollars ($25)] {+three hundred dollars ($300)+} for each violation shall be imposed on any contractor who:\n\n(.1) Submits a second or subsequent late or incomplete payroll on any contract, in violation of subsection 4; provided, however, that any contractor who submits a second or subsequent late or incomplete payroll on any contract, in violation of subsection 4, after previously having paid any employee less than the prevailing wage or provided to the employee less than the prevailing working conditions with respect to work on the same contract, shall be subject to a fine of three hundred dollars ($300).\n\n(.2) Does not provide to the unit with access to documents or employees, or allows an employer or other person to interfere with such access or an interview with an employee, in violation of subsection 3.\n\n(d) Each act of retaliation, each underpayment of any employee, each late payroll and each failure to provide access or act of interference shall constitute a separate violation.\n\n_______________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "976e30161d86274c50a16f6b2a55a7caadc7123eceb22568504328573d617757"
+}

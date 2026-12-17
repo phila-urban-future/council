@@ -1,0 +1,30 @@
+{
+ "file_number": "000015",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2000",
+ "title": "Amending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions\" by adding a new provision to allow for payroll deductions by Philadelphia Firefighters for insurance premiums paid to the Hartford Life Insurance Company.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224452&GUID=1191BDAB-03A9-4BA3-8C3C-490A7DF41836&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00001500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198181&GUID=BD3C134C-2EBB-4FC6-A713-1ABEF8C4FBC8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-203 of The Philadelphia code, entitled Payroll Deductions by adding a new provision to allow for payroll deductions by Philadelphia Firefighters for insurance premiums paid to the Hartford Life Insurance Company.\n\r\n\nBody\n\r\n\nSECTION 1. Section 19-203 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-203. Payroll Deductions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(10) Payroll deductions may be authorized by City employees who are Philadelphia Firefighters for insurance premiums to be paid to the Hartford Insurance Company for insurance policies issued.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2c3f94cd3be512deb8781e37d14b261cf1fca207a79b6e7d4785fcc5c8489484"
+}

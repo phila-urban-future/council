@@ -1,0 +1,28 @@
+{
+ "file_number": "120555",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Establishing a no tractor trailer parking regulation on the 800 Block of South 53rd Street, from Broomall Street to Whitby Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236532&GUID=1674D5CA-DF65-4A54-9021-BA3BEA69B236&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12055500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203041&GUID=264A5B4B-45C9-41A5-885A-C52BD762AB36"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no tractor trailer parking regulation on the 800 Block of South 53rd Street, from Broomall Street to Whitby Avenue, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRACTOR TRAILER PARKING\n\r\n\n\r\n\n800 Block of South 53rd Street, from Broomall Street to Whitby Avenue, both sides.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bf217ccc3b07827e8cc3a3107e4ddf804dc60a492bffd2382e139a42cd97ca2d"
+}

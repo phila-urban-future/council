@@ -1,0 +1,28 @@
+{
+ "file_number": "050662",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Establishing a parking regulation on 5th street, both sides, Lehigh avenue to Indiana avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229490&GUID=EEF99331-6562-4046-AB6B-032A66E16D28&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05066200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194322&GUID=F75781DA-7FB7-42BA-8A2E-A228D54B48C0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 5th street, both sides, Lehigh avenue to Indiana avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nOne-Hour Parking\n\r\n\n9:00 A.M. to 6:00 P.M.\n\r\n\n(Except Sunday)\n\r\n\n\r\n\n5th street, both sides, Lehigh avenue to Indiana avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "05c70c7b2597cc07c6ab531519d5b9f53c29246694f71a9eb9ec6d52c308a7b6"
+}

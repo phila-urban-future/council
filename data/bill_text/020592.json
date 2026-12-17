@@ -1,0 +1,30 @@
+{
+ "file_number": "020592",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-204 of The Philadelphia Code, entitled \"Sidewalk Vendors in Center City,\" by prohibiting sidewalk vending on portions of Benjamin Franklin Parkway.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226608&GUID=0D4ED7B8-37CD-4DFC-AFFB-C5B6DABF5515&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02059200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199328&GUID=433791A6-E08F-4480-A007-DD247737CF75"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-204 of The Philadelphia Code, entitled \"Sidewalk Vendors in Center City,\" by prohibiting sidewalk vending on portions of Benjamin Franklin Parkway.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-204 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-204. Sidewalk Vendors in Center City.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Vending Locations.\n\r\n\n\r\n\n(a) Council shall by ordinance designate the blockfaces upon which vending shall be permitted and the maximum number of sidewalk vendor licenses that may be issued for each such blockface, subject to a total maximum of three hundred (300) sidewalk vendor locations in all of Center City. No blockface at the following locations shall be designated as a location at which vending shall be permitted:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) North side of Benjamin Franklin parkway, between Sixteenth street and Seventeenth street+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1d388f83eaa4e2aef9b07ac1d9fa38d56d5c0763c2683446527638cd1a678544"
+}

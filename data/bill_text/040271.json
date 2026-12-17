@@ -1,0 +1,31 @@
+{
+ "file_number": "040271",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/22/2004",
+ "title": "Amending Sections 9-205 and 9-206 of The Philadelphia Code, relating to sidewalk sales and sidewalk vendors in neighborhood business districts, by adding a designated neighborhood business district on Germantown avenue, between York street and Butler street, and making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227997&GUID=B7DA9BA7-2C13-46A8-932F-4160708110C0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04027100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195091&GUID=5C69C42E-3BE3-4F0A-AE57-F060D8D33013"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205",
+  "9-206"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Sections 9-205 and 9-206 of The Philadelphia Code, relating to sidewalk sales and sidewalk vendors in neighborhood business districts, by adding a designated neighborhood business district on Germantown avenue, between York street and Butler street, and making technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nSection 9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n(.7) {+Reserved+} [Germantown avenue, between York street and Butler street, except that sidewalk sales shall be permitted if the vendor or person exclusively exhibits, displays, offers for sale or sells goods, wares, or merchandise that are different in kind from those exhibited, displayed, offered for sale or sold by owners or tenants on the abutting property; Once a sidewalk vendor has been officially licensed and designated a specific vending location by the department of Licenses and Inspections pursuant to this ordinance, any subsequent change in goods sold by an abutting store owner that thereby creates a direct conflict with goods sold by the sidewalk vendor shall not be considered a violation of this ordinance.]\n\nSECTION 2. Section 9-206 of The Philadelphia Code is hereby amended to read as follows:\n\n§9-206. Sidewalk Vendors in Neighborhood Business Districts.\n\n* * *\n\n(10) Designated Neighborhood Business Districts.\n\n* * *\n\n{+(f) Germantown Corridor Business District. The area of Germantown Avenue between York street and Butler street. Within this district there shall be a maximum of 22 vendor sites permitted on blockfaces allocated as per regulations established by the Department. Sidewalk sales shall be permitted only if the vendor or person exclusively exhibits, displays, offers for sale or sells goods, wares, or merchandise that are different in kind from those exhibited, displayed, offered for sale or sold by owners or tenants on the abutting property. Once a sidewalk vendor has been licensed and designated a specific vending location by the Department pursuant to this section, any subsequent change in goods sold by an abutting store owner that thereby creates a direct conflict with goods sold by the sidewalk vendor shall not be considered a violation of this subsection.+}\n\n* * *\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "83a78357dba9d9f269d6c14d22775dc39feb4677dbc3a07bc129c159f59c9c9e"
+}

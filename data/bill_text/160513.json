@@ -1,0 +1,30 @@
+{
+ "file_number": "160513",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Amending Section 9-212 of The Philadelphia Code, entitled \"Newsstands,\" by revising the requirements for sales from newsstands by permitting newsstands to sell additional products and services, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2732859&GUID=87C57C7C-E197-4B5C-9AD4-6BA080DD7D74&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16051300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4550949&GUID=75A20B65-BE73-49F3-ADBB-9C72DBEE03F2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-212 of The Philadelphia Code, entitled “Newsstands,” by revising the requirements for sales from newsstands by permitting newsstands to sell additional products and services, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-212 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§ 9-212. Newsstands.\n\n* * *\n\n(3) Sales from Newsstands. No person shall sell or offer for sale from any newsstand any goods or other items except newspapers, magazines and periodicals, and, incidental to such business, paperback books, tobacco products, {+cell phone accessories, pre-paid phone cards, camera accessories, rain gear, postage stamps, single-serve coffee brewing cups,+} wrapped candy, factory pre-wrapped snack food items for immediate consumption, [bottled] non-alcoholic beverages, including water, soft drinks and juices, and State Lottery tickets as provided for by the \"State Lottery Law\".\n\n* * *\n\nSECTION 2. This Ordinance shall take effect 30 days after it becomes law.\n\n____________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0aec286a523a68d4f997ccdde913dd28b38da94877c10b5a7a14c1b061f59e6e"
+}

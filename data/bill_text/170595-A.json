@@ -1,0 +1,31 @@
+{
+ "file_number": "170595-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Regulating the direction of movement of traffic on Westmoreland Street between Lawrence Street to 5th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3076670&GUID=1DAABFF5-AE7C-4F28-99A2-33F57ABE9F6A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy170595-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5485099&GUID=F69BCA35-0F48-4885-8053-94B460D40DDD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on Westmoreland Street between Lawrence Street to 5th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following one-way regulation is hereby established:\n\nWestmoreland Street between Lawrence Street and North 5th Street one-way westbound\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c7ad4cdf62d8e71f5c6501819296de0fbf681952d4cec3dee0b9fee0e98d54ed"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "090744",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no parking regulation on the 200 block of Gay Street, from Fleming Street to the entrance to Nob Hill Condominiums (182 Gay Street), on both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233932&GUID=DCCD0904-08C6-4835-A0B3-29313819AD22&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09074400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200604&GUID=3247B4EC-674E-4E70-9882-6118B8D699B7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on the 200 block of Gay Street, from Fleming Street to the entrance to Nob Hill Condominiums (182 Gay Street), on both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no parking regulation is hereby established:\n\r\n\n\r\n\n{+NO PARKING+}\n\r\n\n\r\n\n{+The 200 block of Gay Street, from Fleming Street to the entrance of Nob Hill Condominiums (182 Gay Street), on both sides.+}\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3ddeb0562f72fe7510db83f262c5eb362d9eaf17acaf81815a87ec5e9ec294ab"
+}

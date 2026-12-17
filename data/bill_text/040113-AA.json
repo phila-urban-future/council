@@ -1,0 +1,34 @@
+{
+ "file_number": "040113-AA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2004",
+ "title": "Amending Chapter 10-800 of the Philadelphia Code, entitled \"Safety\" by adding a new Section 10-832 entitled \"Firearms Tracing\" to require that the City of Philadelphia Police Department conduct traces of firearms illegally possessed by anyone under 21 years of age; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227839&GUID=A139C39B-274C-4306-9450-4826BEC45E1E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy040113-AA02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195042&GUID=43DFD295-E87A-42A0-A342-FFB60C592657"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-832"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-800 of the Philadelphia Code, entitled Safety by adding a new Section 10-832 entitled Firearms Tracing to require that the City of Philadelphia Police Department conduct traces of firearms illegally possessed by anyone under 21 years of age; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-800 of the Philadelphia Code, entitled Safety is amended to add a new Section 10-832 to read as follows:\n\r\n\n\r\n\n{+Section 10-832. Firearms Tracing.+}\n\r\n\n\r\n\n{+(a) Illegal possession.-- Upon recovering a firearm from the possession of anyone who is not permitted by Federal or State law to possess a firearm, the City of Philadelphia Police Department shall use the best available information, including a firearms trace where necessary, to determine how and from where the person gained possession of the firearm.+}\n\r\n\n\r\n\n{+(b) Tracing.-- The City of Philadelphia Police Department shall use the National Tracing Center of the Federal Bureau of Alcohol, Tobacco and Firearms in complying with subsection (a).+}\n\r\n\n\r\n\n{+(c) Notification.-- The City of Philadelphia Police Department shall advise the Pennsylvania State Police and the Federal Bureau of Alcohol, Tobacco and Firearms of all firearms that are recovered in accordance with this section.+}\n\r\n\n\r\n\n{+(d) Registry.-- The City of Philadelphia Police Department shall maintain a registry of all information reported in accordance with this section.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d747f9e96294ccda5b39186214a228ddccd3c58bb6624370808630551027851f"
+}

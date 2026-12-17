@@ -1,0 +1,32 @@
+{
+ "file_number": "230621",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2023",
+ "title": "Establishing a no truck parking regulation on both sides Nevada Street between North 51st Street and West Dauphin Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6358767&GUID=1BF35903-7548-4470-873C-B0CFC9C2CB30&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23062100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12322499&GUID=F2E9977E-CEB1-445E-A590-09F5B56EDEB3"
+  },
+  {
+   "name": "CertifiedCopy23062100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12468013&GUID=E2008312-282C-47B8-8D16-B1B926509B09"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides Nevada Street between North 51st Street and West Dauphin Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of Nevada Street between North 51st Street and West Dauphin Street.\n\nSECTION 2. This Ordinance will take effect upon postage of signage consistent with this Ordinance\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ac83a7a58bb71ad2daaeda5d96883241de816f9837cf05535f5443f5791fd5d3"
+}

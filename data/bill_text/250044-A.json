@@ -1,0 +1,49 @@
+{
+ "file_number": "250044-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to establish requirements related to security deposits for residential rentals and establishing remedies for violations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7114076&GUID=E623128D-0E2A-4912-BF50-D09C6873D94A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25004400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13789009&GUID=E148EC5A-2FDC-4676-B0FB-182F58A2B23B"
+  },
+  {
+   "name": "Bill No. 250044, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14235833&GUID=25E85D48-2657-4F60-BEB1-978EB0087F2D"
+  },
+  {
+   "name": "Bill No. 250044-A02, As Amended on the Floor",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14285057&GUID=F6A78B47-CAA6-44A8-A838-9B9E63575A50"
+  },
+  {
+   "name": "CertifiedCopy250044-A02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14751828&GUID=04276B39-12B0-4DCE-8E8C-581F13C1E5C3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-802",
+  "9-804"
+ ],
+ "sections_cited": [
+  "9-809"
+ ],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to establish requirements related to security deposits for residential rentals and establishing remedies for violations, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-800 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 9-800. LANDLORD AND TENANT\n\n* * *\n\n§ 9-802. Definitions.\n\n* * *\n\n(5) Unfair Rental Practice{+.+} Any act in violation of Section 9-804 or Section 9-809.\n\n{+(6) Security Deposit. Money or other consideration provided by a tenant to a landlord to be held for the payment, if necessary, of damage to the leasehold premises and/or default in rent, however styled.+}\n\n* * *\n\n§ 9-804. Unfair Rental Practices.\n\n* * *\n\n(4) {+Security deposits.+}\n\n{+(a) No owner, landlord, agent or other person operating or managing any premises shall charge or otherwise accept a security deposit that exceeds the amounts permitted under 68 P.S. § 250.511a.+}\n\n{+(b) Where an owner, landlord, agent or other person operating or managing any premises charges a tenant up to one month’s rent for the security deposit, the full security deposit may be collected as a lump sum. However if the security deposit for the first year of tenancy shall exceed one month’s rent, the owner, landlord, agent or other person operating or managing the premises shall, consistent with the tenant or prospective tenant’s choice, accept payment for the security deposit either: (i) as a lump sum; or (ii) in installments with one month’s rent paid as a lump sum, and the remainder paid in (3) three equal payments due no more regularly than once a month, starting the month after the initiation of the tenancy. The total amount charged for a security deposit shall be the same, regardless of whether the security deposit is paid as a lump sum or in installments.+}\n\n{+(.1) The provision of subsection (b) shall not apply to an owner, landlord, agent or other person operating or managing 2 or fewer rental units. For purposes of this subsection, ownership interests shall be aggregated across all legal entities in which an individual or individuals have a direct or indirect ownership or control interest. Where multiple legal entities are used to hold title to separate properties, such properties shall be considered collectively for the purpose of this exemption if they are owned, operated or managed substantially by the same individuals or entities.+}\n\n{+(c)+} No owner, landlord, agent or other person operating or managing any premises shall unlawfully retain any security deposit, however styled in a lease.\n\n* * *\n\n{+(15) In an action before a court of competent jurisdiction, a person aggrieved by a violation of Subsection (4) (Security deposits) shall be entitled to actual damages or, in the alternative, if the person aggrieved elects before judgment is rendered, statutory damages equivalent to the value of one month of rent. In addition, the court may award such person reasonable attorney’s fees and costs.+}\n\nSECTION 2. This Ordinance shall be effective 90 days after being adopted into law and shall apply to any residential lease that is executed or renewed after it is adopted into law.\n\n{+___________________________________+}\n\n{+Explanation:+}\n\n{+[Brackets] indicate matter deleted.+}\n\n{+Italics indicate new matter added.+}\n\nEnd",
+ "certified_version": "2",
+ "sha256": "7ad208b6e4e1ba622fd4073a3ad97c4bc871dd9c2b0f40333a929cb6b767f427"
+}

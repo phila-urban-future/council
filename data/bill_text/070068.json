@@ -1,0 +1,30 @@
+{
+ "file_number": "070068",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-1000 of The Philadelphia Code, entitled \"Political Contributions and Expenditures,\" by amending the provisions that increase the contribution limits if a candidate for Mayor makes certain contributions of the candidate's personal resources to the candidate's own campaign, and by requiring the reporting of certain contributions to the City Commissioners and the Board of Ethics; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231124&GUID=63DCBBD8-4BEF-47E9-8491-D4560F6632DF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07006800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195935&GUID=64F20FF8-5A65-427C-BFAD-46E8D716D7D3"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-1002"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 20-1000 of The Philadelphia Code, entitled “Political Contributions and Expenditures,” by amending the provisions that increase the contribution limits if a candidate for Mayor makes certain contributions of the candidate’s personal resources to the candidate’s own campaign, and by requiring the reporting of certain contributions to the City Commissioners and the Board of Ethics; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 20-1000 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 20-1000. POLITICAL CONTRIBUTIONS AND EXPENDITURES.\n\n* * *\n\n§20-1002. Contribution Limitations.\n\n* * *\n\n(6) The limitations imposed by this Chapter shall not apply to contributions from a candidate’s personal resources to the candidate’s candidate political committee {+(“Candidate’s Own Contributions”)+}.\n\n{+(a)+} [However, if such contributions] {+If a Candidate’s Own Contributions+} total $250,000 or more (regardless of the time period over which such contributions are made), then the contribution limits set forth in this Section for all other candidates for that City elective office shall double.\n\n{+(b) With respect to candidates for Mayor only, if a Candidate’s Own Contributions total more than $2,000,000 (regardless of the time period over which such contributions are made), then the doubled contribution limits as provided in subsection (6)(a) for candidates for Mayor shall double again, and for each additional $2,000,000 of a Candidate’s Own Contributions (regardless of the time period over which such contributions are made), the limits for candidates for Mayor shall again double, provided that any contribution that would have been prohibited but for this subsection (6)(b) must be reported to the City Commissioners and the Board of Ethics within twenty-four (24) hours of receipt.+}\n\n{+(c) A Candidate must report to the City Commissioners and the Board of Ethics a Candidate’s Own Contributions within twenty-four hours after any such Contribution that triggers an increase in the contribution limits under subsections (6)(a) or (6)(b).+}\n\nSECTION 2. This ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1201d24d95d0a1cc8852673c9fc871757a7de529136b39f7e71a8a246875b525"
+}

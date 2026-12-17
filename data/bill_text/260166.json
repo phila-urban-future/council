@@ -1,0 +1,32 @@
+{
+ "file_number": "260166",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Section 12-2700 of The Philadelphia Code, entitled “Stopping, Standing, or Parking at Certain Times,” to provide for regulation of such activity within an area described herein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7940578&GUID=5BF2CB96-24C4-49A2-BFF6-44392DA06025&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26016600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15301934&GUID=E76030F0-0F93-476A-AC72-0DC52E59EC80"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-2703"
+ ],
+ "sections_cited": [
+  "12-2700"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-2700 of The Philadelphia Code, entitled “Stopping, Standing, or Parking at Certain Times,” to provide for regulation of such activity within an area described herein.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-2700 of the Philadelphia Code is amended to read as follows:\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICTS\n\n* * *\n\n§ 12-2703. Designation of Permit Parking Districts.\n\n* * *\n\n(2) Permit parking districts enumerated.\n\n* * *\n\n{+(qq) District 42: the area bounded by 21st street, Cecil B. Moore avenue, 32nd street and continuing along a line continuing south from 32nd street at Oxford street to the intersection of 32nd street and Jefferson street then along 32nd street, Thompson street, 31st street, West Girard avenue, West College avenue, and North College Avenue; the area bounded by North 21st street, Fairmount avenue, Corinthian avenue, West Girard avenue, Corinthian avenue; Fairmount avenue, North 21st street, a line starting at the intersection of West Girard avenue and 31st street and continuing southeast to a point approximately ten feet west of the intersection of North 30th street and Pennsylvania avenue, Pennsylvania avenue, Spring Garden street between Pennsylvania avenue and the Eakins Oval, and the Benjamin Franklin parkway.+}\n\nSECTION 2. Effective Date. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "45a5f03cc40aaa6906f76ac3181813b57c56d8c5413f2618af436f35743111e0"
+}

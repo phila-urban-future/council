@@ -1,0 +1,28 @@
+{
+ "file_number": "040187",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a \"No Truck Parking\" regulation on the 10900 block of Dutton Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227913&GUID=AC7D62C6-CA4C-4FF7-A960-7C2C23D1DECE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04018700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195070&GUID=F607F144-824D-4C13-B881-15A1E13E5F5D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a \"No Truck Parking\" regulation on the 10900 block of Dutton Road.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following \"No Truck Parking\" regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\n10900 block of Dutton Road, east side.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cb0d18241781561a033c656586166504e1124ed6f70a3e21be0e7ba5132b9c63"
+}

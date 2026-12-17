@@ -1,0 +1,28 @@
+{
+ "file_number": "180513",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Revising parking regulations on Spruce Street between South 22nd Street and 15th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3506504&GUID=81A0026F-B02F-46DC-A20C-9ADBDE33E0DD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18051300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6362577&GUID=A38F3ED4-6F16-442A-BE76-45F499931361"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRevising parking regulations on Spruce Street between South 22nd Street and 15th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All existing parking regulations on Spruce Street between 22nd Street and 15th Street are hereby terminated.\n\nSECTION 2. The following parking regulations are hereby established:\n\n2-hour Parking\n\n8:00am to 6:30pm\n\nMonday – Saturday\n\nExcept Parking Permit 1\n\nSpruce Street from 22nd Street to 15th Street, North side.\n\nNo Parking Any Time\n\nSpruce Street from 22nd Street to 19th Street, South side.\n\nSpruce Street from 15th Street to 18th Street, South side.\n\nNo Stopping Any Time\n\nSpruce Street from 18th Street to 19th Street, South side.\n\nSECTION 3. This Ordinance shall be effective upon the placement of parking signs after completion of the Department’s next resurfacing of Spruce Street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "dbd2e06162b6baaff1a93790580fbfc7c6a71d6fe1ed4450289a5bca5cd904f2"
+}

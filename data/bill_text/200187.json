@@ -1,0 +1,32 @@
+{
+ "file_number": "200187",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2020",
+ "title": "Establishing a no parking regulation on the east side of North 31st Street, between Jefferson Street and West Thompson Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4345798&GUID=7C56E2EA-8B72-4C3D-9DAB-4F0921DFB8E9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20018700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8158806&GUID=68E0C717-1A4B-45A4-B7B2-EF47B0972B39"
+  },
+  {
+   "name": "CertifiedCopy20018700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8911607&GUID=D9F016C4-61F6-46F9-B933-891C51FA045F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no parking regulation on the east side of North 31st Street, between Jefferson Street and West Thompson Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nNO PARKING ANYTIME\n\nNorth 31st Street, between Jefferson Street and Master Street, east side.\n\nSECTION 2. The following parking regulation is hereby established:\n\nNO PARKING ANYTIME\n\nNorth 31st Street, between Master Street and West Thompson Street, east side.\n\nSECTION 3. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "11fbc8d4d34073f46ad32733a154458592d2d6315c80bc70b6453f437e2c0ca7"
+}

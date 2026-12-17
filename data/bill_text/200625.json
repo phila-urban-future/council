@@ -1,0 +1,35 @@
+{
+ "file_number": "200625",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/22/2021",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Chapter 9-4700, to prohibit employers from requiring prospective employees to undergo testing for the presence of marijuana as a condition of employment, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4694094&GUID=5FE67F42-4DE4-4BAA-8605-A47C3F6EF3CF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20062501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9348490&GUID=E5EB8401-9105-4AC5-BF30-D6AE25DF072E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-4701",
+  "9-4702",
+  "9-4703"
+ ],
+ "sections_cited": [],
+ "n_additions": 16,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Chapter 9-4700, to prohibit employers from requiring prospective employees to undergo testing for the presence of marijuana as a condition of employment, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\n{+CHAPTER 9-4700. PROHIBITION ON TESTING FOR MARIJUANA AS A CONDITION FOR EMPLOYMENT+}\n\n{+§ 9-4701. Definitions.+}\n\n{+(1) “Marijuana\" or \"Marihuana\" means all forms or varieties of the genus Cannabis, the seeds thereof; the resin extracted from any part of the plant; and every compound, manufacture, salt, derivative, mixture or preparation of the plant, its seeds or resin.+}\n\n{+§ 9-4702. Prohibition on pre-employment testing.+}\n\n{+(1) Except as otherwise provided by law, or as excepted in subsections (2) or (3) hereof, it shall be an unlawful employment practice for an employer, labor organization, employment agency or agent thereof to require a prospective employee to submit to testing for the presence of marijuana in such prospective employee’s system as a condition of employment.+}\n\n{+(2) Exceptions. The prohibition of this Section 9-4702(1) shall not apply to persons applying to work in the following jobs or professions:+}\n\n{+(a) Police officer or other law enforcement positions;+}\n\n{+(b) Any position requiring a commercial driver’s license;+}\n\n{+(c) Any position requiring the supervision or care of children, medical patients, disabled or other vulnerable individuals;+}\n\n{+(d) Any position in which the employee could significantly impact the health or safety of other employees or members of the public, as determined by the enforcement agency and set forth in regulations pursuant to this Chapter.+}\n\n{+(3) The prohibition of Section 9-4702(1) shall not apply to drug testing required pursuant to:+}\n\n{+(a) Any federal or state statute, regulation, or order that requires drug testing of prospective employees for purposes of safety or security;+}\n\n{+(b) Any contract between the federal government and an employer or any grant of financial assistance from the federal government to an employer that requires drug testing of prospective employees as a condition of receiving the contract or grant; or+}\n\n{+(c) Any applicants whose prospective employer is a party to a valid collective bargaining agreement that specifically addresses the pre-employment drug testing of such applicants.+}\n\n{+§ 9-4703. Regulations. The Enforcement Agency is authorized to promulgate regulations for the implementation and administration of this Chapter.+}\n\nSECTION 2. Effective date. This Ordinance shall take effect on January 1, 2022.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0fe73a4d373037e2d283b0bf6300e9687438705e2bfb73b2a9b1938542f88285"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "140075",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by revising the building height in certain residentially zoned district; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1657862&GUID=109A615D-89AB-4C0B-8C5C-058899A6DBBE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14007500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2906174&GUID=71A2FD7A-DF15-4EAC-8881-4FAB7E13B91E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 7,
+ "italic_runs": 12,
+ "strike_runs": 5,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by revising the building height in certain residentially zoned district; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby further amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-700. DEVELOPMENTAL STANDARDS.\n\r\n\n\r\n\n* * *\n\r\n\n§ 14-701. Dimensional Standards.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Residential District Dimensional Tables.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Notes for Table 12-701-1.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[4] If abutting lots on both sides of an attached [-house-] structure contain only two stories of habitable space{+,+} [-the stories above the second story of the attached house shall be set back an additional eight ft. from the minimum setback shown on this table; except this requirement shall not apply to corner lots.-] {+such structure shall not extend above the height of the taller of the immediately abutting two story structures; further, if fifty percent or more of the structures on a blockface contain only two stories of habitable space, no attached structure may exceed the height of the tallest two story structure.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(c) Notes for Table 12-701-2.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[5] If abutting lots on both sides of an attached [-house-] structure contain only two stories of habitable space{+,+} [-the stories above the second story of the attached house shall be set back an additional eight ft. from the minimum setback shown on this table; except this requirement shall not apply to corner lots.-] {+such structure shall not extend above the height of the taller of the immediately abutting two story structures; further, if fifty percent or more of the structures on a blockface contain only two stories of habitable space, no attached structure may exceed the height of the tallest two story structure.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n_______________\n\r\n\nExplanation:\n\r\n\n[-Strikethrough-] indicates matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "083bc164ac9321b7bbf1f8b78fa6b125db0288985edc464a0d0b70d79c7ddb46"
+}

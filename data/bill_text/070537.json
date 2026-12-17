@@ -1,0 +1,30 @@
+{
+ "file_number": "070537",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 2 of The Philadelphia Code, entitled \"City-County Consolidation,\" to require the City Commissioners to provide certain election-related training, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231593&GUID=45CCD2BE-E6D5-47D6-85CD-B0161CA357C8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07053700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196282&GUID=4367E65E-C18B-47BA-9E33-1417D26ACE16"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "2-112"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 2 of The Philadelphia Code, entitled City-County Consolidation, to require the City Commissioners to provide certain election-related training, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 2 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 2. CITY-COUNTY CONSOLIDATION.\n\r\n\n\r\n\nCHAPTER 2-100. CITY-COUNTY CONSOLIDATION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 2-112. City Commissioners.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(7) Training For Candidates. The City Commissioners shall make available four (4) times per year to candidates, prospective candidates and representatives of political committees training regarding the financial disclosure requirements applicable to candidates for City office contained in the Public Official and Employee Ethics Act, 65 Pa. C.S. § 1101, et seq. (commonly known as the Ethics Act).+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective upon adoption of a change to the Home Rule Charter providing that the City Commissioners shall have the power and its duty shall be to perform training regarding election matters as directed by ordinance{+.+}\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "dd41e685fcb653f65c757881b08d4be69b39adcad01a77af250b17fd27667534"
+}

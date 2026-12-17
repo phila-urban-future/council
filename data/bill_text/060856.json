@@ -1,0 +1,32 @@
+{
+ "file_number": "060856",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-300 of The Philadelphia Code, entitled \"Minors,\" by making it unlawful to allow any minors onto any non-school premises during school hours, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230929&GUID=6DD602FE-14D3-420C-97A9-F7D6BD8DC5CB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06085600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195739&GUID=59CD242D-532E-40EF-8416-AAB9DC901527"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-302",
+  "10-305",
+  "10-306"
+ ],
+ "sections_cited": [],
+ "n_additions": 13,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-300 of The Philadelphia Code, entitled “Minors,” by making it unlawful to allow any minors onto any non-school premises during school hours, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-300 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 10-300. MINORS.\n\n* * *\n\n§10-302. Definitions.\n\n(1) In this Chapter the following definitions apply:\n\n(a) Establishment. Any privately owned place of business carried on for a profit or any place of amusement or entertainment to which the public is invited;\n\n(b) Minor. Any person under the age of eighteen (18) years.\n\n* * *\n\n(e) Parent. Any natural parent of a minor, a guardian, or any adult person, 21 years of age or over, responsible for the care and custody of a minor;\n\n* * *\n\n{+(h) School Day. Any weekday between Labor Day and the third Friday in June, other than a legal holiday or any day posted on the official website of the School District of Philadelphia as a non-attendance day for public school students.+}\n\n{+(i) School Pass. A pass or other document bearing an official seal or other certification of a school or school district certifying that the bearer is authorized not to be in school on the dates and hours noted thereon. Such pass may be issued at the beginning of the school year or on an as-needed basis or on any schedule convenient for the school or school district.+}\n\n* * *\n\n§10-305. Unlawful Conduct of Owners or Operators of Establishments {+or Other Premises+}.\n\n(1) No operator of an establishment or their agents or employees shall knowingly permit any minor to remain upon the premises of said establishment between the hours of 10:30 P.M. and 6 A.M. of the following day, official City time, except that on Fridays and Saturdays the hours shall be from 12 midnight to 6 A.M.\n\n{+(2) No operator of an establishment or their agents or employees, and no owner or lawful resident or occupant of any premises other than a school duly authorized by the Commonwealth, shall knowingly permit any minor to remain upon the premises of said establishment or property between the hours of 9:00 a.m. and 3:00 p.m. on any School Day, unless:+}\n\n{+(a) The minor has in his or her possession a School Pass authorizing absence from school at that time; or+}\n\n{+(b) The owner or operator of the premises has been given express assurances by the minor’s parent that the minor’s school has been notified of his or her absence, and that such absence is for a legitimate reason; or+}\n\n{+(c) The minor can otherwise demonstrate that he or she is not subject to the compulsory school laws.+}\n\n{+(3) The owner of any property who becomes aware of the presence of any minor in or on any premises controlled by a tenant of such property in violation of this Section shall take all reasonable steps to abate the violation and to prevent its recurrence, including, as necessary to comply:+}\n\n{+(a) Informing the tenant of the provisions of this Section and the noted violation.+}\n\n{+(b) Notifying the Police Department, the Department of Human Services or the School District of Philadelphia.+}\n\n{+(c) Commencing eviction proceedings. Repeated violations of this Section shall constitute grounds for eviction.+}\n\n§10-306. Enforcement and Penalties.\n\n* * *\n\n(4) Any operator of an establishment and any agent or employee of any operator {+or any person in control of or the owner of any premises+} who shall violate the provisions of § 10-305 shall be fined not less than $150 nor more than $300 for each violation.\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3b4f509b5865fa42f6b250cbfb7b9cb2cbc4c54efa026ffb0a2384479fecef3a"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "071002",
+ "type": "Bill",
+ "status": "VETOED",
+ "final_action": "12/13/2007",
+ "title": "Amending Title 15 of The Philadelphia Code, entitled \"Parks and Recreation,\" by requiring the Department of Recreation to provide ten percent of all program activities and budgetary expenditures at one Class A Recreation Center to children with autistic disorders, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232057&GUID=3CB11EC7-6913-4472-AD2B-BAA0351641CA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07100200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196698&GUID=4F870E97-C039-46BA-ABBA-D29130ED06D4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "15-603"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 15 of The Philadelphia Code, entitled Parks and Recreation, by requiring the Department of Recreation to provide ten percent of all program activities and budgetary expenditures at one Class A Recreation Center to children with autistic disorders, under certain terms and conditions.\n\r\n\nBody\n\r\n\nWHEREAS, The Department of Recreation provides programs at many Recreation Centers throughout the City for all residents of the City; and\n\r\n\n\r\n\nWHEREAS, Children with autistic disorders do not have recreational activities designed for their benefit; and\n\r\n\n\r\n\nWHEREAS, Legislation, such as the Individuals with Disabilities Education Act (IDEA), and the Americans With Disabilities Act (ADA), requires equal access to services offered by our various agencies and departments to persons with disabilities, and thus children with an autism spectrum disorder are covered by these laws; now, therefore\n\r\n\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHI HEREBY ORDAINS:+}\n\r\n\n\r\n\n\r\n\nSECTION 1. Title 15 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 15. PARKS AND RECREATION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n{+CHAPTER 15-600. RECREATION CENTERS.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+§15-603. Programs in Recreational Facilities for Children with Autistic Disorders.+}\n\r\n\n\r\n\r\n\n{+The Recreation Department shall provide ten percent of all program activities and budgetary expenditures at one Class A recreational facility for the benefit of children with autistic disorders.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effectively immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "030096533cf6e184676b559e9dc4096b34846b3a599c5062fb33d86081936111"
+}

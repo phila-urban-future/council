@@ -1,0 +1,36 @@
+{
+ "file_number": "260460",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/4/2026",
+ "title": "Amending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” by updating references and exclusions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8006951&GUID=42C3CC26-58E2-4FF6-A9FA-D69FF618B95F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26046000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15471714&GUID=E77F9684-F9FB-46F6-9FA3-37672EA3C897"
+  },
+  {
+   "name": "CertifiedCopy26046000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15652074&GUID=7CEA8407-50CF-4731-B720-77CFAECB1B5F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1406"
+ ],
+ "sections_cited": [
+  "17-109"
+ ],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” by updating references and exclusions, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-1400 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 17-1400. NON-COMPETITIVELY BID CONTRACTS; FINANCIAL ASSISTANCE\n\n***\n\n§ 17-1406. Sole Source Contracts, Exigency and Other Exceptions.\n\n***\n\n(5) The provisions of subsections 17-1402(1)(a) and (1)(c) shall not apply to:\n\n***\n\n(b) Non-Competitively Bid Contracts in an amount less than the amount set forth in subsection 8-200(2.1)(a) of the Charter (relating to {+small business and+} local business contracts), as such amount is adjusted from time to time, provided that:\n\n(.1) The contract is awarded to a Local Business Entity {+or Small Business Entity+} (as {+those terms are+} [that term is] used in Section 17-109).\n\nSECTION 2. Section 1 shall be effective upon certification of the election in which voters approve of the question placed on the ballot by Ordinance No. 260xxx.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "cbeb4c4203a715abaae444c400ca8996335bc92c36560f86cdc26ae2592bf852"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "230320",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing a no truck parking regulation on the westwardly side of Belmont Avenue between Monument Road and Conshohocken Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6188138&GUID=EB98A332-7B76-46BB-89F3-9CFE0F6670DC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23032000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11939045&GUID=12362DBB-7638-4F5D-BC6F-37F5B3721420"
+  },
+  {
+   "name": "CertifiedCopy23032000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12194666&GUID=CE67C1F6-7C57-4BE1-A182-0AACD7FA3EE8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on the westwardly side of Belmont Avenue between Monument Road and Conshohocken Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn the westwardly side of Belmont Avenue between Monument Road and Conshohocken Avenue.\n\nSECTION 2. This Ordinance will take effect upon postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c8e144b567d82f96447d3d80e451c523adee721bb95f7714b96d77dd7a6f0fc3"
+}

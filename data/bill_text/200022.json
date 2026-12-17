@@ -1,0 +1,28 @@
+{
+ "file_number": "200022",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 10-613 of the Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” prohibiting certain racially insensitive conduct in public places including the wearing of “blackface,” all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4314039&GUID=5A4BC25E-309D-45ED-B89B-A994371C5101&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20002200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8033489&GUID=18F8C578-AA78-4D65-972F-F0A62F318921"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 10-613 of the Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” prohibiting certain racially insensitive conduct in public places including the wearing of “blackface,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” is amended as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\nCHAPTER 10-600 PUBLIC PLACES-PROHIBITED CONDUCT\n\n§{+10-613 Concealed Identities and racially insensitive conduct+}.\n\n(1) No person shall, with the specific intent to intimidate or threaten another person, or with the specific intent to hide one’s identity during the commission of lawful activity wear a mask, {+blackface+}, hood or other device or means of hiding, concealing, or covering any portion of the face [for the purpose of concealing their identity] on public property or private property in this City without the express written permission of the owner or occupier of the property.\n\n(2) This section shall not be construed to punish constitutionally protected speech.\n\n(3) A person who violates this section shall be fined not less than $75.00.\n\n{+(4) A person who violates section 1, specifically marching in a public parade, shall be suspended from marching in a public parade for no less than five years.+}\n\n{+(5) Black Face shall be defined as a form of theatrical make-up used predominately by non-black performers to represent a caricature of a black person, and which is generally considered offensive to African Americans.+}\n\nSECTION 2. This bill shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a8c07e2487efdf58890e6b5b2c18725caf6244ce0a6346110070c4ccb9bf890b"
+}

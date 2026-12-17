@@ -1,0 +1,35 @@
+{
+ "file_number": "220244",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/2/2023",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled “Miscellaneous,” by adding a new Chapter 21-3300, entitled “Flag Raisings,” to establish uniform standards for flag raising ceremonies, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5528166&GUID=062AF377-2178-4374-B85E-B3ACEC8FE1E9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22024400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10666581&GUID=6AF4D7FB-A02B-4150-953C-22D5623207AF"
+  },
+  {
+   "name": "CertifiedCopy22024400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11776155&GUID=15E0C246-C6FB-4C30-99E6-E8BEAACB41A0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-3301",
+  "21-3302"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 21 of The Philadelphia Code, entitled “Miscellaneous,” by adding a new Chapter 21-3300, entitled “Flag Raisings,” to establish uniform standards for flag raising ceremonies, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 21 of the Philadelphia Code is hereby amended to read as follows:\n\n{+CHAPTER 21-3300. FLAG RAISINGS.+}\n\n{+§ 21-3301. Definitions.+}\n\n{+(1) City Flag Poles. \"City Flag Poles\" shall mean flag poles situated at the northeast apron of City Hall and in front of the Municipal Services Building.+}\n\n{+(2) Ceremonial Flag. “Ceremonial Flag” shall mean any flag which identifies with a specific historical event, cause, nation or group of people, whereby the City honors or commemorates the date, event, cause, nation or people by flying the flag.+}\n\n{+§ 21-3302. City Approved Flag Raising Ceremony.+}\n\n{+(1) The Office of the City Representative shall be responsible for establishing an application process for reviewing and approving ceremonial flags raising requests.+}\n\n{+(2) City Council may, by resolution, authorize the display of ceremonial flags on city flag poles as an expression of the City's official sentiments.+}\n\n{+(3) Flag raising ceremonies shall be conducted in accordance with all applicable provisions of federal and state laws. During an approved flag raising ceremony, one pole shall at all times be used to raise and display the flag of the United States of America. The other flagpole shall be used to raise and display a Ceremonial Flag. The flag of the United States of America displayed during a flag raising ceremony shall be equal to or larger in size and dimension than the Ceremonial flag.+}\n\n{+(4) Ceremonial Flags shall be displayed for a period of time that is reasonable or customary for the subject that is to be commemorated, but no longer than 30 continuous days.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "4d368912c69a486f17c9821bc876bf4e92f64e025e6ddc47888b06db5142d70a"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "161015",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/16/2017",
+ "title": "Amending Title 18 of The Philadelphia Code, entitled \"Commerce,\" to require the Department of Finance or such other official as the Mayor may designate to report to Council certain aggregate information regarding tax benefits such as tax exemptions, abatements and credits and to report on assessments of the economic impact of such tax programs, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2892216&GUID=156A70E5-4B55-4129-8547-4F6E30278A0D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16101501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5082485&GUID=9463317A-3865-4F3C-8173-3E8272F03C65"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "18-401"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 33,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 18 of The Philadelphia Code, entitled “Commerce,” to require the Department of Finance or such other official as the Mayor may designate to report to Council certain aggregate information regarding tax benefits such as tax exemptions, abatements and credits and to report on assessments of the economic impact of such tax programs, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 18 of The Philadelphia Code is amended to read as follows:\n\nTITLE 18. COMMERCE.\n\n* * *\n\n{+CHAPTER 18-400. TAX INCENTIVE REPORTING.+}\n\n{+§ 18-401. Aggregate Data Reporting.+}\n\n{+(1) The Director of Commerce or such other official as the Mayor may designate is authorized to utilize a third-party evaluator to prepare reports, and shall provide Council with such reports, pursuant to the schedule set forth in paragraph (2) below, that shall include the following:+}\n\n{+(a) a listing and description of tax exemption, abatement, credit or other benefits allowed against city tax liability for the purpose of spurring economic development, whether against the rate of the tax, the subject on which the rate is applied (such as property value in connection with property tax abatements) or the payment amount due;+}\n\n{+(b) the eligibility requirements for, and general objectives of, each such tax benefit;+}\n\n{+(c) aggregate data regarding utilization of each such tax benefit. For benefits with respect to which taxpayers are eligible to carry over benefits into future tax years, aggregate amounts carried over per tax benefit shall be identified;+}\n\n{+(d) the total amount of tax benefits received by taxpayers with respect to each such tax benefit; and+}\n\n{+(e) an assessment, including such data and supporting documentation as is meaningful and available, regarding the economic effectiveness and other consequences of the provision of such tax benefit currently and as anticipated going forward.+}\n\n{+(f) an analysis of similar incentives and benefits provided in comparable cities, including an assessment of the success of such incentives in such cities in comparison with comparable City program; and+}\n\n{+(g) recommendations as to which City incentives and benefits should be maintained, changed or eliminated in order to best promote the objectives of the City with respect to the use of such programs.+}\n\n{+(2) The first report shall be a fully comprehensive report covering all tax incentive and exemption programs in effect as of January 1, 2018, and shall be provided to Council no later than June 30, 2018. No later than January 1, 2021, January 1, 2024 and January 1, 2027 a report evaluating materially changed City incentives and benefits, and any other materially changed conditions, shall be provided to Council with respect to the period since the last report. Notwithstanding the foregoing, Council, at any time, may request that the Commerce Director or such other official as the Mayor may designate provide Council with a report regarding any and/or all tax incentive and exemption programs.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2797906244f536d96e482249b93827a342da6884964b7d3dc69a43fb45e31867"
+}

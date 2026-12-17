@@ -1,0 +1,34 @@
+{
+ "file_number": "250195",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Chapter 19-1500 of The Philadelphia Code, entitled “Wage and Net Profits Tax,” by revising certain tax rates, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7260382&GUID=C841EB7B-511D-475D-970C-82D1CB241A86&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25019500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13938848&GUID=7896AB28-21B1-444C-8264-82F011F1E129"
+  },
+  {
+   "name": "CertifiedCopy25019500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14294954&GUID=B846C487-DCA7-410F-A728-DCE2EC76AF77"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1502"
+ ],
+ "sections_cited": [],
+ "n_additions": 44,
+ "n_deletions": 4,
+ "italic_runs": 45,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1500 of The Philadelphia Code, entitled “Wage and Net Profits Tax,” by revising certain tax rates, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1500 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1500. WAGE AND NET PROFITS TAX\n\n* * *\n\n§19-1502. Imposition of Tax.\n\n(1) Tax On Salaries, Wages, Commissions And Other Compensation.\n\n(a) Residents. An annual tax on salaries, wages, commissions and other compensation earned by residents of Philadelphia is imposed for general revenue purposes for the following periods at the following rates:\n\n* * *\n\n[July 1, 2023, and thereafter] {+July 1, 2023 through June 30, 2025+}\n\n2.25%\n\n{+July 1, 2025 through June 30, 2026+}\n\n{+2.24%+}\n\n{+July 1, 2026 through June 30, 2027+}\n\n{+2.235%+}\n\n{+July 1, 2027 through June 30, 2028+}\n\n{+2.23%+}\n\n{+July 1, 2028 through June 30, 2029+}\n\n{+2.22%+}\n\n{+July 1, 2029, and thereafter+}\n\n{+2.20%+}\n\n(b) Non-Residents. An annual tax on salaries, wages, commissions and other compensation earned by non-residents of Philadelphia for work done or services performed or rendered in Philadelphia is imposed for general revenue purposes for the following periods at the following rates:\n\n* * *\n\n[July 1, 2022, and thereafter] {+July 1, 2022 through June 30, 2025+}\n\n3.44%\n\n{+July 1, 2025 through June 30, 2026+}\n\n{+3.43%+}\n\n{+July 1, 2026 through June 30, 2027+}\n\n{+3.425%+}\n\n{+July 1, 2027 through June 30, 2028+}\n\n{+3.42%+}\n\n{+July 1, 2028 through June 30, 2029+}\n\n{+3.41%+}\n\n{+July 1, 2029, and thereafter+}\n\n{+3.39%+}\n\n* * *\n\n(2) Tax On Net Profits Earned In Businesses, Professions Or Other Activities.\n\n(a) Residents. An annual tax on the net profits earned in businesses, professions or other activities conducted by residents of Philadelphia is imposed for general revenue purposes for the following periods at the following rates:\n\n* * *\n\n[January 1, 2023, and thereafter] {+January 1, 2023 through December 31, 2024+}\n\n2.25%\n\n{+January 1, 2025 through December 31, 2025+}\n\n{+2.24%+}\n\n{+January 1, 2026 through December 31, 2026+}\n\n{+2.235%+}\n\n{+January 1, 2027 through December 31, 2027+}\n\n{+2.23%+}\n\n{+January 1, 2028 through December 31, 2028+}\n\n{+2.22%+}\n\n{+January 1, 2029, and thereafter+}\n\n{+2.20%+}\n\n* * *\n\n(b) An annual tax on the net profits earned in businesses, professions or other activities conducted in Philadelphia by non-residents is imposed for general revenue purposes for the following periods at the following rates:\n\n* * *\n\n[January 1, 2022, and thereafter] {+January 1, 2022 through December 31, 2024+}\n\n3.44%\n\n{+January 1, 2025 through December 31, 2025+}\n\n{+3.43%+}\n\n{+January 1, 2026 through December 31, 2026+}\n\n{+3.425%+}\n\n{+January 1, 2027 through December 31, 2027+}\n\n{+3.42%+}\n\n{+January 1, 2028 through December 31, 2028+}\n\n{+3.41%+}\n\n{+January 1, 2029, and thereafter+}\n\n{+3.39%+}\n\n* * *\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5e5b11374adc81cc0d84bf9515c3095df8dfc144413d34cd63aba60157608fd7"
+}

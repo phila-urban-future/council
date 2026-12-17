@@ -1,0 +1,33 @@
+{
+ "file_number": "160248",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1806 of The Philadelphia Code, entitled \"Authorization of Realty Use and Occupancy Tax,\" by adding an exclusion from the tax for certain new businesses, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2679813&GUID=E8E701DE-36DF-438D-B73B-71B380FC51C9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 16024801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4451074&GUID=DD27CECB-0D01-460D-8067-A2E9E0639007"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1806"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Section 19-1806 of The Philadelphia Code, entitled \"Authorization of Realty Use and Occupancy Tax,\" by adding an exclusion from the tax for certain new businesses, all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1806 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-1806. Authorization of Realty Use and Occupancy Tax.\n\n(1) Definitions. In this Section the following definitions shall apply:\n\n* * *\n\n(h) Commercial Food Manufacturing. A business (i) that manufactures food, with no more than incidental retail sales, and (ii) that is engaged specifically in (a) sugar and confectionery product manufacturing (North American Industry Classification System (NAICS) Code 3113), (b) fruit and vegetable preserving and specialty food manufacturing (NAICS Code 3114), (c) bakeries and tortilla manufacturing (NAICS Code 3118), or (d) other food manufacturing (NAICS Code 3119).\n\n* * *\n\n(3) Exclusions.\n\n* * *\n\n(d) This authorization shall not include the authority to levy a tax on the use or occupancy of manufacturing facilities (including any related office or storage space at the facility, used or occupied by a business) (i) where the facilities are either newly constructed or were unoccupied for at least the prior year, (ii) where the use or occupancy is for Commercial Food Manufacturing and (iii) where the use and occupancy began after July 1, 2016, for a period of ten years from the start of such operation. In the event a court of competent jurisdiction rules in a decision from which no further appeal lies that this subsection is invalid, this subsection shall be void.\n\n* * *\n\nSECTION 2. This Ordinance shall become effective July 1, 2016.\n\n___________________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9d2b266484dcbb5adbc352982d73a77bc424f4c9e09a56775294f3bec548f7da"
+}

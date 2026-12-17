@@ -1,0 +1,28 @@
+{
+ "file_number": "210412",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Establishing a no truck parking regulation on both sides of the 6400 block of Summerdale Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4938332&GUID=EC5BCAB5-5E11-4A1D-9FE1-190041F7C02E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21041200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9536999&GUID=4DD57C5B-B51D-4780-BA48-8D8ED71F34BD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of the 6400 block of Summerdale Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of the 6400 block of Summerdale Avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "79d3c66f5cd590591bb43facf604f818bf5431a5e056821025f87d9fa6b158f4"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "180751",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" to create a new Eighth District Overlay and to prohibit certain uses therein; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678680&GUID=26BB13CD-5418-477C-BC91-AA8DF2A91284&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18075100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6625601&GUID=3CA8D696-95DC-483B-A59D-3C20CFB8731B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-523"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" to create a new Eighth District Overlay and to prohibit certain uses therein; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS.\n\n* * *\n\n§ 14-523. /EDO, Eighth District Overlay District.\n\n(1) Applicability.\n\nThe requirements of this /EDO, Eighth District Overlay District, apply to all residentially or commercially zoned properties in the Eighth Councilmanic District.\n\n(2) Prohibited uses.\n\nThe following uses are prohibited:\n\n(a) Day Care, including in-home day care, but not including adult day care.\n\n(b) The following subcategories in the Vehicle and Vehicular Equipment Sales and Services Use Category:\n\n(.1) Commercial Vehicle Repair and Maintenance.\n\n(.2) Personal Vehicle Repair and Maintenance.\n\n(.3) Vehicle Paint Finishing Shop.\n\n(c) Any business that purchases or sells tires, whether new or used, as part of a principal use or an accessory use.\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "229bbbc5c94acf3891a0e5c973ba777dac937f7ec38dccea52a87851e887a032"
+}

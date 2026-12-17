@@ -1,0 +1,32 @@
+{
+ "file_number": "181046",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/16/2019",
+ "title": "Revising parking regulations for South Street, from 21st Street to 27th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3765462&GUID=5C898C04-E455-4A31-89B2-DFF108F0AB20&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18104600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6807748&GUID=3A97A3E0-7BA5-4F37-A26D-6FE32DE6887D"
+  },
+  {
+   "name": "CertifiedCopy18104600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7301977&GUID=993098A2-77EA-40BE-A819-C1AED615A90E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRevising parking regulations for South Street, from 21st Street to 27th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nNO STOPPING ANY TIME\n\nTOW AWAY ZONE\n\nSouth Street, from 21st Street to 27th Street, south side.\n\nSECTION 2. All prior parking regulations for South Street, 21st Street to 27th Street, south side, are hereby rescinded.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b3037c1569e76e99890ecace95f3c938c9533db5e72e999a5c448002c5696314"
+}

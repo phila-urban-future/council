@@ -1,0 +1,34 @@
+{
+ "file_number": "180506",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2018",
+ "title": "To amend the Master Plan for the River Road Residential Mixed-Use Area, bounded by the Montgomery County Line, a Railroad Right-of-Way, Shawmont Avenue, and the Schuylkill River, to approve a subdivision and the construction of a utility project.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3506409&GUID=E45DD969-AD14-4317-AC6F-7025583CC89E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "180506 - Exhibit A, As Introduced.PDF",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6255820&GUID=A8403FF1-BB2B-430A-AE0D-503299B9E458"
+  },
+  {
+   "name": "CertifiedCopy18050600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6338101&GUID=B47152D8-C83E-463D-A56C-A3306352F627"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Master Plan for the River Road Residential Mixed-Use Area, bounded by the Montgomery County Line, a Railroad Right-of-Way, Shawmont Avenue, and the Schuylkill River, to approve a subdivision and the construction of a utility project.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Pursuant to Section 14-304(4) of The Philadelphia Code, the Master Plan for the River Road Residential Mixed-Use Area, bounded by the Montgomery County Line, a Railroad Right-of-Way, Shawmont Avenue, and the Schuylkill River, is hereby amended to approve a subdivision and the construction of a sewer utility station, as set forth in attached Exhibit “A,” which is on file with the Chief Clerk’s Office and attached hereto for reference.\n\nSection 2. This Ordinance shall be effective upon certification by the Commissioner of Public Property to the Chief Clerk of Council that the City has completed the purchase of the 30' x 40' parcel highlighted in Exhibit “A.”\n\nEnd",
+ "certified_version": "",
+ "sha256": "ccae970b5946390ca0bb23e241b7b454760afa9694830a1267a0fcc7d9dd2801"
+}

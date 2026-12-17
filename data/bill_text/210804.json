@@ -1,0 +1,32 @@
+{
+ "file_number": "210804",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/10/2022",
+ "title": "Establishing parking regulations in the vicinity of: Mentor street and Windrim avenue; Pelham road and Mower street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5161935&GUID=B17C5A45-2711-401B-B66F-D912071F5220&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21080400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9876718&GUID=A72816AE-633C-4A29-BA83-B8C29D443086"
+  },
+  {
+   "name": "CertifiedCopy21080400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10680414&GUID=8B5775AD-1F79-4FD3-8BC9-1DD3F451DF19"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Mentor street and Windrim avenue; Pelham road and Mower street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Sunday\n\nExcept RPP# 14\n\nMentor street, north side, Windrim avenue to N. 16th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#14\n\nPelham road, south side, Mower street to Germantown avenue.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b19c00ab9fabaec72985e4d63fac7b788cca848c769c587c3fd4e9686a115ec7"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "070333",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 13 of The Philadelphia Code, entitled \"Water and Sewer,\" by adding a new Chapter regarding termination of water and sewer service and prohibiting the Water Department from terminating such service on weekends and holidays for non-payment of bills, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231389&GUID=532C5DD2-EC07-429C-A2B3-F2C4142C10E0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07033300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196185&GUID=1D7EEE4B-6EA5-489D-A750-87CE36294C46"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "13-901"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 13 of The Philadelphia Code, entitled Water and Sewer, by adding a new Chapter regarding termination of water and sewer service and prohibiting the Water Department from terminating such service on weekends and holidays for non-payment of bills, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 13 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 13. WATER AND SEWER.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 13-900. TERMINATION OF WATER AND SEWER SERVICE.+}\n\r\n\n\r\n\n{+§ 13-901. Termination Restrictions. The Water Department shall not itself, nor by contract, terminate the water and sewer service of any customer, on a weekend or legal holiday, for non-payment of any bill. This Section is not intended to apply where the termination of such service is necessary in emergency situations.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately after enactment.\n\r\n\n\r\n\n_______________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ca6c99c2aeb4f1fbbb0b41095dd8fb07f1c9f5358ea7b936a764c416f302f28f"
+}

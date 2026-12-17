@@ -1,0 +1,30 @@
+{
+ "file_number": "141030",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by providing for spraygrounds and adding definitions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2101254&GUID=64D037FB-080A-4B35-B900-437EEF5E9B88&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14103000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3420921&GUID=0AB25176-F192-4782-ADD2-ABB7CA2F0C05"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #252525; background-color: #ffffff;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by providing for spraygrounds and adding definitions, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-200. DEFINITIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-203. Definitions.\n\r\n\n\r\n\nFor purposes of this Zoning Code, the following definitions shall apply; words, phrases, and terms not defined herein, but defined in Title 4 (The Philadelphia Building Construction and Occupancy Code), shall be construed as defined in Title 4.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(306.1) Sprayground.+}\n\r\n\n\r\n\n{+A recreation area, often located in a public park or playground, that is designed for water play and has little or no standing water.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fd20f8aba252108a5b12127ed4aebc58a27cbfbce4466b758f7f3e1053c1cad6"
+}

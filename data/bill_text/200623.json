@@ -1,0 +1,32 @@
+{
+ "file_number": "200623",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2020",
+ "title": "Amending Bill No. 200286 (Approved June 26, 2020), entitled “An Ordinance to adopt a Fiscal 2021 Capital Budget.”",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4694092&GUID=7FC81BB5-BB1B-4B01-B121-1EF7A4989E1F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "200623 - Exhibit Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8915592&GUID=05B14CC4-BB58-4690-9778-CBBFD7F899EC"
+  },
+  {
+   "name": "CertifiedCopy20062300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9018200&GUID=D3593565-4E5B-45C8-BBEB-785268A318D0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 4,
+ "italic_runs": 1,
+ "strike_runs": 4,
+ "markup": "Title\n\nAmending Bill No. 200286 (Approved June 26, 2020), entitled “An Ordinance to adopt a Fiscal 2021 Capital Budget.”\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of Bill No. 200286 (Approved June 26, 2020) is amended as follows: (deletions in [-Strikethrough-]; additions in Bold):\n\nSECTION 1. A Capital Budget for the Fiscal Year 2021, totaling three billion, [-one-] two hundred [-fifty two-] ninety six million, and three hundred and twenty five thousand dollars ($[-3,152,325,000-] 3,296,325,000), is hereby adopted as set forth in the attached Exhibit A.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a28643d1c9510da1a03ed898a019ae8340174044ae5da36d02db4c5f86e52c0a"
+}

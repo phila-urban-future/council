@@ -1,0 +1,38 @@
+{
+ "file_number": "080549",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by increasing the penalties for owners of private premises and vacant private premises who don't maintain their premises, or the sidewalk in front of such premise, free of litter.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232764&GUID=36882C29-00AA-4924-B074-6FF21E1E7FFC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08054900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197281&GUID=D8D811FB-BD75-445B-86D8-FA01E8E73161"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-704",
+  "10-714",
+  "10-715",
+  "10-718",
+  "10-719"
+ ],
+ "sections_cited": [
+  "10-710",
+  "10-711",
+  "10-723"
+ ],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 2,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Arial;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled Refuse and Littering, by increasing the penalties for owners of private premises and vacant private premises who don't maintain their premises, or the sidewalk in front of such premise, free of litter.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSection 1. Chapter 10-700 of The Philadelphia Code is amended to read as follows:\n\r\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\r\n\n* * *\n\r\n\n§ 10-704. Litter on Sidewalks.\n\r\n\n(1) Persons owning or occupying private premises shall make reasonable efforts to keep the sidewalk in front of such premises free of litter.\n\r\n\n(2) Reasonable efforts shall include the placement of private business receptacles at all public entrances to places of business which prepare or sell food for takeout or consumption off the premises during the business normal hours of operation only.\n\r\n\n* * *\n\r\n\n§ 10-714. Owner to Maintain Premises Free of Litter.\n\r\n\n(1) The owner or persons in control of any private premises shall at all times maintain the premises free of litter; provided, however, that this Section shall not prohibit the storage of litter in authorized private receptacles.\n\r\n\n(2) Private business receptacles shall at all times be maintained in such a manner as to keep the public areas adjacent to the private premises free of litter.\n\r\n\n§ 10-715. Litter on Vacant Lots.\n\r\n\r\n\nNo person shall throw or deposit litter on any open or vacant private lots or premises whether owned by such person or not.\n\r\n\n\r\n\n\r\n\n{+(2) The owner or persons in control of any vacant private premise shall at all times maintain the premises free of litter; provided, however, that this Section shall not prohibit the storage of litter in authorized private receptacles.+}\n\r\n\n\r\n\n§ 10-718. Enforcement.\n\r\n\n(1) For the purposes of enforcing the provisions of this Chapter, notice of violation shall be issued by police officers, authorized inspectors within the Department of Licenses and Inspections, or any other person authorized to enforce ordinances.\n\r\n\n(2) Whenever a police officer or any other official authorized to enforce ordinances observes a violation of this Chapter, he shall hand to the violator or leave upon or affix to the premises where the violation occurred a printed notice of violation. Such notice shall bear the date, time and nature of the violation, when known, the identity of the violator, the address of the violator or the address where the violation occurred, the amount to be remitted in response to the notice of violation, the penalty which can be imposed by the court for the violation, and shall be signed by the person issuing the notice and shall bear the police officer's badge number or other official identification number identifying the person issuing the violation notice.\n\r\n\n* * *\n\r\n\n§ 10-719. Penalties.\n\r\n\n(1) The penalty for violation of any provision of this Chapter, except § 10-710, § 10-711, § 10-723, § 10-723.1, or § 10-723.2 shall be a minimum fine of [-one hundred (100) dollars and no more than-] three hundred (300) dollars for each violation.\n\r\n\n* * *\n\r\n\n(6) Each day a violation continues or is permitted to continue shall constitute a separate offense for which a separate penalty may be imposed.\n\r\n\n(7) Any fine or costs imposed by the court shall be entered as a judgment against the violator.\n\r\n\n(8) Any fine or other sanction imposed by the Court shall be paid or satisfied within ten (10) days of its imposition. If the fine or sanction together with any court cost is not paid or satisfied within such period, the violator shall be subject to proceedings for contempt of court and/or collection of the fine as provided for by law.\n\r\n\nExplanation:\n\r\n\n{+Bold Italics indicates new language+}\n\r\n\n[-Strikethrough-] indicates deleted language\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "797adc5b9fbd37f604528a78532d06cc70df218dc9b8f971bee84ace4857e108"
+}

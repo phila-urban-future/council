@@ -1,0 +1,33 @@
+{
+ "file_number": "030141-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2003",
+ "title": "Amending Chapter 9-700 of The Philadelphia Code entitled \"Amusement Businesses,\" by amending Section 9-703 to prohibit the use of pyrotechnic devices, fireworks, explosives or similar materials within dance halls; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226998&GUID=7BCFE883-2B67-419A-B556-6CB1741E1A7D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy030141-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198952&GUID=051692D0-D158-439C-ABEB-BC6992ABA4F3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-703"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-700 of The Philadelphia Code entitled \"Amusement Businesses,\" by amending Section 9-703 to prohibit the use of pyrotechnic devices, fireworks, explosives or similar materials within dance halls; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-700 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-700. AMUSEMENT BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-703. Dance Halls.\n\r\n\n\r\n\n(1) Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(c) \"Performance Act\" shall mean any person or group of persons engaged in the act of singing, rapping, dancing, playing musical instruments, and/or acting for an audience or group of patrons.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Operation of Dance Halls.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(c) It shall be the responsibility of every dance hall licensee as a condition to the receipt or retention of the dance hall license to:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.4) prohibit the use of pyrotechnic devices, fireworks, explosives, or similar material as defined and regulated by the Philadelphia Fire Prevention Code within the dance hall. A dance hall operator shall inform all performance acts, in writing, that the use of the above mentioned devices are prohibited inside the dance hall, and take appropriate measures to enforce said policy.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ca9160e8b7f986082fc892ac9b66960c76a603f758af929d3fbd8db2e5208294"
+}

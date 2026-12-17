@@ -1,0 +1,30 @@
+{
+ "file_number": "060045",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 6-103 of The Philadelphia Code entitled \"Penalties and Cease Operations Orders\" to authorize the Department of Licenses and Inspection to suspend for up to 120 days the food license of any licensee that receives two or more cease operations orders in any twelve month period; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230118&GUID=30CEFB57-0C9C-4D88-8A9F-99800BCE3781&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06004500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194378&GUID=18EAAB2E-DA3A-4E60-9A99-8DEB9DB24233"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-103"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 6-103 of The Philadelphia Code entitled “Penalties and Cease Operations Orders” to authorize the Department of Licenses and Inspection to suspend for up to 120 days the food license of any licensee that receives two or more cease operations orders in any twelve month period; all under certain terms and conditions.\n\nBody\n\nWHEREAS, some business establishments are repeatedly cited for health code violations and issued cease operations orders; and\n\nWHEREAS, these business establishments have developed the practice of correcting code violations long enough for the Department of Licenses and Inspections to conduct a re-inspection and to lift their cease operations orders; and\n\nWHEREAS, these business establishments allow their facilities to become non-compliant with code requirements once a cease operations order is lifted; and\n\nWHEREAS, the Department of Licenses and Inspections should be authorized to suspend for a period of time the license of those who repeatedly violate the code; now therefore,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 6-103 of The Philadelphia Code is hereby amended as follows:\n\n§6-103. Penalties and Cease Operations Orders.\n\n(3) In addition, any person licensed under this Title who has not paid a fine and cost imposed pursuant to this Title within ten (10) days shall have said license suspended and shall cease operation until all fines and costs are paid. Continuous violation of the same provision shall be a separate violation for each day. In order to enforce this provision, the Department of Licenses and Inspections may, without further notice, issue a Cease Operations Order setting forth the unpaid fines and/or Court costs and cause the premises to be vacated of all employees, patrons and occupants until all such charges are paid. {+And any person licensed under this Title who receives two or more cease operation orders in any twelve month period shall be subject to license suspension for a period not to exceed 120 days.+}\n\n_____________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "59e37e5036099a588af55ba90fca16c268e59a6e3723dbc6c8dbdaac8cb37253"
+}

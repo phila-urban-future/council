@@ -1,0 +1,28 @@
+{
+ "file_number": "020552",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Establishing a parking regulation on Seventh street, both sides, Catharine street to Christian street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226568&GUID=3C52783B-D245-4084-92FB-C1C242ABBA98&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02055200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199325&GUID=4FA4E69A-994C-414C-BDC3-1192578CF58A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Seventh street, both sides, Catharine street to Christian street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 10:00PM\n\r\n\n(Monday through Wednesday)\n\r\n\n8:00AM to Midnight\n\r\n\n(Thursday through Sunday)\n\r\n\n\r\n\nSeventh street, both sides, Catharine street to Christian street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4e4527d32750eab9ad5e03da2aea4c763d78ad7140fd28aab6c7b5e16bb25784"
+}

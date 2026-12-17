@@ -1,0 +1,33 @@
+{
+ "file_number": "180392",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/7/2018",
+ "title": "Amending Chapter 19-1400 of The Philadelphia Code, entitled \"Realty Transfer Tax,\" by amending Section 19-1405, entitled \"Excluded Transactions,\" by replacing gendered marital signifiers.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3487951&GUID=5F2DDA63-98B8-46BC-ACF9-4F90DCE877A2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18039200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6328068&GUID=1044B615-C6CC-49B8-B147-447CD26F70A9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1405"
+ ],
+ "sections_cited": [
+  "19-1403",
+  "9-1123"
+ ],
+ "n_additions": 5,
+ "n_deletions": 4,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1400 of The Philadelphia Code, entitled “Realty Transfer Tax,” by amending Section 19-1405, entitled “Excluded Transactions,” by replacing gendered marital signifiers.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1405 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-1405. Excluded Transactions.\n\nThe tax imposed by Section 19-1403 shall not be imposed upon:\n\n* * *\n\n(6) A transfer between {+spouses+} [husband and wife], between persons who were previously {+spouses+} [husband and wife] who have since been divorced, provided the property or interest therein subject to such transfer was acquired by the {+spouses+} [husband and wife] or {+one spouse+} [husband or wife] prior to the granting of the final decree in divorce, between parent and child or the spouse of such child, between stepparent and stepchild or the spouse of a stepchild, between brother or sister or spouse of a brother or sister, between a grandparent and grandchild or the spouse of such grandchild and between any life partners, except that a subsequent transfer by the grantee within one year shall be subject to tax as if the grantor were making such transfer. The parties to any such a transfer shall jointly sign the Philadelphia Real Estate Transfer Tax Certification Affidavit as issued by the Revenue Department. For purposes of this paragraph, the term \"life partner\" shall mean a member of a Life Partnership that is verified pursuant to § 9-1123.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "af383bc85ad164654db029cb3227781cf6b80578a14f7e895953e8db3652b66c"
+}

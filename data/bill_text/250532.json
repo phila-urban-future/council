@@ -1,0 +1,41 @@
+{
+ "file_number": "250532",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets” by changing the boundaries of a permissible location on North 22nd Street, all under certain terms and conditions",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7402031&GUID=FC52A196-CAE1-4300-8885-2B40F28EB594&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25053200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14223380&GUID=3A3FBE14-6AE4-4B23-9AC5-A8B8527737AC"
+  },
+  {
+   "name": "Bill No. 250532, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14262246&GUID=5820FD64-E11E-4924-8C85-5D90077E87FC"
+  },
+  {
+   "name": "CertifiedCopy25053201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14331940&GUID=79D890D3-A471-4733-A817-D8B68B708094"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets” by changing the boundaries of a permissible location on North 22nd Street, all under certain terms and conditions\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATIONS OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-213. Farmers’ Markets.\n\n* * *\n\n(7) Permissible Locations. Farmers' Markets at the following locations shall be permitted:\n\n* * *\n\n(r) The sidewalk and the curb lane of the west side of the 500 block of South 43rd Street on Thursdays. The 500 block of South 43rd Street, between Baltimore Avenue and Chester Avenue, excluding the sidewalks, shall be permitted for use on Saturdays only, year round, between the hours of 7:00 a.m. and 3:30 p.m. 562\n\n(s) The sidewalk{+s and adjoining curb lanes+} of the east {+and west sides+} of the 700 block of North 22nd Street.\n\n(t) The southeastern quadrant of Julian F. Abele Park (the area of land bounded by 22nd Street on the west, Carpenter Street on the south, Montrose Street on the north and private residences on the east).\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "c1e8582cdf2dbd177ad3ee70a0b64e8391f674a5e1cd3db4be8d2f684eeb5029"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "120429",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by amending Section 9-305, entitled \"Burglary, Theft and Robbery Alarm Systems,\" by exempting those residents age 65 and up from alarm fees, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236405&GUID=5A70BAEB-5F23-4C10-84BA-84511CAA3530&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12042900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202808&GUID=C72C824A-4E5A-460B-B05F-C2F5695BA637"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-305"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, by amending Section 9-305, entitled Burglary, Theft and Robbery Alarm Systems, by exempting those residents age 65 and up from alarm fees, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-300. COMMUNICATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-305. Burglary, Theft and Robbery Alarm Systems\n\r\n\n\r\n\n(1) Definitions. In this Section, the following definitions shall apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Alarm User. Any person{+, excluding those aged 65 or over and on a fixed income+}, firm, partnership, association, corporation, company or organization of any kind in control of any building, premises, structure, or facility or portion thereof wherein an alarm system is installed, operated or maintained.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d3ab713782d7dd56b3615304805de61d2d8b95af602b23a34f6e63c314a330cb"
+}

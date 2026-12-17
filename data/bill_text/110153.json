@@ -1,0 +1,28 @@
+{
+ "file_number": "110153",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Establishing a parking regulation Iseminger street, west side, Mifflin street to McKean street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235189&GUID=34D791F3-BF96-4F61-BEE2-8C86169CCA7E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11015300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201907&GUID=8453CDA5-9E7E-4BDA-B58F-D41F08333AC7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation Iseminger street, west side, Mifflin street to McKean street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nIseminger street, west side, Mifflin street to McKean street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "16a26053a79bc8f0764fd1c8f70da8ebf3bd0faa66896fcdfed3967de06e2f8c"
+}

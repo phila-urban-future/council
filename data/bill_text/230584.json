@@ -1,0 +1,34 @@
+{
+ "file_number": "230584",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2023",
+ "title": "Amending Section 9-212 of The Philadelphia Code, entitled “Newsstands,” by modifying the list of products that may be sold from newsstands, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6351760&GUID=BC3D268F-381F-4B59-B9C6-D9F1C1F52031&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23058400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12311240&GUID=468F7B08-51D2-4518-845D-213117DFE894"
+  },
+  {
+   "name": "CertifiedCopy23058400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12467908&GUID=03BAB23B-FFBB-4EBC-AFCF-413CA7C49FA8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-212 of The Philadelphia Code, entitled “Newsstands,” by modifying the list of products that may be sold from newsstands, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: Section 9-212 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-212. Newsstands.\n\n* * *\n\n(3) Sales from Newsstands{+.+} No person shall sell or offer for sale from any newsstand any goods or other items except newspapers, magazines and periodicals, and, essential to such business and subject to any additional licensing or permitting requirements applicable to the sale of a given item, paperback books, tobacco products, wrapped candy, cell phone accessories, including a cell phone charging station, pre-paid phone cards, camera accessories, rain gear, postage stamps, single-serve coffee brewing cups, factory pre-wrapped snack food items for immediate consumption, non-alcoholic beverages, including water, soft drinks and juices, and State Lottery tickets as provided for by the \"State Lottery Law\", bill-paying service, [tickets to museums and other local attractions], SEPTA key cards, tickets to intercity and intracity bus services, hand sanitizers, face masks, toiletries, and non-prescription analgesics, including nonsteroidal anti-inflammatory drugs (NSAIDs), {+flowers, health products, beauty aids, wearing apparel of any kind pertaining to Philadelphia area sports teams such as shirts, caps or team jerseys, and ticket sales to sporting events, concerts, museums, the Philadelphia zoo and other local attractions.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "23d67568b0f3578b00602f42a7011d0c74372c326db26e3e8693436510ad1b1a"
+}

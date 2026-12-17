@@ -1,0 +1,30 @@
+{
+ "file_number": "090247",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-213 of The Philadelphia Code to exempt Farmers' Markets from the provisions of Chapters 11-600 and 11-800 of The Philadelphia Code.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233433&GUID=B7ACE2FB-E8C1-40CF-800A-C99441471310&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09024700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197840&GUID=3AF13D28-5593-41A1-B567-312E44089F94"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code to exempt Farmers' Markets from the provisions of Chapters 11-600 and 11-800 of The Philadelphia Code.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Licenses.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(e) Any Farmers' Market licensed under this Section shall be exempt from the provisions of Chapters 11-600 and 11-800 of The Philadelphia Code.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ce5d63d012a9929010b4aa2687f9932391ea123c401ef510eba5b6803ad538af"
+}

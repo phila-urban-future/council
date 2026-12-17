@@ -1,0 +1,30 @@
+{
+ "file_number": "160024",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" to provide for transfer of delinquent taxes and fees to a qualified third-party law firm or collection agency; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2554775&GUID=F704A666-9EBC-427B-B999-A612E77319A9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16002400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4218663&GUID=3235A7DF-834D-4F72-BCF3-86992C7CEB7C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-513"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" to provide for transfer of delinquent taxes and fees to a qualified third-party law firm or collection agency; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-500. TAXES AND RENTS - GENERAL.\n\n* * *\n\n§ 19-513. Administration and Enforcement.\n\n(1) The Commissioner of Revenue is hereby charged with the enforcement of the provisions of this Title and is hereby authorized to promulgate regulations governing the administration, enforcement and interpretation of the provisions of this Title.\n\n(2) The Commissioner of Revenue is hereby required to transfer any and all delinquencies of taxes or fees due to the City of Philadelphia or the School District of Philadelphia to a qualified third-party law firm or collection agency upon such delinquency reaching 366 days with no repayment arrangement being entered into by the debtor. In the event of default on an agreed upon repayment arrangement, the delinquency shall be immediately transferred to a qualified third-party law firm or collection agency. However, such non-discretionary transfers provided for in this sub-section shall not be required for taxpayers with annual household income at or below four-hundred percent (400%) of the most current United States Department of Health and Human Services Poverty Guidelines.\n\n(3) On a monthly basis the Department of Revenue shall provide a report to the City Controller containing any and all tax delinquencies that have occurred in the previous month without entering into a repayment agreement prior to becoming 366 days delinquent.\n\nSECTION 2. This Ordinance shall take effect on July 1, 2017.\n\n___________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "114cb9cb38d420624d4b0b502aadd340a572e052e9220f5407554109104abd67"
+}

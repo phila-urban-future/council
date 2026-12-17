@@ -1,0 +1,35 @@
+{
+ "file_number": "150097",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-800 of The Philadelphia Code, entitled \"Landlord and Tenant - Rent Control,\" by requiring that tenants of certain multi-family buildings be provided with a written disclosure of the building policy on smoking in individual dwelling units, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2170967&GUID=047871D5-1289-4F06-A728-96BD5321C033&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15009700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3527850&GUID=1C19D9B5-597F-4B68-ACBC-4E2D01A20792"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-802",
+  "9-805",
+  "9-806"
+ ],
+ "sections_cited": [
+  "10-602",
+  "9-807"
+ ],
+ "n_additions": 10,
+ "n_deletions": 4,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\n\r\n\n\r\n\nTitle\n\r\n\nAmending Chapter 9-800 of The Philadelphia Code, entitled Landlord and Tenant - Rent Control, by requiring that tenants of certain multi-family buildings be provided with a written disclosure of the building policy on smoking in individual dwelling units, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-800 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-800. LANDLORD AND TENANT - RENT CONTROL.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-802. Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(2) Multi-family Building. A building that serves as a residence for three or more families with each family occupying a single dwelling unit.+}\n\r\n\n\r\n\n[(2)]{+(3)+} * * *\n\r\n\n\r\n\n[(3)]{+(4)+} * * *\n\r\n\n\r\n\n{+§9-805. Smoking Disclosure Policy in Multi-Family Buildings.+}\n\r\n\n\r\n\n{+(1) In addition to any other applicable requirements of Section 10-602, relating to smoking in public places, a landlord who enters into or renews a lease or tenancy for a residential dwelling unit in a multi-family building shall disclose, in writing, to the tenant or prospective tenant, the building policy on smoking in individual dwelling units. The disclosure may be made part of the lease or may be provided to the tenant in a separate writing and shall state whether smoking is prohibited in all dwelling units, permitted in all dwelling units or permitted in some dwelling units. If smoking is permitted in some dwelling units, the disclosure shall identify the units where smoking is permitted.+}\n\r\n\n\r\n\n{+(2) Acknowledgement. Where the disclosure is made in a writing other than the lease, the disclosure shall include an acknowledgement, to be signed by the tenant or prospective tenant, stating that the tenant has read the disclosure and has been informed of the smoking policy of the building.+}\n\r\n\n\r\n\n{+(3) Enforcement and Penalties. Enforcement of the provisions of this Section and any penalties shall be in accordance with Section 9-806 (Procedure) and Section 9-807 (Penalty).+}\n\r\n\n\r\n\n[§ 9-805.] {+§ 9-806.+} * * *\n\r\n\n\r\n\n[§ 9-806.] {+§ 9-807.+} * * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 60 days after it becomes law.\n\r\n\n\r\n\n\r\n\n__________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a0f63b172dde61a31590d9e8c434656eb0aaeae80e9e1c241e2e0d1d24846205"
+}

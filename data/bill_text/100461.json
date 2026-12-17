@@ -1,0 +1,30 @@
+{
+ "file_number": "100461",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 11-505 of The Philadelphia Code, entitled \"Sidewalk Paving and Other Improvements by Property Owners,\" by providing further specifications for sidewalk paving, in particular, requiring the use of Modular Pedestrian Pavement Systems when the City enters into contracts to pave sidewalks, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234603&GUID=622EA8C1-18C0-4ECC-9825-6AE8186A7640&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10046100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201298&GUID=DF1465E4-A6C7-47FB-B269-6C83882E1AB5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "11-505"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 11-505 of The Philadelphia Code, entitled Sidewalk Paving and Other Improvements by Property Owners, by providing further specifications for sidewalk paving, in particular, requiring the use of Modular Pedestrian Pavement Systems when the City enters into contracts to pave sidewalks, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 11-505 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§11-505. Sidewalk Paving and Other Improvements by Property Owners.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Whenever under the provisions of this Section the Department of Streets is to have any work done, the Procurement Department is authorized to enter into a contract for such work, which shall be done in accordance with plans and specifications of the Department of Streets and pursuant to existing laws and ordinances. {+All such contracts shall require the use of Modular Pedestrian Pavement Systems when installing, repairing, or replacing sidewalks. For purposes of this provision, a Modular Pedestrian Pavement System means composite, permeable pavers that are made from 100% recycled, non-concrete material such as rubber or plastic, and that comply with ADA specifications, OSHA guidelines, and ASTM standards for walking surfaces.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "cfff79e68487478787ffe5d47e709afa977a61c91003e2d66cc723ad8e575d35"
+}

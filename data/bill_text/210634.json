@@ -1,0 +1,41 @@
+{
+ "file_number": "210634",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/4/2021",
+ "title": "To amend the Master Plan for the University of Pennsylvania by areas of land located within an area bounded by Guardian Drive, East Service Drive, Civic Center Boulevard, 34th Street, 33rd Street, Walnut Street, the Schuylkill River, 34th Street, and University Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5007828&GUID=A2337719-F081-46FC-AF65-3903B3C1EE34&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "210634 - Exhibit Set, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9916234&GUID=629320C1-75F8-422D-A0D6-DBF68118A58C"
+  },
+  {
+   "name": "Bill No. 21063401, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9916274&GUID=570D0B4B-3EAC-46B9-AF31-A78542AC6D4B"
+  },
+  {
+   "name": "CertifiedCopy21063401",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10311051&GUID=674DB0F1-F41E-4BE8-99E0-504A682155D2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Master Plan for the University of Pennsylvania by areas of land located within an area bounded by Guardian Drive, East Service Drive, Civic Center Boulevard, 34th Street, 33rd Street, Walnut Street, the Schuylkill River, 34th Street, and University Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, Institutional (Special Purpose) District for the University of Pennsylvania is hereby amended, as set forth in attached Exhibit “A”, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "0b045a7c009a151081109f95c34e79becd9d97ddbdd352b2b9ea8a7c686ed29e"
+}

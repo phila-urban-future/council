@@ -1,0 +1,30 @@
+{
+ "file_number": "090747",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/17/2009",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding as a permissible location the west side of North 12th Street from Cuthbert Street to Arch Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233935&GUID=50696532-7226-4B98-A949-DA5250DAF321&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09074700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200971&GUID=AD5DE711-C38D-4074-B287-95367104CA83"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding as a permissible location the west side of North 12th Street from Cuthbert Street to Arch Street, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Permissible Locations: Farmers Markets at the following locations shall be permitted:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(ff) the sidewalk and west curb lane of the west side of North 12th Street between Cuthbert Street and Arch Street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4c4d56a6623dc1681774a54926e4b29be5499ef4d930534d01d0f84194a7dafd"
+}

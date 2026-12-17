@@ -1,0 +1,28 @@
+{
+ "file_number": "120528",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2013",
+ "title": "Establishing a parking regulation on Mole street, west side, Wolf street to Ritner street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236504&GUID=442C18EC-1CD5-461F-87D1-329D57F8DB58&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12052800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2404021&GUID=BF05F470-23C3-4F1B-86DE-BDEFB16D7C78"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Mole street, west side, Wolf street to Ritner street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept #27\n\r\n\n\r\n\n\r\n\n\r\n\nMole street, west side, Wolf street to Ritner street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d0b6630219e5810fa31aaa739399b415843567b4cc2ac4def42f8d923abadba9"
+}

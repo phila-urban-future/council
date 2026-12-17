@@ -1,0 +1,34 @@
+{
+ "file_number": "190716",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Amending Chapter 9-3400 of The Philadelphia Code, entitled “Energy Conservation,” to provide for the benchmarking and reporting of energy and water usage data for certain buildings participating in the Commercial Property Assessed Clean Energy Program, and to make technical changes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4142386&GUID=1FB83959-FA56-4D58-897A-8ADD97602994&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19071600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7730211&GUID=D2C441D7-C9B6-4999-90F7-89C8472515BC"
+  },
+  {
+   "name": "CertifiedCopy19071600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7997102&GUID=97A3BC46-67B3-4279-9424-E9CEFEC9301C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3402"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-3400 of The Philadelphia Code, entitled “Energy Conservation,” to provide for the benchmarking and reporting of energy and water usage data for certain buildings participating in the Commercial Property Assessed Clean Energy Program, and to make technical changes; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-3400 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-3400. ENERGY CONSERVATION.\n\n* * *\n\n§ 9-3402. Benchmarking Energy and Water Use.\n\n(1) Definitions. As used in this Section, the following terms shall have the following meanings:\n\n* * *\n\nCovered Building. Any building with indoor floor space of 50,000 square feet or more, {+and any building participating in the Commercial Property Assessed Clean Energy (C-PACE) program;+} except such buildings as the Office of Sustainability shall exempt by regulation{+, based on extenuating circumstances+}.\n\n* * *\n\n[Office of Sustainability. The Mayor's Office of Sustainability, or such other agency as the Mayor may designate to administer this Section.]\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "8d81ab2a003e8f5dfa28960d00c643fdde342b095e25c0aedb240c204b8927d8"
+}

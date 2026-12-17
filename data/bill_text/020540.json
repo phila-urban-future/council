@@ -1,0 +1,28 @@
+{
+ "file_number": "020540",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/31/2002",
+ "title": "Establishing a parking regulation on Larchwood avenue, north side, Forty-fifth street to Forty-sixth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226556&GUID=E88A45DB-BD33-46A0-9BB7-82771F0BE4DB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02054000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198799&GUID=55C1CAF9-2854-4CE0-9F1B-20C5EC364336"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Larchwood avenue, north side, Forty-fifth street to Forty-sixth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nLarchwood avenue, north side, Forty-fifth street to Forty-sixth street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "23c81a69e3cbbb5ed2d716a9c8af748f97fc5a83075ee4039b2c9ee261f4f50f"
+}

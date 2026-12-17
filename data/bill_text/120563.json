@@ -1,0 +1,28 @@
+{
+ "file_number": "120563",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Brill street, both sides, Frankford avenue to Darrah street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236540&GUID=B0553607-52C7-44C5-9070-5E8141F40364&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12056300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202887&GUID=C3DE3999-466E-47F9-AE7E-029A43236096"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Brill street, both sides, Frankford avenue to Darrah street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n6:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#12\n\r\n\n\r\n\n\r\n\nBrill street, both sides, Frankford avenue to Darrah street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bdbad940f88b6acb48d2ecee22a290192f221300be1100aee0ae1df0988d5274"
+}

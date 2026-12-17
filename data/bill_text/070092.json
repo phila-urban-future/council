@@ -1,0 +1,38 @@
+{
+ "file_number": "070092",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 12-1100 of The Philadelphia Code, entitled \"Miscellaneous Regulations and Penalties,\" by adding a new Section, entitled \"Prohibited Operation by Truant Minors,\" prohibiting minors who have been determined to be truants from driving in Philadelphia under the age of 18, and providing for penalties, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231148&GUID=9C19BCEC-822B-49F3-85D5-24DA3AF86ABB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07009200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195957&GUID=F9E123C4-F996-4B1D-A979-1E73180EF188"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-1129",
+  "12-1130"
+ ],
+ "sections_cited": [
+  "1-109",
+  "12-1101",
+  "12-1113",
+  "12-1118",
+  "12-1131",
+  "13-1333"
+ ],
+ "n_additions": 10,
+ "n_deletions": 3,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-1100 of The Philadelphia Code, entitled “Miscellaneous Regulations and Penalties,” by adding a new Section, entitled “Prohibited Operation by Truant Minors,” prohibiting minors who have been determined to be truants from driving in Philadelphia under the age of 18, and providing for penalties, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Chapter 12-1100 of The Philadelphia Code, entitled “Miscellaneous Regulations and Penalties,” is amended to add a new Section 12-1129 and by renumbering and amending current Sections 12-1129 and 12-1130, under certain terms and conditions, as follows:\n\n{+§12-1129. Prohibited Operation by Truant Minors.+}\n\n{+(1) Definition. A “truant minor” is a person, under the age of 18, who has been adjudicated guilty of a violation of Section 13-1333 of the Public School Code of 1949, 24 P.S. § 13-1333, relating to compulsory attendance.+}\n\n{+(2) Prohibited Conduct. No person, under the age of 18, who has been adjudicated guilty of a violation of Section 13-1333 of the Public School Code of 1949, 24 P.S. § 13-1333, shall be permitted to operate in Philadelphia any vehicle for which a license is required under Chapter 15 of the Pennsylvania Vehicle Code, 75 Pa.C.S.A. Ch. 15. No owner of a vehicle in Philadelphia shall permit operation of such vehicle by a truant minor.+}\n\n[§12-1129] {+§12-1130+}. Penalty.\n\n(1) Any person violating the provisions of Sections 12-1101, 12-1114, 12-1115, 12-1116, 12-1119, 12-1121, and 12-1122 shall, upon summary conviction before a magistrate, pay a fine of fifty (50) dollars together with costs of prosecution; except that persons violating Section 12-1118 shall pay a fine of three (3) dollars together with costs of prosecution; except further, that persons violating any other provision of this Chapter (other than Sections 12-1113(3), 12-1120, 12-1123, 12-1124, 12-1126, 12-1127{+,+} [and] 12-1128{+, and 12-1129+}) shall pay a fine of ten (10) dollars together with costs of prosecution.\n\n(2) Any person violating any of the provisions of Sections 12-1113(3), 12-1120, 12-1123, 12-1124, 12-1126, 12-1127(1), 12-1127(2), 12-1127(3) and 12-1128 shall be liable for payment of fines, costs and additional fees prescribed and assessed in accordance with the provisions of Chapter 12-2800 of this Title.\n\n{+(3) Any person violating any of the provisions of Section 12-1129 shall be liable for payment of fines, costs and additional fees prescribed and assessed in accordance with the provisions of Section 1-109 of this Code, as well as be subject to the penalty provided in Section 12-1131.+}\n\n[§12-1130] {+§12-1131+}. Vehicle Seizures.\n\n(1) Any police officer who discovers a vehicle upon any street of the City which is not registered as required under 75 Pa.C.S.A. Section 1301, or which does not display a registration plate as required by 75 Pa.C.S.A. Section 1332, or whose driver is not licensed as required by 75 Pa. C.S.A. Section 1501 or which is not covered by financial responsibility as required by 75 Pa.C.S.A. Section 1786 {+or which is being operated by a truant minor in violation of Section 12-1129 of this Title+}, may seize or otherwise immobilize the vehicle to render it inoperable.\n\n(2) Except as otherwise set forth in this section, the procedures set forth in Chapter 12-2400 shall apply to the seizure or immobilization of a vehicle pursuant to this Section.\n\n(3) When an impounded vehicle is returned to its owner, or any person on behalf of the owner, such person shall sign a receipt for the vehicle after furnishing satisfactory evidence of the person’s identity, ownership of the vehicle (or agency on behalf of the owner), valid driver’s license, registration and valid financial responsibility.\n\nSection 2. This Ordinance shall become effective upon the enactment of authorizing legislation by the Pennsylvania General Assembly.\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "630814febb7247ce80146d0bccab7439729d0f46ab6566fd78eceb98a5a82662"
+}

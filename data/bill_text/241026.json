@@ -1,0 +1,32 @@
+{
+ "file_number": "241026",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2024",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 220188) approved August 31, 2022, entitled “An Ordinance Authorizing the striking from City Plan No. 269 and abandonment of a portion of a certain right-of-way for drainage purposes and water main purposes in the vicinity of the northwesterly side of Civic Center Boulevard, northeast of Osler Circle, under certain terms and conditions,” by extending the period for compliance with the terms and conditions stated therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7005006&GUID=27DDFB44-5A99-43C2-AC70-FBAC0FA1D7CC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24102600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13524732&GUID=1EAFFEB0-73F9-43B8-AB68-454781DBAAE3"
+  },
+  {
+   "name": "CertifiedCopy24102600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13657414&GUID=3B1F20D7-3E4E-4CD9-B6CB-078744ACD8FF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 2 of an Ordinance (Bill No. 220188) approved August 31, 2022, entitled “An Ordinance Authorizing the striking from City Plan No. 269 and abandonment of a portion of a certain right-of-way for drainage purposes and water main purposes in the vicinity of the northwesterly side of Civic Center Boulevard, northeast of Osler Circle, under certain terms and conditions,” by extending the period for compliance with the terms and conditions stated therein.\n\nBody\n\nWHEREAS, an Ordinance (Bill No. 220188) approved August 31, 2022 was conditional upon certain requirements being complied with within two (2) years from the date of approval; and\n\nWHEREAS, it is desirable to extend the timeframe in which such requirements may be met; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 220188) approved August 31, 2022, is hereby amended to read as follows:\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements [within two (2) years from the date this Ordinance becomes law] {+by August 31, 2026+}:\n\n* * *\n\nSECTION 2. This Ordinance shall not become effective unless the sum of two-hundred dollars ($200.00), toward costs thereof, is paid into the City Treasury within one-hundred twenty (120) days after this Ordinance becomes law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ab2c2ad87c076ff154f31b7cfbdc36641eb7b3308191c5126ac1e843474bb15d"
+}

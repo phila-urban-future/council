@@ -1,0 +1,32 @@
+{
+ "file_number": "190640",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/31/2019",
+ "title": "Establishing a four-way stop on the intersection of 61st and Webster Streets.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133853&GUID=4BA334F6-7D72-4E3A-8200-56CCDC8CCEF9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19064000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712144&GUID=D538F116-1206-4734-B101-C7CC8CA2D31F"
+  },
+  {
+   "name": "CertifiedCopy19064000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7907993&GUID=310A7570-62DA-45AC-84B5-62440C486A3D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a four-way stop on the intersection of 61st and Webster Streets.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Four-way stop signs on the following streets shall be installed:\n\nThe intersection of 61st and Webster Streets.\n\nSECTION 2. This Ordinance shall take effect upon enactment.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "77c5605d681271a78e7047268c5c288278f92d2abef40b124a53907b5888c9ad"
+}

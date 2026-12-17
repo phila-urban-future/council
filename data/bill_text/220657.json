@@ -1,0 +1,33 @@
+{
+ "file_number": "220657",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” and Chapter 19-1500, entitled “Wage and Net Profits Tax,” by providing for tax credits for volunteer community service; and adding a new Chapter 19-4600, providing for eligibility criteria; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5843379&GUID=42E9227A-1CD9-4DDE-B4F4-8AC4853745B7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22065700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11250780&GUID=F713205D-9426-441B-8D65-3FBE12D992F9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1310",
+  "19-1510",
+  "19-4601",
+  "19-4602"
+ ],
+ "sections_cited": [],
+ "n_additions": 17,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” and Chapter 19-1500, entitled “Wage and Net Profits Tax,” by providing for tax credits for volunteer community service; and adding a new Chapter 19-4600, providing for eligibility criteria; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n* * *\n\n{+§ 19-1310. Tax Credit for Volunteer Community Service+}\n\n{+(1) A credit against real estate tax liability shall be available for owner-occupied residential property upon the performance by the owner-occupant of eligible volunteer community service during the calendar year prior to the tax becoming due.+}\n\n{+(2) Eligibility criteria for the credit are set forth at Chapter 19-4600 (“Tax Credits for Volunteer Community Service”).+}\n\n{+(3) The credit shall not be available for any tax year in which the property is not current with respect to City real estate tax liability and not subject to and in compliance with a payment plan; and shall not carry over to subsequent years.+}\n\n{+(4) Amount of credit. The credit shall be calculated by multiplying the number of certified hours of volunteer service during the calendar year by five (5) dollars. The maximum credit that shall be available with respect to any property shall be the lesser of one thousand dollars ($1,000) or the annual City real estate tax liability for the property.+}\n\nSECTION 2. Chapter 19-1500 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1500. WAGE AND NET PROFITS TAX\n\n* * *\n\n{+§ 19-1510. Tax Credit for Volunteer Community Service+}\n\n{+(1) A credit against wage and net profits tax liability shall be available upon the performance by the taxpayer of eligible volunteer community service during the calendar year prior to the tax becoming due.+}\n\n{+(2) Eligibility criteria for the credit are set forth at Chapter 19-4600 (“Tax Credits for Volunteer Community Service”).+}\n\n{+(3) The credit shall not be available for any tax year in which the taxpayer is not current with respect to wage and not profits tax liability and not subject to and in compliance with a payment plan; and shall not carry over to subsequent years.+}\n\n{+(4) Amount of credit. The credit shall be calculated by multiplying the number of certified hours of volunteer service during the calendar year by five (5) dollars. The maximum credit that shall be available for any taxpayer shall be the lesser of one thousand dollars ($1,000) or the taxpayer’s wage and net profits tax liability for the year.+}\n\nSECTION 3. Title 19 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\n{+CHAPTER 19-4600. TAX CREDITS FOR VOLUNTEER COMMUNITY SERVICE+}\n\n{+§ 19-4601. Tax credits for eligible volunteer community service, as provided for by § 19-1310 (credit against City real estate tax) and § 19-1510 (credit against wage and net profits tax), are subject to the provisions of this Chapter.+}\n\n{+§ 19-4602. Eligibility.+}\n\n{+(1) Eligible volunteer community service shall mean service for which the person performing the service receives no compensation; which benefits in a meaningful manner City residents in need or City communities in need; which is performed under the direction and on behalf of a purely public charity or government agency; and which meets such additional criteria as the Revenue Commissioner shall establish for the purpose of promoting charitable community service.+}\n\n{+(2) The Revenue Commissioner shall determine eligibility criteria based on consultations with such City officials as the Commissioner deems appropriate, which may include the Mayor's Chief Education Officer; the Deputy Managing Director for Strategic Initiatives, Public Safety & Criminal Justice; the Deputy Managing Director for Health and Human Services; the Director of the Office of Arts, Culture and the Creative Economy; the Commissioner of Parks and Recreation; the Director of the Free Library; the Deputy Managing Director for Community Services; or comparable City officials.+}\n\n{+(3) The Revenue Commissioner shall establish application procedures and certification criteria, which may include certification by a purely public charity or government agency of the number of hours the claimed work was actually performed.+}\n\n{+(4) No taxpayer shall claim or receive in any tax year a credit against both wage and net profits tax and real estate tax. A taxpayer may elect which credit to claim in any tax year.+}\n\nSECTION 4. This Ordinance shall be effective with respect to taxes that are due and payable on or after January 1, 2024; except that the Revenue Commissioner may promulgate any implementing regulations or guidance prior thereto.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1335fb48e755219b9a896739864e61375036d94fe6f5e80bcf22a96885ffdc05"
+}

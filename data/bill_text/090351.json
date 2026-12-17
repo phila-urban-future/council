@@ -1,0 +1,32 @@
+{
+ "file_number": "090351",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/21/2009",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in TD Bank National Association, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233537&GUID=9408EB24-CF2B-4A0D-8E79-E267E2ACA946&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09035100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198024&GUID=305B2663-7365-4F0D-999E-7835E7BAD206"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by amending Section 19-201, entitled City Depositories, by authorizing the City Treasurer to deposit funds in TD Bank National Association, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-201. City Depositories.\n\r\n\n\r\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) [Commerce Bank/Pennsylvania, N.A.] {+TD Bank, National Association+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n[brackets] indicates matter deleted.\n\r\n\n{+Italics indicate new matter added.+}\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "754668056f359bc9aa9fabe381871019b42e684a79e46ba020492eefe82192cd"
+}

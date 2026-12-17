@@ -1,0 +1,33 @@
+{
+ "file_number": "080466",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2008",
+ "title": "Amending Chapter 11-600 of The Philadelphia Code, entitled \"Construction, Encroachments And Projections Over, On And Under Streets,\" by adding a new Section that requires that certain conditions be placed on any permit that authorizes the temporary closing of a sidewalk or roadway lane; in particular, placing a time period on the validity of such permits, and prohibiting the parking, stopping or standing of vehicles on such closed sidewalks or roadway lanes with certain exceptions; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232681&GUID=31E1E551-8B7A-4663-985A-C1F6A62124DD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08046601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197378&GUID=2F00E785-947E-4364-BE21-8EEBF0D8F4D1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-611"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 11-600 of The Philadelphia Code, entitled Construction, Encroachments And Projections Over, On And Under Streets, by adding a new Section that requires that certain conditions be placed on any permit that authorizes the temporary closing of a sidewalk or roadway lane; in particular, placing a time period on the validity of such permits, and prohibiting the parking, stopping or standing of vehicles on such closed sidewalks or roadway lanes with certain exceptions; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 11-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 11-600. CONSTRUCTION, ENCROACHMENTS AND PROJECTIONS OVER, ON AND UNDER STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 11-611. Sidewalk and Roadway Lane Closures.+}\n\r\n\n\r\n\n{+(1) Notwithstanding any other provision of this Code to the contrary, no permit that authorizes the temporary closure of a sidewalk or roadway lane, whether issued pursuant to any provision of this Code or any regulation promulgated under this Code, shall be issued unless such permit includes the following conditions:+}\n\r\n\n\r\n\n{+(a) No vehicle may park, stop or stand in any sidewalk or roadway lane that has been closed, other than vehicles in the process of loading or unloading materials, equipment or supplies, or which are otherwise required for the activity for which the permit has been obtained. A vehicle used to transport contractors or their employees or any other persons to or from the location of the closure shall not be considered to be a vehicle required for such activity.+}\n\r\n\n\r\n\n{+(b) The permit shall be valid for a period not to exceed one year from the date it was issued, provided: (i) the permit may be renewed for additional periods not to exceed one year upon a showing that continued closure is necessary to complete the activity for which the permit was obtained; and (ii) the department that issued the permit may at any time order the immediate reopening of any sidewalk or roadway lane that has been temporarily closed if the department finds that the closure is no longer necessary for the activity for which the permit was issued, even if the permit has not yet expired.+}\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "09be9d62d6936be0643fa49f20da8e2f50d8e00f393b0dc81acf6e30822d1d42"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "050383",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1200 of The Philadelphia Code, entitled \"Parking Tax,\" by increasing the rate of taxation on parking transactions for Fiscal Year 2006 and thereafter.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229211&GUID=4EEA3F3D-6405-4A7D-BA0C-58F3C3178748&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05038300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193476&GUID=5D48D427-C253-481A-8BCC-BB95957821B8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1202"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1200 of The Philadelphia Code, entitled Parking Tax, by increasing the rate of taxation on parking transactions for Fiscal Year 2006 and thereafter.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1200 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 19-1200. PARKING TAX.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-1202. Imposition and Rate of Tax.\n\r\n\n\r\n\n(1) * * *\n\r\n\n\r\n\n(b) There is hereby imposed upon every person parking or storing a motor vehicle in or on any parking facility in the City [on] {+between+} July 1, 1989 [and thereafter] {+and June 30, 2005, inclusive+}, a tax of fifteen percent (15%) of the amount charged for the transaction, {+and on July 1, 2005 and thereafter, a tax of seventeen percent (17%) of the amount charged for the transaction,+} which tax shall be collected by the operator from the person parking or storing the vehicle, and shall be paid over to the City as provided herein.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "b6c7d638991674442fa92e8bf879f84bdf863b6b4d13e04f1c0bf688d1c7b1a2"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "080168",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2008",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by revising certain types of business privilege licenses, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232381&GUID=6B2CBB6D-C0A3-4DED-B0BF-EA1424BD59E6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08016800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197291&GUID=99D4582B-B7D0-4E3E-8DFF-3B44F14903AC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2602"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by revising certain types of business privilege licenses, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\r\n\n* * *\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n* * *\n\r\n\n§19-2602. Licenses.\n\r\n\n* * *\n\r\n\n(2) Two (2) types of business privilege licenses as required by subsection 19-2602(1) shall be issued, subject to all other provisions of this Section:\n\r\n\n(a) A permanent license shall be issued upon payment of a fee of two hundred fifty (250) dollars.\n\r\n\n(b) [A temporary license, valid for a period not to exceed three (3) consecutive days and not renewable, shall be issued upon payment of a fee of one hundred (100) dollars.] {+An annual license, valid for a tax year, shall be issued upon a payment of fifty (50) dollars.+}\n\r\n\nSECTION 2. Effective date. This Ordinance shall take effect as of July 1, 2008.\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nItalics indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "e680369f8b17a8a9e95b7f83c331c5a80c4a9e676578dd71755f51c0b74eda0b"
+}

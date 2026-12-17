@@ -1,0 +1,34 @@
+{
+ "file_number": "190827",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2019",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Philadelphia Redevelopment Authority all or a portion of a parcel or parcels of land in and about the area bounded by West Thompson Street, North Orianna Street, West Girard Avenue and North 4th Street, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4205007&GUID=CF09158E-BE79-45BB-A061-D105CDFBDAD5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19082700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7830603&GUID=96A2B5DD-869B-4882-9242-FD7836C697BE"
+  },
+  {
+   "name": "CertifiedCopy19082700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7991614&GUID=F8019A1A-656D-41DD-8E50-8C9461A5A2B4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Philadelphia Redevelopment Authority all or a portion of a parcel or parcels of land in and about the area bounded by West Thompson Street, North Orianna Street, West Girard Avenue and North 4th Street, for further conveyance, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to convey to the Philadelphia Redevelopment Authority (PRA) some or all of the parcels of land located in and about the area bounded by West Thompson Street, North Orianna Street, West Girard Avenue and North 4th Street as more particularly identified in Exhibit “A”, for further conveyance, under certain terms and conditions.\n\nSECTION 2. Conveyance of the property to PRA shall be conditioned upon a commitment by PRA to require an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code, as amended, in connection with development of the property.\n\nSECTION 3. The City Solicitor is hereby authorized to review and to approve, prior to execution, all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\nEXHIBIT A\n\nEnd",
+ "certified_version": "0",
+ "sha256": "83a76fa1bf54e08efe75ccfe4c8a824edbe4aa1bfdf329bf94cef093217fc6a8"
+}

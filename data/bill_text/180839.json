@@ -1,0 +1,28 @@
+{
+ "file_number": "180839",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Establishing parking regulations in the vicinity of: Capitol street, east side, Brown street to Parrish street; North street, north side, 17th street to 18th street; 29th street, both sides, Master street to Thompson street; Tioga street, both sides, Germantown avenue to Old York road; 4th street, both sides, Fairmount avenue to Green street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3691044&GUID=64ECB793-D905-4607-971A-BC0027703761&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18083900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6725690&GUID=6EC51638-6A64-44A6-8070-D61D40141D66"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Capitol street, east side, Brown street to Parrish street; North street, north side, 17th street to 18th street; 29th street, both sides, Master street to Thompson street; Tioga street, both sides, Germantown avenue to Old York road; 4th street, both sides, Fairmount avenue to Green street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nCapitol street, east side, Brown street to Parrish street.\n\nTwo_Hour Parking\n\n8:00 A.M. – 8:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #17\n\nSECTION 2. The following parking regulation is hereby established:\n\nNorth street, north side, 17th street to 18th street.\n\nTwo-Hour Parking\n\n8:00 A.M. – 8:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #6\n\nSECTION 3. The following parking regulation is hereby established:\n\n29th street, both sides, Master street to Thompson street.\n\nTwo-Hour Parking\n\n8:00 A.M. – 8:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #17\n\nSECTION 4. The following parking regulation is hereby established:\n\nTioga street, both sides, Germantown avenue to Old York road.\n\nTwo-Hour Parking\n\n8:00 A.M. – 6:30 P.M.\n\nMonday - Friday\n\nExcept RPP #13\n\nSECTION 5. The following parking regulation is hereby established:\n\n4th street, both sides, Fairmount avenue to Green street.\n\nTwo-Hour Parking\n\n8:00 A.M. – 6:30 P.M.\n\nMonday - Friday\n\nExcept RPP #10\n\nEnd",
+ "certified_version": "",
+ "sha256": "7f7f57b88bb77d7ccb299a1f61647d102ce693bed6072f94c97481bbf67bba2a"
+}

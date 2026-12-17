@@ -1,0 +1,31 @@
+{
+ "file_number": "090258",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/21/2009",
+ "title": "Amending Sections 3-306 and 3-401 of Title 3 (\"Air Management Code\") of The Philadelphia Code, to eliminate dual licensing and permitting requirements on air contaminant emitting facilities, and to clarify air pollution control standards, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233444&GUID=1EB91FE5-51DE-4A6C-8CA9-0B40061202DE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09025800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198016&GUID=E9D129BA-5ADB-4043-8988-4AECD1EA23FF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "3-306",
+  "3-401"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Sections 3-306 and 3-401 of Title 3 (Air Management Code) of The Philadelphia Code, to eliminate dual licensing and permitting requirements on air contaminant emitting facilities, and to clarify air pollution control standards, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Title 3 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 3. AIR MANAGEMENT CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 3-300. ADMINISTRATIVE PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§3-306. Permits and Licenses.\n\r\n\n\r\n\n* * *\n\r\n\n(4) The provisions of this Section shall not apply to:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(e) Any article, machine, equipment, device, or other contrivance or appurtenance for which a permit has been issued under § 3-401+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 3-400. AIR POLLUTION CONTROL PROGRAM.\n\r\n\n\r\n\n§ 3-401. Delegation to Air Pollution Control Board and the Department of Public Health.\n\r\n\n\r\n\n(1) The Air Pollution Control Board is hereby authorized to adopt by regulation an air pollution control program that is [no less stringent, and no more stringent, than] {+at least as stringent as+} the requirements of the Commonwealth of Pennsylvania Air Pollution Control Act (Act of January 8, 1960 (1959 P.L. 2119, No. 787) as amended) (the Act) and the Federal Clear Air Act, 42 U.S.C. Section 7401 et seq., and rules and regulations promulgated pursuant to to those acts. Such program shall include, but not be limited to, the following:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "50dce6b673b029b401ecfb75db8d8438c6ed8c795a67948f4cebb43fb3e89ee1"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "000452",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Granting permission to RCN Telecom Services of Philadelphia, Inc. to construct, own, operate, maintain, replace, and remove a telecommunications system in, over, and under the public rights-of-way and streets of the City of Philadelphia, and to operate and maintain a video programming service over such telecommunications system pursuant to the provisions governing open video systems in the Telecommunications Act of 1996, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224890&GUID=CE8B24CC-7589-4C29-AAF7-D8B40116CA04&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 00045201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199180&GUID=0CFB8751-9557-4F7D-BF7F-415C90413FB9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nGranting permission to RCN Telecom Services of Philadelphia, Inc. to construct, own, operate, maintain, replace, and remove a telecommunications system in, over, and under the public rights-of-way and streets of the City of Philadelphia, and to operate and maintain a video programming service over such telecommunications system pursuant to the provisions governing open video systems in the Telecommunications Act of 1996, under certain terms and conditions.\n\nBody\n\nWHEREAS, the United States Congress, in P.L. 104-104, known as the Telecommunications Act of 1996 (“Telecommunications Act”), amended the Communications Act of 1934 to provide that a telephone local exchange carrier (“LEC”) may provide cable service (defined to include, {+inter alia+}, video programming) to subscribers in its telephone service area through an open video system (“OVS”) complying with certain provisions of such legislation; and\n\nWHEREAS, RCN Telecom Services of Philadelphia, Inc. (“RCN”) is in the business of providing such OVS services to residential and commercial customers; and\n\nWHEREAS, RCN is authorized by the Pennsylvania Public Utility Commission to furnish telecommunications services as a competitive LEC (“CLEC”) in Pennsylvania; and\n\nWHEREAS, the Telecommunications Act provides that RCN, as such an authorized CLEC, may, upon appropriate certification by the FCC, offer video programming services in the City of Philadelphia as an OVS operator; and\n\nWHEREAS, RCN is certified by the FCC to offer OVS services in the City of Philadelphia; and\n\nWHEREAS, RCN has proposed to construct a telecommunications system within the City and to furnish a video programming services over the system as an OVS operator pursuant to the Telecommunications Act, as well as other telecommunications services; and\n\nWHEREAS, RCN seeks authorization from the City to enter the City’s rights-of-way to build and operate its telecommunications system and provide video programming services as an OVS operator in the City; and\n\nWHEREAS, permission by ordinance of the Council of the City of Philadelphia is a condition of RCN’s entry into the City’s rights-of-way to construct its system and network for the purpose of providing OVS services and telecommunications services in the City; and\n\nWHEREAS, Council, by advertising and holding public hearings on this Ordinance has afforded the public adequate notice and an opportunity to comment on the RCN OVS proposal; now therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Permission is hereby granted to RCN Telecom Services of Philadelphia, Inc. (“RCN”) to construct, own, operate, maintain, replace, and remove a telecommunications system in, over, and under the public rights-of-way and streets of the City of Philadelphia, and to operate and maintain a video programming service over such telecommunications system pursuant to the provisions governing open video systems in the Telecommunications Act, P.L. 104-104, 47 U.S.C. § 573, subject to Section 2 of this Ordinance.\n\nSECTION 2. The permission granted to RCN by Section 1 of this Ordinance is conditioned upon the execution by RCN of an agreement in substantially the form attached hereto as Exhibit \"A\", with such changes as the City Solicitor deems necessary or appropriate to protect the interest of the City. The Commissioner of the Department of Public Property is hereby authorized to execute that agreement on behalf of the City.\n\nSECTION 3. The Chief Clerk of Council shall keep all exhibits to this Ordinance on file and make them available to the public for inspection and copying during regular office hours.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f885dcd2aaa19d0e6831c2671be124583a1f6197d1e6525e03d488b7c8651642"
+}

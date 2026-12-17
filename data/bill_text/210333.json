@@ -1,0 +1,28 @@
+{
+ "file_number": "210333",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Establishing parking regulations in the vicinity of: Greenwich street and 2nd street; Reed street and S. 4th street; Moyamensing avenue and Wharton street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4915401&GUID=C0EA4819-15AE-411A-ABAB-39D9A7EB75F5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21033300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9536654&GUID=EABE2E7F-4E6F-415E-BE70-6F2944E1E7F5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Greenwich street and 2nd street; Reed street and S. 4th street; Moyamensing avenue and Wharton street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #33\n\nGreenwich street, both sides, S. 2nd street to Moyamensing avenue.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #33\n\nReed street, both sides, S. 4th street to S. 5th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #33\n\nMoyamensing avenue, east side, Wharton street to Reed street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "77d8f325d8382d7271bed3f22365b2e2e23a03c4dbdb228a6c478fb96d75d033"
+}

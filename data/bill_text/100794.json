@@ -1,0 +1,30 @@
+{
+ "file_number": "100794",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2010",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-203, entitled \"Payroll Deductions,\" to add the Police and Firemen's Insurance Association to the list of entities for which payroll deductions may be authorized by City employees, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234936&GUID=42EE24BB-2B81-4A8D-9F02-C781732848BC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10079400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201696&GUID=FEC97F86-7305-472E-9CF8-9571D135DA03"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by amending Section 19-203, entitled Payroll Deductions, to add the Police and Firemen's Insurance Association to the list of entities for which payroll deductions may be authorized by City employees, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-200. CITY FUNDS - DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-203. Payroll Deductions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Payroll deductions may be authorized by City employees for:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(ii) Police and Firemen's Insurance Association+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6cc4f334a9c193b7df111867e3008f9cc04f686fc070e7da1efbae7131559562"
+}

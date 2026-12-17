@@ -1,0 +1,32 @@
+{
+ "file_number": "230249",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/30/2023",
+ "title": "Establishing a no truck parking regulation on both sides of 52nd Street between Arlington Street and West Berks Street; and a no parking truck regulation on both sides of 53rd Street between Lebanon Avenue and Arlington Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6116284&GUID=0813BE27-6E6B-4B69-BAF6-6C4DEF17587D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23024900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11819786&GUID=E588247B-5296-484A-98BE-2A0D14FE71AD"
+  },
+  {
+   "name": "CertifiedCopy23024900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12536301&GUID=1E26C2C6-195A-44BC-BB02-D0CAFB67E8D7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of 52nd Street between Arlington Street and West Berks Street; and a no parking truck regulation on both sides of 53rd Street between Lebanon Avenue and Arlington Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of 52nd Street between Arlington Street and West Berks Street.\n\nSECTION 2. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of 53rd Street between Lebanon Avenue and Arlington Street.\n\nSECTION 3. This Ordinance will take effect upon postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "eb481178911627375686c1e01990433fc08180c890b79cf541dac99c727110b3"
+}

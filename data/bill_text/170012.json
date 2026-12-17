@@ -1,0 +1,31 @@
+{
+ "file_number": "170012",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2017",
+ "title": "Establishing parking regulations in the vicinity of: Carpenter Street, Broad Street and Washington Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2947965&GUID=B4D96DE5-677F-4942-933F-1EC784B6CBE7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17001201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5319662&GUID=545AA376-6498-45EF-B5C0-1B274258989D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Carpenter Street, Broad Street and Washington Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nCarpenter Street, both sides, 15th Street to Broad Street\n\nOne Hour Parking\n\n8:00AM – 8:00PM\n\nMonday – Sunday\n\nExcept RPP #1, 8 p.m. to 8 a.m. only\n\nSECTION 2. The following parking regulation is hereby established:\n\nBroad Street, west side, Carpenter Street to Washington Avenue\n\nFrom Carpenter Street to a point one hundred twenty (120) feet further south, Thirty (30) Minute Parking\n\n8:00AM – 8:00PM\n\nMonday – Sunday\n\nBroad Street, west side, Carpenter Street to Washington Avenue\n\nFrom 120 feet south of Carpenter Street to a point one hundred (100) feet further south, Thirty (30) Minute Parking\n\nTwenty Four (24) hours per day\n\nMonday - Sunday\n\nBroad Street, west side, Carpenter Street to Washington Avenue\n\nFrom 220 feet south of Carpenter Street to Washington Avenue, Thirty (30) Minute Parking\n\n8:00AM – 8:00PM\n\nMonday – Sunday\n\nExcept RPP #1, 8 p.m. to 8 a.m. only\n\nSECTION 3. The following parking regulation is hereby established:\n\nWashington Avenue, north side, Broad Street to 15th Street\n\nThirty (30) Minute Parking\n\n8:00AM – 8:00PM\n\nMonday – Sunday\n\nExcept RPP #1, 8 p.m. to 8 a.m. only\n\nSECTION 4. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4fded5e9c7acaefb79bddad8a295b134d3ce2dd59cb27db307f9670eb8351775"
+}

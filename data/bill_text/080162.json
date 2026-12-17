@@ -1,0 +1,30 @@
+{
+ "file_number": "080162",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2008",
+ "title": "Amending Chapter 11-200 of The Philadelphia Code, entitled \"Openings And Excavations In The Streets,\" to revise the operative period of permits to break streets and footways for the installation and repair of underground conduit; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232375&GUID=DA6D7B64-E010-4046-A401-265722DE4771&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08016200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197288&GUID=896B431E-FDA2-4A1C-8BD5-5F495072F8A6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 11-200 of The Philadelphia Code, entitled Openings And Excavations In The Streets, to revise the operative period of permits to break streets and footways for the installation and repair of underground conduit; all under certain terms and conditions.\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 11-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 11. STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 11-200. OPENINGS AND EXCAVATIONS IN THE STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 11-203. Sewer and Water Pipe and Other Underground Service.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) No permit issued under this Section shall be operative after a period of [two (2) weeks] {+thirty (30) days+} from its effective date or, if no effective date is specified, from the date it is issued. [However, any such permit may be renewed for periods of two (2) weeks at a time, subject to the provisions of this Section, upon payment of $8. for each renewal.] Permittees shall procure permits for emergency openings within five (5) working days.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n3",
+ "certified_version": "",
+ "sha256": "f12850bcd7be3e1e5b5d04ab9a38006d630ffef2acb5ac95d7990cf8af927740"
+}

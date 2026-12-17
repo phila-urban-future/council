@@ -1,0 +1,32 @@
+{
+ "file_number": "190904",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Establishing a no truck parking regulation on Brown Street between North 22nd and Corinthian Streets, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4231631&GUID=91333008-F38B-421D-BBA1-F6C751D0A31B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19090400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7905371&GUID=E97A65F6-C494-494C-9948-57BB04F5BEDE"
+  },
+  {
+   "name": "CertifiedCopy19090400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8005537&GUID=988A02DA-E471-4DE4-AA22-A9577D9058F0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on Brown Street between North 22nd and Corinthian Streets, both sides.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBrown Street between North 22nd and Corinthian Streets, both sides.\n\nSECTION 2. This Ordinance shall take effect upon enactment.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1bb80e12414bdd3cd2b86cbaa521dc304d0cdcb8438b62fdce299c4ec30cb7ab"
+}

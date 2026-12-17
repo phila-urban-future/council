@@ -1,0 +1,34 @@
+{
+ "file_number": "040326",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/17/2005",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Chapter 22-400, entitled \"Disability Benefits\" by amending Section 22-401 relating to service-connected disability retirement benefits and Section 22-402 relating to ordinary disability retirement benefits to delete provisions related to a reduction in benefits for gainful employment, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228052&GUID=69BDF3F1-4D44-45CC-9ADB-E513AAD326E2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04032600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195094&GUID=589A9911-6648-4FF5-B776-D7828297BE63"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-401",
+  "22-402"
+ ],
+ "sections_cited": [
+  "22-306",
+  "22-403"
+ ],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 22 of The Philadelphia Code, entitled “Public Employees Retirement Code,” by amending Chapter 22-400, entitled “Disability Benefits” by amending Section 22-401 relating to service-connected disability retirement benefits and Section 22-402 relating to ordinary disability retirement benefits to delete provisions related to a reduction in benefits for gainful employment, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 22 of The Philadelphia Code, entitled “Public Employees Retirement Code,” is hereby amended as follows:\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\n* * *\n\nCHAPTER 22-400. DISABILITY BENEFITS.\n\n§22-401. Service-Connected Disability Retirement Benefits.\n\n* * *\n\n(4) Benefit Amount. Upon retirement for service-connected disability, a member shall receive an annual retirement benefit equal to seventy percent (70%) of the member's final compensation, as it may be adjusted by §22-401(5) and §22-306, subject to the provisions of §22-403 (Reexamination of Disabled Members). . . .\n\n* * *\n\n[(c) If a disabled member (other than a Fire Employee or Sheriff's Department employee specifically referenced in §22-401(3)) is or becomes engaged in a gainful occupation, other than by reemployment with the City, then the amount of the member's monthly disability benefit shall be reduced by one (1) dollar for every three (3) dollars the member earns monthly in such gainful occupation. Such offset shall cease at age sixty-five (65). A member who is receiving benefits under this section shall provide the Board with a copy of the federal income tax return with respect to any tax year in which the member received such benefits by the first of May in the year following such tax year. The Board may suspend the benefits of a member who refuses to do so, provided that benefit payments shall not cease until the resolution of any appeal to the Board.\n\n(d) Hero exemption.\n\n(.1) Subsection (c) shall not apply to police members who receive service-connected disability retirement benefits either as an immediate result of the violent conduct of a third party that was directed toward the officer or a member of the public or as an immediate result of performing other heroic action in an emergency situation in the line of duty.\n\n(.2) The Board shall in its sole discretion determine eligibility for this exemption. In this regard the Board may adopt regulations to define terms and provide for procedures.]\n\n(5) “Final compensation.” . . .\n\n§22-402. Ordinary Disability Retirement Benefits.\n\n* * *\n\n[(6) Reduction of benefits. Notwithstanding any other provision in this section, should a disabled member (other than a Fire Employee or Sheriff's Department employee referenced in §22-401(3)) receiving ordinary disability benefits be or become engaged in a gainful occupation, then the amount of the monthly disability benefits shall be reduced by one (1) dollar for every two (2) dollars earned. This offset shall cease when the member reaches retirement age under the member's coverage plan. A member who is receiving benefits under this section shall provide the Board with a copy of the federal income tax return with respect to any tax year in which the member received such benefits, by the first of May in the year following such tax year. The Board may suspend for the period of noncompliance benefit payments to any member who refuses to do so provided that benefit payments shall not cease until the resolution of any appeal to the Board.]\n\nSECTION 2. Repeal. To the extent inconsistent with this ordinance, the Ordinance of July 12, 1993 (Bill No. 589), {+1993 Ordinances+} at 1034, is repealed.\n\nSECTION 3. Effective Date. This Ordinance shall be effective retroactive to July 12, 1993.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a5041e52fa74f63576d6dfd130226a20cbd406473680989a4b4758131325c6d0"
+}

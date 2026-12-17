@@ -1,0 +1,34 @@
+{
+ "file_number": "200363",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/25/2020",
+ "title": "Amending Section 20-101 of The Philadelphia Code, entitled “Residence Requirements,” by restoring the requirement that no person shall be appointed as an employee in the civil service, including but not limited to police officers, unless he or she has been a bona fide resident of the City for at least one year prior to appointment.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4566275&GUID=918BC633-9463-435A-905B-B65332D00DBD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20036300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8611128&GUID=2216D7C4-6DD5-4235-A23B-88C7F3C3A25E"
+  },
+  {
+   "name": "CertifiedCopy20036300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8773545&GUID=68E7688B-5471-4911-B30E-27E736AB17A4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-101"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 4,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 20-101 of The Philadelphia Code, entitled “Residence Requirements,” by restoring the requirement that no person shall be appointed as an employee in the civil service, including but not limited to police officers, unless he or she has been a bona fide resident of the City for at least one year prior to appointment.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Section 20-101 of The Philadelphia Code is hereby amended to read as follows:\n\n§20-101. Residence Requirements.\n\n{+(1) No person shall be appointed as an employee in the civil service of the City unless he or she has been a bona fide resident of the City for at least one year prior to his or her appointment.+}\n\n[(1)] {+(2)+} Every employee in the civil service shall {+maintain+} [establish] his or her bona fide residence in the City [within six months of his or her appointment, and shall thereafter maintain bona fide residence in the City, except that no person shall be appointed as a laborer in the civil service of the City unless he or she has been a bona fide resident of the City for at least one year prior to his or her appointment]. The City Controller may require proof of the residence of any employee in the civil service.\n\n[(2)] {+(3)+} The Civil Service Commission may, upon the request of the Personnel Director, waive the above residence qualifications when in its discretion the circumstances warrant a waiver.\n\n__________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8c380ab0fe51d584e881fd7bc6383624bb268168f069f7a594f1ce2bc89500c1"
+}

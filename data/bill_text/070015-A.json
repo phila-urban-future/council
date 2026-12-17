@@ -1,0 +1,38 @@
+{
+ "file_number": "070015-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2007",
+ "title": "Amending Section 19-1301 of The Philadelphia Code, relating to real estate taxes imposed by the City, and Section 19-1801 of The Philadelphia Code, relating to real estate taxes imposed by the School District of Philadelphia, by shifting an additional portion of the real estate tax from the City to the School District of Philadelphia, without changing the overall combined rate of the City and School District real estate tax; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231071&GUID=340DB38C-838A-4016-9CDF-630CF8FA31C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy070015-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196293&GUID=2AB07166-3E30-4EBF-B476-0AFFC074BA0F"
+  },
+  {
+   "name": "School Reform Commission Filing.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196315&GUID=F7DBDAF6-57EF-4D0D-AE53-D17689998725"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1301",
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1301 of The Philadelphia Code, relating to real estate taxes imposed by the City, and Section 19-1801 of The Philadelphia Code, relating to real estate taxes imposed by the School District of Philadelphia, by shifting an additional portion of the real estate tax from the City to the School District of Philadelphia, without changing the overall combined rate of the City and School District real estate tax; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1301 of The Philadelphia Code is hereby amended to read as follows:\n\n§19-1301. Real Estate Taxes.\n\n(1) For each of the following years, a tax is hereby levied at the following respective rates on each one hundred (100) dollars of the assessed value of taxable real property returned by the Board of Revision of Taxes in the year immediately preceding the stated year:\n\nYear of Tax Tax Rate\n\n* * * * * *\n\n2003 [and each year thereafter]\n\n{+through 2007+} $3.474\n\n{+2008 and each year thereafter $3.305+}\n\n* * *\n\nSECTION 2. Section 19-1801 of The Philadelphia Code is hereby amended to read as follows:\n\n§19-1801. Authorization of Tax.\n\n* * *\n\n(2) For each of the following years, the tax imposed by the Board of Education of the School District of Philadelphia shall be at the following respective rates on each one hundred dollars ($100) of assessed value of taxable real property as returned by the Board of Revisions of Taxes as the assessment made in the year immediately preceding the stated year:\n\nYear of Tax Tax Rate\n\n* * * * * *\n\n2003 [and each year thereafter]\n\n{+through 2007+} $3.115\n\n{+2008 and each year thereafter $3.284+}\n\n* * *\n\nSECTION 3. Effective Date. This ordinance shall take effect upon the filing by the School Reform Commission, no later than June 30, 2007, of a written explanation of how the additional School District funding that will result from this ordinance will be used, including the impact of such additional funding on each of the following: (a) early childhood education; (b) class size; (c) after school programs; (d) drop out prevention; and (e) school safety. Such written explanation shall be filed with the Chief Clerk of Council, with copies to the President and to all members of Council, and the Chief Clerk of Council shall publish notice of such filing in a newspaper of general circulation in the City. If no such written explanation is filed with the Chief Clerk of Council by June 30, 2007, then this ordinance shall be of no effect.\n\nEnd",
+ "certified_version": "",
+ "sha256": "230470c52cb818e3ba2daf3e09719c78e81f288ea69a8110d83fa6c1c5192a5d"
+}

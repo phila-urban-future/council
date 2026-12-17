@@ -1,0 +1,34 @@
+{
+ "file_number": "110245",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 17-1600 entitled Economic Opportunity Plans by establishing a time frame upon which such plans for covered projects shall be submitted.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235281&GUID=BD1E10FC-8006-4578-8A35-77C454D4A009&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11024500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201849&GUID=46D18632-DD07-468B-880C-642B7A02781B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-1601",
+  "17-1602"
+ ],
+ "sections_cited": [
+  "17-1101",
+  "17-1401"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 17-1600 entitled Economic Opportunity Plans by establishing a time frame upon which such plans for covered projects shall be submitted.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Chapter 17-1600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 17-1600. ECONOMIC OPPORTUNITY PLANS.\n\r\n\n§ 17-1601. Definitions.\n\r\n\n(1) Covered Project or Contract. Any of the following, so long as the total value of such contract, development project or financial assistance is reasonably anticipated to exceed $250,000 (notwithstanding any other dollar or percentage minimums set forth in any incorporated definition):\n\r\n\n(a) Grant of financial assistance, as defined in Section 17-1401.\n\r\n\n(b) A Non-Competitively Bid Contract, as defined in Section 17-1401.\n\r\n\n(c) A City-Funded Development Project, as defined in Section 17-1101.\n\r\n\n(d) A development project or contract that requires an ordinance of Council in order to proceed; or a development project or contract, other than one for the development exclusively of a single family home, that requires a resolution of Council in order to proceed.\n\r\n\n(e) A development project or contract that requires an action of the Zoning Board of Adjustment pursuant to section 14-1801(1)(b) through (1)(e), other than a project or contract for the development exclusively of one single family home.\n\r\n\n(f) A development project or contract bid pursuant to funds allocated to the City pursuant to the American Recovery and Reinvestment Act and which is reasonably anticipated to cost the City more than $250,000.\n\r\n\n* * *\n\r\n\n§ 17-1602. Economic Opportunity Plan Required.\n\r\n\r\n\nNo Covered Project or Contract, shall be approved by City Council unless the Covered Project or Contract contains (a) an Economic Opportunity Plan that comports with the provisions of this Chapter; and (b) a commitment by the applicable contractor, developer or recipient of City financial assistance to comply with the terms of such Plan.\n\r\n\n\r\n\n* * *\n\r\n\n{+(1.2) Economic Opportunity Plans under this subsection shall be submitted to the President of City Council and the Executive Director of the Office of Economic Opportunity at least five (5) business days prior to the first public hearing by a City Council committee regarding the covered project.+}\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6862af3ed161135391b855e8506c405b69d7b8f1fe2234ca7b408c2bd17db0eb"
+}

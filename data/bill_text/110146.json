@@ -1,0 +1,28 @@
+{
+ "file_number": "110146",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Establishing a parking regulation on Carpenter street, both sides, 10th street to 11th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235182&GUID=626F32C7-F322-4D61-B94D-97A62715F6D5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11014600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201900&GUID=C87657C9-DB84-4FCA-B8C8-DA1E7C2B249E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Carpenter street, both sides, 10th street to 11th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to Midnight\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\n\r\n\n\r\n\nCarpenter street, both sides, 10th street to 11th street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "086577581ad3167a9918240a7a1aa852d859d49bdb17e1c792591243d39a7075"
+}

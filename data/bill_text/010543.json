@@ -1,0 +1,30 @@
+{
+ "file_number": "010543",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/20/2001",
+ "title": "Amending Chapter 16-400 of The Philadelphia Code, entitled \"Vacant and Surplus Properties,\" by amending Section 16-404 entitled \"The Vacant Property Review Committee,\" by adding a subsection on Philadelphia Association of Community Development Corporations.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225798&GUID=E68CE7F3-34E8-4EC9-87F7-76DD0240F992&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01054300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198571&GUID=4C048506-86C5-4061-B0C5-1C81BDDB7871"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-404"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-400 of The Philadelphia Code, entitled \"Vacant and Surplus Properties,\" by amending Section 16-404 entitled \"The Vacant Property Review Committee,\" by adding a subsection on Philadelphia Association of Community Development Corporations.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 16-400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 16-400. VACANT AND SURPLUS PROPERTY\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSection 16-404. The Vacant Property Review Committee.\n\r\n\n\r\n\n(l) A Vacant Property Review Committee is hereby created to be composed of the executive heads or their designees of the following:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(m) Philadelphia Association of Community Development Corporations.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. The Ordinance shall take effect immediately.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9c1600e38adb522195837b8c9a336ee9c04f3304ef236fbb84578f9a8079766b"
+}

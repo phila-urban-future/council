@@ -1,0 +1,30 @@
+{
+ "file_number": "230776",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Amending Section 7-202 of Title 7 (“Housing Code”) of The Philadelphia Code to modify the definition of “affordable housing property,” under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6401091&GUID=79852905-928B-4F6E-8ED1-901B95C55ADF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy23077600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12552390&GUID=947E5227-5B44-424F-AE71-8B1E4055766D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "7-202"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 7-202 of Title 7 (“Housing Code”) of The Philadelphia Code to modify the definition of “affordable housing property,” under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 7 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 7. HOUSING CODE\n\n* * *\n\nCHAPTER 7-200. PRESERVATION OF AFFORDABLE HOUSING\n\n* * *\n\n§ 7-202. Definitions.\n\nIn this Chapter 7-200, the following definitions apply:\n\n(1) Affordable Housing Property. Any building or substantially-related buildings under common ownership containing 4 or more dwelling units leased or intended to be leased to households for occupancy as their primary residences, excluding any building that qualifies as an exempt building, that is bound by a restrictive covenant or regulatory agreement under City, state or federal law commemorating housing affordability requirements on site, including but not limited to:\n\n(a) Tenants receive a federal housing subsidy pursuant to 42 U.S.C. § 1437f that is not a tenant-based subsidy;\n\n(b) A loan financing the property is insured or assisted under § 221(d)(3), § 202, or § 236(a) or (b) of the National Housing Act, 12 U.S.C. § 1701q, § 1715l(d)(3), or § 515 of the Housing Act of 1949, 42 U.S.C. § 1485; 42 U.S.C. §§ 5301 et seq.; or 42 U.S.C. §§ 12722 et seq;\n\n(c) The property is subject to a Low-Income Housing Tax Credit indenture or other use agreement pursuant to 26 U.S.C. § 42; [or]\n\n(d) The property is bound by a restrictive covenant or regulatory agreement with the Pennsylvania Housing Finance Agency, City of Philadelphia, or Philadelphia Redevelopment Authority commemorating housing affordability requirements on site[.]{+; or+}\n\n{+(e) The property was developed with funding from and remains subject to the requirements of the New Markets Tax Credit Program, as authorized by 26 U.S.C. § 45D.+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "8241e9b2a041be433843201e3e8ef7d6098ff5dcb29897500b2d1462ee7854bc"
+}

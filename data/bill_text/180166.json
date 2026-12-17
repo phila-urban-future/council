@@ -1,0 +1,30 @@
+{
+ "file_number": "180166",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/7/2018",
+ "title": "Amending Section 19-1301.1 of The Philadelphia Code, entitled \"Homestead Exclusion,\" to increase the amount of the homestead exclusion, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3359743&GUID=5C199D86-35BF-4B11-8B4A-C3E955FD236C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18016600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6321463&GUID=2C4D0A3C-DD2E-4837-BA8F-21E5707A7006"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1301.1 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-1301.1. Homestead Exclusion\n\n(2) Commencing in tax year 2014, {+through and including tax year 2018,+} a homestead exclusion is hereby provided in the lesser amount of (A) thirty thousand dollars ($30,000) multiplied by the established predetermined ratio; or (B) fifty percent (50%) of the median assessed value of properties granted a homestead exemption, as certified by the OPA by no later than November 15 of the year prior to the tax year.\n\n{+(2.1) Commencing in tax year 2019, and continuing thereafter, a homestead exclusion is hereby provided in the amount of forty thousand dollars ($40,000).+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "",
+ "sha256": "04fde8ed0c2f7a6b65be5274ab207eb37968bfcbd4b59982c50c0e2c880e9552"
+}

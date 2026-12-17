@@ -1,0 +1,30 @@
+{
+ "file_number": "050296",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-1800 of The Philadelphia Code, entitled \"Vicarious Liability for Student Conduct,\" by amending the definition of \"Educational Housing Districts,\" to include the Twelfth and Seventeenth Wards, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229124&GUID=EF1C09F8-B173-4E48-8347-AF89B29E0918&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05029600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193470&GUID=6CA8792B-7C66-44E8-8AF9-F6A165729952"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-1800 of The Philadelphia Code, entitled \"Vicarious Liability for Student Conduct,\" by amending the definition of \"Educational Housing Districts,\" to include the Twelfth and Seventeenth Wards, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-1800 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-1800. VICARIOUS LIABILITY FOR STUDENT CONDUCT.\n\r\n\n\r\n\n§10-1801.\n\r\n\n\r\n\n(1) \"Educational Housing District.\" Shall mean the following geographic areas:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(b) The Twelfth and Seventeenth Wards.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1e3c3e6d9fb668183ba58bb32992c07e4f10027b13de2a64a65aea1c3e30e0f7"
+}

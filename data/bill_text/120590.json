@@ -1,0 +1,28 @@
+{
+ "file_number": "120590",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Green street, west side, Windrim avenue to Roberts avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236567&GUID=E293CADE-F047-4D40-A0D3-11B3BAF61957&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12059000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202911&GUID=9E4BE673-5546-4A5E-84CC-AB888F1B0256"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Green street, west side, Windrim avenue to Roberts avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #14\n\r\n\n\r\n\n\r\n\nGreen street, west side, Windrim avenue to Roberts avenue.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9638243823612211f7e2fedcb15d1727eb99fbc4a0b5bb6380d26ea0b723a496"
+}

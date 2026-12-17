@@ -1,0 +1,33 @@
+{
+ "file_number": "250496",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 9-1000 of the Philadelphia Code, entitled “Trades,” and amending Title 4 (“The Philadelphia Building Construction and Occupancy Code”) Subcode “P” of the Philadelphia Code, entitled “The Philadelphia Plumbing Code” to add provisions related to the creation and administration of the Master Plumber and Journeyman Plumber examinations.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7378112&GUID=4BD58172-DDE4-4895-A235-7A8F31076ED5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25049600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14205740&GUID=2F9E9513-9327-4BCB-86AE-954A3F6B34C0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-1003",
+  "P-106"
+ ],
+ "sections_cited": [
+  "9-1000"
+ ],
+ "n_additions": 10,
+ "n_deletions": 2,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-1000 of the Philadelphia Code, entitled “Trades,” and amending Title 4 (“The Philadelphia Building Construction and Occupancy Code”) Subcode “P” of the Philadelphia Code, entitled “The Philadelphia Plumbing Code” to add provisions related to the creation and administration of the Master Plumber and Journeyman Plumber examinations.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-1000 of The Philadelphia Code is hereby amended as follows:\n\nChapter 9-1000: Trades\n\n* * *\n\n§ 9-1003. Plumbers.\n\n* * *\n\n(3) Master Plumber License.\n\n* * *\n\n(b) Upon receipt of the application and payment of the application and\n\nexamination fee as set forth in subsection 9-1003(7), the [Department] {+Plumbing Advisory Board+} shall examine the applicant to determine whether the applicant has the requisite knowledge of a Master Plumber. If the applicant passes such examination, pays the annual license fee as set forth in subsection 9-1003(7) and provides satisfactory evidence that the insurance requirements of subsection 9-1003(5) have been met, then the applicant shall be licensed and registered by the Department.\n\n* * *\n\n(4) {+Apprentices and Journeymen.+}\n\n(a) No person shall work as a journeyman plumber unless he or she is licensed\n\nwith the Department. Applications for a journeyman's license shall be made on forms provided by the Department. Such application must include the name and home address of the applicant, certify that the applicant has been a duly registered apprentice plumber for not less than four years, and include proof, in the form acceptable to the Department, of such employment. Upon receipt of the application and payment of the application and examination fee as set forth in subsection 9-1003(7), the [Department] {+Plumbing Advisory Board+} shall examine the applicant to determine whether the applicant has the requisite knowledge of a journeyman plumber. If the applicant passes such examination, then the applicant shall be licensed by the Department upon payment of the annual license fee as set forth in subsection 9-1003(7)(b).\n\n* * *\n\n{+(9) Creation and Administration of the Master Plumber and Journeyman Plumber Examinations.+}\n\n{+(a) The Master Plumber and Journeyman Plumber Examinations shall be crafted and administered by the Philadelphia Plumbing Advisory Board to provide for thorough examination of plumbing expertise in alignment with the Philadelphia Plumbing Code.+}\n\n{+(b) The Philadelphia Plumbing Advisory Board shall review all exam applications received and verify that the application has satisfied all the requirements to sit for the Journeyman Plumber Exam as well as employment records, apprenticeship registrations, prior testing, and any registrations outside of the City of Philadelphia in accordance with § 9-1003 of the Philadelphia Code.+}\n\n{+(c) The Philadelphia Plumbing Advisory Board shall review all exam applications received and verify that the application has satisfied all the requirements to sit for the Master Plumber exam as well as employment records, prior testing, proper time served as a Journeyman Plumber, any registrations outside of the City of Philadelphia and the two required references from two licensed Master Plumbers with the City of Philadelphia in accordance with § 9-1003 of the Philadelphia Code.+}\n\n{+(d) The Philadelphia Plumbing Advisory Board shall administer and proctor the exam once a quarter each year at a location provided by the Department of Licenses and Inspections.+}\n\n* * *\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE\n\n* * *\n\nSUBCODE “P” (THE PHILADELPHIA PLUMBING CODE)\n\n* * *\n\nSECTION P-106 PLUMBING ADVISORY BOARD\n\nP-106.1 Establishment. The Plumbing Advisory Board is established in the Department of Licenses and Inspections, with such duties as may be determined by the Mayor by Executive Order{+, subject to § 9-1003+}.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nExplanation:\n\n[Brackets] indicate matter to be deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e1672d699ad7328918dfcc303a0421473372268424f52b41038ba5943cfaf8f6"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "030200-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2003",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a Sublease Agreement to lease from the Philadelphia Municipal Authority portions of the building located at 1601-45 Cherry street, also known as Three Parkway, for use by the City and affiliated agencies as office space, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227057&GUID=50AE6251-39A6-47B4-A856-AB2BAA0DDBFC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy030200-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198961&GUID=EB798D6D-B913-488F-97BF-22C9D1B718B0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a Sublease Agreement to lease from the Philadelphia Municipal Authority portions of the building located at 1601-45 Cherry street, also known as Three Parkway, for use by the City and affiliated agencies as office space, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to enter into a Sublease Agreement with a ten year term (the \"Agreement\") to lease from the Philadelphia Municipal Authority portions of the building located at 1601-45 Cherry street, which the Philadelphia Municipal Authority has leased from AGL No. 2 Limited Partnership (\"Lease\").\n\r\n\n\r\n\nSECTION 2. The Agreement shall be substantially in the form set forth in Exhibit A to this Ordinance attached hereto and made a part hereof, which incorporates the provisions of the Lease, attached as Exhibit B to this Ordinance and attached hereto, with such changes as the City Solicitor deems necessary or appropriate in the City's interest.\n\r\n\n\r\n\nSECTION 3. The Chief Clerk of City Council shall keep on file the documents referred to as Exhibit A and Exhibit B in Section 2 of this Ordinance and shall make it available for inspection by the public during regular office hours.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "954309b06e5281ce01ec5bca8e52bd24a85f05287baeb5da10de9dfa7799feeb"
+}

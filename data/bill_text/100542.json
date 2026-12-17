@@ -1,0 +1,30 @@
+{
+ "file_number": "100542",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 22-310 of The Philadelphia Code, entitled \"Deferred Retirement Option Plan (DROP),\" by immediately terminating DROP, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234685&GUID=C63E0BA5-E983-4945-B7CF-004E4141F8F9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10054200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201452&GUID=9C2B96C6-E124-4B31-99E5-750D50B095CC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 22-310 of The Philadelphia Code, entitled Deferred Retirement Option Plan (DROP), by immediately terminating DROP, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 22-310 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 22-310. Deferred Retirement Option Plan (DROP).\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(1.1) Termination of DROP. The DROP is terminated effective upon this subsection becoming law, except that no member whose application to participate in the DROP is pending or has been accepted as of such date shall be divested of any rights under the DROP.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n__________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "51393bd13961d56aa97d35056f0b97fd4402a041ee764bfca984a5b5db8941bd"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "220411",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5651376&GUID=F5F3AA7D-2DCF-454A-BFEB-06EA7B183431&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22041100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10896952&GUID=3C5CB561-FD7F-423F-893E-72BBE916E754"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1301.1 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n* * *\n\n§ 19-1301.1. Homestead Exclusion.\n\n* * *\n\n(2) Commencing in tax year 2014, through and including tax year 2018, a homestead exclusion is hereby provided in the lesser amount of (i) thirty thousand dollars ($30,000) multiplied by the established predetermined ratio; or (ii) fifty percent (50%) of the median assessed value of properties granted a homestead exemption, as certified by the OPA by no later than November 15 of the year prior to the tax year.\n\n(2.1) For tax year 2019, a homestead exclusion is hereby provided in the amount of forty thousand dollars ($40,000).\n\n(2.2) [Commencing in tax year 2020, and continuing thereafter,] {+For tax years 2020, 2021 and 2022,+} a homestead exclusion is hereby provided in the amount of forty-five thousand dollars ($45,000).\n\n{+(2.3) Commencing in tax year 2023, and continuing thereafter, a homestead exclusion is hereby provided in the amount of sixty-five thousand dollars ($65,000).+}\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "962f4aa4ff53d4a89d156cadbbc38d48e82968c5b8cfc1ca57608de4e4389b2f"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "060101",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "3/23/2006",
+ "title": "Proposing an amendment to Article VIII, Chapter 5 of the Philadelphia Home Rule Charter, entitled \"Referenda Approved by the Voters,\" by adding a new section calling on the City to fight crime and violence through the use of video surveillance, which shall be implemented in a manner that protects civil liberties and legitimate privacy interests.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230174&GUID=EE7B94BB-C6D8-4936-A65C-CCE6A7347058&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Resolution No. 06010101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194522&GUID=E871E07D-D669-44B2-9DF0-55B06E9EE12A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "8-501"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nProposing an amendment to Article VIII, Chapter 5 of the Philadelphia Home Rule Charter, entitled Referenda Approved by the Voters, by adding a new section calling on the City to fight crime and violence through the use of video surveillance, which shall be implemented in a manner that protects civil liberties and legitimate privacy interests.\n\r\n\nBody\n\r\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to the Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now, therefore,\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA,\n\r\n\n\r\n\nTHAT the following amendment to Article VIII of the Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\r\n\n\r\n\nARTICLE VIII\n\r\n\nPROVISIONS OF GENERAL APPLICATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 5 REFERENDA APPROVED BY THE VOTERS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§8-501. Surveillance Cameras to Prevent Crime and Violence+}\n\r\n\n\r\n\n{+We, the citizens of Philadelphia, believe that the video surveillance has proven to be an effective tool to fight crime and violence in many cities, and that it can be implemented in a manner that protects civil liberties and legitimate privacy interests. Accordingly, The City of Philadelphia and its Police Department shall consider the use of video surveillance, in a manner that protects civil liberties and legitimate privacy interests, as part of the City's anti-crime, anti-violence program.+}",
+ "certified_version": "",
+ "sha256": "a7389691c8c975af9a9840240d1a28586d4ccdb52b2ef3ddd25538535582e23b"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "090751",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a one way regulation on Wesleyan Road, from Willits Road to Fairfield Street, southbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233939&GUID=03F221F6-09AA-4904-B560-3BCDC8A1993A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09075100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200605&GUID=CC722B75-49AB-44E3-816F-543FAA440A6E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one way regulation on Wesleyan Road, from Willits Road to Fairfield Street, southbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one way regulation is hereby established.\n\r\n\n\r\n\nWesleyan Road, from Willits Road to Fairfield Street, southbound.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fb9d30f0fadf75c9e17d789dde9cc7f7d7d7b6520845bd75b28965b0f9924065"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "210003",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-1004 of The Philadelphia Code, entitled “Contractors,” to amend standards for contractor licenses related to insurance; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4769914&GUID=D1BFC38D-29DB-44A5-90B5-F3966C83912A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21000300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9108118&GUID=3BFB0068-0811-49E8-8B38-B4814E1A3DF0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-1004 of The Philadelphia Code, entitled “Contractors,” to amend standards for contractor licenses related to insurance; all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDIANS:+}\n\nSECTION 1. Chapter 9-1004 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-1004. CONTRACTORS.\n\n* * *\n\n(5) Insurance Requirements.\n\n(a) All Contractors licensed under this Section shall maintain, at a minimum, the following types and amounts of insurance:\n\n* * *\n\n(.2) comprehensive general liability insurance{+, which shall include coverage against damage to adjacent properties in the course of construction+}: in an amount determined by the Law Department and the Risk Manager;\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "82d15a5f0bbda14c411bab85943eabe891b9677b190a0542b7ef791396a8d9f3"
+}

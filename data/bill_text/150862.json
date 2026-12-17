@@ -1,0 +1,30 @@
+{
+ "file_number": "150862",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by revising the Development Standards and Definitions for Green Roofs, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2515970&GUID=52251F1A-53DD-4CC6-987F-34AAE92580E5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15086200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4135557&GUID=84EF3384-A60F-4A7C-A1D2-60A768E27EDA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-503"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by revising the Development Standards and Definitions for Green Roofs, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS.\n\n* * *\n\n§ 14-503. /NCA, Neighborhood Commercial Area Overlay.\n\n* * *\n\n(8) North Delaware Avenue.\n\n(a) Applicability.\n\nThe requirement of this North Delaware Avenue /NCA Overlay district apply to the area bounded by Spring Garden Street, the Delaware River, Lehigh Avenue, Frankford Avenue, Girard Avenue, and 5th Street[, except the district shall exclude the area bounded by Laurel Street, Frankford Avenue, and the east side of I-95,] as shown on the following North Delaware Avenue map for illustrative purposes only. {+The following areas shall not be bound by the provisions of the North Delaware Avenue overlay:+}\n\n{+(.a) the area bounded by Laurel Street, Frankford Avenue, and the east side of I-95; and,+}\n\n{+(.b) the area bounded by east Columbia Avenue (extended), Beach Street, east Berks Street (extended), and the Delaware River.+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.",
+ "certified_version": "",
+ "sha256": "1ec4946359df64ed342d32391c7c76d4c769edee9149f596ccda8e984785877a"
+}

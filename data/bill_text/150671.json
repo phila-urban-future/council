@@ -1,0 +1,28 @@
+{
+ "file_number": "150671",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2015",
+ "title": "Authorizing the construction of sewer and appurtenant work in existing rights-of-way, required to alleviate unsanitary conditions in portions of East Gravers Lane and East Abington Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456384&GUID=601D5884-EF3D-4D1E-AB74-9B9395D38DD0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15067100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4115355&GUID=51EAF23D-ACAD-4CD1-82D0-9F694ED6F774"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the construction of sewer and appurtenant work in existing rights-of-way, required to alleviate unsanitary conditions in portions of East Gravers Lane and East Abington Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a public sewer and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewer service, in the following locations:\n\nEast Gravers Lane from Anderson Street to Crittenden Street.\n\nEast Abington Avenue from Crittenden Street to Stenton Avenue.\n\nEnd",
+ "certified_version": "",
+ "sha256": "998f77ed266594352c1d212f0330da1700a7d8d275a020328cbf1beeb6504b7f"
+}

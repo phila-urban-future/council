@@ -1,0 +1,32 @@
+{
+ "file_number": "040018",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1302 of the Philadelphia Code entitled \"Installment Payments\" to provide for the Department of Revenue to accept payment of real estate taxes in four equal payments; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227744&GUID=28C03DDC-DFBE-47D8-A274-B61283F693D4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04001800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195004&GUID=8C953CA8-3410-4749-B935-1828B38414D2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1302"
+ ],
+ "sections_cited": [
+  "19-1303"
+ ],
+ "n_additions": 0,
+ "n_deletions": 3,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 19-1302 of the Philadelphia Code entitled \"Installment Payments\" to provide for the Department of Revenue to accept payment of real estate taxes in four equal payments; all under certain terms and conditions.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1302 of the Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19. REAL ESTATE TAXES.\n\n* * *\n\n§19-1302. Installment Payments.\n\n(1) The Department [may] shall accept payment of real estate taxes in four [equal] installments or in one annual payment for fiscal year 2006, subject to the discounts and penalties prescribed in [§ 19-1303] § 19-1303a. Such installments shall be billed and due according to the following schedule:\n\nFiscal Year 2006 Amount of Payment\nJuly 15, 2005 12.5%\nOctober 15, 2005 12.5%\nJanuary 31, 2006 50%\nApril 15, 2006 25%\n\n(2) Commencing with fiscal year 2007 and thereafter, the Department shall accept payment of real estate taxes in four equal installment or in one lump sum payments, subject to the discounts and penalties prescribed in § 19-1303a. Such installments shall be due according to the following schedule:\n\nDate of Payment Amount of Payment\nJuly 15 25%\nOctober 15 25%\nJanuary 15 25%\nApril 15 25%\n\n(3) Election required: Notwithstanding the forgoing, commencing with real estate tax payments billed for the fiscal year 2006 and thereafter, any taxpayer that does not elect to pay the tax due in installments on or before August 31 shall be liable for the full amount of the tax, with additions, penalties and interest prescribed in §19-1303a accumulating from October 1 until such tax is paid in full.\n\nSECTION 2. This ordinance shall take effect beginning with real estate tax bills issued for fiscal year 2006.\n\n___________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd\n??\n\n??\n\n??\n\n??",
+ "certified_version": "",
+ "sha256": "86966825355b02f03a024abbab65dcadaafe79edb35c545ed3b0be251c7c21c0"
+}

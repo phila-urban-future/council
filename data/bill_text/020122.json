@@ -1,0 +1,28 @@
+{
+ "file_number": "020122",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending the Ordinance approved January 3, 1992 (Bill No. 1205-AA), which, pursuant to subsection 9-204(8)(a) of The Philadelphia Code, designates the locations in Center City at which vending is permitted, by deleting all permitted vendor locations on the East side of Seventeenth street between Arch street and John F. Kennedy boulevard, on the North side of John F. Kennedy boulevard between Seventeenth street and Eighteenth street, and the West side of Eighteenth street between Arch street and John F. Kennedy boulevard, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226138&GUID=1CE5614B-9152-421F-9677-934CD598791F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02012200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199282&GUID=2E60DA02-4C5E-48F6-8820-6EDDC494E983"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 5,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending the Ordinance approved January 3, 1992 (Bill No. 1205-AA), which, pursuant to subsection 9-204(8)(a) of The Philadelphia Code, designates the locations in Center City at which vending is permitted, by deleting all permitted vendor locations on the East side of Seventeenth street between Arch street and John F. Kennedy boulevard, on the North side of John F. Kennedy boulevard between Seventeenth street and Eighteenth street, and the West side of Eighteenth street between Arch street and John F. Kennedy boulevard, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 1 of the Ordinance approved January 3, 1992 (Bill No. 1205-AA) is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 1. Pursuant to subsection 9-204(8)(a) of The Philadelphia Code, City Council hereby adopts the following vendor locations as those from which vending shall be permitted:\n\r\n\n\r\n\nStreet From: To: Side Number of Locations\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+[+}JFK 17th 18th North 2{+]+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+[+}17th Cuthbert JFK West 1{+]+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. The following locations are designated as alternate locations, totaling [twenty-seven (27)] {+thirty (30)+}, as those designations from which vending will be permitted in the event of an emergency situation, including but not limited to: construction, street paving or repairs, street closing. These determinations will be made by the Commissioner of Licenses and Inspections in consultation with the Vendors' Advisory Board.\n\r\n\n\r\n\nStreet From: To: Side Number of Locations\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+[+}18th Arch Cuthbert East 1{+]+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+[Italicized Brackets]+} indicate matter deleted from Bill No. 1025-AA by this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "50601e552196510f5c107fac73eb873739ddd0956da7604b2433efb18557dd78"
+}

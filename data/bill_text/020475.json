@@ -1,0 +1,28 @@
+{
+ "file_number": "020475",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Porter street, both sides, Broad street to Fifteenth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226491&GUID=E68281C8-3367-4BAD-B71B-AE941F444562&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02047500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199312&GUID=9517DF25-D49D-4817-9D26-3C2303E162B8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Porter street, both sides, Broad street to Fifteenth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nPorter street, both sides, Broad street to Fifteenth street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c21e39d17e18f9ad46a9b5b855fb98df99e14d21553ea826e996db4b739d8b4b"
+}

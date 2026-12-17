@@ -1,0 +1,37 @@
+{
+ "file_number": "200712",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Amending Section 12-2705 of The Philadelphia Code, entitled “Issuance of Resident Parking Permits,” to address the cost of resident parking permits for certain low-income individuals, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4730232&GUID=7109675A-DB75-447F-8A60-5DDAD8835770&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20071201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9502914&GUID=FB815B15-2ED6-4BFE-87EC-BBD088D737CE"
+  },
+  {
+   "name": "CertifiedCopy20071201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9833590&GUID=448B1AAE-3E35-4DD9-A19A-43EE269354AB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2705"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-2705 of The Philadelphia Code, entitled “Issuance of Resident Parking Permits,” to address the cost of resident parking permits for certain low-income individuals, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICS\n\n* * *\n\n§ 12-2705. Issuance of Resident Parking Permits.\n\n* * *\n\n{+(7) Notwithstanding the other provisions of this Section, low-income individuals that reside within permit parking District 38, shall not be required to pay an annual permit fee for the first vehicle in their household. Low-income individuals that reside within permit parking District 38 shall be required to submit a completed permit application and an annual permit fee of sixty dollars ($60) for each additional vehicle in the household, beyond the first vehicle. In determining the number of vehicles in a household, the Department shall not count motorcycles or motor-driven cycles; and provided, further that the annual fee for each motorcycle or motor-driven cycle shall be thirty-five dollars ($35).+}\n\n{+(a) The Revenue Department shall promulgate regulations to determine the eligibility guidelines for low-income individuals for purposes of this subsection.+}\n\nSECTION 2. This Ordinance shall be effective 180 days after it becomes law.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "83a7b173d4813bcd5eb963c227191c659cc4c41fd03762be33103e2f3c5ccdf5"
+}

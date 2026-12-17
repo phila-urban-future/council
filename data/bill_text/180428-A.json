@@ -1,0 +1,31 @@
+{
+ "file_number": "180428-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2018",
+ "title": "Establishing no truck parking and tow-away regulations on Black Lake Place from McNulty Road to its terminus further southwardly therefrom.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3493639&GUID=B377DA2F-C06A-4D6C-8E7C-CB60CF6BB995&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy180428-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6392849&GUID=08E7EFC8-F3E9-4237-AE0D-7F34757E64ED"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing no truck parking and tow-away regulations on Black Lake Place from McNulty Road to its terminus further southwardly therefrom.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nTOW AWAY ZONE\n\nBlack Lake Place from McNulty Road to its terminus further southwardly therefrom.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7add42fd36b5d0cd11ea3917b654b6582977f603732d1618a3bd3643707b6a25"
+}

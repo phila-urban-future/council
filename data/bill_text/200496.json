@@ -1,0 +1,37 @@
+{
+ "file_number": "200496",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2020",
+ "title": "Amending Section 11-104 of The Philadelphia Code, entitled “Curb Cuts,” to define curb cut and add prohibitions on curb cuts in order to facilitate the construction of transit platforms, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4650085&GUID=3E99A7C6-7236-48A9-854B-B558E218AA5D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20049600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8814600&GUID=F2CA851B-C571-4955-9389-88EB9208D0B5"
+  },
+  {
+   "name": "CertifiedCopy20049600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8911629&GUID=5A5B3797-9DE5-4193-AB96-851A190E455C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-104"
+ ],
+ "sections_cited": [
+  "12-102",
+  "14-402"
+ ],
+ "n_additions": 8,
+ "n_deletions": 2,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 11-104 of The Philadelphia Code, entitled “Curb Cuts,” to define curb cut and add prohibitions on curb cuts in order to facilitate the construction of transit platforms, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 11-104 of the Philadelphia Code is amended as follows:\n\nTITLE 11. STREETS\n\nCHAPTER 11-100. GENERAL PROVISIONS\n\n* * *\n\n§ 11-104. Curb Cuts.\n\n(1) Definitions.\n\n(a) City Street. A street on the City Plan, other than a State or Federal Highway.\n\n{+(b) Curb Cut. An alteration to the curb that facilitates vehicular access across a sidewalk to connect the roadway to any public or private property.+}\n\n{+(c) Transit Platform Area. Any area designated by the Department of Streets as a location for passengers to embark and disembark from a transit vehicle.+}\n\n(2) Prohibited curb cuts.\n\n{+(a) Vehicular Access:+} No person shall construct or establish, within sixty-five (65) feet of any residential property, a curb cut for the purpose of vehicular or delivery truck access from a City Street to any lot zoned CA-2 under Section 14-402, where such lot measures six hundred twenty-five thousand (625,000) square feet or more in area, unless:\n\n[a] {+(i)+} such curb cut would provide the only vehicular access to and from an off-street parking area; or\n\n[b] {+(ii)+} such curb cut would provide access only to authorized emergency vehicles as defined in Section 12-102 or to other vehicles used in providing public services, including but not limited to, vehicles used in providing water, gas, electric or telephone service{+.+}\n\n{+(iii)+} The distance from any residential property shall be determined by measuring from the point at which the center line of the driveway intersects with the property line of the Area Shopping Center District.\n\n{+(b) Transit Platform Areas: No person shall construct or establish a curb cut within an area designated by the Streets Department by regulation as a Transit Platform Area.+}\n\nEnd",
+ "certified_version": "",
+ "sha256": "b2dce8012fb4189596ff9662a1618bdbfd034e16f5e6ae78fa7506e95c304597"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "100269",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/6/2011",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Whiting Road and Whiting Place.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234411&GUID=1B9518C7-6FFF-4BD4-9FE3-27BF20836154&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10026900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202242&GUID=578ED72F-5929-4919-AA2C-C29813474EA2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Whiting Road and Whiting Place.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Whiting Road and Whiting Place.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cbf571580088469f16443266d184f0059a28665613412842bf6c0c288ac5cc35"
+}

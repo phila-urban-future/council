@@ -1,0 +1,33 @@
+{
+ "file_number": "200382",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 17-500 of The Philadelphia Code, entitled “Goals for the Participation of Disadvantaged Owned Business Enterprises in City Contracts,” by adding a new requirement that City Council be notified of certain changes to existing City contracts valued over $1 million to ensure expansions adhere to participation goals and standards, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4574800&GUID=2F40F593-97AE-4FB9-A7E3-EDDA80303D4E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20038200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8629665&GUID=2029F0F2-8F38-4051-AE6D-372BE062C496"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-504"
+ ],
+ "sections_cited": [
+  "17-505",
+  "17-509"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-500 of The Philadelphia Code, entitled “Goals for the Participation of Disadvantaged Owned Business Enterprises in City Contracts,” by adding a new requirement that City Council be notified of certain changes to existing City contracts valued over $1 million to ensure expansions adhere to participation goals and standards, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT\n\n* * *\n\nCHAPTER 17-500. GOALS FOR THE PARTICIPATION OF DISADVANTAGED OWNED BUSINESS ENTERPRISES IN CITY CONTRACTS\n\n* * *\n\n§ 17-504. Participation Goals.\n\n(1) The MBEC shall establish contract goals for levels or amounts of DBE participation for each contract, subject to the provisions of this Section, and unless exemptions have been granted under § 17-509.\n\n(2) Considerations. In setting these goals MBEC shall consider:\n\n(a) the availability in various industry classifications and professions of DBEs that are qualified and willing to provide goods, expertise, and services on the particular contract;\n\n(b) the level of utilization of these firms in past contracts awarded by the City;\n\n(c) the contract specifications;\n\n(d) the adverse impact on non-DBEs; and\n\n(e) any other relevant factors, including but not limited to City annual participation goal established under § 17-505.\n\n(3) Consultation. In establishing goals on each contract, the MBEC must consult with the contracting agency, the Procurement Department, or both.\n\n(4) Publication. The contract goals must be clearly published as part of the contract specifications in the invitation to bid or request for proposals.\n\n(5) Applicability to Alternates, Modifications, etc. The contract goals apply to the initial contract amounts, to any alternates, and to all subsequent amendments, supplements, extra work orders, change orders, or other modifications that, whether individually or in the aggregate, increase the dollar value of the contract by more than 10%.\n\n(6) Contract and Bid Specifications.\n\n(a) Bid conditions, requests for proposals, and all other specifications for contracts awarded by the City must require that, where a contract goal is applicable, the bidders and all others seeking City contracts must:\n\n(i) make every effort before the opening of bids to meet the contract goal; and\n\n(ii) keep records of its efforts, adequate to permit a determination of compliance with this Chapter.\n\n(b) Each contract must:\n\n(i) incorporate this Chapter by reference;\n\n(ii) provide that the failure of any bidder, contractor, or subcontractor to comply with this Chapter is a material breach of contract; and\n\n(iii) require that, during its term, the contractor will:\n\n(A) fulfill program commitments submitted with the bids;\n\n(B) continue to make every effort to utilize DBEs; and\n\n(C) maintain records reasonably necessary for monitoring compliance with this Chapter.\n\n(c) Where one or more DBE is listed as a participant in the bid of a prospective contractor with the City, and one or more of those DBEs is not used in the contract's performance when such bidder secures the said City contract, the successful bidder shall be required to demonstrate to the satisfaction of the MBEC why such DBE was not used on the contract, or be held in non-compliance with his or her contract by the MBEC. In the event of such determination of non-compliance, the MBEC shall recommend that the City exercise its legal remedies, including, if appropriate, the termination of the contract involved.\n\n{+(7) Council Notification of Modified Contract. A report shall be made to City Council if any contract with an initial value of over $1 million is increased 10% or more, in the aggregate, as described in 17-504(5). The report shall include information as to whether the modified contract meets the initial contract participation goals. If the initial goals are not met, an explanation as to why shall be included.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9af58f2b518cc98939a6481b1ac0c9769c3e4f3fe31dc47dfd786fd9db168cd9"
+}

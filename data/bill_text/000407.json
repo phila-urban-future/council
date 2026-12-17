@@ -1,0 +1,28 @@
+{
+ "file_number": "000407",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Designating the Criminal Justice Center located at 1301 Filbert street as \"The Justice Juanita Kidd Stout Center for Criminal Justice.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224845&GUID=7620FA47-FDF2-41D0-B6C3-41FFFC24C5A9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00040700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199177&GUID=A83A2942-2AB2-46CD-8B20-0AEA32CB8DC2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nDesignating the Criminal Justice Center located at 1301 Filbert street as The Justice Juanita Kidd Stout Center for Criminal Justice.\n\r\n\nBody\n\r\n\n{+WHEREAS,+} Juanita Kidd Stout was a woman of many firsts. When elected to Philadelphia's Municipal Court in 1959, she was the first African-American woman in America to be elected to a U.S. court. She was also the first African-American woman to be elected to the Court of Common Pleas and the first African-American woman to serve on a state supreme court; and\n\r\n\n\r\n\n{+WHEREAS,+} the late Juanita Kidd Stout exemplified all of the best elements of a judge of the Court of Common Pleas of Philadelphia County, of a Justice of the Pennsylvania Supreme Court, and of a Philadelphia Lawyer; and\n\r\n\n\r\n\n{+WHEREAS,+} Justice Stout selflessly devoted her time, energy and effort to the cause of justice, racial equality and improving the quality of living; and\n\r\n\n\r\n\n{+WHEREAS,+} Justice Stout was a mentor for younger attorneys and an example for all lawyers, prompting The Philadelphia Inquirer to state: Education, work, honesty, morality, discipline - these admirable qualities embodied the life and work of Justice Stout; now therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Criminal Justice Center located at 1301 Filbert street shall be named The Justice Juanita Kidd Stout Center for Criminal Justice.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1bf8b0720dd2e1b582b7f3c9e70ccbdc591fa36b1bd90bdfa331f5bd0e043e0a"
+}

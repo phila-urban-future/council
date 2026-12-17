@@ -1,0 +1,28 @@
+{
+ "file_number": "090786",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/17/2009",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City, to accept from the School District of Philadelphia conveyance of title to a portion of the land bounded by Susquehanna Avenue, North 15th Street, Diamond Street, and North 16th Street, and further authorizing transfer of the property to the Philadelphia Authority for Industrial Development, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233974&GUID=8E680DA6-B62E-437F-9F25-DCC8DC61A002&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09078600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200985&GUID=B92A3DD6-2C89-41D8-9935-69DD90DBE9C2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City, to accept from the School District of Philadelphia conveyance of title to a portion of the land bounded by Susquehanna Avenue, North 15th Street, Diamond Street, and North 16th Street, and further authorizing transfer of the property to the Philadelphia Authority for Industrial Development, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Commissioner of Public Property, on behalf of the City, is authorized to accept conveyance of title from the School District of Philadelphia to a portion of the land bounded by Susquehanna Avenue, North 15th Street, Diamond Street, and North 16th Street, for consideration of $1.00.\n\r\n\n\r\n\nSection 2. The Commissioner of Public Property is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development, for consideration of $1.00, a deed conveying fee simple title to the property.\n\r\n\n\r\n\nSection 3. The transactions approved in this Ordinance shall be made pursuant to agreements which shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8eb5ea90607d8852af85f2355e18c477e77f0da5db9eddbc49627a51f9b4e9ee"
+}

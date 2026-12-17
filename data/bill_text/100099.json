@@ -1,0 +1,30 @@
+{
+ "file_number": "100099",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1303(3) of The Philadelphia Code, entitled \"Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties,\" by providing for additional abatements in certain depressed areas of the City, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234241&GUID=C7896A89-5D8F-4B87-8377-84089D920019&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10009900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201075&GUID=DDFA9279-C8CC-413D-AE37-7F9C240A1AEA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1303(3) of The Philadelphia Code, entitled Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties, by providing for additional abatements in certain depressed areas of the City, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1303(3) of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-1303(3). Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties.\n\r\n\n* * *\n\r\n\nC. In this Section, the following definitions shall apply:\n\r\n\n* * *\n\r\n\n{+(4) Depressed Area. An area of the City which Council, by ordinance, determines to be significantly more in need of economic stimulus than other areas of the City.+}\n\r\n\n\r\n\nD. Exemptions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Exemption schedule.\n\r\n\n\r\n\n(a) The assessable amount of the improvement costs shall be exempted from real estate taxes for ten (10) years{+, or, in the case of an exemption granted in a Depressed Area, fifteen (15) years+}. The exemption shall commence in the tax year immediately following the year in which the initial certificate of occupancy for the property is issued. After the tenth year, {+or, in the case of an exemption granted in a Depressed Area, the fifteenth year,+} the exemption shall terminate.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Effective Date; Application. This Ordinance shall take effect upon the effective date of legislation enacted by the General Assembly to authorize the fifteen year abatement provided by this Ordinance, and shall apply only to exemptions for which application is made to the Board of Revision of Taxes on or after such effective date.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e868760ba5fbc53ea2973a4fa0aa28c735baa170e6663c510a50aa70a71a0795"
+}

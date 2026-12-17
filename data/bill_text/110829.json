@@ -1,0 +1,30 @@
+{
+ "file_number": "110829",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2011",
+ "title": "Amending Subcode \"A\" (The Philadelphia Administrative Code) of Title 4 of The Philadelphia Code, entitled \"The Philadelphia Building Construction and Occupancy Code,\" by providing for the manner of payment of building permit fees when a solar electric or photovoltaic system is installed, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235866&GUID=A941563B-2BDF-4DB4-9954-E1E8FAFA0D07&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11082900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202504&GUID=1928F6D3-F738-4DA1-AFC6-E5564410428A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "A-902"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subcode A (The Philadelphia Administrative Code) of Title 4 of The Philadelphia Code, entitled The Philadelphia Building Construction and Occupancy Code, by providing for the manner of payment of building permit fees when a solar electric or photovoltaic system is installed, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 4 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION\n\r\n\nAND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 4-200. TEXT OF SUBCODES\n\r\n\n\r\n\nSUBCODE A (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9\n\r\n\nFEES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION A-902 BUILDING, FUEL GAS AND MECHANICAL CODE FEES\n\r\n\n\r\n\nA-902.1 General: Fees for permits, appeals, certificates and administrative services related to activity regulated by the Building, Fuel Gas and Mechanical Codes shall be as set forth in this Section.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nA-902.3 Construction value: The total value of the construction, when required on permit applications and when used to determine fees, shall include the value of all material, labor, engineering and/or architectural fees, and the overhead and profit cost inherent in the contract, whether or not any such items are provided at no cost.\n\r\n\n\r\n\n{+Exception: If a solar electric system or photovoltaic system is installed, construction costs shall not include the cost of any inverters or solar panels used in the installation of such system.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a377126dc3add13de5ab1c6bb4f0f9baf0f1e71723be6c3b624a9660977def34"
+}

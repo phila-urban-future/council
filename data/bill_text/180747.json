@@ -1,0 +1,32 @@
+{
+ "file_number": "180747",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2018",
+ "title": "Adopting an amendment to the Articles of Incorporation of the Old City Special Services District of Philadelphia to extend the term of that Authority, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678676&GUID=E9C58A01-E3C4-4BA4-99E6-AE6DF64B93F8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18074700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6625598&GUID=27F8A7C0-8C34-418B-A51C-0A57A4714F4D"
+  },
+  {
+   "name": "CertifiedCopy18074700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6909850&GUID=6A62FA7C-CBBE-4CCB-83C6-A6469CB9035B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAdopting an amendment to the Articles of Incorporation of the Old City Special Services District of Philadelphia to extend the term of that Authority, all under certain terms and conditions.\n\nBody\n\nWHEREAS, Bill No. 970093 (signed into law on May 8. 1997) authorized the organization of an Authority known as the Old City Special Services District of Philadelphia pursuant to the provisions of the Municipality Authorities Act of 1945 (the “Act”); and\n\nWHEREAS, The Authority was created for a term of five years, as set forth in the Articles of Incorporation approved by Bill No. 980238; and\n\nWHEREAS, Bill No. 020737 (signed into law on January 23, 2003) extended the term of the Authority to December 31, 2022; and\n\nWHEREAS, The Authority has proposed and City Council desires to extend the term of the Authority to December 31, 2038, by filing an amendment to the Articles of Incorporation of the Authority; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. City Council hereby adopts the following amendment to the Articles of Incorporation of the Old City Special Services District of Philadelphia, as proposed by the Board of Directors of the Authority:\n\nParagraph (e) of the Articles of Incorporation shall be deleted in its entirety and, in lieu thereof, paragraph (e) shall be as follows:\n\n(e) The Authority shall exist for a term which shall commence on the date a certificate of incorporation is issued, as required by the provisions of the Act, by the Secretary of the Commonwealth of Pennsylvania and shall terminate December 31, 2038.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "05c89eac346dcf962a02d7837f52eca318631dc96e509bc3f57769f0ffe7e4bb"
+}

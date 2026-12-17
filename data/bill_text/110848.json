@@ -1,0 +1,33 @@
+{
+ "file_number": "110848",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2011",
+ "title": "Amending Chapter 16-200 of The Philadelphia Code (\"Sales, Leases, and Other Grants of City-Owned Buildings and Facilities\") to require that notice of the pending transfer of City-owned lands and lands owned by certain quasi-public agencies be posted on such lands prior to their transfer, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235885&GUID=F8829FA3-65F1-49B4-98EA-96F880C6CC4C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11084801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202512&GUID=6D87EE84-F0D9-4FB2-AC77-5909FE4B686E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-207"
+ ],
+ "sections_cited": [],
+ "n_additions": 14,
+ "n_deletions": 0,
+ "italic_runs": 30,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-200 of The Philadelphia Code (Sales, Leases, and Other Grants of City-Owned Buildings and Facilities) to require that notice of the pending transfer of City-owned lands and lands owned by certain quasi-public agencies be posted on such lands prior to their transfer, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 16-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 16-200. SALES, LEASES AND OTHER GRANTS OF CITY-OWNED BUILDINGS AND FACILITIES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 16-207. Notice of Pending Sale.+}\n\r\n\n\r\n\n{+(1) No transfer of a parcel of land owned by the City that is 10,000 square feet in size or larger shall be approved by City Council unless notice of the transfer is posted on the parcel, in the manner required by subsection (1)(a).+}\n\r\n\n\r\n\n{+(a) Notice shall be posted as follows:+}\n\r\n\n\r\n\n{+(i) Notice shall be posted for at least 30 days, beginning at the time the opportunity to bid on the land is first advertised, and at least 14 days prior to the first hearing by a committee of Council on the bill to authorize transfer of the land.+}\n\r\n\n\r\n\n{+(ii) The notice shall be posted on a sign at least 18 by 24 inches, with print that is easily read from the street immediately abutting the property. The sign shall be posted once on each portion of the property that abuts a street, and in a manner clearly visible from each such street.+}\n\r\n\n\r\n\n{+(iii) The notice shall contain the following:+}\n\r\n\n\r\n\n{+(.1) The fact that the property is being sold.+}\n\r\n\n\r\n\n{+(.2) The name of the seller and, if known at the time of posting, the name of the buyer, each identified as such.+}\n\r\n\n\r\n\n{+(.3) Contact information, including name, street address, mailing address (if different), email address, website address (if any), and telephone number of the seller, and of the office of the councilmember in whose district the parcel is located.+}\n\r\n\n\r\n\n{+(.4) The date by which any bid or other offer to obtain the property must be received.+}\n\r\n\n\r\n\n{+(iv) At the time the first Council committee hearing on the bill to authorize the transfer is advertised, the notice shall be amended to include the date of such hearing.+}\n\r\n\n\r\n\n{+(b) No transfer of land subject to this Section to a quasi-public agency, defined as the Redevelopment Authority of Philadelphia, the Philadelphia Industrial Development Corporation, or the Philadelphia Authority for Industrial Development, shall be approved by Council unless the quasi-public agency agrees, in writing, that it will post notice of any subsequent transfer of the land by the quasi-public agency to another person as follows:+}\n\r\n\n\r\n\n{+(i) Notice shall be posted at least thirty days prior to the closing of the transaction in which the land is transferred.+}\n\r\n\n\r\n\n{+(ii) The notice shall comply with Section 16-207(a), except that Section 16-207(a)(i) and (iv) shall not apply.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 60 days after it becomes law.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "623ce3b503ac29ea4b708c31bb7e98ff8b512e713e61e3ea0280b0c6970dd7ae"
+}

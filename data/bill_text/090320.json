@@ -1,0 +1,28 @@
+{
+ "file_number": "090320",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Authorizing the installation of a traffic signal at the intersection of 7th Street and Godfrey Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233506&GUID=2F715085-838F-4384-8EDE-E8A1110A6C85&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09032000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198131&GUID=43119C81-4BD7-44EB-A414-AC2A49B2DF0E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of a traffic signal at the intersection of 7th Street and Godfrey Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A traffic signal shall be placed and maintained at the following intersection in a manner consistent with PENNDOT regulations:\n\r\n\r\n\n7th Street and Godfrey Avenue.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "614ecfc9b90db94ca3834a23b3842723ff517a9935417a7848eab18251223e2b"
+}

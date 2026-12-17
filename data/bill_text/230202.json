@@ -1,0 +1,32 @@
+{
+ "file_number": "230202",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing parking regulations in the vicinity of: Camac street and Sedgley avenue; Rising Sun avenue and N. 13th street; Victoria street and Germantown avenue; N. 13th street and Luzerne street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6068321&GUID=68873291-53F7-4421-9DB7-506687801CEC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23020200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11748808&GUID=AC4984D4-1F2B-40C8-AF19-B9F41D5F9153"
+  },
+  {
+   "name": "CertifiedCopy23020200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12178433&GUID=C114B2C1-2A80-49C9-8268-9A85E4A20ABF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Camac street and Sedgley avenue; Rising Sun avenue and N. 13th street; Victoria street and Germantown avenue; N. 13th street and Luzerne street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP #13/30\n\nCamac street, both sides, Sedgley avenue to Allegheny avenue.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Saturday\n\nExcept RPP #13\n\nRising Sun avenue, south side, N. 13th street and Germantown avenue.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n9:00 AM - 6:00 PM\n\nMonday - Saturday\n\nExcept RPP #13\n\nVictoria street, south side, Germantown avenue to Elder street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n6:00 PM - 6:00 AM\n\nMonday - Sunday\n\nExcept RPP #13\n\nN. 13th street, both sides, Luzerne street to Lycoming street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a5a3c95efe45eff1d244bb249e5b9fad668d59e9fe13d7e47da55d11c71d663d"
+}

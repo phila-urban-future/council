@@ -1,0 +1,28 @@
+{
+ "file_number": "120567",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/4/2012",
+ "title": "Establishing a parking regulation on Fitzwater street, north side, 13th street to Juniper street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236544&GUID=EC2DCBD8-F0D5-4D05-B45E-7CFB919B24EF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12056700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203182&GUID=65490F44-2764-4D81-ABEC-97F21C21B43F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Fitzwater street, north side, 13th street to Juniper street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#22\n\r\n\n\r\n\n\r\n\nFitzwater street, north side, 13th street to Juniper street\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "961e2b74919896d5b7320b6010c2568ac64d57f6354f848573ef3faaf7ddbba3"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "080164",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2008",
+ "title": "Amending Chapter 11-600 of The Philadelphia Code, entitled \"Construction, Encroachments And Projections Over, On And Under Streets,\" make the Streets Department the permitting agency for the placement of construction materials in the right-of-way; adding a section prohibiting the blocking or closure of a roadway or sidewalk for loading or unloading, building maintenance or related activities without a permit; and authorizing the Streets Department to issue regulations for such permits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232377&GUID=DC232355-CF39-44DF-891F-246CF3BC658A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08016401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197290&GUID=609769DD-3AD0-4DBC-AE8A-0CFBA0109618"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-605",
+  "11-611"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 2,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 11-600 of The Philadelphia Code, entitled “Construction, Encroachments And Projections Over, On And Under Streets,” make the Streets Department the permitting agency for the placement of construction materials in the right-of-way; adding a section prohibiting the blocking or closure of a roadway or sidewalk for loading or unloading, building maintenance or related activities without a permit; and authorizing the Streets Department to issue regulations for such permits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 11-600 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 11. STREETS.\n\n* * *\n\nCHAPTER 11-600. CONSTRUCTION, ENCROACHMENTS AND PROJECTIONS OVER, ON AND UNDER STREETS {+AND TEMPORARY STREET CLOSURES.+}\n\n* * *\n\n{+§ 11-605. Construction Materials.+}\n\n* * *\n\n(2) The permit shall be issued by the [Department of Licenses and Inspections with the approval of the] Department of Streets for such period of time as [they deem] {+the Department deems+} necessary and reasonable.\n\n* * *\n\n{+§ 11-611. Temporary Street Closures.+}\n\n{+(1) No roadway or sidewalk shall be blocked or closed for the purposes of loading or unloading, building maintenance or other related activities unless a permit has been obtained from the Department pursuant to standards adopted by the Department by regulation.+}\n\n{+(2) The Department of Streets is authorized to charge fees for permits provided for in this Section, which fees shall be established by the department by regulation.+}\n\n{+(3) A permit shall be valid for a period not to exceed 90 days for a sidewalk closure and 180 days for a roadway lane closure.+}\n\n{+(4) The Department of Streets is authorized to promulgate regulations requiring a permit applicant to submit reports, analyses or similar documentation to justify the need for sidewalk and roadway closures.+}\n\nSection 2. The prohibitions of Section 11-611 of the Code added by this Ordinance shall be effective upon the adoption of regulations of the Streets Department referenced in that provision.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6da0b5b533f1036310556d0ccb9e4b7877fca89f429b15d4378e8a7db5e3676a"
+}

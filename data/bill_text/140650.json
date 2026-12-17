@@ -1,0 +1,30 @@
+{
+ "file_number": "140650",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/16/2014",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" to change the amount of time that a boat, motor home, truck camper or vending cart may be parked in any on-street parking space.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1906235&GUID=6ECD76E9-2571-48A4-9F08-6BD0065C8EA6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14065000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3308360&GUID=00F26315-CDD5-4310-BED7-0880925EF64C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-919"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Arial;\r\nfont-size: 13pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Arial;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Arial;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, entitled Traffic Code, to change the amount of time that a boat, motor home, truck camper or vending cart may be parked in any on-street parking space.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE.\n\r\n\n* * *\n\r\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES.\n\r\n\n* * *\n\r\n\n§12-919. On-Street Parking of Boats, Motor Homes, Truck Campers and Vending Carts.\n\r\n\n\r\n\n(1) Definitions. In this Section, the following definitions shall apply:\n\r\n\n\r\n\n(a) Block. An area of land bounded by streets which are confirmed on the City Plan and legally open.\n\r\n\n\r\n\n(b) Motor Home. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\r\n\n\r\n\n(c) Truck Camper. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\r\n\n\r\n\n(2) Prohibited Conduct. No person shall park a boat, motor home, truck camper or vending cart for more than [thirty (30)] {+fifteen (15)+} days in any on-street parking space located on a single block of any street or highway. Any boat, motor home, truck camper or vending cart parked in an on-street parking space shall be on wheels and readily movable.\n\r\n\n* * *\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "893d61bf36171505d37825d53ae9573ac9df58a4b3b0210aefd5372337db6fe5"
+}

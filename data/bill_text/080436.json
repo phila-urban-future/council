@@ -1,0 +1,30 @@
+{
+ "file_number": "080436",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2008",
+ "title": "Authorizing the paving of the relocated Harlan Street from Nineteenth Street to Twentieth Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232650&GUID=699598B6-F662-4648-9BBD-DDB6FAFBBE4C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08043600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197390&GUID=BA9694AE-C046-43AE-858B-FE23BF5087F1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of the relocated Harlan Street from Nineteenth Street to Twentieth Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of the relocated Harlan Street from Nineteenth Street to Twentieth Street.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the City Solicitor and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave the relocated Harlan Street from Nineteenth Street to Twentieth Street at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "710688524e9b14b5de87ef8bf92f998fc4c53a274ac843d1049c8fac4e8a825f"
+}

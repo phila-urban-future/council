@@ -1,0 +1,32 @@
+{
+ "file_number": "070910",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/6/2007",
+ "title": "Amending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by adding provisions requiring the City to pay its vendors promptly and requiring City vendors to pay their subcontractors promptly, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231965&GUID=CE1D5197-A005-47D3-8613-002EF5C8F526&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07091000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196849&GUID=A8D95FD2-E43A-47D8-A30F-81AB0500781B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1701",
+  "17-1702",
+  "17-1703"
+ ],
+ "sections_cited": [],
+ "n_additions": 20,
+ "n_deletions": 0,
+ "italic_runs": 36,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 17 of The Philadelphia Code, entitled “Contracts and Procurement,” by adding provisions requiring the City to pay its vendors promptly and requiring City vendors to pay their subcontractors promptly, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT.\n\n* * *\n\n{+CHAPTER 17-1700. PROMPT PAYMENT OF CITY VENDORS AND THEIR SUBCONTRACTORS.+}\n\n{+§17-1701. Definitions.+}\n\n{+(1) Procurement Contract. A contract under which the City procures goods or services, whether or not such contract is subject to competitive bidding.+}\n\n{+(2) Vendor. A person providing goods or services under a Procurement Contract.+}\n\n{+§17-1702. Prompt Payment of City Vendors.+}\n\n{+(1) It is the policy of the City of Philadelphia that a Vendor should be paid promptly. In furtherance of this policy, all Procurement Contracts shall include provisions, in form approved by the City Solicitor, to carry out the following Vendor “prompt payment” requirements:+}\n\n{+(a) The City shall specify a time period (the “Prompt Payment Period”) within which it will pay invoices properly submitted by a Vendor. The Prompt Payment Period need not be uniform for all Procurement Contracts, but it shall not exceed thirty (30) days unless a greater period of time, not to exceed sixty (60) days, is reasonably required for the City to determine whether goods have been properly provided or services have been properly performed.+}\n\n{+(b) If the City fails to make full payment within the Prompt Payment Period, the City shall pay interest on any unpaid amounts at the rate of one and one-half percent (1.5%) per month or part of a month until payment is made, beginning at the expiration of the Prompt Payment Period, except as follows:+}\n\n{+(i) If the form of an invoice is incorrect, defective or otherwise improper, the City shall within ten (10) days after receiving the invoice notify the Vendor that it must resubmit a corrected invoice. If the City fails to so notify the Vendor within such ten (10) day period, the invoice will be deemed correct as to form.+}\n\n{+(ii) The City may refuse payment of an invoice, in whole or in part, to the extent the City in good faith believes that the Vendor failed to perform properly under the Procurement Contract, but only if the City, within the Prompt Payment Period, provides written notice to the Vendor detailing the Vendor’s failure to perform properly.+}\n\n{+(c) A Procurement Contract may include provisions for the resolution of any disputes arising under these “prompt payment” requirements.+}\n\n{+§17-1703. Prompt Payment of Subcontractors.+}\n\n{+(1) It is the policy of the City of Philadelphia that any subcontractor retained by a Vendor under a Procurement Contract should be paid promptly by the Vendor after the Vendor receives payment from the City. Council also finds with respect to Procurement Contracts subject to the “lowest responsible bidder” requirement that a Vendor who does not make prompt payments to its subcontractors is not a responsible bidder. In furtherance of that policy and that finding, all Procurement Contracts shall include provisions, in form approved by the City Solicitor, obligating the Vendor to carry out the following subcontractor “prompt payment” requirements:+}\n\n{+(a) After a Vendor receives payment from the City for labor, services, or materials furnished by a subcontractor retained by the Vendor, the Vendor shall pay the subcontractor within the same time period that the City was required to pay the Vendor (the “Prompt Payment Period”).+}\n\n{+(b) If a Vendor fails to make payments to a subcontractor within the Prompt Payment Period, the Vendor shall pay interest on any outstanding amounts at the rate of one and one-half percent (1.5%) per month or part of a month, beginning at the expiration of the Prompt Payment Period, except as follows:+}\n\n{+(i) If the subcontractor has submitted an invoice to the Vendor and the invoice is incorrect, defective or otherwise improper, the Vendor shall within ten (10) days after receiving the invoice notify the subcontractor that it must resubmit a corrected invoice. If the Vendor fails to so notify the subcontractor within such ten (10) day period, the invoice will be deemed correct as to form.+}\n\n{+(ii) The Vendor may refuse to pay a subcontractor within the Prompt Payment Period if the Vendor in good faith believes that the subcontractor failed to perform its obligations to the Vendor in a proper manner, but only if the Vendor, within the Prompt Payment Period, provides written notice to the subcontractor detailing the subcontractor’s failure to perform properly.+}\n\n{+(c) The obligation of the Vendor to pay subcontractors promptly shall be passed along to all subcontractors and sub-subcontractors at any tier.+}\n\n{+(d) Agreements between a Vendor and a subcontractor and a subcontractor and a sub-subcontractor at any tier may include provisions for the resolution of any disputes arising under these “prompt payment” requirements.+}\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0a1bd113f5501d7e168007d1dd870b956dfea548c6fa5fb0dee7bff10c3d314e"
+}

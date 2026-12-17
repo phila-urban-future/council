@@ -1,0 +1,33 @@
+{
+ "file_number": "100343",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "6/10/2010",
+ "title": "Proposing an amendment to The Philadelphia Home Rule Charter to further provide for non-discrimination clauses in City contracts; and providing for the submission of the amendment to the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234485&GUID=0ED0E4E4-8398-4A8D-8A03-BD82B0FEDA51&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Signature10034301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201288&GUID=3016540D-428B-41D5-9E1C-292710C3AFC9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "8-200"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 4,
+ "italic_runs": 4,
+ "strike_runs": 4,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nProposing an amendment to The Philadelphia Home Rule Charter to further provide for non-discrimination clauses in City contracts; and providing for the submission of the amendment to the electors of Philadelphia.\n\r\n\nBody\n\r\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to The Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now therefore\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to The Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\r\n\n\r\n\n{+Bold italics+} indicates matter added by this amendment.\n\r\n\n[-Strikethrough-] indicates matter deleted by this amendment.\n\r\n\n\r\n\n\r\n\nARTICLE VIII\n\r\n\nPROVISIONS OF GENERAL APPLICATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 2\n\r\n\nCONTRACTS, PROCUREMENT, PROPERTY AND RECORDS\n\r\n\n\r\n\n§ 8-200. Contracts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) If any purchase or contract for which competitive bidding is required involves an expenditure of more than twenty-five thousand ($25,000) dollars, which amount shall be adjusted every five (5) fiscal years as rounded to the nearest one thousand ($1,000) dollars to reflect the percentage change in the most recently published Consumer Price Index for All Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, United States Department of Labor, Bureau of Labor Statistics, the following procedure shall be applicable:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) The contract shall be in writing and shall be executed in behalf of the City by the Procurement Department but only after it has been approved as to form by the City Solicitor and as to availability of funds under the budget and appropriations by the City Controller and the Director of Finance. [-It -] {+The contract+} shall contain a provision that in the performance of the contract the contractor will not discriminate nor permit discrimination against any person because of [-his-] race, color, religion{+, ancestry,+} [-or-] national origin{+, sex, gender identity, sexual orientation, age or disability+};\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "9a7d552bf6048b8d633de7c1a45a860c331af471b99bc090649f5c978de2b0ef"
+}

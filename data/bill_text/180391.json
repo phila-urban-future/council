@@ -1,0 +1,30 @@
+{
+ "file_number": "180391",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 10, Chapter 800, of The Philadelphia Code, entitled \"Safety,\" by repealing certain provisions relating to police and fire radio broadcasts and make certain technical changes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3487950&GUID=11880D49-3AA2-48F9-8497-B2785CA07BDF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18039100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6220145&GUID=3BF4CE53-87F1-4606-AE65-2548E6127162"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-817"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 10, Chapter 800, of The Philadelphia Code, entitled \"Safety,\" by repealing certain provisions relating to police and fire radio broadcasts and make certain technical changes; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-800 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 10-800. SAFETY.\n\n* * *\n\n§ 10-817. Police and Fire Radio Broadcasts.\n\n(1) Prohibited Conduct.\n\n(a) No person shall own, possess, sell or transfer any radio equipment or conversion equipment of any nature or type which is capable of transmitting on or otherwise interfering with police or fire radio broadcast frequencies.\n\n(b) No person shall alter any radio equipment in any manner so that the receiver or converter makes it possible to transmit on or interfere with police or fire radio broadcast frequencies.\n\n(c) No unauthorized person who owns or is in possession of any radio equipment or conversion equipment of any type which is capable of receiving signals on frequencies allocated for police or fire radio broadcasts shall transmit on said frequencies or otherwise interfere with any police or fire radio broadcast.\n\n(d) No person shall use any radio equipment or conversion equipment for the purpose of violating the law or for the unlawful purpose of hindering or interfering with police officers or firemen in the performance of their official duties.\n\n[(e) No person shall:\n\n(i) possess on a public street or on public or private property not his or her residence; or]\n\n* * *\n\nSECTION 2. This Ordinance shall be retroactive to March 20, 2018.\n\n___________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c0fe4615367935c2f2cba4479c2535a6ccfba9fd58d2d188cae75adb4e6c40f0"
+}

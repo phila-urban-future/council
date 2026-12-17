@@ -1,0 +1,28 @@
+{
+ "file_number": "120139",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/29/2012",
+ "title": "Establishing a no truck parking regulation on Greenwood Avenue, from Michener Avenue to Cheltenham Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236114&GUID=960E8EF7-FB21-46B7-8815-87772785AF67&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12013900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202727&GUID=CD1611EB-48E0-4B42-9619-6B3C52519AE9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Greenwood Avenue, from Michener Avenue to Cheltenham Avenue, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\nNO TRUCK PARKING\n\r\n\nGreenwood Avenue, from Michener Avenue to Cheltenham Avenue, both sides.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "abb8f4fd9788343aca0f00128c0731f21b00733d0160cbee71850070546452da"
+}

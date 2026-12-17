@@ -1,0 +1,30 @@
+{
+ "file_number": "110230",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by amending Section 9-305, entitled \"Burglary, Theft and Robbery Alarm Systems,\" by exempting those residents age 65 and up from alarm fees, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235266&GUID=FA583115-7F10-49C5-ACB1-13F77EEDE79A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11023000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201838&GUID=6CE87A54-8358-4D68-937E-3F8227EA3C22"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-305"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, by amending Section 9-305, entitled Burglary, Theft and Robbery Alarm Systems, by exempting those residents age 65 and up from alarm fees, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-300. COMMUNICATION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-305. Burglary, Theft and Robbery Alarm Systems.\n\r\n\n\r\n\n(1) Definitions. In this Section, the following definitions shall apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Alarm User. Any person{+, excluding those aged 65 or over and on a fixed income+}, firm, partnership, association, corporation, company or organization of any kind in control of any building, premises, structure, or facility or portion thereof wherein an alarm system is installed, operated or maintained.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "37ca3602ff918e0473a143c4753303d5bf4d0c1cba80f7ef0aef325ad7f8e9c0"
+}

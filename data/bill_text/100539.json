@@ -1,0 +1,34 @@
+{
+ "file_number": "100539",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/21/2010",
+ "title": "Amending Section 9-3300 of The Philadelphia Code, entitled \"Erection, Use and Inspection of Tower Cranes,\" by revising the certification requirements for the operation, signaling and rigging of tower cranes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234682&GUID=F97E25D5-1B24-46B2-847E-90600970DB36&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10053900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201572&GUID=EDBD3FB3-C008-43A1-822C-C2239E3CB094"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3301",
+  "9-3303"
+ ],
+ "sections_cited": [
+  "9-3300",
+  "9-3302"
+ ],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-3300 of The Philadelphia Code, entitled Erection, Use and Inspection of Tower Cranes, by revising the certification requirements for the operation, signaling and rigging of tower cranes, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-3300. ERECTION, USE AND INSPECTION OF TOWER CRANES.\n\r\n\n\r\n\n§ 9-3301. Definitions.\n\r\n\n\r\n\n(1) ANSI. American National Standards Institute {+or a successor agency thereto+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) NCCCO. National Commission for the Certification of Crane Operators {+or a successor agency thereto+}.\n\r\n\n\r\n\n(9) NCCA. National Commission for Certifying Agencies {+or a successor agency thereto+}.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-3303. Use of Tower Cranes.\n\r\n\n\r\n\n(1) No contractor, construction manager or a qualified person designated as a supervisor of an operation under Section 9-3302 (2)(a) shall:\n\r\n\n\r\n\n(a) permit any individual to operate a tower crane, or an assist crane that is used to erect, climb (jump), lower or dismantle a tower crane, unless such individual has been certified by NCCCO, or another organization that is NCCA or ANSI accredited which has equivalent testing and certification requirements. Such programs, at a minimum, shall meet the requirements of the current edition of ASME B30;\n\r\n\n\r\n\nException: An individual may operate a tower crane without the required certification, provided such operation is performed under the direct supervision of a crane operator that is certified for the type of crane being operated, and the individual is currently enrolled in an apprenticeship or training program that is approved by the Commonwealth of Pennsylvania.\n\r\n\n\r\n\n(b) permit any individual to provide hand signals or verbal communications to a tower crane operator directing the operation of the tower crane unless such individual is certified by NCCCO, or another organization whose program is NCCA or ANSI accredited. Such programs, at a minimum, shall meet the requirements of the current edition of ASME B30.\n\r\n\n\r\n\nException: An individual that has completed in-service training by an organization that [is not NCCA or ANSI-accredited may continue to perform signaling duties until October 9, 2010] {+has applied to the NCCCO, NCCA, or ANSI for certification may continue to perform signaling duties until December 31, 2010+}, provided the individual can document that the training received was in accordance with the appropriate ASME B30 crane standard.\n\r\n\n\r\n\n(c) permit an individual to perform rigging duties associated with the operation of the tower crane, unless such individual is certified by NCCCO, or another organization whose program is NCCA or ANSI-accredited. Such programs, at a minimum, shall meet the requirements of the current edition of the American National Standard Institute (ANSI) A10.42 standard related to the qualification of Riggers.\n\r\n\n\r\n\nException: An individual that has completed in-service training by an organization that [is not NCCA or ANSI-accredited may continue to perform rigging duties until October 9, 2010] {+has applied to the NCCCO, NCCA, or ANSI for certification may continue to perform rigging duties until December 31, 2010+}, provided the individual can document that the training received was in accordance with the current edition of ANSI A10.42.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e5b7345cb6e62692921c1597cb298c55586e83e5f74a636765df5f9c098dd9e0"
+}

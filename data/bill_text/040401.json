@@ -1,0 +1,28 @@
+{
+ "file_number": "040401",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Creating the Philadelphia Commission on Revenue Enhancement.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228126&GUID=ACDB3895-B86B-46FA-9229-8BB22444467C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04040100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195127&GUID=113C2356-4339-495D-BF41-7DC55271FD3D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nCreating the Philadelphia Commission on Revenue Enhancement.\n\nBody\n\nWHEREAS, As described in the Mayor’s FY2005 Five-Year Financial Plan, the City faces a large projected deficit at the end of FY2009; and\n\nWHEREAS, The City currently relies heavily on taxes as the most significant source of its revenue; and\n\nWHEREAS, The Philadelphia Tax Reform Commission has recommended a number of tax reforms that, while promoted as means to raise revenue in the long-run, would, if adopted, lead to an initial decrease in City revenues; and\n\nWHEREAS, To make up projected shortfalls, it is incumbent upon the City to investigate alternative means of generating income; NOW THEREFORE,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Creation of the Philadelphia Commission on Revenue Enhancement. The Philadelphia Commission on Revenue Enhancement is hereby created as a departmental commission in the Revenue Department (also known as the Department of Collections).\n\nSection 2. Composition of The Commission. The Commission shall be composed of fifteen (15) members appointed by the Mayor.\n\nSection 3. Function of The Commission. The function of the Commission shall be to conduct a comprehensive analysis of all potential and additional methods of generating revenue for the City of Philadelphia other than through the collection of taxes and to recommend specific programs, practices and policies to make use of such methods of revenue generation.\n\nSection 4. Meetings of The Commission. The Commission shall be convened within 45 days of its creation and shall meet at such times as the majority of its members deem necessary and appropriate.\n\nSection 5. Report of The Commission. Within five months of its first meeting, the Commission shall prepare and distribute to the Mayor, all members of Council, and any interested member of the public, a report of its findings.\n\nSection 6. Reconvening The Commission. After distribution of its report, the Commission shall be reconvened at the pleasure of the Mayor.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d05ec965f02885142fc6be8352bcc03f521c64904dc16b0b37187c85a747361f"
+}

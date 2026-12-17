@@ -1,0 +1,32 @@
+{
+ "file_number": "200390",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by providing that if a taxpayer enters into an installment payment agreement authorized by Section 19-1305, the City shall not place a lien on such property unless and until the taxpayer has fallen into material non-compliance with the agreement; and further providing for the removal of any lien that has been placed on such property in connection with an installment payment agreement, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4580162&GUID=3D9EB1D6-463E-4F2E-BDDD-E117FCB965BF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20039000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8665854&GUID=B65D7050-DCC2-4A00-A4DE-69956852C91E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1305"
+ ],
+ "sections_cited": [
+  "19-1303"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by providing that if a taxpayer enters into an installment payment agreement authorized by Section 19-1305, the City shall not place a lien on such property unless and until the taxpayer has fallen into material non-compliance with the agreement; and further providing for the removal of any lien that has been placed on such property in connection with an installment payment agreement, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n{+* * *+}\n\n§ 19-1305. Authorization for Installment Payment Agreements and Tax Foreclosure Prevention Programs, Waiving Additions to Tax and Abating Interest and Penalties Otherwise Due Pursuant to Section 19-1303, and Requiring Commencement of Enforcement Action.\n\n* * *\n\n(2) Authorization for Installment Payments and Tax Foreclosure Prevention Programs; Waiver of Additions to Tax; Abatement of Interest and Penalties and Requiring Commencement of Enforcement Action.\n\n* * *\n\n(f) Terms of Payment Agreements.\n\n* * *\n\n{+(.9) Liens initially prohibited. In the event a taxpayer enters into an installment payment agreement authorized by this Section, no agency of the City shall place a lien on such property to ensure the repayment of any taxes or penalties that are or will become due pursuant to the installment payment agreement, unless and until the taxpayer has received notice of a material breach and has failed to cure such breach in a timely manner, as provided in subsection (4).+}\n\n{+(.10) Removal of existing lien. In the event a taxpayer who has entered into an installment payment agreement authorized by this Section desires to refinance the taxpayer’s mortgage and pay all amounts due the City under the terms of the payment agreement, the City shall, upon the taxpayer’s request, issue a certified statement to the lender confirming that any lien placed on the property by the City in connection with the installment payment agreement will be removed immediately upon receipt of the amount due under the payment agreement. The purpose of issuing the statement required by this subsection is to enable the taxpayer to obtain the refinancing from the lender that the lender is declining to provide solely because of the existence of the lien referred to herein.+}\n\n{+* * *+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n____________________________________\n\nExplanation:\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c07c6c4a0323b9c10511a7680a1569a8bc44fecb0462c84c2c94db019106d83b"
+}

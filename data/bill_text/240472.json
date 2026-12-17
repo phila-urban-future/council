@@ -1,0 +1,35 @@
+{
+ "file_number": "240472",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2024",
+ "title": "Amending Chapter 10-2000 of The Philadelphia Code, entitled “Unlawful Manufacture of Firearms,” to add restrictions relating to rate-of-fire acceleration devices, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6696445&GUID=BF316626-67A6-4397-9830-7E3781A01430&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24047200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12965546&GUID=2E59D288-72D6-44B5-9FE9-CBF91966A879"
+  },
+  {
+   "name": "CertifiedCopy24047200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13043219&GUID=F0B25D8F-5C1A-4ADC-AB32-C139A2C1B7F6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-2001",
+  "10-2002"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-2000 of The Philadelphia Code, entitled “Unlawful Manufacture of Firearms,” to add restrictions relating to rate-of-fire acceleration devices, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-2000 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-2000. UNLAWFUL MANUFACTURE OF FIREARMS\n\n§ 10-2001. Definitions.\n\n* * *\n\n{+(11) Rate-of-fire acceleration device. A device, such as an auto sear or bump stock, that is designed to accelerate the rate of fire of a semi-automatic firearm.+}\n\n§ 10-2002. Restrictions on Possession, Use, Transfer, or Manufacture.\n\n* * *\n\n{+(4) No person shall manufacture or otherwise produce a rate-of-fire acceleration device by any means, including via a three-dimensional printer or other additive manufacturing device or process.+}\n\n{+(5) No person shall purchase or otherwise take ownership, possess, or sell or otherwise transfer a rate-of-fire acceleration device.+}\n\n* * *\n\nEnd",
+ "certified_version": "0",
+ "sha256": "8f8d46cd45ddbd652f0871ddb57f899df577c4a0b698e7dedf141bf6a7d7c875"
+}

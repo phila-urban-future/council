@@ -1,0 +1,32 @@
+{
+ "file_number": "060001-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/25/2006",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2007-2012 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230074&GUID=68010B82-0CCF-48C8-AD0C-B63075768157&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy060001-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194784&GUID=8673EAC4-D289-4D51-BC45-23175F0BB950"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo adopt a Capital Program for the six Fiscal Years 2007-2012 inclusive.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A Capital Program for the six Fiscal Years 2007 to 2012, inclusive, totaling five billion one hundred twenty-three million two hundred ninety-seven thousand (5,123,297,000) dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1bbe7d12aa92302d6586ce1834dee4c1e9b3d4920d1e1e85996856be3a25a801"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "120558",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Locust street, both sides, 45th street to 46th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236535&GUID=5CF086B1-6B5D-4FDF-8943-8E7624C60FB3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12055800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202884&GUID=F773FCF3-4254-4F09-AD89-E113395340C9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Locust street, both sides, 45th street to 46th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n7:00 A.M. to Midnight\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP#2\n\r\n\n\r\n\n\r\n\nLocust street, both sides, 45th street to 46th street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a190ebe005189ab1084598d94828cbe63e6eb40508d7d55a08e0d7db3a42526d"
+}

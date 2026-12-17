@@ -1,0 +1,30 @@
+{
+ "file_number": "240101",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” to add a new Section, entitled “Reserved Permit Parking for Residents with Disabilities,” authorizing establishment of a program to provide dedicated vehicle-specific permit parking for certain individuals with a disability, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6516574&GUID=C06AAEEC-71BD-48A3-99AD-F9964C05755F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24010100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12670092&GUID=8F461DFD-B7D5-44E1-BB1D-EE0717DC2034"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-2713"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” to add a new Section, entitled “Reserved Permit Parking for Residents with Disabilities,” authorizing establishment of a program to provide dedicated vehicle-specific permit parking for certain individuals with a disability, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-2700 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICTS\n\n* * *\n\n{+§ 12-2713. Reserved Permit Parking for Residents with Disabilities.+}\n\n{+The Department is authorized to establish by regulation a system of dedicated parking, based on motor vehicle license plate, by which a qualifying resident with disabilities may obtain curbside parking for such resident’s exclusive use, in any locations in the right-of-way it deems in the best interests of the City.+}\n\nEnd",
+ "certified_version": "",
+ "sha256": "6a586b8d7fdb77e2b3bbbd853a9cc8dc7e95b7deaad6ad3a25c7be114ea21ca3"
+}

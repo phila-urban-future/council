@@ -1,0 +1,41 @@
+{
+ "file_number": "240670",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2024",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to add a bicycle lane on South 3rd street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6851298&GUID=C81A01B2-D87A-4CED-80C6-50271848F16B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24067000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13292869&GUID=7CAA8CB9-3205-473F-8920-BA9C95E65592"
+  },
+  {
+   "name": "Bill No. 24067001, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13316270&GUID=89DB8F6F-8920-42FA-ADE7-B1F66C6AC42E"
+  },
+  {
+   "name": "CertifiedCopy24067001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13391764&GUID=D9F81C42-EE50-498C-B1EC-76E3235B1A6D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to add a bicycle lane on South 3rd street; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(jj) South 3rd street from South street to Market street: a bicycle lane, and the removal of a travel lane within the same limits.+}\n\n* * *\n\nSECTION 2. The following parking regulations shall be amended on South 3rd street, west side, from South street to Market street to:\n\nNO STOPPING ANYTIME\n\nSECTION 3. This Ordinance shall take effect as follows:\n\n(a) Section 1: July 31, 2025.\n\n(b) Section 2: Upon replacement of parking signage consistent with this Ordinance.\n\n__________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "cf4f42fe34b07086c6adead0f6632f9c8ec89651503ac00da1370b2efc546300"
+}

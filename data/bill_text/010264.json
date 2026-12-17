@@ -1,0 +1,28 @@
+{
+ "file_number": "010264",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2001",
+ "title": "Establishing a \"No Parking Any Time\" regulation on the east side of Reese street between Cambria street and Indiana avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225519&GUID=C2DB9EF5-FEAD-4122-B2BD-7323E3131A63&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01026400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198458&GUID=C9857C18-C533-40D9-8760-C3B04432835A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a \"No Parking Any Time\" regulation on the east side of Reese street between Cambria street and Indiana avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following \"No Parking Any Time\" regulation is hereby established:\n\r\n\n\r\n\nNO PARKING ANY TIME\n\r\n\n\r\n\nEast side of Reese street between Cambria street and Indiana avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "174e559e713eb0bfca8ff57f2b0ef989123c92f2ee6c6ece8dc8687b82464256"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "180748",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Amending Section 10-704 of The Philadelphia Code, entitled \"Litter on Sidewalks,\" to authorize agreements with the Department of Streets for the placement of privately-owned waste and recycling receptacles in the right-of-way; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678677&GUID=A71AAB3A-14AD-4F95-B7EB-602B60B93FD3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18074800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6732623&GUID=CE1D9B77-D91B-40C8-BEEB-0D274E2FB18D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-704"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 10-704 of The Philadelphia Code, entitled “Litter on Sidewalks,” to authorize agreements with the Department of Streets for the placement of privately-owned waste and recycling receptacles in the right-of-way; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 10-704 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\n* * *\n\n§ 10-704. Litter on Sidewalks.\n\n* * *\n\n{+(3) The Department may enter into an agreement with an owner or person in control of private property not covered by subsection (2) above for the placement of waste and recycling receptacles in the right-of-way abutting such property, including such requirements as the Department may determine will promote safe, clear passage and clean streets, upon a determination by the Department that such an agreement will be in the best interests of the City in maintaining the cleanliness of, and passage through, sidewalks and other portions of the right-of-way.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "89f29230e4f088eed99f984a72108df036905d387056c56dfc70c8f56e4a2c38"
+}

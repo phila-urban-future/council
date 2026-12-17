@@ -1,0 +1,35 @@
+{
+ "file_number": "150749",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled \"Health Code,\" by amending Section 6-503, entitled \"Licenses and Permits,\" by adding certain conditions for food establishments to obtain a license; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2480245&GUID=C95B468F-12FE-48CD-8798-CCE786C7E9CB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15074901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4187764&GUID=E32E01C7-B37D-45D0-A177-A05F56EC445A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-503"
+ ],
+ "sections_cited": [
+  "14-601"
+ ],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 6 of The Philadelphia Code, entitled \"Health Code,\" by amending Section 6-503, entitled \"Licenses and Permits,\" by adding certain conditions for food establishments to obtain a license; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE.\n\n* * *\n\nCHAPTER 6-500. ADMINISTRATIVE PROVISIONS.\n\n* * *\n\n§ 6-503. Licenses and Permits.\n\n(1) Issuance and Conditions.\n\n(a) All applications for any license required by this Title shall be made to the Department of Licenses and Inspections.\n\n(b) The Board shall set by regulation the requirements and standards to be met by applicants for licenses and the Department shall certify them to the Department of Licenses and Inspections.\n\n(c) The Department of Licenses and Inspections shall not issue any license unless:\n\n(.1) the fee prescribed by this Title is paid;\n\n(.2) such information or records as this Title may require are furnished;\n\n(.3) such inspections as may be required by this Title have been made;\n\n(.4) the person applying therefor and the establishment or food for which such license is sought complies in every respect with this Title and the requirements and standards required by the Board, as certified by the Department [.] ; and\n\n(.5) in the case of food establishments with permanent locations, the person applying for the license: (i) indicates on the application whether the establishment is a prepared food shop, take-out restaurant, or sit-down restaurant, as defined in Section 14-601(7) of the Zoning Code; and (ii) has obtained the proper use registration permit from the Department of Licenses and Inspections.\n\n(d) All licenses shall:\n\n(.1) remain in force for one year from the date of issuance, unless sooner revoked as hereafter provided;\n\n(.2) be publicly displayed in a conspicuous place within the establishment where the activity or act licensed is principally conducted;\n\n(.3) be non-assignable and non-transferable;\n\n(.4) be conditioned upon continued compliance with this Title and the Regulations of the Board issued under it.\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n__________________________________\nExplanation:\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "757635f5d0fdfde6b23a45e9aa54338a193fa9414b819185f371997f4b3f936f"
+}

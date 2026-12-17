@@ -1,0 +1,30 @@
+{
+ "file_number": "120783",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" to establish a towing zone location on Midvale Avenue; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236767&GUID=01A75721-42D7-4A7B-8C3E-84943E9776E7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12078300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203152&GUID=ABB456D5-2A14-4D34-A3AF-F7B7F938D50D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-2409"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, entitled Traffic Code, to establish a towing zone location on Midvale Avenue; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-2409. Towing Zone Locations and Hours.\n\r\n\n\r\n\n(4) At all hours:\n\r\n\n\r\n\n{+Midvale Avenue, Kelly Drive to Ridge Avenue, both sides+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective 30 days after becoming law.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9cefd43a528c08bcc42fd03700f192093cdef0af871f0cbfe6897c4af4610eec"
+}

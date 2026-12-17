@@ -1,0 +1,32 @@
+{
+ "file_number": "250069",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/6/2025",
+ "title": "Establishing parking regulations in the vicinity of Wildey Street between Columbia Avenue and Earl Street; Dunton Street between Wildey Street and Girard Avenue; Earl Street between Girard Avenue and Wildey Street; S. 7th Street between Johnston Street and Bigler Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7131045&GUID=67061E98-74DF-4689-BD4E-5CC3D94F922A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25006900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13756377&GUID=C34DF19C-B106-4E9B-B261-D1570673B90C"
+  },
+  {
+   "name": "CertifiedCopy25006900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13948740&GUID=32F26796-4B99-48C9-ACA2-CA1F132FDF0D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of Wildey Street between Columbia Avenue and Earl Street; Dunton Street between Wildey Street and Girard Avenue; Earl Street between Girard Avenue and Wildey Street; S. 7th Street between Johnston Street and Bigler Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 8:00PM\n\nMonday - Sunday\n\nExcept RPP# 10\n\nWildey street, both sides, Columbia Avenue to Earl Street.\n\nSection 2. The following parking regulation is hereby established.\n\nThree Hour Parking\n\n8:00 AM - 10:00PM\n\nMonday - Sunday\n\nExcept RPP# 10\n\nDunton street, east side, Wildey street to Girard Avenue.\n\nSection 3. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 10/25\n\nEarl street, east side, Girard Avenue to Wildey Street\n\nSection 4. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP# 29\n\nS. 7th Street, both sides, Johnston Street to Bigler Street\n\nThis ordinance is approved as to form\n\n_________________________\n\nDate: ______________\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ba15ce050822d876b1b51453596910a9770c4d40d2345e632d108831f0a57944"
+}

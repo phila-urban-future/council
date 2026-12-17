@@ -1,0 +1,28 @@
+{
+ "file_number": "161009",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Bill No. 160170 (approved June 20, 2016), entitled \"An Ordinance to adopt a Capital Program for the six Fiscal Years 2017-2022 inclusive,\" by adding, revising, and/or removing certain projects, amounts and sources, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2892210&GUID=9B9E3B8F-A7BA-4687-82B3-C361810BCF62&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16100900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4803145&GUID=44B79F77-CE7D-4420-8851-9AE1646E40D6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 3,
+ "italic_runs": 1,
+ "strike_runs": 3,
+ "markup": "Title\n\nAmending Bill No. 160170 (approved June 20, 2016), entitled “An Ordinance to adopt a Capital Program for the six Fiscal Years 2017-2022 inclusive,” by adding, revising, and/or removing certain projects, amounts and sources, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of Bill No. 160170 (approved June 20, 2016) is hereby amended to read as follows (matter added by amendment is in bold; matter deleted by amendment is in [-strikeout-]):\n\nSECTION 1. A Capital Program for the six Fiscal Years 2017 to 2022, inclusive, totaling nine billion three hundred [-thirty-five-] thirty-six million five hundred fifty-four thousand and two hundred and four dollars [-($ 9,335,554,204)-] ($ 9,336,554,204) in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\nSECTION 2. Exhibit A of Bill No. 160170 (approved June 20, 2016) is hereby amended to incorporate the following changes:\n\n1. Under the “FREE LIBRARY” category, immediately after the “Rebuilding Community Infrastructure” project, insert a new project with the following attributes:\n\nProject Id: 52A1\n\nBudget Year: 2017\n\nProject Name: Free Library Improvements\n\nFunding Source: GO\n\nColumn: 2017\n\nAmount: 1,000,000\n\n2. Conform all subtotals and totals shown in Exhibit “A” to reflect the increased and additional appropriation set forth in this amendment.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f70f69d6bb2b03c7cb865320ee2b37287b27593b1e2ebd65a34fea580761c9b3"
+}

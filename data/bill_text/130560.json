@@ -1,0 +1,31 @@
+{
+ "file_number": "130560",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 14-1000 of The Philadelphia Code, entitled \"Historic Preservation,\" by expanding the jurisdiction of the Historical Commission over sites within historic districts that were undeveloped at the time of designation of the districts and making conforming amendments to other sections of Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1448356&GUID=3FB74C9C-C245-4BAA-98A9-2E6B6EF4A894&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13056000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2549394&GUID=710803F2-66F5-4A28-852F-6646536C234B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1003",
+  "14-1005"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 4,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 14-1000 of The Philadelphia Code, entitled Historic Preservation, by expanding the jurisdiction of the Historical Commission over sites within historic districts that were undeveloped at the time of designation of the districts and making conforming amendments to other sections of Title 14 of The Philadelphia Code, entitled Zoning and Planning, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1000. HISTORIC PRESERVATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-1003. Historical Commission.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Powers and Duties.\n\r\n\n\r\n\nThe powers and duties of the Philadelphia Historical Commission shall be as follows:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(f) Review and [comment] {+act+} upon all applications for building permits to construct buildings, structures, or objects within historic districts, pursuant to § 14-1005;\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-1005. Regulation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(4) Comment Review.\n\r\n\n\r\n\nThe Historical Commission's scope of review of applications for building permits for construction, as defined herein, shall be limited to a 45-day period of comment.]\n\r\n\n\r\n\n[(5)] {+(4)+} * * *\n\r\n\n\r\n\n[(6)] {+(5)+} * * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n_________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b70d7edfada8ae80622e60ae01470dfbe208f025261e801ec13606c3ecd36dd3"
+}

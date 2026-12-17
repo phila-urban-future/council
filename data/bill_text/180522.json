@@ -1,0 +1,33 @@
+{
+ "file_number": "180522",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-631 of The Philadelphia Code, entitled \"Tobacco Retailer Permit,\" by limiting the power of the Board of Health to regulate the transferability of current permits and the locations of current Tobacco Retailers, and by removing the transfer restrictions of Section 9-631(2)(d), under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3506541&GUID=31A8737C-3189-4D6E-94B5-0902992ED365&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 18052201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6818502&GUID=27B109D0-2506-4497-A6B3-A17C5EFAD4D4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-631"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-631 of The Philadelphia Code, entitled “Tobacco Retailer Permit,” by limiting the power of the Board of Health to regulate the transferability of current permits and the locations of current Tobacco Retailers, and by removing the transfer restrictions of Section 9-631(2)(d), under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-631 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-631. Tobacco Retailer Permit.\n\n* * *\n\n(2) Tobacco Retailer Permit Required.\n\n(a) No person shall act as a Tobacco Retailer without a current Tobacco Retailer Permit for each location where the person engages in Tobacco Retailing. Acting as a Tobacco Retailer without a permit is hereby declared a nuisance as a matter of law.\n\n(b) Each Tobacco Retailer shall prominently display the Tobacco Retailer Permit at each location where the person engages in Tobacco Retailing.\n\n(c) A Tobacco Retailer Permit shall be issued to an applicant if, in addition to any other applicable requirement, all of the following requirements are met:\n\n(.1) If the applicant is an individual, such applicant is at least eighteen (18) years of age.\n\n(.2) The applicant has provided all material information required by the application.\n\n(.3) The applicant has not made any material false statement in the application.\n\n(.4) The applicant currently maintains a valid cigarette retailer license from the Pennsylvania Department of Revenue, if required.\n\n(.5) The applicant currently maintains a valid commercial activity license and any license or permit required under this Title.\n\n(.6) The location for which the Tobacco Retailer Permit is sought is fixed, and not mobile.\n\n(.7) Any other requirement adopted by the Board of Health which the Board deems appropriate for the protection of public health.\n\n{+(.8) Notwithstanding any regulation adopted by the Board of Health, a lawful purchaser or transferee of a location for which the business owner held a Tobacco Retailer Permit as of December 12, 2016, may obtain a Tobacco Retailer Permit for that location, provided such purchaser or transferee applies for the permit within six (6) months following the sale or disposition of the location, and satisfies all requirements of this Section 9-631 and all sections of the Board of Health Regulation Relating to Tobacco Retailing (effective December 27, 2016), other than Sections 2(a) and 2(b).+}\n\n(d) A Tobacco Retailer Permit is valid for one person at one location and may not be transferred from one person to another or from one location to another[.]{+; provided, however, as long as all other requirements of this Section 9-631 and all requirements adopted by the Board of Health are satisfied, including payment of the fee required by Section 9-631(4) and Section 4 of the Board of Health Regulation, a Tobacco Retailer may transfer the retailer’s Tobacco Retailer Permit for one location to another location operated by that Tobacco Retailer.+} A new Tobacco Retailer Permit is required whenever a Tobacco Retailer changes location or transfers ownership, {+provided, however, that a location for which a Tobacco Retailer held a Tobacco Retailer Permit on December 12, 2016 may be sold or transferred no more than two times within a ten (10)-year period, and the new owner may obtain a tobacco permit for that location if such owner satisfies all of the requirements of this Section 9-631 and all requirements adopted by the Board of Health.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f8e7c7c352fda886b2f763b536fae4117948e2359c612ece0bfe3dc607b4fdcd"
+}

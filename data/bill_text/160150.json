@@ -1,0 +1,28 @@
+{
+ "file_number": "160150",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/17/2016",
+ "title": "Authorizing transfers in appropriations for Fiscal Year 2016 within the General Fund relating to the Council.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2577790&GUID=B6B48DC5-02B0-4760-9928-301DEFC103EE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16015000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4367113&GUID=6006A1AC-80B6-46C4-9552-358C25705F70"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing transfers in appropriations for Fiscal Year 2016 within the General Fund relating to the Council.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Director of Finance is hereby authorized to make the following transfers in appropriations for Fiscal Year 2016 within the General Fund:\n\nFROM:\n\n2.1 THE COUNCIL\n\nPersonal Services $ 125,000\n\nTotal $ 125,000\n\nTotal “FROM” Section $ 125,000\n\nTO:\n\n2.1 THE COUNCIL\n\nPurchase of Services $125,000\n\nTotal $125,000\n\nTotal “TO” Section $125,000\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5d40a82dc76c1ef8cd8ddd915afdebe37335633018232af9a769c0e378d0b26b"
+}

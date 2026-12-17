@@ -1,0 +1,32 @@
+{
+ "file_number": "060336",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2006",
+ "title": "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate 1213-19 S. 15th Street in the City of Philadelphia, for further conveyance at less than fair market value.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230409&GUID=9B5AFD86-2B3A-4EE3-98AE-284ADBF1D840&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06033600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194646&GUID=9EAA148B-B19E-444F-AD50-1CD3E315BEFF"
+  },
+  {
+   "name": "CertifiedCopy06033600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195511&GUID=5C31A708-EC92-40F8-8B45-9394631C5FD9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate 1213-19 S. 15th Street in the City of Philadelphia, for further conveyance at less than fair market value.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development for nominal consideration, a deed conveying fee simple title to a certain lot or piece of City-owned land, with the buildings and improvements thereon erected, if any, situate 1213-19 S. 15th Street, for further conveyance at less than fair market value.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate the Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interest of the City.\n\r\n\n\r\n\nSECTION 3. Net proceeds from the sale of this property shall be deposited in the City's General Fund.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "646ed7c99d97be0e3701bb7015ad03edf851a60c0e4590ed09a0ebcf9d1e0e71"
+}

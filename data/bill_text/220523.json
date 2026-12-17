@@ -1,0 +1,38 @@
+{
+ "file_number": "220523",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Amending Section 12-903 of The Philadelphia Code, entitled “Stopping, Standing, or Parking Prohibited at Certain Times,” to provide for regulation of such activity along Washington Avenue in the City of Philadelphia, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663709&GUID=6F9C41D1-E78D-46C7-A574-74726D346487&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L220523 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10925148&GUID=2EB8893A-FC83-4AD2-9D6D-F88950EB5281"
+  },
+  {
+   "name": "Bill No. 22052300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10925384&GUID=155F1B53-BDE4-4329-8337-A8EDD81D0A78"
+  },
+  {
+   "name": "CertifiedCopy22052300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11266809&GUID=C6DA4116-4CCE-4608-B07D-C0A7567F977F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-903"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-903 of The Philadelphia Code, entitled “Stopping, Standing, or Parking Prohibited at Certain Times,” to provide for regulation of such activity along Washington Avenue in the City of Philadelphia, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\n* * *\n\n§ 12-903. Stopping, Standing, or Parking Prohibited at Certain Times.\n\n* * *\n\n{+<javascript:void(0)>(7) The Department is authorized to establish and revise by regulation restrictions and limitations on standing, stopping, and parking along the north side of Washington Avenue from Delaware Avenue to 11th Street, and along the south side of Washington Avenue from Delaware Avenue to Broad Street. Such regulation shall incorporate analysis of traffic data collected along and parallel to Washington Avenue one (1) year, and again two (2) years, after project completion.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEXHIBIT A\n\nEnd",
+ "certified_version": "0",
+ "sha256": "71348a26e738a921929f08cb710a70b38920f21f3c453feb68a63f7e59f2e57d"
+}

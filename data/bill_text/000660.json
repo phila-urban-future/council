@@ -1,0 +1,30 @@
+{
+ "file_number": "000660",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2000",
+ "title": "Amending Section 11-506 of The Philadelphia Code, entitled \"Alleys, Driveways, and Retaining Walls,\" by providing additional methods by which the City may pay contractors the City hires to pave or repave alleys or driveways or to construct or reconstruct retaining walls pursuant to orders to abate nuisances, and by providing a maximum amount that property owners may be assessed for the costs of such work; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225098&GUID=37C12F59-9E0D-4A44-8492-3307F397DE2B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00066000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198360&GUID=B3160C0D-F585-417F-A8AE-9F3E2B79B009"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-506"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 5,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 11-506 of The Philadelphia Code, entitled “Alleys, Driveways, and Retaining Walls,” by providing additional methods by which the City may pay contractors the City hires to pave or repave alleys or driveways or to construct or reconstruct retaining walls pursuant to orders to abate nuisances, and by providing a maximum amount that property owners may be assessed for the costs of such work; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 11-506 of The Philadelphia Code is hereby amended to read as follows:\n\n§11-506. Alleys, Driveways, and Retaining Walls.\n\n(1) Upon completion of the paving or repaving of any alley or driveway or the construction or reconstruction of any retaining wall pursuant to an order to abate a nuisance, the surveyor of the district in which the work is located shall compute the cost thereof in accordance with the provisions of the contract.\n\n(2) [He] {+The surveyor+} shall assess the cost against the properties abutting on, having the use of, or actually using the alley, driveway, or retaining wall, in the names of the registered owners, {+provided that such assessments shall not exceed fifty dollars ($50) per assessable linear foot for each alley or driveway that is paved or repaved and for each retaining wall that is constructed or reconstructed+}, and the bills shall be returned in duplicate to the Department of Streets.\n\n(3) The bills [shall] {+may+} be endorsed by the Department of Streets in favor of the contractor and delivered to [him] {+the contractor+} in lieu of cash, [unless otherwise provided by ordinance] {+if the contract so provides+}.\n\n(4) One copy of each {+bill+} shall be served upon the registered owner of the property, or if [he] {+the owner+} cannot be found it shall be left upon the premises.\n\n(5) If the bill is not paid within 30 days from its service upon the owner of the property, a lien for the amount of the bill together with a penalty of 6% may be filed in the proper court against the property and the owner.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "65d37580d14dabee7a1129517f9d936d3c46ead92410f2db4ddf6bc2d3e3d9af"
+}

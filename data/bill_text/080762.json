@@ -1,0 +1,30 @@
+{
+ "file_number": "080762",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1402 of The Philadelphia Code, entitled \"Parking in Residential Districts,\" by imposing restrictions on off-street parking in front of residential buildings, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232978&GUID=9155584A-2812-4008-BFFE-68603B107BDF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08076200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197492&GUID=E6B73846-C3DE-4094-A1D4-141861B7479E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1402"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-1402 of The Philadelphia Code, entitled Parking in Residential Districts, by imposing restrictions on off-street parking in front of residential buildings, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-1402 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§ 14-1402. Parking in Residential Districts.\n\r\n\n\r\n\n(5) Location of Parking. Parking structures which are attached to the building in any district shall be governed by the same provisions as the building itself. Open-air parking and parking in detached garage structures shall be governed by the provisions set forth below:\n\r\n\n\r\n\n(a) One-Family and Duplex Dwellings.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.2) Where open air parking is provided:\n\r\n\n\r\n\n(.a) To the rear of the building, it shall be located behind the minimum depth and area required for the rear yard;\n\r\n\n\r\n\n(.b) To the side of the building, the required side yard shall be maintained between such open-air parking and the property line;\n\r\n\n\r\n\n(.c) [In] {+Open air parking shall not be provided in+} front of the building[, it shall be behind the required building set-back line].\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fbf4515c81a07443a92cd9dd9dbc10e02ed614214179f877229da9aba6ea9b6b"
+}

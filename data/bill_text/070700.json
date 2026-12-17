@@ -1,0 +1,28 @@
+{
+ "file_number": "070700",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Colfax Street and Stamford Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231755&GUID=320FB278-BBC1-4A17-95D2-83E34E3E887E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07070000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196478&GUID=F2C7EE92-495D-4A3E-8E83-1CA5CACAE2D2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Colfax Street and Stamford Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Colfax Street and Stamford Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e062d570985d380019209999fc351f080d4c34034553e0fd280cc9efd5341bbd"
+}

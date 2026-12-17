@@ -1,0 +1,28 @@
+{
+ "file_number": "030217",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/15/2003",
+ "title": "Establishing a no truck parking regulation on Whitaker avenue, from Adams avenue to Godfrey avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227074&GUID=73A189E9-A82F-4E8B-B165-280B4910A3BC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03021700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198965&GUID=ECB7B484-E6F3-4EEC-98C7-865A29A8CE56"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Whitaker avenue, from Adams avenue to Godfrey avenue, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING\n\r\n\n\r\n\nWhitaker avenue, from Adams avenue to Godfrey avenue, both sides.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "a12e8c0ef3b8eb283a247a66e4c03e57ed5617b4d82b4f2ce6e9a1ba7447818f"
+}

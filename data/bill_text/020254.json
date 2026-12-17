@@ -1,0 +1,28 @@
+{
+ "file_number": "020254",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2002",
+ "title": "Revising a parking regulation on Norman lane, from Germantown avenue to Crefeld street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226270&GUID=88CDF304-272A-4FBD-9B46-D23ADF457F2C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02025400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198700&GUID=C80338A5-FCEE-431C-BA33-1E647BDAFE70"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising a parking regulation on Norman lane, from Germantown avenue to Crefeld street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby terminated:\n\r\n\n\r\n\nPARKING PERMITTED\n\r\n\n\r\n\n8:00 A.M. to 4:00 P.M.\n\r\n\n\r\n\nNorman lane, from Germantown avenue to Crefeld street.\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nNO PARKING IN THIS STREET\n\r\n\n\r\n\nNorman lane, from Germantown avenue to Crefeld street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ca77d5aa2d264b8330a9e778db4a96acaca2750ea1f0734b05cda2f9d3a5d697"
+}

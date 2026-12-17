@@ -1,0 +1,28 @@
+{
+ "file_number": "050680",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2005",
+ "title": "Establishing a parking regulation on Lawrence street, both sides, Vine street to Wood street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229508&GUID=FD43B0C4-B5E1-471F-B8AC-3F194B839142&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05068000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194176&GUID=B884AC24-AD89-49F7-998A-461F545ED762"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Lawrence street, both sides, Vine street to Wood street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nLawrence street, both sides, Vine street to Wood street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1fb20f8587f11ebe774c50686b13fcabd8c0aa3d9eff2d0feb5d18cd083812ad"
+}

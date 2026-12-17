@@ -1,0 +1,30 @@
+{
+ "file_number": "210640",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to the Philadelphia Home Rule Charter relating to the hiring of local residents under public works contracts with the City; and providing for the submission of the amendment to the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5007834&GUID=FE581FDB-546F-425E-B4F0-18C1DCA4C07F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 21064000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9550351&GUID=CED302B9-123B-42C8-AAA3-E3FDFDB0B4EE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "8-200"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 1,
+ "markup": "Title\n\nProposing an amendment to the Philadelphia Home Rule Charter relating to the hiring of local residents under public works contracts with the City; and providing for the submission of the amendment to the electors of Philadelphia.\n\nBody\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (Act of April 21, 1949, P.L. 665, § 6, 53 P.S. § 13106), an amendment to The Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; and\n\nWHEREAS, City Council, by the adoption of this Resolution, proposes amendments to the Philadelphia Home Rule Charter relating to competitive bidding requirements; now, therefore, be it\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to The Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance.\n\nNote:\n\n{+Italics+} indicates matter added by this amendment.\n\n[-Strikethrough-] indicates matter deleted by this amendment.\n\nARTICLE IV\n\nEXECUTIVE AND ADMINISTRATIVE BRANCH POWERS AND DUTIES\n\nThe Mayor, The City Representative and Departments,\n\nBoards and Commissions under the Mayor\n\n* * *\n\nARTICLE VIII PROVISIONS OF GENERAL APPLICATION\n\n* * *\n\nCHAPTER 2 CONTRACTS, PROCUREMENT, PROPERTY AND RECORDS\n\n§8-200. Contracts.\n\n* * *\n\n(2) Except as authorized by Section 8-200(2.1) and 8-200(4), if any purchase or contract required to be awarded to the lowest responsible bidder involves an expenditure of more than seventy-five thousand dollars ($75,000), which amount shall be adjusted every fiscal year as rounded to the nearest one thousand dollars ($1,000) to reflect the percentage change in the most recently published Consumer Price Index for All Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, United States Department of Labor, Bureau of Labor Statistics, the following procedure shall be applicable:\n\n* * *\n\n(b) After the time specified for bid closing, bids shall publicly be opened and tabulated in the presence of a representative of the City Controller. At its discretion, and in lieu of sealed bids, the Department may provide for competitive electronic auction bidding under which (i) bids are submitted electronically at the time and in the manner designated in the invitation to bid; (ii) during the auction, only such information regarding the prices bid as the Department determines is likely to result in the lowest price to the City is disclosed to other bidders; (iii) bidders have the opportunity to reduce their prices during the auction; and (iv) at the conclusion of the auction, the name of each bidder and the lowest price it submitted are made available for public inspection. Whether or not the Department utilizes competitive electronic auction bidding, the Department may reject all bids if it shall deem it in the interest of the City so to do. Otherwise the contract shall be awarded to the lowest responsible bidder.\n\n{+(b.1) No bidder on any contract for construction, alterations, repairs or maintenance that involves an expenditure of more than one hundred thousand dollars ($100,000.00), which amount shall be adjusted annually in the manner set forth in paragraph (2), shall be deemed a responsible bidder unless such bidder certifies and commits contractually, in such manner as may be determined by the Department, that at least fifty percent of the individuals who perform a substantial portion of work on the covered contract will be residents of Philadelphia.+}\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "584c9617b09e8fc3089bc7745f6715e6aeaec8c4cc2425f8ee0907bc4fe89e45"
+}

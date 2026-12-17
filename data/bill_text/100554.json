@@ -1,0 +1,33 @@
+{
+ "file_number": "100554",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/28/2010",
+ "title": "To amend the Institutional Development District Master Plan of the Aria Health System-Torresdale Campus (formerly Frankford Hospital), located at 10800 Knights Road, by allowing for the construction of a new building addition for use as a parking garage.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234697&GUID=F5A4A817-767C-4042-ADA6-A845E0F64D56&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10055401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201575&GUID=E3079369-D45C-4312-B133-6208E1BD1F3B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1107"
+ ],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of the Aria Health System-Torresdale Campus (formerly Frankford Hospital), located at 10800 Knights Road, by allowing for the construction of a new building addition for use as a parking garage.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-1107(c) of The Philadelphia Code, The Institutional Development District Master Plan of the Aria Health System - Torresdale Campus (formerly Frankford Hospital) is hereby amended by allowing for the construction of a four-story addition to be used as a parking garage, as set forth in attached Exhibit A, on file with the Chief Clerk's Office.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n[Note: Exhibits to this Bill are on file in the Office of the Chief Clerk.]\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7c22804db4e75c112a15768e6ef4327ae7256fa124dfe4cb1f0507de9047c8cd"
+}

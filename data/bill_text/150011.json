@@ -1,0 +1,33 @@
+{
+ "file_number": "150011",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/5/2015",
+ "title": "Amending Section 9-3402 of The Philadelphia Code, entitled \"Benchmarking Energy and Water Use\", to expand the buildings for which the benchmarking and reporting of energy and water usage data is required, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2141913&GUID=3D6129FB-9344-400B-9452-C6A236FEF9D5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15001101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3667233&GUID=B685E00B-A727-47BA-A5E3-C04C364B065E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3402"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAmending Section 9-3402 of The Philadelphia Code, entitled Benchmarking Energy and Water Use, to expand the buildings for which the benchmarking and reporting of energy and water usage data is required, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-3402 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-3400. ENERGY CONSERVATION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-3402. Benchmarking Energy and Water Use.\n\r\n\n\r\n\n(1) Definitions. As used in this Section, the following terms shall have the following meanings:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCovered Building. [Either of the following:\n\r\n\n\r\n\n(i) Any commercial building with indoor floor space of 50,000 square feet or more.\n\r\n\n\r\n\n(ii) All commercial portions of any mixed-use building where a total of at least 50,000 square feet of indoor floor space is devoted to any commercial use.] {+Any building with indoor floor space of 50,000 square feet or more, except such buildings as the Office of Sustainability shall exempt by regulation.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect on July 1st, 2015.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n4",
+ "certified_version": "",
+ "sha256": "cfa0e11c378c6cbf6c10276b3ed96b963aac5b18a34a930d39f7fe6f1d522734"
+}

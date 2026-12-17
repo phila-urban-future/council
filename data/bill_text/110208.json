@@ -1,0 +1,28 @@
+{
+ "file_number": "110208",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on the 5700 to 6300 blocks of Hasbrook avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235244&GUID=6FB0B710-FCEC-40C0-8189-53848630354C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11020800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201823&GUID=CF38C728-35E0-489C-BA0B-7562654C992B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on the 5700 to 6300 blocks of Hasbrook avenue, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nNO TRUCK PARKING\n\r\n\n\r\n\nThe 5700 to 6300 blocks of Hasbrook avenue, both sides.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "dc17454de0a1318058faff9ef68b88f2b82a5f8fc9e03d7a74994ef4144ea65c"
+}

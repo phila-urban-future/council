@@ -1,0 +1,32 @@
+{
+ "file_number": "230155",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Establishing parking regulations in the vicinity of: Daly street and S. 8th street; Emily street and S. 6th street; McKean street and S. 6th street to S. 9th street; Mifflin street and S. 7th street; Warnock street and McKean street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048737&GUID=0E69D9B6-1155-4060-A162-16731654FB5F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23015500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11698905&GUID=EB7FDC74-B349-471D-90D3-8541A91F1A8E"
+  },
+  {
+   "name": "CertifiedCopy23015500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11900198&GUID=ADE03131-56E4-42F8-8A64-FC93A40FD546"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Daly street and S. 8th street; Emily street and S. 6th street; McKean street and S. 6th street to S. 9th street; Mifflin street and S. 7th street; Warnock street and McKean street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 7:00 PM\n\nMonday - Sunday\n\nExcept RPP#24\n\nDaly street, south side, S. 8th street to S. 7th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#24\n\nEmily street, south side, S. 6th street to S. 7th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nSunday - Friday\n\n6:00 PM - 12:00 AM\n\nSaturday\n\nExcept RPP#24/34\n\nMcKean street, both sides, S. 6th street to S. 7th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#24\n\nMcKean street, both sides, S. 7th street to S. 8th street\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#24\n\nMcKean street, both sides, S. 8th street to S. 9th street\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n12:00 PM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#24\n\nMifflin street, both sides, S. 7th street to S. 8th street\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 10:00 PM\n\nMonday - Friday\n\nExcept RPP#24\n\nWarnock street, west side, McKean street to Mifflin street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "e315bfe8f6c4e055b0735eb0b0130f4d317a1512d339bac561f65609207a4cca"
+}

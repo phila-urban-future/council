@@ -1,0 +1,28 @@
+{
+ "file_number": "150743",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Establishing a no truck parking regulation on West Chelten Avenue, between North Sixth Street and North Fifth Street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2480220&GUID=FC9C3E2D-7FC3-4F98-8A81-0F80AC060F7B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15074300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4187609&GUID=CF6BF09D-6C55-43FF-8245-18D4459B61CE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on West Chelten Avenue, between North Sixth Street and North Fifth Street, both sides.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\n{+NO TRUCK PARKING ANYTIME+}\n\n{+West Chelten Avenue, between North Sixth Street and North Fifth Street, both sides.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "74d1ccda7ef89bdad3b1ce78e69e8c1bbc0fb5f20314d29c3035a364b87038df"
+}

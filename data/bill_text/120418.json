@@ -1,0 +1,34 @@
+{
+ "file_number": "120418",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 84th Street, Lindbergh Boulevard and Mario Lanza Boulevard.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236394&GUID=CC2A74FB-D43C-4FC8-A57B-3EBFAB06D818&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "120418 - Eastwick rezoning bill maps.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202804&GUID=51A3454B-53CE-438D-A28F-6B589FE8528E"
+  },
+  {
+   "name": "Bill No. 12041800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202812&GUID=1CCAAD28-14DD-4812-AD9C-7BC77A409A7D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 84th Street, Lindbergh Boulevard and Mario Lanza Boulevard.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land located within an area bounded by 84th Street, Lindbergh Boulevard and Mario Lanza Boulevard from the existing zoning designations indicated on Map A set forth below, to the zoning designations indicated on Map B set forth below.\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9f4d5fc7dcbf81d9b8554a0ad0bba119f866d927cce7aa2ac8b1cd04be0679bf"
+}

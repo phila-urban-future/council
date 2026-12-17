@@ -1,0 +1,33 @@
+{
+ "file_number": "200616",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2020",
+ "title": "Amending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to address matters related to the landlord and tenant relationship during the novel coronavirus of 2019 pandemic, including but not limited to periods of applicability of various provisions, such as the applicable period of the eviction diversion program, and time frames applicable to qualification for certain provisions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4694010&GUID=8310A361-A26F-470B-860C-F681FBC632F8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20061601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9079425&GUID=EE56B54D-8736-4460-88A1-37D2706AC3E5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-809"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 7,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to address matters related to the landlord and tenant relationship during the novel coronavirus of 2019 pandemic, including but not limited to periods of applicability of various provisions, such as the applicable period of the eviction diversion program, and time frames applicable to qualification for certain provisions, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-800 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-800. LANDLORD AND TENANT\n\n* * *\n\n§ 9-809. COVID-19 Emergency Housing Protections.\n\n* * *\n\n(1) Definitions. The following definitions apply to this Section 9-809 only:\n\n* * *\n\n(b) COVID-19 emergency period. The period beginning on the date the ordinance adding Section 9-809 to the Code becomes law and ending August 31, 2020.\n\n{+(b.1) COVID-19 inclusive emergency period. The period beginning March 1, 2020 and ending December 31, 2020.+}\n\n(c) COVID-19 financial hardship. A tenant's or tenant's household member's loss of income due to any one or more of the following during the [COVID-19 emergency period or the retroactive emergency period] {+COVID-19 inclusive emergency period+}:\n\n* * *\n\n(5) Eviction Diversion Program\n\n(a) The Commission, or such other City department or office as the Mayor may designate, is authorized to establish a residential eviction diversion program {+to facilitate dispute resolution between landlords and tenants, which may include one or more of the following:+} [consisting of the following:]\n\n(.1) A conciliation conference between a landlord and tenant that has experienced a COVID-19 financial hardship to mediate an agreement for asserted residential lease violations.\n\n(.2) A designated mediator and housing counselor that participates in the conciliation conference.\n\n(.3) A designated housing counselor that engages with the tenant prior to the conciliation conference to educate and discuss available resources.\n\n{+(.4) Any other dispute resolution methods established by the residential eviction diversion program.+}\n\n(b) [Provided that this subsection (5)(b) expires on December 31, 2020, if] [the residential eviction diversion program authorized by this subsection, “Eviction Diversion Program,” is implemented, from the date of such implementation] {+Beginning September 1, 2020, so long as the City is running a eviction diversion program consistent with this Section 9-809(5),+} no landlord shall take steps in furtherance of recovering possession of a residential property occupied by a tenant who has suffered a COVID-19 financial hardship other than providing a notice required under this Section 9-809 {+without first completing the eviction diversion program,+} [without first participating in a conciliation conference, including any requirements set forth in an applicable regulation,] unless one of the following requirements are met:\n\n(.1) Eviction is necessary to cease or prevent an imminent threat of harm by the person being evicted, including physical harm or harassment; or\n\n(.2) The landlord has provided the affected tenants notice of such tenants' rights under this Section 9-809, and how to exercise such rights; [and] {+the landlord has registered with the eviction diversion program; and thirty (30) days has passed both from the date the landlord provided the required notice of tenants’ rights and the landlord properly registered with the eviction diversion program; provided that such landlord shall thereafter continue to participate in the eviction diversion program.+} [has contacted the eviction diversion program to schedule a conciliation conference but the program is unable to offer a date for a conciliation conference within thirty (30) days of the landlord's initial request to schedule; provided that such landlord shall thereafter participate in a conciliation conference when it becomes available, if prior to an eviction judgment being issued.]\n\n{+(.3) This subsection (5)(b) expires on March 31, 2021.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c50041acf5d6eb1a25da3b9ccce0287f57eb37e71983483dff1459bbbfa061ca"
+}

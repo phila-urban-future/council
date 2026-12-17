@@ -1,0 +1,34 @@
+{
+ "file_number": "190135",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/2/2019",
+ "title": "Amending Chapter 19-1400 of The Philadelphia Code, entitled “Realty Transfer Tax,” to clarify the definition of “Value,” under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3873823&GUID=14972CE9-B2D8-45A2-A86E-41D1864B91E1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19013500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7070198&GUID=2BC69B8C-EAEC-4CA3-8E36-2A124FA66F43"
+  },
+  {
+   "name": "CertifiedCopy19013500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7282440&GUID=239F107E-E651-4FCC-B334-CAF84477B195"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1402"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1400 of The Philadelphia Code, entitled “Realty Transfer Tax,” to clarify the definition of “Value,” under certain terms and conditions.\n\nBody\n\nWHEREAS, in Bill No. 160810 (approved Dec. 20, 2016), Council closed a loophole to provide that transfer tax would be paid on the actual value of the real estate held by an acquired real estate company;\n\nWHEREAS, certain taxpayers have contended that Council intended, instead, to {+expand+} such loophole and to allow transfer tax to be paid on a fraction of the actual value of the real estate, in cases where the real estate is acquired subject to a lien;\n\nWHEREAS, the clear intent of the acquired real estate company provisions of the transfer tax law, as well as of Bill No. 160810, is to put taxpayers who sell real estate by means of an acquired real estate company on the same footing as ordinary citizens who sell real estate without such devices; and not to provide such taxpayers a tax advantage that is not available to ordinary citizens;\n\nWHEREAS, Council now wishes to eliminate any manufactured disputes and to clarify its intent; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1400 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 19-1400. REALTY TRANSFER TAX\n\n* * *\n\n§ 19-1402. Definitions.\n\n* * *\n\n(14) Value.\n\n(a) In the case of any bona fide sale of real estate at arm's length for actual monetary worth, the amount of the actual consideration therefor, paid or to be [paid, including liens or other encumbrances thereon existing before the transfer and not removed thereby, whether or not the underlying indebtedness is assumed, and ground rents, or a commensurate part thereof where such liens or other encumbrances and ground rents also encumber or are charged against other real estate:] {+paid;+} Provided, that where such documents to be recorded shall set forth a nominal consideration, the \"value\" thereof shall be determined from the price set forth in or actual consideration for the contract of sale;\n\n* * *\n\n(d) The actual consideration for or actual monetary worth of any executory agreement for the construction of buildings, structures or other permanent improvements to real estate between the grantor and other persons existing before the transfer and not removed thereby or between the grantor, the agent or principal of the grantor or a related corporation, association or partnership and the grantee existing before or effective with the transfer.\n\n(e) In the case of the real estate of an acquired real estate company other than a family farm corporation, the monetary value of the real estate directly or indirectly held by the company. Where the change in ownership is part of a bona fide arm's length sale, there shall be a rebuttable presumption that the monetary value is the actual consideration paid for the company, provided that the taxpayer may rebut that presumption by alternative proof of the actual value of the included real estate.\n\n{+(f) As used in this subsection (14) (“Value”), the term “actual consideration” shall include any liens or other encumbrances on the real estate existing before the transfer and not removed thereby, whether or not the underlying indebtedness is assumed, and ground rents, or a commensurate part thereof where such liens or other encumbrances and ground rents also encumber or are charged against other real estate.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "570293cb0ed2143662a0b395b2686306e6fff0442b0c64130f682988c1a8f470"
+}

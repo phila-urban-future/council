@@ -1,0 +1,30 @@
+{
+ "file_number": "050856",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-605 of The Philadelphia Code, entitled \"Towing,\" by providing that no license to engage in the business of towing vehicles shall be issued to a towing company whose business is located in any political subdivision or state that will not, as a matter of practice or policy, enter into contracts for towing services with any Philadelphia based towing companies; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229684&GUID=78202B1F-AF1E-4ECE-BFD2-268289C4D10E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05085600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193977&GUID=6D584047-FBF0-4C8C-A222-CC8EDBD32FFC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-605"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-605 of The Philadelphia Code, entitled Towing, by providing that no license to engage in the business of towing vehicles shall be issued to a towing company whose business is located in any political subdivision or state that will not, as a matter of practice or policy, enter into contracts for towing services with any Philadelphia based towing companies; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-605 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-605. Towing.\n\r\n\n* * *\n\r\n\n(3) Licenses.\n\r\n\n(a) No person shall engage in the business of towing vehicles unless that person has obtained a license from the Department of Licenses and Inspections.\n\r\n\n(b) No licenses shall be issued to a towing company whose business is located in any political subdivision of any State where the State or political subdivision prohibit the licensure of any Philadelphia based towing company{+, or where the State or political subdivision will not, as a matter of practice or policy, enter into contracts for towing services with any Philadelphia based towing companies+}.\n\r\n\n\r\n\n* * *\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "538fa04dea2ef6f0b21b655620368022911b0bac310d7ef1abb5504b81a57959"
+}

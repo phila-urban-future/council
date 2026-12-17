@@ -1,0 +1,32 @@
+{
+ "file_number": "230404",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Authorizing the Procurement Commissioner to enter into a contract for the construction of a sewer and appurtenant work, required to provide public sewer service, in the 1200 block of North Newkirk Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6203794&GUID=6904CB38-630D-4E9C-BCBB-BBD28C55F51D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23040400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11986107&GUID=8858CAD9-7AE8-43C0-85D0-906E73FDD85A"
+  },
+  {
+   "name": "CertifiedCopy23040400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12194668&GUID=F5F1FE09-A2AD-40D2-822C-36CBE49344C4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Procurement Commissioner to enter into a contract for the construction of a sewer and appurtenant work, required to provide public sewer service, in the 1200 block of North Newkirk Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a public sewer and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewer service, in the following location:\n\nThe 1200 block of North Newkirk Street\n\nEnd",
+ "certified_version": "",
+ "sha256": "af2d475776beccfea7935d8739f1fe376bbada53f343ac8e867119e5f7f79ffb"
+}

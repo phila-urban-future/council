@@ -1,0 +1,39 @@
+{
+ "file_number": "070795",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-600 of The Philadelphia Code, entitled \"Standards of Conduct and Ethics,\" by adding provisions restricting City officers and employees from having certain kinds of outside employment or business interests, under certain terms and conditions, and renumbering.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231850&GUID=A26C56CF-B6EE-4EB7-9D99-4227EE207E44&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07079500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196534&GUID=09DD6853-54D6-4272-82F3-3683CC4F8D54"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-609",
+  "20-610",
+  "20-611",
+  "20-612",
+  "20-613",
+  "20-614",
+  "20-615"
+ ],
+ "sections_cited": [
+  "20-608",
+  "20-616"
+ ],
+ "n_additions": 17,
+ "n_deletions": 7,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 20-600 of The Philadelphia Code, entitled “Standards of Conduct and Ethics,” by adding provisions restricting City officers and employees from having certain kinds of outside employment or business interests, under certain terms and conditions, and renumbering.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 20-600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 20-600. STANDARDS OF CONDUCT AND ETHICS.\n\n* * *\n\n{+§20-609. Outside Employment.+}\n\n{+(1) No Officer or Employee may have another paid position besides his or her City government job, including as attorney, agent, broker, employee, officer, director, trustee, or consultant, whether full-time, part-time, or as an independent contractor, with any Person or Business, or be an officer or director of a Business even if unpaid, if the Officer or Employee knows, or could reasonably learn, that+}\n\n{+(a) the Person or Business has a current contractual relationship with the City or is otherwise currently doing business with the City; or+}\n\n{+(b) the Person or Business has submitted a proposal to the City, is negotiating a proposed Transaction Involving the City, or has otherwise initiated discussions concerning potential business with the City or an application for a grant or benefit from the City.+}\n\n{+(2) The provisions of this Section shall not apply to a teaching position at a high school, college or graduate school, if the following conditions are met:+}\n\n{+(a) for appointed officers and employees, the outside employment is approved in writing by the Officer or Employee’s appointing authority as presenting no conflict with the Officer or Employee’s official duties;+}\n\n{+(b) for elected officers, the officer must disclose the teaching position and announce his or her disqualification from any matter affecting that employer, under the provisions of Code Section 20-608.+}\n\n{+(3) The Board of Ethics shall have authority to grant exceptions to this Section where it is in the interests of the City for a department head to designate a particular employee to serve as an unpaid officer or director of a nonprofit organization that does business with the City.+}\n\n[§20-609] {+§ 20-610.+} Confidential Information\n\n{+* * *+}\n\n[§20-610] {+§ 20-611.+} Statement of Financial interests\n\n* * *\n\n[§ 20-611] {+§20-612.+} Notice to Members of Council, Other City Officers and Employees.\n\n* * *\n\n[§20-612] {+§ 20-613.+} Penalties.\n\n* * *\n\n[§ 20-613] {+§ 20-614.+} Ethics-Related Matters Incorporated as Part of this Chapter.\n\n* * *\n\n[§ 20-614] {+§ 20-615.+} Severability.\n\n* * *\n\n[§ 20-615] {+§ 20-616.+} Repealer.\n\n* * *\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3adef9b8320f617a3dfa6534858f62d3e891577acaef9296a367f2e8c2ba3bf7"
+}

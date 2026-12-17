@@ -1,0 +1,31 @@
+{
+ "file_number": "050861",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2005",
+ "title": "Amending Section 5 of an Ordinance (Bill No.050468) approved June 16, 2005, entitled \"An Ordinance granting permission to Marie Bontigao, owner of Tabula Rasa Café, tenant of the property located at 944 North 2nd Street, Philadelphia, PA, to operate and maintain an open air sidewalk café on the northwest corner of North 2nd Street and Laurel Street, under certain terms and conditions,\" by extending the period for compliance with the authorization conditions therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229689&GUID=3DDDC34D-EC11-404C-B0AB-9711C7CA8CEC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05086101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194342&GUID=0E92FC2F-1712-4093-BFC9-3A83AED04FCB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 5 of an Ordinance (Bill No.050468) approved June 16, 2005, entitled \"An Ordinance granting permission to Marie Bontigao, owner of Tabula Rasa Café, tenant of the property located at 944 North 2nd Street, Philadelphia, PA, to operate and maintain an open air sidewalk café on the northwest corner of North 2nd Street and Laurel Street, under certain terms and conditions,\" by extending the period for compliance with the authorization conditions therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 5 of an Ordinance (Bill No. 050468) approved July 8, 2005, is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 5. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the costs thereof, is paid into the City Treasury within [sixty (60) days] {+two hundred forty (240 days)+} after this Ordinance becomes law.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ac4f8fe89dd09563b979d72426f58f35e366359fc34abd188c7282a37c5b974e"
+}

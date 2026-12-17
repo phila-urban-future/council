@@ -1,0 +1,32 @@
+{
+ "file_number": "210280",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Authorizing the Procurement Commissioner to enter into a contract for the construction of a sewer and appurtenant work, required to provide public sewer service, in the 1600 block of Olive Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4906103&GUID=0AB2924B-2373-4EA2-AA42-379EB52800B8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21028000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9310203&GUID=01356516-96AE-47F0-AE0D-2B0482510480"
+  },
+  {
+   "name": "CertifiedCopy21028000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9673575&GUID=A47F2A1D-794A-4E44-B19A-C8B13315EF5E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Procurement Commissioner to enter into a contract for the construction of a sewer and appurtenant work, required to provide public sewer service, in the 1600 block of Olive Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a public sewer and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewer service, in the following location:\n\nThe 1600 block of Olive Street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "79cb89f826653d667cb03889d34f55bddf284fe70156426a436b4740aff8a830"
+}

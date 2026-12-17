@@ -1,0 +1,28 @@
+{
+ "file_number": "010197",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "12/31/2003",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Thirty-third street and Berks street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225452&GUID=BB9C60B4-0F82-48B7-905A-97954BD60EFE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01019700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199212&GUID=39656FF3-8977-430C-A23C-46CDD3785BBB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Thirty-third street and Berks street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersections in a manner consistent with PennDot regulations:\n\r\n\n\r\n\n(a) Thirty-third street and Berks street\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect thirty (30) days after Final Passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e9cfc4a521505b6501eb687765beb048744e8b500c3b037291e34bcc0557dc59"
+}

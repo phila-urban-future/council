@@ -1,0 +1,35 @@
+{
+ "file_number": "220829-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2022",
+ "title": "Establishing parking regulations in the vicinity of: Columbia avenue and Frankford avenue; Belgrade street and Susquehanna avenue; Belgrade street and Palmer street; Howard street and Thompson street; Howard street and Girard avenue; Oxford street and Frankford avenue; Moyer street and Palmer street; Thompson street and N. 3rd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5873808&GUID=37B60819-FC58-4586-9801-D8A8FF12FD82&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 220829-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11468879&GUID=620A48EA-DF9A-44F3-AEF6-263E995D2ECE"
+  },
+  {
+   "name": "CertifiedCopy220829-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11539934&GUID=02B931D0-D514-4FCC-A725-ECCCB709889F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Columbia avenue and Frankford avenue; Belgrade street and Susquehanna avenue; Belgrade street and Palmer street; Howard street and Thompson street; Howard street and Girard avenue; Oxford street and Frankford avenue; Moyer street and Palmer street; Thompson street and N. 3rd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nColumbia avenue, both sides, Frankford avenue to Belgrade street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 AM - 4:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nBelgrade street, south side, Susquehanna avenue to Norris street\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nBelgrade street, south side, Palmer street to Montgomery avenue.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nHoward street, both sides, Thompson street to Master street\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #25/10\n\nHoward street, both sides, Girard avenue to Thompson street\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nE. Oxford street, south side, Frankford avenue to Belgrade street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #25\n\nMoyer street, both sides, Palmer street to Columbia avenue.\n\nSECTION 8. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Sunday\n\nExcept RPP #25\n\nThompson street, south side, N. 3rd street to N. 4th street.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "de4a266370eda41f5e6a57a36c7155e9bef4ca18ad6e973f9c344dffec55b658"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "100130",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/8/2010",
+ "title": "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development a deed conveying, for nominal consideration, fee simple title to the parcel measuring approximately 58,402 square feet which is located at 5326 Pulaski Avenue at the southwesterly side of Penn Street and Pulaski Avenue, with the buildings and improvements thereon, for further conveyance at nominal consideration.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234272&GUID=24CC5B7A-F1BF-48F8-B1BF-06600DB7E3A2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10013000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201100&GUID=4B667145-6D4A-4D87-9779-3F28B6AC3946"
+  },
+  {
+   "name": "CertifiedCopy10013000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201171&GUID=80C4169A-B2D9-430E-A6EF-D57900B4D552"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development a deed conveying, for nominal consideration, fee simple title to the parcel measuring approximately 58,402 square feet which is located at 5326 Pulaski Avenue at the southwesterly side of Penn Street and Pulaski Avenue, with the buildings and improvements thereon, for further conveyance at nominal consideration.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to the parcel measuring approximately 58,402 square feet which is located at 5326 Pulaski Avenue at the southwesterly side of Penn Street and Pulaski Avenue, with the buildings and improvements thereon, for further conveyance at nominal consideration.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City and carry out the purpose of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5c8e5d09925c3c5144d7963835be96bb86bbb75fde23f24bb1f80972e36f2e51"
+}

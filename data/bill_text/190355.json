@@ -1,0 +1,34 @@
+{
+ "file_number": "190355",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on Richmond Street, from Lewis Street to Berkshire Street; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3936080&GUID=57593F71-E7FE-4867-B2F7-29A5379032F3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19035500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7203018&GUID=729A6BC6-4DEB-43F1-A507-68ADBFEB536E"
+  },
+  {
+   "name": "CertifiedCopy19035500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7519514&GUID=404B7244-123C-4005-96CC-B910D2C96338"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on Richmond Street, from Lewis Street to Berkshire Street; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Richmond Street, both sides, from Lewis Street to Berkshire Street, and the removal of a parking lane on each side of Richmond Street, within the same limits.+}\n\nSECTION 2. All existing parking regulations on the following streets are hereby terminated:\n\nRichmond Street, east and west side, from Lewis Street to Berkshire Street.\n\nSECTION 3. The following parking regulations are hereby established:\n\nNo Stopping Any Time\n\nRichmond Street, east and west sides, from Lewis Street to Berkshire Street.\n\nSECTION 4. Effective date.\n\n(a) Section 1 of this Ordinance shall take effect immediately.\n\n(b) Sections 2 and 3 of this Ordinance shall take effect upon the placement of parking signs after the completion of the PennDOT resurfacing of Richmond Street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "cd61ad4c19774f975b70bcd2379f75cdf41c14f9c6749a36cde912fae802dd0a"
+}

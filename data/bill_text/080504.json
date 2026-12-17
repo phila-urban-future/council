@@ -1,0 +1,28 @@
+{
+ "file_number": "080504",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2008",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Quentin and Salaignac Streets.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232719&GUID=50ADD01B-70E8-4DA7-9246-A68ADDF086D4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08050400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197369&GUID=A48A90BB-674B-4BE4-AE03-DF4A6E7AFC97"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Quentin and Salaignac Streets.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Quentin Street and Salaignac Streets\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0bff10d1cfe5d127c3184fafbf57264e59f9e65de8bd083bf05f04f066dc0480"
+}

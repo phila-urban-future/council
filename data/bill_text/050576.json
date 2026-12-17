@@ -1,0 +1,31 @@
+{
+ "file_number": "050576",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/15/2005",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of The City of Philadelphia, to enter into an agreement to sublease from the Philadelphia Municipal Authority a building located at 6901 Woodland Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229404&GUID=FDEE5481-D77B-44F5-B52C-186346BACBC9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05057601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194188&GUID=39451910-D0BB-49B7-9DB5-CF85005212BD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of The City of Philadelphia, to enter into an agreement to sublease from the Philadelphia Municipal Authority a building located at 6901 Woodland Avenue, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of The City of Philadelphia, is hereby authorized to enter into an agreement, under terms and conditions set forth in Exhibit A attached hereto, to sublease from the Philadelphia Municipal Authority a building located at 6901 Woodland Avenue.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of The City of Philadelphia and carry out the purpose of this Ordinance.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c0ced4691ddb51741e4a1d3c4295cf0008cc15c5dd51e55286cd7faafbbee863"
+}

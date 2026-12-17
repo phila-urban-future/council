@@ -1,0 +1,30 @@
+{
+ "file_number": "070687",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-102 of The Philadelphia Code, entitled \"Definitions,\" by amending the definition of \"Night Club,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231742&GUID=B3DC8FFF-ED0B-494C-B6BA-88FFA59F19A8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07068700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196474&GUID=D27644D5-1958-4B65-84C7-4A244BA85B01"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-102"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-102 of The Philadelphia Code, entitled Definitions, by amending the definition of Night Club, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-102 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§ 14-102. Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(80) Night Club. A use [engaged in the preparation and retail sale of food and/or beverages which includes live entertainment, a disc jockey or a self-contained sound system providing music; with or without amplified sound and which may or may not provide for dancing by guests and patrons;] {+where 50 or more people congregate primarily for any social entertainment purpose as defined by The Philadelphia Building Code, but not including uses that are primarily instructional, rather than for the purpose of entertainment.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\nEnd\n\r\n\n3",
+ "certified_version": "",
+ "sha256": "fd72afb123c510ab93848950973981e6b0a0e13bc5c62592561798fef2c3c2ba"
+}

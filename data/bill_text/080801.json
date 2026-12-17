@@ -1,0 +1,30 @@
+{
+ "file_number": "080801",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by adding a provision requiring the City to receive all payments in electronic form whenever electronic payment is an option, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233017&GUID=B8E90056-262C-45EE-969D-0E19D505F8A1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08080100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197516&GUID=F428EF45-19BD-4D4A-A98D-49451F106D0B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by adding a provision requiring the City to receive all payments in electronic form whenever electronic payment is an option, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-200. CITY FUNDS - DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§19-204. Electronic Deposit.+}\n\r\n\n\r\n\n{+(1) Whenever the City is entitled to receive payment from any party, including, but not limited to, the Commonwealth of Pennsylvania and the federal government, and the City has the option of receiving such payment electronically, the City shall elect to receive such payment electronically.+}\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d4ce111cab37d4d074ad12788dcbd60ee1bbf2367c4e4b1cc4dc0ccc943c0ec2"
+}

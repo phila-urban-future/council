@@ -1,0 +1,32 @@
+{
+ "file_number": "160136",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/17/2016",
+ "title": "Amending Bill No. 150163 (approved June 18, 2015), entitled \"An Ordinance to adopt a Fiscal 2016 Capital Budget,\" by adding and revising certain projects, amounts and sources, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2573588&GUID=AE9D216E-3018-43A3-8AF4-9D82DFBCE104&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "160136 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4254040&GUID=F96FE359-AFB4-4128-8C42-42A2E2D10D4D"
+  },
+  {
+   "name": "CertifiedCopy16013600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4352951&GUID=3BA46FFA-5314-46FA-B61E-90972683BC82"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 4,
+ "italic_runs": 2,
+ "strike_runs": 4,
+ "markup": "Title\n\nAmending Bill No. 150163 (approved June 18, 2015), entitled “An Ordinance to adopt a Fiscal 2016 Capital Budget,” by adding and revising certain projects, amounts and sources, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of Bill No. 150163 (approved June 18, 2015) is hereby amended to read as follows (matter added by amendment is in bold; matter deleted by amendment is in [-strikeout-]):\n\nSECTION 1. A Capital Budget for the Fiscal Year 2016, totaling two billion seven hundred [-three-] six million, nine hundred ninety-one thousand [-(2,703,991,000)-] (2,706,991,000) dollars, is hereby adopted as set forth in the attached Exhibit A.\n\nSECTION 2. Exhibit A of Bill No. 150163 (approved June 18, 2015), is amended to read as follows (matter added by amendment is in {+italics+}; matter deleted by amendment is in [-strikeout-]; matter not shown is not being amended):\n\nEnd",
+ "certified_version": "",
+ "sha256": "2055616c598259ef4f93a0a37084fdb914d93250882a36984c04a9d95c5892a6"
+}

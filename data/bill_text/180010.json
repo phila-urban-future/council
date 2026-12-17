@@ -1,0 +1,32 @@
+{
+ "file_number": "180010",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/3/2018",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Fulton Bank, National Association, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3320208&GUID=06B0738E-3620-42DF-9212-91CFB783DE3A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18001000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6241255&GUID=94158D65-B4A6-4883-ADF3-0E3920304326"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled “City Funds – Deposits, Investments, Disbursements,” by amending Section 19-201, entitled “City Depositories,” by authorizing the City Treasurer to deposit funds in Fulton Bank, National Association, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-201. City Depositories.\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\n* * *\n\n(j) U.S. Bank{+;+}\n\n* * *\n\n{+(l) Fulton Bank, N. A.+}\n\n{+* * *+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e9bead124648926ed457975cb36514144a72f159fd1434f299de8317430f7c23"
+}

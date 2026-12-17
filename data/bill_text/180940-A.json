@@ -1,0 +1,39 @@
+{
+ "file_number": "180940-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2018",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipts Taxes,\" to modify application requirements for commercial activity licenses; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3710540&GUID=4C01AA40-6334-4CE7-8C62-87A7EE2FCCCF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 180940-A02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6827313&GUID=72F75121-6DDA-47B9-B6CA-22573BAF95CD"
+  },
+  {
+   "name": "CertifiedCopy180940-A02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6968151&GUID=E3785798-20DE-4891-8750-37DECD4CDC22"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2601",
+  "19-2602"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 1,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” to modify application requirements for commercial activity licenses; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” is hereby amended as follows:\n\n* * *\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES\n\n* * *\n\n§ 19-2601. Definitions.\n\nIn addition to the definitions provided in the Act of May 30, 1984, P.L. 345, No. 69, known as the First Class City Business Tax Reform Act, and Chapter 19-500 of this Title, the following definitions shall apply:\n\n* * *\n\n{+Equity Interest. A legal or equitable ownership interest in a property or business,+}\n\n{+however designated, including, but not limited to, capital stock, partnership interests, or membership interests.+}\n\n* * *\n\n§ 19-2602. Licenses.\n\n(1) Every person desiring to engage in or to continue to engage in any business within the City of Philadelphia shall, whether or not such person maintains a place of business in the City, prior to engaging in such business, procure a commercial activity license from the Department of Licenses and Inspections. A person exclusively engaged in a hobby or other not-for-profit activity, excluded from the definition of business set forth in § 19-2601, shall not be required to procure or maintain a commercial activity license.\n\n* * *\n\n{+(3) Ownership Information.+}\n\n{+(a) If the person required to procure a license under this Section 19-2602 is not a natural person or a publicly traded corporation, then such person shall submit as part of the application the name and preferred mailing address of each natural person who has an equity interest in such applicant that exceeds one or more of the following, regardless of whether the natural person has a direct equity interest or such natural person’s equity interest is held through one or more tiers of a corporate structure, such as parent-subsidiary structure: (a) forty-nine percent (49%) of the value of such applicant, or (b) forty-nine percent (49%) of the value of the owner of such applicant. If no natural person has such an interest, the application shall identify the name and preferred mailing address of the two natural persons who have the largest equity interest in such applicant.+}\n\n{+(b) Applicants shall have an ongoing obligation to provide accurate and up to date information, and to correct inaccurate information. An applicant shall notify the Department of any changes to the information set forth in an application submitted pursuant to Section 19-2602(3) within ten (10) business days of such change, provided that the Department may rely on the accuracy of the current application on file at a given date.+}\n\n[(3)] {+(3.1)+} * * *\n\n* * *\n\n{+(7) Other Penalties. Knowingly providing false or misleading information regarding those natural persons having an ownership or other equity interest in a property or owner, shall be a Class III offense, and the negligent provision of such false or misleading information shall be a Class II offense. Each day of violation shall constitute a separate offense.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective July 1, 2020.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "1d3924c562baa6d83947b4f507e93e24209690f955040a9f66633b171d5eaead"
+}

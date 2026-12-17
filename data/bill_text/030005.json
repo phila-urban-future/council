@@ -1,0 +1,28 @@
+{
+ "file_number": "030005",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/29/2003",
+ "title": "Amending an ordinance approved May 15, 2002 (Bill No. 020028), relating to the Fiscal 2003 Capital Budget by increasing and adding projects and amounts in certain departments.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226862&GUID=DDB580A6-2506-4906-8B34-8768AC9C87CD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03000500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198903&GUID=F8053C20-EA6A-4B8D-A469-6469DF0E0C52"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Philadelphia City Planning Commission\n\nPrior Year\n\n1998\n\n1999\n\n2000\n\n2001\n\n2002\n\n2003\n\n{+1998-2003+}\n\n$ x 000\n\n$ x 000\n\n$ x 000\n\n$ x 000\n\n$ x 000\n\n$ x 000\n\n$ x 000\n\n$ x 000\n\nTitle\n\nAmending an ordinance approved May 15, 2002 (Bill No. 020028), relating to the Fiscal 2003 Capital Budget by increasing and adding projects and amounts in certain departments.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The ordinance approved May 15, 2002 (Bill No. 020028), relating to the Fiscal 2003 Capital Budget is amended by increasing and adding projects and amounts in certain departments, as follows:\n\n2003\n\n$ x 000\n\nSources of Funds\n\nCity Funds - Tax Supported\n\nCR Operating Revenue\n\n8,791\n\nOther Than City Funds\n\nSB State\n\n2,276\n\nPB Private\n\n50\n\nTOTALS ALL FUNDS\n\n11,117\n\n2003\n\n$ x 000\n\nFree Library\n\n{+Library Facilities+}\n\n55\n\nBranch Libraries – Major Renovations\n\n300\n\n250\n\nS\n\n50\n\nP\n\n{+Library Facilities+}\n\n300\n\n250\n\nS\n\n50\n\nP\n\nFREE LIBRARY OF PHILADELPHIA\n\n300",
+ "certified_version": "",
+ "sha256": "528e943f262475c450bacd8b50dcfc2f10f9da8ab0ff248d7de6a3854c755388"
+}

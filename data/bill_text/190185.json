@@ -1,0 +1,34 @@
+{
+ "file_number": "190185",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Bicycle Lanes,” by authorizing the Department of Streets to designate a bicycle lane and to remove a travel lane on Market Street and on John F. Kennedy Boulevard, all between North 15th Street and North 20th Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3889659&GUID=0B090589-B23D-4872-AD4D-A61A146BD455&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19018500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7102786&GUID=0FF4DA13-1C7B-4D40-8C14-5999792779BD"
+  },
+  {
+   "name": "CertifiedCopy19018500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7514579&GUID=2D1422C2-5D1A-4DF2-9BBA-EA39FC2AD2A4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Bicycle Lanes,” by authorizing the Department of Streets to designate a bicycle lane and to remove a travel lane on Market Street and on John F. Kennedy Boulevard, all between North 15th Street and North 20th Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 12-700. BICYCLE LANES.\n\n§ 12-701. Designation of Bicycle Lanes.\n\n(1) A bicycle lane that requires the removal of a parking lane, a travel lane, or both, may be designated upon a street only when authorized by subsection (2) of this Section.\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(k) Market Street, from North 15th Street to North 20th Street: One eastbound bicycle lane and the removal of one travel lane.+}\n\n{+(l) John F. Kennedy Boulevard, from North 15th Street to North 20th Street: One westbound bicycle lane and the removal of one travel lane.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "83b78042cb32ad6d204de45b19a5d3f8e2c162c190fae3d1cb3d9e7ec179a5d2"
+}

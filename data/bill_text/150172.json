@@ -1,0 +1,30 @@
+{
+ "file_number": "150172",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/16/2015",
+ "title": "Amending Section 12-917 of The Philadelphia Code, entitled \"Valet Parking Zones,\" by revising the boundaries of the Center City valet parking zone, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2237849&GUID=EF24A575-6977-4352-BB2C-1D97A973C1D0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15017200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3741816&GUID=73DD61FE-90E3-4357-9D7A-23858DF979A0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-917"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-917 of The Philadelphia Code, entitled Valet Parking Zones, by revising the boundaries of the Center City valet parking zone, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-917 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 12-917. Valet Parking Zones.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Permit Fees; Renewal Fees.\n\r\n\n\r\n\n(a) In the following areas, the annual permit fee shall be $2500 for each twenty feet of curb space used for the valet parking zone, provided that if the period of use authorized by the permit is for less than four days a week, the annual permit fee shall be $1,500; and provided, further, that if the period of use authorized by the permit does not exceed six consecutive months in a calendar year, then the fee shall be equal to fifty percent of the amount that would otherwise be due:\n\r\n\n\r\n\n(.1) Center City, bounded by Spring Garden street, Bainbridge street, the Schuylkill River and [the Delaware River] {+Christopher Columbus Boulevard, excluding both sides of Christopher Columbus Boulevard+};\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicated matter deleted\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6652d799cda4d699374a354078ca68c7d3112b66a0e70fa937e321bf2d32c089"
+}

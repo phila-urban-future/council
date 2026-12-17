@@ -1,0 +1,32 @@
+{
+ "file_number": "180735",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2018",
+ "title": "Establishing parking regulations in the vicinity of: Christian street and 22nd street; 15th street and Wolf street; Wharton street and 15th street; Pemberton street and 22nd street; Bainbridge street and 26th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678664&GUID=E70E4AB9-10EB-4DA4-A69F-37BEEC357F2D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18073500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6625592&GUID=6DBD7012-F903-4475-B659-884043E7E9CE"
+  },
+  {
+   "name": "CertifiedCopy18073500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6909523&GUID=AA872BBB-FB75-4301-947B-80F625E81FC4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Christian street and 22nd street; 15th street and Wolf street; Wharton street and 15th street; Pemberton street and 22nd street; Bainbridge street and 26th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nChristian street, both sides, 22nd street to 23rd street.\n\nTwo Hour Parking\n\n8:00 AM – 10:00 PM\n\nMonday – Friday\n\nExcept RPP#1\n\nSECTION 2. The following parking regulation is hereby established:\n\n15th street, both sides, Wolf street to Ritner street.\n\nTwo Hour parking\n\n8:00 AM – 10:00 PM\n\nMonday – Saturday\n\nExcept RPP #27\n\nSECTION 3. The following parking regulation is hereby established:\n\nWharton street, both sides, 15th street to Broad street.\n\nTwo Hour parking\n\n8:00 AM – Midnight\n\nMonday – Saturday\n\nExcept RPP #26\n\nSECTION 4. The following parking regulation is hereby established:\n\nPemberton street, south side, 22nd street to 21st street.\n\nTwo Hour parking\n\n8:00 AM – 6:30 PM\n\nMonday – Friday\n\nExcept RPP #1\n\nSECTION 5. The following parking regulation is hereby established:\n\nBainbridge street, both sides, 26th street to 27th street.\n\nTwo Hour Parking\n\n8:00 AM– Midnight\n\nMonday – Sunday\n\nExcept RPP# 1\n\nEnd",
+ "certified_version": "0",
+ "sha256": "45801c29bb60c45d98ff75e9e27ef2de492bd052413b8e0491f434b5d0fb1d15"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "040366",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/3/2004",
+ "title": "Amending Section 10-608 of The Philadelphia Code, which provides for the impoundment of vehicles used in the solicitation of prostitution and related offenses, by also providing for the impoundment of a trailer or other load being towed by a vehicle used in the commission of such offenses, and by adding various enforcement and administrative provisions, including having the Philadelphia Parking Authority act as the towing and storage agent for impounded vehicles and loads; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228091&GUID=D5A0D214-5385-4D5C-8546-244973CF380B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04036600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195113&GUID=F3A93F50-7DDF-4EB0-A399-E7A33446F798"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-608"
+ ],
+ "sections_cited": [
+  "12-2405",
+  "12-2406"
+ ],
+ "n_additions": 7,
+ "n_deletions": 1,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-608 of The Philadelphia Code, which provides for the impoundment of vehicles used in the solicitation of prostitution and related offenses, by also providing for the impoundment of a trailer or other load being towed by a vehicle used in the commission of such offenses, and by adding various enforcement and administrative provisions, including having the Philadelphia Parking Authority act as the towing and storage agent for impounded vehicles and loads; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 10-608 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§10-608. Solicitation of Prostitution.\n\r\n\n{+(a)+} Conduct involving violation of, solicitation to violate, attempt to violate 18 Pa.C.S.A. § 5902 is declared to be prohibited conduct, and any vehicle {+or a trailer or other load being towed by a vehicle (load)+} that is used in the commission of the prohibited conduct is subject to impoundment and a three hundred (300) dollar fine [for] {+that must be paid prior to+} the release of the vehicle {+or load+}. All fines collected shall be used for the enforcement of this provision.\n\r\n\n\r\n\n{+(b) Notice that a vehicle or load has been impounded under this Section shall be sent in accordance with the procedures set forth in §12-2405 of this Code. Recovery of impounded vehicles and loads shall proceed in accordance with §12-2406 of this Code, including the assessment of fees and charges for towing and storage as provided in §12-2406.1. Vehicles and loads not reclaimed may be auctioned in accordance with §12-2405.+}\n\r\n\n\r\n\n{+(c) The Philadelphia Parking Authority shall be the towing and storage agent for vehicles and loads impounded pursuant to this Section, and it shall provide all notices and conduct necessary public auctions pursuant to §12-2405 of this Code. The proceeds of such auctions shall be applied to the payment of fines for violation of this Section and fees and charges assessed for the towing and storage of the vehicle or load.+}\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "55a89df27693a8a7bb5f38713ee8352ab95d84d00b5bd9abf00b3f6b66232e42"
+}

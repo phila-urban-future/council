@@ -1,0 +1,40 @@
+{
+ "file_number": "040904-AAAA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2007",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by adding a new Chapter requiring dentists to post and distribute certain information concerning the use of mercury in dental procedures, and requiring dentists to install systems that permit the recycling of mercury waste; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228630&GUID=7FBD913F-CAA0-4665-8E5D-9CC582AF1F85&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "5",
+ "versions": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy040904-AAAA05.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196895&GUID=61373C9A-94D0-446A-A2D5-750ADDA173F9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3101",
+  "9-3102",
+  "9-3103",
+  "9-3104"
+ ],
+ "sections_cited": [],
+ "n_additions": 17,
+ "n_deletions": 0,
+ "italic_runs": 23,
+ "strike_runs": 1,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, by adding a new Chapter requiring dentists to post and distribute certain information concerning the use of mercury in dental procedures, and requiring dentists to install systems that permit the recycling of mercury waste; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n{+CHAPTER 9-3100. USE OF MERCURY IN DENTISTRY.+}\n\r\n\n{+§9-3101. Definitions. For purposes of this Chapter, the following definitions shall apply:+}\n\r\n\n{+(1) Department. The Department of Public Health.+}\n\r\n\n{+(2) Dental office. Any dental clinic, dental office or dental practice.+}\n\r\n\n{+(3) Dental Amalgam. Dental amalgam is a dental filling material containing a mix of approximately 43 percent to 54 percent mercury with other metals, including silver, copper and tin.+}\n\r\n\n{+§9-3102. Official Dental Amalgam Brochure.+}\n\r\n\n{+(1) Within six (6) months of the effective date of this Chapter:+}\n\r\n\n{+(a) The Board of Health, after consultation with the Philadelphia Dental Society, the New Era Dental Society and Consumers for Dental Choice, shall adopt, by regulation, a brochure+}, {+subject to City Council approval, that explains the potential advantages and disadvantages to oral health, overall human health and the environment of using dental amalgam which contains mercury in dental procedures, describes what alternatives are available to dental amalgam which contains mercury in various dental procedures and what potential advantages and disadvantages are posed by the use of those alternatives, and includes such other information the Board of Health believes will contribute to a patient's ability to make an informed decision when choosing between the use of dental amalgam which contains mercury or an alternative material in a dental procedure, including, but not limited to, information on the durability, cost, aesthetic quality or other characteristics of the dental amalgam which contains mercury and alternative materials; and+}\n\r\n\n{+(b) The Department shall arrange for the publication on the City's official Internet site of a copy of the brochure suitable for downloading and printing by dentists, patients and other interested parties.+}\n\r\n\n{+(2) Within thirty (30) days of the adoption of the regulations required by subsection (1), the Department shall use best efforts to notify, both by published advertisements and by direct mailing, all dental offices located within the City of the adoption of such regulations, how the required brochures may be obtained, and of the requirements of §9-3103, provided that the failure of the Department to notify a dental office shall not be a defense to a violation of §9-3103.+}\n\r\n\n{+§9-3103. Required Distribution.+}\n\r\n\n{+(1) No later than one hundred twenty (120) days after the date the regulations required by §9-3102 are adopted, a dentist who uses dental amalgam which contains mercury in any dental procedure shall provide, at least one time, to each patient a copy of the brochure adopted by such regulations and a statement that shall be signed by both the dentist and the patient, or the patient's representative, stating thatthe brochure has been provided to the patient in accordance with the provisions of this Section.+}\n\r\n\n{+§9-3104. Exemptions.+}\n\r\n\n{+(1) The following dental offices shall be exempt from the requirements of Section 9-3103:+}\n\r\n\n{+(a) Any dental practice limited to oral and maxillofacial surgery, oral medicine, oral pathology, orthodontics, periodontics or radiology.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n__________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted\n\r\n\n{+Italics+} indicate new matter added\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c6394f0840e1ee6b41f22696db7f6b5a3477219960524f98779e0a371cb98ac2"
+}

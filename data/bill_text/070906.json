@@ -1,0 +1,28 @@
+{
+ "file_number": "070906",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2007",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into an agreement to sublease from the Philadelphia Municipal Authority a certain building located at 229 W. Allegheny Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231961&GUID=10C96A26-4A58-42BE-AAD4-3797A133D77E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07090600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196848&GUID=5B3825B4-3CF1-40D8-8137-ADE5135F5CD3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into an agreement to sublease from the Philadelphia Municipal Authority a certain building located at 229 W. Allegheny Avenue, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to enter into an agreement to sublease from the Philadelphia Municipal Authority a building located at 229 W. Allegheny Avenue. The terms of the sublease shall be substantially in accordance with the Term Sheet attached hereto as Exhibit A and incorporated herein by reference.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and carry out the purpose of this Ordinance.",
+ "certified_version": "",
+ "sha256": "f77460ad0cb06c3c7a46f770ae2b6b043e3cbfb81f68ed116a01295f269af052"
+}

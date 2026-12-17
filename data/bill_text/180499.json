@@ -1,0 +1,28 @@
+{
+ "file_number": "180499",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2018",
+ "title": "Authorizing the construction of a sewer and appurtenant work, required to provide public sewer service, in a portion of the 4200 block of Regent Square.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3506377&GUID=228ED1EF-7FCC-4740-B045-7B36973D1C6A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18049900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6362576&GUID=896FD9C4-68AF-41ED-8E3E-DA0E1F9ACE28"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the construction of a sewer and appurtenant work, required to provide public\n\nsewer service, in a portion of the 4200 block of Regent Square.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a public sewer and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewer service, in the following location:\n\nThe 4200 Block of Regent Square\n\nEnd",
+ "certified_version": "",
+ "sha256": "5fbc8102a76d93cd97258ebd32ffcdcacc61f41912f9447f7344ff1f9997878b"
+}

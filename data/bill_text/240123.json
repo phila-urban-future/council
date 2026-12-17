@@ -1,0 +1,39 @@
+{
+ "file_number": "240123",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2024",
+ "title": "Authorizing Pat Olivieri, d/b/a Pat’s King of Steaks, to vend from a location in the right of way adjacent to the Pat’s Steaks location in the vicinity of 9th and Wharton Streets, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6563003&GUID=08E1723B-E2B3-485F-978F-0406EE90798C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24012300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12730495&GUID=081AC10D-B27A-465B-8FCB-3F0E0B214B31"
+  },
+  {
+   "name": "Bill No. 24012301, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12831663&GUID=D6F6E074-3FE0-4545-A7AB-6EDC18C4D76D"
+  },
+  {
+   "name": "CertifiedCopy24012301",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13053860&GUID=6DFBEF07-9D7F-495F-ADFA-14875FB359AC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing Pat Olivieri, d/b/a Pat’s King of Steaks, to vend from a location in the right of way adjacent to the Pat’s Steaks location in the vicinity of 9th and Wharton Streets, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Notwithstanding any provision of Chapter 9-200 of The Philadelphia Code (“Commercial Activities on Streets”) to the contrary, Pat Olivieri, d/b/a Pat’s King of Steaks (“Pat’s Steaks”) is hereby authorized, for a period of six months from the effective date of this ordinance, to conduct vending operations from a food truck or trailer or similar facility located in the roadway in the parking lane on the West side of Passyunk avenue, between 9th street and Wharton street, across the avenue from Pat’s Steaks, provided the traffic lane on such avenue remains unobstructed and such operations are conducted consistent with all applicable requirements pertaining to the business and the sale of prepared food to the public.\n\nSECTION 2. This ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "4a35e17161db76892dd305cd5fa29a105bc60a8a156d966f5252e39a62d36d1d"
+}

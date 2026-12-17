@@ -1,0 +1,31 @@
+{
+ "file_number": "090212",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/21/2009",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2010-2015 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233398&GUID=C7765320-65B7-4F23-AA0A-F58B01ED7AB8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09021201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198012&GUID=1085C67F-5B9D-469F-99DE-D70E3F458CC5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo adopt a Capital Program for the six Fiscal Years 2010-2015 inclusive.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A Capital Program for the six Fiscal Years 2010 to 2015, inclusive, totaling seven billion nine-hundred-fifty-three million eight-hundred-ninety-one thousand (7,953,891,000) dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "34362da525a40d0131f6c0478eefd2158e975bd0945739945d3401017505e10b"
+}

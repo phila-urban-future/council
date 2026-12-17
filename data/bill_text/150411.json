@@ -1,0 +1,28 @@
+{
+ "file_number": "150411",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Establishing a two-way regulation on Callowhill Street, from 2nd Street to Columbus Boulevard.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2272871&GUID=115509C1-548A-439E-AE1B-1331D3BB05CF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15041100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3849254&GUID=25BF0432-970A-4431-921F-A07F3659FA6A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nCity of Philadelphia\n\r\n\n\r\n\nBILL NO. continued Certified Copy\n\r\n\nTitle\n\r\n\nEstablishing a two-way regulation on Callowhill Street, from 2nd Street to Columbus Boulevard.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following two-way regulation is hereby established:\n\r\n\n\r\n\n\r\n\nCallowhill Street, from 2nd Street to Columbus Boulevard.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e467a682c7f393c274e569baf35be8cad30feed02f923cd8322bcff808c325d5"
+}

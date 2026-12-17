@@ -1,0 +1,33 @@
+{
+ "file_number": "250491",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Title 11 of The Philadelphia Code, entitled “Streets,” by enacting a new Section, requiring the street address to be displayed upon the curb of certain properties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7378070&GUID=92029CBB-5A23-4D4E-9FFB-6BF2B7E798DF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25049100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14205820&GUID=71AAFA26-9BD0-4EB7-85EC-EB368A712604"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "11-108"
+ ],
+ "sections_cited": [
+  "1-112",
+  "19-1304"
+ ],
+ "n_additions": 10,
+ "n_deletions": 1,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 11 of The Philadelphia Code, entitled “Streets,” by enacting a new Section, requiring the street address to be displayed upon the curb of certain properties, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 11 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 11. STREETS\n\n* * *\n\nCHAPTER 11-100. GENERAL PROVISIONS\n\n* * *\n\n§ 11-108. {+Street Addresses.+}\n\n{+(1) Except as provided in subsection (2) of this Section, any residential property, with six or fewer dwelling units, shall have the street address painted upon the curb of the street fronting the property so that the address is plainly visible and legible. For purposes of this Section, the street address shall consist of the numerals or alphabetical letters pursuant Section 19-1304(2).+}\n\n{+(2) Neighborhood Improvement Districts, established under the Community and Economic Improvement Act (53 P.S. §18101 et. seq+}.), {+and Special Services Districts, established under the Municipality Authorities Act (53 Pa.C.S. § 5601 et. seq.), that have established uniform rules for property identification, shall not be subject to the requirements of subsection (1) of this Section or to any related regulations, provided the uniform rules require all properties within such districts to display street addresses that are plainly visible and legible.+}\n\n{+(3) Enforcement.+}\n\n{+(a) The property owner shall be responsible for compliance with the provisions of this Section.+}\n\n{+(b) Any person in violation of the provisions of this Section shall be issued a notice of violation in accordance with Section 1-112.+}\n\n{+(4) Penalties. The penalty for a violation of this Section shall be no more than $100.00.+}\n\n{+(5) Regulations. The Department is authorized to promulgate such rules and regulations as are necessary and appropriate to implement the provisions of this Section, including but not be limited to: (i) standards regarding the type and color of paint that is permissible; and (ii) the required size for numerals and letters.+}\n\n§ [11-108.] {+11-109. * * *+}\n\nSECTION 2. This Ordinance shall become effective 180 days after it becomes law.\n\nEnd",
+ "certified_version": "",
+ "sha256": "39de8d9529bb238e21ff998a4455940ce9f370169623ae00ea6dc0f06c78091c"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "210442",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1200 of The Philadelphia Code, entitled “Parking Tax,” by revising certain tax rates, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4953481&GUID=7EACB85A-7D44-4FC0-98BE-25FCEC8C06DE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21044200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9416097&GUID=13DBF4D9-74CE-40C6-B595-DB2E0D09DD71"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1202"
+ ],
+ "sections_cited": [
+  "19-1203"
+ ],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1200 of The Philadelphia Code, entitled “Parking Tax,” by revising certain tax rates, under certain terms and conditions.\n\nBody\n\nWHEREAS, passage of this Ordinance will await the outcome of a determination by the Good Parking Jobs for Philadelphia Review Committee, pursuant to Philadelphia Code section 19-1202(1)(b)(.1) that the conditions in the parking industry favorably support the development of stable jobs and provide a path to advancement for workers in the industry; NOW, THEREFORE,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1200 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1200. PARKING TAX\n\n* * *\n\n§ 19-1202. Imposition and Rate of Tax.\n\n* * *\n\n(1) * * *\n\n(b) There is hereby imposed upon every person parking or storing a motor vehicle in or on any parking facility in the City, and upon every person who leaves a motor vehicle with a valet for parking in the City, between July 1, 1989 and June 30, 2008, inclusive, a tax of fifteen percent (15%) of the amount charged for the transaction, and between July 1, 2008 and June 30, 2015, inclusive, a tax of twenty percent (20%) of the amount charged for the transaction, and between July 1, 2015 and June 30, 2020, inclusive, a tax of twenty-two and one-half percent (22.5%) of the amount charged for the transaction, and between July 1, 2020 and June 30, 2021, inclusive, a tax of twenty-five percent (25%) of the amount charged for the transaction, and on July 1, 2021 and thereafter, a tax of [twenty-two and one-half percent (22.5%)] {+seventeen percent (17%)+} of the amount charged for the transaction, [subject to any reduction pursuant to subsection (.1)], which tax shall be collected by the operator from the person parking or storing the vehicle, and shall be paid over to the City as provided herein. Pursuant to regulations to be issued by the Department, a valet parking operator shall be entitled to a credit against amounts remitted to the Department pursuant to Section 19-1203 in an amount equal to any parking tax paid by the valet parking operator to the operator of a parking facility on account of the parking of any motor vehicles with respect to which the valet parking operator collected and remitted a parking tax under this Section.\n\n(.1) It is Council's intent to establish a \"Good Parking Jobs for Philadelphia Review Committee\" as an agency of Council, comprised of nine mayoral appointees, two of whom shall be members of Council. In the event that such Committee determines to the satisfaction of Council that the conditions in the parking industry favorably support the development of stable jobs while providing a path to advancement for workers in the industry, it is Council's intent, beginning with respect to Fiscal Year 2022, to reduce the rate of tax authorized in subsection (1)(b), with the goal of reducing the rate to seventeen percent (17%) by July 1, 2022.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8834c91de94696f90c5226e0c845d3927a545e24be5e3a83a4891de94b861494"
+}

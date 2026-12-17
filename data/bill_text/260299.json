@@ -1,0 +1,37 @@
+{
+ "file_number": "260299",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Section 9-803 of the Philadelphia Code, entitled “Fair Housing Commission,” and Section 20-304 of The Philadelphia Code, entitled “Compensation for Members of Boards, Commissions, Committees and Councils,\" to amend the compensation paid to members of the Fair Housing Commission and delete superfluous provisions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7977167&GUID=271FFA22-65BB-49E9-99CE-CA3C3BAE039A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26029900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15386771&GUID=19066374-B70D-4736-838A-695ED3DC0777"
+  },
+  {
+   "name": "CertifiedCopy26029900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651450&GUID=4ABB0D64-31DF-4F11-81E1-1861FCAA2D1B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-304",
+  "9-803"
+ ],
+ "sections_cited": [
+  "8-409"
+ ],
+ "n_additions": 6,
+ "n_deletions": 5,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-803 of the Philadelphia Code, entitled “Fair Housing Commission,” and Section 20-304 of The Philadelphia Code, entitled “Compensation for Members of Boards, Commissions, Committees and Councils,\" to amend the compensation paid to members of the Fair Housing Commission and delete superfluous provisions, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-800. LANDLORD AND TENANT\n\n* * *\n\n§ 9-803. Fair Housing Commission.\n\n(1) A Fair Housing Commission is hereby created to be composed of 5 members to be appointed by the Mayor. The members of the Commission shall select from among the members a [chairman] {+chairperson.+} [All of the members of the commission shall serve without compensation.] The Commission shall have power to hold hearings and conduct investigations in connection with any unfair rental practice upon complaint or upon its own initiative. The Commission shall have power to compel the attendance of witnesses and the production of documents as provided in Section 8-409 of The Philadelphia Home Rule Charter.\n\n* * *\n\nSECTION 2. Title 20 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 20. OFFICERS AND EMPLOYEES\n\n* * *\n\nCHAPTER 20-300. COMPENSATION AND BENEFITS\n\n* * *\n\n§ 20-304. Compensation for Members of Boards, Commissions, Committees and Councils\n\n* * *\n\n(10) Fair Housing Commission. Each member of the Fair Housing Commission shall receive [eighty-five dollars ($85)] {+one hundred dollars+} ({+$100)+} as compensation for each meeting of the Commission which [he] {+the member+} attends; provided, that the total compensation paid to each member in any year shall not exceed [eight thousand five hundred dollars ($8,500)] {+fourteen thousand dollars ($14,000).+}\n\n* * *\n\nSECTION 3. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0d1554a4b1aecafcf3dd0a622882a5028207124a1e8fdf395a6224718e390aac"
+}

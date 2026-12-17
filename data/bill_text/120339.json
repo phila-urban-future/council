@@ -1,0 +1,37 @@
+{
+ "file_number": "120339",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, by adding a new Chapter 19-2900A, entitled \"Special Real Estate Tax Provisions for Low Income Taxpayers,\" providing for credits against real estate tax for certain low income taxpayers, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236315&GUID=58902499-B0D4-49E8-9873-DB377EC00BF9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 12033901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202800&GUID=05C62CFA-6045-4EC2-B092-AA92D94875DE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2901A",
+  "19-2902A",
+  "19-2903A"
+ ],
+ "sections_cited": [
+  "19-1801"
+ ],
+ "n_additions": 15,
+ "n_deletions": 0,
+ "italic_runs": 38,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 19 of The Philadelphia Code, by adding a new Chapter 19-2900A, entitled Special Real Estate Tax Provisions for Low Income Taxpayers, providing for credits against real estate tax for certain low income taxpayers, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 19-2900A. SPECIAL REAL ESTATE TAX PROVISIONS FOR LOW INCOME TAXPAYERS+}\n\r\n\n\r\n\n{+§ 19-2901A. Definitions. As used in this Chapter, the following definitions shall apply:+}\n\r\n\n\r\n\n{+(1) Income. All moneys or property (including interest, gains or income derived from obligations which are statutorily free from State or local taxation under any act of the General Assembly of the Commonwealth of Pennsylvania or under the laws of the United States) received of whatever nature and from whatever source derived, but not including (i) periodic payments for sickness and disability other than regular wages received during a period of sickness or disability; or (ii) disability, retirement or other payments arising under workmen's compensation acts, occupational disease acts and similar legislation by any government; or (iii) payments commonly recognized as old age or retirement benefits paid to persons retired from service after reaching a specific age or after a stated period of employment; or (iv) payments commonly known as public assistance or unemployment compensation payments by any governmental agency; or (v) payments to reimburse actual expenses; or (vi) payments made by employers or labor unions for programs covering hospitalization, sickness, disability or death, supplemental unemployment benefits, strike benefits, Social Security and retirement; or (vii) any compensation received by United States servicemen serving in a combat zone.+}\n\r\n\n\r\n\n{+(2) Married. A married couple who file joint State tax returns and who did not live apart at all times during the last six months of the taxable year and are not separated pursuant to a written separation agreement.+}\n\r\n\n\r\n\n\r\n\n{+§ 19-2902A. Credit available.+}\n\r\n\n\r\n\n{+(1) If the income of the record owner of property during an entire taxable year is within a range set forth in Column A or B below, any real estate tax imposed on such property pursuant to Chapter 19-1300 or Section 19-1801 shall be subject to a credit calculated by multiplying (a) the amount of real estate tax otherwise due under Chapter 19-1300 or Section 19-1801, as adjusted by any applicable discounts, refunds or forgiveness provided for under this Title; by (b) the applicable percentage set forth in Column C below. For each dependent of the record owner, the applicable income threshold in Column A or B shall be increased by nine thousand five hundred dollars ($9,500).+}\n\r\n\n\r\n\n{+Column A Column B Column C+}\n\r\n\n{+Unmarried Married (joint income) Percentage credit+}\n\r\n\n\r\n\n{+$0 to $6,500 $0 to $13,000 50%+}\n\r\n\n\r\n\n{+$6,501 to $7,500 $13,001 to $14,000 40%+}\n\r\n\n\r\n\n{+$7,501 to $8,750 $14,001 to $15,250 30%+}\n\r\n\n\r\n\n\r\n\n{+§ 19-2903A. Regulations and construction.+}\n\r\n\n\r\n\n{+(1) The Department shall establish reasonable application deadlines and such other regulations as are necessary for implementation of this Chapter.+}\n\r\n\n\r\n\n{+(2) This Chapter shall be construed in accord with the state law provisions for refund and forgiveness of Commonwealth taxes based on poverty income set forth in Section 304 of the Tax Reform Code of 1971 (Act of March 4, 1971, P.L. 6, No. 2), as added by the Act of March 13, 1974 (P.L. 179, No. 32), 72 P.S. § 7304, as amended from time to time.+}\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7a926e69fd496f8ac0e21605cbb11a3766eb54b76723c2ca11dbfe25546c22d9"
+}

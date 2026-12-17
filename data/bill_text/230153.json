@@ -1,0 +1,32 @@
+{
+ "file_number": "230153",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Establishing parking regulations in the vicinity of: Morris street and S. 6th street; Fernon street and S. 6th street; S. 7th street and Wharton street; Latona street and S. 12th street; Ellsworth street and S. 12th street; Broad street and Dickinson street; Annin street and S. 7th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048735&GUID=4FD095E2-A3CB-4F36-A567-A2ED47D88645&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23015300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11698903&GUID=10B404B2-9087-43E8-B592-7105FADCFDA5"
+  },
+  {
+   "name": "CertifiedCopy23015300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11900196&GUID=707D1C2B-69A6-49C3-A3D0-EBEB8E5C6131"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Morris street and S. 6th street; Fernon street and S. 6th street; S. 7th street and Wharton street; Latona street and S. 12th street; Ellsworth street and S. 12th street; Broad street and Dickinson street; Annin street and S. 7th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#23/24/33/34\n\nMorris street, both sides, S. 6th street to S. 5th street\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP#33/23\n\nFernon street, south side, S. 6th street to S. 5th street\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#23\n\nS. 7th street, both sides, Wharton street to Federal street\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00 AM- 12:00 AM\n\nMonday - Friday\n\nExcept RPP#23\n\nLatona street, south side, S. 12th street to S. 13th street\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Saturday\n\nExcept RPP#23\n\nEllsworth street, both sides, S. 12th street to S. 13th street\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#26/23\n\nBroad street, east side, Dickinson street to Reed street\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#23\n\nAnnin street, south side, S. 7th street to S. 8th street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b4e8480d1176fec57d164ae295ad8d61202397e1235f1e738fc1a322ee9f8d57"
+}

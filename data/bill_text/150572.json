@@ -1,0 +1,28 @@
+{
+ "file_number": "150572",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the construction of a sewer and appurtenant work in a proposed right-of-way, required to alleviate unsanitary conditions in a portion of Waterloo Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2354252&GUID=A89E7CD8-62CF-4A66-A069-26AA3CCF071C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15057200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3824037&GUID=A43FC23F-A3B9-4063-BAA2-1C204467F54A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of a sewer and appurtenant work in a proposed right-of-way, required to alleviate unsanitary conditions in a portion of Waterloo Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a public sewer and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewer service, in the following locations:\n\r\n\n\r\n\nWaterloo Street from West Hewson Street to West Berks Street and West Hewston Street from North Mascher Street to Waterloo Street\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "66209f9ed9bcaa2e9171293ea9b22b0fdbd5afc12ea40b725890fc0ae14561a4"
+}

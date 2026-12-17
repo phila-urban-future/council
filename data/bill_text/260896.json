@@ -1,0 +1,43 @@
+{
+ "file_number": "260896",
+ "type": "Bill",
+ "status": "IN MAYOR'S OFFICE",
+ "final_action": "12/3/2026",
+ "title": "Amending Section 14-502 of The Philadelphia Code, entitled “/CTR, Center City Overlay District” by allowing certain uses in Old City Residential Area, Core under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8297095&GUID=EFCF6F98-931C-4492-8401-3395313E63B5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 26089600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16094004&GUID=71F412AE-6CFB-4483-98F4-9E1FB3865557"
+  },
+  {
+   "name": "Bill No. 260896, Proposed Amendment, 11-17-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16147717&GUID=C9940948-C042-4430-9DB0-0178BF3A031F"
+  },
+  {
+   "name": "Bill No. 260896, As Amended in Committee, 11-17-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16147735&GUID=E25867A9-D2D3-49C4-9BF3-D4D3FEBB3E7D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-502"
+ ],
+ "sections_cited": [
+  "14-602"
+ ],
+ "n_additions": 6,
+ "n_deletions": 17,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-502 of The Philadelphia Code, entitled “/CTR, Center City Overlay District” by allowing certain uses in Old City Residential Area, Core under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n§ 14-502. /CTR, Center City Overlay District.\n\n* * *\n\n(5) Supplemental Use Controls.\n\nFor the purposes of this § 14-502(5) (Supplemental Use Controls), the following supplemental use controls apply to the areas listed in Table 14-502-2 and Table 14-502-3.\n\n(a) Use Table 14-502-2.\n\n* * *\n\n(.6) Notes for Table 14-502-2.\n\n* * *\n\n[11] For lots in the Society Hill Area the provisions of § 14-602(7) shall not apply\n\n{+[12] Within the Old City Residential Area, Core (14-502(2(.17))(.c)), The following shall be allowed without a special exception in districts where commercial activities are permitted: Eating and Drinking Establishments, including Take-Out Restaurants; and Body Art Service. Fortune telling service shall be allowed on the ground floor in districts where commercial activities are permitted.+}\n\nTable 14-502-2: Supplemental Use Controls in the Center City Overlay District\n\nCenter City Commercial District Control Area\n\nChestnut and Walnut Street Area, East\n\nChestnut and Walnut Street Area, West\n\nBroad Street Area, South\n\nBroad Street Area, North\n\nOld City Residential Area\n\n* * *\n\nN = Not allowed (expressly prohibited) | S = Special exception approval required | Blank = No overlay-specific regulations apply See § 14-502(5)(a)(.6) (Notes for Table 14-502-2) for information pertaining to bracketed numbers (e.g., \"[2]\") in table cells.\n\n* * *\n\nCommercial Services Use Category\n\n* * *\n\nEating and Drinking Establishments (except as noted below)\n\nS[4]\n\nS[4][5]\n\nS[4]{+[12]+}\n\n* * *\n\nTake-Out Restaurant\n\n{S}\n\nS\n\nS\n\nN\n\nS[4]{+[12]+}\n\n* * *\n\n* * *\n\nPersonal Services (except as noted below)\n\nN\n\n* * *\n\nBody Art Service\n\n{N}\n\nN\n\nN\n\nN\n\nN {+[12]+}\n\n* * *\n\nFortune Telling Service\n\n{[3]}\n\n[3]\n\n[3]\n\n[3]\n\n[3] {+[12]+}\n\n* * *\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n____________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\n[Brackets] indicate matter deleted.\n\n{Braces} indicate matter deleted within a table.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7e9e211cbb25ff65db0458df9cffa5e2ad51ee3df8989b173b4e57f13ea0e87f"
+}

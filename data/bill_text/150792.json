@@ -1,0 +1,28 @@
+{
+ "file_number": "150792",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Renaming and designating Tolentine Community Center located at 1025-33 Mifflin Street as the \"East Passyunk Community Recreation Center\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2501893&GUID=38306772-A777-4C65-805D-EE5FF91A8696&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15079200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4187790&GUID=AAA8AAD0-8F62-411D-9422-4B69BD6623A2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRenaming and designating Tolentine Community Center located at 1025-33 Mifflin Street as the “East Passyunk Community Recreation Center\".\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Tolentine Community Center located at 1025-33 Mifflin Street is hereby renamed and designated as the “East Passyunk Community Recreation Center\".\n\nEnd",
+ "certified_version": "",
+ "sha256": "704dab703e16fe1c4d0d93ebfdd0aec835b57d3d792ed64a32f42cd6079385f1"
+}

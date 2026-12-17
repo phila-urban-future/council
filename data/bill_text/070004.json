@@ -1,0 +1,32 @@
+{
+ "file_number": "070004",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/1/2007",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to purchase from the School District of Philadelphia, for nominal consideration, certain tracts of land with buildings and improvements thereon, known as 4000-10 Germantown Avenue located on the west side of Germantown Avenue, and to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to the properties for further conveyance to the Triumph Baptist Church for nominal consideration.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231060&GUID=9DA0D1BF-CCC8-48A1-8BB5-404DCCE0A66E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07000400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195884&GUID=5655F23A-310E-4302-B965-85BCBCB59461"
+  },
+  {
+   "name": "CertifiedCopy07000400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196045&GUID=0E7CB0B7-630A-4682-8FA2-58F8336CD7C1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to purchase from the School District of Philadelphia, for nominal consideration, certain tracts of land with buildings and improvements thereon, known as 4000-10 Germantown Avenue located on the west side of Germantown Avenue, and to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to the properties for further conveyance to the Triumph Baptist Church for nominal consideration.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to purchase for nominal consideration from the School District of Philadelphia fee simple title to certain tracts of land with buildings and improvements thereon, known as 4000-10 Germantown Avenue located on the west side of Germantown Avenue (collectively, the properties).\n\r\n\n\r\n\nSECTION 2. The Commissioner of Public Property is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development for nominal consideration, a deed conveying fee simple title to the properties, for further conveyance to the Triumph Baptist Church for nominal consideration.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b409b8b99dee3a92a64e45228598e16c7f44f557c1146a085c4660bf10c26f29"
+}

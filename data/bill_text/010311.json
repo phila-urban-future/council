@@ -1,0 +1,28 @@
+{
+ "file_number": "010311",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2001",
+ "title": "Establishing a parking regulation on Third street, both sides, Green street to Fairmount avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225566&GUID=2F92E930-43CE-4535-875B-4B44003F03C8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01031100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198487&GUID=885F813C-8941-4C43-B429-F708198EC0AB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Third street, both sides, Green street to Fairmount avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to Midnight\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nThird street, both sides, Green street to Fairmount avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "faef8039823d7fd252acc7ac4cd76dd1821f3e8ce6bfdfd9fcdb354f6ee9f636"
+}

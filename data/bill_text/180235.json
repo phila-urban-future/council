@@ -1,0 +1,39 @@
+{
+ "file_number": "180235",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-2700 of The Philadelphia Code, entitled \"Sales of Alcohol: Verification of Age,\" to authorize the sale of liquor and malt or brewed beverages until 4:00 A.M., and to shorten the Chapter title, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3378552&GUID=8142B441-E57B-4BCD-A19E-01BAE5C17F00&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18023500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5987443&GUID=86684D5A-D802-4ACE-A7A0-23504E3B45D2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-2701",
+  "9-2703"
+ ],
+ "sections_cited": [
+  "1-101",
+  "4-406",
+  "4-407",
+  "4-408",
+  "4-412",
+  "4-413",
+  "4-414"
+ ],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 9-2700 of The Philadelphia Code, entitled \"Sales of Alcohol: Verification of Age,\" to authorize the sale of liquor and malt or brewed beverages until 4:00 A.M., and to shorten the Chapter title, all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-2700 of The Philadelphia Code, entitled \"Sales of Alcohol; Verification of Age,\" is hereby amended to read as follows:\n\nCHAPTER 9-2700. SALES OF ALCOHOL[; VERIFICATION OF AGE]\n\n§ 9-2701. Definitions.\n\n(1) Electronic age verification equipment. Equipment that electronically scans an identification card and displays the age of the person as indicated on the card.\n\n(2) Liquor Code. The act of April 12, 1951, P.L. 90, No. 21, reenacted and amended by the act of June 29, 1987, P.L. 32, No. 14 (47 P.S. § 1-101 et seq.), as amended from time to time.\n\n(3) Liquor sales establishment. An establishment that sells alcoholic beverages at retail for consumption on or off the premises.\n\n* * *\n\n§ 9-2703. Extended hours for sales of alcohol.\n\n(1) The following areas within the City of Philadelphia shall be designated as an Extended Hours Zone for the purpose of this Chapter:\n(a) Reserved.\n\n(2) The following licensees and permittees under the Liquor Code may sell liquor and malt or brewed beverages beginning at such time as the licensee or permittee is permitted to commence sales under the Liquor Code, until 4:00 A.M. the following day (including Sundays) if located within an Extended Hours Zone:\n\n(a) Hotel, restaurant, airport restaurant, municipal golf course restaurant, and privately-owned public golf course restaurant liquor licensees, pursuant to Section 4-406 of the Liquor Code.\n\n(b) Liquor licensees authorized pursuant to Section 4-407 of the Liquor Code to sell malt or brewed beverages for consumption off-premises, for the purpose of selling malt or brewed beverages pursuant to the terms of such license.\n\n(c) Public service licensees pursuant to Section 4-408 of the Liquor Code, while within the territorial limits of the City.\n\n(d) Holders of special occasion permits pursuant to Section 4-408.4 of the Liquor Code, when authorized under the terms of the permit.\n\n(e) Holders of wine auction permits pursuant to Section 4-408.12 of the Liquor Code.\n\n(f) Public venue licensees pursuant to Section 4-412 of the Liquor Code.\n\n(g) Performing arts facility licensees pursuant to Section 4-413 of the Liquor Code.\n\n(h) Continuing care retirement community retail licenses pursuant to Section 4-414 of the Liquor Code.\n\n(3) Except as provided in subsections 9-2703 (1) and (2), sales pursuant to this Section shall, in every other respect, remain subject to the Liquor Code and the terms of any license or permit issued thereunder.\n\nSECTION 2. This Ordinance shall be effective upon the enactment of authorizing legislation by the General Assembly.\n\n___________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d00474ed31953407e76b8148d78cd37efb753b22390449a5c3478d3c57798e6f"
+}

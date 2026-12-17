@@ -1,0 +1,30 @@
+{
+ "file_number": "020813",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/3/2003",
+ "title": "Amending Section 19-1303(2) of The Philadelphia Code, entitled \"Authorization to Offer Exemption from Real Estate Taxes on Improvements to Residential Properties,\" by amending the definition of eligible residential property, and by providing that the exemption from real estate taxes shall be for the entire portion of the additional assessment attributable to the actual cost of improvements to eligible property, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226829&GUID=71965D10-321F-42E9-A51B-D8D614CD91FA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02081300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198893&GUID=AC686967-7BBE-4F9A-BCF7-B90752C1A995"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 4,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1303(2) of The Philadelphia Code, entitled “Authorization to Offer Exemption from Real Estate Taxes on Improvements to Residential Properties,” by amending the definition of eligible residential property, and by providing that the exemption from real estate taxes shall be for the entire portion of the additional assessment attributable to the actual cost of improvements to eligible property, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1303(2) of The Philadelphia Code is hereby amended to read as follows:\n\n§19-1303(2). Authorization to Offer Exemption from Real Estate Taxes on Improvements to Residential Properties.\n\n* * *\n\nC. Definitions.\n\n(1) In this Section the following definitions shall apply:\n\n(a) Eligible residential property shall be any property containing [not more than three (3) dwelling units, one of which is owner occupied] {+one or more dwelling units+} located in an eligible neighborhood, [and having an assessed building value of less than $61,800 per dwelling unit;] or any property containing one or more dwelling units which has been, or, upon request, is, certified by the Department of Licenses and Inspections or by the Department of Health as unfit for human habitation; or any property containing one or more dwelling units which has been the subject of any order to be vacated, condemned, or demolished by reason of noncompliance with laws, ordinances, or regulations of the City of Philadelphia.\n\n(b) {+Reserved.+} [Assessed building value per dwelling unit shall be the building assessment of record at the time of application for abatement, divided by the number of legal dwelling units in the building.]\n\n* * *\n\nD. Exemption Amount.\n\n(1) The exemption from real estate taxes shall be limited to that portion of the additional assessment attributable to the actual cost of improvements to eligible property. [, not in excess of the maximum cost per dwelling unit authorized by Section 203(b) of the Improvement of Deteriorating Real Property or Areas Tax Exemption Act. 72 P.S. § 4711-203(b). The maximum cost shall be forty-one thousand two hundred dollars ($41,200) per dwelling unit for improvements constructed in 1997. For each year thereafter the Board of Revision of Taxes shall determine the maximum cost per dwelling unit as authorized by Section 203(b) of the Improvement of Deteriorating Real Property or Areas Tax Exemption Act. 72 P.S. § 4711-203(b).]\n\n* * *\n\nSECTION 2. Effective Date; Application. This Ordinance shall take effect immediately, and shall apply only to exemptions for which application is made to the Board of Revision of Taxes on or after such effective date.\n\n____________________________\n\nExplanation:\n\n[Brackets] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "77412cfe98df242570cc0cba615adb1101c2d6218b6744758b2fc8144dbabf20"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "180563",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2018",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by adding a new Chapter 19-4300, entitled \"Monthly Reconciliation Reporting,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3514178&GUID=3C470A77-95C3-412A-9D7F-D7A6CF800B58&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18056301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6637869&GUID=0E22369B-5A92-4D56-8101-898542E5BEC0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-4301"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by adding a new Chapter 19-4300, entitled \"Monthly Reconciliation Reporting,\" all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-4300. MONTHLY RECONCILIATION REPORTING.\n\n§ 19-4301. Monthly Reconciliation Reporting.\n\n(1) The Director of Finance shall produce a reconciliation report on a monthly basis and file the report with the Office of the Controller and with the Chief Clerk of Council, with copies to the President and all members of Council.\n\n(2) Each report filed pursuant to this Section shall contain, as to each of the City's general ledger and corresponding bank accounts under the direct control of the City Treasurer, the following information:\n\n(a) The opening balance of the previous financial reconciliation.\n\n(b) Totals for all income and expenses since the date of the previous financial reconciliation.\n\n(c) The ending balance as of the date of the current financial reconciliation.\n\n(d) Totals for all outstanding deposits or disbursements, and a detailed list of those transactions.\n\n(e) Identification of unreconciled accounts, with an explanation of deficiencies.\n\n(f) The frequency that each account is scheduled to be reconciled (e.g., monthly, bi-monthly, quarterly, etc.).\n\n(g) The appropriate findings for the reconciliation and any needed comments or recommendations, or action plans.\n\n(h) Such other information as the Council may from time to time require, including, but not limited to, information concerning specific transactions in those instances where a reconciliation is incomplete.\n\n(3) All reports filed pursuant to this Section shall be kept available by the Chief Clerk of City Council for inspection and copying during regular office hours.\n\nSECTION 2. Effective Date. The first reports required by this Ordinance shall be submitted no later than 60 days after this Ordinance becomes law.\n\n____________________________\nExplanation:\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9cd86dd07736820c87329020fd7952a8ee20070a3e795a7e0d3907c2d36f53e9"
+}

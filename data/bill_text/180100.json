@@ -1,0 +1,35 @@
+{
+ "file_number": "180100",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Broad Street, Susquehanna Avenue, 13th Street, and Diamond Street. Further, to adopt the Master Plan amendment for Temple University; and to approve the construction project on the site proposed for rezoning, and to approve the removal of previously planned construction projects from the Master Plan.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3345443&GUID=56F6DA2C-8FFE-4308-8B34-13426392DA56&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "180100 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5807097&GUID=8A501713-FC78-40EE-A007-F31FD2683F7A"
+  },
+  {
+   "name": "Bill No. 18010000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5810470&GUID=09DB421E-9CC0-4C06-B8B8-6540AD879711"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106",
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Broad Street, Susquehanna Avenue, 13th Street, and Diamond Street. Further, to adopt the Master Plan amendment for Temple University; and to approve the construction project on the site proposed for rezoning, and to approve the removal of previously planned construction projects from the Master Plan.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded Broad Street, Susquehanna Avenue, 13th Street, and Diamond Street, from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 2. Pursuant to Section 14-304(4) of The Philadelphia Code, Institutional (Special Purpose) District for Temple University is hereby amended, the construction project approved, and the various construction projects deleted, as set forth in attached Exhibit “A”, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 3. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b44ab2938bf9213bbac2ce9433af5809750e3a7cd5067906e35ce5bd78d0658e"
+}

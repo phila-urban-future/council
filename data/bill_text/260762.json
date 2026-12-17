@@ -1,0 +1,32 @@
+{
+ "file_number": "260762",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2026",
+ "title": "Regulating the placement of a truck loading zone on 1716 Frankford Avenue between Palmer Street and E. Columbia Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8237667&GUID=264D3F53-9913-4F20-9F93-6A2DD2AFAAB8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26076200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15954188&GUID=ACB7A56D-1C44-4717-AF30-DFE1ABDC33EA"
+  },
+  {
+   "name": "CertifiedCopy26076200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16121091&GUID=B3C8E50A-6F3A-40DC-94DF-34687A45DD15"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the placement of a truck loading zone on 1716 Frankford Avenue between Palmer Street and E. Columbia Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established for a distance of approximately 110 feet on the west side of 1716 Frankford Avenue between Palmer Street and E. Columbia Avenue, adjacent to the property at 1716 Frankford Avenue.\n\nOne Hour Truck Loading Zone\n\nAll Day\n\nMonday-Sunday\n\nEnd",
+ "certified_version": "0",
+ "sha256": "7c60dfe8e24b748c4a127522b87bed32726e5d464b717d39c7f92500e97fb11a"
+}

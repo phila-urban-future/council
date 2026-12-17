@@ -1,0 +1,31 @@
+{
+ "file_number": "160472",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Amending Subcode \"PM\" of The Philadelphia Code (\"The Philadelphia Property Maintenance Code\"), by adding certain provisions related to drinking facilities in schools; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2723632&GUID=F05496E0-7937-486B-A7D4-9F9B9B91E4A9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16047200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4550947&GUID=51AE8F8C-5504-431E-999F-0670105F182D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "PM-202",
+  "PM-502"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Subcode “PM” of The Philadelphia Code (“The Philadelphia Property Maintenance Code”), by adding certain provisions related to drinking facilities in schools; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Subcode PM of Title 4 is amended to read as follows:\n\nTITLE 4. THE PHILADELPHIA BUILDING\n\nCONSTRUCTION AND OCCUPANCY CODE\n\n* * *\n\nSUBCODE \"PM\" (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\n* * *\n\nCHAPTER 2\n\nDEFINITIONS\n\n* * *\n\nSECTION PM-202 GENERAL DEFINITIONS\n\n* * *\n\n{+DRINKING FOUNTAIN. A functioning plumbing fixture that is connected to the potable water distribution system and the drainage system. The fixture allows the user to obtain a drink directly from a stream of flowing water without the use of any accessories.+}\n\n* * *\n\n{+WATER DISPENSER. A functioning plumbing fixture that is manually controlled by the user for the purpose of dispensing potable drinking water into a receptacle such as a cup, glass or bottle. Such fixture is connected to the potable water distribution system of the premises. This definition also includes a free-standing apparatus for the same purpose that is not connected to the potable water distribution system and that is supplied with potable water from a container, bottle or reservoir.+}\n\n* * *\n\nCHAPTER 5\n\nPLUMBING FACILITIES AND FIXTURE REQUIREMENTS\n\n* * *\n\nSECTION PM-502 REQUIRED FACILITIES\n\n* * *\n\n{+PM-502.6 Schools. Structures or portions of structures used for Educational Group E occupancy, as defined in Subcode \"B\" of Title 4 (The Philadelphia Building Code), shall be equipped with one drinking fountain for every 100 students or fraction thereof. At least one fountain shall be on each floor of the building, without regard to the number of students. Water dispensers may be substituted for not more than fifty (50) percent of the required number of drinking fountains.+}\n\n{+Exception: Child care facilities that are not part of a school are not regulated under this subsection.+}\n\nSECTION 2. This Ordinance shall be effective ninety (90) days after becoming law.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "365f6e6353f56a709ba5cde965bf16cf82b5d2863af9c0004d1b28b50a1e0800"
+}

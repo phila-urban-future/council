@@ -1,0 +1,28 @@
+{
+ "file_number": "150514",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Eva Street and Port Royal Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2322513&GUID=0C6896ED-1FFF-429E-A40C-04B168B4BED8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15051400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4016520&GUID=836D84C1-4ADD-4E8D-A34A-5809AB57BC4D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Eva Street and Port Royal Avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Eva Street and Port Royal Avenue.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after it becomes law.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "65f563faa14ce90853fcc15c6086acc21aea46466a12996b32e7bae03e5c802d"
+}

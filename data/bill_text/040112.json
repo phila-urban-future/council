@@ -1,0 +1,30 @@
+{
+ "file_number": "040112",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/22/2004",
+ "title": "Amending Section 9-212 of The Philadelphia Code, entitled \"Newsstands,\" by prohibiting newsstands within the area bounded by Dyre Street, Cheltenham Avenue, Penn Street and Frankford Avenue, including both sides of the streets and avenues bounding this area, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227838&GUID=470B3B10-E0AC-4DEA-B37A-4C5584EB42BD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04011200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195041&GUID=00651F0B-385C-42AC-8BCB-F3453648BD99"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-212 of The Philadelphia Code, entitled Newsstands, by prohibiting newsstands within the area bounded by Dyre Street, Cheltenham Avenue, Penn Street and Frankford Avenue, including both sides of the streets and avenues bounding this area, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-212 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-212. Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nLocation of Newsstands.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(e) There shall be no newsstand in the following locations:\n\r\n\n\r\n\n(.1) both sides of 18th Street, between Walnut Street and\n\r\n\nRittenhouse Square; and\n\r\n\n\r\n\n(.2) both sides of West Rittenhouse Square, between Walnut Street and Rittenhouse Square; and\n\r\n\n\r\n\n(.3) both sides of Walnut Street, between 18th Street and West Rittenhouse Square; and\n\r\n\n\r\n\n(.4) both sides of Rittenhouse Square between 18th Street and West Rittenhouse Square[.] {+; and+}\n\r\n\n\r\n\n{+(.5) within the area bounded by Dyre Street, Cheltenham+}\n\r\n\n{+Avenue, Penn Street and Frankford Avenue, including both sides of the streets and avenues bounding this area. This location shall be exempt from the provisions of subsection 9-212(4)(f).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2be5f3bcb91479fd7cfa9aeece9f562aaff1996c99a1e2c746fc5de426beabaa"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "090187",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 22-311 of The Philadelphia Code, entitled \"Cost-of-Living Measures for Retirees, Beneficiaries and Survivors,\" by amending the provisions governing when deposits are made into the Pension Adjustment Fund; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233373&GUID=719F55D6-282F-4C9E-8DE3-8C076FD56995&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09018700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197802&GUID=14630A40-3203-4A0D-BB68-E3C0FCA2D748"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-311"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 4,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 22-311 of The Philadelphia Code, entitled \"Cost-of-Living Measures for Retirees, Beneficiaries and Survivors,\" by amending the provisions governing when deposits are made into the Pension Adjustment Fund; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 22 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\n* * *\n\nCHAPTER 22-300. RETIREMENT BENEFITS.\n\n* * *\n\n§22-311. Cost-of-Living Measures for Retirees, Beneficiaries and Survivors.\n\n* * *\n\n(2) Pension Adjustment Fund.\n\n(a) On July 1, 1999 the Board of Pensions and Retirement (the \"Board\") shall establish a Pension Adjustment Fund. {+The \"fund basis\" (as defined) shall be certified to the Board by its actuary which shall determine the total funded and unfunded liability of the Municipal Retirement System by valuing the total assets of the Retirement System, using the \"adjusted market value of assets valuation method\" (as defined) of the Pension Fund's assets.+} Effective June 30, 2000 and for each fiscal year thereafter, the Board shall determine whether {+the fund basis has been maintained and whether+} there are excess earnings available to be credited to the Pension Adjustment Fund pursuant to the provisions of subsection (3). The Board's determination shall be based upon the actuary's certification of the Pension Fund's {+total assets and+} prior fiscal year earnings, using the adjusted market value of the Pension Fund's assets. Available assets earnings shall be credited to the Pension Adjustment Fund as of July 1 of the then current fiscal year.* * *\n\n(.1) Definitions. In this subsection the following definitions shall apply:\n\n{+(A)+} \"Adjusted market value of assets valuation method.\" For each fiscal year ending just prior to the annual valuation of the Pension Fund, take the market value at the beginning of that year, recognize cash flows of contributions and benefit payment being made on average in the middle of the year and roll those values forward based on the Pension Fund’s assumed rate of return to the end of the fiscal year. This end of year value is called the expected market value. Subtract the expected market value from the actual market value at the end of the fiscal year. To the extent this difference is positive, there is an experienced gain on investments and, if negative, an experienced loss. Once the gain or loss is determined, include [one-fifth] {+one-tenth+} of that amount in the annual valuation and defer [four-fifths] {+nine-tenths+} of the gain/loss to be recognized in each of the next [four (4)] {+nine (9)+} fiscal years. Add up all remaining deferred gains and losses over the past [five (5)] {+ten (10)+} years and subtract them from the market value of assets to get the \"adjusted market value of assets valuation method\".\n\n{+(B) \"Fund basis.\" The actuarial funding level that has been achieved as of July 1, 1999 and which must be maintained in order for excess earnings to be available for credits to the Pension Adjustment Fund.+}\n\n(3) Credits to Pension Adjustment Fund. For each fiscal year in which the Board establishes, re-establishes or maintains a Pension Adjustment Fund pursuant to this Section, the Board shall credit the Pension Adjustment Fund pursuant to the following parameters:\n\n* * *\n\n{+(e) No credits shall be made to the Pension Adjustment Fund for any fiscal year in which the total fund basis of the Retirement System, as determined by the Board's actuary, using the adjusted market value of assets valuation method, are less than the fund basis established as of July 1, 1999.+}\n\n* * *\n\nSECTION 2. This Ordinance shall apply to credits to be made to the Pension Adjustment Fund pursuant to §22-311(3) of The Philadelphia Code, as amended by this Ordinance, for fiscal years 2009 and thereafter.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8258c41a3f604ab4d281e8efa7ef247c251ed6493b6b4f41643a7847233b206d"
+}

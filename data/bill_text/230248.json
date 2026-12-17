@@ -1,0 +1,32 @@
+{
+ "file_number": "230248",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing parking regulations in the vicinity of: Arlington street and Ringgold street; Willington street and Montgomery avenue; Gratz street and Fountain street; Stiles street and N. 15th street; N. 19th street and Berks street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6116283&GUID=01DD5DFF-963A-48F5-B40E-4070BACD46C7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23024800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11819785&GUID=9FF339E6-0567-4F85-B111-08F6AFF6490A"
+  },
+  {
+   "name": "CertifiedCopy23024800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12178551&GUID=4183445E-D135-41F9-859D-FBCDE945D008"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Arlington street and Ringgold street; Willington street and Montgomery avenue; Gratz street and Fountain street; Stiles street and N. 15th street; N. 19th street and Berks street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP #9\n\nArlington street, north side, Ringgold street to N. 25th street\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 11:00 PM\n\nMonday - Sunday\n\nExcept RPP #9\n\nWillington street, east side, Montgomery avenue to Berks street\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #9\n\nGratz street, west side, Fountain street to Norris street\n\nSECTION 4. The following parking regulation is hereby established:\n\nOne-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Sunday\n\nExcept RPP #9\n\nStiles street, south side, N. 15th street to N. 16th street\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n9:00 AM - 7:00 PM\n\nMonday - Sunday\n\nExcept RPP #9\n\nN. 19th street, both sides, Berks street to Norris street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "cc4996172c25c4691390d9f080fbddbc01d6c8f7ccc5750a840f6cedefb39caa"
+}

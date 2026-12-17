@@ -1,0 +1,28 @@
+{
+ "file_number": "000011",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity,\" to prohibit the attendance of children under the age of six years old at certain movies shown at movie theatre establishments after 7:00 P.M., under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224448&GUID=1128A1A4-1D68-4555-A704-B4CC2796F459&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00001100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199144&GUID=98DB97F9-A2F7-4E91-9A34-4D3B2F5FDCDD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, to prohibit the attendance of children under the age of six years old at certain movies shown at movie theatre establishments after 7:00 P.M., under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nChapter 10-300. Minors.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\n{+Prohibition on Attendance of Children at Movies Shown After 7:00 P.M.+}\n\r\n\n\r\n\n\r\n\r\n\n{+No adult shall bring a child under the age of six into a movie theatre to attend a movie after 7:00 P.M., unless that movie is raged G for general audiences.+}\n\r\n\nNo movie theatre establishment shall permit a child under the age of six to attend a movie after 7:00 P.M., unless that movie is rated G for general audiences.\n\r\n\nAny adult or movie theatre establishment found in violation of this Section shall be subject to a fine not to exceed fifty dollars ($50.00).",
+ "certified_version": "",
+ "sha256": "73776d2100c5e9048a3b86fa0f114ad8e9da95ffcbd9bf4cbafaf9cb66991d3e"
+}

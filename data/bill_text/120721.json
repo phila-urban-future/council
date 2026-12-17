@@ -1,0 +1,30 @@
+{
+ "file_number": "120721",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2012",
+ "title": "Authorizing and directing the changing of the name of Preston Street, from Ludwick and Warren Streets to Lancaster Avenue, to Wallace Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236705&GUID=77C74565-1A2D-42D0-BC25-8DD41A4900CE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12072100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203229&GUID=60F5ED3A-8E8A-421D-B5F7-A695F6979034"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAuthorizing and directing the changing of the name of Preston Street, from Ludwick and Warren Streets to Lancaster Avenue, to Wallace Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-304 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized and directed to change the name of Preston Street, from Ludwick and Warren Streets to Lancaster Avenue, to Wallace Street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "341966ea1edaf501f34c142f5d1e8f6f52771827d4e91cc16ea7bf7195c23cbb"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "140058",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/27/2014",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a lease agreement with the Philadelphia Municipal Authority to lease from the City of Philadelphia the premises commonly known as the Junod Recreation Center, for further sublease, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1653908&GUID=49324B12-6110-4A4F-9568-4F7A57A29F77&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140058 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2898553&GUID=407E3FFB-046F-4501-AE73-2B5201EDF089"
+  },
+  {
+   "name": "CertifiedCopy14005800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2944388&GUID=A071458E-ED89-41BD-A505-E8AF0E2D7E5E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a lease agreement with the Philadelphia Municipal Authority to lease from the City of Philadelphia the premises commonly known as the Junod Recreation Center, for further sublease, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to enter into an agreement, under the terms and conditions set forth in Exhibit A attached hereto, to lease to the Philadelphia Municipal Authority the premises commonly known as the Junod Recreation Center, for further sublease to the Parkwood Youth Organization.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and carry out the purpose of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "732e009cafe69fb729098d7a7e291125f8b65f2784b5921660b1f622c40d6337"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "210923",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "1/20/2022",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Chapter 9-5700, entitled “Prohibition on Certain Gambling Machines and Skills Games,” to prohibit the operation of any casino-style or skill game that accepts cash payment for the chance of a cash reward and is not otherwise regulated by the State of Pennsylvania, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5219261&GUID=F17A2506-15BA-43B1-B83B-6D018B3FCBAB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21092300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10230579&GUID=26760A3D-71CF-4556-86FB-418F583B4858"
+  },
+  {
+   "name": "CertifiedCopy21092300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10511567&GUID=A93F5C69-5E3B-4706-BF07-AA4323760A39"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-5701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Chapter 9-5700, entitled “Prohibition on Certain Gambling Machines and Skills Games,” to prohibit the operation of any casino-style or skill game that accepts cash payment for the chance of a cash reward and is not otherwise regulated by the State of Pennsylvania, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\n{+CHAPTER 9-5700. PROHIBITION ON CERTAIN GAMBLING MACHINES AND SKILLS GAMES+}\n\n{+§ 9-5701. It shall be unlawful for a business to operate any casino-style or skill game that accepts cash payment for the chance of a cash reward and is not otherwise regulated by the State of Pennsylvania.+}\n\n* * *\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "378b25335d4586fc3d4c8e800742e1708e272474179bb99165d1d4079bc762e2"
+}

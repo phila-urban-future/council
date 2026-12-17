@@ -1,0 +1,34 @@
+{
+ "file_number": "220111",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/17/2022",
+ "title": "Amending Section 9-215 of The Philadelphia Code, entitled “Streeteries,” to revise and add additional permitted locations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5452277&GUID=998A8AE5-0E6C-4ED3-B2FC-C976DD6BDB23&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22011100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10527985&GUID=1908DB7E-EA26-4EB6-9BFB-E3ABFB2F10B3"
+  },
+  {
+   "name": "CertifiedCopy22011100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10680450&GUID=1BB0221F-B5B0-4273-9E1B-5D58B4E6F1C2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-215"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-215 of The Philadelphia Code, entitled “Streeteries,” to revise and add additional permitted locations, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-215 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-215. Streeteries.\n\n* * *\n\n(3) Such regulations shall provide for standards concerning license issuance and standards of operation that are designed to protect public safety and the orderly, safe and efficient use of the Right-of-Way by pedestrians and vehicles and shall include, at a minimum, the standards set forth in this Section 9-215.\n\n(a) Streeteries shall be located within the following geographic boundaries, and such other locations as shall be approved from time to time by the Departments of L&I, Streets and the City Council:\n\n(i) Within the area bounded by the Delaware River, the south houseline of South street, the center line of Third street, the south houseline of Bainbridge street, City of Philadelphia BILL NO. 210776 continued Certified Copy City of Philadelphia - 2 - the Schuylkill River and the south houseline of Spring Garden Street; (ii) within the geographic boundaries of the following Special Services and Business Improvement Districts: a) Fishtown Kensington Area Bid; b) South Street Headhouse District; c) Old City Special Services District; d) East Passyunk Avenue BID; e) Center City District; and f) Northern Liberties Bid; {+g) Manayunk Special Services District;+} (iii) both sides of Fairmount avenue between 15th street and 25th street; (iv) on Broad street, between Bainbridge street and the north houseline of Washington avenue; (v) within the geographic boundaries of the Third Council District; (vi) on East Passyunk avenue, both sides, between Broad street and Federal street; (vii) on Ninth street, both sides, between Christian street and Federal street; (viii) on Germantown avenue, both sides, from Creshiem Valley road to Rex Avenue; {+and+} (ix) Wadsworth avenue both sides, Michener avenue to Cedarbrook [Avenue; (x) Main Street both sides, Shurs Lane to Green Lane] {+Avenue+}.\n\n* * *\n\nSECTION 2. This Bill shall be effective upon the effective date of Bill No. 210776, March 8, 2022.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "be6a7d42b2881480e9f58cfd746b536c1f0c1f9fbad32268a4fe6becdf85a133"
+}

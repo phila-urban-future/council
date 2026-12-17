@@ -1,0 +1,30 @@
+{
+ "file_number": "120300",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/24/2012",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by removing as a permissible location the sidewalk of the east side of South Broad Street between Porter and Ritner Streets and by adding the sidewalk of the east side of South Broad Street between Snyder and Jackson Streets as a permissible location, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236276&GUID=C7C71C3F-E3ED-4116-B9B8-11F7E4B47B3F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12030000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202880&GUID=3B28306D-B2D6-46AC-B7AD-1A1261A573C6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by removing as a permissible location the sidewalk of the east side of South Broad Street between Porter and Ritner Streets and by adding the sidewalk of the east side of South Broad Street between Snyder and Jackson Streets as a permissible location, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Permissible Locations. Farmers' Markets at the following locations shall be permitted:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(gg) the sidewalk of the east side of South Broad Street between [Porter and Ritner] {+Snyder and Jackson+} Streets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3d681e330b6cfbd9ee83a27bdc941d779145323851b5f6729f00049bc81ba943"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "020557",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Revising parking regulations on Juniper street, both sides, from Tasker street to Morris street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226573&GUID=95C1019C-E749-4A85-A05A-4215CFBB5753&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02055700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198813&GUID=4C317F21-511F-42A6-B5A2-C6A791F58AC2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising parking regulations on Juniper street, both sides, from Tasker street to Morris street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby terminated:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n7:00 A.M. to 9:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nJuniper street, both sides, Tasker street to Morris street.\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n7:00 A.M. to 7:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nJuniper street, both sides, Tasker street to Morris street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4fdf7134b0e6565f109473cf55850c4c71b88d56257fa406ff38be81312bd14e"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "110655",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation on Catharine street, both sides, 21st street to 22nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235692&GUID=6739082F-DA9F-4EC0-BD9F-8F519CE1F746&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11065500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202360&GUID=6E8D8F02-291B-4FC5-A6A6-611D651B991E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Catharine street, both sides, 21st street to 22nd street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\nCatharine street, both sides, 21st street to 22nd street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "db7d66bc1734b067c7d44b93cbb82b3ee67b601b6ccd337f48853760b0732ddf"
+}

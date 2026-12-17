@@ -1,0 +1,30 @@
+{
+ "file_number": "120782",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2012",
+ "title": "Establishing a one-way regulation on North Dewey Street, from Market Street to Arch Street, northbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236766&GUID=2C45F7CB-00E0-427B-899D-2EA92357610B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12078200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2281228&GUID=DBDE7829-8BE8-4DB4-8D54-5B0951EFAAED"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Helv;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on North Dewey Street, from Market Street to Arch Street, northbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nNorth Dewey Street, from Market Street to Arch Street, northbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "25b89658b17ccc0ed583889496cd7b2855440bacb096eebe4a71a26b8b8b79a8"
+}

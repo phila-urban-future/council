@@ -1,0 +1,37 @@
+{
+ "file_number": "210479",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "To amend the Master Plan for the University of Pennsylvania by areas of land located within an area bounded by Chestnut Street, 33rd Street, Ludlow Street, and 34th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4959833&GUID=A63C92E9-F024-4253-A38F-33711B6B1297&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "210479 - Exhibit Set, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9502881&GUID=E3CEC8B7-D94F-480F-8B00-41CA1C97AB64"
+  },
+  {
+   "name": "CertifiedCopy21047901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9602611&GUID=48402DCA-3651-4D11-9908-658813C65602"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Master Plan for the University of Pennsylvania by areas of land located within an area bounded by Chestnut Street, 33rd Street, Ludlow Street, and 34th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, Institutional (Special Purpose) District for the University of Pennsylvania is hereby amended, and the proposed addition at 3317-33 Chestnut Street, identified as Building 3 in Block “L” on the attached Exhibit “A”, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference, is hereby approved.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4f6ab1a5ea305db04098d5771bed133e01727f2c697a6b2e9a03bfc4b7fd018d"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "160110-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/26/2016",
+ "title": "Amending Chapter 17-600 of The Philadelphia Code, entitled \"Procurement Price Preferences,\" by adding a preference for alternatives to expanded polystyrene, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2569334&GUID=49BF48DE-342E-4B1F-8321-A75D8D6F1782&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy160110-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4482578&GUID=81BC6CAA-E308-4308-8C60-5914E49E6096"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-601",
+  "17-602"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 17-600 of The Philadelphia Code, entitled \"Procurement Price Preferences,\" by adding a preference for alternatives to expanded polystyrene, under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 17-600. PROCUREMENT PRICE PREFERENCES.\n\n§ 17-601. Definitions.\n\nIn this Section the following definitions shall apply:\n\n* * *\n\n(6) \"Polystyrene Foam\" shall mean blown polystyrene and expanded and extruded polystyrene foams, including Styrofoam and Thermocol.\n\n§ 17-602. Price Preference for Certain Products.\n\nThe Procurement Department shall, wherever the price is reasonably competitive and the quality adequate for the purpose intended, as may be determined by policy established by the Procurement Department, such as in the procurement manual, purchase the following:\n\n(1) paper and paper products containing recycled materials.\n\n(2) Alternative Fuel Vehicles or Hybrid-Electric Vehicles.\n\n(3) Alternatives to Polystyrene Foam.\n\n* * *\n\nSECTION 2. This Ordinance shall be effective January 1, 2017.\n\n___________________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "10be0d83c4e56a801b442befa110ad3bfdcfeab3ae2887a71610687a8ada93e2"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "170009",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Silverwood Street, Gay Street, Baker Street, and Carson Street; and to adopt a Master Plan for the former St. Mary of the Assumption Catholic Church and adjacent parcels; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2947962&GUID=30A863EE-CB1C-46EF-B20A-06D7DC1EDFE5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "170009 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4941577&GUID=E88567DC-27E8-4338-BED5-212D99C62300"
+  },
+  {
+   "name": "Bill No. 17000900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4941578&GUID=70F58B56-2B45-4459-9C24-26BECBB4372D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106",
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Silverwood Street, Gay Street, Baker Street, and Carson Street; and to adopt a Master Plan for the former St. Mary of the Assumption Catholic Church and adjacent parcels; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Silverwood Street, Gay Street, Baker Street, and Carson Street, from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 2. Pursuant to Section 14-304(4) of The Philadelphia Code, a Master Plan for the St. Mary of the Assumption Catholic Church and adjacent parcels is hereby adopted and various construction projects are approved, as set forth in attached Exhibit “A”, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 3. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d2dba1af16895a9d207f60fab937d5832916f486e17f91d0ad7299775f8dc6cc"
+}

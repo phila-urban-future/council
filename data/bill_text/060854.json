@@ -1,0 +1,32 @@
+{
+ "file_number": "060854",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2006",
+ "title": "Amending Chapter 17-1400 of The Philadelphia Code, entitled \"Non-Competitively Bid Contracts; Financial Assistance,\" by revising the thresholds for, and terms of, eligibility for certain contracts and financial assistance, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230927&GUID=9D02F524-B763-4ACD-8E01-43DAEF959EB0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06085400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195738&GUID=4707B70B-36D6-4E3D-B5FC-C733EE088D1E"
+  },
+  {
+   "name": "CertifiedCopy06085400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195835&GUID=9C36F259-D6A1-4C37-AA59-EF432D4B1260"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nSuper test title\n\nBody\n\nTest o the body",
+ "certified_version": "",
+ "sha256": "e8ff5beafc8067a27154a49bdeaedbf02ed9931742f6297728a1515ae2560898"
+}

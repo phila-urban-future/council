@@ -1,0 +1,35 @@
+{
+ "file_number": "060144-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/18/2006",
+ "title": "Amending the Ordinance approved June 28, 1966 (Bill No. 1845), as amended, known as the \"Philadelphia Housing Development Agreement Ordinance,\" and entitled \"An Ordinance authorizing the Commissioner of Public Property on behalf of the City to enter into an agreement with the Philadelphia Housing Development Corporation to provide for low cost residential development and redevelopment in the City and to cooperate in certain housing programs, including the transfer of certain parcels of land, under certain terms and conditions,\" by requiring the express approval of Council by ordinance prior to",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230217&GUID=66E8090E-073F-4AED-8F33-5513FE024BF7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 060144-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194656&GUID=8B593B48-BFF1-45E1-84FC-0AC590F0972E"
+  },
+  {
+   "name": "CertifiedCopy060144-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196246&GUID=8BF9D4AC-A541-442F-B021-02BADCFAB916"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending the Ordinance approved June 28, 1966 (Bill No. 1845), as amended, known as the “Philadelphia Housing Development Agreement Ordinance,” and entitled “An Ordinance authorizing the Commissioner of Public Property on behalf of the City to enter into an agreement with the Philadelphia Housing Development Corporation to provide for low cost residential development and redevelopment in the City and to cooperate in certain housing programs, including the transfer of certain parcels of land, under certain terms and conditions,” by requiring the express approval of Council by ordinance prior to the transfer of any City-owned property pursuant to that Ordinance or pursuant to the agreement authorized by that Ordinance.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 2 of the Ordinance approved June 28, 1966 (Bill No. 1845), known as the “Philadelphia Housing Development Agreement Ordinance,” is amended by adding a new paragraph, as follows:\n\n{+21. Nothing in this agreement shall be construed to constitute Council’s approval of the transfer of any City-owned property to PHDC or to any other party, and no City-owned property shall be transferred to PHDC or to any other party pursuant to this agreement without the express approval of Council by resolution.+}\n\nSECTION 2. The Ordinance approved June 28, 1966 (Bill No. 1845), known as the “Philadelphia Housing Development Agreement Ordinance,” is further amended by adding a new Section 5, to read as follows:\n\n{+SECTION 5. Nothing in this Ordinance shall be construed to constitute Council’s approval of the transfer of any City-owned property to PHDC or to any other party, and no City-owned property shall be transferred to PHDC or to any other party pursuant to this Ordinance or pursuant to the agreement authorized by this Ordinance without the express approval of Council by resolution.+}\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7fdccdcf72fc5f6a197b3389bf02ecd358a5d4c614ef47b5563cc1878a89f938"
+}

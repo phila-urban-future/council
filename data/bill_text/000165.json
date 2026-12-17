@@ -1,0 +1,30 @@
+{
+ "file_number": "000165",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/4/2000",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code entitled \"City Funds - Deposits, Investments, Disbursements\" by amending Section 19-202 entitled \"Authorized Investments\" by adding subsection on United States Treasury certified Community Development Financial Institutions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224602&GUID=85555F8B-14D5-4B76-A235-9B2E931EB4E2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00016500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198222&GUID=D4E70E98-71A4-43EE-8744-F4F0661BD8C1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-202"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code entitled City Funds - Deposits, Investments, Disbursements by amending Section 19-202 entitled Authorized Investments by adding subsection on United States Treasury certified Community Development Financial Institutions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-200. CITY FUNDS - DEPOSITS, INVESTMENTS, DISBURSEMENTS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-202. Authorized Investments.\n\r\n\n\r\n\n(1) The Director of Finance, City Treasurer, and City Controller are authorized to invest, in the name of the City, money in the City Treasury which is not required for immediate use, in any of the following;\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(l) Promissory notes issued by the United States Treasury certified Community Development Financial Institutions.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a4c594ddf22d556d951b26f64882afa4d06c30714bb405c4bb30fba3d2da79d5"
+}

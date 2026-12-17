@@ -1,0 +1,32 @@
+{
+ "file_number": "210327",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Establishing no truck parking and tow away zone regulations on both sides of Saint Vincent Street from Sackett Street to Hawthorne Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4915395&GUID=3E2F7250-6BDE-4E26-9159-DAA36042FC81&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21032700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9325579&GUID=E8151FDC-F3B2-4B80-9D28-7153B04FA274"
+  },
+  {
+   "name": "CertifiedCopy21032700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9673577&GUID=2C470359-4D14-4B3B-BB8B-30A4C1100755"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing no truck parking and tow away zone regulations on both sides of Saint Vincent Street from Sackett Street to Hawthorne Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nTOW AWAY ZONE\n\nBoth sides of Saint Vincent Street from Sackett Street to Hawthorne Street.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a48a23cbc3d747584a2f6fe13a4c2f6ab60c22cd7e07defb98a91e4515d5df3c"
+}

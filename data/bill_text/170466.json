@@ -1,0 +1,31 @@
+{
+ "file_number": "170466",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2017",
+ "title": "Establishing a no truck parking regulation on both sides of the 4400-4500 block of Castor Avenue from Wyoming Avenue to E. Cayuga Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3046104&GUID=4F0BA094-2FED-497C-8FF6-E1C774224D94&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17046601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5318464&GUID=94CE6D91-9D14-4EC6-B708-B2C9B2A59FB4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of the 4400-4500 block of Castor Avenue from Wyoming Avenue to E. Cayuga Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Castor Avenue between Wyoming Avenue and E. Cayuga Street.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "abc34ff5a8b77b42e8330a2598e3e894c6e6c8d5adf08621659f268cf03b357e"
+}

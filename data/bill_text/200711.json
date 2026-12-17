@@ -1,0 +1,37 @@
+{
+ "file_number": "200711",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Amending Section 12-2705 of The Philadelphia Code, entitled “Issuance of Resident Parking Permits,” to address the rules regarding issuance of resident parking permits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4730231&GUID=C4005FBC-92AC-4ADA-821C-685D15AC2EFD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20071101, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9502902&GUID=3213ABE1-739D-4A78-BD23-9F9915F9F8A7"
+  },
+  {
+   "name": "CertifiedCopy20071101",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9833589&GUID=5B85A8B8-73D1-4684-835C-877CFED9BE8D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2705"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-2705 of The Philadelphia Code, entitled “Issuance of Resident Parking Permits,” to address the rules regarding issuance of resident parking permits, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICS\n\n* * *\n\n§ 12-2705. Issuance of Resident Parking Permits.\n\n* * *\n\n{+(7) Subject to all other subsections of this Section, no individual that resides within permit parking District 38 shall be eligible to apply for a resident parking permit if: (1) the individual resides in a multi-family household living use, pursuant to Table 14-602-1 of The Philadelphia Code, and (2) off-street parking is already available to the individual pursuant to the individual’s residency in a multi-family household living use.+}\n\nSECTION 2. This Ordinance shall be effective 180 days after it becomes law.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "d90e28acafa8d9736bd387b5308a1f5b4fed4a230647ee47614bd031d2db3937"
+}

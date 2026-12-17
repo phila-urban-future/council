@@ -1,0 +1,32 @@
+{
+ "file_number": "180734",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2018",
+ "title": "Establishing parking regulations in the vicinity of: Grays Ferry avenue and Christian street; Christian street and 23rd street; Dorrance street and Catharine street; Iseminger street and Johnston street; Camac street and Tasker street; 17th street and Fitzwater street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678663&GUID=FF0E72C9-EAF9-4B5A-BEA4-A1C0A04D9CA4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18073400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6625591&GUID=37853183-B112-4629-8E19-C4C905E01E70"
+  },
+  {
+   "name": "CertifiedCopy18073400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6909520&GUID=ED459891-F083-46AF-AE90-F3A4A94868DE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Grays Ferry avenue and Christian street; Christian street and 23rd street; Dorrance street and Catharine street; Iseminger street and Johnston street; Camac street and Tasker street; 17th street and Fitzwater street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 8:00 P.M.\n\nMonday - Sunday\n\nExcept #1\n\nGrays Ferry avenue, east side, Christian street to 24th street.\n\nSECTION 2 The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 10:00 P.M.\n\nMonday - Saturday\n\nExcept #1\n\nChristian street, both sides, 23rd street to 24th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 10:00 P.M.\n\nMonday - Friday\n\nExcept RPP #1\n\nDorrance street, west side, Catharine street to Fitzwater street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nOne_Hour Parking\n\n7:00 A.M. to 7:00 P.M.\n\nMonday - Friday\n\nExcept RPP #29\n\nIseminger street, west side, Johnston street to Bigler street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 6:30 P.M.\n\nMonday - Friday\n\nExcept RPP #1\n\n17th street, east side, Fitzwater street to Catharine street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to Midnight\n\nMonday - Sunday\n\nExcept RPP #23/24\n\nCamac street, west side, Tasker street to Morris street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo_Hour Parking\n\n8:00 A.M. to 8:00 P.M.\n\nMonday - Saturday\n\nExcept RPP #1\n\nMontrose street, north side, 21st street to 22nd street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0a238b583cd3a7ab03d51b3c0048a400d140d5653b7ccff3396f7c23912f2892"
+}

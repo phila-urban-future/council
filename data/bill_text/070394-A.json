@@ -1,0 +1,35 @@
+{
+ "file_number": "070394-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/27/2007",
+ "title": "Authorizing the President of the Fairmount Park Commission and the Executive Director of Fairmount Park to enter into a lease agreement between the City of Philadelphia as landlord and the Philadelphia Authority for Industrial Development as tenant for further sublease to Historic Philadelphia, Inc., a certain parcel of land bounded by 6th Street, 7th Street, Race Street, and the Vine Street Expressway, commonly referred to as Franklin Square, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231450&GUID=B0B27C4E-A242-4353-8B30-C5A302914AA5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 070394-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196467&GUID=27F7EDE6-0BB6-4D95-A3AB-E09B2456F347"
+  },
+  {
+   "name": "CertifiedCopy070394-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196585&GUID=D2392145-BE8F-48DB-921F-962FE627A60F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the President of the Fairmount Park Commission and the Executive Director of Fairmount Park to enter into a lease agreement between the City of Philadelphia as landlord and the Philadelphia Authority for Industrial Development as tenant for further sublease to Historic Philadelphia, Inc., a certain parcel of land bounded by 6th Street, 7th Street, Race Street, and the Vine Street Expressway, commonly referred to as Franklin Square, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The President of the Fairmount Park Commission and the Executive Director of Fairmount Park are hereby authorized to enter into a lease agreement between the Fairmount Park Commission as landlord and the Philadelphia Authority for Industrial Development as tenant for further sublease to Historic Philadelphia, Inc., a certain parcel of land bounded by 6th Street, 7th Street, Race Street, and the Vine Street Expressway, commonly referred to as Franklin Square, which Lease and Sublease shall be substantially in the form set forth in Exhibit 1 hereto, with such changes as the City Solicitor deems necessary or appropriate to protect the interests of the City.\n\r\n\n\r\n\nSECTION 2. The Chief Clerk of City Council shall keep on file the document referred to as Exhibit 1 and shall make it available for inspection by the public during regular office hours.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7ddcf859605a25cd62f686456cb3474bc719e2fe71369d1642a95142dd630fb6"
+}

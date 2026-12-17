@@ -1,0 +1,28 @@
+{
+ "file_number": "000644",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/11/2001",
+ "title": "Revising parking regulations on Watts street, east side, from Ritner street to Porter street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225082&GUID=9CD4BC85-1F35-4AED-9C5A-7FFFA2885540&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00064400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198356&GUID=9B25A1AB-C638-4E60-847C-74B6E1907479"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising parking regulations on Watts street, east side, from Ritner street to Porter street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby terminated:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nWatts street, east side, Ritner street to Porter street.\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n7:00 A.M. to 7:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nWatts street, east side, Ritner street to Porter street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "419237cfa8adafefb2437a293d07efcf3eb211f26a8e693507bad94f57564a2f"
+}

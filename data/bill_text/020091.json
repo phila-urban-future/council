@@ -1,0 +1,28 @@
+{
+ "file_number": "020091",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/4/2002",
+ "title": "Authorizing the construction of sewers and appurtenant work in portions of Green lane.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226107&GUID=F6A3C9B5-6E50-479C-8292-02B291BBD51F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02009100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198654&GUID=E679015B-600A-4BD5-BB54-51B1BEE5170E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of sewers and appurtenant work in portions of Green lane.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewers, in the following locations:\n\r\n\n\r\n\nGreen lane from Broad street to Old York road\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e9120f0e8d5a84d4ed7aaf6674d4eb28af45957117abed51f6ff142ca9ece997"
+}

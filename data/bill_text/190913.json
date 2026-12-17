@@ -1,0 +1,33 @@
+{
+ "file_number": "190913",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by further providing with respect to uses permitted or prohibited in Commercial Districts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4231696&GUID=27466EE8-33F0-4842-9769-DD31C85FE1E0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19091300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7906165&GUID=322FEA90-8092-4E1A-95AE-005CC3E20DFC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-602"
+ ],
+ "sections_cited": [
+  "14-603",
+  "14-604"
+ ],
+ "n_additions": 3,
+ "n_deletions": 4,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by further providing with respect to uses permitted or prohibited in Commercial Districts, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nKey: In this Ordinance, deletions are indicated by { } rather than [ ]. {+Italics+} indicate new matter added.\n\nTitle 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-600. USE REGULATIONS.\n\n* * *\n\n§ 14-602. Use Tables.\n\n* * *\n\n(4) Commercial Districts.\n\nPrincipal uses are allowed in Commercial districts in accordance with Table 14-602-2. Uses classified as accessory uses, such as home occupations, are not regulated by the use table. Accessory uses are permitted in conjunction with allowed principal uses, provided they comply with all applicable regulations of § 14-603 (Use-Specific Standards) and § 14-604 (Accessory Uses and Structures).\n\n(a) Notes for Table 14-602-2.\n\n* * *\n\n[4] {Reserved.} {+In CA-2 districts, Visitor Accommodations are not permitted within 1,000 feet of a residential zoning district.+}\n\n* * *\n\nTable 14-602-2: Uses Allowed in Commercial Districts\n\nPrevious District Name\n\nC-1\n\nC-2/RC-2\n\n(/NCC)\n\nC-3/RC-3\n\nC-4\n\nC-5\n\nC-7/NSC\n\nASC\n\nDistrict Name\n\nCMX-1\n\nCMX-2\n\nCMX-2.5\n\nCMX-3\n\nCMX-4\n\nCMX-5\n\nCA-1\n\nCA-2\n\nUse-Specific Standards\n\nY = Yes permitted as of right | S = Special exception approval required N = Not allowed (expressly prohibited) | Uses not listed in this table are prohibited See § 14-602(4)(a) (Notes for Table 14-602-2) for information pertaining to bracketed numbers (e.g., “[2]”) in table cells.\n\n* * *\n\nCommercial Services Use Category\n\n* * *\n\nRadio, Television, and Recording Services\n\nN\n\nY\n\nY\n\nY\n\nY\n\nY\n\nY\n\nY\n\nVisitor Accommodations\n\nN\n\nN\n\nN\n\nY\n\nY\n\nY\n\nN\n\nY {+[4]+}\n\nCommissaries and Catering Services\n\nN\n\nY\n\nY\n\nY\n\nY\n\nY\n\nY\n\nY\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6d55476afdd7fc5206419593be8759166ce838e8120007c327d075d63755208c"
+}

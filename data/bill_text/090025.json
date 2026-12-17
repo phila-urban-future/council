@@ -1,0 +1,32 @@
+{
+ "file_number": "090025",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/2/2009",
+ "title": "Establishing a parking regulation on Tasker street, north side, 11th street to 12th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233211&GUID=EFBF7FB7-D37D-4B8F-8E09-FB5CF51DDBC2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09002500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197895&GUID=3DD950E1-9D64-4873-A504-0CA99AE8538E"
+  },
+  {
+   "name": "CertifiedCopy09002500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197896&GUID=2DFB7ABF-6F3B-44C4-94A6-6683574630C9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Tasker street, north side, 11th street to 12th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nTasker street, north side, 11th street to 12th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8692101a3da0d9d813ddee324113abf7827a0599e3a74c720920fd673feac9b0"
+}

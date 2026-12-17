@@ -1,0 +1,30 @@
+{
+ "file_number": "051102",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1800 of The Philadelphia Code, entitled \"School Tax Authorization,\" by adding a new Section 19-1801.1 providing for a cap on tax increases, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229930&GUID=D930BC03-0636-4D3A-BFF1-0BF6CEFA06FB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05110200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194201&GUID=FF19B173-D73E-421C-867F-8E6E73CADB55"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1800 of The Philadelphia Code, entitled \"School Tax Authorization,\" by adding a new Section 19-1801.1 providing for a cap on tax increases, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1800 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION.\n\r\n\n\r\n\n* * * *\n\r\n\n\r\n\n{+§19-1801.1. Cap on Tax Increases.+}\n\r\n\n\r\n\n{+(1) Notwithstanding the tax rate set forth in Section 19-1801 or any other law to the contrary, the tax levied on any real property shall not be greater than 104% of the prior year's tax levy; provided that the property is owned by the same person who owned the property at the time of the prior year's tax levy; and provided further that nothing in this Section shall relieve a taxpayer from liability for any portion of tax that is solely attributable to the construction of new buildings or structures, or to new improvements made to existing buildings and structures, to the extent the value of such construction or improvements was not accounted for in the assessments returned by the Board of Revision of Taxes the prior year's tax levy.+}\n\r\n\n\r\n\n{+(2) The provisions of subsection (1) shall apply to any tax levied by the Board of Education, regardless whether authorized by ordinance of City Council.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective upon enactment of authorizing legislation by the General Assembly.\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d8f98b352d74ca3de3a0a672ea7ac9154c37270bd6bd2bc39dcb4d41314d4f3b"
+}

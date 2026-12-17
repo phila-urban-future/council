@@ -1,0 +1,28 @@
+{
+ "file_number": "110657",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation on Grays Ferry Avenue, east side, Carpenter Street to Christian Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235694&GUID=269404BE-1259-454F-A658-4FD5635B8D90&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11065700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202362&GUID=F86CBAA5-B2C1-46F8-96E4-8574CCFC9353"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Grays Ferry Avenue, east side, Carpenter Street to Christian Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\nGrays Ferry Avenue, east side, Carpenter Street to Christian Street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3267e87417f12dbdf3f2ab1d0a1a63efbee9904fd9bfa1f20da8d8af8abc53b4"
+}

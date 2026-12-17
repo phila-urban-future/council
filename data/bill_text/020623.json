@@ -1,0 +1,30 @@
+{
+ "file_number": "020623",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 22-310 of The Philadelphia Code, entitled \"Deferred Retirement Option Plan (DROP),\" by eliminating the provisions that (i) limited the DROP to a specified test period and (ii) required certain findings by the Board of Pensions to continue the DROP after the test period, thereby enacting the DROP as a permanent part of the Public Employees Retirement Code; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226639&GUID=752091DC-C64D-445A-822C-5B83961EC050&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02062300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199333&GUID=C95E34B7-FFBF-47AA-81D2-97354061D248"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 22-310 of The Philadelphia Code, entitled “Deferred Retirement Option Plan (DROP),” by eliminating the provisions that (i) limited the DROP to a specified test period and (ii) required certain findings by the Board of Pensions to continue the DROP after the test period, thereby enacting the DROP as a permanent part of the Public Employees Retirement Code; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 22-310 of The Philadelphia Code is hereby amended to read as follows:\n\n§22-310. Deferred Retirement Option Plan (DROP).\n\n(1) {+Reserved.+} [Test DROP. The DROP described in this section is enacted as a test for a limited duration as provided below, and will not be continued unless the specified conditions are met. It is the intent of Council that the design of this test DROP is such that the impact of the plan will not result in more than an immaterial increase in the City’s normal cost of annually funding the Retirement System. Accordingly, this test DROP is subject to the following conditions:\n\n(a) This test DROP will be tested for a period of four years. Within 30 days of the fourth anniversary of the effective date of the ordinance that adds this subsection to provide for the test DROP, the Board shall seek an analysis from its actuary as to the experience of the test DROP for the preceding four years. If the Board, based on the report of its actuary, determines that the operation of the DROP, including any accrued liability, resulted in no, or an immaterial, increase in the City’s normal cost during the test period, then the DROP will cease to be a “test” DROP, and will continue under the same terms (except those relating to the “test” aspects) indefinitely unless and until further amended by Council. If the Board, based on the report of its actuary, determines that the operation of the DROP, including any accrued liability, resulted in a material increase in the City’s normal cost during the test period, then the DROP shall be automatically terminated, except that no member then currently enrolled in the DROP shall be divested of any rights under the DROP.]\n\n* * *\n\n____________________________\n\nExplanation:\n\n[Brackets] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "de7b402359f657e79bece5393cdbd9032da2c9ac12c7cb87f136488b2e8da3d2"
+}

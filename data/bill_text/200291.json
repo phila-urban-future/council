@@ -1,0 +1,33 @@
+{
+ "file_number": "200291",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/25/2020",
+ "title": "Amending Chapter 19-1500 of The Philadelphia Code, entitled “Wage and Net Profits Tax,” by revising certain tax rates, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4573945&GUID=A32ECF5F-D2BF-429A-AFB9-62ECDEF47E4D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20029101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8637780&GUID=FA8C1B5B-8F7A-4BA6-BEF5-A283F478F172"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1502"
+ ],
+ "sections_cited": [],
+ "n_additions": 13,
+ "n_deletions": 2,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1500 of The Philadelphia Code, entitled “Wage and Net Profits Tax,” by revising certain tax rates, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1500 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1500. WAGE AND NET PROFITS TAX.\n\n* * *\n\n§19-1502. Imposition of Tax.\n\n(1) Tax On Salaries, Wages, Commissions And Other Compensation.\n\n* * *\n\n(b) Non-Residents{+.+} An annual tax on salaries, wages, commissions and other compensation earned by non-residents of Philadelphia for work done or services performed or rendered in Philadelphia is imposed for general revenue purposes for the following periods at the following rates:\n\n* * *\n\nJuly 1, 2019 [, and thereafter] {+through June 30, 2020+}\n\n3.4481%\n\n{+July 1, 2020 through June 30, 2021+}\n\n{+3.5019%+}\n\n{+July 1, 2021, and thereafter+}\n\n{+3.4481%+}\n\n* * *\n\n(2) Tax On Net Profits Earned In Businesses, Professions Or Other Activities.\n\n* * *\n\n(b) {+Non-Residents+}. An annual tax on the net profits earned in businesses, professions or other activities conducted in Philadelphia by non-residents is imposed for general revenue purposes for the following periods at the following rates:\n\n* * *\n\nJanuary 1, 2019 [, and thereafter] {+through December 31, 2019+}\n\n3.4481%\n\n{+January 1, 2020 through December 31, 2020+}\n\n{+3.5019%+}\n\n{+January 1, 2021, and thereafter+}\n\n{+3.4481%+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c2ffcf8a5c2cefd43911da26739553d69fd6a80d4eb23a334e7d771d9cf23a0c"
+}

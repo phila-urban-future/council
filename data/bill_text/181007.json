@@ -1,0 +1,32 @@
+{
+ "file_number": "181007",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2018",
+ "title": "Amending Bill No. 100163-AA, entitled \"An Ordinance authorizing the City of Philadelphia to organize an authority to be known as The Philadelphia Energy Authority, pursuant to the terms of the 'Municipalities Authorities Act,' of 2001, June 19, P.L. 287, No. 22, as amended, under certain terms and conditions,\" to expand the responsibilities and powers of the Authority and authorizing an amendment to its Articles of Incorporation, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3756195&GUID=3698896E-596A-4396-A759-DC6383FDB36B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18100700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6792631&GUID=27B5F982-7885-41DE-9C09-C15D9FBB83E0"
+  },
+  {
+   "name": "CertifiedCopy18100700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6970635&GUID=7F5ED8C9-6224-44C4-8CA2-1341338C69DC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 5,
+ "italic_runs": 3,
+ "strike_runs": 5,
+ "markup": "Title\n\nAmending Bill No. 100163-AA, entitled “An Ordinance authorizing the City of Philadelphia to organize an authority to be known as The Philadelphia Energy Authority, pursuant to the terms of the ‘Municipalities Authorities Act,’ of 2001, June 19, P.L. 287, No. 22, as amended, under certain terms and conditions,” to expand the responsibilities and powers of the Authority and authorizing an amendment to its Articles of Incorporation, all under certain terms and conditions.\n\nBody\n\nWHEREAS, Bill No. 100163-AA, adopted July 29, 2010, authorized the organization of the Philadelphia Energy Authority, pursuant to the provisions of the Municipality Authorities Act of 1945, as amended, 53 Pa. C.S. § 5601 {+et seq+}.;\n\nWHEREAS, That ordinance set forth the responsibilities and powers of the Authority; and\n\nWHEREAS, It is desirable to expand upon the responsibilities, purposes and powers of Authority; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of Bill No. 100163-AA is hereby amended as follows (additions in Bold; deletions in [-Strikethrough-]):\n\nSECTION 1. The municipal authorities of the City of Philadelphia are authorized to organize an Authority pursuant to the Municipality Authorities Act, 53 Pa. C.S. § 5601 {+et seq+}. (the “Act”). The Authority’s purposes and responsibilities shall be limited to actions for and concerning (i) the development, [-or-] facilitation and/or financing of energy storage and/or generation projects, (ii) the development, [-or-] facilitation and/or financing of energy efficiency projects, [-and-] (iii) the purchase or facilitation of energy supply and energy services on behalf of the City of Philadelphia, government agencies, institutions and businesses, as well as the education of consumers regarding choices available in the marketplace, [-as permitted by the aforesaid “Municipality Authorities Act.”-] and (iv) the promotion of a vital clean energy sector of the Philadelphia economy and increased employment in the sector by undertaking efforts to strengthen the markets for energy efficiency and energy storage and generation projects. The Authority shall have and may exercise all of the powers set forth in the Act that are necessary or convenient for carrying out its purposes and responsibilities.\n\nSECTION 2. The City Solicitor is authorized to file any amendment to the Articles of Incorporation of the Authority deemed necessary or appropriate to carry out the purposes of this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "c54158c3149bf5a9843775e860cee46c55cbe61de6dfda4bb9ae499217f0f58a"
+}

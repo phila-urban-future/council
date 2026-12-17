@@ -1,0 +1,28 @@
+{
+ "file_number": "020565",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Establishing a parking regulation on Hutchinson street, east side, Fitzwater street to Catharine street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226581&GUID=FA772673-D94F-4C1A-8724-259A8ED7754A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02056500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198821&GUID=471DB41A-C0A2-41A4-9EF5-76B7E722AD01"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Hutchinson street, east side, Fitzwater street to Catharine street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nHutchinson street, east side, Fitzwater street to Catharine street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f7b7b0faa72c195224359458834d949b1fe27710f3ab7ad903018ec1e11b3e0f"
+}

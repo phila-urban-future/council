@@ -1,0 +1,28 @@
+{
+ "file_number": "260463",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Authorizing the revision of lines and grades on a portion of City Plan No. 120 by striking from the City Plan and vacating Cleveland Street from Girard Avenue northwardly to Stiles Street, striking from the City Plan and vacating Stiles Street from 18th Street westwardly to 19th Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8006954&GUID=CC0DBDD5-767D-4BEB-B8E8-44FA5E8007EF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26046300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15474332&GUID=C7ACE3E2-6A11-4D50-8F43-7CE91C39777B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the revision of lines and grades on a portion of City Plan No. 120 by striking from the City Plan and vacating Cleveland Street from Girard Avenue northwardly to Stiles Street, striking from the City Plan and vacating Stiles Street from 18th Street westwardly to 19th Street, under certain terms and conditions.",
+ "certified_version": "",
+ "sha256": "acfc5a1aec0672a471d8614c1086654a5c15b33a63ebdc2b3c5423b4a1707ff9"
+}

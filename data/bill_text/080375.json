@@ -1,0 +1,30 @@
+{
+ "file_number": "080375",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2008",
+ "title": "Establishing a one way regulation on Brighton Street, from Sackett Street to Rowland Avenue, eastbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232589&GUID=C51CFF2B-6334-426F-B26F-255C13F181AE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08037500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197294&GUID=44090CC7-95E0-4D24-9DC8-8244277B0E9E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #ff0000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 8pt;\r\ncolor: #ff0000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one way regulation on Brighton Street, from Sackett Street to Rowland Avenue, eastbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one way regulation, heretofore established on a trial basis, is hereby established.\n\r\n\n\r\n\nBrighton Street, from Sackett Street to Rowland Avenue, eastbound.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "86fc620aed14aa49bc10841ac77ff4cfa85df0d19f20851191f7125c7078aea6"
+}

@@ -1,0 +1,39 @@
+{
+ "file_number": "230144",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2023",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2024-2029 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048726&GUID=EB1B8098-FEED-4980-B182-9B201775DA18&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "230144 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12082910&GUID=39ED33D0-DE9C-430B-BFB4-8D6DB333B144"
+  },
+  {
+   "name": "Bill No. 23014401, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12082934&GUID=2DA99069-8D02-49C4-AB24-9E039E68ED88"
+  },
+  {
+   "name": "CertifiedCopy23014401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12117056&GUID=41292A21-62A4-4F2E-90A9-5A3F3E8B7B09"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo adopt a Capital Program for the six Fiscal Years 2024-2029 inclusive.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. A Capital Program for the six Fiscal Years 2024 to 2029, inclusive, totaling thirteen billion, three hundred and three million, twenty-two thousand dollars ($13,303,022,000), is hereby adopted as set forth in the attached Exhibit “A.”\n\nEnd",
+ "certified_version": "",
+ "sha256": "6f74d0e260cef96fbeb633384589c019fee5c4a5ad42498a64ff18d3798b9d50"
+}

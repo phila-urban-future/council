@@ -1,0 +1,34 @@
+{
+ "file_number": "240666",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2025",
+ "title": "Amending Chapter 9-1000 of The Philadelphia Code, entitled “Trades”, by adding requirements and establishing certain limits related to electrical contractors, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6851294&GUID=E7911AB3-A5A6-43F3-980D-13E98F7FF52D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24066600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13292865&GUID=536966FF-F87F-4FE6-81E4-6452689ADB19"
+  },
+  {
+   "name": "CertifiedCopy24066600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14309650&GUID=829BBB2F-11FB-480F-AD3D-65177E653D18"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-1006"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-1000 of The Philadelphia Code, entitled “Trades”, by adding requirements and establishing certain limits related to electrical contractors, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-1000. TRADES\n\n* * *\n\n§ 9-1006. Electrical Contractors.\n\n* * *\n\n(2) Requirements for License. No Electrical Contractor's License shall be issued unless the following provisions have been satisfied:\n\n* * *\n\n{+(d) Electric Vehicle Charger Certification. An applicant seeking to install, maintain, or upgrade an electrical vehicle charger shall submit proof of completion of the Electric Vehicle Infrastructure Training Program or an equivalent program approved by the Department.+}\n\n* * *\n\n(6) Prohibited Conduct. No Electrical Contractor shall:\n\n* * *\n\n{+(f) install an electric vehicle charger unless the contractor has satisfied the requirements of Subsection (2)(d) (“Electric Vehicle Charger Certification”).+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect thirty (30) days following adoption into law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1a9730a0533a916924676dc4ba620693dfa141fe4ab8bcd20d1d454dc4c9d4a6"
+}

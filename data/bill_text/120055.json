@@ -1,0 +1,31 @@
+{
+ "file_number": "120055",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" to authorize and regulate the placement of advertising on school buses owned or controlled by the School District of Philadelphia, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236027&GUID=0C670288-FFD1-430F-B588-DCC5EDA4FF06&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12005500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202558&GUID=282867BE-5477-4664-B9D9-CAD8312FC11E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-2101",
+  "21-2102"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #ffff00;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 21 of The Philadelphia Code, entitled Miscellaneous, to authorize and regulate the placement of advertising on school buses owned or controlled by the School District of Philadelphia, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 21. MISCELLANEOUS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 21-2100. ADVERTISING ON SCHOOL BUS EXTERIORS+}\n\r\n\n\r\n\n{+§ 21-2101. Advertising on School Buses.+}\n\r\n\n\r\n\n{+(1) The School District of Philadelphia shall solicit bids and award a contract or contracts for the placement of advertising, or for the administration of the placement of advertising, on the exterior of buses owned or controlled by the District.+}\n\r\n\n\r\n\n{+(2) Advertisements for tobacco or alcohol products, advertisements that depict indecent sexual or excretory activities in a patently offensive manner as measured by contemporary community standards with respect to suitability for minors, or advertisements that contain material that is political in nature, or relates to a political activity, campaign, or candidate, shall be prohibited.+}\n\r\n\n\r\n\n{+(3) The design, placement, and size of signage on the exterior of a school bus shall, consistent with Title 75 of the Pennsylvania Consolidated Statutes, pertaining to Vehicles, be prescribed by the Superintendent of Schools.+}\n\r\n\n\r\n\n{+§ 21-2102. Revenues from Advertising.+}\n\r\n\n\r\n\n{+(1) The net proceeds of any program of advertising pursuant to this Chapter shall be funds of the School District.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective upon the enactment of authorizing legislation by the General Assembly.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8c43c41c7e200dd9cbffe0e1c623dd8c3b5e52e3670ca57e450348e5ed0cdcc4"
+}

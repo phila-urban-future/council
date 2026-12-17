@@ -1,0 +1,28 @@
+{
+ "file_number": "070696",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the installation of a traffic light at Sorrento Road and Conshohocken Avenue, the installation of stop signs on 47th Street at the intersection of Conshohocken Avenue, and the removal of the traffic light from 47th Street and Conshohocken Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231751&GUID=6DF7A17C-2B03-46A6-B736-49930271599C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07069600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196477&GUID=0148FD25-E0A3-4462-8326-E553E7E77E78"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of a traffic light at Sorrento Road and Conshohocken Avenue, the installation of stop signs on 47th Street at the intersection of Conshohocken Avenue, and the removal of the traffic light from 47th Street and Conshohocken Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. A traffic light shall be placed and maintained at the following location in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Sorrento Road and Conshohocken Avenue.\n\r\n\n\r\n\nSection 2. The traffic light shall be removed from the following location in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) 47th Street and Conshohocken Avenue.\n\r\n\n\r\n\nSection 3. Stop signs shall be placed and maintained at the following location in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) On 47th Street at the intersection of Conshohocken Avenue.\n\r\n\n\r\n\nSection 4. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b2fe21dc93c8b81795568c3110e1779ab649f94727b47e4569483d9ee5437a5d"
+}

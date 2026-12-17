@@ -1,0 +1,30 @@
+{
+ "file_number": "060156",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2006",
+ "title": "Amending Section 12-1120 of The Philadelphia Code, entitled \"Abandoned Vehicles,\" by increasing the towing and storage fees that an authorized salvor may charge for towing and storing an abandoned vehicles, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230229&GUID=B0E4437B-8489-495D-9896-37F2C7541C10&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06015600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194596&GUID=ADF8F2FF-249A-423C-90F1-BE23ED179C56"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-1120"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 3,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-1120 of The Philadelphia Code, entitled Abandoned Vehicles, by increasing the towing and storage fees that an authorized salvor may charge for towing and storing an abandoned vehicles, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-1120 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§12-1120. Abandoned Vehicles.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(5) Upon written request of the Police Department as per 67 Pa. Code Sec. 253.5(b), an authorized salvor shall take possession of and remove to the storage facility of the salvor any abandoned vehicle located within thirty (30) miles of the place of business of the salvor. When a vehicle is towed by an authorized salvor as an abandoned vehicle, the provisions of Chapter 73 of the Vehicle Code, 75 Pa. C.S.A., Sec. 7301-7312, and of Chapter 253 of the Pennsylvania Code, 67 Pa. Code Sec. 253.1-253.6 shall apply.\n\r\n\n\r\n\n(6) The salvor shall not charge more than [forty-five (45) dollars] {+one hundred dollars ($100)+} for the towing of the abandoned vehicle and not more than [six (6) dollars] {+eleven dollars and fifty cents ($11.50)+} per day for [the] {+each of the first five days of+} storage of that same abandoned vehicle{+, and not more than seventeen dollars and twenty-five cents ($17.25) for each day of storage thereafter+}.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "ef4cdc4708690a321cca83ff3c373243aca4f71497f959ef6f4bcf86bd8c9fdd"
+}

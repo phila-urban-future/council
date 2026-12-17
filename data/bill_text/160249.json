@@ -1,0 +1,30 @@
+{
+ "file_number": "160249",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Amending Section 9-3908 of The Philadelphia Code, entitled \"Notification of License Obligation,\" by adding a requirement for the City to provide an explanation of the license requirements for vacant properties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2679814&GUID=7E6C018B-BF53-4666-B7A6-2E5CD2BF2BD4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16024900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4542431&GUID=BFE9760D-8B28-4697-8683-93310DBF80AF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3908"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-3908 of The Philadelphia Code, entitled “Notification of License Obligation,” by adding a requirement for the City to provide an explanation of the license requirements for vacant properties, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-3908 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-3908. Notification of License Obligation.\n\n(1) Notification of License Obligation.\n\n(a) Whenever the City issues a certificate to an owner indicating the zoning classification and the legality of the existing use of a property to be sold, as required by the act of November 28, 1973 (P.L. 348, No. 121), as amended (21 P.S. § 613), such certificate shall include a summary of the license and owner accountability responsibility requirements of this Chapter and the property maintenance requirements of Title 4, Subcode PM (the Philadelphia Property Maintenance Code). Such summary shall contain, at minimum, the following information:\n\n(i) an explanation of the property license requirements, including the following statement: \"No person shall collect rent with respect to any property without first obtaining a license pursuant to Chapter 9-3900 of The Philadelphia Code\";\n\n(ii) {+an explanation of the license requirements applicable to vacant lots, structures and waterfront structures, including the following statement: “The owner of a vacant lot, structure or waterfront structure is required to obtain a license pursuant to Chapter 9-3900 of The Philadelphia Code.”+}\n\n{+(iii)+} an explanation of how an owner can obtain a copy of the Philadelphia Property Maintenance Code; and\n\n[(iii)] {+(iv)+} the following statement: \"Failure of the buyer to obtain a property license, if required by Chapter 9-3900 of The Philadelphia Code, within ten (10) days after the transfer of ownership shall constitute a violation of The Philadelphia Code and may result in fines and penalties.\"\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "910e99bbabbec6ad9b260dda631430b776e307ed9a28f92eddba3a1ea81ae55d"
+}

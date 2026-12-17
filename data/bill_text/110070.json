@@ -1,0 +1,33 @@
+{
+ "file_number": "110070",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/5/2011",
+ "title": "Amending certain Sections of Title 3 (\"Air Management Code\") of The Philadelphia Code relating to license and permit fees and other charges by modifying the amount of such fees, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235106&GUID=C340003A-143B-4DF1-8D65-3C2EC6BEE746&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11007001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202008&GUID=B6FEA87C-0748-4CD7-B950-3DE9ABA4F2A4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "3-307"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 9,
+ "strike_runs": 2,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending certain Sections of Title 3 (Air Management Code) of The Philadelphia Code relating to license and permit fees and other charges by modifying the amount of such fees, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 3 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 3. AIR MANAGEMENT CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 3-300. ADMINISTRATIVE PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n§ 3-307. Fees.\n\r\n\n\r\n\n(1) Installation Permits. The fee shall be as follows:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(f) Others $400.00\n\r\n\n\r\n\n(2) Operating Licenses. An operating license shall be obtained for each boiler, furnace, or other combustion unit, process unit, or air-cleaning device and their related appurtenances. In general, the classification established for the installation permit shall apply to operating licenses. A fee of $150.00 shall be charged for the issuance of an indefinite operating license. An annual fee for renewable operating licenses shall be charged according to the following schedule:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(g) Gas Stations $275.00+}\n\r\n\n\r\n\n[-(g)-]{+(h)+} Others $400.00\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[-Strikethrough-] indicates matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "17f21db9894f01b3e0c91870bad381a3fef541f2390ab1d697ab08f17e5c06ac"
+}

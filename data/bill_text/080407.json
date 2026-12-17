@@ -1,0 +1,28 @@
+{
+ "file_number": "080407",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/15/2008",
+ "title": "Authorizing the City's Chief Information Officer, on behalf of the City, to enter into multi-year contracts with one or more providers of on-line legal research services to be used by various City and City-funded agencies, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232621&GUID=FF6B269B-4DF1-49A9-9182-A44B0BFF4314&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08040700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197252&GUID=FF3D1AC3-596B-4455-84A5-38A0F6EB0343"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the City's Chief Information Officer, on behalf of the City, to enter into multi-year contracts with one or more providers of on-line legal research services to be used by various City and City-funded agencies, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Chief Information Officer is hereby authorized to enter into a contract on behalf of the City with one or more providers of on-line legal research services to be used by various City and City-funded agencies. Such contracts may be for terms in excess of one year, but not for terms in excess of four years, and shall include such terms and conditions as the Chief Information Officer and the City Solicitor deem necessary or appropriate in the interest of the City. The City's total annual payment under all such contracts shall not exceed $500,000.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2e4212cf645e7c2e33318127d369a7222fd41dbb015875e35ee39d78887b0a45"
+}

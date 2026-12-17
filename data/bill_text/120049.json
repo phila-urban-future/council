@@ -1,0 +1,30 @@
+{
+ "file_number": "120049",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2012",
+ "title": "Amending Chapter 10-100 of The Philadelphia Code, entitled \"Animals,\" to provide for limits on the numbers of dogs and cats, sterilized and unsterilized, permitted on residential properties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236021&GUID=16136E25-0268-46E5-910D-826410FC01E7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12004900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202995&GUID=1C6C00AC-7A34-48D1-B5AB-000FE7E7A6FC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-103"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-100 of The Philadelphia Code, entitled Animals, to provide for limits on the numbers of dogs and cats, sterilized and unsterilized, permitted on residential properties, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 10-103 of The Philadelphia Code (Licensing and Rabies Vaccination) is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-100. ANIMALS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-103. Licensing and Rabies Vaccination.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Maximum Number of Dogs and Cats Allowed. [No residential dwelling unit that is not registered as a kennel shall keep] {+Except in connection with the operation of a registered kennel, or unless the Animal Control Agency has granted a waiver pursuant to such regulations as it may establish, no+} more than twelve (12) adult dogs or cats combined, of which no more than two (2) dogs and two (2) cats may be unsterilized, [unless the Animal Control Agency has been notified and granted a waiver.] {+may be kept—+}\n\r\n\n\r\n\n{+(a) on a parcel of land on which only one residential dwelling unit is located; or+}\n\r\n\n\r\n\n{+(b) in any residential dwelling unit on a parcel of land on which multiple residential dwelling units are located.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "82b0eec959d774f9c2d0c1e6edac23e0f9cada2d01b6a49d101e15bbe39d3bb3"
+}

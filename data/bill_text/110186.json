@@ -1,0 +1,34 @@
+{
+ "file_number": "110186",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/12/2011",
+ "title": "Authorizing the Commissioner of Public Property on behalf of the City of Philadelphia to convey to the Philadelphia Authority for Industrial Development, a parcel of land with the improvements thereon, located at 1900-70 North 9th Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235222&GUID=841714F8-0805-4381-8296-0B057223E1D4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "110186 - 9th & Berks Exhibit A.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201790&GUID=9AB429EE-F65E-4717-A0A4-DE42202522C0"
+  },
+  {
+   "name": "CertifiedCopy11018600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202004&GUID=9449659C-DD2D-4390-99F3-9F7388145BF1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property on behalf of the City of Philadelphia to convey to the Philadelphia Authority for Industrial Development, a parcel of land with the improvements thereon, located at 1900-70 North 9th Street, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property on behalf of the City of Philadelphia is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID), a parcel of land, together with the improvements thereon, located at 1900-70 North 9th Street (the property), as identified in the map attached hereto as Exhibit A.\n\r\n\n\r\n\nSECTION 2. Conveyance of the property to PAID shall be conditioned upon a commitment by PAID to require an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code, as amended.\n\r\n\n\r\n\nSECTION 3. The instruments and documents necessary to effectuate the transaction authorized by this Ordinance shall contain such terms and conditions as the City Solicitor deems necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nExhibit \"A\"\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7450ba12c8f86c8e420bd99b4aaf635e67e98aa1f236e87ba396cd1ff133fe2c"
+}

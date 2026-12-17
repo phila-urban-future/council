@@ -1,0 +1,34 @@
+{
+ "file_number": "060831",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/7/2006",
+ "title": "Authorizing the paving of Palermo Drive, Colli Drive, Milano Drive, San Vincenzo Drive, Napoli Way, Pietro Way, Messina Way, Hartranft Street, Calabria Way, Foggia Drive, Salerno Way, Roma Drive, Genoa Drive and Trieste Way, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230904&GUID=1F723E1D-73DB-4CF9-8D42-6ECBE18FC0FD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06083100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195697&GUID=821A9312-90F2-47AD-9169-10050E47D1B3"
+  },
+  {
+   "name": "CertifiedCopy06083100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195902&GUID=5E5E58EC-735E-4F49-BC96-0EBE4851A529"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the paving of Palermo Drive, Colli Drive, Milano Drive, San Vincenzo Drive, Napoli Way, Pietro Way, Messina Way, Hartranft Street, Calabria Way, Foggia Drive, Salerno Way, Roma Drive, Genoa Drive and Trieste Way, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Section 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Palermo Drive from Penrose Avenue to Pietro Way, Colli Drive from Pietro Way to Messina Way, Milano Drive from Pietro Way to Messina Way, San Vincenzo Drive from Pietro Way to Messina Way, Napoli Way from Pietro Way to Roma Drive, Pietro Way from Colli Drive to Roma Drive, Messina Way from Colli Drive to Napoli Way, Hartranft Street from a point approximately 466 feet southeast of 26th Street to Penrose Ferry Road, Calabria Way from Hartranft Street to Foggia Drive, Foggia Drive from Salerno Way to Pietro Way, Salerno Way from Foggia Drive to Roma Drive, Roma Drive from Salerno Way to Trieste Way, Genoa Drive from Napoli Way to Trieste Way and Trieste Way from Genoa Drive to Roma Drive.\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Palermo Drive, Colli Drive, Milano Drive, San Vincenzo Drive, Napoli Way, Pietro Way, Messina Way, Hartranft Street, Calabria Way, Foggia Drive, Salerno Way, Roma Drive, Genoa Drive and Trieste Way at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\nEnd",
+ "certified_version": "",
+ "sha256": "468dcd3ae25c935c951c6ec909d150c6ef6f93acc661384ef94897e7c98c69c5"
+}

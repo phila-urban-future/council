@@ -1,0 +1,28 @@
+{
+ "file_number": "010636",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/4/2002",
+ "title": "Regulating the direction of movement of traffic on Pickering street, from Greenwood avenue to Vernon road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225891&GUID=3AAD794C-A400-4935-A9FE-D4A0A68977F6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01063600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198600&GUID=2855BB4E-F767-494B-99E4-0771E498A51F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on Pickering street, from Greenwood avenue to Vernon road.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following one way regulation is hereby established:\n\r\n\n\r\n\nPickering street, from Greenwood avenue to Vernon road, northbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "843dc27aa65ecf0a7fdb77e911af69431c3c68a24f843d941a71660fe38a99b9"
+}

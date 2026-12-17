@@ -1,0 +1,30 @@
+{
+ "file_number": "070912",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 6-301 of The Philadelphia Code, entitled \"Food Establishments,\" by establishing the licensing fee and licensing requirements for food establishments with seating for 30 or less patrons where the preparation or serving of food and/or beverages is primarily for consumption off the premises, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231967&GUID=D6E28E43-BD00-4437-A52A-9F8F9EE2A748&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07091200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196603&GUID=AFCAA70B-ED46-4433-A34E-3D3106FB7A71"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-301"
+ ],
+ "sections_cited": [],
+ "n_additions": 14,
+ "n_deletions": 2,
+ "italic_runs": 26,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 6-301 of The Philadelphia Code, entitled ÒFood Establishments,Ó by establishing the licensing fee and licensing requirements for food establishments with seating for 30 or less patrons where the preparation or serving of food and/or beverages is primarily for consumption off the premises, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 6-301 of The Philadelphia Code is amended to read as follows:\n\n§ 6-301. Food Establishments.\n\n* * *\n\n(4) Except as provided in § 6-301(5) the license fee for food establishments selling food is:\n\n(a) Food establishments where food is prepared or served for consumption on or off the premises, including but not limited to, eating and drinking establishments and caterers, {+and which are not subject to the terms of §6-301(4)(k)+}:\n\n* * *\n\n{+(k) Food establishments with seating for no more than 30 patrons where food and/or beverages are primarily prepared or served for consumption off the premises, including but not limited to delicatessens, convenience stores and grocery stores, two hundred twenty ($220) dollars.+}\n\n* * *\n\n{+(7) In addition to the requirements set forth in §6-301(6), every food establishment with seating for no more than 30 patrons where food and/or beverages are primarily prepared or served for consumption off the premises shall be conducted, operated, and maintained in accordance with the following additional requirements:+}\n\n{+(a) The posting of at least one “NO LOITERING” sign on the outside of the premises in plain view of passersby combined with the taking of reasonable steps in order to disperse any persons from loitering outside of the premise, including where warranted providing prompt notice to law enforcement authorities.+}\n\n{+(b) The maintenance of sanitary restrooms for patrons in good working order with clearly visible signs indicating their availability.+}\n\n{+(c) The provision of suitable chairs and tables for at least 30 patrons.+}\n\n{+(d) The restriction of advertising signage to at most 33% of available window, interior wall and counter space.+}\n\n{+(e) The maintenance of cleanliness of the sidewalk area abutting the premises during all hours in which the establishment is in operation.+}\n\n{+(f) The prohibition of any pay telephones on the exterior walls and anywhere in the interior of the premises.+}\n\n{+(g) The installation and continuous operation of video surveillance cameras with a clear and unobstructed view of the exterior, along with the posting of signs indicating the presence and use of such cameras.+}\n\n{+(h) The continued compliance with all federal, state and local laws applicable to the operations of the food establishment.+}\n\n[(7)] {+(8)+}\n\n* * *\n\n[(8)] {+(9)+}\n\n* * *\n\nSECTION 2. This Section shall go into effect immediately upon becoming law.\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2ccb372f7ed4f1e11376542e086e323c4d7bf911cb1a8ed2bd0f95c6a621d80a"
+}

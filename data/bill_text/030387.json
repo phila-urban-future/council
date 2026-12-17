@@ -1,0 +1,28 @@
+{
+ "file_number": "030387",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2003",
+ "title": "Authorizing the installation of stop signs on Second Street at the intersection of Poplar Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227244&GUID=0CF14FF2-1062-4D1D-B1CC-2CDE079E5426&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03038700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199030&GUID=5C008C3F-E5FB-4DCD-BFFB-174D8690118C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of stop signs on Second Street at the intersection of Poplar Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Stop signs shall be placed and maintained at the following location in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) on Second Street at the intersection of Poplar Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "175433bb1360f9337521ba7a7450cd4a6fb1086f74e8b331a6134848eed046c3"
+}

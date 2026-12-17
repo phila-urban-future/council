@@ -1,0 +1,28 @@
+{
+ "file_number": "000365",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Authorizing the installation of stop signs on Venango street at the intersection of Weikel street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224802&GUID=D9E595B9-F26D-4D52-BC2C-5557785BC9DC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00036500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198286&GUID=E4F7E4C3-83B7-455D-96E8-736820E0C0E8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of stop signs on Venango street at the intersection of Weikel street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Stop signs shall be placed and maintained at the following location in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\r\n\non Venango street at the intersection of Weikel street.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "182e174468246f4bfc1aa60df5ec2fdf32dd29c6e0fe30159ef61be78fd58633"
+}

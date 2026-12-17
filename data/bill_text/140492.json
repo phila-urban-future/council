@@ -1,0 +1,31 @@
+{
+ "file_number": "140492",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2014",
+ "title": "Amending Chapter 12-2700 of The Philadelphia Code, entitled \"Permit Parking Districts,\" to revise the definition of \"vehicle\" to include motor-driven cycles, to specify the manner in which the number of vehicles in a household is to be calculated, and to further provide with respect to the fee for the issuance of residential parking permits to motorcycles and motor-driven cycles; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1801849&GUID=53311047-36E6-4AD2-B54E-CCCC2E6D98E8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14049200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3216682&GUID=598A1605-16FC-4777-8BEA-508114AE62C0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2702",
+  "12-2705"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Candara;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-2700 of The Philadelphia Code, entitled Permit Parking Districts, to revise the definition of vehicle to include motor-driven cycles, to specify the manner in which the number of vehicles in a household is to be calculated, and to further provide with respect to the fee for the issuance of residential parking permits to motorcycles and motor-driven cycles; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-2700 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-2702. Definitions.\n\r\n\n\r\n\nFor the purpose of this Chapter:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(c) Vehicle means an automobile, motorcycle, {+motor-driven cycle,+} or van or passenger utility vehicle intended primarily for personal use and not exceeding twenty (20) feet in length.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-2705. Issuance of Resident Parking Permits.\n\r\n\n\r\n\n(a) Subject to the provisions of subsections (b), (c), (d), and (e) of this Section, the Department of Licenses and Inspections shall issue one (1) resident parking permit for the vehicle described in the application to an applicant who has submitted a completed permit application and an annual permit fee of thirty-five dollars ($35.00) for the first vehicle in a household; fifty dollars ($50.00) for the second vehicle in a household; seventy-five dollars ($75.00) for the third vehicle in a household; and one hundred dollars ($100.00) for the fourth or more vehicles in a household{+; provided, however, that in determining the number of vehicles in a household, the Department shall not count motorcycles or motor-driven cycles; and provided, further, that the annual fee for each motorcycle or motor-driven cycle shall be thirty-five dollars ($35.00)+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect in thirty (30) days.\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ab7da8bcedb9acfec189d3be6590f037eacb3d53a2146304a545ad2bbce27c19"
+}

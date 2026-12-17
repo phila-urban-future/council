@@ -1,0 +1,28 @@
+{
+ "file_number": "090210",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Renaming and designating the McAlpin Playground located at 36th and Aspen Streets as the \"Miles Mack Playground\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233396&GUID=E7F3765A-20C3-4447-8E72-6DC14C6A67A2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09021000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198125&GUID=5CD6AD24-597B-4517-8DF4-B8AAD8429E6C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating the McAlpin Playground located at 36th and Aspen Streets as the \"Miles Mack Playground\".\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The McAlpin Playground located at 36th and Aspen Streets is hereby renamed and designated as the \"Miles Mack Playground.\"\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "517e401c97fba49bdf072b6e0da4d75fc0ce1824b417b44d9de3c6277f06d70d"
+}

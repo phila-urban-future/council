@@ -1,0 +1,31 @@
+{
+ "file_number": "210868",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-4900 of The Philadelphia Code, entitled “Prohibition on Use of Certain Bags By Retail Establishments,” to further define the term single-use plastic bag and add reporting provisions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5198743&GUID=C789E8A0-0F41-4AF8-A215-6540D8C8E570&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21086800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9933580&GUID=835C6EAD-7A5C-4131-ABE6-092E007DA8A6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-4901",
+  "9-4904"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-4900 of The Philadelphia Code, entitled “Prohibition on Use of Certain Bags By Retail Establishments,” to further define the term single-use plastic bag and add reporting provisions, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 9-4900. PROHIBITION ON USE OF\n\nCERTAIN BAGS BY RETAIL ESTABLISHMENTS\n\n§ 9-4901. Definitions.\n\n* * *\n\n(6) Single-use Plastic Bag means a bag made from [plastic that is less than 2.25 mils thick or] {+plastic, including a plastic bag+} made through a blown-film extrusion process, but not including an Exempted Bag.\n\n* * *\n\n§ 9-4904. Study of Bag Use.\n\nThe Office of Sustainability, or such other office or department as may be designated by the Mayor, is called upon to conduct or commission a study of the quantities and frequency of the provision by retail establishments to customers of Single-use Plastic Bags, other plastic bags, non-Recyclable Paper Bags, Recyclable Paper Bags and any other bags before the effective date; six months after the effective date; and one year after the effective date. {+The findings of this study may inform future changes to the regulation of the provision of bags by retail establishments. If the use of single use bags does not decline by 80% following the one year study or by January 1, 2023 an imposition of a 15 cent fee per bag will be imposed at the retail level on all single use bags.+} Any such reports shall be provided to the Chief Clerk of Council and posted on a City webpage within two weeks of finalization of the report.]\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "560b5d7fe4dd093bf62b230cda6a53672977b29866b5e690ff9020c353a0246a"
+}

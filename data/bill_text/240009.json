@@ -1,0 +1,32 @@
+{
+ "file_number": "240009",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2024",
+ "title": "Establishing parking regulations in the vicinity of: Gross street and Arch street; Dewey street and Market street; Arch street to N. 57th street; N. 61st street between Arch street and Race street; N. 57th street and Market street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6496679&GUID=4E5EC139-6D4E-442D-9C89-8C69F3E20924&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24000900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12628138&GUID=A05F8AE3-2E7E-40CE-B022-0B8B62D36836"
+  },
+  {
+   "name": "CertifiedCopy24000900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12830267&GUID=1D107F57-4325-4D34-B76F-1E9CCCF0C4FD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Gross street and Arch street; Dewey street and Market street; Arch street to N. 57th street; N. 61st street between Arch street and Race street; N. 57th street and Market street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n9:00 AM - 5:00 PM\n\nMonday - Friday\n\nExcept RPP #3\n\nGross street, east side, Arch street to Race street\n\nSection 2. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n6:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #3\n\nDewey street, east side, Market street to Arch street\n\nSection 3. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #3\n\nArch street, both sides, N. 57th street to N. 58th street\n\nSection 4. The following parking regulation is hereby established.\n\nThree-Hour Parking\n\n6:00 AM - 12:00 AM\n\nMonday - Friday\n\nExcept RPP #3\n\nN. 61st street, both sides, Arch street to Race street\n\nSection 5. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n6:00 AM - 12:00 AM\n\nMonday - Friday\n\nExcept RPP #3/2\n\nN. 61st street, both sides, Market street to Arch street\n\nSection 6. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP #3/2\n\nN. 57th street, both sides, Market street to Arch street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "6d581646aee1e32ee30b646b9c03c97bc5b816c0b7009a066dcb21b4e4c22948"
+}

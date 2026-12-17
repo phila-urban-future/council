@@ -1,0 +1,34 @@
+{
+ "file_number": "060630",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2006",
+ "title": "Amending Section 19-2604 of The Philadelphia Code, entitled \"Tax Rates, Credits, and Alternative Tax Computation,\" by amending the provisions of the new job creation tax credit with respect to businesses that create new jobs for ex-offenders; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230703&GUID=893B3027-1CD1-4BEC-8811-60979BD8AD14&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06063000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195491&GUID=20C947CA-921E-4892-9930-853D56DB8F8C"
+  },
+  {
+   "name": "CertifiedCopy06063000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195716&GUID=D4F9C586-8338-4C25-8166-464FB603AFF7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-2604 of The Philadelphia Code, entitled Tax Rates, Credits, and Alternative Tax Computation, by amending the provisions of the new job creation tax credit with respect to businesses that create new jobs for ex-offenders; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-2604 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n* * *\n\r\n\n(7) Credit for New Job Creation.\n\r\n\n* * *\n\r\n\n(d) Tax Credits.\n\r\n\n(1) Maximum amount. A business may claim a tax credit in an amount equal to two percent of the annual wages paid for each new job, or $1,000 per new job created {+(or $5,000 per new job created in the case of new employment opportunities for ex-offenders)+}, whichever is higher, up to the maximum job creation amount specified in the commitment letter.\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "27e29e7dc8aa6aa061fc11a28506cd99000bfbb14ba722cf20dd76809e1fb6f4"
+}

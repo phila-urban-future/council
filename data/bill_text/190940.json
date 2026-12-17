@@ -1,0 +1,31 @@
+{
+ "file_number": "190940",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City, to convey to the Philadelphia Authority for Industrial Development all or a portion of a parcel of land situated at 2401 Chestnut Street, for further conveyance, and authorizing the plotting upon City Plan No. 307 a right-of-way for sewer, drainage and bridge purposes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4249513&GUID=06FF0151-D242-45FF-B268-68EF50ABFA58&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19094000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7919440&GUID=0839E1BE-BE25-4C65-A25C-C6DDB4276E31"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-405",
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City, to convey to the Philadelphia Authority for Industrial Development all or a portion of a parcel of land situated at 2401 Chestnut Street, for further conveyance, and authorizing the plotting upon City Plan No. 307 a right-of-way for sewer, drainage and bridge purposes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to convey to the Philadelphia Authority for Industrial Development (“PAID”) the parcel of land situated at 2401 Chestnut Street (the “Property”), as more particularly identified on the Map attached as Exhibit “A” and in the legal description attached as Exhibit “B,” subject to retention of a right-of-way easement for sewer, drainage and bridge purposes, for further conveyance.\n\nSECTION 2. Conveyance of the Property to PAID shall be conditioned upon a commitment by PAID to require an Economic Opportunity Plan in accordance with Section 17-1602 of the Philadelphia Code, as amended, executed by the party purchasing the Property in the subsequent conveyance.\n\nSECTION 3. Pursuant to Section 11-405 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized to plot on City Plan No. 307 a right-of-way easement for sewer, drainage and bridge purposes, said easement to be coterminous with the boundaries of the Property, as more particularly identified in the legal description attached as Exhibit “B.”\n\nSECTION 4. The City Solicitor is hereby authorized to review and approve, prior to execution, all instruments and documents necessary to effectuate this Ordinance, which instruments, and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\nEXHIBIT A\n\nEXHIBIT B\n\nLEGAL DESCRIPTION OF PROPERTY\n\n2401 CHESTNUT STREET\n\nEnd",
+ "certified_version": "",
+ "sha256": "1ae0ce987e2d3e08006c241dcae54b73e1aa3e1c1e6f95ab9abec370352da64e"
+}

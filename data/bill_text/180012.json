@@ -1,0 +1,30 @@
+{
+ "file_number": "180012",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/22/2018",
+ "title": "Amending Section 21-105 of The Philadelphia Code, entitled \"Hero Awards,\" by increasing the amount that may be awarded to family members of firefighters, police officers, and prosecution detectives killed in the course of performing heroic deeds, and by making certain technical changes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3320210&GUID=9BD046BC-BA4D-4495-85A8-487FC864C728&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18001200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6186682&GUID=EDC74723-F53D-478D-974D-E01C03702D85"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-105"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 21-105 of The Philadelphia Code, entitled \"Hero Awards,\" by increasing the amount that may be awarded to family members of firefighters, police officers, and prosecution detectives killed in the course of performing heroic deeds, and by making certain technical changes; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 21-105 of The Philadelphia Code is hereby amended to read as follows:\n\n§21-105. Hero Awards\n\n(1) The Council hereby provides that the sum of [fifty thousand dollars ($50,000)] {+one hundred thousand dollars ($100,000)+} may be awarded to the surviving spouse or Life Partner or dependent children or dependent children of a Life Partner or dependent parents of every firefighter, police officer and prosecution detective who is killed in the course of performing a heroic deed which, in the judgment of the Hero Award Committee, involves a special hazard or risk; provided, however, that payments of said sum shall be made at the rate of [one thousand dollars ($1000)] {+two thousand dollars ($2000)+} per month for a period of fifty months, and shall be subject to the provisions of subsection (6).\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "25bf1ffea44aa16a3ebeb45819ae91bc49ec85643917375b28c00057832e856b"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "121039",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "1/31/2013",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipts Taxes,\" by further revising the \"Special Tax Credit Opportunity for Job Creation,\" under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1264340&GUID=5FB2AA75-49DE-4356-8624-4935616324C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12103900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2325129&GUID=31E0B06A-27C8-4DAA-8182-9FD6B04CF427"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Income and Receipts Taxes, by further revising the Special Tax Credit Opportunity for Job Creation, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Credit for New Job Creation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) Tax Credits.\n\r\n\n\r\n\n(1) (i) Basic Maximum Amount. A business may claim a tax credit in an amount equal to two percent of the annual wages paid for each new job, or $1,000 per new job created (or $5,000 per new job created in the case of new employment opportunities for ex-offenders), whichever is higher, up to the maximum job creation amount specified in the commitment letter. The Department shall establish by regulation a methodology by which the annual wages paid by each new job are to be determined.\n\r\n\n\r\n\n(ii) Special Tax Credit Opportunity for Job Creation in 2010 and 2011. In connection with any application for a Job Creation Tax Credit filed after the effective date of this subparagraph, a business may claim a tax credit in the amount of $3,000 or the amount permitted under subparagraph (i), whichever is higher, for each new job created in 2010 or 2011, up to the maximum job creation amount specified in the commitment letter.\n\r\n\n\r\n\n(iii) Special Tax Credit Opportunity for Job Creation in 2012 and 2013. In connection with any application for a Job Creation Tax Credit filed after the effective date of this subparagraph, a business may claim a tax credit in the amount of $3,000 or the amount permitted under subparagraph (i), whichever is higher, for each new job created in 2012 or 2013, up to the maximum job creation amount specified in the commitment letter.\n\r\n\n\r\n\n(iv) Special Tax Credit Opportunity for Job Creation in 2012 [and 2013] {+and each year thereafter+}. In connection with any application for a Job Creation Tax Credit filed after the effective date of this subparagraph, a business may claim a tax credit in the amount of $5,000 or the amount permitted under subparagraph (i), whichever is higher, for each new job created in 2012 or [2013] {+thereafter+}, up to the maximum job creation amount specified in the commitment letter.\n\r\n\n\r\n\n* * *\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "9ceaf152c46b2efe8177578fe548e6385dfee2020942ef61a9a9679650e05a27"
+}

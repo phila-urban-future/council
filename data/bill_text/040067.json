@@ -1,0 +1,30 @@
+{
+ "file_number": "040067",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/26/2004",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting sidewalk sales on portions of Franklin Town Boulevard.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227793&GUID=C3B4FFEB-8633-4AF5-923F-ED209FC07207&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04006700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195031&GUID=6DC4E960-B189-4DB2-AE6D-AD5BCB086F8F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled Sidewalk Sales, by prohibiting sidewalk sales on portions of Franklin Town Boulevard.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nProhibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nexhibit, display, offer for sale or sell any goods, wares or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n( ) North side of Callowhill street, between Seventeenth and Eighteenth streets\n\r\n\n\r\n\n( ) East side of Eighteenth street, between Callowhill street and Spring Garden street\n\r\n\n\r\n\n( ) {+Franklin Town Boulevard between between Eighteenth street and Callowhill street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1277d662bc1283c2a125dcb9d18ec5bde4fbc4154a2cb1264239dbb2655a5a8a"
+}

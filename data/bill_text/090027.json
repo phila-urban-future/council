@@ -1,0 +1,30 @@
+{
+ "file_number": "090027",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Section 14-231, entitled \"Residential District Rules and Exceptions,\" by providing for restrictions on placement, installation and maintenance of certain satellite dishes and antennas, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233213&GUID=C596A9FB-0382-4423-AC49-C527A2C7601B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09002700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197693&GUID=AD79E252-EE08-4572-B9EC-697ED1E81D69"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-231"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by amending Section 14-231, entitled “Residential District Rules and Exceptions,” by providing for restrictions on placement, installation and maintenance of certain satellite dishes and antennas, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-200. RESIDENTIAL DISTRICTS.\n\n* * *\n\n§ 14-231. Residential District Rules and Exceptions.\n\n* * *\n\n{+(9) Satellite Dishes and Antennas.+}\n\n{+(a) Where an alternative location is available for placement of a satellite dish or antenna, at no material additional cost to the tenant or owner and with no material reduction in signal reception (including but not limited to a roof, rear yard or facade, or side yard or facade), no tenant or owner shall place, install or maintain a satellite dish or antenna between the facade of a building and the street.+}\n\n{+(b) No tenant or owner shall place, install or maintain a satellite dish or antenna between the facade of a building and the street unless he or she has notified the Department, on such form as is provided by the Department, of such placement, installation or maintenance, no later than five (5) days after placement or installation.+}\n\n{+(c) For purposes of the foregoing subsections (a) and (b), a satellite dish or antenna shall include:+}\n\n{+(.1) A \"dish\" antenna that is one meter or less in diameter and is designed to receive direct broadcast satellite service, including direct-to-home satellite service, or to receive or transmit fixed wireless signals via satellite.+}\n\n{+(.2) An antenna that is one meter or less in diameter or diagonal measurement and is designed to receive video programming services via broadband radio service (wireless cable) or to receive or transmit fixed wireless signals other than via satellite.+}\n\n{+(.3) An antenna that is designed to receive local television broadcast signals.+}\n\n{+(d) No tenant or owner shall place, install or maintain a satellite dish or antenna between the facade of a building and the street, where such dish or antenna is not covered by the definition set forth in the foregoing subsection (c).+}\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f986982e4ab7a6038bbd061110ca9b35c8273dc53dd7ac974ecca50e2875acfc"
+}

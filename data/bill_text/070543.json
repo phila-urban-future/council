@@ -1,0 +1,28 @@
+{
+ "file_number": "070543",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2007",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Avalon Street and Outlook Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231599&GUID=FD30BA67-0AB1-4854-9F6E-697EF0BBA1B4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07054300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196736&GUID=B503BB3E-37B3-4F54-8B1A-F6C783A860A6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Avalon Street and Outlook Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Avalon Street and Outlook Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "de75b244e0eff4cf2ec1be8808946979d0af48d508c3ca840874989ef3dfb5d7"
+}

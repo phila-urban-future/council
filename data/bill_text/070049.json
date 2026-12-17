@@ -1,0 +1,38 @@
+{
+ "file_number": "070049",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2007",
+ "title": "Amending Section 19-1204 of The Philadelphia Code, entitled \"Books and Records,\" and Section 19-1205 of The Philadelphia Code, entitled \"Claim Checks and Parking Stickers,\" by no longer requiring the retention of claim check stubs, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231105&GUID=7A73CF74-50E6-4518-8270-2341684CE09E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 07004901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196257&GUID=DB6AF4F4-4278-475C-9FC8-7F39F85D0A56"
+  },
+  {
+   "name": "CertifiedCopy07004901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196431&GUID=067B4F4E-1B5B-4F24-9ACF-D2C7C1D2DCCB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1204",
+  "19-1205"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1204 of The Philadelphia Code, entitled Books and Records, and Section 19-1205 of The Philadelphia Code, entitled Claim Checks and Parking Stickers, by no longer requiring the retention of claim check stubs, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 19-1200. PARKING TAX.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-1204. Books and Records.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(b) Copies of all claim checks issued in connection with all transactions for each parking facility.]\n\r\n\n\r\n\n\r\n\n§ 19-1205. Claim Checks and Parking Stickers.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nAll books, records, {+and+} daily record sheets [and claim check stubs] shall be retained by each operator for a period of six (6) years subsequent to the year of the transaction.\n\r\n\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d263d8684f561f2aca90b8f592b8e5a6d820d0325d27478ef0153cbfcc29e779"
+}

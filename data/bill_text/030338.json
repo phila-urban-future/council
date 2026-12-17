@@ -1,0 +1,28 @@
+{
+ "file_number": "030338",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2003",
+ "title": "Authorizing the installation of two left turn green arrow traffic signals at the intersection of Rising Sun avenue and Adams avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227195&GUID=230E6A62-B3AD-4551-B540-11172C092AC6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03033800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199004&GUID=DD1B0EDF-5635-497E-B362-B3710AE0ABFC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of two left turn green arrow traffic signals at the intersection of Rising Sun avenue and Adams avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A left turn green arrow traffic signal, for vehicles traveling east on Adams avenue and turning left onto Rising Sun avenue, shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Rising Sun avenue and Adams avenue.\n\r\n\n\r\n\nSECTION 2. A left turn green arrow traffic signal, for vehicles traveling west on Adams avenue and turning left onto Rising Sun avenue, shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Rising Sun avenue and Adams avenue.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5f3ea69c1e4eafef8415a5c04c91b552066a32a28d892fed807662c4189a41bb"
+}

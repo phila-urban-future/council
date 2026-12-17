@@ -1,0 +1,28 @@
+{
+ "file_number": "110150",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Establishing a parking regulation on 12th street, both sides, Mifflin street to Moore street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235186&GUID=3F933856-6CC0-46D9-9BDC-266551C794E1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11015000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201904&GUID=01F07292-FDBA-4B23-A23A-12DD368DCC5E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 12th street, both sides, Mifflin street to Moore street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to Midnight\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\n\r\n\n12th street, both sides, Mifflin street to Moore street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f6fc3e6c9a30243f04c4b311ed3950ffdf9c513587704a017e858243a771f324"
+}

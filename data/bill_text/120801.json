@@ -1,0 +1,28 @@
+{
+ "file_number": "120801",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Revising parking restrictions on West Coulter Street, north side, between Greene Street and Wayne Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236785&GUID=80175FC1-1B2A-4A6A-BE34-902D74BF1EEF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12080100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203172&GUID=D8677D36-8554-4D1C-9635-86CD2327A15C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising parking restrictions on West Coulter Street, north side, between Greene Street and Wayne Avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation, currently in effect is hereby terminated:\n\r\n\n\r\n\nNO PARKING ANYTIME\n\r\n\n\r\n\nWest Coulter Street, Greene Street to Wayne Avenue, north side.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "81611b6b1d8ec9501ec709777f17644291a1d0bd61efffca98f8fe53a0e02feb"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "180956",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2018",
+ "title": "Establishing parking restrictions on East Washington Lane, both sides, between Crittenden Street and Stenton Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3710621&GUID=CB1551AC-25A2-4D96-A262-A4A95B8612CA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18095600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6701953&GUID=A84E6BB5-1A73-424E-89C9-BF915BB80174"
+  },
+  {
+   "name": "CertifiedCopy18095600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6923990&GUID=BE07E831-64B6-44FD-B862-3759BEB76FB0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking restrictions on East Washington Lane, both sides, between Crittenden Street and Stenton Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulations are hereby established:\n\nNO TRUCK PARKING 6PM – 6AM\n\nEast Washington Lane, Crittenden Street and Stenton Avenue, both sides\n\nSECTION 2. This Ordinance shall take effect immediately\n\nEnd",
+ "certified_version": "0",
+ "sha256": "fad7e82a896c6faceeb2d909d4fba40784537cbac9ef8023be76f4ce2414edbe"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "210391",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Establishing parking regulations in the vicinity of: Ellsworth street and S. 9th street; Reed street and S. Broad street; Mountain street and S. 6th street; Latona street and S. 7th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4928070&GUID=A12174C9-56CF-4809-BCEE-C028FE2D85A5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21039100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9536691&GUID=2AC98DC1-0D5B-4D60-B824-9BCD3E67FE98"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Ellsworth street and S. 9th street; Reed street and S. Broad street; Mountain street and S. 6th street; Latona street and S. 7th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nOne Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#23\n\nEllsworth street, both sides, S. 9th street to S. 10th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 23/26\n\nReed street, both sides, S. Broad street to S. 13th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 23\n\nMountain street, north side, S. 6th street to S. 7th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#23\n\nLatona street, south side, S. 7th street to S. 8th street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9fc15f18da9ef5792a58f63543b1899f934cc02f146001594cb95223f7210889"
+}

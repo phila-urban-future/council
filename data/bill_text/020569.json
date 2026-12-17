@@ -1,0 +1,28 @@
+{
+ "file_number": "020569",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Thirteenth street, east side, Oregon avenue to Johnston street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226585&GUID=E7B6C169-B840-4F0E-9A19-0A4EC34417FC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02056900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199326&GUID=22703E08-A797-4B37-97F3-64E46C26A124"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Thirteenth street, east side, Oregon avenue to Johnston street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n7:00AM to 11:00PM\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nThirteenth street, east side, Oregon avenue to Johnston street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "50eb1b7aa3daf970d304d1dc235e78a1c0ed130c5f4be249dd7c3f69a991b0e4"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "150281",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/14/2015",
+ "title": "Establishing parking regulations in the vicinity of Rexford Road and 52nd Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259794&GUID=11094DC7-8637-4685-9217-DBCDE8CAAAC2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15028100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3814118&GUID=9172CE94-A35E-459F-A94F-FC3B98FE051B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of Rexford Road and 52nd Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nRexford Street, both sides, 52nd street - Dead End (circle)\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n6:00 A.M. - 10:00 P.M.\n\r\n\nExcept Sunday\n\r\n\nExcept RPP #3\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately after it becomes law.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cd77fd38fc1b30f2f092899787cd48231d564ff49ff42abb8750a0fccbec471f"
+}

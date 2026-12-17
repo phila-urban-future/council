@@ -1,0 +1,32 @@
+{
+ "file_number": "190101",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2019",
+ "title": "Establishing parking regulations in the vicinity of: Webster street and S. 18th street; Fitzwater street and S. 20th street; Christian street between S. Broad street and S. 16th street; Carpenter street and S. 24th street; Catharine street and S. 20th street; Bainbridge between 24th street and Schuylkill avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3862048&GUID=0744A013-9478-4401-B68A-EFFD3E62D142&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19010100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7042776&GUID=F62A7D04-4BB4-4058-B7FB-41B2BA409C79"
+  },
+  {
+   "name": "CertifiedCopy19010100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7827708&GUID=41ADFA80-67AC-4C74-A651-6665967C5E9C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Webster street and S. 18th street; Fitzwater street and S. 20th street; Christian street between S. Broad street and S. 16th street; Carpenter street and S. 24th street; Catharine street and S. 20th street; Bainbridge between 24th street and Schuylkill avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM - 6:30PM\n\nMonday - Friday\n\nExcept RPP#1\n\nWebster street, north side, 18th street to dead end east of 19th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM - 12:00AM\n\nMonday - Sunday\n\nExcept RPP#1\n\nFitzwater street, both sides, 20th street to 21st street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00AM - 10:00PM\n\nMonday - Sunday\n\nExcept RPP#1 and #22\n\nChristian street, both sides, Broad street to 15th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM - 6:30PM\n\nMonday - Friday\n\nExcept RPP#1\n\nChristian street, both sides, 15th street to 16th street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM - 12:00AM\n\nMonday - Saturday\n\nExcept RPP#1\n\nCarpenter street, both sides, 24th street to 25th street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM - 12:00AM\n\nMonday - Sunday\n\nExcept RPP#1\n\nCatharine street, north side, 20th street to 21st street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM - 6:30PM\n\nMonday - Saturday\n\nExcept RPP#1\n\nBainbridge street, both sides, 24th street to 26th street.\n\nSECTION 8. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM - 6:30PM\n\nMonday - Saturday\n\nExcept RPP#1\n\nBainbridge street, both sides, 27th street to Schuylkill avenue.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "382cf122d214e77ab7e35f89d4c4bbf45148d943c173c357724205cbdb8ae720"
+}

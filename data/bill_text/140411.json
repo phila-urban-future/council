@@ -1,0 +1,30 @@
+{
+ "file_number": "140411",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2014",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Income and Receipts Tax,\" by clarifying the timing of payments relating to the Credit for Contributions to Community Development Corporations, Nonprofit Organizations Engaged in Developing and Implementing Healthy Food Initiatives and Nonprofit Intermediaries, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1748409&GUID=D2556707-0F45-4983-B9BD-0B0A8CA14D23&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14041100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3216660&GUID=A194D6E5-B5D8-4BAD-9253-091DCD406FD5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Income and Receipts Tax, by clarifying the timing of payments relating to the Credit for Contributions to Community Development Corporations, Nonprofit Organizations Engaged in Developing and Implementing Healthy Food Initiatives and Nonprofit Intermediaries, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAX.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(6) Credit for Contributions to Community Development Corporations, Nonprofit Organizations Engaged in Developing and Implementing Healthy Food Initiatives and Nonprofit Intermediaries.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Subject to the provisions of subsection (6)(f), a business shall receive a tax credit of $85,000 per year against business income and receipts tax liability for each year the business contributes $85,000 in cash to a Qualifying Organization under the terms and conditions of this subsection (6{+). The contribution must be made in the year for which the credit is sought, unless the Department has agreed to an extension of not more than twelve months, which it shall do upon finding that (i) taxpayer's circumstances present good cause for delayed payment; and (ii) denial of the extension would cause hardship to the Qualifying Organization.+}\n\r\n\n\r\n\nSECTION 2. Effective date. This Ordinance shall take effect with respect to credits for tax year 2013 and thereafter.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "719c61f27bda3fdbccc269f44d0d1154f7c003aec7e3b70b76f4e30b14febca6"
+}

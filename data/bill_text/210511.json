@@ -1,0 +1,34 @@
+{
+ "file_number": "210511",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2021",
+ "title": "Amending Chapter 6-200 of The Philadelphia Code, entitled “Preventative Medicine,” by adding a new section offering vouchers for rebates on City gas and water charges to citizens and property owners of Philadelphia who received vaccinations for COVID-19 in order to incentivize immunizations against the disease; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4967769&GUID=D1FBE643-7D1E-4EA5-AC61-590C007B5EBF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21051100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9440618&GUID=38E97F9F-A68E-4BE1-9C01-70C7FD38F374"
+  },
+  {
+   "name": "CertifiedCopy21051100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9833597&GUID=4C316FFB-82D1-4F08-A03A-CA0C4E2AE9A9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-216"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 6-200 of The Philadelphia Code, entitled “Preventative Medicine,” by adding a new section offering vouchers for rebates on City gas and water charges to citizens and property owners of Philadelphia who received vaccinations for COVID-19 in order to incentivize immunizations against the disease; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 6-200 of The Philadelphia Code is hereby amended to add a new Section as follows:\n\nCHAPTER 6-200. PREVENTATIVE MEDICINE.\n\n* * *\n\n{+§ 6-216. COVID-19 Vaccination Rebate Voucher Program.+}\n\n{+(1) In order to ensure the health and well being of the residents of Philadelphia during the COVID-19 pandemic, the Department of Public Health shall establish a program, in conjunction with the Department of Revenue, the Gas Works, and the Water Department to incentivize residents and property owners of Philadelphia to receive COVID-19 vaccinations. The program shall, at a minimum, include the following:+}\n\n{+(a) Vouchers in the amount of $50 redeemable for credit with the Gas Works or Water Department, provided that the City shall reimburse the Gas Works and Water Department in an amount equal to 100 percent of the vouchers redeemed;+}\n\n{+(b) Forms for residents and property owners of Philadelphia to verify residency and COVID-19 vaccination status; and+}\n\n{+(c) System for the Water Department and the Gas Works to credit the holders’ respective account in the amount of the voucher.+}\n\n{+(2) No person shall receive more that one voucher under this section and the credit amount shall not exceed $50 per person. Immunizations must have occurred on or after the date of enactment of this section.+}\n\n{+(3) The total number of vouchers issued shall be capped at 100,000. The vouchers shall be issued on a first come, first served basis.+}\n\nSECTION 2. This Section shall sunset one year from enactment.\n\n________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a4fabe72d66d2bc357672be681d667cc0fa95628e024d885dc4faa1ee36f5e43"
+}

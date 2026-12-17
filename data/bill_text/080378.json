@@ -1,0 +1,28 @@
+{
+ "file_number": "080378",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Bill No. 080156, entitled \"An Ordinance adopting the Operating Budget for Fiscal Year 2009,\" by decreasing funding to the First Judicial District of Pennsylvania.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232592&GUID=302DB79F-3797-4E24-B081-CC836EC4AD0D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08037800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197135&GUID=59536DE7-6671-45DF-AB10-08D04901289E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 6,
+ "italic_runs": 2,
+ "strike_runs": 6,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Bill No. 080156, entitled An Ordinance adopting the Operating Budget for\n\r\n\nFiscal Year 2009, by decreasing funding to the First Judicial District of Pennsylvania.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of Bill No. 080156 is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nSection 2. Appropriations in the sum of [-three billion, nine hundred seventy four million, seven hundred forty-six thousand (3,974,746,000)-] three billion, eight hundred eighty million, eight hundred thirty-one thousand, eight hundred and forty-eight (3,888,831,848) dollars are hereby made from the GENERAL FUND, as follows:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nTO THE FIRST JUDICIAL DISTRICT OF PENNSYLVANIA\n\r\n\n\r\n\n\r\n\nPersonal Services $ [-88,815,623-] 66,611,717\n\r\n\nPurchase of Services [-23,216,226-] 17,412,169\n\r\n\nMaterials, Supplies and Equipment [-2,520,354-] 1,890,265\n\r\n\n\r\n\nTotal $ [-114,552,203 -] 85,914,151\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[-Strike through-] indicates matter deleted by this amendment.\n\r\n\nBold underlining indicates matter added by this amendment.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a80818b5ea7c35fd369336bd42937793c0e5d2112ae149871779e83a620c91fc"
+}

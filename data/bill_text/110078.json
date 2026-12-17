@@ -1,0 +1,28 @@
+{
+ "file_number": "110078",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Olney avenue, north side, Broad street to 15th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235114&GUID=D308B72A-FA35-4DB5-993E-C50FC80843B2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11007800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201891&GUID=1198F2DE-EB14-435E-A644-B91DF0585A7D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Olney avenue, north side, Broad street to 15th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nOlney avenue, north side, Broad street to 15th street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cff0ef924ea3d3e7e6b6ae2c7ab6997fa34899aa17fc8a59498a14590770ebe3"
+}

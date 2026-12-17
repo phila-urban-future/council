@@ -1,0 +1,30 @@
+{
+ "file_number": "070233",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10 of the Philadelphia Code, entitled, \"Regulation of Individual Conduct and Activity,\" by amending certain provisions all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231289&GUID=16E6228D-F5EA-40C4-83B9-DA1315067E1F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07023300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196093&GUID=10E57361-BB68-4F1F-9556-FB5350E26EEE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "10-612"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Humanist521BT-Light;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10 of the Philadelphia Code, entitled, \"Regulation of Individual Conduct and Activity,\" by amending certain provisions all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10 of the Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 10-600. PUBLIC PLACES - PROHIBITED CONDUCT\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. §10-612. GAMBLING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) {+Penalties+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(a) An enhanced fine of not more than three hundred (300) dollars, or imprisonment for not more than ninety (90) days, or both, if the violation occurs in a \"Tot Playground.\"+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n____________________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicates new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "abd3c023bc5979c1d667a07b885e7c6cc6ae5b82d7d2dc7b1c51d86cfaa41f15"
+}

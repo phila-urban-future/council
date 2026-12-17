@@ -1,0 +1,28 @@
+{
+ "file_number": "060335",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/1/2006",
+ "title": "Authorizing the City Solicitor, on behalf of the City, to enter into a multi-year contract with a provider of codification, editing, and marketing services to produce printed and electronic versions of the 9th edition of The Philadelphia Code and periodic supplements, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230408&GUID=ACB5E6A3-9868-44BC-B636-A9D34B579A9C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06033500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194811&GUID=D8F5969B-9FA6-4290-AD79-079106413403"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the City Solicitor, on behalf of the City, to enter into a multi-year contract with a provider of codification, editing, and marketing services to produce printed and electronic versions of the 9th edition of The Philadelphia Code and periodic supplements, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The City Solicitor is hereby authorized to enter into a contract with a provider of codification, editing, and marketing services to produce printed and electronic versions of the 9th edition of The Philadelphia Code and periodic supplements. Such contract may be for a term in excess of one year, but not for a term in excess of four years. The City's total annual payment under the contract shall not exceed $40,000. The City Solicitor shall include in such contract such other terms and conditions as he deems necessary or appropriate in the interests of the City.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "eea5e7bcd84385011455accd5862184b5449a80334c687508e1c424a9d17f3c1"
+}

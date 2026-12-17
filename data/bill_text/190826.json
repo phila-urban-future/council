@@ -1,0 +1,30 @@
+{
+ "file_number": "190826",
+ "type": "Bill",
+ "status": "POCKET VETOED",
+ "final_action": "12/12/2019",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by prohibiting vending on Market Street between 33rd and 34th Streets; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4205004&GUID=89729EA8-BB78-4DB3-B320-3A066BA59E48&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19082600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7830564&GUID=C5BBE7C3-C381-4B89-B70C-490CE2366810"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by prohibiting vending on Market Street between 33rd and 34th Streets; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\n§9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct{+.+} No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n{+(.404) Both sides of Market Street, between 33rd and 34th Streets+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective upon enactment.\n\n____________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a23cc8aaebeaac3a25921a67221985ca5851f90403892fd16117225c07059dd7"
+}

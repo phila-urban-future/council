@@ -1,0 +1,30 @@
+{
+ "file_number": "110272",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 11-505 of The Philadelphia Code, entitled \"Sidewalk Paving and Other Improvements by Property Owners,\" by providing further specifications for curb and sidewalk paving, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235308&GUID=59753A98-92DE-42A3-8976-227360B9341E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11027200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201882&GUID=AECF8110-CA2D-4F31-BFC8-7DE89CBC103C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "11-505"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 11-505 of The Philadelphia Code, entitled Sidewalk Paving and Other Improvements by Property Owners, by providing further specifications for curb and sidewalk paving, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 11-505 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§11-505. Sidewalk Paving and Other Improvements by Property Owners.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(10) Whenever replacement, repair, reconstruction or construction of a sidewalk and/or curb is undertaken for the purpose of providing access to handicapped or disabled persons, the materials used shall be substantially the same in appearance as the immediately adjacent sidewalk and/or curb.+}\n\r\n\n\r\n\n[10] {+(11)+} Enforcement.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "dcef42ccd0e5c25d8cef93a308bef903a6afcf482d64f9497c8984bfb6c69e50"
+}

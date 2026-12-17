@@ -1,0 +1,37 @@
+{
+ "file_number": "190363",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes in the First Councilmanic District on North 10th Street, from Buttonwood Street to Callowhill Street, and on Columbus Boulevard from Dilworth Street to Swanson Street; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3936246&GUID=2898D5B7-827D-4245-9B3E-A2C402E28797&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 19036301, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7289240&GUID=C6B3FF11-C085-43F8-BD84-34AECAA1ECDF"
+  },
+  {
+   "name": "CertifiedCopy19036301",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7519515&GUID=5A08812B-51EC-4E46-B16E-6466E5F0EE40"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes in the First Councilmanic District on North 10th Street, from Buttonwood Street to Callowhill Street, and on Columbus Boulevard from Dilworth Street to Swanson Street; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n(l) North 10th Street, east side, from Spring Garden Street to [Buttonwood] {+Callowhill+} Street.\n\n{+(m) Columbus Boulevard, from Dilworth Street to Swanson Street, and the removal of a parking lane on the same portion of Columbus Boulevard.+}\n\nSECTION 2. All existing parking regulations on the following streets are hereby terminated:\n\nNorth 10th Street, east side, from Buttonwood Street to Callowhill Street.\n\nColumbus Boulevard, east side, from Dilworth Street to Swanson Street.\n\nSECTION 3. The following parking regulations are hereby established:\n\nNo Stopping Any Time\n\nNorth 10th Street, east side, from Buttonwood Street to Callowhill Street.\n\nNo Stopping Any Time\n\nColumbus Boulevard, east side, from Dilworth Street to Swanson Street.\n\nSECTION 4. This Ordinance shall take effect as follows:\n\n(a) Section 1: Immediately.\n\n(b) Sections 2 and 3: Upon certification by the Street Commissioner that the respective bicycle lanes authorized in Section 1 have been completed.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "844476a8688fd58eeefe61c939362ab0d0e60485636fe239d5f2652fafb1935b"
+}

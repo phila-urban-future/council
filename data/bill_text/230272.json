@@ -1,0 +1,32 @@
+{
+ "file_number": "230272",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing parking regulations on both sides of N. Carlisle Street, between W. Girard Avenue and Poplar Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6169248&GUID=2A5200D0-A3C2-4B12-9131-C91282A9B6B8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23027200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11904753&GUID=6D3A3A31-8EF7-44EC-AAC2-73CF53F7375D"
+  },
+  {
+   "name": "CertifiedCopy23027200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12188228&GUID=85844996-E665-43E7-9ADF-72594B57AEF1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations on both sides of N. Carlisle Street, between W. Girard Avenue and Poplar Street.\n\nBody\n\n{+THE CITY COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:+}\n\nSECTION 1. The following parking regulation is hereby established:\n\nNO STOPPING ANYTIME\n\nTOW AWAY ZONE\n\nN. Carlisle Street, east side, Poplar Street to W. Girard Avenue\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 8:00 P.M.\n\nMonday - Friday\n\nExcept #17\n\nN. Carlisle Street, west side, Poplar Street to W. Girard Avenue\n\nSECTION 3. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0da1de354975681d63208b0ec33419d51e121376c4a892b5e3b914160c069cb3"
+}

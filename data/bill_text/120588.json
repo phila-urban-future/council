@@ -1,0 +1,34 @@
+{
+ "file_number": "120588",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Institutional Development District Master Plan of the Cancer Treatment Centers of America, located at 1331 East Wyoming Avenue, by allowing for the construction of a building addition to be used for the intensive care unit.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236565&GUID=D4DF80F6-8DC6-40F5-9239-8070BA8D6C8E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "120588 - Map, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202908&GUID=16312DAB-5CC1-4303-92DC-2E0A08C221DF"
+  },
+  {
+   "name": "Bill No. 12058800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202909&GUID=6114F002-6B87-41C8-AB2C-DD3C6DF792BD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1107"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of the Cancer Treatment Centers of America, located at 1331 East Wyoming Avenue, by allowing for the construction of a building addition to be used for the intensive care unit.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-1107(c) of The Philadelphia Code, The Institutional Development District Master Plan of the Cancer Treatment Centers of America is hereby amended by allowing for the construction of a 5-story structure to be used for the intensive care unit, as set forth in attached Exhibit A, which is on file with the Chief Clerk's Office, and a copy of which is attached hereto for reference.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "55e5397be5158ed30d3db036f2238eb081aa553f9626e1c18ac9e323b1dad15d"
+}

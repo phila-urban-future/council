@@ -1,0 +1,33 @@
+{
+ "file_number": "090390",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/5/2009",
+ "title": "Amending Chapter 16-400 of The Philadelphia Code, entitled \"Vacant and Surplus Properties,\" by amending Section 16-404, entitled \"The Vacant Property Review Committee\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233576&GUID=D9D358E5-D7D4-481E-82A1-457099FF34D3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09039001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200827&GUID=7A0008E8-AB8B-4F6B-8BDA-FCDA1ECA613A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-404"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-400 of The Philadelphia Code, entitled Vacant and Surplus Properties, by amending Section 16-404, entitled The Vacant Property Review Committee.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Chapter 16-400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 16-400. VACANT AND SURPLUS PROPERTY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§16-404. The Vacant Property Review Committee.\n\r\n\n\r\n\r\n\nA Vacant Property Review Committee is hereby created to be composed of the executive heads or their designees of the following:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(n) Local Initiatives Support Corporation.+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "76a4abc786ed7e99e71750bf2956d50eba913d9fbc119adb751953182804d0a1"
+}

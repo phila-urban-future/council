@@ -1,0 +1,32 @@
+{
+ "file_number": "060907",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "",
+ "title": "Appointing Leonard Cid to the Board of Directors of the Philadelphia Municipal Authority.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230980&GUID=B202930E-29AF-419E-9253-4A302F40EB01&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 06090700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195779&GUID=32EC7426-9502-4219-9BA6-CB8820B03A77"
+  },
+  {
+   "name": "Resolution No. 06090700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195833&GUID=B810110A-020C-409D-AA88-9FD610C4F77F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAppointing Leonard Cid to the Board of Directors of the Philadelphia Municipal Authority.\n\r\n\nBody\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA,\n\r\n\n\r\n\nTHAT Leonard Cid is hereby appointed as a member of the Board of Directors of the Philadelphia Municipal Authority, to serve in the term ending January 1, 2008.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "00f625c63f16aae2e1ff7875b2a369e4c84ba455774ae2701b608d6d33cde433"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "150371",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/21/2015",
+ "title": "Authorizing the Commissioner of Public Property to convey to the Philadelphia Authority for Industrial Development all or part of a parcel or parcels of land and any improvements thereon located at 2459-77 Kensington Avenue, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2268869&GUID=337CCCF0-39A9-41F7-A7AE-09989BF80440&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "150371 Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3717684&GUID=E559C90D-D268-4A10-BB68-A8F980FC2C05"
+  },
+  {
+   "name": "CertifiedCopy15037100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3774049&GUID=30528F50-8D2A-40EB-BA59-D9B3E17A251F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey to the Philadelphia Authority for Industrial Development all or part of a parcel or parcels of land and any improvements thereon located at 2459-77 Kensington Avenue, for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property on behalf of the City of Philadelphia is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID) all or part of a parcel or parcels of land and any improvements thereon located at 2459-77 Kensington Avenue, as more particularly shown on a map attached as Exhibit \"A\", for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nSECTION 2. Conveyance of the property to PAID is conditioned upon a commitment to an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nSECTION 4. Net proceeds from the sale of this property shall be deposited in the City's General Fund.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "919c527981aa4bfd80634eb9edd85491ffdc6a64ddbf512004cf358ad6dfb421"
+}

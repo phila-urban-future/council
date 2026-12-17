@@ -1,0 +1,28 @@
+{
+ "file_number": "171116",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Terminating a no parking regulation on Cresson Street between Pensdale Street and Rector Street, west side.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3294887&GUID=DDECDC02-DCB0-40D3-9294-004B67CAE905&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17111600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5700608&GUID=3615AB76-4715-4133-AB68-550C40E4998D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTerminating a no parking regulation on Cresson Street between Pensdale Street and Rector Street, west side.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no parking regulation is hereby terminated:\n\nNO PARKING ANYTIME\n\nCresson Street, between Pensdale Street and Rector Street, west side.\n\nSECTION 2. This Ordinance shall take effect 120 days after the enactment of this bill.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f99e95b205c61548826b04eef05e49f50441847ad1ce0b9e5c7f0168d7a8b8af"
+}

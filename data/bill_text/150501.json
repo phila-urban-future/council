@@ -1,0 +1,28 @@
+{
+ "file_number": "150501",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Authorizing the Department of Public Property to acquire, on behalf of the City, an easement in the area bounded by Market Street, 11th Street, Chestnut Street and 12th Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2322500&GUID=42255748-438B-478A-AD06-CD8925E4B0E5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15050100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3849690&GUID=A649A717-5E58-4D32-A2DA-6B00686A2A2D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Department of Public Property to acquire, on behalf of the City, an easement in the area bounded by Market Street, 11th Street, Chestnut Street and 12th Street, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Department of Public Property is hereby authorized to acquire on behalf of the City: an easement approximately 40 feet wide for pedestrian and vehicular use, which will connect 11th Street and 12th Street in the approximate vicinity of the former Ludlow Street; and an easement area approximately 30 feet wide for pedestrian use, which will connect Market Street to the other easement.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and carry out the purposes for this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "46b1e9573a1a7f20f9d905aff1fd80501f988336ee080ca4dca867064c0d378d"
+}

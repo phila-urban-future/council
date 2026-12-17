@@ -1,0 +1,33 @@
+{
+ "file_number": "090261",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2009",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled \"Health Code,\" to eliminate the requirement of semiannual license renewal for mobile food vendors and to provide for protective gloves and head coverings as established in regulations of the Board of Health, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233447&GUID=0E1FA4B4-454C-4DB5-932A-42AE0219731E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09026100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198161&GUID=1464CC61-5D48-444C-B67A-BCA0B7D3A4EC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-301",
+  "6-503"
+ ],
+ "sections_cited": [
+  "6-305"
+ ],
+ "n_additions": 2,
+ "n_deletions": 3,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 6 of The Philadelphia Code, entitled “Health Code,” to eliminate the requirement of semiannual license renewal for mobile food vendors and to provide for protective gloves and head coverings as established in regulations of the Board of Health, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE.\n\n* * *\n\nCHAPTER 6-300. FOOD.\n\n§ 6-301. Food Establishments.\n\n* * *\n\n(2) Except as hereinafter provided in § 6-305(1)(g), no person shall conduct, maintain, or operate any food establishment selling food unless he has obtained a license as provided in § 6-503.\n\n(3) Every person applying for such license shall supply such information and shall permit such inspection and examination of his food establishment and the food and persons handling food therein as the Board may by regulation prescribe to protect the health of ultimate consumers.\n\n[(a) A license to operate as a mobile food vendor must be renewed on a semiannual basis, and no such license shall be approved or renewed unless the Department has inspected the vending cart or vehicle and determined that it is in compliance with all applicable health and safety requirements of this Code and the regulations adopted by the Board thereunder and that the vendor has identified to the Department the individual(s) holding a valid Food Establishment Personnel Food Safety Certificate who will be present during operation, as required by subsection (8) of this Section.]\n\n* * *\n\n(8) Responsibilities of Food Establishments. Subject to the exemptions of Section 6-301(9), every food establishment that sells any non-prepackaged potentially hazardous food, as defined by the Board, shall:\n\n* * *\n\n(e) [Ensure] {+To the extent required pursuant to Board of Health regulations, ensure+} that any person engaged in the preparation of food at or under the supervision of the food establishment wears protective gloves and a suitable head covering or hair restraint, all to protect the food from contamination.\n\n* * *\n\n§ 6-503. Licenses and Permits.\n\n(1) Issuance and Conditions.\n\n* * *\n\n(d) All licenses shall:\n\n(.1) remain in force for one year from the date of issuance, [except as provided in subsection 6-301(3)(a) with respect to a license to sell food applicable to a mobile food vendor,] unless sooner revoked as hereafter provided;\n\n* * *\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d261f6a0c66c9e72a5019898a97031d4534ba4c6ef0a4f63e73f765c6bef5044"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "050057",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Repealing an Ordinance (Bill No. 030562), amending Title 20 of The Philadelphia Code, entitled \"Officers and Employees,\" that added a new Chapter entitled \"Campaign Contributions and Expenditures,\" under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228885&GUID=459C5F0C-E743-4C8B-907B-589F473D2172&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05005700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193554&GUID=CC261483-FFE5-406C-9C37-83CB50CB3B5B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRepealing an Ordinance (Bill No. 030562), amending Title 20 of The Philadelphia Code, entitled \"Officers and Employees,\" that added a new Chapter entitled \"Campaign Contributions and Expenditures,\" under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Bill Number 030562 returned by the Mayor and reconsidered by this Council on December 18, 2003, is hereby repealed in its entirety.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ced710770159ec44f0550b2936f4f3b96a354b09fba41696e47b5c8e0c18d840"
+}

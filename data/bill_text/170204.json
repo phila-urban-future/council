@@ -1,0 +1,36 @@
+{
+ "file_number": "170204",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2017",
+ "title": "Amending Chapter 10-200 of The Philadelphia Code, entitled \"Ethnic Intimidation and Institutional Vandalism,\" to clarify and revise its scope and related penalties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2978204&GUID=6E6D7631-23DA-45EA-823A-63DE9912C255&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17020401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5289915&GUID=B85444DD-105C-471E-864E-E26B04EABC17"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-201",
+  "10-203"
+ ],
+ "sections_cited": [
+  "1-112"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-200 of The Philadelphia Code, entitled “Ethnic Intimidation and Institutional Vandalism,” to clarify and revise its scope and related penalties, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-200 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-200. ETHNIC INTIMIDATION AND INSTITUTIONAL VANDALISM.\n\n§ 10-201. Definitions.\n\n* * *\n\n(2) Institutional vandalism is the intentional desecration, as defined in Section 5509 of the Crime Code (18 Pa. C.S. § 5509), vandalizing, defacing, defiling or otherwise damaging (including by application of stickers or any other material) of:\n\n* * *\n\n(f) any property located in any facility set forth in subsections 2(a), 2(b) or 2(c){+, including, but not limited to, any headstone, grave marker, or gravesite+};\n\n* * *\n\n§ 10-203. Penalties.\n\n(1) Violation of any provision of this Chapter is subject to the monetary fines established for a Class III offense and, upon the third {+successive+} violation, imprisonment of up to thirty (30) days. Section 1-112 (\"Notices of Violation\") shall not be applicable to this Chapter. {+Each act of ethnic intimidation and each act of institutional vandalism, including each act of vandalizing an individual headstone, grave marker, or gravesite, shall constitute a separate violation.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "beb34b8bb9de3117e4a98e9b763cc1b014d20606a4f8df1a409e001726124e25"
+}

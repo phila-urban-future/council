@@ -1,0 +1,30 @@
+{
+ "file_number": "110481",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/6/2011",
+ "title": "Establishing a one-way regulation on North Lambert Street, from 65th Avenue to Chelten Avenue, southbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235518&GUID=AFB3F178-FF85-4C4D-A8AF-8E6BA3EA9539&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11048100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202243&GUID=B2626385-54DF-4F89-821E-9CA19F2721E0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on North Lambert Street, from 65th Avenue to Chelten Avenue, southbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nNorth Lambert Street, 65th Avenue to Chelten Avenue, southbound.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "32bd88b40b15eb1daa98ed88557164ed4f191792364fdc6a60f8b40c84e3bb1c"
+}

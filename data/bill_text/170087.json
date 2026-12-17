@@ -1,0 +1,30 @@
+{
+ "file_number": "170087",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-611 of The Philadelphia Code, entitled \"Sidewalk Behavior,\" by providing certain requirements for obtaining a permit to place street furniture, planters, benches and other fixtures on the public sidewalk, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2954145&GUID=4195DFD9-13E7-4039-8CAC-C391DF38421D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17008700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4953649&GUID=BADA0493-D7C5-40E1-99B1-71E5CFD436F4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-611"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-611 of The Philadelphia Code, entitled “Sidewalk Behavior,” by providing certain requirements for obtaining a permit to place street furniture, planters, benches and other fixtures on the public sidewalk, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 10-611 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 10-611. Sidewalk Behavior.\n\n* * *\n\n(2) Obstructing the Sidewalk Prohibited. No person shall:\n\n* * *\n\n(k) Place or maintain any bench, planter, fixture or other street furniture on the public sidewalk without a permit from the Department of Licenses and Inspections. {+Before any such permit is issued the Department shall obtain a letter of support from the District Council person representing the area of the city where the bench, planter, fixture or street furniture will be located.+}\n\n(.1) The Department of Licenses and Inspections shall issue regulations setting forth the standards for such permit issuance, which standards shall {+e+}[i]nsure that such street furniture does not obstruct free passage of the sidewalks, and shall {+e+}[i]nsure that such street furniture is maintained and situated in such manner as to promote a safe and attractive sidewalk environment. [The permit requirement set forth in this subsection shall not become effective until such regulations are in effect.]\n\n* * *\n\n(8) Penalties. A person found in violation of this Section shall be subject to penalty, as follows:\n\n* * *\n\n(d) For a violation of subsections (2)(e), relating to loading or unloading a commercial vehicle on the sidewalk; (2)(f), relating to unlicensed sale of goods or services on the sidewalk; (2)(k), relating to unlicensed placement of any bench, planter, fixture or street furniture on the sidewalk; (5)(a), relating to honor boxes on the sidewalk without a permit; and (6)(b), relating to owner/occupier of private property keeping the sidewalk in good repair, a fine of not more than three hundred (300) dollars.\n\nSECTION 2. This Ordinance shall be effective immediately upon final passage.\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a0174ecc5e1b701b4a5bc2fe3e1522c5453736e6b98573f8e2697b393aa2058a"
+}

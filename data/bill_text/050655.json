@@ -1,0 +1,28 @@
+{
+ "file_number": "050655",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Revising parking regulations on Osage avenue, both sides, from 43rd street to 44th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229483&GUID=CCBCA5C6-1B90-486E-A024-20BE2B6BA09F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05065500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194327&GUID=5AC58A1C-4670-43DE-9958-FE5C57921FC2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising parking regulations on Osage avenue, both sides, from 43rd street to 44th street.\n\r\n\nBody\n\r\n\n{+THE COUNCTL OF THE CITY OF PHILADELPHJA HEREBY ORDAINS:+}\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby terminated:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nOsage avenue, both sides, 43rd street to 44th street.\n\r\n\n\r\n\nSection 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nOsage avenue, both sides, 43rd street to 44th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "95b8c53b561108711a7794de304d4da7a378fa4aa96a8c9573e4c5c48645998d"
+}

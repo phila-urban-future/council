@@ -1,0 +1,43 @@
+{
+ "file_number": "260976",
+ "type": "Bill",
+ "status": "IN MAYOR'S OFFICE",
+ "final_action": "12/10/2026",
+ "title": "Amending Section 12-923 of The Philadelphia Code, entitled “Smart Loading Zones,” to authorize the Philadelphia Parking Authority to install additional smart loading zones, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8319066&GUID=F478EB81-EB5E-481E-AE7E-B44D583E8ED3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 26097600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16149230&GUID=21C01022-5DFC-43A0-B10E-33F01F3807C6"
+  },
+  {
+   "name": "Bill No. 260976, Proposed Amendment, 11-30-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16169873&GUID=827D985B-B34C-438A-8523-09B03BB987EF"
+  },
+  {
+   "name": "Bill No. 260976, As Amended in Committee, 11-30-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16169874&GUID=56F504DC-C79C-4930-867A-6B2634FB9F8F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-923"
+ ],
+ "sections_cited": [
+  "12-924"
+ ],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-923 of The Philadelphia Code, entitled “Smart Loading Zones,” to authorize the Philadelphia Parking Authority to install additional smart loading zones, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-923 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\n* * *\n\n§ 12-923. Smart Loading Zones.\n\n(1) The Parking Authority shall install smart loading zones that include sensors, a camera-based parking enforcement system pursuant to Section 12-924, and such additional technology necessary to administer and enforce this section. Existing loading zones may be converted to smart loading zones as provided in this section. Smart loading zones are authorized at the following locations:\n\n(a) In the Center City area bounded by Spring Garden Street {+(Extended)+}, Bainbridge Street {+(Extended)+}, the Schuylkill River and the Delaware River.\n\n{+(b) In the area bounded by Girard Avenue, North Front Street, East Laurel Street (Extended), the Delaware River, Spring Garden Street (Extended), and North 4th Street east side.+}\n\n{+(c) In the area bounded by Trenton Avenue, East York Street, Aramingo Avenue, East Norris Street, Memphis Street, East Palmer Street, Frankford Avenue, East Oxford Street and North Front Street.+}\n\n{+(d) In the area bounded by Washington Ave, South 6th Street, Snyder Avenue, and South Broad Street.+}\n\n* * *\n\nSECTION 2: Section 1 of this Ordinance shall be effective in 30 days.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "df32b1982e70ade74313c7ef445520535bf035c095373252f8239a05a9bb186f"
+}

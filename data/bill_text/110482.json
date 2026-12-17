@@ -1,0 +1,30 @@
+{
+ "file_number": "110482",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/6/2011",
+ "title": "Establishing a one-way regulation on Marion Street, from West Ashmead Street to Hansberry Street, northbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235519&GUID=1BD12A78-0137-432C-81B5-4FB69CB04432&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11048200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202244&GUID=7D81346E-3DB0-4670-909B-F185AB08EE37"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on Marion Street, from West Ashmead Street to Hansberry Street, northbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nMarion Street, West Ashmead Street to Hansberry Street, northbound.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "37b0047b5119c497f48c6ca0830cf3b2acfbd770c94bdc3f6075b2acc0bba833"
+}

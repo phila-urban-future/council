@@ -1,0 +1,34 @@
+{
+ "file_number": "130454",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2013",
+ "title": "Authorizing the Commissioner of Public Property to acquire certain land in the 30th Ward of the City of Philadelphia, located along the Schuylkill River between South Street and Christian Street, known as 770-80 Rear Schuylkill Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1433436&GUID=DF7EA10F-A224-45A6-86C4-B16376C22D0C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130454 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2517477&GUID=53BDC864-3FC9-4727-AAB0-ADC6C3D39400"
+  },
+  {
+   "name": "CertifiedCopy13045400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2556116&GUID=2BBE5217-331E-4000-9D18-D6A40E79ED12"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "15-201"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to acquire certain land in the 30th Ward of the City of Philadelphia, located along the Schuylkill River between South Street and Christian Street, known as 770-80 Rear Schuylkill Avenue, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to acquire, from the Philadelphia Redevelopment Authority (PRA), a parcel of land approximately 16,000 square feet in size, located along the Schuylkill River, between South Street and Christian Street, known as 770-80 Rear Schuylkill Avenue, substantially as shown in the shaded area of the map attached hereto as Exhibit A.\n\r\n\n\r\n\nSECTION 2. Upon title to the parcel acquired pursuant to Section 1 vesting in the City, the parcel shall, by operation of this Section 2, be incorporated into the Schuylkill River Park, and shall likewise be a part of the Fairmount Park System, consistent with Section 15-201 of The Philadelphia Code.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to impose such terms and conditions on the transaction authorized by this Ordinance as the City Solicitor deems necessary and proper to protect the interests of the City, and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "012c8b52432d4327d3512f7e299015b32a9474ad7bf30f7e80b32b5d8619404b"
+}

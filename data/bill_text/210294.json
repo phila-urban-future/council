@@ -1,0 +1,30 @@
+{
+ "file_number": "210294",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, by prohibiting street vending on certain portions of East Passyunk Avenue and surrounding areas.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4906117&GUID=64F25DC3-19EE-4A56-A6E6-C061B43CC803&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21029400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9310223&GUID=23E9BD33-B12F-4AB4-B14C-374E3D108EBF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, by prohibiting street vending on certain portions of East Passyunk Avenue and surrounding areas.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-203. Street Vendors.\n\n* * *\n\n(7) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(o) stop, stand or park his vehicle or conveyance for the purpose of selling any goods, wares and merchandise on the following roadways:\n\n* * *\n\n{+(.7) East Passyunk Avenue, from Federal Street to Broad Street, both sides.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5fddc521b0602155512ce6661f308559cabbb4866daca5e3d83f6faf71c470e1"
+}

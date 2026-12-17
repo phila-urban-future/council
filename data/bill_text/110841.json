@@ -1,0 +1,33 @@
+{
+ "file_number": "110841",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2011",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by further providing conditions under which an employee or any designated beneficiary may be disqualified from receiving any retirement or other benefit or payment.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235878&GUID=A882DCD7-589B-47CB-90B2-775660E13045&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11084101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202509&GUID=C61CD8E6-1D9C-4B1E-9A2C-CCAA372F772B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-1302"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 22 of The Philadelphia Code, entitled Public Employees Retirement Code, by further providing conditions under which an employee or any designated beneficiary may be disqualified from receiving any retirement or other benefit or payment.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 22 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 22-1300. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 22-1302. Disqualification.\n\r\n\n\r\n\n(1) Notwithstanding any other provision of this Title, no employee nor any beneficiary designated by or for any employee shall be entitled to receive any retirement or other benefit or payment of any kind except a return of contribution paid into the Retirement System, without interest, if such employee:\n\r\n\n\r\n\n(a) pleads or is finally found guilty, or pleads no defense, in any court, to any of the following:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.6) Any offense designated as a listed offense under the Pennsylvania Registration of Sexual Offenders Act (Megan's Law), 42 Pennsylvania Consolidated Statutes Annotated § 9795.1 or its statutory equivalent in another jurisdiction, if committed incident to or in connection with the employee's office or employment.+}\n\r\n\n\r\n\n[(.6)]{+(.7)+} Engaging in a conspiracy to commit any of the foregoing.\n\r\n\n\r\n\nSECTION 2. Effective Date; Applicability. This Ordinance shall take effect immediately upon becoming law, provided that the amendments to §22-1302 of The Philadelphia Code, as set forth in Section 1, shall not be applied retroactively.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "149538871520fd9a11df826de038536f3bf58c24ed488775898d4861dea42bf1"
+}

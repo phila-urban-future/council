@@ -1,0 +1,36 @@
+{
+ "file_number": "220867",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2022",
+ "title": "Amending Bill No. 220285, entitled “An Ordinance to adopt a Fiscal 2023 Capital Budget,” by revising various appropriation amounts and totals, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5899614&GUID=737514ED-34D4-4CF6-9740-B049EAE78FE6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "220867 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11364975&GUID=FB800153-D4AD-46B8-9F72-9E3AC9BD60B3"
+  },
+  {
+   "name": "Bill No. 22086700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11368230&GUID=CE9A0B2C-A49E-4C6C-B787-0B2DADC5B46F"
+  },
+  {
+   "name": "CertifiedCopy22086700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11529046&GUID=AAC3D0FE-E435-442D-92A1-6032817FD70A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 1,
+ "strike_runs": 1,
+ "markup": "Title\n\nAmending Bill No. 220285, entitled “An Ordinance to adopt a Fiscal 2023 Capital Budget,” by revising various appropriation amounts and totals, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Bill No. 220285, entitled “An Ordinance to adopt a Fiscal 2023 Capital Budget” (approved June 27, 2022), is hereby amended as reflected in the attached pages of such ordinance, with deletions shown in [-Strikethrough-] and additions shown in Bold.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b72cec97d38973c33120a76c162ed8c82cc0e0670315a43353162e60b7be22c3"
+}

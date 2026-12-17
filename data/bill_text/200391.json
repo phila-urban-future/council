@@ -1,0 +1,30 @@
+{
+ "file_number": "200391",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 13-100 of The Philadelphia Code, entitled “Water, Sewer and Storm Water Rates,” to provide a discount on water rates and charges for landlord-properties rented to low-income tenants, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4580167&GUID=5E7E74FF-E3FE-4185-A994-8B6CAC7CC2E4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20039100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8665855&GUID=925F8705-32C0-48B8-910E-AB7070049F5F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "13-101"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 13-100 of The Philadelphia Code, entitled “Water, Sewer and Storm Water Rates,” to provide a discount on water rates and charges for landlord-properties rented to low-income tenants, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 13-100 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 13-100. WATER, SEWER AND STORM WATER RATES\n\n* * *\n\n§ 13-101. Fixing and Regulating Rates and Charges.\n\n* * *\n\n(4) Standards for Rates and Charges.\n\n* * *\n\n(f) Special rates and charges, to be designated as \"public housing water rates and charges\" shall be established for property of the Philadelphia Housing Authority and shall be set so that the Philadelphia Housing Authority receives a five percent (5%) reduction off of the Water Department's service and quantity charges.\n\n{+(g) Special rates and charges, to be designated as \"low-income rental property water rates and charges” shall be established for properties rented by landlords to tenants whose income is 60% or less of Area Median Income as determined annually by the United States Department of Housing and Urban Development, and shall be set so that such landlords receive a ten percent (10%) reduction off of the Water Department's service and quantity charges.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f77ae67833d7166c8e9ec9ce6b8bb8585a4e1b233d46eb686ab8f3a5718bf838"
+}

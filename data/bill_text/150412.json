@@ -1,0 +1,28 @@
+{
+ "file_number": "150412",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Establishing a two-way regulation on Spruce Street, from Front Street to Columbus Boulevard.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2272872&GUID=0B005506-4635-4E88-A5FF-5CADC8FC1FD5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15041200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3849255&GUID=EE3E6597-3F6D-4B77-A4B6-73E5903A322D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nCity of Philadelphia\n\r\n\n\r\n\nBILL NO. continued Certified Copy\n\r\n\nTitle\n\r\n\nEstablishing a two-way regulation on Spruce Street, from Front Street to Columbus Boulevard.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following two-way regulation is hereby established:\n\r\n\n\r\n\nSpruce Street, from Front Street to Columbus Boulevard.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "120b74250b09c7a7739295a46796b32f0ed7990a62752ff737ae3477877de271"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "130447",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1800 of The Philadelphia Code, entitled \"School Tax Authorization,\" by amending Section 19-1805, entitled \"Authorization of Liquor Sales Tax,\" by revising the tax rate, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1433307&GUID=773A9C3F-ABA5-4D6C-B901-A9EEE3B1B8B0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13044700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2518096&GUID=E552E129-B835-49BC-B1B9-0DA5AEDBA130"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1805"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1800 of The Philadelphia Code, entitled School Tax Authorization, by amending Section 19-1805, entitled Authorization of Liquor Sales Tax, by revising the tax rate, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1800 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-1805. Authorization of Liquor Sales Tax.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Imposition of the Tax. The Board of Education of the School District of Philadelphia is authorized to impose a tax for general public school purposes upon sales at retail in the District of liquor and malt and brewed beverages which are sold or dispensed during Tax Year 1994, or any part thereof, and for each tax year thereafter, by any hotel, restaurant, or club, or other person licensed by the Commonwealth of Pennsylvania to sell or dispense liquor or malt or brewed beverages. The rate of the tax to be fixed by the Board of Education for Tax Year 1993, and for each tax year thereafter, {+through and including the Tax Year ending June 30, 2013,+} shall be levied at the rate of ten percent (10%) of the sale price. {+The rate of the tax to be fixed by the Board of Education for the Tax Year ending June 30, 2014, and for each tax year thereafter, shall be levied at the rate of fifteen percent (15%) of the sale price.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "17eb243ffe6a20135add83edbf8c3f6371016d41308c633e39c661d6111eebe3"
+}

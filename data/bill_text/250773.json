@@ -1,0 +1,44 @@
+{
+ "file_number": "250773",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/30/2025",
+ "title": "Amending Chapter 9-4900 of The Philadelphia Code, entitled “Prohibition on Use of Certain Bags by Retail Establishments,” to modify certain definitions, require retail establishments to charge a fee for the provision of a bag to customers, and require signage, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7664641&GUID=FAEF152D-0B1D-494E-8A13-E4DF353449EA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25077300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14796072&GUID=B7543639-FAE1-4EE9-B84B-DA0DB5183F58"
+  },
+  {
+   "name": "Bill No. 250773, As Amended in Committee",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14878506&GUID=6ACB60A4-B103-4924-A87D-D178B39F35C3"
+  },
+  {
+   "name": "CertifiedCopy25077301",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14957394&GUID=BEBC51E1-457F-4FBE-AC18-85E165011FD6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-4901",
+  "9-4902",
+  "9-4905",
+  "9-4906"
+ ],
+ "sections_cited": [],
+ "n_additions": 14,
+ "n_deletions": 6,
+ "italic_runs": 25,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-4900 of The Philadelphia Code, entitled “Prohibition on Use of Certain Bags by Retail Establishments,” to modify certain definitions, require retail establishments to charge a fee for the provision of a bag to customers, and require signage, all under certain terms and conditions.\n\nBody\n\nWHEREAS, notwithstanding the groundbreaking efforts of Council in establishing a ban on the use of certain plastic bags by retail establishment in the City through adoption of Bill No. 190610-A (approved December 30, 2019), additional efforts are needed to encourage shoppers to bring their own reusable bags for the purpose of removing retail items purchased at stores, in order to reduce continued overuse of single-use and thick plastic bags; now therefore,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 The Philadelphia Code is hereby amended as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-4900. PROHIBITION ON USE OF CERTAIN BAGS\n\nBY RETAIL ESTABLISHMENTS {+AND CHECKOUT BAG FEE+}\n\n§ 9-4901. Definitions.\n\n* * *\n\n(2) Exempted Bag means:\n\n(a) a bag {+without handles+} used inside a retail establishment by a customer to deliver perishable items to the point of sale at that establishment, such as: to package bulk items such as fruit, vegetables, nuts, grains, or candy; to contain or wrap meats or fish; to contain unwrapped prepared foods or bakery goods; or to contain or wrap flowers, potted plants, or similar items;\n\n(b) a bag sold in packaging containing multiple bags and packaged at the time of manufacture of the [bag.] {+bag; or+}\n\n(c) {+a bag used to enclose utensils or condiments for use with prepared foods, sometimes known as a disposable utensil sleeve.+}\n\n(3) Plastic means [solid material that is produced from petrochemicals and that is often used to make bags for carrying products out of retail establishments] {+a synthetic material made from linking monomers through a chemical reaction to create a polymer chain that can be molded or extruded at high heat into various solid forms that retain their defined shapes during their life cycle and after disposal, including material derived from either petrochemicals or a biologically based polymer, such as corn or other plant sources.+}\n\n* * *\n\n(6) [Single-use] Plastic Bag means a bag made from plastic [that is less than 2.25 mils thick or] {+and+} made through a blown-film extrusion process, but not including an Exempted Bag.\n\n§ 9-4902. Prohibition Against Single-Use Plastic Bags.\n\n(1) Beginning 90 days after the Effective Date, Retail Establishments are prohibited from providing a [Single- use] Plastic Bag or a non-Recyclable Paper Bag to a customer at the retail establishment or through a [delivery.] {+delivery, whether for free or for a cost+}.\n\n* * *\n\n{+§ 9-4905. Imposition of Fees on Bags Provided to Customer.+}\n\n{+(1) No later than 60 days after this provision becomes effective, retail establishments shall charge each customer a fee of no less than 10 cents ($0.10)) per bag provided at the point of sale. No such fee shall be required for the provision or sale of an exempted bag or of a Recyclable Paper Bag used to carry products for a delivery order, drive-through order, or prepared food take-out order.+}\n\n{+(2) All fees collected by a retail establishment under this section for the provision of a Recyclable Paper Bag or reusable bag shall be retained by the retail establishment and may not be refunded to the customer in any manner.+}\n\n{+(3) Fees charged for the provision of recyclable paper bags shall be separately stated on a receipt provided to the customer at the time of sale and shall be identified as the “Carry-Out Bag Charge.”+}\n\n{+§ 9-4906. Signage Related to Fees.+}\n\n{+(1) Beginning no later than 30 days after this provision becomes effective and until 90 days after such date, retail establishments are required to post at points of sale where bags are normally offered, including publicly accessible e-commerce platforms, conspicuous signage informing customers concerning the imposition of fees for any bags provided at the location.+}\n\n{+* * *+}\n\nEnd",
+ "certified_version": "1",
+ "sha256": "39d5bb8a1055d8dbdb9ce0e1319d86c4e0767f280913a5beffe9ebf5bd8691b3"
+}

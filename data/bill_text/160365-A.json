@@ -1,0 +1,38 @@
+{
+ "file_number": "160365-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/6/2016",
+ "title": "Amending Subcodes \"A\" and \"PM\" of Title 4 of The Philadelphia Code (\"The Philadelphia Administrative Code\" and \"The Philadelphia Property Maintenance Code\"), by establishing a separate offense for certain chronic, non-compliant violators of the Property Maintenance Code; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2705364&GUID=099999E0-A034-49D3-8939-88CCAC67BEAB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy160365-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4737506&GUID=FB001BCA-C4FF-4CB2-B134-3113083E490E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "A-506",
+  "A-601",
+  "PM-904"
+ ],
+ "sections_cited": [
+  "1-112"
+ ],
+ "n_additions": 0,
+ "n_deletions": 2,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Subcodes \"A\" and \"PM\" of Title 4 of The Philadelphia Code (\"The Philadelphia Administrative Code\" and \"The Philadelphia Property Maintenance Code\"), by establishing a separate offense for certain chronic, non-compliant violators of the Property Maintenance Code; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 4 of The Philadelphia Code is amended to read as follows:\n\nTITLE 4. THE PHILADELPHIA BUILDING\nCONSTRUCTION AND OCCUPANCY CODE\n\n* * *\n\nSUBCODE \"A\" (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\n* * *\n\nCHAPTER 5\nVIOLATIONS\n\n* * *\n\nSECTION A-506 CODE VIOLATION NOTICES (CVN)\n\nA-506.1 General. The code official is authorized to issue notices of violation for any violation of any provision of this code or the technical codes, pursuant to the procedures set forth in Section 1-112 of The Philadelphia Code.\n\nA-506.2 Remittance amount. The amount required to be remitted in response to a notice of violation is the amount indicated in Section 1-112 of The Philadelphia Code unless otherwise specified.\n\nExceptions: The amount required to be remitted shall be as follows for violation of the following provisions:\n\n* * *\n\n10. Section PM-904 (Chronic Non-Compliant Owner). . . . . One hundred fifty dollars ($150.00)\n\n* * *\n\nCHAPTER 6\nPENALTIES\n\nSECTION A-601 PENALTIES\n\n* * *\n\nA-601.2 Fines for Class II offenses: Notwithstanding subsection A-601.1, any person who violates any of the following provisions shall have committed a Class II offense and be subject to the fines set forth in subsection 1-109(2) of The Philadelphia Code:\n\n* * *\n\n12. [Reserved;]\n\n[13.] PM-902 (Foreclosed Vacant Residential Properties);\n\n13. PM-904 (Chronic Non-Compliant Owner);\n\n* * *\n\nSUBCODE \"PM\" (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\n* * *\n\nCHAPTER 9\nADDITIONAL SPECIAL REQUIREMENTS\n\n* * *\n\nSECTION PM-904 CHRONIC NON-COMPLIANT OWNER\n\nPM-904.1 Chronic Non-Compliant Owners. Any person who violates one or more provision of the PM Code designated in this Section PM-904.1 with respect to a residential property on separate days, at a frequency set forth in Section PM-904.2, shall, in addition to the underlying PM Code violations, be considered a Chronic Non-Compliant Owner, subject to a separate penalty for such offense as set forth in Section A-601. Each Chronic Non-Compliant Owner violation, after the first, shall constitute a separate offense.\n\n1. PM Code Chapter 3 (General Requirements), but not including Section PM-305 (Interior Structure);\n\n2. Section PM-507 (Storm Drainage);\n\n3. PM Code Chapter 8 (Special Controls in Designated Areas); and\n\n4. PM Code Chapter 9 (Additional Special Requirements).\n\n* * *\nPM-904.2 Frequency of Violations. Violations at the following frequencies shall render a person a Chronic Non-Compliant Owner, as set forth in Section PM-904.1.\n\n1. Six occasions of violation within a two-year period; or\n\n2. Three occasions of violation within a two-year period, provided that, with respect to each such violation, the violation is not remedied within 30 days of provision of, nor an appeal pending regarding, the initial notice of violation.\n\n* * *\n\n___________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e8f24f7a6f70c510dd2918b9bb19821cea40ed7a7294773868f7a234d6d15bcf"
+}

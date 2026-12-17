@@ -1,0 +1,28 @@
+{
+ "file_number": "170822",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing an amended parking regulation change in the vicinity of: Elmwood Avenue and 68th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3165453&GUID=0AEB3B65-5D68-4C8A-9AF3-6007C3177D07&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17082200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5455041&GUID=9B487E03-0BEE-45C5-9881-4AC651FD42DE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing an amended parking regulation change in the vicinity of: Elmwood Avenue and 68th Street.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HERBY ORDAINS:+}\n\nSECTION 1: The following parking regulation is hereby changed:\n\nOld:\n\nTwo – Hour Parking\n\n8:00 AM – 9:00 PM\n\nMonday through Saturday\n\nNew:\n\nTwo – Hour Parking\n\n8:30 AM – 9:00 PM\n\nMonday through Saturday\n\nElmwood Avenue, south sides, 69th Street – Massey Street\n\nEnd",
+ "certified_version": "",
+ "sha256": "c34736160abafb63efd3936a05b0bad49829f6e780885245d2add7de8083494c"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "140908",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by revising the use categories for Safety Services, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2016357&GUID=75EAFAF3-7E16-4708-ADED-3852BB18F3AB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14090800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3377588&GUID=780D4C5F-CD26-4C0D-8184-FBA48D19F9E5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-601"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by revising the use categories for Safety Services, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-600. USE REGULATIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-601. Use Categories\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Public, Civic, and Institutional Use Category.\n\r\n\n\r\n\n(k) Safety Services.\n\r\n\n\r\n\n{+Non-Residential+} [E] {+e+}stablishments that provide fire, police or life protection, together with the incidental storage and maintenance of necessary vehicles.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "547067a324ffd1622ec75df1b44511dafffcb4159a4b76ae79ed83d3e77c8760"
+}

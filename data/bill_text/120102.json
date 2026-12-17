@@ -1,0 +1,30 @@
+{
+ "file_number": "120102",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/29/2012",
+ "title": "Authorizing the construction of stormwater and sanitary sewers and appurtenant work in Arendell Avenue from State Road to a point approximately twenty-four feet northwest of James Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236077&GUID=847E37A1-5226-4105-ABD0-E16ABC2EEF46&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12010200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202724&GUID=F82CDF5C-5E02-4D28-A4D7-4A5A04B549C7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "13-402"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of stormwater and sanitary sewers and appurtenant work in Arendell Avenue from State Road to a point approximately twenty-four feet northwest of James Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 13-402 and 13-403 of The Philadelphia Code, is hereby authorized to enter into a contract for the construction of stormwater and sanitary sewers and appurtenant work, in Arendell Avenue from State Road to a point approximately twenty-four (24) feet northwest of James Street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "266898cc522a8c3c14c6090f4fcabebeec9edc4568b8db1a4f9016538221167a"
+}

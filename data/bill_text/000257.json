@@ -1,0 +1,30 @@
+{
+ "file_number": "000257",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending the provisions of Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by adding a new Chapter entitled \"Vehicle Registration\" providing for the placement of motor vehicle registration stickers, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224694&GUID=34F26B5E-C98E-44D5-93C4-074BD3EC66E5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00025700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199166&GUID=361FBD9F-9340-4F97-9247-81C17BDA312E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-1501"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending the provisions of Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by adding a new Chapter entitled \"Vehicle Registration\" providing for the placement of motor vehicle registration stickers, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nWHEREAS, Philadelphia and other Pennsylvania drivers have been plagued in recent years by an epidemic of vehicle registration sticker theft, with nearly 30,000 Philadelphians and 400,000 Pennsylvanians affected each year; and\n\r\n\n\r\n\nWHEREAS, Such theft is perpetrated by criminals seeking to avoid registering or insuring their vehicles, thus raising such costs for all honest drivers everywhere, and causing many otherwise law-abiding citizens to not display their registration stickers; and\n\r\n\n\r\n\nWHEREAS, The Pennsylvania Department of Transportation has inexplicably refused to even acknowledge the critical need for preventing such theft; and\n\r\n\n\r\n\nWHEREAS, The Philadelphia Police Department and other law enforcement experts have advocated for the placement of the registration sticker within the windshield, which would both greatly reduce theft and also assist officers in determining quickly if a vehicle is properly registered; now therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to add the following new Chapter:\n\r\n\n\r\n\nTITLE 21. MISCELLANEOUS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 21-1500. MOTOR VEHICLE REGISTRATION+}\n\r\n\n\r\n\n{+§21-1501. Motor Vehicle Registration Stickers.+}\n\r\n\n\r\n\n{+The motor vehicle registration renewal sticker issued by the Pennsylvania Department of Transportation may be affixed to the inside left front windshield of the registered vehicle, immediately above the inspection sticker, and not to the registration plate.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "dd025b2edbecd8922e0405ed918292b74733ac7f883656bda0595f7623a2798d"
+}

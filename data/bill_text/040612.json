@@ -1,0 +1,34 @@
+{
+ "file_number": "040612",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 10-722 of The Philadelphia Code, entitled \"Use of Dumpsters,\" by prohibiting dumpsters on Strawberry Street between Chestnut Street and Market Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228338&GUID=7570A3F4-5716-431C-8BC8-88EB1B72A7BF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04061200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195217&GUID=C4BEAA2A-255E-4EBF-AD9C-C323390D8214"
+  },
+  {
+   "name": "Bill No. 04061200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195218&GUID=40D4A64A-71CE-4680-AF3F-2450892EEB4A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-722"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-722 of The Philadelphia Code, entitled \"Use of Dumpsters,\" by prohibiting dumpsters on Strawberry Street between Chestnut Street and Market Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n§10-722. Use of Dumpsters.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(5) Dumpsters are prohibited at the following locations:+}\n\r\n\n\r\n\n{+(a) Strawberry Street between Chestnut an Market Streets.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2d8cacaef226d62cb23fd293ffb3752dc6fbc1910be8c671e44c345851fad07e"
+}

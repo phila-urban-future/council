@@ -1,0 +1,28 @@
+{
+ "file_number": "030493",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Renaming and designating the Penrose Playground located at Twelfth and Susquehanna Streets as the \"Reverend Leon H. Sullivan Playground.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227350&GUID=58C6E7F0-E941-4917-ACA3-6EC8F542972D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03049300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199480&GUID=F7D6D045-4F4A-45F3-A976-220094146A47"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating the Penrose Playground located at Twelfth and Susquehanna Streets as the \"Reverend Leon H. Sullivan Playground.\"\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Penrose Playground located at Twelfth and Susquehanna Streets is hereby renamed and designated as the \"Reverend Leon H. Sullivan Playground.\"\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3a1bcab05aaea7a64ee93c09f88e927e13c9d1d22a8e097a41235efd40f61c48"
+}

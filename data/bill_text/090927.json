@@ -1,0 +1,33 @@
+{
+ "file_number": "090927",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/25/2010",
+ "title": "To amend the Institutional Development District Master Plan of the Fox Chase Cancer Center, located at 333 Cottman Avenue, by allowing for the construction of a new building to be used as a comparative medical research facility.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234115&GUID=04D5FD61-2EB1-4DEA-B89F-F7B2B2156595&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09092701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201092&GUID=A06CE899-C898-459F-891A-AEE19A1F5425"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1107"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nTo amend the Institutional Development District Master Plan of the Fox Chase Cancer Center, located at 333 Cottman Avenue, by allowing for the construction of a new building to be used as a comparative medical research facility.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-1107(c) of The Philadelphia Code, The Institutional Development District Master Plan of the Fox Chase Cancer Center is hereby amended by allowing for the construction of an approximately 25,000 square foot structure to be used as a comparative medical research facility as set forth in attached Exhibit \"A\", on file with the Chief Clerk's Office.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nExhibit A\n\nEnd",
+ "certified_version": "",
+ "sha256": "59ad1bf1f8a9a9ad25087f80e3a4ff0d2b044e54d17e3f04b1d3430c3d3a89b9"
+}

@@ -1,0 +1,37 @@
+{
+ "file_number": "160808",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/20/2017",
+ "title": "Amending the Institutional Development District Master Plan of the University of Pennsylvania, by allowing for the construction of the New Patient Pavilion located at 1 Convention Avenue, and making other minor adjustments to the Master Plan.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2843441&GUID=10BA937C-B945-42D8-A9B8-29FC27AEAF70&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "160808 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4817147&GUID=2C16DFDF-29C0-47FE-B832-E43FE2F383CF"
+  },
+  {
+   "name": "CertifiedCopy16080801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5140505&GUID=34F2EE62-6529-4C65-8C20-0A3673517075"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending the Institutional Development District Master Plan of the University of Pennsylvania, by allowing for the construction of the New Patient Pavilion located at 1 Convention Avenue, and making other minor adjustments to the Master Plan.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, The Institutional Development District Master Plan of the University of Pennsylvania is hereby amended by allowing for the construction of the New Patient Pavilion, a medical facility, on the site of the existing Penn Tower. This new construction, including the other minor adjustments, will add approximately 837,966 square feet to the total gross floor area of the District, as set forth in attached Exhibit “A”, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEXHIBIT “A”\n\nEnd",
+ "certified_version": "",
+ "sha256": "cf97fee1d7ee44e4c3e6d2ae7588d9c1a1f1462f59c7a1a3f38e61238c029216"
+}

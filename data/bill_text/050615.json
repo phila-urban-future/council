@@ -1,0 +1,32 @@
+{
+ "file_number": "050615",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2005",
+ "title": "Amending Section 17-104 of The Philadelphia Code, entitled \"Prerequisites to the Execution of City Contracts,\" by requiring any City Depository authorized to accept City deposits under Section 19-201 of The Philadelphia Code to annually certify compliance with Section 17-104 and, if such depository has disclosed slavery policies sold by it or its profits from slavery, to provide the City with a statement of financial reparations; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229443&GUID=F514D058-2527-45D5-BB1B-3C6644C01885&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05061500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194332&GUID=EC20FFBB-A43A-4270-A1E1-B4FE4EBE38F2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-104"
+ ],
+ "sections_cited": [
+  "19-201"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 17-104 of The Philadelphia Code, entitled \"Prerequisites to the Execution of City Contracts,\" by requiring any City Depository authorized to accept City deposits under Section 19-201 of The Philadelphia Code to annually certify compliance with Section 17-104 and, if such depository has disclosed slavery policies sold by it or its profits from slavery, to provide the City with a statement of financial reparations; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 17-104 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§17-104. Prerequisites to the Execution and Validity of City Contracts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Slavery Era Business/Corporate Insurance Disclosure {+and Financial Reparations.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(f) Any City Depository authorized to receive City deposits under Section 19-201 of this Code shall:+}\n\r\n\n\r\n\n{+(.1) by January 1 of each year, provide the City with an annual certification that it is in compliance with the requirements of this Section; and+}\n\r\n\n\r\n\n{+(.2) if it has disclosed, pursuant to this subsection, slavery policies it, or its predecessor, has sold or profits from slavery it, or its predecessor, has received, provide the City with a statement of financial reparations. The reparations statement shall include a description of any new financial products or programs developed by the depository to address racial disparity in its lending and investment activities.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "65ef5e8b4ebbc98ed9659674ecb6b13de87b3f35d1b33683ae5e5698ee3bcc23"
+}

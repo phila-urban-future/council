@@ -1,0 +1,28 @@
+{
+ "file_number": "050667",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Establishing a parking regulation on Stanton street, both sides, Frederick street to Ridge avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229495&GUID=1BF1DD61-3C29-4C05-A3E7-A7BF656FC5E1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05066700.doc",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199138&GUID=E9F1B2B6-DAC5-4ACA-9AF7-A64C25F6FC1D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Stanton street, both sides, Frederick street to Ridge avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\n\r\n\nStanton street, both sides, Frederick street to Ridge avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "08d10ee841f264507dd341d9d43db419c6fd40c26bc166955fd600deed18321a"
+}

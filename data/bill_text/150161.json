@@ -1,0 +1,33 @@
+{
+ "file_number": "150161",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/9/2015",
+ "title": "Amending Chapter 16-700 of The Philadelphia Code, entitled \"Philadelphia Land Bank,\" to allow the City to transfer property to the Philadelphia Redevelopment Authority for subsequent transfer to the Land Bank; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2237838&GUID=172EAC8B-75B8-479D-9ADA-DD6047DEFABC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15016101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3717797&GUID=3D9F8ECB-FB2F-4699-965A-D4421436CF54"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-705"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-700 of The Philadelphia Code, entitled Philadelphia Land Bank, to allow the City to transfer property to the Philadelphia Redevelopment Authority for subsequent transfer to the Land Bank; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, Chapter 16-700 of The Philadelphia Code authorized the creation of the Philadelphia Land Bank and provides, in part, that a primary purpose of the Land Bank is to acquire and consolidate surplus property of the City of Philadelphia with due speed and diligence; and\n\r\n\n\r\n\nWHEREAS, The Commonwealth enabling legislation allowing the City to create land banks provides that municipalities may transfer municipal property to a land bank in accordance with procedures determined by the municipality; and\n\r\n\n\r\n\nWHEREAS, To better effectuate the Land Bank's mission, Chapter 16-700 should be amended to provide a procedure for the orderly and efficient transfer of City property to the Land Bank; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 16-700 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 16-700 PHILADELPHIA LAND BANK.\n\r\n\n\r\n\n* * *\n\r\n\n§ 16-705. Acquisition.\n\r\n\n* * *\n\r\n\n{+(7) Transfer of Title of City properties to the Land Bank.+}\n\r\n\n\r\n\n{+(a) The Commissioner of Public Property is authorized to transfer title to any City property to the Philadelphia Redevelopment Authority for subsequent transfer by the Redevelopment Authority to the Land Bank in accordance with subsection (b).+}\n\r\n\n\r\n\n{+(b) Disposition of any such property by the Philadelphia Redevelopment Authority to the Land Bank must be approved by City Council resolution.+}\n\r\n\n\r\n\n{+(c) All properties transferred to the Philadelphia Redevelopment Authority pursuant to this Chapter shall be without consideration or City-imposed restrictions other than as set forth in this subsection 16-705(7).+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5981f9003a741c2258395ed483db5e71542957b2be3d938000a6e4d29eeedcf3"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "090098",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Renaming and designating the Fotteral Square Playground as the \"James Young Memorial Playground.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233284&GUID=BB3B05FB-9CD4-417B-84EE-32181119D234&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09009800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198122&GUID=967D2391-0113-40C4-900F-F2570E91F39E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating the Fotteral Square Playground as the \"James Young Memorial Playground.\"\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Fotteral Square Playground located between 11th Street, York Street, 12th Street, and Cumberland Street is hereby renamed and designated as the \"James Young Memorial Playground.\"\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "05a8c3f4eb8db7047b2a68314c3248caf8b91d9609e28d27d456434723b35c1c"
+}

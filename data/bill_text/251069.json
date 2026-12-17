@@ -1,0 +1,28 @@
+{
+ "file_number": "251069",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/26/2026",
+ "title": "Regulating the direction of movement of traffic on Adams Avenue between Wingohocking Street and Frankford Avenue, as well as Leiper Street between Adams Avenue and Ruan Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7772655&GUID=99647F46-98D8-4312-9D2F-9D2FE943DD33&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25106900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15017095&GUID=44C66BAB-7875-4315-859F-B59FE87A23AF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on Adams Avenue between Wingohocking Street and Frankford Avenue, as well as Leiper Street between Adams Avenue and Ruan Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following one-way regulation is hereby established:\n\nAdams Avenue between Frankford Avenue and Ruan Street, one-way westbound.\n\nSECTION 2. The following two-way regulation is hereby established:\n\nAdams Avenue between Church Street and Ruan Street.\n\nSECTION 3. The following one-way regulation is hereby established:\n\nAdams Avenue between Church Street and Wingohocking Street, one-way westbound.\n\nSECTION 4. The following two-way regulation is hereby established:\n\nLeiper Street between Adams Avenue and Ruan Street.\n\nSECTION 5. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5aac681c6c5a35a3dfc96d396d856a5f90bd0a122f9704dcbff5d0068bd30b40"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "120589",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Nedro avenue, both sides, Old York road to 15th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236566&GUID=832EAE82-E1B1-433D-8562-85C7010B2F51&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12058900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202910&GUID=56446553-1D34-4A55-8A84-E1F55FD45FC8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Nedro avenue, both sides, Old York road to 15th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #14\n\r\n\n\r\n\nNedro avenue, both sides, Old York road to 15th street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7adddc2a5f62aaa5d8eebfbde9c79d98afe6ace5b9d1a824ccfd479bca311a30"
+}

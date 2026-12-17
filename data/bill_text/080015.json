@@ -1,0 +1,30 @@
+{
+ "file_number": "080015",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by adding a new Section to prohibit the possession or acquisition of firearms by persons charged with certain criminal offenses, during the pendency of such charges, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232228&GUID=BCAF72AB-DC56-47DA-80C0-EFB6FD666ED9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08001500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196920&GUID=09C6B97B-2732-4A02-AAFD-E976D96031FA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-839"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-800 of The Philadelphia Code, entitled “Safety,” by adding a new Section to prohibit the possession or acquisition of firearms by persons charged with certain criminal offenses, during the pendency of such charges, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-800 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 10-800. SAFETY.\n\n* * *\n\n{+§ 10-839. Possession of Firearms by Persons Accused of Violent Crime.+}\n\n{+(1) No person who is charged by the Commonwealth with any offense enumerated in 18 Pa. C.S. § 6105(b) or (c)(2), or charged by any other state or by the United States with an offense equivalent to any such enumerated offense, shall acquire, possess, control or maintain custody of any firearm.+}\n\n{+(a) The Police Commissioner shall develop, in conjunction with the District Attorney and the United States Attorney, a mechanism by which the Police Department is promptly informed of any charges enumerated above.+}\n\n{+(b) Any person subject to the prohibition of this Section shall immediately after being charged with an enumerated offense relinquish to the Police Department any firearms that he or she owns, possesses, controls or of which he or she has custody. The Police Department shall maintain such firearms in a secure manner, to be returned to the transferor upon either acquittal or non-prosecution of all enumerated charges. In the event of a conviction, the Police Department shall allow the convicted person sixty days to make such arrangements, including by designation of an authorized agent, as may be necessary to sell or otherwise transfer any firearm relinquished under this Section to a person not prohibited by law from acquiring or possessing a firearm; in the event no such arrangements are made, the Police Department may dispose of the firearm.+}\n\n______________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "366c2e1db88061425b68ad9eb15ee3290e3415e16cacc25ef41aa2b93d17e2ba"
+}

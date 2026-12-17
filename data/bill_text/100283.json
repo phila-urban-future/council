@@ -1,0 +1,28 @@
+{
+ "file_number": "100283",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2010",
+ "title": "Renaming and designating the 39th and Olive Street Playground in Mantua as the \"Norman (Butch) Ellis Playground\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234425&GUID=F19DA660-CB3E-45FE-8948-82E4D0DD4445&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10028300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201382&GUID=91185B1A-F1F1-4F0E-825E-A4278D77BBAB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating the 39th and Olive Street Playground in Mantua as the \"Norman (Butch) Ellis Playground\".\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The 39th and Olive Street Playground in Mantua is hereby renamed and designated as the \"Norman (Butch) Ellis Playground\".\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e8feacf9e48511334c6bac04e12af08e0d5727037cb922b91f3b411df04839c4"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "130562",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2013",
+ "title": "Amending Chapter 12-2800 of The Philadelphia Code, entitled \"Administrative Adjudication of Parking Violations,\" by revising fees for failure to answer a notice of violation and setting forth additional fees for mailing expenses associated with notice attempting to collect unpaid parking violations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1448360&GUID=76ACA2F3-0A0F-43CE-B84D-5424FE534045&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13056201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2665396&GUID=CA184ACB-524C-404F-9C0F-EB42959E47FE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809"
+ ],
+ "sections_cited": [
+  "12-2807"
+ ],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Candara;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-2800 of The Philadelphia Code, entitled Administrative Adjudication of Parking Violations, by revising fees for failure to answer a notice of violation and setting forth additional fees for mailing expenses associated with notice attempting to collect unpaid parking violations, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-2800 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nCHAPTER 12-2800. ADMINISTRATIVE ADJUDICATION OF PARKING VIOLATIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-2809. Civil Penalties and Costs.\n\r\n\n\r\n\n(1) The civil penalties prescribed for parking violations under the Philadelphia Traffic Code, and payable by a person to whom a parking ticket or notice of violation has been issued, are as set forth in subsection 12-2809(2) or 2809(4). Except as provided in subsection 12-2804(8), the total sum of costs and additional fees payable by a person who fails to answer a notice of violation within ten (10) days after the date such notice was issued or within ninety (90) days after issuance of a parking ticket, if ownership information cannot be obtained from a Department of Motor Vehicles, or by a person who, after a hearing pursuant to Section 12-2807, has an order entered against him sustaining the charges, is [twenty-five ($25)] {+thirty ($30)+} dollars. In the event that payment is not made within thirty (30) days after entry of a final order determining liability for a parking violation or in the event that a person fails to answer a notice of violation within twenty (20) days after the date of issuance of such notice or fails to appear at a hearing when required to so, an additional fee of [thirty ($30)] {+thirty-five ($35+}) dollars shall be added to the amount due and a fee shall be charged equal to the cost charged by any state for driver or vehicle information necessary to advance collection of outstanding penalties, costs, fines, and fees.\n\r\n\n* * *\n\r\n\nSECTION 2. This Ordinance shall become effective 30 days after it becomes law.\n\r\n\n______________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "56a72d4155bd99ea5ff4ca4121f93173849ee2918e8d9aa90bb4c4320e60d709"
+}

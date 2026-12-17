@@ -1,0 +1,33 @@
+{
+ "file_number": "060897",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" by adding certain definitions and by amending Section 12-800, entitled \"Bicycle Regulations and Penalties,\" prohibiting pedalcycles that seat more than two passengers from roadways, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230970&GUID=A401B63F-C1DC-4B43-9D0E-87478018D329&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06089700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195773&GUID=344A926A-239B-4FB3-B880-EA014CB54980"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-102",
+  "12-804"
+ ],
+ "sections_cited": [
+  "12-800"
+ ],
+ "n_additions": 13,
+ "n_deletions": 8,
+ "italic_runs": 18,
+ "strike_runs": 8,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by adding certain definitions and by amending Section 12-800, entitled “Bicycle Regulations and Penalties,” prohibiting pedalcycles that seat more than two passengers from roadways, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Title 12 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 12. TRAFFIC CODE.\n\n* * *\n\nCHAPTER 12-100. GENERAL PROVISIONS.\n\n* * *\n\n§12-102. Definitions.\n\n* * *\n\n{+(16) Pedalcycle. A vehicle propelled solely by human-powered pedals. The term does not mean a three-wheeled human-powered pedal-driven vehicle with a main driving wheel 20 inches in diameter or under and primarily designed for children six years of age or younger.+}\n\n[-(16)-] {+(17)+} Railroad. A carrier of persons or property upon cars, other than street cars, operated upon stationary rails.\n\n[-(17)-] {+(18)+} Stop. Complete cessation of movement.\n\n[-(18)-] {+(19)+} Stop, Stopping or Standing. Any stopping or standing of a vehicle whether occupied or not, except where necessary to avoid conflict with other traffic or in compliance with the directions of a police officer or traffic control device.\n\n[-(19)-] {+(20)+} Street. Every way or place, of whatever nature, open to the use of the public as a matter of right, for purposes of vehicular travel. The term “highway” shall not be deemed to include a roadway or driveway upon grounds owned by private persons, colleges, universities, or other institutions.\n\n[-(20)-] {+(21)+} Taxicab Stand. A place set aside for taxicabs to stand or wait for passengers.\n\n[-(21)-] {+(22)+} The Vehicle Code. The Vehicle Code of the Commonwealth of Pennsylvania, as amended.\n\n[-(22)-] {+(23)+} Valet Parking Zone. A place adjacent to a curb reserved for the exclusive use of vehicles for the expeditious loading and unloading of passengers and to turn control of the vehicle over to a valet parking operator for the expeditious removal of the vehicle from the valet parking zone to a licensed off-street parking facility.\n\n* * *\n\nCHAPTER 12-800. BICYCLE {+AND PEDALCYCLE+} REGULATIONS AND PENALTIES.\n\n* * *\n\n§12-804. Riding on Roadways and Bicycle Paths.\n\n(1) Persons riding bicycles upon a roadway shall not ride other than single file except on paths or parts of roadways set aside for the exclusive use of bicycles{+.+}\n\n(2) Whenever a useable path for bicycles has been provided adjacent to a roadway bicycle riders shall use such path and shall not use the roadway.\n\n{+(3) No person shall ride a pedalcycle that seats more than two passengers on any roadway or portion thereof.+}\n\n{+__________________+}\n\nExplanation:\n\n[-Strikethrough-] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a3063a43b67d3deabaea60d4774a30a0fe8e299892df85cfea7a3e8471c28665"
+}

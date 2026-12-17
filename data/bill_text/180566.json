@@ -1,0 +1,33 @@
+{
+ "file_number": "180566",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/11/2018",
+ "title": "Amending Title 11 of The Philadelphia Code, entitled \"Streets,\" by amending Chapter 11-600, entitled \"Construction, Encroachments And Projections Over, On And Under Streets,\" by amending Section 11-608, entitled \"Excavation and Construction In and Under the Sidewalks,\" by providing that areaway encroachments may extend into the street line as far as may be required by the applicable utility provider.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3514181&GUID=4DA3A323-A120-42F0-9330-42E68A057C03&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18056601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6692551&GUID=87C9C1A6-D1BF-4A03-B843-474DC2ECEAF0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-608"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 11 of The Philadelphia Code, entitled \"Streets,\" by amending Chapter 11-600, entitled \"Construction, Encroachments And Projections Over, On And Under Streets,\" by amending Section 11-608, entitled \"Excavation and Construction In and Under the Sidewalks,\" by providing that areaway encroachments may extend into the street line as far as may be required by the applicable utility provider.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 11 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 11. STREETS.\n\n* * *\n\nCHAPTER 11-600. CONSTRUCTION, ENCROACHMENTS AND PROJECTIONS OVER, ON AND UNDER STREETS.\n\n* * *\n\n§ 11-608. Excavation and Construction In and Under the Sidewalks.\n\n* * *\n\n(1) Areaways. No areaway shall be constructed unless:\n\n(a) A building permit has been obtained;\n\n(b) It is covered with fixed iron gratings and is not enclosed by a railing;\n\n(c) It does not project beyond the street line more than one-quarter of the width of the sidewalk, nor more than 3 feet in any case, provided that notwithstanding any restriction in this § 11-608(1) (c), an areaway may extend as far beyond the street line as may be required in order to comply with the applicable utility provider's requirements.\n\nSECTION 2. This Ordinance shall be effective immediately.\n_________________________________________\nExplanation:\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "529b85de3a10adb2a0a79468d9ba51e9dd49076ea74969ca731b17d2675a32ef"
+}

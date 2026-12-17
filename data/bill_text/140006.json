@@ -1,0 +1,32 @@
+{
+ "file_number": "140006",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, Section 9-205 relating to Sidewalk Sales, and Section 9-212 relating to Newsstands by prohibiting street and sidewalk vending and newsstands in the area bounded by the north side of Spring Garden, the south side of Callowhill, the east side of Broad Street, and the west side of 18th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1638599&GUID=789AFEC4-7CD1-459F-B149-FCC5CD4CF55D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14000600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2867375&GUID=CAA8B3EA-2AD3-4D3C-A07F-BDE7A176991E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-203",
+  "9-205",
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 4,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 13pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, Section 9-205 relating to Sidewalk Sales, and Section 9-212 relating to Newsstands by prohibiting street and sidewalk vending and newsstands in the area bounded by the north side of Spring Garden, the south side of Callowhill, the east side of Broad Street, and the west side of 18th Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-203. Street Vendors.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Prohibited Conduct{+.+} No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(o) stop, stand or park his vehicle or conveyance for the purpose of selling any goods, wares and merchandise on the following roadways:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(.4) The south side of Spring Garden street between 15th street and 16th street]\n\r\n\n\r\n\n[(.5) Spring Garden Street, from 16th Street to 18th Street.]\n\r\n\n\r\n\n{+(.4) The area bounded by the north side of Spring Garden, the south side of Callowhill, the east side of Broad Street, and the west side of 18th Street. Any vendor licensed to operate within this area prior to the enactment of this provision shall be exempt;+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(.379) The east side of 17th street between Spring Garden street and Callowhill street, as well as the west side of 17th street, from Spring Garden street to within five feet of the southern most end of the stairway entrance to Community College of Philadelphia's Winnet Student Life Building]\n\r\n\n\r\n\n[(.380) Spring Garden Street, from 16th Street to 18th Street.]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.388) The area bounded by the north side of Spring Garden, the south side of Callowhill, the east side of Broad Street, and the west side of 18th Street. Any vendor licensed to operate within this area prior to the enactment of this provision shall be exempt;+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-212. Newsstands.\n\r\n\n* * *\n\r\n\n\r\n\n(4) Location of Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(e) There shall be no newsstand in the following locations:\n\r\n\n\r\n\n{+(.10) The area bounded by the north side of Spring Garden, the south side of Callowhill, the east side of Broad Street, and the west side of 18th Street. Any newsstand licensed to operate within this area prior the enactment of this provision shall be exempt;+}\n\r\n\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f084b1b5ef049b96118ef0b5dd02c1451440c12c896d8b593a4f9eb75705c4d2"
+}

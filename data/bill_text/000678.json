@@ -1,0 +1,30 @@
+{
+ "file_number": "000678",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 10-723.2 of The Philadelphia Code, relating to prohibited conduct in connection with the distribution of commercial and non-commercial handbills, by prohibiting the placement of such handbills on private property only if the owner has both notified the Department of Licenses and Inspections the owner does not wish to receive handbills and has so posted the property, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225116&GUID=04086DD0-DEE9-4D94-A0C2-B4410035E190&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00067800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199195&GUID=4B4C0DB7-991A-4208-B08A-4F7B1FED84D0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-723"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-723.2 of The Philadelphia Code, relating to prohibited conduct in connection with the distribution of commercial and non-commercial handbills, by prohibiting the placement of such handbills on private property only if the owner has both notified the Department of Licenses and Inspections the owner does not wish to receive handbills and has so posted the property, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 10-723.2 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§10-723.2. Prohibited Conduct.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) No Distributor, Distribution Business or other person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) Place or permit any commercial or non-commercial handbill to be placed on private properties where the owner has notified the Department of Licenses and Inspections that they do not wish to receive such material [or] {+and+} which are conspicuously posted against receiving such handbills. For purposes of this provision, conspicuous shall mean visible from the sidewalk.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "924d3028d355a3384472152e17f19fc76e6014040bd127b332d52880162f68e4"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "260339",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/7/2026",
+ "title": "Amending Bill No. 241031 (approved January 15, 2025), entitled “Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a sublease agreement with the Philadelphia Municipal Authority, for use by the City of a portion of the premises located at 1 S. Broad Street, Philadelphia, Pennsylvania, under certain terms and conditions,” to authorize the lease of additional space within the premises, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7984842&GUID=27DB9719-8801-4DA6-BDFF-C80E71EA50A5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26033900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15400146&GUID=57AF7DE3-BAF9-4B91-B8E4-C0866E3A9552"
+  },
+  {
+   "name": "CertifiedCopy26033900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15476041&GUID=C6F4E246-E9C1-483C-82E1-CA0C5AAEE2C8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 8,
+ "italic_runs": 1,
+ "strike_runs": 8,
+ "markup": "Title\n\nAmending Bill No. 241031 (approved January 15, 2025), entitled “Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a sublease agreement with the Philadelphia Municipal Authority, for use by the City of a portion of the premises located at 1 S. Broad Street, Philadelphia, Pennsylvania, under certain terms and conditions,” to authorize the lease of additional space within the premises, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Exhibit “A” to Bill No. 241031 (approved January 15, 2025), entitled “Terms of Proposed Sublease For 1 S. Broad Street, Philadelphia, Pennsylvania, 19107” is hereby amended as set forth in the attached version of Exhibit A (additions to the Bill in Bold; deletions in [-Strikethrough-]):\n\nEXHIBIT “A”\n\nTerms of Proposed Sublease\n\nFor 1 S. Broad Street, Philadelphia, Pennsylvania, 19107\n\n1. Landlord: [-Broad One L.P.-] CBRE, Inc.\n\n2. Tenant/Sublandlord: Philadelphia Municipal Authority\n\n3. Subtenant: City of Philadelphia\n\n4. Premises Address: 1 S. Broad Street, Philadelphia, Pennsylvania, 19107\n\n5. Use of the Premises: Approximately [-18,439-] 30,894 rentable square feet for office [-use. -]use, consisting of 18,439 square feet on the 3rd floor and an additional 12,455 square feet on the 7th floor.\n\n6. Term of Lease: Fifteen (15) years\n\n7. Renewal Term: The City shall have one (1) five (5) year renewal option.\n\n8. Rent: Base rent for Lease Year 1 will be $15.75 per square foot and [-shall escalate at a rate of approximately 6% after Lease Year 3, Lease Year 6, Lease Year 9, and Lease Year 12. Should the City exercise its renewal term option, the base rent will be escalated at a rate of approximately 10% after Lease Year 15 and remain at the same base rent rate for the remaining years of the renewal term.-] [-The total base rent for Lease Year 1 will be $290,414.25.-] shall escalate in accordance with the Master Lease.\n\n9. Utilities: The City [-is not responsible for utilities-] shall pay Landlord $1.50 per square foot of the Premises for all utilities. This utility rate shall escalate in accordance with the Master Lease.\n\n10. Operating Expenses: The City shall be responsible for its proportionate share of operating expenses.\n\n11. Tenant Improvements: Landlord shall fit out the Premises based on a mutually accepted space plan and provide a tenant improvement allowance of [-$737,560.00.-] $1,235,760.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "888beba6ef2c13c1954ff9c1ae5184caf8c211664c1b62a8cf7fe7166f6f31d8"
+}

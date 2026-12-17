@@ -1,0 +1,34 @@
+{
+ "file_number": "190063",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/21/2019",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on North 10th Street and North 13th Street, each from Spring Garden Street to Buttonwood Street; and establishing no stopping regulations within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3850398&GUID=38155BE0-DFC8-4D1E-BA53-076ED2F37EFF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19006300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7016094&GUID=2AED9755-22CB-46CF-90DF-CB56B14DD60A"
+  },
+  {
+   "name": "CertifiedCopy19006300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7089327&GUID=B85ED529-D0DC-417E-8CA5-70A60AF3493D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on North 10th Street and North 13th Street, each from Spring Garden Street to Buttonwood Street; and establishing no stopping regulations within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(k) North 13th Street, west side, from Spring Garden Street to Buttonwood Street.+}\n\n{+(l) North 10th Street, east side, from Spring Garden Street to Buttonwood Street.+}\n\nSECTION 2. The following no stopping regulation is hereby established:\n\nNO STOPPING ANYTIME\n\nNorth 13th Street, west side, from Spring Garden Street to Buttonwood Street.\n\nSECTION 3. The following no stopping regulation is hereby established:\n\nNO STOPPING ANYTIME\n\nNorth 10th Street, east side, from Spring Garden Street to Buttonwood Street.\n\nSECTION 4. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "17a4311d1135f08e3f429a69cd7a3639d13dc28d3041c46680c66bea1c8b910e"
+}

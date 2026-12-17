@@ -1,0 +1,30 @@
+{
+ "file_number": "130561",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2013",
+ "title": "Amending Chapter 12-2900 of The Philadelphia Code, entitled \"Contractor Parking,\" by adjusting the fee for the issuance of Contractor Parking Permits.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1448358&GUID=7CD55112-7701-4F26-A8A0-A084B90536BF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13056100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2665375&GUID=BA5F6DD5-E380-48F4-BFC5-543A0E77F4BE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2902"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Candara;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Candara;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-2900 of The Philadelphia Code, entitled Contractor Parking, by adjusting the fee for the issuance of Contractor Parking Permits.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-2900 of The Philadelphia Code, entitled Contractor Parking, is hereby amended to add subsections as follows:\n\r\n\n\r\n\nCHAPTER 12-2900. CONTRACTOR PARKING.\n\r\n\n\r\n\n* * *\n\r\n\n§ 12-2902. Contractor Parking Permit.\n\r\n\n* * *\n\r\n\n(3) Contractor Parking Permits shall be issued and renewed by the Authority. A person requesting issuance or renewal of a Contractor Parking Permit shall make written application to the Authority upon forms supplied by the Authority. The Authority shall approve the application if it determines that the Contractor Parking Permit is being requested for a contractor vehicle which is used for contractor service, and if it finds that there are not three (3) or more unpaid parking violation fines imposed for the vehicle, or any unpaid taxes or fees due the City of Philadelphia, unless the applicant has entered into a payment agreement with the Authority and/or the City for such unpaid fines, taxes or fees. Upon approval of the application and payment of a fee of one hundred {+fifty+} ($[100] {+150+}) dollars, the Authority shall issue or renew the Contractor Parking Permit.\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective 30 days after it becomes law.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b05a09bf5c8bd9318ca9a6a3238db053340a7debb9a952d91fd2882093db21b0"
+}

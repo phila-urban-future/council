@@ -1,0 +1,28 @@
+{
+ "file_number": "040186",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/29/2004",
+ "title": "Establishing a \"No Truck Parking\" regulation on East Passyunk Avenue between Washington Avenue and Fitzwater Street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227912&GUID=D67B57F5-65B9-4FA1-BCEC-082F4D193736&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04018600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195069&GUID=32CFA683-5D24-47A1-B27A-711ADCFCF42D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a No Truck Parking regulation on East Passyunk Avenue between Washington Avenue and Fitzwater Street, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following No Truck Parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nEast Passyunk Avenue between Washington Avenue and Fitzwater Street, both sides.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c0b13a83cc7c8a11c2927b332ebef1979f6bc30e7ac4f6195299e4a54a9b117f"
+}

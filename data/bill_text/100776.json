@@ -1,0 +1,36 @@
+{
+ "file_number": "100776",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2010",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City, to execute and record a Declaration of Covenants, Conditions, and Restrictions against a portion of Pennypack Park on the Delaware, in favor of the United States, to protect bald eagles and other rare, endangered, or threatened birds, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234918&GUID=DDD5EFF5-8500-41F9-934C-F85A23017946&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "100776 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201588&GUID=F4E9B493-A727-4754-A903-E9986CEA7028"
+  },
+  {
+   "name": "100776 - Exhibit B, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201589&GUID=2A2F23F6-A48F-49B8-BDDE-DCE3FE61E8E4"
+  },
+  {
+   "name": "CertifiedCopy10077600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201659&GUID=D3C09361-D2BA-421C-9418-8E39C0FD6D45"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City, to execute and record a Declaration of Covenants, Conditions, and Restrictions against a portion of Pennypack Park on the Delaware, in favor of the United States, to protect bald eagles and other rare, endangered, or threatened birds, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to execute and record, on behalf of the City and in favor of the United States, a Declaration of Covenants, Conditions, and Restrictions against a portion of Pennypack Park on the Delaware, as shown on the map attached hereto as Exhibit A, to protect bald eagles and other rare, endangered, or threatened birds.\n\r\n\n\r\n\nSECTION 2. The Declaration shall be in substantially the form set forth in Exhibit B, attached hereto, with such changes as the City Solicitor deems necessary or appropriate to protect the interests of the City, and to comply with the requirements of the United States Fish and Wildlife Service.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "122ca130d6fca2f80e51f19b1b59ab252f13c2588123222a936717abdea5839c"
+}

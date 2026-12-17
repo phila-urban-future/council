@@ -1,0 +1,32 @@
+{
+ "file_number": "220531",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-300 of The Philadelphia Code, entitled “Real Estate Taxes,” to establish rebates for early payment on real estate taxes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663730&GUID=91FFCEE1-A501-4856-9DF7-2B8A7B2D8C83&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22053100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10928544&GUID=D6F32BCF-AC1A-46C2-9F8A-07A02F65DB6C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1310"
+ ],
+ "sections_cited": [
+  "19-1301"
+ ],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-300 of The Philadelphia Code, entitled “Real Estate Taxes,” to establish rebates for early payment on real estate taxes, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1301.1 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n* * *\n\n{+§ 19-1310. Tax Rebate for Early Payment.+}\n\n{+(1) Definitions.+}\n\n{+(a) Tax Year. The calendar year in which the real estate tax imposed by Section 19-1301 is due.+}\n\n{+(2) For a given Tax Year, individuals that complete payment before the March 31 deadline shall be entitled to a rebate on the tax imposed by Section 19-1301, as follows:+}\n\n{+(a) The rebate shall apply only with respect to property that is the individual’s principal residence.+}\n\n{+(b) For a given Tax Year, the rebate shall equal ten percent of the amount of tax due on the property.+}\n\n{+(c) To receive the tax rebate provided by this Section, a taxpayer must make application on a form to be provided by the Revenue Department, which shall by regulation provide for the type of documentary proof required to establish eligibility for the tax rebate.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n______________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "43595afe932ca23ee87c63372e1bd1a479601c5d52c420f52a308df99cfc83c0"
+}

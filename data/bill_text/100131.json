@@ -1,0 +1,33 @@
+{
+ "file_number": "100131",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/20/2010",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by providing for a sanitation services fee, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234273&GUID=BFE80AFB-AE53-4A47-953B-84A74BD3360B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10013101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201263&GUID=51EC794E-74D4-44E6-B461-AA994315298B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-717"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 3,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled Refuse and Littering, by providing for a sanitation services fee, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-717.1. Eligibility for Municipal Collection and Fees for [City Collection] {+Neighborhood Sanitation And Cleaning Services+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) There is hereby imposed on all owners of residential or commercial properties eligible for City curbside waste collection an annual fee of [$150.00] {+three hundred dollars ($300)+} per property for {+neighborhood sanitation and cleaning services, including+} the collection of refuse, waste and recyclable materials {+and related cleaning services.+} Upon a determination by the Department that costs of [collection] {+neighborhood sanitation and cleaning services+} justify an increase in the fee, the Department may increase the fee, as appropriate, by regulation.\n\r\n\n\r\n\nExemptions: The following are exempt from the fee:\n\r\n\n\r\n\n(a) Collection from single-family dwellings;\n\r\n\n\r\n\n(b) Collection from condominiums and cooperatives, as defined in subsection (1);\n\r\n\n\r\n\n(c) Collection from a property in connection with which the property owner demonstrates, to the satisfaction of the Department, that it has in place one or more private waste hauling contracts that provide for collection of the refuse, waste and recyclable materials generated at the property.\n\r\n\n\r\n\n(3) The Department may establish regulations to implement this Section, including regulations establishing additional eligibility for curbside collection {+and regulations providing for interest and penalties for late payment and non-payment+}.\n\r\n\n\r\n\n(4) The provision of false information to the City in an effort to demonstrate private service shall (a) constitute a violation and subject the property owner to penalties as set forth in this Chapter; and (b) make the property owner liable for the annual fee.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Effective date. This Ordinance shall be effective July 1, 2010.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "9ea7f3a149fd6a9d0b06123f96b3ccf6dae14269f4825a1bbc84398712e8af10"
+}

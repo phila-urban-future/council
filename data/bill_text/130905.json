@@ -1,0 +1,30 @@
+{
+ "file_number": "130905",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/14/2015",
+ "title": "Establishing a one-way regulation on East Duval Street, from Mansfield Avenue to Stenton Avenue, westbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1530036&GUID=B613EE7D-BED7-4287-A415-F5D771FF695A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13090500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3799088&GUID=E6BBF033-74F0-41AB-A0C6-1CC558EC3185"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on East Duval Street, from Mansfield Avenue to Stenton Avenue, westbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nEast Duval Street, from Mansfield Avenue to Stenton Avenue, westbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "614cc57c119c952304a0d51c373e13ca5266112c0c4bbe3b48b8ba5b784a7a99"
+}

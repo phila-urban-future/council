@@ -1,0 +1,30 @@
+{
+ "file_number": "180822",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 12-1300 of The Philadelphia Code, entitled \"Enforcement and Obedience to Traffic Regulations,\" by increasing the associated penalty for violating this Chapter.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3682217&GUID=F43CE52F-FBAD-4086-AA74-D6273FC26170&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18082200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6646099&GUID=6F26FFB7-383A-4C03-9494-70D270978436"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-1305"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-1300 of The Philadelphia Code, entitled “Enforcement and Obedience to Traffic Regulations,\" by increasing the associated penalty for violating this Chapter.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-1300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-1300. ENFORCEMENT AND OBEDIENCE TO TRAFFIC REGULATIONS.\n\n* * *\n\n§ 12-1305. Penalty.\n\nAny person violating any of the provisions of this Chapter shall, upon summary conviction before a magistrate, pay a fine of [ten (10)] {+three hundred (300)+} dollars, together with costs of prosecution.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b2131bb3e48fdb554e6e9772a1171983509b0b0497f8b42568d1f35f578df37e"
+}

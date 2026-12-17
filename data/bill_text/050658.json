@@ -1,0 +1,28 @@
+{
+ "file_number": "050658",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Establishing a parking regulation on Baring street, both sides, 37th street to 38th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229486&GUID=714FFE85-1975-4587-B3D2-F76A6D8E4B4F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05065800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194324&GUID=0BEFA2A0-D104-4852-A6C8-65A388E2605B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Baring street, both sides, 37th street to 38th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\n\r\n\nBaring street, both sides, 37th street to 38th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9ed1734b5392bd2b8d626ebd0c4a98a50318f765086f62dd9812aadf04e05dd0"
+}

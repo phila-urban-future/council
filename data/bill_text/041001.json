@@ -1,0 +1,30 @@
+{
+ "file_number": "041001",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2004",
+ "title": "Amending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" by permitting employees to authorize payroll deductions to purchase long term care and other voluntary insurance benefits through Financial Integrity Resources Management, LLC, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228727&GUID=788A975F-1060-4E9F-90C8-CBC6863382C3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04100100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194926&GUID=C4DBB391-FC5F-4FD1-A60A-CB9177BD8C4D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-203 of The Philadelphia Code, entitled Payroll Deductions, by permitting employees to authorize payroll deductions to purchase long term care and other voluntary insurance benefits through Financial Integrity Resources Management, LLC, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 19. FINANCES, TAXES AND COLLECTIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 19-200. CITY FUNDS-DEPOSITS,\n\r\n\nINVESTMENTS, REIMBURSEMENTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n19-203. Payroll Deductions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(13) Payroll deductions may be authorized by City employees who elect to purchase long term care and other voluntary insurance benefits through Financial Integrity Resources Management, LLC.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "eb46af6f0efeb73be9b66b3d954382c5401c00fe4a51d2f214a9e109750cffea"
+}

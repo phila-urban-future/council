@@ -1,0 +1,38 @@
+{
+ "file_number": "220769",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2022",
+ "title": "Authorizing Animal Husbandry Use on a certain location within an area bounded by Reservoir Drive, Fountain Green Drive, Kelly Drive, Girard Avenue, and 33rd Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5858961&GUID=15CB9BB3-B3FA-4944-9BC4-C1E8B8E67DDF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L220769 - Exhibit Set, As Introduced",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11273949&GUID=0DEA676D-E0B6-4359-9248-215F2B216B95"
+  },
+  {
+   "name": "Bill No. 22076900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11283401&GUID=332836DB-A88F-4D66-B092-E4DD26860BC9"
+  },
+  {
+   "name": "CertifiedCopy22076900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11534086&GUID=4486C9F4-C875-4BBC-A094-E028ED9B3B08"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-407"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing Animal Husbandry Use on a certain location within an area bounded by Reservoir Drive, Fountain Green Drive, Kelly Drive, Girard Avenue, and 33rd Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-407(3)(a) of the Philadelphia Code, Animal Husbandry is hereby authorized on the proposed site boundaries located at 3400 Reservoir Drive, Philadelphia, Pennsylvania, as set forth in attached “Exhibit A” and “Exhibit B.” This authorization and any permits issued to this authorization shall expire if ownership of the premises is sold or otherwise transferred by the City of Philadelphia.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "c71299495cc1806690f7ae0ca49c26048762fa0a5ffbebb8ab56350e101abe3a"
+}

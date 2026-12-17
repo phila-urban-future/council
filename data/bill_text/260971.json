@@ -1,0 +1,32 @@
+{
+ "file_number": "260971",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2026",
+ "title": "Authorizing the Commissioner of Public Property to enter into a lease agreement with the Philadelphia Housing Authority and/or affiliated entities concerning the property known as Avenue V, located at 1635 North 5th Street, Philadelphia, Pennsylvania, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8319061&GUID=3167080E-A8A6-40DF-A809-6394A0832837&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26097100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16149225&GUID=D93C0E1C-E794-4576-91FE-014F3EDB03DA"
+  },
+  {
+   "name": "CertifiedCopy26097100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16216967&GUID=8A7F42D2-F53B-4341-BF20-D9A6AA5A6B97"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property to enter into a lease agreement with the Philadelphia Housing Authority and/or affiliated entities concerning the property known as Avenue V, located at 1635 North 5th Street, Philadelphia, Pennsylvania, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Commissioner of Public Property is hereby authorized, on behalf of the City of Philadelphia, to enter into multi-year lease or sublease agreements with the Philadelphia Housing Authority and/or affiliated entities, for use by the Office of Homeless Services or affiliated entity as tenant or subtenant, concerning the property, located at 1635 North 5th Street, Philadelphia, Pennsylvania, generally referred to as Avenue V.\n\nSECTION 2{+.+} The Commissioner of Public Property is hereby authorized to take all actions deemed by the Commissioner to be necessary and appropriate to carry out the provisions and intent of this Ordinance, including executing and amending any and all instruments and ancillary documents that are necessary and appropriate.\n\nSECTION 3. The City Solicitor is hereby authorized to review, negotiate, amend and approve the various leases and subleases and all other instruments and documents necessary and appropriate\n\nto effectuate this Ordinance, which leases, subleases, instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary, desirable, and proper to protect the interests of the City of Philadelphia.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0eeb5776049dc3378ca25c7153006cc4e0ec21209331f1608c1ea78d95e6ef20"
+}

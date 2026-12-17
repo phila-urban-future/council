@@ -1,0 +1,32 @@
+{
+ "file_number": "160719",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/20/2016",
+ "title": "Amending Section 10-722 of The Philadelphia Code, entitled \"Use of Dumpsters,\" to limit the locations where dumpsters may be licensed in the public right-of-way, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2831229&GUID=9A1440BF-E40A-480C-B06C-A2F7E263E764&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16071900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4767699&GUID=062246A2-AA82-4AB0-A902-083FF4B4E15E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-722"
+ ],
+ "sections_cited": [
+  "14-402"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Section 10-722 of The Philadelphia Code, entitled \"Use of Dumpsters,\" to limit the locations where dumpsters may be licensed in the public right-of-way, all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 10-722 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 10-722. Use of Dumpsters.\n\n* * *\n\n(2) License and Medallion Requirement; Prohibited Locations.\n\n* * *\n\n(d) No license shall be issued for a dumpster in the public right-of-way at any of the following locations:\n\n(i) Within a CA-2, Auto-Oriented Commercial District, as defined in §14-402(1)(c)(.7).\n\n(ii) At any location the Streets Department determines will unduly interfere with the public right-of- way.\n\n(iii) At any location within the boundaries of Bainbridge Street, Spring Garden Street, the Delaware River and the Schuylkill River where a licensed dumpster was not located before September 7, 2016.\n* * *\n\n___________________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "06cd0bb8252274dfac47cfe70b475286d7f2264c2e939bff34258f8020c85bc1"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "180516",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2018",
+ "title": "Revising parking regulations on Pine Street between South Broad Street and South 22nd Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3506507&GUID=BB8A380F-C005-46DD-9488-E21B236B6A27&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18051601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6362578&GUID=71057446-570C-44A4-B76B-EFFCA67EA8FC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRevising parking regulations on Pine Street between South Broad Street and South 22nd Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All existing parking regulations on Pine Street between South Broad Street and South 22nd Street are hereby terminated.\n\nSECTION 2. The following parking regulations are hereby established:\n\nNo Stopping Any Time\n\nPine Street from Broad Street to 18th Street, North side.\n\nNo Parking Any Time\n\nPine Street from 18th Street to 22nd Street, North side.\n\n2-hour Parking\n\n8:00am to 8:00pm\n\nMonday – Saturday\n\nExcept Parking Permit 1\n\nPine Street from Broad Street to 15th Street, South side.\n\n2-hour Parking\n\n8:00am to 8:00pm\n\nMonday – Saturday\n\nExcept Parking Permit 1\n\nPine Street from 15th Street to 22nd Street, South side.\n\nSECTION 3. This Ordinance shall be effective upon the placement of parking signs after completion of the Department’s next resurfacing of Pine Street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d7727ae413df2ed8ec563f66de47359bc5ef984a439d75d1bc66c4e17ec7e180"
+}

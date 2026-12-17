@@ -1,0 +1,30 @@
+{
+ "file_number": "141029",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/16/2015",
+ "title": "Establishing a one-way regulation on East River Road, from Midvale Avenue to Calumet Street, northbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2101253&GUID=7B266FC2-266F-46FE-9A4D-0E31CB39A957&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14102900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3724690&GUID=1A8E9C2D-D99E-4393-B78F-927758456547"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on East River Road, from Midvale Avenue to Calumet Street, northbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nEast River Road, from Midvale Avenue to Calumet Street, northbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "aceaa90a9e71427d8529d058b40bac5523e9f05a10f7efc0579dabc2325a5fb0"
+}

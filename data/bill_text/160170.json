@@ -1,0 +1,35 @@
+{
+ "file_number": "160170",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2017-2022 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2595876&GUID=032C192B-5B58-4963-9A86-54752261CA37&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "160170 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4480420&GUID=B01ECDC3-9CC7-47AA-8EDB-20F2FF808A0A"
+  },
+  {
+   "name": "CertifiedCopy16017001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4527048&GUID=F19FED9D-4BE8-4B0A-A971-BD49D5F0B9C0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo adopt a Capital Program for the six Fiscal Years 2017-2022 inclusive.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. A Capital Program for the six Fiscal Years 2017 to 2022, inclusive, totaling nine billion three hundred thirty-five million five hundred fifty-four thousand and two hundred and four dollars ($ 9,335,554,204) in estimated costs, is hereby adopted as set forth in the attached Exhibit A.",
+ "certified_version": "",
+ "sha256": "f763476a4c1e077d1f0108fbcdf9824b4bb5c6ad6f897ba9fbebf1031f69f86b"
+}

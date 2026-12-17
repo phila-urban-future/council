@@ -1,0 +1,30 @@
+{
+ "file_number": "120057",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 11-506 of The Philadelphia Code, entitled \"Alleys, Driveways, and Retaining Walls,\" by requiring that the buyer, prior to the sale of real estate, be notified of the existence of any retaining wall within the boundaries of the real estate being conveyed; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236029&GUID=63D08D42-D98B-4447-8CD9-68844C839E9C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12005700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202560&GUID=77716EDB-7671-4554-9C32-EE3469E62AAB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "11-506"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 11-506 of The Philadelphia Code, entitled Alleys, Driveways, and Retaining Walls, by requiring that the buyer, prior to the sale of real estate, be notified of the existence of any retaining wall within the boundaries of the real estate being conveyed; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 11-506 of The Philadelphia Code is hereby amended to\n\r\n\nread as follows:\n\r\n\n\r\n\n\r\n\n§11-506. Alleys, Driveways, and Retaining Walls.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(6) In any transaction involving the sale of real estate the buyer shall be informed of any retaining wall located on the property and informed of his responsibility for said retaining wall. Additionally:+}\n\r\n\n\r\n\r\n\n{+the buyer of real property shall be provided with a one page disclosure statement as an addendum to the agreement of sale;+}\n\r\n\n\r\n\n\r\n\r\n\n{+The disclosure statement shall acknowledge the existence of the retaining wall as part of the real estate being purchased;+}\n\r\n\n\r\n\n\r\n\r\n\n{+The disclosure statement shall recommend that the buyer of real property consider obtaining insurance coverage for the retaining wall.+}\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4bbf732dbde874e43c2fad3a69df60a7098633d8d76c63736ec102fad6093ee7"
+}

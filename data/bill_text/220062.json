@@ -1,0 +1,31 @@
+{
+ "file_number": "220062",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to The Philadelphia Home Rule Charter relating to age requirement to be eligible for election as City officers; and providing for the submission of the amendment of the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5396423&GUID=758592FB-894E-441D-BB10-5AE08B9B09DA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 22006200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10668844&GUID=E133D4A8-F1CA-4431-ACDD-18FF3680FE2F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "2-103",
+  "3-300"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 3,
+ "strike_runs": 3,
+ "markup": "Title\n\nProposing an amendment to The Philadelphia Home Rule Charter relating to age requirement to be eligible for election as City officers; and providing for the submission of the amendment of the electors of Philadelphia.\n\nBody\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to The Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now, therefore, be it\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to The Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\n[-Strikethrough-] indicates matter deleted by these amendments.\n\n{+Bold italics+} indicates matter added by these amendments.\n\n* * *\n\nARTICLE II LEGISLATIVE BRANCH\n\nCHAPTER 1 THE COUNCIL\n\n* * *\n\n§ 2-103. Qualifications of Councilmembers.\n\nA councilmember shall be a citizen of the United States, shall have been a resident of the City for at least one year prior to his election, and shall be at least [-twenty-five years of age-] {+the age legally required to vote in the Commonwealth of Pennsylvania+} when elected to office. For at least one year prior to their election, district councilmembers shall be, and during their terms of office shall remain, residents of the districts from which they were elected. The Council shall be the sole judge of the qualifications of its members.\n\n* * *\n\nARTICLE II EXECUTIVE AND ADMINISTRATIVE BRANCH - ORGANIZATION\n\n* * *\n\nCHAPTER 3 QUALIFICATIONS\n\n* * *\n\n§ 3-300. Mayor.\n\nThe Mayor shall have been a resident of the City for at least three years preceding his election and shall be at least [-twenty-five -]{+twenty-one+} years of age at the time of his election.\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "1c35dc6311b098395dbd42521a61e8b30157a3ca3ebf9ff4d195b3333aace68d"
+}

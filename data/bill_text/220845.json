@@ -1,0 +1,32 @@
+{
+ "file_number": "220845",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/23/2023",
+ "title": "Renaming and designating the area of land bounded by 54th Street, Wynnefield Avenue and Woodbine Avenue as \"The Wynnefield Veterans Memorial.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5892361&GUID=16505D29-0524-401B-B04C-B87D14328EE9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22084500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11358091&GUID=742C0DF3-756C-4BC2-9684-880AFAF38948"
+  },
+  {
+   "name": "CertifiedCopy22084500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11698863&GUID=94F14372-75B4-45F0-9A31-BEB43D368127"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRenaming and designating the area of land bounded by 54th Street, Wynnefield Avenue and Woodbine Avenue as \"The Wynnefield Veterans Memorial.\"\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The area of land bounded by 54th Street, Wynnefield Avenue and Woodbine Avenue is hereby renamed and designated “The Wynnefield Veterans Memorial.”\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d393bfd5c745b6343dfc9f85cb6cdc8dbe8b6eb94a62ce52ff4a41203b527a71"
+}

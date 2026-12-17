@@ -1,0 +1,33 @@
+{
+ "file_number": "150808",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by repealing Section 19-1305(4)(e)(7) related to the sale of tax liens, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2506515&GUID=B9BD8357-A1EB-4BEF-A206-B73C1C2E59A1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15080800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4115094&GUID=5D0A15A4-7E32-4A85-B4D1-8B498F78DCF8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1305"
+ ],
+ "sections_cited": [
+  "19-1301",
+  "19-1303"
+ ],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by repealing Section 19-1305(4)(e)(7) related to the sale of tax liens, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n* * *\n\n§ 19-1305. Authorization for Installment Payment Agreements, Waiving Additions to Tax and Abating Interest and Penalties Otherwise Due Pursuant to Section 19-1303, and Requiring Commencement of Enforcement Action.\n\n* * *\n\n(4) Prohibited Conduct.\n\n* * *\n\n(e) Commencement of Enforcement Action. In the case of taxpayers who do not enter into a payment agreement or otherwise satisfy outstanding liabilities by December 31 of the first year in which the tax is registered as delinquent, and in the case of taxpayers who default on payment agreements, the Department shall timely take all steps as provided for in the Act of 1923, May 16, P.L. 207, No. 153, § 39.4, as amended, 53 P.S. §{+§ 7147 and+} 7193.4, or elsewhere{+.+} Pursuant to 53 Pa.C.S. §7147, the Department shall be authorized to assign or transfer to third-parties, real estate tax claims filed or to be filed, for an amount to be determined by the Department. When proceeding under 53 Pa.C.S. §7147 (related to assignments and transfers) the Department shall:\n\n(1) Not transfer or assign claims valued at less than One Thousand Dollars ($1,000.00);\n\n(2) Before assigning or transferring real estate tax claims to other third-parties, grant a right-of-first-refusal to any existing third-party assignee of a real estate tax claim related to the property;\n\n(3) Require that any attorney or other professional services fees be capped at a rate not to exceed $200.00 per hour; and\n\n(4) Require that any expenses including, attorneys’ fees, professional services fees and any other fees or charges related to the assignment, transfer, or sale of a given real estate tax claim not exceed $2,500.00; and\n\n(5) Require that interest rates charged by lien holders be capped at 10%, pursuant to 53 Pa.C.S. §7143; and that penalty rates be capped at 5%, pursuant to 53 Pa.C.S. §7203; and\n\n(6) In the case of Homestead Properties, pursuant to §19-1301, require that sheriff sale of the property cannot be initiated by a lien holder until two years have passed from the date of purchase of the lien.\n\n[(7) Except for subsections (4)(e)(2) and (5) above, the restrictions in subsection (4)(e) shall not apply to the assignment or transfer of tax liens on commercial property.]\n\nFrom time to time the Department may by regulation adjust the fees and charges a lien holder may collect and any caps on such fees and charges.\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n____________________________\n\nExplanation:\n\n[Brackets] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6e3dbab4d681be1a0a7ed195349f2be8817d83b0c708066434da511860a13b57"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "020047",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/14/2002",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by requiring a statement of community reinvestment goals for low and moderate-income neighborhoods in the City of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226063&GUID=B9F1ADD6-E290-48E3-B8C6-CAB7FEC69F58&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02004701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198645&GUID=59BE1EDD-9EB6-4C31-8ADD-4C43630BD9C5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by requiring a statement of community reinvestment goals for low and moderate-income neighborhoods in the City of Philadelphia.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nSection 19-201. City Depositories.\n\r\n\n\r\n\n(2) Each City depository shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(f ) provide the City with an annual statement of community reinvestment goals with regard to providing small business, home mortgage and improvement loans as well as other community development investments within low and moderate-income neighborhoods in the City of Philadelphia.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9731400c6436f36e46458eaae7d79869224bf307c28f1d52b97fd762906a607b"
+}

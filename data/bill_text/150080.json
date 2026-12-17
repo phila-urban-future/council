@@ -1,0 +1,32 @@
+{
+ "file_number": "150080",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Subcode \"A\" (The Philadelphia Administrative Code) of The Philadelphia Code, by amending Chapter 9, entitled \"Fees,\" by revising fee requirements pertaining to accelerated plan review, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2166614&GUID=E30FF6FB-42D6-459C-B8BA-B2B53F69C8FF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15008000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3519268&GUID=AC6BBE92-DF6E-4006-AE35-ED13A850D53D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "A-901"
+ ],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subcode \"A\" (The Philadelphia Administrative Code) of The Philadelphia Code, by amending Chapter 9, entitled Fees, by revising fee requirements pertaining to accelerated plan review, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Subcode \"A\" (The Philadelphia Administrative Code) of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nSUBCODE \"A\" (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9\n\r\n\nFEES\n\r\n\n* * *\n\r\n\n\r\n\nSECTION A-901 GENERAL\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nA-901.10 Accelerated plan review: The department is authorized to provide accelerated review of plans associated with the issuance of any permit required under Title 4 or 14 of this Code. The fee for this service shall be in addition to any permit fee set forth in this Chapter. The fee shall be paid at the time an accelerated review is requested, and is not refundable. The fees for accelerated reviews shall be established by the department by regulation and published in appropriate schedules. {+Such fees shall be no less than one thousand dollars ($1,000) for up to the first four hours of plan review, with additional fees for each hour of review thereafter.+} Upon payment of the fee, the department shall complete its plan review of any zoning application that is subject to civic design review under § 14-304(5) and issue a decision no later than ten business days after submission of a complete application, absent an emergency that would prevent such completion.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 60 days after it becomes law.\n\r\n\n\r\n\n\r\n\n________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "77ea1c11bf61585f66b08feaf190936687b19b4e5fbbd524842afac1cc6d7a42"
+}

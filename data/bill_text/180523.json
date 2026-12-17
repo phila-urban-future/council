@@ -1,0 +1,31 @@
+{
+ "file_number": "180523",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2018",
+ "title": "Amending Chapter 10-500 of The Philadelphia Code, entitled \"Property - Damaging, Defacing and Interfering With,\" to prohibit camping on property without the owner's permission, under certain conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3506542&GUID=367D9AB2-F405-4D46-A5D1-882774443594&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18052300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6338095&GUID=500E708A-461E-46C4-A208-BCD120046A6B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-501",
+  "10-502"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 3,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-500 of The Philadelphia Code, entitled “Property - Damaging, Defacing and Interfering With,” to prohibit camping on property without the owner’s permission, under certain conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-500 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-500. PROPERTY – DAMAGING, DEFACING AND INTERFERING WITH.\n\n§ 10-501. Prohibited Conduct.\n\n* * *\n\n{+(3) No person shall camp on any private property without the written permission of the owner or manager of the property. To “camp” means to use any property for temporary or permanent outdoor living accommodation purposes, including: sleeping or making preparations to sleep; laying down or using for the purpose of sleeping any tent, tarpaulin, lean-to, sleeping bag, bedroll, mattress, blankets, or any form of cover or protection from the elements other than clothing; storing personal belongings; or making any fire.+}\n\n[(3)] {+(4)+} * * *\n\n§ 10-502. Penalties.\n\n(1) The penalty for violation of § 10-501(1) or § 10-501[(3)]{+(4)+} of this Chapter shall be a fine of not less than $100 nor more than $300 except that acts of graffiti shall be subject to a fine of $300. * * *\n\n(2) The penalty for violation of subsection 10-501(2) of this Chapter shall be a fine of not less than fifty (50) dollars, nor more than three hundred (300) dollars.\n\n{+(3) The penalty for violation of subsection 10-501(3) of this Chapter (relating to camping) shall be a fine of twenty dollars ($20).+}\n\n[(3)] {+(4)+} * * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "38af1f36aa90b18a178c8c4e61218846862e8a070662e93491a718942154dcab"
+}

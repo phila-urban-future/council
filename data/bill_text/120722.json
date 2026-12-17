@@ -1,0 +1,30 @@
+{
+ "file_number": "120722",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2012",
+ "title": "Authorizing and directing the changing of the name of University Avenue, from Woodland Avenue and Thirty-ninth Street to University Avenue Extension, to Baltimore Avenue, and the changing of the name of University Avenue Extension, from University Avenue to Spruce Street, to University Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236706&GUID=18710FED-B513-450A-80CD-87D35DA95564&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12072200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203230&GUID=3288B8A1-3DC1-4B1A-8C46-E564F4AA1DA2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAuthorizing and directing the changing of the name of University Avenue, from Woodland Avenue and Thirty-ninth Street to University Avenue Extension, to Baltimore Avenue, and the changing of the name of University Avenue Extension, from University Avenue to Spruce Street, to University Avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-304 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized and directed to rename certain streets as follows:\n\r\n\r\n\nChanging the name of University Avenue, from Woodland Avenue and Thirty-ninth Street to University Avenue Extension, to Baltimore Avenue;\n\r\n\nChanging the name of University Avenue Extension, from University Avenue to Spruce Street, to University Avenue.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d3e596d36e01133be0d0861818d47fa05e1a1a9b1c48ba3763be02b1f7d174fd"
+}

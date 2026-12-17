@@ -1,0 +1,32 @@
+{
+ "file_number": "050500",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by providing that if any existing or new City contract grants the City the right to use or control the use of a suite, box, or other portion of a sports stadium, ballpark, arena, or other sports facility (\"City suite\"), such City suite must be leased by the City to the highest responsible bidder; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229328&GUID=F578AD8D-4B93-475C-8DD0-DBE067B49630&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05050000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193486&GUID=18DE9982-5B12-44D0-8355-FD2E24E420CA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-1101",
+  "17-1102",
+  "17-1103"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 17 of The Philadelphia Code, entitled Contracts and Procurement, by providing that if any existing or new City contract grants the City the right to use or control the use of a suite, box, or other portion of a sports stadium, ballpark, arena, or other sports facility (City suite), such City suite must be leased by the City to the highest responsible bidder; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nTITLE 17. CONTRACTS AND PROCUREMENT.\n\r\n\n* * *\n\r\n\n{+CHAPTER 17-1100. CITY SUITES.+}\n\r\n\n{+§17-1101. Definitions.+}\n\r\n\n{+(1) City suite. A suite, box, or other portion of a sports stadium, ballpark, arena, or other sports facility.+}\n\r\n\n{+§17-1102. New contracts granting rights to City suites.+}\n\r\n\n{+(1) No City officer shall execute any contract under which the City will be granted the right to use or control a City suite unless such contract requires that the City suite be leased by the City to the highest responsible bidder, with all rental payments paid into the General Fund.+}\n\r\n\n{+§17-1103. Existing contracts granting rights to City suites.+}\n\r\n\n{+(1) If the City has the right to use or control the use of a City suite under a contract executed before §17-1102 became law, then the City shall lease such City suite to the highest responsible bidder, with all rental payments paid into the General Fund.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "47a772f1a3d2d5872845d6854dca001b1eec28b83f0d660cd163f1435c50687c"
+}

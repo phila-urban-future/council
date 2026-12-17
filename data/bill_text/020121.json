@@ -1,0 +1,30 @@
+{
+ "file_number": "020121",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2003",
+ "title": "Authorizing the paving of Reilly road and Conwell avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226137&GUID=98FB6EC2-5B99-412B-A565-F76AAF371247&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02012100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198667&GUID=2C2B45E1-D4F7-4DC4-8EB4-94BF3D439AEE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Reilly road and Conwell avenue, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Reilly road, from Haldeman avenue northwestwardly to Conwell avenue and Conwell avenue, from Haldeman avenue northwestwardly and northeastwardly to Reilly road.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Reilly road and Conwell avenue at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within sixty (60) days after this Ordinance becomes law.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b94f38daf6d188e78f31e38429bb94499311232bd284e0ce206d559417dc8882"
+}

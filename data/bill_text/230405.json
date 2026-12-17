@@ -1,0 +1,32 @@
+{
+ "file_number": "230405",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing parking regulations in the vicinity of: Norris street and N. 15th street and N. 19th street; Page street and N. 16th street and N. 20th street and N. 23rd street; Monument street and N. 17th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6203795&GUID=E7778366-54F1-4928-8327-0DEF7B2BE7C1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23040500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11986108&GUID=67609222-7F11-4B51-A51A-F71AA1A5E449"
+  },
+  {
+   "name": "CertifiedCopy23040500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12194713&GUID=D3E5B93B-AAFF-4905-B1E1-D7165E17BA9A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Norris street and N. 15th street and N. 19th street; Page street and N. 16th street and N. 20th street and N. 23rd street; Monument street and N. 17th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 AM - 11:00 PM\n\nMonday - Sunday\n\nExcept RPP #9\n\nNorris street, north side, N. 15th street to N. 16th street\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 AM - 11:00 PM\n\nMonday - Sunday\n\nExcept RPP #9\n\nNorris street, north side, N. 19th street and N. 20th street\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 11:00 PM\n\nMonday - Sunday\n\nExcept RPP #9\n\nPage street, south side, N. 16th street to N. 15th street\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #9\n\nPage street, south side, N. 20th street to N. 19th street\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Sunday\n\nExcept RPP #9\n\nPage street, south side, N. 23rd street to Croskey street\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP #9\n\nMonument street, north side, N. 17th street and N. 18th street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6d60ffff7b5af9cb122bba099057ff1652aaa19240f5f2465a6a9fb40e8adea5"
+}

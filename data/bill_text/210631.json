@@ -1,0 +1,30 @@
+{
+ "file_number": "210631",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 13-300 of The Philadelphia Code, entitled “Water Pipe,” to require disclosure of the ownership structure of water and sewer lines; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5007825&GUID=185BB7C1-869D-41BE-AF42-D2027E1D55F9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21063100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9900515&GUID=3A1F3913-66BF-4B4C-BE88-60D90593A433"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "13-307"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 13-300 of The Philadelphia Code, entitled “Water Pipe,” to require disclosure of the ownership structure of water and sewer lines; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 13 of the Philadelphia Code is hereby amended to read as follows:\n\nTITLE 13. WATER AND SEWER\n\n* * *\n\n{+§ 13-307. Water Pipe Ownership Disclosure.+}\n\n{+(1) Before any buyer is obligated under any contract to purchase residential housing, the seller shall provide to the buyer such information regarding the ownership structure of water and sewer lines in the City as established by the Water Department by regulation and made available by the Department on a publicly accessible website.+}\n\nEnd",
+ "certified_version": "",
+ "sha256": "ca9d867e4158464d4704e6759b13517af9856fafaf84eb1a1ff4f350d6cd40d6"
+}

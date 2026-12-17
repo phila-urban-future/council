@@ -1,0 +1,30 @@
+{
+ "file_number": "060466",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 21-1600 of The Philadelphia Code, entitled \"Housing Trust Fund,\" to require that all Philadelphia Housing Trust Fund dollars be appropriated and expended equally between each councilmanic district within the City of Philadelphia; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230539&GUID=F0A85373-AAF7-4758-B2C5-6493068E2261&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06046600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194717&GUID=79C1CBAC-6F0A-4AEF-B726-235F6E7F3713"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-1603"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 21-1600 of The Philadelphia Code, entitled \"Housing Trust Fund,\" to require that all Philadelphia Housing Trust Fund dollars be appropriated and expended equally between each councilmanic district within the City of Philadelphia; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Section 21-1603(2) of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§21-1603. Creation, Distribution and Use of the Trust Fund's Assets.\n\r\n\n\r\n\n(2) Funds [appropriated] from the Housing Trust Fund shall be {+appropriated and expended equally between each councilmanic district within the City of Philadelphia and shall be+} used to fund programs and projects for the benefit of households whose annual income, adjusted for size, is less than 115% of the median income of the Metropolitan Statistical Area, as defined by The United States Department of Housing and Urban Development, that:\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Underline Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b95a110c9f2af4d73f042febcaf534e9016f75259990a5f817123b45cf290b46"
+}

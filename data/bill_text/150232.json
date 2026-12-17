@@ -1,0 +1,37 @@
+{
+ "file_number": "150232",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "To amend the Institutional Development District Master Plan of the University of Pennsylvania, by allowing for the complete renovation of the Mellon Building located at 3457-59 Walnut Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2250247&GUID=F00E261D-ACB7-459D-9C18-2131F72EFD24&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "150232 - Exhibit Set, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3816484&GUID=C83B20E1-EC0C-4502-A415-AB419239576D"
+  },
+  {
+   "name": "CertifiedCopy15023201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3848546&GUID=EFD52360-E447-4526-AC35-8F1F06B37928"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 24pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of the University of Pennsylvania, by allowing for the complete renovation of the Mellon Building located at 3457-59 Walnut Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, The Institutional Development District Master Plan of the University of Pennsylvania is hereby amended by allowing for the complete renovation of the Mellon Building and two additions which will increase the gross floor area by approximately 51,442 square feet, to be used as a single cohesive academic center, as set forth in attached Exhibit A, which is on file with the Chief Clerk's Office, and a copy of which is attached hereto for reference.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEXHIBIT A\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d25bb45b6550f9e3b06f732de8dab9976e0c9d80c3c4c1d5867e8fc6f58b0c0d"
+}

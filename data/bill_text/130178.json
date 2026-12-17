@@ -1,0 +1,32 @@
+{
+ "file_number": "130178",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/20/2013",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2014-2019 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1320641&GUID=BEB50BDA-1C2C-4F02-BA35-E441057338B3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130178 - FY14_19CapProgramOrdExhibitA3.11.13.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2372767&GUID=9332AC1B-D44E-4DDA-A076-D701E72A1C71"
+  },
+  {
+   "name": "CertifiedCopy13017800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2557499&GUID=5074B943-023E-484E-88B9-725C97639274"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000; background-color: #ffff00;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo adopt a Capital Program for the six Fiscal Years 2014-2019 inclusive.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A Capital Program for the six Fiscal Years 2014 to 2019, inclusive, totaling ten billion six million six-hundred twenty-five thousand (10,006,625,000) dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4fb0aa21cd5a9f0fa33a8321a00a7c948dc7dbfeafdcb39ff29423224a59fdb6"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "100313",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 4-200.0, Subcode \"A\" (The Philadelphia Administrative Code) of Title 4 of The Philadelphia Code, entitled \"Text of Subcodes,\" by amending Section A-906, entitled \"Property Maintenance Code Fees,\" to provide for escalating licensing fees for owners of vacant lots, vacant buildings or vacant wharfs, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234455&GUID=CCF90E97-2B84-4FA6-8F25-EF462CBC589D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10031300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201232&GUID=5DB44ECE-7498-48FD-99C7-E2EE0F7961D4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "A-906"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 1,
+ "italic_runs": 18,
+ "strike_runs": 1,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 4-200.0, Subcode A (The Philadelphia Administrative Code) of Title 4 of The Philadelphia Code, entitled Text of Subcodes, by amending Section A-906, entitled Property Maintenance Code Fees, to provide for escalating licensing fees for owners of vacant lots, vacant buildings or vacant wharfs, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Chapter 4-200.0 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 4-200.0 TEXT OF SUBCODES\n\r\n\n\r\n\nSUBCODE A (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSection A-906 Property Maintenance Code Fees\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nA-906.3 Vacant property license: The annual license fee to own a vacant lot, vacant building or vacant wharf, pier or dock shall be {+as follows:+} [$300.00 per vacant lot and $300.00 per vacant structure.]\n\r\n\n\r\n\n{+(i.) No fee for properties that are vacant for less than one year;+}\n\r\n\n\r\n\n{+(ii.) $500.00 for properties that are vacant for at least one year but less than two years;+}\n\r\n\n\r\n\n{+(iii.) $1,000.00 for properties that are vacant for at least two years but less than three years;+}\n\r\n\n\r\n\n{+(iv.) $2,000.00 for properties that are vacant for at least three years but less than five years;+}\n\r\n\n\r\n\n{+(v.) $3,500.00 for properties that are vacant for at least five years but less than ten years; and+}\n\r\n\n\r\n\n{+(vi.) $5,000.00 for properties that are vacant for at least ten years, plus an additional $500.00 for each year in excess of ten years.+}\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "13e30612cf61207ac54a177329e339cb0fa5145712520c821634ac79c20435e9"
+}

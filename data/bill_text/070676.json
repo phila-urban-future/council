@@ -1,0 +1,31 @@
+{
+ "file_number": "070676",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/25/2007",
+ "title": "Establishing a no parking regulation on 30th Street between Market Street and Walnut Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231731&GUID=D0DAC51C-61B3-4ED6-9CA1-50BCCD33F260&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07067601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196650&GUID=E4E356AA-3131-4E33-B88E-4B52F2D319ED"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on 30th Street between Market Street and Walnut Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nNo Parking on the Eastside of 30th Street between Market Street and Walnut Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect ninety (90) days after becoming law.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e8bf043bd56195c25e2b990459ff59ce5b3fd198b218919366e07c10b70dfe3e"
+}

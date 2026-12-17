@@ -1,0 +1,35 @@
+{
+ "file_number": "240004",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/14/2024",
+ "title": "Amending Title 11 (“Streets”) and Title 21 (“Miscellaneous”) of The Philadelphia Code to amend requirements concerning publication of notices in newspapers, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6496630&GUID=B9050991-50ED-41B0-BA50-3493F6DEEA66&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24000400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12627777&GUID=4609ACDA-F390-49C2-9201-E44E567632EF"
+  },
+  {
+   "name": "CertifiedCopy24000400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13598426&GUID=C1BFA6DC-DA0C-4F91-9423-BDB80B3A605A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-307",
+  "21-1701"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 11 (“Streets”) and Title 21 (“Miscellaneous”) of The Philadelphia Code to amend requirements concerning publication of notices in newspapers, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 11 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 11. STREETS\n\n* * *\n\nCHAPTER 11-300. BOARD OF SURVEYORS\n\n* * *\n\n§ 11-307. Notice of Public Hearings.\n\n(1) Whenever a public hearing is scheduled by the Board of Surveyors on changes in the City Plan, notice of said hearing shall be given as follows:\n\n(a) by advertising once in each of the [three] {+two+} daily newspapers of the City having the largest paid circulation {+and in the official legal newspaper issued in the City, as defined in Section 21-1701+}, giving notice of the title of the plan to be considered, the date, time, and place of the hearing, and the addresses of City offices where the proposed plan may be examined, at least fifteen days prior to the date of said hearing. If [three] {+two+} daily newspapers of the City with a paid circulation {+and an official legal newspaper+} are not publishing at the time notice is required to be advertised, notice shall be given in as many such newspapers as are then publishing. If no such newspaper is then publishing, notice shall be given on the City's official website or in such manner as designated by Department of Streets regulations and in accordance with applicable law; and\n\n* * *\n\nSECTION 2. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 21. MISCELLANEOUS\n\n* * *\n\nCHAPTER 21-1700. PUBLICATION OF NOTICES BY CITY\n\n§ 21-1701. Notice of Public Hearings on Bills; Notice of Bills Reported from Committees of Council.\n\n* * *\n\n(3) Notice shall be given by advertising in the following two newspapers: the daily newspaper of the City having the largest paid circulation and the official legal newspaper issued in the City. For purposes of this Chapter, the term \"daily newspaper\" shall not include a legal newspaper{+, and “official legal newspaper” shall include publications in paper or digital format+}.\n\n* * *\n\nSECTION 3. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5fa37cf24c38dc03f150f4c347bf29581216ce52c0fa788e62f822e8172c282e"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "130854",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2013",
+ "title": "Amending Chapter 19-3900 of The Philadelphia Code to extend the deadline to apply for tax exemptions as a longtime owner-occupants of certain properties in the City of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1521242&GUID=2B0EC508-02FD-4FD1-A0E1-61FB729B524B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13085400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2768851&GUID=31311FFE-A776-45D0-97F7-DBD027021506"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-3905"
+ ],
+ "sections_cited": [
+  "19-3903"
+ ],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-3900 of The Philadelphia Code to extend the deadline to apply for tax exemptions as a longtime owner-occupants of certain properties in the City of Philadelphia.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-3900 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 19-3900. TAX EXEMPTIONS FOR LONGTIME OWNER-OCCUPANTS OF RESIDENTIAL PROPERTIES.\n\r\n\n\r\n\n\r\n\n***\n\r\n\n\r\n\n§19-3905. Benefit Determinations.\n\r\n\n\r\n\n(1) For purposes of calculating City and School District real estate taxes, upon application pursuant to subsection (2), below, if the certified market value of an eligible property for any tax year, minus any homestead exclusion, is more than three times the certified market value of such property for the immediately preceding tax year, then the certified market value of such property for such tax year shall be deemed to equal three times the certified market value of such property for the immediately preceding tax year, and no further homestead exclusion shall be allowed. The foregoing deemed certified market value shall remain the deemed certified market value until such property is sold, transferred or is no longer the principal residence of the eligible taxpayer, but in no event for more than ten years.\n\r\n\n\r\n\n(2) The Department of Revenue shall include with the annual property tax bill sent to each taxpayer (a) a notice clearly describing the program authorized by this Chapter, the steps a taxpayer must take to enter into the program, and the deadline for doing so; and (b) an application form. The Department and the OPA shall post a downloadable version of the form on their respective websites.\n\r\n\n\r\n\n(3) No later than [January 15] {+February 17+} of each tax year, the owner of any property that meets the criteria set forth in Section 19-3903 and who wishes to participate in the program must apply to the OPA for certification as a participant in the program.\n\r\n\n\r\n\n(4) The OPA shall promulgate such rules, regulations, schedules or procedures as it deems necessary for the submission and establishment of proof of the eligibility of the taxpayer for the real property tax exemption provisions of this Chapter.\n\r\n\n\r\n\n(5) The OPA shall approve or deny the application and shall determine the exemption amount to which the longtime owner-occupant is entitled. The OPA may also deny the application for lack of complete documentation with leave to refile within a stated period of time.\n\r\n\n\r\n\n(6) Nothing in this Chapter shall be construed as a limitation on the eligibility or the amount of any special tax provisions of any longtime owner-occupant who qualifies for the special tax provisions established in Chapter 19-2900 entitled Senior Citizen Low Income Special Tax Provisions.\n\r\n\n\r\n\n(7) If, for any tax year, the total City and School District taxes exempted pursuant to the foregoing on all properties in the City, as certified by the Department no later than forty-five days after the deadline for applications under this Chapter, are in excess of twenty million dollars ($20,000,000) then, notwithstanding subsection (1), above, the exemptions shall be allocated among all eligible taxpayers on a pro rata basis so that the total taxes exempted do not exceed $20,000,000.\n\r\n\n\r\n\n\r\n\n***\n\r\n\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1ac9f8ed3f3f706333138e7c4ee95afe2c34178537cfd814d3ce1ef62049edb4"
+}

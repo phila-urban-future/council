@@ -1,0 +1,28 @@
+{
+ "file_number": "060543",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 4 of an Ordinance (Bill No. 050059) approved July 8, 2005 authorizing the establishment of the Housing Trust Fund by requiring that the Housing Trust Fund Oversight Board make its funding recommendations to both City Council and the Office of Housing and Community Development and requiring Council approval by resolution the award of Housing Trust Fund Dollars.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230616&GUID=17F708F2-2BDA-4DE3-972E-E17943A1EB43&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06054300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194789&GUID=1A93624E-F92A-4806-915F-42A8A54C4ECC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 4 of an Ordinance (Bill No. 050059) approved July 8, 2005 authorizing the establishment of the Housing Trust Fund by requiring that the Housing Trust Fund Oversight Board make its funding recommendations to both City Council and the Office of Housing and Community Development and requiring Council approval by resolution the award of Housing Trust Fund Dollars.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Section 4 shall be amended as follows:\n\r\n\n\r\n\nSECTION 4. Philadelphia Housing Trust Fund Oversight Board.\n\r\n\n\r\n\r\n\nCouncil calls upon the Mayor to establish a Housing Trust Fund Oversight Board to make recommendations to {+City Council and+} the Office of Housing and Community Development regarding the types of projects and programs to be funded with Trust Fund monies, income levels of the targeted beneficiaries of such projects and programs and the proportionate share of funds allocated for the various purposes for which Trust Fund money may be used. The Oversight Board shall further recommend additional criteria for eligible projects and the evaluation of project proposals as it sees fit.\n\r\n\n\r\n\n\r\n\r\n\nThe Oversight Board will have the duty to annually review Trust Fund grant awards {+as approved by City Council by resolution+} to see whether Trust Fund moneys are expended in a manner that conforms with this Ordinance.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n_______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a4e28df2684e231ed47457bd8f3a4972b286f47278e1e089c0c0848992489616"
+}

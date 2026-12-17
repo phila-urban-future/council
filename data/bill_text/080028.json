@@ -1,0 +1,30 @@
+{
+ "file_number": "080028",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Approving the Plan of Development for a Commercial Entertainment District in the area generally bounded by former Reed Street, Tasker Street (Extended), Christopher Columbus Boulevard, and the Delaware River.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232241&GUID=21032544-28AA-493E-A0A8-063A96F9E24B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08002800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196924&GUID=94A6AA21-E28A-49E9-BF5B-3F24DA4FD72B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-403"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nApproving the Plan of Development for a Commercial Entertainment District in the area generally bounded by former Reed Street, Tasker Street (Extended), Christopher Columbus Boulevard, and the Delaware River.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-403 of The Philadelphia Code, the Plan of Development, as approved by the Philadelphia City Planning Commission on August 21, 2007, for the Commercial Entertainment District in the area generally bounded by former Reed Street, Tasker Street (Extended), Christopher Columbus Boulevard, and the Delaware River is hereby approved, allowing application to be made in such District for required permits. The complete Plan of Development is set forth in Exhibit A, on file with the Chief Clerk's Office.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect only upon the enactment of an Ordinance changing the zoning classification of the area generally bounded by former Reed Street, Tasker Street (Extended), Christopher Columbus Boulevard, and the Delaware River to Commercial Entertainment District.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fbe750570da494fd4e8fd3cb451edb4409bee828ecf80d0f0096106f559455ed"
+}

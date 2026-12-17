@@ -1,0 +1,30 @@
+{
+ "file_number": "220521",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2022",
+ "title": "Authorizing the Chief Information Officer for the City of Philadelphia, on behalf of the City of Philadelphia, to enter into a professional services agreement for up to sixty (60) months in order to obtain hosting and managed services for the OnePhilly HR, Benefits, Payroll, Time and Attendance system, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663707&GUID=5E2F726F-FBB8-4E53-8420-C77BD2FD3CEB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy22052100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11021143&GUID=1241994F-A90B-4470-877C-ACD985FB5CF3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "8-200"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Chief Information Officer for the City of Philadelphia, on behalf of the City of Philadelphia, to enter into a professional services agreement for up to sixty (60) months in order to obtain hosting and managed services for the OnePhilly HR, Benefits, Payroll, Time and Attendance system, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Chief Information Officer for the City of Philadelphia, on behalf of the City of Philadelphia and through its Office of Innovation & Technology, is hereby authorized to enter into an agreement with a provider (the “Agreement”) to obtain hosting and managed services, and other related deliverables, for the OnePhilly HR, Benefits, Payroll, Time and Attendance system (collectively referred to as “Services & Deliverables”).\n\nSECTION 2. The Agreement authorized by this Ordinance shall substantially incorporate the provisions set forth in “Exhibit A” to this Ordinance.\n\nSECTION 3. The City Solicitor is hereby authorized to review and to approve, prior to execution, all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\nEXHIBIT A\n\nProvider Agreement Term Sheet\n\n1. Parties. The City of Philadelphia acting through its Office of Innovation & Technology (the “City”) and a provider of Services & Deliverables (“Provider”).\n\n2. Term. The Term of the Agreement, upon City Council authorization, may be up to sixty (60) months, with the option for two additional one-year renewal terms, commencing on or about April of 2023. The exact length of the Term will be determined prior to signing the Agreement. The City, in accordance with Section 8-200(3) of the Philadelphia Home Rule Charter, shall have the right to terminate the Agreement, at the City’s sole option, at any time after the expiration of four years.\n\nEnd",
+ "certified_version": "",
+ "sha256": "47c82427113bb30a726344bfe42227c231311bb2df5d0c7c819f98a69b596922"
+}

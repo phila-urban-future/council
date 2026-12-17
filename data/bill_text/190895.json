@@ -1,0 +1,30 @@
+{
+ "file_number": "190895",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Cedar Avenue, Baltimore Avenue, and 47th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4231420&GUID=A2028FB9-546E-472B-BD7B-F41ABAA981E2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19089500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7904945&GUID=E838774B-DD41-4F58-BF97-39CA51EBD2BE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Cedar Avenue, Baltimore Avenue, and 47th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Cedar Avenue, Baltimore Avenue, and 47th Street from the existing zoning designations indicated on Map “A,” set forth below, to the zoning designations indicated on Map “B,” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9d585f8729d8c905f4b83d52dfadaf025cdd00782cde4804b6ec7bad0b3034cb"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "030340",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/18/2003",
+ "title": "Amending Title 20 of The Philadelphia Code, entitled \"Officers and Employees,\" by providing for certain health and welfare benefits for pensioned employees, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227197&GUID=438C15A9-9265-4938-AF52-C2D159F2D848&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03034000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199006&GUID=8311B290-B585-4B45-8889-1DB6DA189717"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-801",
+  "20-802"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 20 of The Philadelphia Code, entitled \"Officers and Employees,\" by providing for certain health and welfare benefits for pensioned employees, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 20 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 20. OFFICERS AND EMPLOYEES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 20-800. HEALTH AND WELFARE BENEFITS FOR PENSIONED EMPLOYEES.+}\n\r\n\n\r\n\n{+§ 20-801. Continuation of Health and Welfare Benefits for Pensioned Employees.+}\n\r\n\n\r\n\n{+Upon an employee's separation from a full-time position to become pensioned under one of the City's pension plans, the City shall continue contributions for health and welfare benefits, at the same level to which the employee was entitled at the time of separation, for a period of five years following retirement for city employees who have ten years of credited service. The ten years of service need not be continuous; provided, however that no employee may be entitled to more than one five year period of paid health and welfare benefits.+}\n\r\n\n\r\n\n{+§ 20-802. Continuation of Health and Welfare Benefits for Eligible Family Members.+}\n\r\n\n\r\n\n{+In the event that a pensioned employee who qualifies for the health and welfare benefits provided for in §20-801 dies within the five year period, health and welfare benefits for the employee's spouse and dependent children shall continue for the entire five year period.+}\n\r\n\n\r\n\nSECTION 2. Effective Date and Retroactivity.\n\r\n\n\r\n\nThe provisions of this Ordinance shall take effect immediately and shall apply retroactively with respect to any employee who separated from municipal service to become pensioned on or after July 1, 2002.\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "30015ba74f257fa31605e78a5924ac380a691eb40fe472e574149d9c709c8877"
+}

@@ -1,0 +1,45 @@
+{
+ "file_number": "251021",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Chapter 19-1600 of The Philadelphia Code, entitled “Water and Sewer Rents,” by revising income eligibility standards for rate discounts and installment payment agreements, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7759063&GUID=8500C552-5039-4E32-BB87-81EC25E535DC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25102100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14990295&GUID=15242A74-E0FD-4CBF-8A23-5503104BA32E"
+  },
+  {
+   "name": "Bill No. 251021, Proposed Amendments in Committee, 6-2-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15550260&GUID=62CCA875-E939-4B70-8306-F4C56C430F98"
+  },
+  {
+   "name": "Bill No. 251021, As Amended in Committee, 6-2-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15550261&GUID=D63614B3-7E90-4357-AC6F-0EFEA1FE8942"
+  },
+  {
+   "name": "CertifiedCopy25102101",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15969166&GUID=17BF93AC-FB97-4608-8299-D524596465F9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1605"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 7,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1600 of The Philadelphia Code, entitled “Water and Sewer Rents,” by revising income eligibility standards for rate discounts and installment payment agreements, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 1600. WATER AND SEWER RENTS.\n\n* * *\n\n§19-1605. Limitation on Action to Enforce Collection; Income-Based Water Rate Assistance Program.\n\n* * *\n\n(3) The IWRAP program is authorized under the following terms and conditions:\n\n(a) Monthly IWRAP bills shall be affordable for low-income households, based on a percentage of the household's income and a schedule of different percentage rates for (i) households with income up to fifty percent (50%) of FPL, (ii) households with income from fifty percent (50%) to one hundred percent (100%) of FPL, and (iii) households with income from one hundred percent (100%) to [one hundred fifty] {+two hundred+} percent ([150]{+200+}%) of FPL, and shall be charged in lieu of the Department's service, usage, and stormwater charges. That goal shall be achieved through a discount on generally-applicable residential rates or other bill calculation mechanism based upon each Customer's actual income and, if practicable, historical usage, in a manner consistent with applicable federal law. The percentage of income limitations to be imposed at each level by the first sentence shall be determined by the Water, Sewer and Storm Water Rate Board, which also shall have discretion to establish more, but not fewer, Low-Income tiers. Bills issued pursuant to this IWRAP program shall be deemed to comply with Philadelphia Code subsection 13-101(4)(d). The Department shall have discretion to offer more favorable terms than the standard rates upon an individualized finding of Special Hardship. Historical usage shall not include significant usage attributable to leaks or activities not customary to a residential setting.\n\n* * *\n\n(h.2) Earned forgiveness{+.+} Earned forgiveness of arrearages shall be available under such terms and conditions as are adopted by regulation. Customers with household income from [one hundred] [fifty] {+two hundred+} percent ([150]{+200+}%) to [two hundred fifty] {+three hundred+} percent ([250]{+300+}%) of FPL, shall be offered payment plans that result in a total bill - including arrearages - that is affordable.\n\n* * *\n\nSECTION 2. This Ordinance shall go into effect on the effective date of new Water Department base rates and charges established by the Philadelphia Water, Sewer and Storm Water Rate Board after January 1, 2027.\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "62ea4433617ce45c6b1161b17af37150fbbae1c702aa081d0a27ca2e70dfa004"
+}

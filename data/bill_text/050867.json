@@ -1,0 +1,31 @@
+{
+ "file_number": "050867",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled the \"Traffic Code,\" pertaining to railroad trains and the blocking of streets, and excessive idling and noise.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229695&GUID=E50D5ED2-BC13-42FB-8E54-56B6C97D4F73&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05086700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193979&GUID=331C449D-5636-4D3E-A130-8BE08453AF9F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-1105",
+  "12-1127"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled the \"Traffic Code,\" pertaining to railroad trains and the blocking of streets, and excessive idling and noise.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code, entitled the \"Traffic Code,\" is hereby amended to read as follows:\n\nCHAPTER 12-1100. MISCELLANEOUS REGULATIONS AND PENALTIES\n\n* * *\n\n§12-1105. Railroad Trains and Street Cars Not to Block Streets.\n\n(1) No operator of any railroad train or street car shall prevent the use of any streets for purposes of travel for a period of time longer than 5 minutes, nor prevent vehicles, {+bicycles or pedestrians+} from using off-street facilities for a period of longer than 5 minutes, except that this provision shall not apply to trains or cars in motion but shall apply to {+trains or+} cars in switching.\n\n* * *\n\n§12-1127. Excessive Idling of and Noise from Motor Vehicles {+and Railroad Trains+}.\n\n(1) No person shall cause or permit the engine of a motor vehicle or {+railroad train+} to idle for longer than three minutes while parking, stopping or standing, except that this prohibition shall not apply to:\n\n* * *\n\n(2) No person shall cause or permit the engine of a bus or truck {+or railroad train+} to idle for longer than five (5) minutes while parking, stopping or standing at any terminal point along an established route, except that this prohibition shall not apply to:\n\n* * *\n\n(3) No person, while driving, parked or in control of a motor vehicle {+or railroad train+} within any of the areas listed below, shall cause or allow noise, produced in any manner or form, to come from the motor vehicle at a sound level that is greater than eighty (80) decibels, unless such noise is being created in connection with the holding of a public assembly, parade or procession for which a permit or license has been issued by the City. This prohibition shall apply within the following areas:\n\n* * *\n\n{+(c) Any area under the control and jurisdiction of the Fairmount Park Commission.+}\n\n______________________________\n\nExplanation:\n\n{+Italics+} means new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "94b7c7924ec49c449a0fa47e3081347e47391fb9a4e21a3bb76db5d6bde49ba4"
+}

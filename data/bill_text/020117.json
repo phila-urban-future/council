@@ -1,0 +1,32 @@
+{
+ "file_number": "020117",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/4/2002",
+ "title": "Amending Section 9-204 of The Philadelphia Code, entitled \"Sidewalk Vendors in Center City,\" by exempting sidewalk sales by owners and tenants of properties in the 900, 1000, 1100, 1200, and 1300 blocks of Pine street, and permitting such activity under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226133&GUID=B0230F59-8B7D-4F38-9F09-CAA37A175008&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02011700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198664&GUID=AD8FA19B-285A-48DA-A34D-971B729FD866"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [
+  "9-205"
+ ],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-204 of The Philadelphia Code, entitled Sidewalk Vendors in Center City, by exempting sidewalk sales by owners and tenants of properties in the 900, 1000, 1100, 1200, and 1300 blocks of Pine street, and permitting such activity under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-204 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-204. Sidewalk Vendors in Center City.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Exemptions. The provisions of this Section shall not apply to:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(e) Sidewalk vending by owners and tenants of properties at the locations listed in subsection (f). Such vending shall be permitted and shall be exempt from the provisions of Section 9-205, including, but not limited to, the license requirement of subsection 9-205(3), provided:+}\n\r\n\n\r\n\n{+(.1) Such sidewalk vending is accessory to a business conducted in the abutting property;+}\n\r\n\n\r\n\n{+(.2) Sidewalk vending takes place within forty inches (40) of the building line;+}\n\r\n\n\r\n\n{+(.3) A minimum of five feet (5') of unobstructed sidewalk width shall be maintained at all times;+}\n\r\n\n\r\n\n{+(.4) All goods, wares, and merchandise sold or offered for sale shall be of like type and quality as that sold in the business conducted in the abutting property; and+}\n\r\n\n\r\n\n{+(.5) All items displayed for sale shall be arranged in a single layer so that no such item is placed on top of another such item.+}\n\r\n\n\r\n\n{+(f) Subsection (e) shall apply to owners and tenants of properties at the following locations:+}\n\r\n\n\r\n\n{+(.1) The 900, 1000, 1100, 1200, and 1300 blocks of Pine street.+}\n\r\n\n\r\n\n* * *\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "4da627d8f7f0c6b08c6b4023245c786efc262ba55c609b4de01116db63008ba5"
+}

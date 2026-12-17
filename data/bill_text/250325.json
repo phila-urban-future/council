@@ -1,0 +1,41 @@
+{
+ "file_number": "250325",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/29/2025",
+ "title": "Amending subsection 9-203 of The Philadelphia Code, entitled “Street Vendors,” by permitting vendors licensed to operate on certain City streets from certain otherwise prohibited conduct; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7299300&GUID=D918212B-4560-404D-8BEC-30BE8AD052D6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25032500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14042616&GUID=70D1A51F-36C9-4F24-8E02-991823F6932A"
+  },
+  {
+   "name": "Bill No. 250325, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14164132&GUID=DD97F76F-3137-4393-874A-5DB2914A2931"
+  },
+  {
+   "name": "CertifiedCopy25032501",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14292279&GUID=13A1AB52-98E9-4584-8161-6480838B95A6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending subsection 9-203 of The Philadelphia Code, entitled “Street Vendors,” by permitting vendors licensed to operate on certain City streets from certain otherwise prohibited conduct; all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Section 9-203 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§9-203. Street Vendors.\n\n* * *\n\n(7) {+Prohibited Conduct+}. No vendor or person shall:\n\n* * *\n\n(k) leave any conveyance unattended at any time or store, park, or leave same overnight on any city sidewalk or street or at any vending location permitted under subsection (10)(b) hereof, unless {+either+} the Department approves a Mobile Food Vendor to remain overnight in connection with a special event sponsored by the {+City or the conveyance is within the area bounded by the east side of 32nd Street, the north side of Cherry Street, the west side of 34th Street, and the south side of Market Street.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "8b89a57afdace67109c4d6940e2ac30ba773201baaf4551ed2248d45ff609b43"
+}

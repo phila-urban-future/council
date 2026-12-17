@@ -1,0 +1,34 @@
+{
+ "file_number": "130229",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by enacting a new Chapter 9-3900, entitled \"Fair Use of Credit Rating Information in Employment Decisions,\" to limit the use of credit information by employers in connection with applications for certain types of employment, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1323541&GUID=D1F5D3F6-825A-4953-9FA1-46AA68C1649A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13022900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2381866&GUID=45B9FBA5-8549-4BC7-A7F5-36204E054BE5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-3901",
+  "9-3902",
+  "9-3903"
+ ],
+ "sections_cited": [
+  "1-109"
+ ],
+ "n_additions": 16,
+ "n_deletions": 0,
+ "italic_runs": 37,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, by enacting a new Chapter 9-3900, entitled Fair Use of Credit Rating Information in Employment Decisions, to limit the use of credit information by employers in connection with applications for certain types of employment, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 9-3900. FAIR USE OF CREDIT RATING INFORMATION IN EMPLOYMENT DECISIONS.+}\n\r\n\n\r\n\n{+§ 9-3901. Definitions.+}\n\r\n\n\r\n\n{+The following terms shall have the following meanings for purposes of this Chapter:+}\n\r\n\n\r\n\n{+(1)Applicant means any person considered or who requests to be considered for employment by an employer.+}\n\r\n\n\r\n\n{+(2) Employer means any person, partnership, association, corporation, labor organization or business entity which employs ten or more persons within the City.+}\n\r\n\n\r\n\n{+(2) Employment means any occupation, job or work for which compensation is received or expected, including temporary or seasonal work, contracted work, contingent work and work through the services of a temporary or other employment agency.+}\n\r\n\n\r\n\n{+§ 9-3902. Prohibition against the use of credit reports in connection with certain types of employment applications.+}\n\r\n\n\r\n\n{+(1) An Employer shall not request or review the credit rating, credit history or credit report of an Applicant, unless the Applicant seeks employment that:+}\n\r\n\n\r\n\n{+(a) Requires the employee to handle money;+}\n\r\n\n\r\n\n{+(b) Requires the employee to have responsibility for financial accounts of the Employer or the Employer's clients or customers;+}\n\r\n\n\r\n\n{+(c) Otherwise would require or allow the Employee to work with financial information, to the extent that the Applicant's ability to maintain a good personal credit rating could have a direct bearing on the Applicant's fitness or ability to perform the work required.+}\n\r\n\n\r\n\n{+(2) The prohibition of subsection (1) shall not apply if such inquiry or review of credit information is specifically required or permitted by any other applicable law.+}\n\r\n\n\r\n\n{+§ 9-3903. Enforcement.+}\n\r\n\n\r\n\n{+(1) The Mayor's Office of Labor Standards, or such other office or agency as the Mayor shall designate, shall administer and enforce this Chapter.+}\n\r\n\n\r\n\n{+(2) Each violation of this Chapter shall constitute a Class III offense, for which any person in violation shall be subject to the fines set forth in § 1-109 (3) of this Code.+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bfd3589f8be7659805d344496998636d69106bb6422e1c5d0e1f657637cc6e45"
+}

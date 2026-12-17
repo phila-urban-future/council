@@ -1,0 +1,28 @@
+{
+ "file_number": "230834",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Establishing parking regulations in the vicinity of: Crease street and Wildey street; Lawrence street and George street; N. 3rd street to Fairmount avenue; N. 3rd street to George street; N. 6th street and Brown street; Wildey street and Marlborough street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6420171&GUID=EC7E0EE8-F594-457B-88F3-63DE7C00E63F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy23083400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12552600&GUID=263BF556-E93D-4E53-BA07-D1C35F589B9B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Crease street and Wildey street; Lawrence street and George street; N. 3rd street to Fairmount avenue; N. 3rd street to George street; N. 6th street and Brown street; Wildey street and Marlborough street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #10/25\n\nCrease street, east side, Wildey street to Girard avenue\n\nSection 2. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nLawrence street, west side, George street to Poplar street.\n\nSection 3. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n9:00 AM - 12:00 AM\n\nMonday - Saturday\n\nExcept RPP #10\n\nN. 3rd street, both sides, Fairmount avenue to Brown street.\n\nSection 4. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nN. 3rd street, both sides, George street to Cambridge street.\n\nSection 5. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 11:00 PM\n\nMonday - Sunday\n\nExcept RPP #10\n\nN. 6th street, west side, Brown street to 816 N. 6th street.\n\nSection 6. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP #10\n\nWildey street, north side, Marlborough street to Day Street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "885e00bc34b8e6c9d79dcd53e314540f1821a61f5d618404655e6ea6e08a3cd9"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "130489",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2500 of The Philadelphia Code, entitled \"Real Estate Non-Utilization Tax,\" by changing certain tax rates; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1442560&GUID=1686D29B-6B03-4013-9AE1-E66281A33037&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13048900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3042451&GUID=8DB38D64-576B-49FE-B70C-1A9E5755F047"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2504"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 2,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2500 of The Philadelphia Code, entitled Real Estate Non-Utilization Tax, by changing certain tax rates; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2500 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2500. REAL ESTATE NON-UTILIZATION TAX\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-2504. Rate of Tax.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) (a) The tax authorized by this Chapter for abandoned property for any privilege year commencing January 1, 2014, or thereafter shall be measured by the assessed value of the real estate {+as follows:+} [at the rate of five percent of the assessed value of the real estate as most recently returned by the Board of Revision of Taxes.]\n\r\n\n\r\n\n\r\n\n{+(i.) for properties that are vacant for at least one year but less than two years, at the rate of ten percent (10%) of the assessed value of the property as most recently returned by the Office of Property Assessment;+}\n\r\n\n\r\n\n{+(ii.) for properties that are vacant for at least two years but less than three years, at the rate of twelve percent (12%) of the assessed value of the property as most recently returned by the Office of Property Assessment;+}\n\r\n\n\r\n\n{+(iii.) for properties that are vacant for at least three years but less than five years at the rate of fourteen percent (14%) of the assessed value of the property as most recently returned by the Office of Property Assessment;+}\n\r\n\n\r\n\n{+(iv.) for properties that are vacant for at least five years but less than ten years at the rate of sixteen percent (16%) of the assessed value of the property as most recently returned by the Office of Property Assessment; and+}\n\r\n\n\r\n\n{+(v.) for properties that are vacant for at ten years, at the rate of eighteen percent (18%) of the assessed value of the property as most recently returned by the Office of Property Assessment.+}\n\r\n\n\r\n\n[(b) The tax authorized by this Chapter for vacant lots for any privilege year commencing January 1, 2001, or thereafter shall be measured by the assessed value of the real estate at the rate of ten percent of the assessed value of the real estate as most recently returned by the Board of Revision of Taxes.]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "94b527714c6c119c3d40ec0b481c3579b1027b5a6e812195be20603a7470321e"
+}

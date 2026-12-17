@@ -1,0 +1,30 @@
+{
+ "file_number": "180561",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2018",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location on Castor Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3514176&GUID=5C971C85-4A02-4390-8E57-2C2DAAAC7FED&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18056100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6362583&GUID=4433F969-E9F0-41D2-8F72-13A8103C7F63"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by adding a permissible location on Castor Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-213. Farmers’ Markets.\n\n* * *\n\n(7) Permissible Locations. Farmers’ Markets at the following locations shall be permitted:\n\n* * *\n\n{+(jjj) The sidewalk and the curb lane of the west side of Castor Avenue in front of 6434 Castor Avenue, provided the hours of operation shall be Wednesdays from 1 PM to 7 PM, from July 11, 2018, through October 31, 2018, only.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "85daa467445cb33a94fc6250e3a40284da3823df5874a1454ef7f39467145521"
+}

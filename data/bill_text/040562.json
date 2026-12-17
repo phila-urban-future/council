@@ -1,0 +1,28 @@
+{
+ "file_number": "040562",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2004",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Front Street and Elfreths Alley.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228288&GUID=49CC91B3-C9C9-4D26-91C1-2810B4C43FAE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04056200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195238&GUID=92653293-1EC1-43FF-8AE0-1B6100837F80"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Front Street and Elfreths Alley.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Front Street and Elfreths Alley.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8b26a345863245d6daf52a41ec20886d3062ae445a5bcec1d8ffeb1d06906659"
+}

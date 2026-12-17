@@ -1,0 +1,39 @@
+{
+ "file_number": "190715",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2019",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled “Health Code,” by creating a new Chapter 6-1200, entitled “Prescription Data Collection,” to provide for submission of certain prescription data to the Department of Public Health solely for the purpose of administration and maintenance of the public health, in accordance with the Home Rule Charter, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4142385&GUID=62F1E3AA-C45E-40B5-99FB-3009A86E042A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19071500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7730192&GUID=59EAE8C5-D6E3-45E3-ACB3-8342FF77CB2E"
+  },
+  {
+   "name": "CertifiedCopy19071500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7986254&GUID=32247979-BF41-461F-9EDA-08E54C63DDAD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-1201",
+  "6-1202",
+  "6-1203",
+  "6-1204"
+ ],
+ "sections_cited": [
+  "5-300"
+ ],
+ "n_additions": 25,
+ "n_deletions": 0,
+ "italic_runs": 26,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 6 of The Philadelphia Code, entitled “Health Code,” by creating a new Chapter 6-1200, entitled “Prescription Data Collection,” to provide for submission of certain prescription data to the Department of Public Health solely for the purpose of administration and maintenance of the public health, in accordance with the Home Rule Charter, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE\n\n* * *\n\n{+CHAPTER 6-1200. PRESRIPTION DATA COLLECTION+}\n\n{+§ 6-1201. Definitions.+}\n\n{+(1) Except as otherwise provided herein, the definitions set forth in the Achieving Better Care By Monitoring All Prescriptions Program (ABC-MAP) Act, Act No. 121 of 2014, as amended, 35 P.S. §§ 872.1, et seq., shall apply to this Chapter.+}\n\n{+(2) Board. Philadelphia Board of Health.+}\n\n{+(3) Department. Philadelphia Department of Public Health.+}\n\n{+§ 6-1202. Establishment of the Prescription Collection Program.+}\n\n{+(1) The Department, pursuant to regulations of the Board, is authorized to establish a program whereby the Department shall accept and retain prescription data, all according to the standards and requirements of this Chapter 6-1200.+}\n\n{+§ 6-1203. Required submission.+}\n\n{+(1) Every dispenser or pharmacy located in the City shall, according to the format determined by the Board, electronically submit to the department, for each controlled substance dispensed, the following information:+}\n\n{+(a) The full name of the prescriber.+}\n\n{+(b) The prescriber's Drug Enforcement Agency (DEA) registration number.+}\n\n{+(c) The date the prescription was written.+}\n\n{+(d) The date the prescription was dispensed.+}\n\n{+(e) A unique identifying number assigned by the dispenser or pharmacy for the person for whom the prescription was written and dispensed. This number shall not indicate in any manner the identity, or any characteristics that could be used to reveal the identity, of the person.+}\n\n{+(f) The National Drug Code.+}\n\n{+(g) The quantity and days’ supply.+}\n\n{+(h) The DEA registration number and National Provider Identifier of the dispenser or pharmacy.+}\n\n{+(i) The method of payment for the prescription.+}\n\n{+(2) Frequency. A dispenser or pharmacy shall submit to the department all information required under subsection (1) no later than five days after the close of the month in which the controlled substance was dispensed. A dispenser or pharmacy may submit the required information more frequently, in a manner and on a schedule prescribed by the Board.+}\n\n{+§ 6-1203. Responsibilities of the Board of Health.+}\n\n{+(1) The Board of Health shall promulgate such regulations as may be necessary for administration of the program established by this Chapter, including:+}\n\n{+(a) The method and standards for the required submission of data.+}\n\n{+§ 6-1204. Access to Prescription Information.+}\n\n{+(a) Confidentiality.--Except as set forth in subsection (b), prescription information submitted to the department pursuant to this Chapter shall be confidential and not subject to disclosure, except as required by law.+}\n\n{+(b) Authorized users. Only department personnel authorized by the Board or by the Commissioner may be given access to the data submitted pursuant to this Chapter. Data accessed pursuant to this authorization may only be used for authorized purposes of the Department under Section 5-300 of the Home Rule Charter.+}\n\nSECTION 2. This Ordinance shall be effective immediately, except that the provisions of Section 6-1203 of the Code (“Required Submission”), added by Section 1 of this Ordinance, shall be effective upon a date set forth in regulations of the Board of Health, not less than sixty (60) days after the Board of Health has finalized implementing regulations.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5f7f8c0ae0c83e454537b107e713703527b2615ae7d55b83ce16670c4b93be2d"
+}

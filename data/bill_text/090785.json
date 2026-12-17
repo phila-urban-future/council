@@ -1,0 +1,30 @@
+{
+ "file_number": "090785",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the sale of City real estate for cash consideration of fifty percent (50%) of its fair market value for the purpose of creating retail and commercial jobs, provided a first-priority lien on the property is retained equal to the difference between fair market value and the cash consideration, extinguishable based on fulfillment of retail and commercial job creation requirements, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233973&GUID=6FDE2C81-6DBB-4F60-A2CD-0EB213A7830D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09078500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200659&GUID=5822EA66-958A-46D5-81B5-609DB558FC92"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "5-900"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the sale of City real estate for cash consideration of fifty percent (50%) of its fair market value for the purpose of creating retail and commercial jobs, provided a first-priority lien on the property is retained equal to the difference between fair market value and the cash consideration, extinguishable based on fulfillment of retail and commercial job creation requirements, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. In instances in which the Commissioner of Public Property and the Director of Commerce certify to the Council that the sale of City real property for cash consideration of less than fair market value will lead to the creation of jobs, the Department of Public Property, either itself or in cooperation with the Philadelphia Authority for Industrial Development (PAID), may sell such property on such terms, provided that: the City or PAID retains a first-priority lien on the property equal to the difference between fair market value and the cash consideration, which lien may be extinguished by either: (a) satisfaction of terms established by the City regarding the creation of jobs in connection with use of the property; or (b) payment of the amount of the lien, plus interest as established by the City at the time of sale; and further provided that the transaction shall be subject to approval by ordinance.\n\r\n\n\r\n\n\r\n\nSECTION 2. Nothing in this Ordinance is intended: (a) to supersede any other requirements of law applicable to such transactions, including but not limited to the requirements of Section 5-900(a)(4) of The Philadelphia Home Rule Charter and Chapter 17-1400 of The Philadelphia Code; or (b) to apply to instances in which property is sold for less than fair market value for reasons other than job creation.",
+ "certified_version": "",
+ "sha256": "5dbd0b3bd435e3c13894ba395ea65e3d7b8b021c5b200ad5c8b28ddfd7e69293"
+}

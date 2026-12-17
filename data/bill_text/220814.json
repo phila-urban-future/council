@@ -1,0 +1,34 @@
+{
+ "file_number": "220814",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2022",
+ "title": "Amending Section 12-919 of The Philadelphia Code, entitled “On-Street Parking of Boats, Motor Homes, Truck Campers, Semitrailers, Truck Tractors, and Vending Carts,” to provide prohibitions on semitrailer and truck tractor parking in the Tenth District of Council, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5866052&GUID=4E1F4793-E12F-4104-9AC5-03FF87D645D0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22081400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11302012&GUID=C1E76DAB-A3C9-4AFF-9D4D-14FE90FD5DE2"
+  },
+  {
+   "name": "CertifiedCopy22081400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11581281&GUID=F1A2DEAB-DAB8-4A7E-B1D3-9E6F7F3CE777"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-919"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-919 of The Philadelphia Code, entitled “On-Street Parking of Boats, Motor Homes, Truck Campers, Semitrailers, Truck Tractors, and Vending Carts,” to provide prohibitions on semitrailer and truck tractor parking in the Tenth District of Council, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Chapter 12-900 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES.\n\n* * *\n\n§ 12-919. On-Street Parking of Boats, Motor Homes, Truck Campers, Semitrailers, Truck Tractors, and Vending Carts.\n\n(1) Definitions. In this Section, the following definitions shall apply:\n\n* * *\n\n(d) Semitrailer. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(e) Truck Tractor. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(2) Prohibited Conduct.\n\n* * *\n\n{+(c) No person shall park a semitrailer or truck tractor on any public street in the 10th Council District that has been determined by regulation of the Department of Streets to be a location with respect to which the safe and efficient use of the right-of-way by pedestrians or traffic would be impaired by such parking.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a41ce14f4b1249a4d600c644c6ae6c49f59ca46b50548141ae9ca51ef5a0e89b"
+}

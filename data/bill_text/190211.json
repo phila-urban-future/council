@@ -1,0 +1,32 @@
+{
+ "file_number": "190211",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Establishing parking regulations in the vicinity of: S. 13th street and Dickinson street; Federal street and S. 7th street; Federal street and S. 10th street; Annin street and S. 9th street; Iseminger street and Morris street; Cross street and Marshall street; S. 13th street and Reed street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3895917&GUID=1C4445F8-EA1E-427D-8973-D44B0791759D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19021100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7117357&GUID=E1465ABE-3845-46AE-870D-F52123221D5C"
+  },
+  {
+   "name": "CertifiedCopy19021100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7554064&GUID=8755BB21-CD10-457F-BBA7-9A2D5C171D79"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: S. 13th street and Dickinson street; Federal street and S. 7th street; Federal street and S. 10th street; Annin street and S. 9th street; Iseminger street and Morris street; Cross street and Marshall street; S. 13th street and Reed street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Friday\n\nExcept RPP# 23\n\nS. 13th street, both sides, Dickinson street to Reed street.\n\nSECTION 2 The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #23\n\nFederal street, both sides, S. 7th street to S. 8th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n9:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #23\n\nFederal street, both sides, S. 10th street to S. 11th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #23\n\nAnnin street, south side, S. 9th street to S. 10th street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Friday\n\nExcept RPP# 24/23\n\nIseminger street, east side, Morris street to Pierce street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 23\n\nCross street, north side, Marshall street to 7th street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - Midnight\n\nMonday - Friday\n\nExcept RPP# 23\n\nS. 13th street, both sides, Reed street to Wharton street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d5bf9bbca773526acadb6606d5dd063c84645dba91996a80868718d4baaa71bf"
+}

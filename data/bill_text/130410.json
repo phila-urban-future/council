@@ -1,0 +1,34 @@
+{
+ "file_number": "130410",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2013",
+ "title": "Authorizing the Commissioner of Public Property to convey to the Philadelphia Authority for Industrial Development all or any portion of those parcels of City-owned land at, or generally in the vicinity of, 16 South 34th Street, 18 South 34th Street, 3409-13 Ludlow Street and 3415-17 Ludlow Street, with buildings and improvements located thereon, if any, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1427039&GUID=DA7FA802-7CC7-4B36-AE6F-4A602A5CB0D4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130410 Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2511735&GUID=48F92B6E-6404-42F5-9F1F-A1F90BE38BF2"
+  },
+  {
+   "name": "CertifiedCopy13041000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2556114&GUID=4D752684-1E30-4C4F-B68F-2274A26A437F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey to the Philadelphia Authority for Industrial Development all or any portion of those parcels of City-owned land at, or generally in the vicinity of, 16 South 34th Street, 18 South 34th Street, 3409-13 Ludlow Street and 3415-17 Ludlow Street, with buildings and improvements located thereon, if any, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Subject to Sections 2 through 4 of this Ordinance, the Commissioner of Public Property is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID), for nominal consideration, all or any portion of those certain parcels of City-owned land commonly referred to as 16 South 34th Street, 18 South 34th Street, 3409-13 Ludlow Street, and 3415-17 Ludlow Street, as shown on the map attached hereto as Exhibit A; any City-owned land contiguous to any such parcel; and buildings and improvements, if any, located thereon (collectively, the Properties).\n\r\n\n\r\n\nSECTION 2. Conveyance of these Properties to PAID shall be conditioned upon agreement by PAID to require an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code.\n\r\n\n\r\n\nSECTION 3. Conveyance of these Properties to PAID shall be further conditioned upon agreement by PAID to remit to the City, for deposit in the General Fund, the net proceeds from the sale of the Properties by PAID.\n\r\n\n\r\n\nSECTION 4. The City Solicitor is hereby authorized to review and approve all documents and agreements necessary to effectuate the transaction authorized by this Ordinance, and to impose such terms and conditions on them as the City Solicitor may deem necessary and proper to protect the interests of the City of Philadelphia and to carry out the purpose of this Ordinance.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nExhibit \"A\"\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "aa5e6c2fc6b69c904b767da44d2637db94cf7f5329818af4d538d0259fb9f8a5"
+}

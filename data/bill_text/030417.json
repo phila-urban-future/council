@@ -1,0 +1,32 @@
+{
+ "file_number": "030417",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2003",
+ "title": "Amending Section 12-2809 of The Philadelphia Code, relating to civil penalties and costs for violations of certain provisions of Title 12 (\"Traffic Code\"), by increasing the civil penalty for violations of Section 12-908 relating to stopping, standing, and parking of buses and taxicabs, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227274&GUID=7D181867-E7C1-4A15-B490-39A5211A6EB6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03041700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199040&GUID=44D4FE44-B92A-4687-B1CA-3DC5152A4970"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809"
+ ],
+ "sections_cited": [
+  "12-908"
+ ],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-2809 of The Philadelphia Code, relating to civil penalties and costs for violations of certain provisions of Title 12 (Traffic Code), by increasing the civil penalty for violations of Section 12-908 relating to stopping, standing, and parking of buses and taxicabs, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-2809 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§12-2809. Civil Penalties and Costs.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Any person violating the following provisions of Title 12 shall, upon a final finding of liability pursuant to this Chapter 12-2800, be liable for payment of the civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\r\n\n\r\n\nCode Provision Violation Description Penalty\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n12-908(1) Bus Not In Bus Stand [$20.00] {+$250.00+}\n\r\n\n12-908(2) Improper Discharge [$20.00] {+$250.00+}\n\r\n\n12-908(3) Load Bus Improper [$20.00] {+$250.00+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicates matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d62b405266bc7ce32b6e5e1505ee41ed214fa5d4f0a9084831313a6559d0728c"
+}

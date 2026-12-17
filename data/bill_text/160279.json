@@ -1,0 +1,28 @@
+{
+ "file_number": "160279",
+ "type": "Bill",
+ "status": "WITHDRAWN WHILE IN COMMITTEE",
+ "final_action": "",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Norcom Road and Nature Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2684761&GUID=53C866B7-88B7-451F-91B7-3DA5DF5096F4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16027900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4385282&GUID=F47AB6E9-9DEE-4FF4-A5B2-000238EFB846"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAuthorizing the installation of all-way stop signs at the intersection of Norcom Road and Nature Road.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection:\n\n(a) Norcom Road and Nature Road.\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c53376a16b79b006b28b8f7c09fe81c8dd9e3c7c428a44729cce7315eba52db0"
+}

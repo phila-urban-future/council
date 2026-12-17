@@ -1,0 +1,34 @@
+{
+ "file_number": "180950",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/16/2019",
+ "title": "Amending Section 12-905 of The Philadelphia Code, entitled \"Permits for Curb Loading Zones,\" to exempt businesses on streets with designated bicycle lanes from any fee for designation of a curb loading zone, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3710611&GUID=1D7D55A2-2E4B-4A1A-BAAD-8A00ADF68515&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18095000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6701944&GUID=CC802764-B50A-4520-BDC9-97D71C25EF4C"
+  },
+  {
+   "name": "CertifiedCopy18095000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7301806&GUID=FB11A4EB-FCC8-4C75-A733-459B37AF7BE1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-905"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-905 of The Philadelphia Code, entitled “Permits for Curb Loading Zones,” to exempt businesses on streets with designated bicycle lanes from any fee for designation of a curb loading zone, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Section 12-905 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 12-905. Permits for Curb Loading Zones.\n\n* * *\n\n(6) No fee shall be required for the designation of a curb loading zone in front of any public building, theater, school, church or hospital. {+Moreover, no fee shall be required for the designation of a curb loading zone in front of any business located on a street with a designated bicycle lane.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n______________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "3a89b8f02d4d6607be16ef5676f05e3f1364882cece758dd06a38719afb0c588"
+}

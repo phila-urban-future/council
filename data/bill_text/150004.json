@@ -1,0 +1,28 @@
+{
+ "file_number": "150004",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing parking regulations in the vicinity of: 45th street and Spruce street; Cedar avenue and 47th street; 34th street and Brandywine street; Farragut street and Walnut street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2141906&GUID=A47E8F6C-56F9-4E54-97DB-B65F9EC08F12&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15000400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3457966&GUID=569ADDA2-2E94-4867-BA1E-782BD0B1C7B9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of: 45th street and Spruce street; Cedar avenue and 47th street; 34th street and Brandywine street; Farragut street and Walnut street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n45th street, east side, Spruce street to Locust street.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#2\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nCedar avenue, both sides, 47th street to 48th street.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#2\n\r\n\n\r\n\nSECTION 3. The following parking regulation is hereby established:\n\r\n\n\r\n\n34th street, west side, Brandywine street to Spring Garden street.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 AM to 6:30 PM\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#3\n\r\n\n\r\n\nSECTION 4. The following parking regulation is hereby established:\n\r\n\n\r\n\nFarragut street, both sides, Walnut street to Locust street.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 AM to 10:00 PM\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#2\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "78d5c41baac4153b1a3e260822f245d8d3aecc6acadadc20218fd8e7a6fde6ea"
+}

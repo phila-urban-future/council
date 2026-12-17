@@ -1,0 +1,28 @@
+{
+ "file_number": "140937",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2014",
+ "title": "Establishing parking regulations in the vicinity of: Mt. Vernon street and 17th street; Thompson street and Frankford avenue; Wallace street and 22nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2071808&GUID=82BA8797-6B35-403F-98EE-5A0980772365&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14093700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3423333&GUID=9AFAF21E-9631-4C36-8278-08064436F785"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of: Mt. Vernon street and 17th street; Thompson street and Frankford avenue; Wallace street and 22nd street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nMt. Vernon street, north side, 17th street to 18th street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 2:00 A.M.\n\r\n\nMonday to Sunday\n\r\n\nExcept RPP #6\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nThompson street, both sides, Frankford avenue to Marlborough street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 2:00 A.M.\n\r\n\nMonday to Sunday\n\r\n\nExcept RPP #25\n\r\n\n\r\n\nSECTION 3. The following parking regulation is hereby established:\n\r\n\n\r\n\nWallace street, both sides, 22nd street to 21st street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nMonday to Sunday\n\r\n\nExcept RPP #6\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0ccfe4376d4e88b36206e7422f0434d32184c9959fb708fec53a04f1f1725556"
+}

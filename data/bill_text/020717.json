@@ -1,0 +1,32 @@
+{
+ "file_number": "020717",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by adding a new Section 19-1306 providing for a cap on tax increases; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226733&GUID=7123BF77-3BA8-464E-A036-DD8821AFA65B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02071700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199336&GUID=E74C84F3-02E1-4CEA-A31F-3E59E2D65E4D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1306"
+ ],
+ "sections_cited": [
+  "19-1301"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by adding a new Section 19-1306 providing for a cap on tax increases; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§19-1306. Cap on Tax Increases.+}\n\r\n\n\r\n\n{+(1) Notwithstanding the tax rate set forth in Section 19-1301 or any other law to the contrary, the tax levied on any real property for tax year 2003 shall not increase by greater than 15% above the prior year's tax levy, provided that the property is owned by the same person who owned the property at the time of the prior year's tax levy.+}\n\r\n\n\r\n\n{+(2) For tax year 2004 and thereafter, the tax levied on any real property shall equal the assessed value of a property as returned by the Board of Revision of Taxes during the year prior to the tax year.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective upon enactment of authorizing legislation by the General Assembly.\n\r\n\n\r\n\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "de028aec51f55974c1d45dc052b271dd4d07e3225d4d6f8434ea918308f995f8"
+}

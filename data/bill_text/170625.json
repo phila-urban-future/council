@@ -1,0 +1,32 @@
+{
+ "file_number": "170625",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by adding Subsection 17-510(b) providing for the oversight by the City Council Appropriations Committee of compliance with all Economic Opportunity Plans (\"EOP\") for the participation of minority and female workers, Minority-Owned Disadvantaged Business Enterprises, Female-Owned Disadvantaged Business Enterprises, and Disabled-Owned Disadvantaged Business Enterprises; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3085703&GUID=2ACDA5F6-A540-42BE-B646-3276CEAE2EE4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17062500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5273101&GUID=320E4008-B106-46D2-BCD8-06D18F12EF86"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-510"
+ ],
+ "sections_cited": [
+  "17-507"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 17 of The Philadelphia Code, entitled “Contracts and Procurement,” by adding Subsection 17-510(b) providing for the oversight by the City Council Appropriations Committee of compliance with all Economic Opportunity Plans (“EOP”) for the participation of minority and female workers, Minority-Owned Disadvantaged Business Enterprises, Female-Owned Disadvantaged Business Enterprises, and Disabled-Owned Disadvantaged Business Enterprises; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT.\n\n* * *\n\nCHAPTER 17-500. GOALS FOR THE PARTICIPATION OF DISADVANTAGED OWNED BUSINESS ENTERPRISES IN CITY CONTRACTS.\n\n* * *\n\n17-510. Enforcement.\n\n{+(a)+} The MBEC shall make such findings, recommendations and proposals to the Director of Finance as are necessary and appropriate to enforce this Chapter. If as a result of its monitoring activities, the MBEC determines that the goals and policies set forth in this Chapter, are not being met by any agency or by any person, the MBEC may recommend any or all of the following actions:\n\n(1) If the MBEC determines that a person under contract with the City has failed to comply with contractual provisions requiring DBE participation, the MBEC may recommend that the City exercise its legal remedies, including, if appropriate, the termination of the contract involved.\n\n(2) In the event that the MBEC determines that an agency is entering into contracts in a manner or at a rate which is unlikely to achieve the DBE participation goals developed in accordance with the procedures as set forth in this Chapter, the MBEC may request that the agency furnish to it a compliance plan setting forth in detail how contracts are proposed to be awarded prospectively to achieve the goals within the then current fiscal year.\n\n(3) If the MBEC concludes that a compliance plan submitted under subsection (2) above is unlikely to produce the DBE participation goals within the then current fiscal year, the MBEC may recommend that the agency revise its plan to provide additional opportunities for DBE participation. Such recommended revisions may include, but shall not be limited to the following:\n\n(a) assurances of stronger and better focused solicitation efforts to obtain more DBEs as potential sources of supply;\n\n(b) division of job or project requirements, when economically feasible, into tasks or quantities to permit participation of DBEs;\n\n(c) elimination of extended experience or capitalization requirements, when programmatically feasible, to permit participation of DBEs;\n\n(d) identification of specific proposed contracts as particularly attractive or appropriate for participation by DBEs, such identification to result from, and be coupled with, the efforts of subsections (a) through (c) above;\n\n(4) If the MBEC determines non-compliance with the timely payment requirements as set forth in § 17-507, the MBEC shall then recommend that the City exercise its legal remedies, including, if appropriate, the termination of the contract involved.\n\n{+(b) Oversight of the City Council Appropriations Committee. The City Council Appropriations Committee shall monitor compliance with all Economic Opportunity Plans (“EOP”) for the participation of minority and female workers, Minority-Owned Disadvantaged Business Enterprises, Female-Owned Disadvantaged Business Enterprises, and Disabled-Owned Disadvantaged Business Enterprises. The Committee may recommend to City Council the suspension of payments to contractors where it is not satisfied with the contractors performance under an EOP until such time as the Committee is satisfied that the contractor will comply with the EOP and recommends to City Council that it reinstate such payments. City Council shall take such actions by Resolution.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.",
+ "certified_version": "",
+ "sha256": "68cc407a383e7ed64275d5e464465c77c8204e98bf3b17f9036513a56fe98f81"
+}

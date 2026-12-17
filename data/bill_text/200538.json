@@ -1,0 +1,35 @@
+{
+ "file_number": "200538",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2020",
+ "title": "Amending Title 10 of The Philadelphia Code to create a new Chapter 10-2500, entitled “Less Lethal Devices,” to regulate the use of less lethal devices in specific situations; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4662485&GUID=6AE9B1E3-2082-430B-AE91-88BDCB9CE461&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20053800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8846456&GUID=9B6C0B0E-509E-4B7A-B788-3624810CAD48"
+  },
+  {
+   "name": "CertifiedCopy20053800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8911643&GUID=C38FBDC8-1D7E-4D82-B36F-07E883608D7C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-2501",
+  "10-2502"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 10 of The Philadelphia Code to create a new Chapter 10-2500, entitled “Less Lethal Devices,” to regulate the use of less lethal devices in specific situations; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\n* * *\n\n{+CHAPTER 10-2500. LESS LETHAL DEVICES+}\n\n{+§ 10-2501. Definitions.+}\n\n{+(1) Less Lethal. Any device designed to reduce the risk of causing fatal injury to the individual upon whom it is used, when compared to the use of firearms or other deadly force.+}\n\n{+(2) Chemical Weapons. Any type of device designed as Less Lethal, to be launched or thrown as a projectile, in order to cause injury or trauma to the intended target through the action of chemicals as an eye, throat, respiratory, and/or skin irritant, as a means of crowd control. The term specifically includes, but is not limited to, any item commonly referred to as or having similar effects to “tear gas.”+}\n\n{+(3) Kinetic Energy Munitions. Any type of device designed as Less Lethal, to be launched from any device as a projectile, in order to cause injury or trauma to the intended target as a means of crowd control or dispersal. The term specifically includes, but is not limited to, any item commonly referred to as rubber bullets.+}\n\n{+(4) First Amendment Activities. Any demonstrations, picketing, speechmaking, marching, holding vigils or religious services, and all other like forms of conduct that involve the communication or expression of views or grievances, engaged in by one or more persons.+}\n\n{+(5) Department. The Philadelphia Police Department.+}\n\n{+§ 10-2502. Less Lethal Device Policy.+}\n\n{+(1) The Department shall establish a written policy, or update any relevant existing policy, to prohibit the use of Chemical Weapons and Kinetic Energy Munitions by any member of the Department on any individual engaging in First Amendment Activities.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "15957ab7bc02018ff65d8a768dc8e5a153188ba04631b95c9b5d70c5d462f712"
+}

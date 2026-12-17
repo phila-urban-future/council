@@ -1,0 +1,32 @@
+{
+ "file_number": "060887",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2006",
+ "title": "Authorizing transfers in appropriations for Fiscal Year 2006 within the Aviation Fund from certain or all City offices, departments, boards and commissions to certain or all City offices, departments, boards and commissions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230960&GUID=CBE89878-D991-4537-BA64-02244939B7EC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06088700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195765&GUID=D1DFDE30-0DBC-4F9C-B68A-404D9EE98194"
+  },
+  {
+   "name": "CertifiedCopy06088700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195837&GUID=9803CA2B-5DEC-4E11-B49F-E468EEF5F602"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing transfers in appropriations for Fiscal Year 2006 within the Aviation Fund from certain or all City offices, departments, boards and commissions to certain or all City offices, departments, boards and commissions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Director of Finance is hereby authorized to make the following transfers in appropriations for Fiscal Year 2006 within the Aviation Fund.\n\r\n\n\r\n\n\r\n\nFROM:\n\r\n\n\r\n\n10.8 DIRECTOR OF FINANCE - INDEMNITIES\n\r\n\n\r\n\nContributions, Indemnities and Taxes $ 1,585,622\n\r\n\n\r\n\nTotal $ 1,585,622\n\r\n\n\r\n\n\r\n\nTotal \"FROM\" Section $ 1,585,622\n\r\n\n\r\n\n\r\n\nTO:\n\r\n\n\r\n\n10.7 DIRECTOR OF FINANCE - FRINGE BENEFITS\n\r\n\n\r\n\nPersonal Services - Employee Benefits $ 1,585,622\n\r\n\n\r\n\nTotal $ 1,585,622\n\r\n\n\r\n\n\r\n\nTotal \"TO\" Section $ 1,585,622\n\r\n\n\r\n\n\r\n\nSection 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "58f413e51966a893e8ff5569cec1c754a8959bb5c455c75c7f71e31d2d686adf"
+}

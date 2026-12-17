@@ -1,0 +1,32 @@
+{
+ "file_number": "040184",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/28/2004",
+ "title": "Amending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by adding a new Chapter 17-1200, entitled \"Foreign Outsourcing,\" prohibiting City service contracts under which the work is performed outside the United States, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227910&GUID=CEC5B757-2100-40E9-93D9-FD3438F494E2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04018400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195068&GUID=3730B53D-3472-41FB-9654-08F5A450CD5C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1201",
+  "17-1202",
+  "17-1203"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by adding a new Chapter 17-1200, entitled \"Foreign Outsourcing,\" prohibiting City service contracts under which the work is performed outside the United States, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 17 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 17. CONTRACTS AND PROCUREMENT.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 17-1200. FOREIGN OUTSOURCING.+}\n\r\n\n\r\n\n{+§17-1201. Foreign Outsourcing Prohibited. No work performed for the City pursuant to a service contract with any City department, board or commission may be performed, in whole or in part, in any location other than in the United States or any of its territories or possessions.+}\n\r\n\n\r\n\n{+§17-1202. Bids and Proposals. Every bid and every proposal for any City service contract shall contain a certification from the person or business submitting the bid or proposal that the person or business will not perform any work under the contract for the City in any location other than in the United States or any of its territories or possessions. Every City department, board or commission shall incorporate the foregoing certification into every City service contract, and shall provide in the contract that a failure to comply with the certification or the provisions of this Chapter shall constitute a material breach of the contract.+}\n\r\n\n\r\n\n{+§17-1203. Waiver. The Director of Finance, the Managing Director or, with respect to competitively bid contracts, the Procurement Commissioner, may waive or modify the provisions of this Chapter whenever compliance with this Chapter would make it impracticable for a City department, board or commission to perform a necessary function or service.+}\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "73d766dd0c3a181d78d3c5a5c3d83f0147324d608210c2dcc308570526d5dfa3"
+}

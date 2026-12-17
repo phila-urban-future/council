@@ -1,0 +1,28 @@
+{
+ "file_number": "000788",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/29/2001",
+ "title": "Authorizing the construction of sewers and appurtenant work in portions of Fulton street and Clymer street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225226&GUID=DBF4C0DB-0218-4752-AAA1-DDCE4D3FEC2F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00078800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198400&GUID=80F615FD-0DAE-47EF-A754-BA85D6731929"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of sewers and appurtenant work in portions of Fulton street and Clymer street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewers, in the following locations:\n\r\n\n\r\n\nFulton street from Twenty-third street to Twenty-fourth street\n\r\n\nClymer street from Twenty-third street to Grays Ferry avenue\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1b685a5fe727dbd3cdd34df7e58b95617ae92ac3769f8bd99d1a8b956d2cdda9"
+}

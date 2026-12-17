@@ -1,0 +1,32 @@
+{
+ "file_number": "190643",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2019",
+ "title": "Establishing parking regulations in the vicinity of: Larchwood street between S. 49th street and S. 46th street; Irving street and S. 53rd street; Upland street and S. 50th street; S. 51st street and Market street; S. 54th street between Cedar avenue and Catharine street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133856&GUID=59A9AA1E-26B7-472D-A7D4-6DF34725A11D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19064300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712147&GUID=2491898E-B63C-431C-B4D9-EEF26B9925F0"
+  },
+  {
+   "name": "CertifiedCopy19064300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7827833&GUID=5E9A6671-48C1-489B-95EA-B3A04ED1C7FA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Larchwood street between S. 49th street and S. 46th street; Irving street and S. 53rd street; Upland street and S. 50th street; S. 51st street and Market street; S. 54th street between Cedar avenue and Catharine street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nFour Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Friday\n\nExcept RPP# 2\n\nLarchwood street, both sides, S. 48th street to S. 49th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nFour Hour parking\n\n8:00 AM - 12:00 AM\n\nMonday - Friday\n\nExcept RPP #2\n\nLarchwood street, both sides, S. 46th street to S. 47th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 11:00 PM\n\nMonday - Saturday\n\nExcept RPP #2\n\nIrving street, north side, S. 53rd street to S. 54th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 9:00 PM\n\nMonday - Sunday\n\nExcept RPP#2\n\nUpland street, north side, S. 50th street to S. 51st street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 6:30 PM\n\nMonday - Friday\n\nExcept RPP #2/3\n\nS. 51st street, both sides, Market street to Chestnut street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #2\n\nS. 54th street, west side, Cedar avenue to Larchwood avenue.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #2\n\nS. 54th street, both sides, Cedar avenue to Catharine street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "95cfd46bbd8c238f712ead2261b8c9be7b00eac5ef184b72d3fdb1b1914f1266"
+}

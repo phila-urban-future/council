@@ -1,0 +1,28 @@
+{
+ "file_number": "230843",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Establishing parking regulations in the vicinity of: S. 64th Street and Woodland Avenue; Cormorant Place and 66th Street; 65th Street and Woodland Avenue; 58th Street and Woodland Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6420195&GUID=60A35584-BBF6-431A-B3F8-71EA9706224D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy23084300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12542653&GUID=0B80682A-7371-487E-B941-D677ACBDBF5C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: S. 64th Street and Woodland Avenue; Cormorant Place and 66th Street; 65th Street and Woodland Avenue; 58th Street and Woodland Avenue.\n\nBody\n\nSection 1. The following parking regulation is hereby established.\n\nOne Hour Parking\n\n8:00AM - 9:30PM\n\nMonday - Saturday\n\nExcept RPP#31\n\nS. 64th Street, both sides, Woodland Avenue to Greenway Avenue.\n\nSection 2. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n5:00PM - 9:00AM\n\nMonday - Sunday\n\nExcept RPP #31\n\nCormorant Place, both sides, 66th Street to cul-de-sac\n\nSection 3. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n8:00AM - 8:00PM\n\nMonday - Saturday\n\nExcept RPP #31\n\n65th Street, both sides, Woodland Avenue to Greenway Avenue\n\nSection 4. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n8:00AM - 12:00AM\n\nMonday - Saturday\n\nExcept RPP #2/31\n\n58th Street, east side, Woodland Avenue to Greenway Avenue\n\nEnd",
+ "certified_version": "0",
+ "sha256": "dabf81f17281c17cc7111bf40c488d0d698cbdc23fcec6986d3403a843a713ae"
+}

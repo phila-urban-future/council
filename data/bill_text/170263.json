@@ -1,0 +1,34 @@
+{
+ "file_number": "170263",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/20/2017",
+ "title": "Authorizing the Commissioner of Public Property to acquire from the Philadelphia Authority for Industrial Development certain land along the Schuylkill River in the vicinity of 49th Street and Botanic Avenue, and making the property part of Schuylkill River Park, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2988730&GUID=0FBD2096-E505-4307-8E92-FFBBE20F12CE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "170263 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5026942&GUID=98C41985-1658-47F5-9B54-90CAA3665367"
+  },
+  {
+   "name": "CertifiedCopy17026300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5132760&GUID=6D07848E-B6D0-4485-931D-542442A12C86"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "15-201"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property to acquire from the Philadelphia Authority for Industrial Development certain land along the Schuylkill River in the vicinity of 49th Street and Botanic Avenue, and making the property part of Schuylkill River Park, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The Commissioner of Public Property is hereby authorized to acquire from the Philadelphia Authority for Industrial Development (PAID) certain land along the Schuylkill River in the vicinity of 49th Street and Botanic Avenue, as generally depicted in the attached Exhibit “A.”\n\nSECTION 2. Upon title to the Property vesting in the City, the Property shall, by operation of this Section 2, be incorporated into Schuylkill River Park, and shall likewise be a part of the Fairmount Park System, consistent with Section 15-201 of The Philadelphia Code.\n\nSECTION 3. The City Solicitor is hereby authorized to impose such terms and conditions on the transaction authorized by this Ordinance as the City Solicitor deems necessary and proper to protect the interests of the City, and to carry out the purposes of this Ordinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1176338913d879d1d5e8bedf3829ebe9e1ce3cf0812df975b5628488398751fa"
+}

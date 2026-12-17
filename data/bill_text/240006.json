@@ -1,0 +1,30 @@
+{
+ "file_number": "240006",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 9-600 (“Service and Other Businesses”) of The Philadelphia Code to add requirements that retail customer parking lots maintain video surveillance of parking areas, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6496642&GUID=D986D198-8C7C-4833-B60C-A65339FB0FCE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24000600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12627780&GUID=B08988D5-CF96-498B-9006-348C8095A3DA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-601"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-600 (“Service and Other Businesses”) of The Philadelphia Code to add requirements that retail customer parking lots maintain video surveillance of parking areas, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n§ 9-601. Garages, Parking Lots, Sales Lots and Sales Showrooms.\n\n(1) General Provisions.\n\n(a) Definitions. In this Section the following definitions apply:\n\n* * *\n\n{+(.8) Retail Customer Parking Lot. Any outdoor area or space, or any building or other structure, in which motor vehicles may be parked, stored, housed or kept, and which is reserved for use by customers of a retail establishment that does business under the same trade name as used by ten (10) or more other establishments (whether such other establishments are located in the City or elsewhere and regardless of the type of ownership of each individual establishment).+}\n\n* * *\n\n{+(9) Video Surveillance Requirement.+}\n\n{+(a) A retail customer parking lot must maintain video surveillance of the parking area which satisfies all the following requirements:+}\n\n{+(.1) Visual coverage of at least 80 percent of the area where motor vehicles may be parked;+}\n\n{+(.2) Minimum video resolution of 1280x720 pixels (700 P);+}\n\n{+(.3) Infrared imaging to enable nighttime recording; and+}\n\n{+(.4) Vandal-resistant cameras.+}\n\n{+(b) Video footage collected pursuant to Subsection (9)(a) must be retained by the public parking lot, public garage, or customer parking lot for a minimum of thirty (30) days and must be made available to law enforcement upon request, as consistent with applicable law.+}\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "263dbb5038806cb9d03dfd862014aaef438e222578e2684c045860877acd5dd3"
+}

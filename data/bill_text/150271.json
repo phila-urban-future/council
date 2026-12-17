@@ -1,0 +1,28 @@
+{
+ "file_number": "150271",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Establishing parking regulations in the vicinity of: St. Albans street and 21st street; Packer avenue and 15th street; Emily street and 16th street; Hicks street and Shunk street; Carlisle street and Wolf street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259781&GUID=48C0294B-7B5C-41AD-B33F-AAFFFB20FC7E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15027100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4185623&GUID=1EC0F6FA-7D35-4A83-8A0A-FE7CF7A002E3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: St. Albans street and 21st street; Packer avenue and 15th street; Emily street and 16th street; Hicks street and Shunk street; Carlisle street and Wolf street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nSt. Albans street, south side, 21st street to 22nd street.\n\nTwo_Hour Parking\n\n8:00 A.M. to 6:30 P.M.\n\nExcept Saturday and Sunday\n\nExcept RPP#1\n\nSECTION 2. The following parking regulation is hereby established:\n\nPacker avenue, north side, 15th street to 16th street.\n\nTwo-Hour Parking\n\n8:00 A.M. to Midnight\n\nMonday – Sunday\n\nExcept RPP#28\n\nSECTION 3. The following parking regulation is hereby established:\n\nEmily street, north side, 16th street to 15th street.\n\nTwo_Hour Parking\n\n8:00 A.M. to 8:00 P.M.\n\nExcept Saturday and Sunday\n\nExcept #27\n\nSECTION 4. The following parking regulation is hereby established:\n\nHicks street, east side, Shunk street to Oregon avenue.\n\nTwo_Hour Parking\n\n8:00 A.M. to 6:30 P.M.\n\nExcept Saturday and Sunday\n\nExcept #27\n\nSECTION 5. The following parking regulation is hereby established:\n\nCarlisle street, west side, Wolf street to Ritner street.\n\nTwo_Hour Parking\n\n8:00 A.M. to 6:30 P.M.\n\nExcept Saturday and Sunday\n\nExcept #27\n\nEnd",
+ "certified_version": "",
+ "sha256": "f5d4ddb814d906fa2e1ca216f24da259213f268a6df60a2fc9eda8e630a67756"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "000336",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by adding the definition of \"information technology company\" and by excluding from the definition of receipts, any receipts from the specific business conducted by an information technology company, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224820&GUID=B4BA4A39-D4E1-45A7-B4F4-069BCC48798B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00033600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198261&GUID=C68BA8C9-136F-40F0-A844-7EDE5FB16627"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2601"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by adding the definition of \"information technology company\" and by excluding from the definition of receipts, any receipts from the specific business conducted by an information technology company, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\n§19-2601. Definitions.\n\n* * *\n\n{+Information Technology Company. A person whose business is categorized as electronic data processing services (NAIC 5142 and 51421), computer systems design and related services (NAIC 5415, 54151, and 541512), custom computer programming services (NAIC 541511), computer facilities management services (NAIC 541513), and on-line information services (NAIC 514191), as set forth in the North American Industry Classification System, 1997 (\"NAIC\") codes established by the Office of Management and Budget, Executive Office of the President.+}\n\n* * *\n\nReceipts. Cash, credits, property of any kind or nature, received from conducting any business or by reason of any sale made, including resale of goods, wares or merchandise taken by a dealer as a trade-in or as part payment for other goods, wares or merchandise or services rendered or commercial or business transactions, without deduction therefrom on account of the cost of property sold, materials used, labor, service or other cost, interest or discount paid or any other expense. For the purpose of determining receipts from the business of insurance, such receipts shall mean those from premiums received from risks within the city of the first class, whether by mutual or stock companies, domestic or foreign, without any deductions therefrom for any cost or expenses whatsoever; except, premiums shall not include return premiums, dividends paid or credited to policyholders, if such dividends are in the nature of an adjustment of the premiums charged, and premiums received for reinsurance. Receipts from a person engaged in the business of insurance shall also include receipts from rental real estate situated in cities of the first class, but shall not include interest, dividend and capital gain receipts. Nothing in this definition shall preclude taxation of other nonpremium business receipts of persons engaged in the business of insurance. Receipts of any business shall exclude:\n\n* * *\n\n{+(11) For the tax year 2001 through and including tax year 2006, any receipts, or a portion of receipt, from the specific business conducted by an information technology company.+}\n\nSECTION 2. Effective Date. This Ordinance shall take effect on July 1, 2000.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7ee3b50666fa17ff41266a766f5ad07076b4f96047ff5426d1c7e41ee5d9b339"
+}

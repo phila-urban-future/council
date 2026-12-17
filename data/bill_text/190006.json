@@ -1,0 +1,31 @@
+{
+ "file_number": "190006",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/7/2019",
+ "title": "Authorizing transfers in appropriations for Fiscal Year 2019 from the General Fund, certain or all City offices, departments, boards and commissions, the Grants Revenue Fund, certain or all City offices, departments, boards and commissions to the General Fund, certain or all City offices, departments, boards and commissions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3847147&GUID=36FF0112-D87C-4D6B-9521-8F70CEEA027D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 19000601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7066512&GUID=2806C958-1BF6-4765-B266-AB636D5148FB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing transfers in appropriations for Fiscal Year 2019 from the General Fund, certain or all City offices, departments, boards and commissions, the Grants Revenue Fund, certain or all City offices, departments, boards and commissions to the General Fund, certain or all City offices, departments, boards and commissions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Director of Finance is hereby authorized to make the following transfers in appropriations for Fiscal Year 2019 within the General Fund, and from the Grants Revenue Fund to the General Fund.\n\nFROM: GENERAL FUND\n\n2.65 THE SHERIFF\n\nPurchase of Services $ 210,750\n\nTotal $ 210,750\n\nTotal “FROM” General Fund $ 210,750\n\nFROM: GRANTS REVENUE FUND\n\n9.16 THE DIRECTOR OF FINANCE - PROVISION FOR OTHER GRANTS\n\nAdvances and Other Miscellaneous Payments $ 4,369,337\n\nTotal $ 4,369,337\n\nTotal “FROM” Grants Revenue Fund $ 4,369,337\n\nTotal “FROM” Section $ 4,580,087\n\nTO: GENERAL FUND\n\n2.15 THE MANAGING DIRECTOR\n\nPurchase of Services $ 1,250,000\n\nMaterials, Supplies and Equipment 132,337\n\nTotal $ 1,382,337\n\n2.19 THE POLICE DEPARTMENT\n\nPurchase of Services $ 347,000\n\nMaterials, Supplies and Equipment 368,000\n\nTotal $ 715,000\n\n2.24 THE DEPARTMENT OF PARKS AND RECREATION\n\nPurchase of Services $ 72,000\n\nTotal $ 72,000\n\n2.30 THE DEPARTMENT OF HUMAN SERVICES - OFFICE OF HOMELESS SERVICES\n\nPurchase of Services $ 2,000,000\n\nTotal $ 2,000,000\n\n2.50 THE DIRECTOR OF COMMERCE\n\nPurchase of Services $ 200,000\n\nTotal $ 200,000\n\n2.65 THE SHERIFF\n\nMaterials, Supplies and Equipment $ 210,750\n\nTotal $ 210,750\n\nTotal “TO” General Fund $ 4,580,087\n\nTotal “TO” Section $ 4,580,087\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "34f129a6f8fd5dcf15040f6b2a2383b4a1390115f17ca2528368e7d895cac430"
+}

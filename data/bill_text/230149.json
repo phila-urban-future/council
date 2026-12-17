@@ -1,0 +1,37 @@
+{
+ "file_number": "230149",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2023",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” by revising certain tax rates, under certain terms and conditions.”",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048731&GUID=CA5466AC-598C-4914-BB20-63134DC49C30&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 23014901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12082665&GUID=F2EA0B7E-37EB-47B4-B228-B26D900D4D62"
+  },
+  {
+   "name": "CertifiedCopy23014901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12117065&GUID=BE1970F7-49FC-46BE-920B-BD7BF9B662BF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” by revising certain tax rates, under certain terms and conditions.”\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES\n\n* * *\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (\"Receipts rate in mills\"), and an annual tax on net income at the percentage rate shown in the third column (\"Net income rate %\"), except that a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column:\n\nTax year(s)\n\nReceipts rate in mills\n\nNet income rate %\n\n* * *\n\n2021\n\n1.415 mills\n\n6.20%\n\n2022\n\n1.415 mills\n\n5.99%\n\n2023 and thereafter\n\n1.415 mills\n\n[5.99%] {+5.81%+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "76972d4e82e41eb5d17a0c96923d47e9fd295275c4add0b07ade3c773592d2e2"
+}

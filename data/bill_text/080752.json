@@ -1,0 +1,30 @@
+{
+ "file_number": "080752",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by amending Section 10-818, entitled \"Firearms in Public Places,\" by creating mandatory penalties for the illegal public carrying of firearms in the City of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232968&GUID=0A19F1F2-A05E-4B97-AA4F-855B74860AA6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08075200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197488&GUID=3E42C1E3-3BFE-43C0-A2FF-9C6714980795"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-818"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by amending Section 10-818, entitled \"Firearms in Public Places,\" by creating mandatory penalties for the illegal public carrying of firearms in the City of Philadelphia.\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Chapter 10-800 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 10-800. SAFETY.\n\n* * *\n\n§ 10-818. Firearms in Public Places.\n\n(1) Definition.\n\nFirearms. \"Firearms\" means any revolver, pistol, rifle, shotgun or other weapon capable of propelling a projectile by means of an explosive material or charge.\n\n(2) Prohibited Conduct. No person shall carry a firearm upon the public streets or upon any public property at any time unless that person is:\n\n(a) licensed by the Commonwealth of Pennsylvania to carry a firearm or licensed to hunt;\n\n(b) actively engaged in a defense of his life or property from imminent peril or threat; or\n\n(c) a police officer or member of the State or Federal militia on active duty.\n\n(3) Penalty. The penalty for violation of this Section shall be a fine of not less than three hundred (300) dollars and imprisonment of not less than ninety days.\na) The penalty for any initial violation of any Section of this Chapter is a fine of nineteen hundred dollars ($1,900) for each violation committed during calendar year 2008; and two thousand dollars ($2,000) for each violation committed thereafter.\n\nb) The penalty for any subsequent violation shall be the same as in section (3)(a) and imprisonment of not less than 90 days.\n\nc) Any person in violation of this Section while operating a vehicle, whether or not the firearm in his or her direct possession, may be subject to immediate confiscation of said vehicle by the Police Department, regardless of ownership.\n\nd) Except as otherwise set forth in code, the procedures set forth in Chapter 12-2400 shall apply to the seizure or immobilization of a vehicle pursuant to this Section.\n\n___________________________________\nExplanation:\n\nStrikethrough indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "225b30830e8fff844393e0591fd14b3762d7b22ae593b438ee66769114eb8178"
+}

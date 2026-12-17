@@ -1,0 +1,36 @@
+{
+ "file_number": "030001",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing and directing the Department of Human Services, or such other office as the Mayor may designate, to provide emergency shelter to all homeless persons in the City, along with social, medical, and educational services designed to enable such persons to acquire and retain permanent housing; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226858&GUID=78E8074B-F922-4858-8FED-9B9A54ABCEEA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03000100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199346&GUID=83D951ED-5717-4216-A3DD-F1E5FA6B5380"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-901",
+  "6-902",
+  "6-903",
+  "6-904",
+  "6-905"
+ ],
+ "sections_cited": [
+  "8-407"
+ ],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing and directing the Department of Human Services, or such other office as the Mayor may designate, to provide emergency shelter to all homeless persons in the City, along with social, medical, and educational services designed to enable such persons to acquire and retain permanent housing; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code, entitled \"Health Code\" is hereby amended to add a new Chapter 6-900 entitled \"Services to Homeless Persons,” to read as follows:\n\n{+CHAPTER 6-900. SERVICES TO HOMELESS PERSONS.+}\n\n{+§6-901. Definitions. In this Chapter the following definitions shall apply:+}\n\n{+(1) Department. The Department of Human Services, or such other Department, Office, Board or Commission that the Mayor may from time to time designate to operate the program set forth in this Chapter.+}\n\n{+(2) Homeless Person. A person who has no residence in which he or she is legally entitled to reside, or who has a reasonable fear for his or her physical or emotional safety upon return to his or her place of legal residence.+}\n\n{+(3) Emergency Shelter. A structure for temporarily housing Homeless Persons that provides security against the elements, and is managed in a way that keeps its living quarters clean, safe, sanitary and otherwise fit for human habitation.+}\n\n{+§6-902. Department Shelter System. The Department of Human Services, or such other office as the Mayor may designate, shall provide for the establishment, operation and maintenance of Emergency Shelters in sufficient numbers to provide appropriate temporary shelter against the elements for all Homeless Persons in Philadelphia.+}\n\n{+§6-903. Availability of Shelter. An individual shall be offered a space in an Emergency Shelter upon his or her statement that he or she is a Homeless Person in need of Emergency Shelter. Parents and their children shall be assigned to Emergency Shelters designed to meet their special needs, including periods of privacy for the family unit.+}\n\n{+§6-904. Provision of Case Management Services. The Department shall provide case management services to all Homeless Persons residing in Emergency or Intermediate Shelters tailored to the needs of each such Person, with priority given to parents and their children. Such case management services shall include, where appropriate, but not necessarily be limited to, mental and physical health diagnosis and treatment, addiction counseling, help in applying for available food, housing and financial assistance, and help in retrieving and completing important government forms and records. In addition, an individual long-term social services plan shall be developed with, and for, each Homeless Person which shall set forth a strategy to help such Person find permanent housing, along with the educational, financial, medical and other resources needed to retain such housing.+}\n\n{+§6-905. Rules and Regulations. The Department shall enact such regulations consistent with this Chapter as may be necessary and appropriate in the performance of its duties hereunder, in accordance with the procedures set forth in Section 8-407 of the Philadelphia Home Rule Charter.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n____________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "27f692c001ed7c403690ff39562901154c820623ca4d404e50faf80d2b2f1731"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "090165",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-2602 of The Philadelphia Code, which requires every person engaging in businesses within the City of Philadelphia to obtain a business privilege license, by authorizing duly designated employees of the Philadelphia Parking Authority (\"Authority\") to assist in the enforcement of that Section by inspecting businesses to see if the required license has been obtained, and reporting the results of such inspections to the Department of Licenses and Inspections for further action, and delegating to the Authority the power to carry out such function, all under certain terms and con",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233351&GUID=E90476F3-8888-4BDA-AD75-472E44342069&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09016500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197781&GUID=F4F15166-653B-4D60-8420-429FBDE76E58"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2602"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-2602 of The Philadelphia Code, which requires every person engaging in businesses within the City of Philadelphia to obtain a business privilege license, by authorizing duly designated employees of the Philadelphia Parking Authority (“Authority”) to assist in the enforcement of that Section by inspecting businesses to see if the required license has been obtained, and reporting the results of such inspections to the Department of Licenses and Inspections for further action, and delegating to the Authority the power to carry out such function, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-2602 of The Philadelphia Code is hereby amended to read as follows:\n\n§19-2602. Licenses.\n\n(1) Every person desiring to engage in or to continue to engage in any business within the City of Philadelphia shall, whether or not such person maintains a place of business in the City, prior to engaging in such business, procure a business privilege license from the Department of Licenses and Inspections.\n\n* * *\n\n(6) Cease Operations Orders.\n\n(a) Whenever business is being conducted in or on any premises without a required business privilege license, the Department of Licenses and Inspections (\"Department\") may issue a Cease Operations Order directing that business activity cease immediately until the required license is obtained.\n\n* * *\n\n{+(.4) Employees of the Philadelphia Parking Authority (“Authority”) who are duly designated by the Authority to take such action are hereby authorized to aid in the enforcement of this Section by visiting premises at which business is being conducted and requesting a copy of the business privilege license for such business. Authority employees shall provide written reports to the Department listing the premises visited and whether or not a business privilege license was produced, but shall take no further action in the matter. Before issuing any Cease Operations Order under this Section, the Department shall conduct its own inspection to determine if business is being conducted without the required license. The City hereby delegates to the Authority the power to carry out the functions set forth in this subsection.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect upon the enactment of authorizing legislation by the General Assembly.\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c4dfaab2da6b374554a47bc8abba035f7203ea76d7009f93e77d879e0e24af6f"
+}

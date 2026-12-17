@@ -1,0 +1,31 @@
+{
+ "file_number": "000724",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/20/2000",
+ "title": "Amending an Ordinance approved April 11, 2000 (Bill No. 000004) relating to the Fiscal 2001 Capital Budget by adding a project and an amount in the Department of Public Property.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225162&GUID=7990C7BA-C174-48ED-BE2D-7D63A44965BA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00072401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198386&GUID=26151545-659E-4588-9CE4-3DB7E7D507BF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending an Ordinance approved April 11, 2000 (Bill No. 000004) relating to the Fiscal 2001 Capital Budget by adding a project and an amount in the Department of Public Property.\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Ordinance approved April 11, 2000 (Bill No. 000004) relating to the Fiscal 2001 Capital Budget is hereby amended by adding a project and an amount in the Department of Public Property as follows:\n\r\n\n\r\n\nDEPARTMENT OF PUBLIC PROPERTY\n\r\n\n\r\n\nBy adding under the category Buildings and Facilities a project, Line 93H, Sports Complex - Land Acquisition in the amount of one hundred million ($100,000,000) dollars in the column labeled 2001 from Other Governments / Agencies.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "85d67a6c76f8a66381452bb0033991bfa45f1bb7b33c754864655516c247d0fa"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "100219",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/13/2010",
+ "title": "Establishing a one-way regulation on East Duval Street, from Lowber Street to Mansfield Avenue, westbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234361&GUID=F2BA8D53-A84D-4FC0-A34A-684B75E735B6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10021900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201250&GUID=08853980-6B1F-4C35-9968-1D4D3BCFE8EA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on East Duval Street, from Lowber Street to Mansfield Avenue, westbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nEast Duval Street, from Lowber Street to Mansfield Avenue, westbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "e3a84800763f902fdc35be67a4eaf8d7d163fff17191f414ff48a8eb0ba23325"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "250099",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/19/2026",
+ "title": "Establishing a two-way regulation on Dupont Street, from the westernmost portion of Baker Street to Smick Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7137946&GUID=76EE1024-1418-490B-8CC0-D8288C3D2B20&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25009900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13773953&GUID=4ABA0F00-DA16-411A-9660-3EF979C0A1B2"
+  },
+  {
+   "name": "CertifiedCopy25009900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16199849&GUID=4085AC80-545E-4E5C-A47E-10780F9654ED"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a two-way regulation on Dupont Street, from the westernmost portion of Baker Street to Smick Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following two-way regulation is hereby established:\n\nDupont Street, from the westernmost portion of Baker Street to Smick Street.\n\nSECTION 2. This Ordinance shall take effect immediately.",
+ "certified_version": "0",
+ "sha256": "e9e797e1e808f335f9f67a66852582d45ceef447af2579609902816ca258a003"
+}

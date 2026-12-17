@@ -1,0 +1,36 @@
+{
+ "file_number": "250073",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/6/2025",
+ "title": "To amend Bill No. 240181 (approved June 14, 2024), entitled “An Ordinance To adopt a Fiscal 2025 Capital Budget,” by revising various appropriation amounts and totals, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7131049&GUID=EBE3FD8E-2340-42A7-BB33-612CE3F4F7D5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25007300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13756381&GUID=CCFE826D-0151-4067-A7A9-FE79C2EC6646"
+  },
+  {
+   "name": "L250073 - Exhibit Amendment FY25-30 Capital Budget",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13756824&GUID=DDC4424B-559E-4E58-AE98-27ACEBB8FB33"
+  },
+  {
+   "name": "CertifiedCopy25007300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13916754&GUID=D44E8F75-3127-47A3-AEDE-89E4C4E85643"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 3,
+ "italic_runs": 1,
+ "strike_runs": 3,
+ "markup": "Title\n\nTo amend Bill No. 240181 (approved June 14, 2024), entitled “An Ordinance To adopt a Fiscal 2025 Capital Budget,” by revising various appropriation amounts and totals, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSection 1. Section 1 of Bill No, 240181 (approved June 14, 2024) is hereby amended as follows (deletions in [-Strikethrough -]and additions in Bold):\n\nSECTION 1. A Capital Budget for the Fiscal Year 2025, totaling [-five billion, four hundred sixty one million, eight hundred three thousand dollars ($5,461,803,000)-] five billion, four hundred sixty eight million, four hundred seven thousand dollars ($5,468,407,000), is hereby adopted as set forth in the attached Exhibit “A.”\n\nSection 2. The existing pages of Exhibit “A” to Bill No. 240181 are amended as shown on the pages attached hereto, with deletions in [-Strikethrough -]and additions in Bold.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "225991eec7b37845db7a3effc88810642c7ab7eda325a8b76fb36806cb17b31b"
+}

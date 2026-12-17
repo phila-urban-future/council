@@ -1,0 +1,40 @@
+{
+ "file_number": "220660",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2022",
+ "title": "Amending Bill No. 210284, entitled “An Ordinance Amending Chapter 19-2600 of The Philadelphia Code, entitled ‘Business Income and Receipts Taxes,’ by revising certain tax rates, under certain terms and conditions,” to fix a mistake in identifying the tax year to which a tax reduction applies, so that the tax reduction applies in FY2023, all under certain conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5843382&GUID=13866A0B-53C7-4291-BC33-9D1B8BBA1CD1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L220660 - Exhibit Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11244055&GUID=C60C70FB-F0FE-4B04-A897-5C96CC721E39"
+  },
+  {
+   "name": "Bill No. 22066000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11250783&GUID=95898826-C2A0-4D6F-BE4A-FA0B922B872C"
+  },
+  {
+   "name": "CertifiedCopy22066000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11456897&GUID=93FACE9B-F4C9-449F-9267-D0B75A109F98"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [
+  "2-302"
+ ],
+ "n_additions": 4,
+ "n_deletions": 5,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Bill No. 210284, entitled “An Ordinance Amending Chapter 19-2600 of The Philadelphia Code, entitled ‘Business Income and Receipts Taxes,’ by revising certain tax rates, under certain terms and conditions,” to fix a mistake in identifying the tax year to which a tax reduction applies, so that the tax reduction applies in FY2023, all under certain conditions.\n\nBody\n\nWhereas, as adopted into law, Bill No. 210284, approved June 27, 2022, reduced the net income tax rate for Business Income and Receipts Taxes (“BIRT”) for tax year 2023 and thereafter;\n\nWhereas, Council intended to make the reduction in the net income tax rate applicable to tax year 2022, such that the reduction in taxes would be meaningful within the FY2023 budget cycle (i.e., with respect to BIRT taxes that will be paid on or before June 30, 2023);\n\nWhereas, the City Administration plainly understood that Council was intending in Bill No. 210284 to reduce the BIRT net income tax rate for tax year 2022, as reflected in contemporaneous conversations between the Administration and Council;\n\nWhereas, most significantly in this regard, the Administration utilized the reduced tax rate of 5.99% for the Net Income portion of the BIRT when it calculated the City’s anticipated revenues when determining that the City’s operating budget for FY2023 that was passed by Council and approved by the Mayor (Bill No. 220286, approved June 27, 2022) was balanced, as required under Section 2-302 of the Home Rule Charter; and\n\nWhereas, the fact that the Administration used the reduced tax rate for that purpose is reflected in the document attached hereto as Exhibit “A” that was submitted to the Pennsylvania Intergovernmental Cooperation Authority on June 30, 2022, as part of the City’s demonstration to PICA that it had adopted a balanced budget for FY 2023; now, therefore,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Section 1 of Bill No. 210284, entitled “An Ordinance Amending Chapter 19-2600 of The Philadelphia Code, entitled ‘Business Income and Receipts Taxes,’ by revising certain tax rates, under certain terms and conditions,” is hereby amended to read as follows (additions in Bold):\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES\n\n* * *\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (\"Receipts rate in mills\"), and an annual tax on net income at the percentage rate shown in the third column (\"Net income rate %\"), except that a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column:\n\nTax year(s)\n\nReceipts rate in mills\n\nNet income rate %\n\n* * *\n\n2021\n\n1.415 mills\n\n6.20%\n\n2022\n\n1.415 mills\n\n[6.20%] {+5.99%+}\n\n2023 {+and thereafter+}\n\n1.415 mills\n\n[6.15%] {+5.99%+}\n\n[2024 and thereafter]\n\n[1.415 mills]\n\n[6.10%]\n\n* * *\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d2e45c7cef50b7aba92fabd55259a47d0cbeafbb2920be7c8fead85d8ae3016a"
+}

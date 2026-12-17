@@ -1,0 +1,32 @@
+{
+ "file_number": "160009",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/25/2016",
+ "title": "Authorizing the Managing Director to contract with the Support Center for Child Advocates for the provision of professional services to the City for representing children in certain legal matters, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2554759&GUID=1C91A598-3EEB-426E-8464-7C9D46507F91&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16000900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4282844&GUID=F583C20B-395F-4F92-88D5-A2E474B59557"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1402",
+  "17-2102",
+  "8-200"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Managing Director to contract with the Support Center for Child Advocates for the provision of professional services to the City for representing children in certain legal matters, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to the authority provided to City Council under Sections 8-200(3) and 2-309(6) of the Home Rule Charter and § 17-2102 of The Philadelphia Code, the Managing Director is hereby authorized to contract with the Support Center for Child Advocates to provide legal and related services, through June 30, 2017, to children in dependency or other proceedings, including when the Defender Association of Philadelphia or other provider is unable to provide such representation due to the existence of a conflict of interest. Such contract shall be exempt from the provisions of § 17-1402(1)(a), (c), and (g) of the Code, and any disclosures required by § 17-1402(1)(b) need not be filed until fourteen (14) days after the contract is executed.\n\nSECTION 2. The authority granted by Section 1 shall be subject to the service provider’s agreement to abide by the Rules of Professional Responsibility concerning representation of persons when conflicts of interest exist.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3efa5149ee550eeb2dc75582919db1cf10696c84c9bbc70a48d82bcad5ee2e03"
+}

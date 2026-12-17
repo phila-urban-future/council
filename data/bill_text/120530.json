@@ -1,0 +1,28 @@
+{
+ "file_number": "120530",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2012",
+ "title": "Establishing a parking regulation on Kater street, south side, 17th street to 16th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236506&GUID=8D0A4B7C-6874-46E5-8F2E-6CB8D1C5849B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12053000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203226&GUID=598B87EF-E5DA-4D64-BD82-D3B2A9B57EA0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Kater street, south side, 17th street to 16th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept #1\n\r\n\n\r\n\n\r\n\nKater street, south side, 17th street to 16th street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d7c66390c04ccf4f43d41937372144c77b349d8c42de7af8dbd20249a77351a8"
+}

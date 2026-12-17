@@ -1,0 +1,28 @@
+{
+ "file_number": "010276",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "12/31/2003",
+ "title": "Establishing a parking regulation on Aspen street, north side, Twenty-second street to Croskey street, Aspen street, south side, Twenty-second street to a point 200 feet west of Twenty-second street, Aspen street, south side, Twenty-third street to a point 150 feet east of Twenty-third street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225531&GUID=8A3A8ED3-7D40-440E-93C8-AFF83741E316&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01027600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199228&GUID=5C857F89-9873-4570-AB98-5DF732F6AA3A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Aspen street, north side, Twenty-second street to Croskey street, Aspen street, south side, Twenty-second street to a point 200 feet west of Twenty-second street, Aspen street, south side, Twenty-third street to a point 150 feet east of Twenty-third street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nONE-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nAspen street, north side, Twenty-second street to Croskey street, Aspen street, south side, Twenty-second street to a point 200 feet west of Twenty-second street.\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nAspen street, south side, Twenty-third street to a point 150 feet east of Twenty-third street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "465df374e7301a94a29625ba6b87378d01483ede71802c4edb2476c62040833c"
+}

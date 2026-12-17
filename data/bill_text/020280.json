@@ -1,0 +1,28 @@
+{
+ "file_number": "020280",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Approving the sale of a certain lot or piece of City-owned ground, with the buildings and improvements thereon erected, if any, situate 2150-54 Chelten avenue in the City of Philadelphia, and authorizing the Commissioner of Public Property to execute and deliver a deed to the purchaser, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226296&GUID=35A9E232-F8AA-4476-8147-7A673911906F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02028000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199291&GUID=361661D6-0B7C-4F35-B753-B8F90DD338CB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nApproving the sale of a certain lot or piece of City-owned ground, with the buildings and improvements thereon erected, if any, situate 2150-54 Chelten avenue in the City of Philadelphia, and authorizing the Commissioner of Public Property to execute and deliver a deed to the purchaser, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to sell the lot or piece of City-owned ground, with the buildings and improvements thereon erected, if any, known as 2150-54 Chelten avenue for the sum of eighteen thousand dollars ($18,000.00). Final settlement shall be made by the purchaser within one hundred eighty (180) days of approval of this Ordinance. The Commissioner of Public Property is authorized to pay out of the proceeds, at settlement, the cost of the appraisal.\n\r\n\n\r\n\nSECTION 2. The Commissioner of Public Property is hereby authorized to execute and deliver a deed for the said property, upon compliance by the purchaser with the conditions of this Ordinance.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f7957c62b98e0de2353df588b88f563b4b6a5f9feaf54e58d896941ce0858112"
+}

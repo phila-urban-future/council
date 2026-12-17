@@ -1,0 +1,32 @@
+{
+ "file_number": "240862",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "10/10/2024",
+ "title": "Calling on the Pennsylvania General Assembly to pass legislation prohibiting the use and sale of software that use algorithms to anti-competitively set rental rates, fees, and occupancy levels.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6876887&GUID=C14510FA-FDC9-4D1D-B6B0-AD1B798A7A6B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 24086200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13376413&GUID=63DC5137-75BD-4C5D-9071-EEADACDB7324"
+  },
+  {
+   "name": "Signature24086200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13376414&GUID=D77540EA-82D4-4278-B069-EABFE440F347"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nCalling on the Pennsylvania General Assembly to pass legislation prohibiting the use and sale of software that use algorithms to anti-competitively set rental rates, fees, and occupancy levels.\n\nBody\n\nWHEREAS, The City of Philadelphia is committed to ensuring equitable access to affordable and safe housing for all its residents; and\n\nWHEREAS, Despite our commitment, the rising cost of rental housing has become a significant challenge for many Philadelphia residents, where over half of renters are “cost-burdened,” in other words, spending more than 30% of their incomes on rent; and\n\nWHEREAS, This renting struggle is felt throughout the Commonwealth of Pennsylvania, where roughly half of all renters are also cost-burdened; and\n\nWHEREAS, Recent reports have highlighted the increased use of algorithmic software by landlords and property management companies to set rental prices in coordination with competitors. This anti-competitive practice artificially inflates prices, in some cases leading to double-digit rent increases, larger fee hikes, even higher eviction rates; and\n\nWHEREAS, These expensive and proprietary programs enable landlords to indirectly coordinate with one another through the sharing of competitively sensitive data in order to artificially inflate rents, manipulate vacancy rates, and maximize property fees for rental housing. Participating landlords provide vast amounts of proprietary data to the programs, which run algorithmic calculations to provide recommendations for “maximized” rent rates, property fees, and occupancy levels; and\n\nWHEREAS, Landlords using these tools are not engaging in appropriate or federally legal market behavior; and\n\nWHEREAS, Despite numerous active federal lawsuits, including from the Department of Justice and nine different states Attorneys General, these softwares continue to be active in Philadelphia, where property owners and managers who use revenue management softwares account for 47% of all multifamily rental units. These softwares are also active in dozens of municipalities throughout Pennsylvania, where they artificially inflate rent prices across the Commonwealth; and\n\nWHEREAS, These algorithms are primarily used by large, national corporate landlords who can afford the expensive software. The use of this software fuels the consolidation of investor-owned rental housing at the expense of tenants and of local landlords who play by the rules; and\n\nWHEREAS, It is in the best interest of Philadelphia’s residents and the broader Pennsylvania community to protect renters from exploitative practices driven by these technologies and to ensure that rental pricing remains fair, transparent, and competitive; and\n\nWHEREAS, Although the City of Philadelphia is acting to prohibit this behavior within its limits, legislative action by the Pennsylvania General Assembly is necessary to address this issue comprehensively and to safeguard the Commonwealth’s housing market from unfair, anti-competitive practices driven by these algorithms; now, therefore, be it\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That we hereby call on the Pennsylvania General Assembly to pass legislation prohibiting the use and sale of software that use algorithms to anti-competitively set rental rates, fees, and occupancy levels.\n\nEnd",
+ "certified_version": "",
+ "sha256": "03cdae0e83d830f1cd6a81a18b62cf4487c06ca487c4f6ef1354a82fa2c8cb85"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "160301",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Naming and designating an addition to the Marian Anderson Recreation Center, located at the corner of 17th and Fitzwater streets, \"The Ryan Howard Training Center.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2690692&GUID=15016E26-EBB2-4527-81B2-BEC319D12CE2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16030100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4544942&GUID=94B44000-EF15-4508-8B85-06CC980BD918"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nNaming and designating an addition to the Marian Anderson Recreation Center, located at the corner of 17th and Fitzwater streets, “The Ryan Howard Training Center.”\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The new addition to the Marian Anderson Recreation Center, located at the corner of 17th and Fitzwater streets, is hereby named and designated “The Ryan Howard Training Center.”\n\nEnd",
+ "certified_version": "",
+ "sha256": "150f4125472dd0960880317344b3b16f4c983fc9547484aae36b405975cec072"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "050656",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Establishing a parking regulation on 32nd street, both sides, Hamilton street to Spring Garden street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229484&GUID=956F81F3-1DAB-4B7A-B504-DDECE647F7B2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05065600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194326&GUID=8B10C2A4-8DAE-48C9-AA39-DA9BCA67B52C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 32nd street, both sides, Hamilton street to Spring Garden street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\n32nd street, both sides, Hamilton street to Spring Garden street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bb6684367df5c10728340b5a5a24e74a79664c2e4ba077d231eb7060369763d6"
+}

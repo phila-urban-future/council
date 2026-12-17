@@ -1,0 +1,30 @@
+{
+ "file_number": "080930",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/23/2009",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Section 22-202, entitled \"Membership after Transfer of Employment,\" by allowing any police or fire employee, appointed to the position of Commissioner or Deputy Commissioner of the Police or Fire Departments, to retain membership in the retirement plan covering such member's prior employment, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233146&GUID=4FC7957A-C184-4CAD-9A6C-17CC17F2D2AD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08093000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197937&GUID=E2350839-D70C-4416-B761-63DB8F70D05D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-202"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 22 of The Philadelphia Code, entitled “Public Employees Retirement Code,” by amending Section 22-202, entitled “Membership after Transfer of Employment,” by allowing any police or fire employee, appointed to the position of Commissioner or Deputy Commissioner of the Police or Fire Departments, to retain membership in the retirement plan covering such member’s prior employment, all under certain terms and conditions.\n\nBody\n\nWHEREAS, A large number of police and fire employees have given years of dedicated service to the City; and\n\nWHEREAS, Some of those employees have been appointed to the position of Commissioner or Deputy Commissioner of the Police and Fire Departments; and\n\nWHEREAS, Such appointments require those police and fire employees to transfer to the retirement plan of the division to which they have transferred; thereby depriving them of the rights and related benefits of their previous retirement plan; and\n\nWHEREAS, Council wishes to rectify this discrepancy by allowing any police or fire employee, appointed to the position of Commissioner or Deputy Commissioner of the Police or Fire Departments, to retain membership in the retirement plan covering the member’s prior employment; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 22-202 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\n* * *\n\nCHAPTER 22-200. MEMBERSHIP.\n\n* * *\n\n§ 22-202. Membership after Transfer of Employment.\n\n(1) Transfers between divisions. After transferring employment between divisions, a member’s retirement rights and related benefits are determined solely by the provisions of the appropriate plan of the division into which the member has transferred. Credited service under the plan of the member’s previous division is automatically transferred as credited service to the appropriate plan of the member’s new division except in the following cases:\n\n* * *\n\n(e) If any member of {+Plan A, Plan B,+} Plan D, Plan J or Plan X of the Retirement System is appointed Commissioner or Deputy Commissioner of the Fire or Police Department, the member shall retain membership in the plan covering the member’s prior employment.\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n_____________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b7588750fad79ed8bc4853cea5f3623303d886d9c16a9e472a7de47d3ed5347d"
+}

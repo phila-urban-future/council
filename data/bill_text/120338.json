@@ -1,0 +1,30 @@
+{
+ "file_number": "120338",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1307 of The Philadelphia Code, entitled \"Deferrals of Real Estate Tax,\" by further providing for certain deferrals of payment of a certain portion of Real Estate Taxes due the City of Philadelphia or the Philadelphia School District, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236314&GUID=A9540C63-25D4-497A-B9FC-FAB0F4D52092&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12033800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202764&GUID=0F9E6906-B173-4845-842A-FFC401D03BD9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1307"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1307 of The Philadelphia Code, entitled Deferrals of Real Estate Tax, by further providing for certain deferrals of payment of a certain portion of Real Estate Taxes due the City of Philadelphia or the Philadelphia School District, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1307 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 19-1307. Deferrals of Real Estate Tax.\n\r\n\n\r\n\n(1) The Department of Revenue is authorized to grant deferrals, in whole or in part, of increases in Real Estate Taxes, that may be due the City of Philadelphia or the School District of Philadelphia, upon making a determination of the eligibility for deferral of a property owner.\n\r\n\n\r\n\n(2) [Eligibility for a deferral of payment of an increase in real estate taxes may be granted for any increase, or portion thereof, of Real Estate Taxes due to an increase in assessed value of real estate, that is greater than fifteen percent (15%), in any given year, upon consideration of the following factors:] {+With respect to an increase in real estate taxes in any given year of greater than fifteen percent (15%) that is due to an increase in assessed value of real estate, eligibility for a deferral of payment of such increase, or a portion thereof, may be granted, upon consideration of the following factors:+}\n\r\n\n\r\n\n(a) Household Income; and\n\r\n\n\r\n\n(b) Reasonable Household Expenses including, but not limited to, housing, food, transportation, education, health care, debt service payments, and overall tax burden; and\n\r\n\n\r\n\n(c) Available liquid assets.\n\r\n\n\r\n\n(3) [Interest at the rate of six percent (6%) per year shall be assessed on the total deferred amount due.] {+For each year of deferral, interest shall be assessed on the total deferred amount due at the lower of (a) the rate of the yield on one-year United States Treasury bonds in effect on the last day of the year for which interest is assessed, or (b) four percent (4%).+}\n\r\n\n\r\n\n(4) The deferral shall be effective until the date of sale of the property.\n\r\n\n\r\n\n(5) A property owner may satisfy the debt consisting of the deferred amount and the accumulated interest at any time prior to the sale of the property.\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "774caba4644cf25916c8db580fa334e9b7cb92e4b028329710ecfe983ce1cb85"
+}

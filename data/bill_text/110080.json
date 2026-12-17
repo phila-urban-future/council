@@ -1,0 +1,28 @@
+{
+ "file_number": "110080",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Establishing a parking regulation on, 17th street, east side, Clearfield street to Allegheny avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235116&GUID=F19811BB-BEE6-40D9-82B3-BB03C18912B5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11008000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201893&GUID=85F90ADB-C61A-44B2-86E8-C8CEBBE4DC1F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on, 17th street, east side, Clearfield street to Allegheny avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\n17th street, east side, Clearfield street to Allegheny avenue.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bbcd08306fcf1267dba7590ed054e775075d6f2a8497c382ec0da3b3f38c8244"
+}

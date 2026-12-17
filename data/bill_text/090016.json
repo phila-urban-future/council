@@ -1,0 +1,33 @@
+{
+ "file_number": "090016",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 13 of The Philadelphia Code, entitled \"Water and Sewer,\" by amending Section 13-101, which provides standards for the setting of water rates and charges, by amending the provisions establishing special rates and charges designated as \"charity water rates and charges\" and as \"public housing water rates and charges,\" and by amending Section 13-201, which provides standards for the setting of sewer rates and charges, by amending the provisions establishing special rates and charges designated as \"charity sewer rates and charges,\" as \"public housing sewer rates and charges,\" and as",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233202&GUID=6977AA44-6370-47F1-B5CE-806EFA4A2565&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09001600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197691&GUID=F9853305-ACF6-417A-A9AD-205FFB3852FE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "13-101",
+  "13-201"
+ ],
+ "sections_cited": [
+  "5-801"
+ ],
+ "n_additions": 1,
+ "n_deletions": 2,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 13 of The Philadelphia Code, entitled “Water and Sewer,” by amending Section 13-101, which provides standards for the setting of water rates and charges, by amending the provisions establishing special rates and charges designated as “charity water rates and charges” and as “public housing water rates and charges,” and by amending Section 13-201, which provides standards for the setting of sewer rates and charges, by amending the provisions establishing special rates and charges designated as “charity sewer rates and charges,” as “public housing sewer rates and charges,” and as “Federal facilities rates and charges,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 13 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 13. WATER AND SEWER.\n\nCHAPTER 13-100. WATER RATES.\n\n§13-101. Standards.\n\n* * *\n\n(2) Standards for Rates and Charges. Pursuant to Section 5-801 of the Charter, the Water Department shall fix and regulate rates and charges for supplying water, without further authorization of Council, in accordance with the following standards:\n\n* * *\n\n[(e) Special rates and charges, to be designated as “charity water rates and charges”, shall be established for public and private schools, institutions of purely public charity, and places used for actual religious worship.\n\n(f) Special rates and charges, to be designated as “public housing water rates and charges” shall be established for property of the Philadelphia Housing Authority and shall be set so that the Philadelphia Housing Authority receives a five percent (5%) reduction off of the Water Department’s service and quantity charges.]\n\n* * *\n\nCHAPTER 13-200. SEWER RATES.\n\n§13-201. Standards.\n\n* * *\n\n(2) Standards for Rates and Charges. Pursuant to Section 5-801 of the Charter, the Water Department shall fix and regulate rates and charges for supplying sewage disposal services, without further authorization of Council, in accordance with the following standards:\n\n* * *\n\n[(e) Special rates and charges, to be designated as “charity sewer rates and charges”, shall be established for public and private schools, institutions of purely public charity, and places used for actual religious worship.\n\n(f) Special rates and charges, to be designated as “public housing sewer rates and charges” shall be established for property of the Philadelphia Housing Authority and shall be set so that the Philadelphia Housing Authority receives a five percent (5%) reduction off of the Water Department’s service and quantity charges.\n\n(g) Special rates and charges to be designated “Federal facilities rates and charges” shall be established for designated Federal facilities within the boundaries of the City of Philadelphia which make financial contributions to the City of Philadelphia equal to 100 percent of the capital costs of the reconstruction, upgrading and improvement of that portion of the City of Philadelphia’s Water Pollution Abatement facilities allocated for the use of the federal facility.]\n\n* * *\n\n_______________\n\nExplanation:\n\n[Brackets] indicate deleted matter\n\n{+Italics+} indicate new matter added\n\nEnd",
+ "certified_version": "",
+ "sha256": "75a89878fb4079e1ea0ce4711e2440f88e3575c3bc62ff697f01ea3c78d7fa90"
+}

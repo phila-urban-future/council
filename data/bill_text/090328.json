@@ -1,0 +1,30 @@
+{
+ "file_number": "090328",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Section 14-908, entitled \"Queen Village Neighborhood Conservation District.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233514&GUID=B2DBB925-1D25-4FCF-A496-661291AE52E2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09032800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197923&GUID=722F7576-33D2-4337-8CD3-14998C67BB1A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-908"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 18pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by amending Section 14-908, entitled Queen Village Neighborhood Conservation District.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-908. Queen Village Neighborhood Conservation District .\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nThe provisions of the Section shall expire {+June 30, 2011+}[one year after the date that this Section becomes law].\n\r\n\n\r\n\n\r\n\n____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "90125bb8dce3c8287380497452ebf525b71a0602c21881957f8aa6ba8bc09387"
+}

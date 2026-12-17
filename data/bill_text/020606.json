@@ -1,0 +1,32 @@
+{
+ "file_number": "020606",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1305 of The Philadelphia Code, entitled \"Authorization for Installment Payment Agreements, Waiving Additions to Tax and Abating Interest and Penalties Otherwise Due Pursuant to Section 19-1303,\" by providing for installment payment agreements for senior citizens, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226622&GUID=8724C970-6D75-4588-9D95-83A24021CBE4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02060600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199330&GUID=C3C524CF-699A-4978-B310-4AA84F708570"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1305"
+ ],
+ "sections_cited": [
+  "19-1303"
+ ],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1305 of The Philadelphia Code, entitled \"Authorization for Installment Payment Agreements, Waiving Additions to Tax and Abating Interest and Penalties Otherwise Due Pursuant to Section 19-1303,\" by providing for installment payment agreements for senior citizens, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1305 of The Philadelphia Code is amended to read as follows:\n\n§19-1305. Authorization for Installment Payment Agreements, Waiving Additions to Tax and Abating Interest and Penalties Otherwise Due Pursuant to Section 19-1303.\n\n* * *\n\n(2) Authorization for Installment Payments; Waiver of Additions to Tax; Abatement of Interest and Penalties.\n\n(a) Installment payment agreements with low income taxpayers {+or any senior citizen taxpayer+} are authorized for amounts due on current real estate tax liabilities on the homesteads of low income taxpayers {+or any senior citizen taxpayer+} for a term not to extend beyond December 31 of the tax year. Notwithstanding any provision of this Title to the contrary, the Department of Revenue shall waive, in accordance with rules and regulations adopted pursuant hereto, any additions to a current tax liability due on the homestead of a low income taxpayer {+or a senior citizen taxpayer+} who enters an installment payment agreement with the Department, provided that the terms of the agreement are fully complied with by the taxpayer. In order to qualify for relief pursuant to this subsection, the taxpayer shall make application to the Department no later than the 31st day of March of the year in which the tax is due and payable. [Provided however that any taxpayer qualified under subsection (2) shall have until June 30, 1982 to choose to be covered hereunder without additional penalty.]\n\n* * *\n\n____________________________\n\nExplanation:\n\n[Brackets] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "141cfe3bc1bd3ce8cc1aa84f7bd3214277214c01942b7da4af339692615559bb"
+}

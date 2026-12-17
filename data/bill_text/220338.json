@@ -1,0 +1,30 @@
+{
+ "file_number": "220338",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by revising certain provisions of Section 14-524, entitled “/FDO, Fourth District Overlay District,” all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5562953&GUID=0AA8011B-BC70-4359-AAB8-DFEB12301CF1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22033800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10841509&GUID=8A11CF73-D385-4CF0-8BE3-BCF2D64284A2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-524"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by revising certain provisions of Section 14-524, entitled “/FDO, Fourth District Overlay District,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n§ 14-524. /FDO, Fourth District Overlay District.\n\n(1) Applicability.\n\nThe Fourth District Overlay District applies to lots located within the following subareas set forth below:\n\n* * *\n\n{+(c) West Park Residential Review Area+}\n\n{+All lots in single family residential zoning districts within the area bounded by City Avenue, the Schuylkill Expressway, Montgomery Drive, Belmont Avenue, Wynnefield Avenue, Parkside Avenue, 52nd Street, Lansdowne Avenue, 54th Street, Market Street, 63rd Street, Malvern Avenue, 68th Street, Lansdowne Avenue, and Cobbs Creek.+}\n\n* * *\n\n{+(4) West Park Residential Review Area+}\n\n{+Within the West Park Residential Review Area, Limited Lodging is a prohibited use.+}\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a78c48eb225f21cefc801e931595228cca5d2dde21da726ad892c7a729b899c9"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "080626",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 13 of The Philadelphia Code, entitled \"Water and Sewer,\" by establishing special water and sewer rates for public housing owned or operated by the Philadelphia Housing Authority by providing for a reduction off regular Water Department service and quantity charges all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232842&GUID=38D53349-ACBE-4468-A730-D4D1820742AB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08062600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197412&GUID=46878F47-21DA-46E0-9C18-7B619CEC1777"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "13-201"
+ ],
+ "sections_cited": [
+  "5-801"
+ ],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 13 of The Philadelphia Code, entitled Water and Sewer, by establishing special water and sewer rates for public housing owned or operated by the Philadelphia Housing Authority by providing for a reduction off regular Water Department service and quantity charges all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 13 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 13. WATER AND SEWER.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 13-200. SEWER RATES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§13-201. Standards.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Standards for Rates and Charges: Pursuant to Section 5-801 of the Charter, the Water Department shall fix and regulate rates and charges for supplying sewage disposal services, without further authorization of Council, in accordance with the following standards:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(f) Special rates and charges, to be designated as \"public housing sewer rates and charges\" shall be established for property of the Philadelphia Housing Authority and shall be set so that the Philadelphia Housing Authority receives a [five] {+twenty five+} percent [(5%)] {+(25%)+} reduction off of the Water Department's service and quantity charges.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n_______________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate deleted matter\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "96fde8870a2cadbd7e147026d704fc17a36bcf5946d5d5cc58be2e5eb20f35ef"
+}

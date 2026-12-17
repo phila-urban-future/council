@@ -1,0 +1,28 @@
+{
+ "file_number": "140781",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/20/2014",
+ "title": "Authorizing the construction of a sewer and appurtenant work in a proposed right-of-way, required to alleviate unsanitary conditions in a portion of Adams Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1940205&GUID=BAFCF2DC-6A5A-4927-9D2E-E53147C1A662&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14078100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3400596&GUID=95D86417-E176-4EC3-9CF4-8EE4CB744820"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of a sewer and appurtenant work in a proposed right-of-way, required to alleviate unsanitary conditions in a portion of Adams Avenue.\n\r\n\n\r\n\nBody\n\r\n\n{+The Council of the City of Philadelphia hereby ordains:+}\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a public sewer and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewer service, in the following location:\n\r\n\n\r\n\nAdams Avenue from Orthodox Street to Castor Avenue.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "304f497a4507c7165a1d99c72114081625b0f5b2b427aec66f7721c244ddb0c7"
+}

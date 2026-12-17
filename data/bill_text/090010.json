@@ -1,0 +1,28 @@
+{
+ "file_number": "090010",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/2/2009",
+ "title": "Establishing a parking regulation on Arnold street, west side, Midvale avenue to No Outlet.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233196&GUID=A40561BA-2956-4DFF-957C-08160F8E4FC0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09001000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197878&GUID=75B44E67-6CB5-46B7-B48D-79A83A75F7D3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Arnold street, west side, Midvale avenue to No Outlet.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour parking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nArnold street, west side, Midvale avenue to No Outlet.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9e6e0f37cd748c8a3196235759f2209bf81686f811140813c1e5f7d9b9e27e68"
+}

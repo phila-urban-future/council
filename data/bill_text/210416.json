@@ -1,0 +1,28 @@
+{
+ "file_number": "210416",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Establishing parking regulations in the vicinity of: N. 12th street and Champlost street; 69th avenue and N. 12th street; Camac street and Champlost avenue; Park avenue and Nedro avenue; N. 13th street and Olney avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4938336&GUID=68DA5FB7-4401-4234-AB94-535367399618&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21041600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9537037&GUID=57F17669-1C60-476E-9C5C-85E290F6F5ED"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: N. 12th street and Champlost street; 69th avenue and N. 12th street; Camac street and Champlost avenue; Park avenue and Nedro avenue; N. 13th street and Olney avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #11\n\nN. 12th street, both sides, Champlost street to Nedro street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Saturday\n\nExcept RPP #11\n\n69th avenue, south side, N. 12th street to N. 13th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP #11\n\nCamac street, both sides, Champlost avenue to Nedro avneue.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday - Friday\n\nExcept RPP #11\n\nPark avenue, west side, Nedro avenue to Grange avenue.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Saturday\n\nExcept RPP #11\n\nN. 13th street, both sides, Olney avenue to Chew street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d1f95779aafe8fdbc89d0016ae29f3877dc8e07d94bef94428c367357c4c453d"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "041005",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "1/25/2005",
+ "title": "Amending Title 22 of the Philadelphia Code entitled \"Public Employees Retirement Code,\" including Sections 22-701 and 22-702, to allow for benefits to be paid to trusts for disabled children and disabled adopted children of members, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228731&GUID=3B53E6A9-18EB-4E11-8891-0E6856C5AB07&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04100501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194921&GUID=9CD87481-5FD2-4AD6-B765-78A9FA206592"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-701",
+  "22-702"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 22 of the Philadelphia Code entitled “Public Employees Retirement Code,” including Sections 22-701 and 22-702, to allow for benefits to be paid to trusts for disabled children and disabled adopted children of members, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 22 of the Philadelphia Code is hereby amended as follows:\n\nCHAPTER 22-700. BENEFICIARIES AND SURVIVORS.\n\n§22-701. Designation of Beneficiaries.\n\n(1) Permissible designations. The designation of a member's beneficiaries must be in writing and on file with the Board during the member's employment. A member may designate as beneficiaries only individuals within the following categories:\n\n(a) The spouse who either lives with the member at the time of the member's death or is entitled to financial support by the member;\n\n(b) (.1) natural or adopted child or children of the member\n\n(.2) a trust for the benefit of a disabled natural child or a disabled adopted child of the member, providing that the following conditions are met:\n\n(.a) the beneficiary of the trust shall be irrevocable no later than the date of the retirement or death of the member, whichever occurs first,\n\n(.b) The trust must be a valid trust under Pennsylvania law or would be but for the fact that there is no trust corpus,\n\n(.c) the trust must be irrevocable,\n\n(.d) the beneficiaries of the trust must be identifiable from the trust instrument,\n\n(.e) a copy of the trust must be provided to the Pension Board within thirty (30) days of the date of the member’s submission of the document designating the trust as a survivor, and\n\n(.f) in the case of an annual benefit to be paid monthly “for life” under this Ordinance, the determining life shall be the lifetime of the irrevocable beneficiaries of the trust;\n\n(c) parents or parent of the member;\n\n* * *\n\n§22-702. Designation of Survivors.\n\n(1) Permissible designations. Each member shall make an irrevocable designation of survivors upon retirement. The designation of a member's survivors must be in writing and on file with the Board. A member may designate only the following individuals:\n\n(a) spouse;\n\n(b) (.1) natural or adopted child or children of the member\n\n(.2) a trust for the benefit of a disabled natural child or a disabled adopted child of the member, providing that the following conditions are met:\n\n(.a) the beneficiary of the trust shall be irrevocable no later than the date of the retirement or death of the member, whichever occurs first,\n\n(.b) The trust must be a valid trust under Pennsylvania law or would be but for the fact that there is no trust corpus,\n\n(.c) the trust must be irrevocable,\n\n(.d) the beneficiaries of the trust must be identifiable from the trust instrument,\n\n(.e) a copy of the trust must be provided to the Pension Board within thirty (30) days of the date of the member’s submission of the document designating the trust as a survivor, and\n\n(.f) in the case of an annual benefit to be paid monthly “for life” under this Ordinance, the determining life shall be the lifetime of the irrevocable beneficiaries of the trust;\n\n(c) parents or parent of the member;\n\n* * *\n\nSECTION 2. This Ordinance shall [take effect immediately] be effective retroactively from January 1, 2002.\n\n_______________________________________\n\nEXPLANATION:\n\n[Brackets] denote matter deleted.\n\nUnderlining denotes new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "81148b80c4fc4dd72b0c272a3ee97992dae940028b8643d9082bd6862c016a05"
+}

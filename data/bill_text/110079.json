@@ -1,0 +1,28 @@
+{
+ "file_number": "110079",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Establishing a parking regulation on Sydenham street, both sides, Venango street to Erie avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235115&GUID=AF2869CC-F04B-408B-997F-E99272EE5292&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11007900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201892&GUID=4477C44F-4C87-49CB-9496-8E0A8D99D6F2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Sydenham street, both sides, Venango street to Erie avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nSydenham street, both sides, Venango street to Erie avenue.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7e78b22ea2de7b3c9b18f6d8a6b47effcb83aa3d197d70a67d298d2f931c4a14"
+}

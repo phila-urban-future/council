@@ -1,0 +1,33 @@
+{
+ "file_number": "140080",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2014",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity,\" by amending Chapter 10-100, entitled \"Animals,\" by providing further for the proper care and treatment of certain animals and making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1657867&GUID=3DA0E855-0906-4B5B-83D1-DA3D557BA3C8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14008001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3121695&GUID=65A780CB-DEAD-4C48-B6AF-7044B5446704"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-114"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, by amending Chapter 10-100, entitled Animals, by providing further for the proper care and treatment of certain animals and making technical changes, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 10-100. ANIMALS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-114. Animal Care - Requirements for Animal Owners and Kennels.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(3) In addition to the requirements of subsections (1) and (2), any person who owns or has possession, custody or control of a dog shall not allow the animal to remain outdoors (except for brief walks and brief periods of exercise) whenever a Code Blue, Code Grey or Code Red weather emergency has been declared by the City.+}\n\r\n\n\r\n\n{+(a) A dog shall be considered outdoors unless the dog has access to a doghouse or structure that is in good repair and complies with the following requirements:+}\n\r\n\n\r\n\n{+(.1) It shall be of a suitable size to accommodate the dog in both standing and lying positions;+}\n\r\n\n{+(.2) It shall be moisture-proof, windproof , ventilated, and in cold temperatures shall promote the retention of body heat;+}\n\r\n\n{+(.3) It shall be made of durable material with a solid, moisture-proof floor raised at least two inches from the ground;+}\n\r\n\n{+(.4) It shall have a sufficient quantity of suitable clean bedding material consisting of hay, straw, cedar shavings or the equivalent to provide insulation and protection against cold and dampness;+}\n\r\n\n{+(.5) Drinking water is available in a clean, liquid state. Snow or ice is not an acceptable water source;+}\n\r\n\n{+(.6) The doghouse or similar structure and the surrounding area shall be free from excessive dirt, trash and waste;+}\n\r\n\n{+(.7) In Code Blue and Code Grey situations (relating to extreme cold temperatures), in addition to the requirements set forth in subsections (3)(a) (.1) through (.6), the doghouse or similar structure shall have a windbreak at the entrance; and+}\n\r\n\n({+.8) In Code Red situations (relating to extreme heat), in addition to the requirements set forth in subsections (3)(a) (.1) through (.6), all dogs must be afforded one or more separate areas of shade large enough to accommodate the entire body of the dog at one time and protect it from the direct rays of the sun.+}\n\r\n\n{+.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "179410aade2494550d6c098c9c843e2b47ce42934bbaf617f9c8de2779b9505b"
+}

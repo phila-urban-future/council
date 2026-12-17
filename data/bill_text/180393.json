@@ -1,0 +1,30 @@
+{
+ "file_number": "180393",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/7/2018",
+ "title": "Amending Title 19, Chapter 2900, of The Philadelphia Code, entitled \"Senior Citizen Low Income Special Tax Provisions,\" to make certain technical changes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3487952&GUID=AF922986-1330-4328-BD34-9F6F38B1D1B7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18039300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6328075&GUID=71FED7E1-15B6-4C00-BA46-93506E8B531F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2902"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 4,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 19, Chapter 2900, of The Philadelphia Code, entitled “Senior Citizen Low Income Special Tax Provisions,” to make certain technical changes; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-2900. SENIOR CITIZEN LOW INCOME SPECIAL TAX PROVISIONS.\n\n* * *\n\n§19-2902. Definitions.\n\nAs used in this Chapter:\n\n* * *\n\n(4) Senior citizen. A taxpayer who is sixty-five years of age or over, or whose spouse, if a member of the household, is sixty-five years of age or over, during a calendar year in which real property taxes are due and [payable] {+payable;+} or [was a widow or widower] {+is both (a) the surviving unmarried spouse+} of someone who was sixty-five years of age or over and {+(b)+} [was] fifty years of age or over during a calendar year in which real estate taxes were due and payable. [For the purpose of this Chapter, the term “widow” or “widower” shall mean the surviving unmarried wife or the surviving unmarried husband, as the case may be, of a deceased individual.]\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c54523d82dd246fc6d7a4e4abf7bc98e4092d953be413fedf6e3e91e8053072b"
+}

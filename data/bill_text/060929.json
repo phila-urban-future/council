@@ -1,0 +1,32 @@
+{
+ "file_number": "060929",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/22/2007",
+ "title": "Regulating the direction of movement of traffic on Cedarbrook Avenue between Greenwood Street and Vernon Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231002&GUID=B9B6E79F-E3FD-4EBB-846D-79C542C4E525&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06092900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195798&GUID=FDBD1593-3AFD-4CFD-B77E-062016711E82"
+  },
+  {
+   "name": "CertifiedCopy06092900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196031&GUID=136AD369-2625-4036-B478-C1C6A2A06781"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on Cedarbrook Avenue between Greenwood Street and Vernon Road.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following one way regulation is hereby established:\n\r\n\n\r\n\nCEDARBROOK AVENUE, FROM GREENWOOD STREET TO VERNON ROAD, EASTBOUND.\n\r\n\n\r\n\nSection 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "34b5e120c3bfeb4289d05c8d1b10a7da858a234b4d8744beab2e9698e3a0a8b1"
+}

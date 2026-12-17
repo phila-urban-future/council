@@ -1,0 +1,39 @@
+{
+ "file_number": "210917-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2021",
+ "title": "Adding a new Chapter 9-5700, entitled “Leasing of Commercial Property,” to require commercial lessors to provide certain disclosures before entering lease agreements and to provide related protections to tenants, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5219254&GUID=7BB46198-ADFE-41B7-A75A-529692800716&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 210917-A02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10354491&GUID=12DCAE6E-A4F1-4F8B-A8DA-4680E366DF7E"
+  },
+  {
+   "name": "CertifiedCopy210917-A02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10429717&GUID=42290CF0-C65B-42F1-A022-484BFCA8ACF1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-5701",
+  "9-5702"
+ ],
+ "sections_cited": [],
+ "n_additions": 17,
+ "n_deletions": 0,
+ "italic_runs": 38,
+ "strike_runs": 0,
+ "markup": "Title\n\nAdding a new Chapter 9-5700, entitled “Leasing of Commercial Property,” to require commercial lessors to provide certain disclosures before entering lease agreements and to provide related protections to tenants, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-5700. LEASING OF COMMERCIAL PROPERTY.\n\n* * *\n\n{+§ 9-5701. Definitions.+}\n\n{+In this Chapter, the following definitions shall apply:+}\n\n{+(1) Lease Terms. The terms and conditions of occupancy of a Commercial Property, which may include, but not be limited to, the proposed date for the Lessee to begin making payment to lease the Commercial Property, date for the Lessor to deliver the Commercial Property to the Lessee, and term of months or years for the Lessee to occupy the Commercial Property after delivery by the Lessor.+}\n\n{+(2) Commercial Property. Real property, including any part, portion, or unit thereof, for use primarily to conduct activities of business, industry or trade, which activities shall exclude any principal residential use, as set forth in subsection 14-601(2).+}\n\n{+(3) Lessee. Any person or entity that seeks to rent, lease, or obtain the use of a Commercial Property from a Lessor under the terms of an oral or written agreement.+}\n\n{+(4) Lessor. An owner of a Commercial Property or any person or entity that is engaged in the business of renting or leasing Commercial Property under rental or leasing agreements on behalf of a Commercial Property owner.+}\n\n{+§ 9-5702. Disclosure Required.+}\n\n{+(1) Except as provided for in Section 9-5702(1)(b), no Lessor shall enter into an agreement to rent a Commercial Property with a Lessee who is not party to an existing lease agreement for such property, until the Lessee has been afforded an opportunity to determine the zoning and approved uses of the Commercial Property after receiving the commercial leasing disclosures required by this Section.+}\n\n{+(a) Upon presenting the Lease Terms for a Commercial Property, Lessor shall provide the Lessee, and retain a copy of, the following commercial leasing disclosures, as set forth in a form made available online by the Office of the Managing Director or its designee:+}\n\n{+(i) A commercial leasing notice explaining how to determine the zoning and approved uses of the Commercial Property available for lease.+}\n\n{+(ii) An acknowledgement form, signed by the Lessor and the Lessee, indicating that:+}\n\n{+(.a) the Lessee was provided the commercial leasing notice set forth in Section 9-5702(1)(a)(i);+}\n\n{+(.b) the Lessee was informed of their right, before becoming obligated under contract to lease, to no less than a seven (7) day opportunity to determine the zoning and approved uses of the Commercial Property after receiving the commercial leasing notice; and+}\n\n{+(iii) both Lessor and Lessee have been provided signed copies of the acknowledgement form.+}\n\n{+(b) The requirements of subsection (a) shall be followed unless (i) at the time the Lease Terms for the Commercial Property are presented, Lessee is represented by an attorney or licensed Pennsylvania real estate agent who is neither subject to the control or influence of, nor also representing, the Lessor; or (ii) the Lessor and Lessee mutually agree upon a different review period after provision of the required disclosures by a separate writing signed and provided to both parties. Nothing in this Section shall prevent a Lessor from granting, or a Lessee from requesting, a review opportunity of more than seven (7) days.+}\n\n{+(2) Once the City makes the disclosures required by this Section publicly available, neither failure to possess the disclosures required by this Section nor inability to obtain such disclosures from a City website shall excuse a Lessor from compliance with this Section.+}\n\n{+(3) A Lessee shall have a private right of action against any Lessor who falls to comply with the requirements of this Section and may recover, for each such violation, actual damages, punitive damages not to exceed $2,000 per violation, reasonable attorneys’ fees and court costs to the extent allowed by law, and such other relief, including injunctive relief, as the court may deem appropriate. This subsection 9-5702(3) in no way limits the rights of a Lessee to pursue any legal rights and claims they may possess under a written agreement or any other applicable law.+}\n\nSECTION 2. Effective Date. This Ordinance shall become effective sixty (60) days after it is enacted into law.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "6c19216dddfa97f3c63fc86a1a62030619548055bb3ca1a4cb164db9b805f070"
+}

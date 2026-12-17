@@ -1,0 +1,28 @@
+{
+ "file_number": "070809",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "",
+ "title": "Authorizing City Council's Committee on Technology and Information Services to hold hearings on implementing a Geographic Information System to combat graffiti.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231864&GUID=F57D35E5-A2C3-418D-8BDD-2A8197CABA8A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 07080900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196548&GUID=4A880BC9-F313-4EF1-8E03-F972F926BD1C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing City Council's Committee on Technology and Information Services to hold hearings on implementing a Geographic Information System to combat graffiti.\n\r\n\nBody\n\r\n\nWHEREAS, Graffiti is a continuing problem in the City of Philadelphia, causing harm to property owners and detracting from the quality of life in our neighborhoods, industrial and business districts, schools and transportation facilities; and\n\r\n\n\r\n\nWHEREAS, Graffiti Web Services is a Geographic Information System which integrates data from the local government, schools and civic associations to help law enforcement personnel identify trends of graffiti violators and assist in their apprehension and conviction; and\n\r\n\n\r\n\nWHEREAS, Graffiti Web Services assists government to view and summarize graffiti removal costs to report on and recoup these costs; and\n\r\n\n\r\n\nWHEREAS, At least 17 jurisdictions have implemented Graffiti Web Services; and\n\r\n\n\r\n\nWHEREAS, The City of Phoenix has achieved national recognition for its \"Graffiti Busters\" program, which uses Graffiti Web Services to detect violators and implement a zero tolerance policy towards graffiti; now therefore\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That authority is given to the Committee on Technology and Information Services to conduct hearings on implementing a Geographic Information System to combat graffiti.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0becfb3c8d227b11f1a96aa0fd9d734d62afae808c7206d07970cdc12fea01fe"
+}

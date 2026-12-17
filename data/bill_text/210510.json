@@ -1,0 +1,34 @@
+{
+ "file_number": "210510",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2021",
+ "title": "Amending Chapter 6-200 of The Philadelphia Code, entitled “Preventative Medicine,” by adding a new section offering gift certificates to citizens and property owners of Philadelphia who received vaccinations for COVID-19 in order to incentivize immunizations against the disease; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4967768&GUID=24BBF92E-E9B3-4EF1-AF24-72E147AF6535&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21051000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9440616&GUID=39F98160-4F28-4B2D-B791-DFF09EA8577C"
+  },
+  {
+   "name": "CertifiedCopy21051000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9833587&GUID=5AC30EE3-556A-4A98-8837-D0C50B6338DC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-216"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 6-200 of The Philadelphia Code, entitled “Preventative Medicine,” by adding a new section offering gift certificates to citizens and property owners of Philadelphia who received vaccinations for COVID-19 in order to incentivize immunizations against the disease; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 6-200 of The Philadelphia Code is hereby amended to add a new Section as follows:\n\nCHAPTER 6-200. PREVENTATIVE MEDICINE.\n\n* * *\n\n{+§ 6-216. COVID-19 Vaccination Rebate Voucher Program.+}\n\n{+(1) In order to ensure the health and well being of the residents of Philadelphia during the COVID-19 pandemic, the Department of Public Health shall establish a program, in conjunction with the Department of Revenue, to incentivize residents and property owners of Philadelphia to receive COVID-19 vaccinations. The program shall, at a minimum, include the following:+}\n\n{+(a) Gift certificates in the amount of $50 redeemable in a manner to be determined by the City;+}\n\n{+(b) Forms for residents and property owners of Philadelphia to verify residency and COVID-19 vaccination status; and+}\n\n{+(c) Systems for the City to credit the holders’ respective account in the amount of the gift certificate.+}\n\n{+(2) No person shall receive more that one gift certificate under this section and the credit amount shall not exceed $50 per person. Immunizations must have occurred on or after the date of enactment of this section.+}\n\n{+(3) The total number of gift certificates issued shall be capped at 100,000. The gift certificates shall be issued on a first come, first served basis.+}\n\nSECTION 2. This Section shall sunset one year from enactment.\n\n________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "fd3d533e5c21c2fc58bbb536be0714188a6a0f24d621e2651c47ec8e16b30e60"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "100537",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/21/2010",
+ "title": "Amending Chapter 10-400 of The Philadelphia Code, entitled \"Noise and Excessive Vibration,\" by providing for certain exceptions, including, but not limited to, sounds created by school bells, church bells, and similar devices; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234680&GUID=A9C414DF-AA22-4FAC-9560-DC8F546A0B41&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10053700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201570&GUID=365B7600-4AE9-4FB1-8AAC-2E398D8CC1C1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 1,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-400 of The Philadelphia Code, entitled Noise and Excessive Vibration, by providing for certain exceptions, including, but not limited to, sounds created by school bells, church bells, and similar devices; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-400 of The Philadelphia Code is amended as follows:\n\r\n\n\r\n\nCHAPTER 10-400. NOISE AND EXCESSIVE VIBRATION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(12) {+Exemptions.+} The provisions of this Section shall not apply to [aircraft, airport and railroad operations and licensed fireworks displays] {+the following:+}\n\r\n\n\r\n\n{+(a) Aircraft;+}\n\r\n\n\r\n\n{+(b) Airport and railroad operations;+}\n\r\n\n\r\n\n{+(c) Licensed fireworks displays;+}\n\r\n\n\r\n\n{+(d) Sounds lasting no more than 5 minutes in any one hour created by bells, chimes, carillons, or the human voice, or by electronic or mechanical devices that reproduce such sounds, while used in connection with a religious institution;+}\n\r\n\n\r\n\n{+(e) Sounds created by school bells or chimes or by electronic or mechanical devices when used by schools to reproduce such sounds; and+}\n\r\n\n\r\n\n{+(f) Sounds lasting no more than 5 minutes in any one hour created by a clock or bell tower to mark time through the use of bells or chimes or electronic or mechanical devices that reproduce such sounds.+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a64a9f7e6130bd1791d71b5f87f5d7e8c750dc156e117534d8d412b20c75c4fa"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "130907",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/1/2014",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Philadelphia Authority for Industrial Development, a parcel of land bounded by North Delaware Avenue to the east, Spring Garden Street to the south, North Beach Street to the west, and Fairmount Avenue to the north, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1530046&GUID=F25995E6-7C22-4519-B860-E4FA9C377F42&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130907 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2748046&GUID=DD3EF1A2-B17B-4F38-8F73-0A678FD13365"
+  },
+  {
+   "name": "CertifiedCopy13090700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3093848&GUID=3D76E0CD-80A6-45E3-9BF9-02E55A067276"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Philadelphia Authority for Industrial Development, a parcel of land bounded by North Delaware Avenue to the east, Spring Garden Street to the south, North Beach Street to the west, and Fairmount Avenue to the north, for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property on behalf of the City of Philadelphia is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID), a parcel of land bounded by North Delaware Avenue to the east, Spring Garden Street to the south, North Beach Street to the west, and Fairmount Avenue to the north, as more particularly shown on a map in Exhibit \"A\", for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nSECTION 3. Conveyance of the property to PAID is conditioned upon a commitment to an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code, as amended.\n\r\n\n\r\n\nSECTION 4. Net proceeds from the sale of this property shall be deposited in the City's General Fund.\n\r\n\n\r\n\n\r\n\nExhibit \"A\"\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "046fe0da774bd07233020a878b5d81213ff55f43b83b1aa693fd6f5047577805"
+}

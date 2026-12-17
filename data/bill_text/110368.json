@@ -1,0 +1,30 @@
+{
+ "file_number": "110368",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location on the sidewalk of the west side of Frankford Avenue between Bustleton Avenue and Pratt Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235404&GUID=DAC94D5E-E2D4-40C2-A875-7DC49360E7F4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11036800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202162&GUID=3036FA0E-AFA9-4F00-80DA-B77D56FDBF71"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding a permissible location on the sidewalk of the west side of Frankford Avenue between Bustleton Avenue and Pratt Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nPermissible Locations:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) The sidewalk of the west side of Frankford Avenue between Bustleton Avenue and Pratt Street.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b2897b3e7a65365b3169e4df75ee9751a07d58f260540212b64a2dc9632c9476"
+}

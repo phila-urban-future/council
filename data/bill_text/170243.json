@@ -1,0 +1,33 @@
+{
+ "file_number": "170243",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/4/2017",
+ "title": "Amending Chapter 1-100 of The Philadelphia Code, entitled \"Definitions, Construction, Penalties and Enforcement,\" to authorize the Law Department to standardize the appearance, numbering and formatting of The Philadelphia Code without the need for further Code amendment, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2980800&GUID=016742F7-1588-4303-BD0E-58F94C8FFC92&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17024301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5180511&GUID=8F0F3D1C-647A-47DE-B5E8-E3970EA4ED17"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "1-105"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 1-100 of The Philadelphia Code, entitled “Definitions, Construction, Penalties and Enforcement,” to authorize the Law Department to standardize the appearance, numbering and formatting of The Philadelphia Code without the need for further Code amendment, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. CHAPTER 1-100 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 1-100. DEFINITIONS, CONSTRUCTION,\n\n{+CODE PUBLICATION,+} PENALTIES AND ENFORCEMENT.\n\n* * *\n\n§ 1-105. Amendments and Additions.\n\n* * *\n\n(2) After the approval of any such amendment or addition, the substantive changes made shall be incorporated into the Code under the supervision of the Law Department. {+The Law Department is authorized, when incorporating changes into the Code or when updating prior versions of the Code, and without denoting in the Code that changes were made:+}\n\n{+(a) to standardize into a single format regularly occurring words or symbols for which there are two or more generally accepted methods of representing precisely the same term (such as “feet” and “ft.”; or “percent” and “%”); and+}\n\n{+(b) to standardize numbering and lettering of Code sections and subsections.+}\n\n{+(c) In no instance shall a word be replaced by a synonym of that word and no change shall be made in a circumstance where the use of the replacement word or symbol, or a change in section or subsection numbering or lettering, could alter the meaning of the Code language.+}\n\n{+(d) The Law Department shall periodically provide to the Chief Clerk of Council a listing of the standardized words or symbols being used.+}\n\n{+(e) In the event of a discrepancy between the Code and the certified copy of an ordinance, the certified ordinance shall control.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0a2fc2ac27701966e6a12830573690559a8b16c44a539745737003de04ee7f9b"
+}

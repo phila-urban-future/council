@@ -1,0 +1,32 @@
+{
+ "file_number": "250982",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2025",
+ "title": "Regulating the direction of movement of traffic on certain portions of LeCount and Bambrey Streets, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7743186&GUID=4715FBE4-8A41-4243-8C51-56E2F503DAB9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25098200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14957233&GUID=2F6820F2-F32F-442E-996D-F5DDB5E54EA3"
+  },
+  {
+   "name": "CertifiedCopy25098200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15065193&GUID=554F4D6E-28AB-4F7B-9472-F9DBACFC1CD1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on certain portions of LeCount and Bambrey Streets, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following one-way regulations are hereby established:\n\n(a) LeCount Street, between South Street and Bainbridge Street one-way Northbound.\n\n(b) Bambrey Street, between South Street and Bainbridge Street one-way Northbound.\n\nSECTION 2. This ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "45ac06a2d0225207bac398a91bf3bb8f94bb8c8f9654f30fccb444f43c9c25ef"
+}

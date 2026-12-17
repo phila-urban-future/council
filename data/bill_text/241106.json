@@ -1,0 +1,25 @@
+{
+ "file_number": "241106",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Establishing one-way regulations in the vicinity of Terrace Street, Dawson Street, and Ridge Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7043813&GUID=67E333C7-F69E-409C-9C02-50E5FC7466BE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing one-way regulations in the vicinity of Terrace Street, Dawson Street, and Ridge Avenue, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-602 of The Philadelphia Code, the following one-way regulations are hereby established:\n\nTerrace Street, from Ridge Avenue to Dawson Street, northbound.\n\nDawson Street, from Ridge Avenue to Terrace Street, westbound.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "34011a7172a8a0a520289f6b8e4a4dd89cbd7b683af024e9efabb26a44b08552"
+}

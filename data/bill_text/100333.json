@@ -1,0 +1,30 @@
+{
+ "file_number": "100333",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 17-100 of The Philadelphia Code, entitled \"Procurement Contracts,\" by providing for the City's reimbursement of a vendor's cost to retrofit vehicles to comply with City bid specifications mandating reduced diesel emissions, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234475&GUID=8FB7B385-412D-48B0-AF14-84023FB12097&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10033300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201226&GUID=8C717B21-E2A8-48B4-A45C-6C10B7323F9D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-112"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 17-100 of The Philadelphia Code, entitled Procurement Contracts, by providing for the City's reimbursement of a vendor's cost to retrofit vehicles to comply with City bid specifications mandating reduced diesel emissions, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 17-100 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 17-100. PROCUREMENT CONTRACTS.\n\r\n\n* * *\n\r\n\n{+§17-112. Reimbursement of Diesel Emission Reduction Expenses.+}\n\r\n\r\n\n{+If any City bid specification requires a vendor to use only vehicles designed or retrofitted to reduce diesel emissions, then any contract resulting from such bid shall contain a provision under which the City pays the vendor for the cost of retrofitting those vehicles used to provide services under the contract. The Procurement Department shall determine a standard reimbursement rate for each type of vehicle, and may specify the documents a vendor must submit to prove that a retrofit was completed. A vendor shall be eligible for such reimbursement regardless of when a vehicle was retrofitted, even if the retrofit was completed before the City bid was issued, provided that no vendor shall receive reimbursement for retrofitting any particular vehicle more than once.+}\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "60caad8007cb6bd186374bf9c6c6b220187a0492d3f3982e18024863377480ae"
+}

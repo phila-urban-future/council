@@ -1,0 +1,30 @@
+{
+ "file_number": "000351",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Amending Section 9-1004, entitled \"Contractors,\" of The Philadelphia Code to provide for the renewal of licenses issued pursuant to this Section, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224788&GUID=366169D3-5ADC-40E8-917A-77F4F1700FFF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00035100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198274&GUID=FF8F7B88-965E-4B29-ADDE-65B203899F29"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-1004"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: PALATINO;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-1004, entitled Contractors, of The Philadelphia Code to provide for the renewal of licenses issued pursuant to this Section, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, is amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-1000. TRADES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-1004. Contractors.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) License required.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n{+(c) A license under this Section shall be renewed every three (3) years upon payment of the one hundred and fifty (150) dollar renewal fee, subject to the conditions set forth in subsections 9-1004(3), (4), (5), and (6).+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "92ce85de74581ada5a423cb83b6e827c3bd7c2dadfe107b009d9fafe19541b87"
+}

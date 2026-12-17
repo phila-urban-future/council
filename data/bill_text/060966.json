@@ -1,0 +1,43 @@
+{
+ "file_number": "060966",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/8/2007",
+ "title": "To amend an Ordinance approved June 8, 2006 (Bill No. 060002), relating to the Fiscal Year 2007 Capital Budget by decreasing project amounts in certain departments and increasing project amounts in other departments.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231039&GUID=095157A5-C1A6-4344-A7FA-039C004AD6F2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill  060966 Exhibit A.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195978&GUID=9CCC7DBE-609D-47D5-8AF2-54074297F1B1"
+  },
+  {
+   "name": "TextFile06096601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195979&GUID=3A334405-C3E2-4C11-A25C-37D0CDB231F4"
+  },
+  {
+   "name": "Bill  060966 Exhibit A1.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195980&GUID=810ABD52-A5F8-475C-954F-43E241A50A5B"
+  },
+  {
+   "name": "CertifiedCopy06096601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195981&GUID=F7E4CFBD-C5B3-404B-B4EE-29CAC35A61BE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\n\r\n\nTitle\n\r\n\nTo amend an Ordinance approved June 8, 2006 (Bill No. 060002), relating to the Fiscal Year 2007 Capital Budget by decreasing project amounts in certain departments and increasing project amounts in other departments.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Ordinance approved June 8, 2006 (Bill No. 060002), relating to the Fiscal Year 2007 Capital Budget is amended by decreasing project amounts in certain departments and increasing project amounts in other departments, as set forth in the attached Exhibit A:",
+ "certified_version": "",
+ "sha256": "3a0aa5c7f7ed1a8757ee0a4c2385697ac43af01d598d0839e9b59862d4402247"
+}

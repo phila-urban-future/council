@@ -1,0 +1,32 @@
+{
+ "file_number": "020577",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/21/2002",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code , entitled \"Real Estate Taxes,\" by adding a new Section 19-1306 providing for a cap on tax increases, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226593&GUID=EA121548-01B9-477F-87B4-C8179413A09F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02057700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198832&GUID=C250D980-3844-4C33-BDD2-FB8010F9531B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1306"
+ ],
+ "sections_cited": [
+  "19-1301"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1300 of The Philadelphia Code , entitled \"Real Estate Taxes,\" by adding a new Section 19-1306 providing for a cap on tax increases, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§19-1306. Cap on Tax Increases.+}\n\r\n\n\r\n\n{+(1) Notwithstanding the tax rate set forth in Section 19-1301 or any other law to the contrary, the tax levied on any real property shall not be greater than 104% of the prior year's tax levy; provided that the property is owned by the same person who owned the property at the time of the prior year's tax levy.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective upon enactment of authorizing legislation by the General Assembly.\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "58cef20a51df3be57dc7abbf42c30b5da53e66ed8a7bfc4c5909731571fbc543"
+}

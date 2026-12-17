@@ -1,0 +1,30 @@
+{
+ "file_number": "250383",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Regulating the direction of movement of traffic on North 20th Street between Erie Avenue and West Tioga Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7354338&GUID=4937AAE0-DBDD-4098-96E6-DDE95661FC61&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25038300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14123689&GUID=89B8D902-ED4C-4F45-8BAF-3794E873DA64"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on North 20th Street between Erie Avenue and West Tioga Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way\n\nregulation is hereby established:\n\nNorth 20th Street, between Erie Avenue and West Tioga Street, southbound.\n\nSECTION 2. This Ordinance shall take effect upon placement of signage consistent with this\n\nOrdinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f7d75333f607cbd66926d24cd505b3ae0b3bc205e2a1fea48f030975264f6d67"
+}

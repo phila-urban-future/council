@@ -1,0 +1,31 @@
+{
+ "file_number": "120145",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Renaming and designating Old Line Park located at 8730 Old Line Road as \"Jack Horgan Memorial Field\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236120&GUID=FC9EB7AC-3946-450D-B03D-62FED7E5766E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12014501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203051&GUID=EA2663E0-3D95-44D5-B1CF-FF7C7971F23C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating Old Line Park located at 8730 Old Line Road as Jack Horgan Memorial Field.\n\r\n\n\r\n\nBody\n\r\n\nWhereas, Jack Horgan became the Commissioner of the 21st Ward Baseball League in 1979.\n\r\n\n\r\n\nWhereas, Jack Horgan established pitching regulations and organization names and colors that are still used today.\n\r\n\n\r\n\nWhereas, Jack Horgan supported multiple teams per organization, so that no child would be cut from a baseball team.\n\r\n\n\r\n\nWhereas, Jack Horgan coached and managed teams over the careers of all his children and beyond through Junior and Senior Leagues.\n\r\n\n\r\n\nWhereas, Jack Horgan was a longtime resident of Philadelphia and one of the most deserving individuals to have this honor bestowed upon.\n\r\n\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Old Line Park located at 8730 Old Line Road is hereby renamed and designated as Jack Horgan Memorial Field at Old Line Park.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ffd38ca285c50177f42d7fa5273c6f108d09b929eaa4003ffd41d1e5b0d7d9ba"
+}

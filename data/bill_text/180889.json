@@ -1,0 +1,32 @@
+{
+ "file_number": "180889",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by adding a new section entitled \"Rooftop Conduct,\" by prohibiting certain conduct on roofs; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3703613&GUID=143649FF-5165-49AB-8D86-60D7D1E0ECB7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18088900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6682020&GUID=4B4CB6F8-B2D6-4ACB-9317-442B77F18B62"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-841"
+ ],
+ "sections_cited": [
+  "14-506"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by adding a new section entitled \"Rooftop Conduct,\" by prohibiting certain conduct on roofs; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\n* * *\n\nCHAPTER 10-800 SAFETY\n\n* * *\n\n§ 10-841. Rooftop Conduct.\n\n(1) Prohibited Conduct. No Person shall engage in the following on a roof, roof overhang or roof extension of a residential building, not designed and legally permitted for use as outdoor recreational space:\n\n(a) Fighting\n(b) Drinking alcoholic beverages\n(c) Running across the roofs of adjacent properties\n(d) Peering into skylights\n(e) Tanning\n\n(2) Penalty. The penalty for violation of this Section shall be a fine of not more than $300.00 and imprisonment for not more than 90 days.\n\n(3) Enforcement. Persons who are found in violation of this Section shall be issued a Notice of Violation by the police or other authorized law enforcement officer.\n\n(4) The provisions of this Section shall only apply to the areas within the /NCP, North Central Philadelphia Overlay District as described in § 14-506 of this code.\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d4e16a4332f23b2ed45c9f24fe596afdd9c72db2b24e130bb42fab18af34b0af"
+}

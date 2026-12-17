@@ -1,0 +1,34 @@
+{
+ "file_number": "160113",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/14/2016",
+ "title": "Authorizing the Commissioner of Public Property to acquire certain land in the 30th Ward of the City of Philadelphia, located along the Schuylkill River between South Street and Christian Street, known as 624 Rear Schuylkill Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2569337&GUID=5DCB2B23-AD99-4EE3-A299-1E52AE606948&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "160113 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4247253&GUID=6ECD2BC9-4B73-40FF-BB67-D17CA62922EB"
+  },
+  {
+   "name": "CertifiedCopy16011300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4416624&GUID=5295B6EE-BDAF-4E64-9391-A10D9D513ADF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "15-201"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property to acquire certain land in the 30th Ward of the City of Philadelphia, located along the Schuylkill River between South Street and Christian Street, known as 624 Rear Schuylkill Avenue, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to acquire or accept, from the CSX Railroad (CSX), all or some of a parcel of land approximately 7,350 square feet in size, located along the east bank of the Schuylkill River, between South Street and Christian Street, known as 624 Rear Schuylkill Avenue, as generally shown in the shaded area of the map attached hereto as Exhibit A.\n\nSECTION 2. Upon title to the parcel acquired pursuant to Section 1 vesting in the City, the parcel shall, by operation of this Section 2, be incorporated into the Schuylkill River Park, and shall likewise be a part of the Fairmount Park System, consistent with Section 15-201 of The Philadelphia Code.\n\nSECTION 3. The City Solicitor is hereby authorized to impose such terms and conditions on the transaction authorized by this Ordinance as the City Solicitor deems necessary and proper to protect the interests of the City, and to carry out the purposes of this Ordinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "540d943e84670d31768a5fc0df0b37fc1d53ceb13114c2c41a6170ff576a9d6d"
+}

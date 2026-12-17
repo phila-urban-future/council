@@ -1,0 +1,28 @@
+{
+ "file_number": "090019",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/2/2009",
+ "title": "Establishing a parking regulation on Ellsworth street, both sides, 12th street to 11th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233205&GUID=A1B943BB-83F7-4528-9ADE-2CE7A75DD36B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09001900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197888&GUID=AF365472-A8DF-4D72-ACD0-39E65F05BA50"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Ellsworth street, both sides, 12th street to 11th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour parking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nEllsworth street, both sides, 12th street to 11th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d50b0db0b17cfc0aafe2d4df92a9b54a2acc60ce1a0153385406ce8d788cea86"
+}

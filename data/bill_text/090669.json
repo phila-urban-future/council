@@ -1,0 +1,31 @@
+{
+ "file_number": "090669",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 6-300 of The Philadelphia Code, entitled \"Food,\" by amending Section 6-301, entitled \"Food Establishments,\" and amending Chapter 12-900 of The Philadelphia Code, entitled \"Parking Regulations And Penalties,\" by amending Section 12-901, entitled \"Stopping, Standing or Parking Prohibited at Certain Places\", by prohibiting the parking and storage of mobile food vending vehicles on the public streets and rights-of-way whenever food is not being loaded or off-loaded, prepared, manufactured, cooked, processed, dressed, served or distributed from that vehicle, all under certain terms",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233856&GUID=F0BC6466-644D-4D4B-B51D-7077DBFA35DE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09066900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200326&GUID=3F9AD3CE-DC3B-427E-BB89-8173D53AEFC5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-901",
+  "6-301"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 6-300 of The Philadelphia Code, entitled Food, by amending Section 6-301, entitled Food Establishments, and amending Chapter 12-900 of The Philadelphia Code, entitled Parking Regulations And Penalties, by amending Section 12-901, entitled Stopping, Standing or Parking Prohibited at Certain Places, by prohibiting the parking and storage of mobile food vending vehicles on the public streets and rights-of-way whenever food is not being loaded or off-loaded, prepared, manufactured, cooked, processed, dressed, served or distributed from that vehicle, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 6-300 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 6-300. FOOD.\n\r\n\n\r\n\n§ 6-301. Food Establishments.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Every person applying for such license shall supply such information and shall permit such inspection and examination of his food establishment and the food and persons handling food therein as the Board may by regulation prescribe to protect the health of ultimate consumers.\n\r\n\n\r\n\n(a) A license to operate as a mobile food vendor must be renewed on a semiannual basis, and no such license shall be approved or renewed unless the Department has inspected the vending cart or vehicle and determined that it is in compliance with all applicable health and safety requirements of this Code and the regulations adopted by the Board thereunder and that the vendor has identified to the Department the individual(s) holding a valid Food Establishment Personnel Food Safety Certificate who will be present during operation, as required by subsection (8) of this Section.\n\r\n\n\r\n\n{+(b) No mobile food vendor license shall be approved or renewed unless the Department has determined that the mobile food vendor has obtained an off-street parking location in which to park and store the vehicle whenever food is not being loaded or off-loaded, prepared, manufactured, cooked, processed, dressed, served or distributed from that vehicle and that the mobile food vendor is in compliance with Section 12-901(4) of The Philadelphia Code.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Chapter12-900 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES.\n\r\n\n\r\n\n§ 12-901. Stopping, Standing or Parking Prohibited at Certain Places.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(4) No mobile food vendor shall stop, stand or park a mobile vending vehicle on any public street or right-of-way whenever food is not being loaded or off-loaded, prepared, manufactured, cooked, processed, dressed, served or distributed from that vehicle.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 3. This Ordinance shall become effective upon becoming law.\n\r\n\n_________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "de3c56e421256bb8445597f7a892b569fb3b831e7a2a6b47aee3fb84bdb77f1b"
+}

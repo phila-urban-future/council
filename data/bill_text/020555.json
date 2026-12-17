@@ -1,0 +1,28 @@
+{
+ "file_number": "020555",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Establishing a parking regulation on Darien street, west side, Fitzwater street to Catharine street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226571&GUID=9C94DAFE-C939-48C5-A254-0CF761B1F391&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02055500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198811&GUID=E9E06C7C-8169-4910-8BE7-DBEAF683F5E3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Darien street, west side, Fitzwater street to Catharine street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 10:00PM\n\r\n\n(Monday through Wednesday)\n\r\n\n8:00AM to Midnight\n\r\n\n(Thursday through Sunday)\n\r\n\n\r\n\nDarien street, west side, Fitzwater street to Catharine street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bef5160ff8b417bd2128289169e0cf8167b54f13df7e36b2a5a24ce3a92f4872"
+}

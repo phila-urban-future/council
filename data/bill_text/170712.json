@@ -1,0 +1,40 @@
+{
+ "file_number": "170712",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2018",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by adding a new Chapter 21-3000, entitled \"Environmental Justice Reporting,\" to establish standards for studying and reporting on environmental justice, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3154736&GUID=CE91022C-45B6-4692-AF81-AB0C158A66FE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 17071201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6810987&GUID=F8B00787-3442-4E36-BF81-52172702BEC0"
+  },
+  {
+   "name": "CertifiedCopy17071201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6968015&GUID=52B6E196-7F3D-463A-A350-35B81C9709ED"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-3001",
+  "21-3002",
+  "21-3003",
+  "21-3004"
+ ],
+ "sections_cited": [],
+ "n_additions": 23,
+ "n_deletions": 0,
+ "italic_runs": 30,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 21 of The Philadelphia Code, entitled “Miscellaneous,” by adding a new Chapter 21-3000, entitled “Environmental Justice Reporting,” to establish standards for studying and reporting on environmental justice, under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 21. MISCELLANEOUS.\n\n* * *\n\n{+CHAPTER 21-3000. ENVIRONMENTAL JUSTICE REPORTING.+}\n\n{+§ 21-3001 Definitions.+}\n\n{+(1) “Disproportionate effect” means situations of concern where there exists significantly higher and more adverse health and environmental effects on minority populations or low-income populations.+}\n\n{+(2) “Environmental benefit” includes, but is not limited to, access to grants, subsidies, loans and other financial assistance relating to energy efficiency or environmental projects; access to open space, green infrastructure and, where relevant, access to waterfronts; and the implementation of environmental initiatives, including climate resilience measures.+}\n\n{+(3) “Environmental justice” means the fair treatment and meaningful involvement of all persons, regardless of race, color, national origin or income level, with respect to the development, implementation and enforcement of environmental laws, regulations, policies and activities and with respect to the distribution of environmental benefits. Fair treatment means that no group of people, including a racial, ethnic or socioeconomic group, should (i) bear a disproportionate share of the negative environmental consequences resulting from industrial, municipal and commercial operations or the execution of federal, state or local programs and policies; or (ii) receive an inequitably low share of environmental benefits.+}\n\n{+(4) “Environmental justice area” means a low-income community located in the city or a minority community located in the city.+}\n\n{+§ 21-3002 Environmental Justice Advisory Commission.+}\n\n{+(1) Council hereby calls upon the Mayor, with the cooperation of the Office of Sustainability and all relevant city agencies and departments as requested by the Mayor, to establish an Environmental Justice Advisory Commission, for the purpose of providing recommendations to the Mayor and the Office of Sustainability regarding the establishment of standards for studying and reporting regarding environmental justice.+}\n\n{+(2) The Commission should be charged with the duty to prepare and submit a report to the Mayor and the President of City Council, by no later than December 31, 2019, including recommendations regarding:+}\n\n{+(a) Criteria for identifying locations within the City that experience disproportionate environmental effects;+}\n\n{+(b) Methods of collecting data and conducting analysis in identified locations related to environmental factors that reflect environmental justice concerns;+}\n\n{+(c) Existing City programs, policies, activities and processes that may implicate environmental justice concerns;+}\n\n{+(d) Identification and removal of barriers to meaningful decision-making affecting residents of environmental justice areas.+}\n\n{+(3) The Advisory Commission shall be composed of such members as the Mayor may appoint, in consultation with the Council President, and shall meet at such times and in such manner as it deems appropriate to perform a full and comprehensive review of the issues to be covered in its report and recommendations.+}\n\n{+§ 21-3003 Environmental Justice Online Portal.+}\n\n{+(1) Council hereby calls upon the Office of Sustainability, or such other office or agency as the Mayor may designate, in consultation with all relevant city agencies and departments as directed by the Mayor, to create by December 31, 2019, and maintain an environmental justice portal on the city’s website that provides easy access to the following resources:+}\n\n{+(a) Data, maps and other information from city, state and federal sources, and from other relevant sources, relating to environmental justice concerns;+}\n\n{+(b) Any report, recommendations or plan issued by the Environmental Justice Advisory Commission or by any city agency, relating to environmental justice concerns;+}\n\n{+(c) City programs that promote environmental justice and foster community engagement with and participation in agency decision-making that implicates environmental justice concerns; and+}\n\n{+(d) Commonwealth of Pennsylvania and federal programs that promote environmental justice.+}\n\n{+§ 21-3004 Causes of Action.+}\n\n{+Nothing in this Ordinance shall be deemed to create a private right of action to enforce its provisions. Nothing in this Ordinance shall be construed to create any right or benefit enforceable against the City of Philadelphia or any right to judicial review of any action taken by the City of Philadelphia.+}\n\nSECTION 2. Effective Date. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "354a30ad02d8ce9e399bae7f1b6b83403f5e009d93728b97fd92f84200d64655"
+}

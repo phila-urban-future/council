@@ -1,0 +1,28 @@
+{
+ "file_number": "030629",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a \"No Truck Parking\" regulation on North Randolph Street between West Erie Avenue and West Butler Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227486&GUID=E61ECB95-AAE8-47F8-BD99-065BE47B1474&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03062900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199499&GUID=1B40DA18-CC15-4032-85F7-25CEDD3AA79D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a \"No Truck Parking\" regulation on North Randolph Street between West Erie Avenue and West Butler Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following \"No Truck Parking\" regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nNorth Randolph Street between West Erie Avenue and West Butler Street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3e7e47a21a66bbb19dc76119e70cd1f408579b321f6904b4cd5291c6675518a6"
+}

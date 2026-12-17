@@ -1,0 +1,33 @@
+{
+ "file_number": "150652",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" for the purpose of improving the quality of life for students, teachers and all City residents by authorizing capital expenditures for improvements to property owned by the City and City-related agencies including the School District of Philadelphia, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456365&GUID=3D156763-A7BF-498E-8542-DA2B005B8CB5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15065200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4018755&GUID=99B8778D-6AC1-42F4-BF32-74247DC404CF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-2301",
+  "21-2302"
+ ],
+ "sections_cited": [
+  "2-300"
+ ],
+ "n_additions": 11,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 21 of The Philadelphia Code, entitled “Miscellaneous,” for the purpose of improving the quality of life for students, teachers and all City residents by authorizing capital expenditures for improvements to property owned by the City and City-related agencies including the School District of Philadelphia, all under certain terms and conditions.\n\nBody\n\nWHEREAS, The City makes significant capital expenditures every year for the purpose of constructing and maintaining City-owned facilities to serve the public interest and to improve the quality of life for City residents; and\n\nWHEREAS, It is often in the public interest that the City undertake capital expenditures with respect to facilities that, while used and enjoyed by the public, are not owned by the City; and\n\nWHEREAS, Various City-related entities and agencies, including the School District Philadelphia, own and maintain facilities that serve a public purpose and are available for use by the public; and\n\nWHEREAS, It is in the City’s interest to invest capital dollars in properties owned by City-related agencies including the School District of Philadelphia, that serve a public purpose and are available for use by the public for periods of time exceeding five years; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 21. MISCELLANEOUS.\n\n* * *\n\n{+CHAPTER 21-2300. CAPITAL EXPENDITURE ELIGIBILITY REQUIREMENTS.+}\n\n{+§ 21-2301. Definitions.+}\n\n{+(1) “Capital Expenditure” shall be defined as an expenditure for the:+}\n\n{+a) construction of public improvements to real property, including any related professional services;+}\n\n{+b) the purchase of equipment for any public improvements when first erected or acquired; and+}\n\n{+c) the acquisition of property of a permanent nature.+}\n\n{+§ 21-2302. Five-year Useful Life to the City.+}\n\n{+(1) Capital Expenditures shall be undertaken for the exclusive purpose of constructing public improvements to real property (including related professional services and equipment), and purchasing property of a permanent nature, which have a probable useful life to the City of at least five years, pursuant to Section 2-300(2) of The Philadelphia Home Rule Charter.+}\n\n{+(2) Capital Expenditures made with respect to real property that is not owned by the City but is owned by a City-related entity or agency, that serve a public purpose and result in work or projects that are available for use by the public for a period of at least five years, shall be deemed to satisfy the requirements of Section 2-300(2) of The Philadelphia Home Rule Charter. Therefore, such Capital Expenditures are hereby authorized.+}\n\n{+3) Any Capital Expenditure funded with bond proceeds shall comply with the terms and conditions for the use of such proceeds, set forth in the ordinance authorizing the bonds.+}\n\nSECTION 2. This Ordinance shall take effect immediately upon final passage.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6ec6f88a018cc54d7220cd5b0f2499fffac44aa1f5c417f008468ce39e6c81cc"
+}

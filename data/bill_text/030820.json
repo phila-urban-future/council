@@ -1,0 +1,28 @@
+{
+ "file_number": "030820",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire from the Redevelopment Authority, for nominal consideration, properties located at 901-47 North Marshall Street and 910-48 North 6th Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227677&GUID=41235EE9-5903-42B6-BD6C-102D543E97A0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03082000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199520&GUID=C22D9A6A-7067-45FF-AA01-7DD955FEBCF3"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire from the Redevelopment Authority, for nominal consideration, properties located at 901-47 North Marshall Street and 910-48 North 6th Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to acquire from the Redevelopment Authority for nominal consideration the properties located at 910-47 North Marshall Street and 910-48 North 6th Street.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and to carry out the purposes of this Ordinance.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "72028e4561b46d81125a6b0cb6b62cc0db0434fb6a486a5d102e413c547f6391"
+}

@@ -1,0 +1,37 @@
+{
+ "file_number": "190320",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by adding a permissible location, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3929778&GUID=0CD2D80C-2A45-4B10-939C-8C36FCF3BE32&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 19032001, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7289260&GUID=E15B0BAD-1ED9-4DD7-8392-4FD1FBB686F5"
+  },
+  {
+   "name": "CertifiedCopy19032001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7554147&GUID=F0D2D15F-530C-4DAE-8347-E2420FFC0558"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by adding a permissible location, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-213. Farmers’ Markets.\n\n* * *\n\n(7) Permissible Locations. Farmers’ Markets at the following locations shall be permitted:\n\n* * *\n\n{+(lll) The sidewalk and adjoining curb lane of the east side of North Christopher Columbus Boulevard from the Race Street Pier to a point approximately 150 feet south of the Cherry Street Pier.+}\n\n{+(mmm) The sidewalks and adjoining curb lanes of the east and west sides of North Front Street between Oxford Street and Cecil B. Moore Avenue.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n________________________\n\nExplanation:\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "34cdeffc7210f59a735e8ab15d06d548353e98569f2edd0400e89f917428534c"
+}

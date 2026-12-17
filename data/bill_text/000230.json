@@ -1,0 +1,30 @@
+{
+ "file_number": "000230",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "6/1/2000",
+ "title": "Confirming the appointment of Kenneth I. Trujillo, Esquire, as City Solicitor.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224667&GUID=0C31ED7D-69EF-41CE-BAD1-678183045440&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 00023000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200342&GUID=BAD2B2F7-CA84-4987-A1D7-D3E553B3842B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "3-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nConfirming the appointment of Kenneth I. Trujillo, Esquire, as City Solicitor.\n\r\n\nBody\n\r\n\nWHEREAS, The Mayor has appointed Kenneth I. Trujillo as City Solicitor; and\n\r\n\n\r\n\nWHEREAS, Section 3-203 of the Home Rule Charter requires the advice and consent of a majority of all the members of the Council for the appointment of City Solicitor; now therefore\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That Council hereby consents to and confirms the appointment of Kenneth I. Trujillo, Esquire, as City Solicitor.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "998bc195b00049e18d2c1999a2b961571b5fc17e5de240ebcbd3ad7ba85c72e0"
+}

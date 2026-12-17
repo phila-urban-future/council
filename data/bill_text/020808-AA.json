@@ -1,0 +1,34 @@
+{
+ "file_number": "020808-AA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/13/2003",
+ "title": "Extending the discount period and the due date for payment of real estate taxes due in 2003, and enacting special provisions for additions to tax, penalties and interest if such real estate taxes are paid after the due date; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226824&GUID=AEF3703C-0323-43C5-B351-AB87B2D1BE55&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy020808-AA02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198888&GUID=1EEF23C1-EE31-4EFE-BB48-473D5BD82491"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "19-1303"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nExtending the discount period and the due date for payment of real estate taxes due in 2003, and enacting special provisions for additions to tax, penalties and interest if such real estate taxes are paid after the due date; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. For real estate taxes due in 2003 only, the following payment provisions shall apply:\n\n(a) For taxpayers who did not file an appeal from their assessment with the Board of Revision of Taxes, the provisions of Section 19-1303(4) of The Philadelphia Code relating to discounts, additions to tax, interest and penalties shall continue to apply.\n\n(b) For taxpayers who filed an appeal from their assessment with the Board of Revision of Taxes, the following shall apply:\n\n(i) A discount of one percent (1%) shall be allowed upon all real estate taxes paid within sixty (60) days after the date the Board of Revision of Taxes mailed to the taxpayer written notice of a final decision on the taxpayer’s appeal (“Decision Date”).\n\n(ii) Upon all taxes paid more than sixty (60) days but no more than ninety (90) days after the Decision Date, no discount shall be allowed, but no additions to tax, penalties or interest shall be imposed.\n\n(iii) For taxes paid more than ninety (90) days after the Decision Date, additions to tax of one and one-half percent (1½%) shall be imposed on the first day of each following month on which such taxes remain unpaid, up to and including January 1, 2004.\n\n(iv) For taxes paid after January 1, 2004, interest at the rate of three-quarters of one percent (.75%) per month, or part thereof, shall be imposed, and an additional penalty of 1% shall also be imposed on the first day of each month from February 2004 through August 2004.\n\nSECTION 2. This special Ordinance shall apply only with respect to real estate taxes due in 2003. For real estate taxes due in 2004 and thereafter, the provisions of Section 19-1303 of The Philadelphia Code relating to discounts, additions to tax, interest and penalties shall continue to apply, unless otherwise provided by special ordinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6b8fd0e891479e348ad00b7417ac678479c571fe4a1389a33fab7063436fd1fd"
+}

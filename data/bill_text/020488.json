@@ -1,0 +1,28 @@
+{
+ "file_number": "020488",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Establishing a parking regulation on Ridge avenue, west side, between Martin street to Ripka street. Ridge avenue, east side, between Martin street to Hermitage street. East Green lane, both sides, Ridge avenue to Lawton street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226504&GUID=447E081F-67BA-43E9-AD0A-4A7AF2A545D6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02048800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198785&GUID=03E1813F-0C41-4C5D-B4D1-9DB9FBEE337B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Ridge avenue, west side, between Martin street to Ripka street. Ridge avenue, east side, between Martin street to Hermitage street. East Green lane, both sides, Ridge avenue to Lawton street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nRidge avenue, west side, between Martin street to Ripka street. Ridge avenue, east side, between Martin street to Hermitage street. East Green lane, both sides, Ridge avenue to Lawton street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d7d17fca13831d4b7d187b934e52daeda416c0aec9ecf6506de9858b9c23dfdf"
+}

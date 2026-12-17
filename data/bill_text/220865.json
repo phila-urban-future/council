@@ -1,0 +1,39 @@
+{
+ "file_number": "220865",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/25/2023",
+ "title": "Amending Title 18 of The Philadelphia Code, entitled “Commerce,” by adding a new Chapter, entitled “Workforce Development Activity and Reporting,” to promote workforce development activity, and to require the Department of Commerce to report to Council certain aggregate information regarding employment rates and training opportunities, and to report on assessments of the economic impact of the City’s workforce development programs, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5899595&GUID=D110B2F7-EB12-4513-8F0A-CB101CA3B2EF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 22086501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11625879&GUID=49C11C8D-8E82-4ED2-9DD6-D036FF6F51F1"
+  },
+  {
+   "name": "CertifiedCopy22086501",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12088378&GUID=26311D95-A2F1-4AE7-A0CE-1102412804F0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "18-601",
+  "18-602",
+  "18-603"
+ ],
+ "sections_cited": [],
+ "n_additions": 24,
+ "n_deletions": 0,
+ "italic_runs": 43,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 18 of The Philadelphia Code, entitled “Commerce,” by adding a new Chapter, entitled “Workforce Development Activity and Reporting,” to promote workforce development activity, and to require the Department of Commerce to report to Council certain aggregate information regarding employment rates and training opportunities, and to report on assessments of the economic impact of the City’s workforce development programs, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 18 of The Philadelphia Code is amended to read as follows:\n\nTITLE 18. COMMERCE\n\n***\n\n{+CHAPTER 18-600. WORKFORCE DEVELOPMENT ACTIVITY AND REPORTING+}\n\n{+§18-601. Definitions.+}\n\n{+The following definitions shall apply in this Chapter.+}\n\n{+(1) Division. The Division of Workforce Solutions within the Department of Commerce.+}\n\n{+(2) Workforce Development Program(s). Any directly City-funded program(s) or initiative(s) undertaken for the purpose of connecting Philadelphians with jobs and training opportunities or for the purpose of connecting employers to Philadelphia’s workforce+}.\n\n{+(3) Workforce Professional Alliance. A collective of workforce development organizations committed to increasing access to and increasing the impact of career readiness programs for Philadelphians.+}\n\n{+§18-602. Workforce Development Activity Requirements.+}\n\n{+(1) The Division shall be led by member(s) of Department of Commerce leadership. The Division shall promote workforce development in the City for the purpose of connecting Philadelphians with jobs and training opportunities and for the purpose of connecting employers to Philadelphia’s workforce.+}\n\n{+(2) The Division shall serve as a point of contact for employers, including private, public and quasi-public employers, interested in hiring Philadelphians.+}\n\n{+(3) The Division shall collect data and supporting documentation, as is meaningful and available, to comply with the Workforce Development Reporting Requirements as set forth in §18-603.+}\n\n{+(4) The Division shall work in collaboration with Philadelphia Works, the Philadelphia Industrial Development Corporation and other entities outside of municipal government concerned with workforce development.+}\n\n{+(5) The Division shall coordinate with the Workforce Professional Alliance and with other institutional partners concerned with workforce development.+}\n\n{+§18-603. Workforce Development Reporting Requirements.+}\n\n{+(1) The Department of Commerce shall prepare an annual report, and shall provide Council with such reports pursuant to the schedule set forth in paragraph (2) below, that shall include the following:+}\n\n{+(a) a summary of all Workforce Development Programs; and+}\n\n{+(b) an overview, including such data and supporting documentation as is meaningful and available, of the economic effectiveness and other impacts of such Workforce Development Programs; and+}\n\n{+(c) a summary of similar workforce development programs in comparable cities; and+}\n\n{+(d) a summary of national best practices and effective workforce solutions; and+}\n\n{+(e) the following city-wide employment statistics:+}\n\n{+(i) the percentage of employed Philadelphians by race, sex, age and zip code;+}\n\n{+(ii) the number and percentage of jobs based in Philadelphia held by Philadelphians; and+}\n\n{+(f) a summary of which Workforce Development Programs are meeting, exceeding or falling below City objectives and national best practices.+}\n\n{+(2) The first report shall be provided to the Chief Clerk of Council no later than December 31, 2023. Thereafter, an annual report shall be provided to Council no later than June 30 each year.+}\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "f190725fe3cc85bf17f953e27a99aa228418fed1b4e7fbeae68ff1725c8e9215"
+}

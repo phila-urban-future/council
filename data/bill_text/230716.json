@@ -1,0 +1,34 @@
+{
+ "file_number": "230716",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "To approve amendments to the University of Pennsylvania Master Plan in the area bounded by Walnut Street, 33rd Street, Spruce Street, and 34th Street, related to the Stuart Weitzman Hall at 220 S. 33rd Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6388342&GUID=23520448-866C-446F-842C-13D9A1B3B6F5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L230716 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12383174&GUID=590C9785-2F59-42FC-B3DF-673A54EABAB1"
+  },
+  {
+   "name": "CertifiedCopy23071600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12561558&GUID=01723C4B-0D5C-4177-84DC-399FF833CBC7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo approve amendments to the University of Pennsylvania Master Plan in the area bounded by Walnut Street, 33rd Street, Spruce Street, and 34th Street, related to the Stuart Weitzman Hall at 220 S. 33rd Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, the University of Pennsylvania Master Plan is hereby amended, as set forth in attached Exhibit “A” Master Plan dated April 27, 2023 along with Exhibit “B” Master Plan Zoning Calculation Chart, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "dd3780aa17f0fedbb978b7e7e0ed8379299ea306f74fbbe0eb1c89e3dca35d41"
+}

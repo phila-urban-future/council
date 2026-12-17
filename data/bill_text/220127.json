@@ -1,0 +1,30 @@
+{
+ "file_number": "220127",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to The Philadelphia Home Rule Charter to provide for a limitation of Councilmembers’ terms in office to no more than four terms; and providing for the submission of the amendment to the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5452293&GUID=C126B6BC-F254-4015-9EC9-EDA3FF83B185&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 22012700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10668466&GUID=1702B1CC-665C-4C4F-A68A-D779F2BBC81E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "2-100"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nProposing an amendment to The Philadelphia Home Rule Charter to provide for a limitation of Councilmembers’ terms in office to no more than four terms; and providing for the submission of the amendment to the electors of Philadelphia.\n\nBody\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to The Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now, therefore, be it\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to The Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by Ordinance:\n\nMatter added by this amendment indicated by {+italics+}.\n\nARTICLE II\n\nLEGISLATIVE BRANCH\n\nThe Council - Its Election, Organization, Powers and Duties\n\nCHAPTER 1\n\nTHE COUNCIL\n\n§ 2-100. Number, Terms and Salaries of Councilmen\n\n{+(1)+} The Council shall consist of seventeen members, of whom ten shall be elected from districts and seven from the City at large. The terms of councilmembers shall be four years from the first Monday of January following the year in which they were elected except that a councilmember elected to fill a vacancy shall serve only for the balance of the unexpired term.\n\n{+(2)+} {+Councilmembers shall not be eligible for election for more than four terms that commence on or after the first Monday of January 2024.+}\n\n{+(3)+} Each councilmember shall receive a salary at the rate of $9,000 per annum, or such other sum as the Council shall from time to time ordain, and the President of Council shall receive in addition a salary at the rate of $1,000 per annum, or such other sum as the Council shall from time to time ordain.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e4839a0cbd1ceba18f07108738dcab2f86b9ad41eb9ef7f60a21e0f3b5d8b82c"
+}

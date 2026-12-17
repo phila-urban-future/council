@@ -1,0 +1,30 @@
+{
+ "file_number": "000085",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by providing that if City Council approval is required for a contract for the construction, acquisition, lease or operation of a building or structure owned or leased by the City, or the construction, acquisition, lease or operation of which is financed in whole or in any part by the City, then any consideration that is paid for the naming, designating or titling of such building or structure must be paid to the City; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224522&GUID=D9056E5E-2545-477B-9ADB-6AE9B9EABB2F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00008500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199151&GUID=87DAF55E-A439-4E9C-ACBE-A178A7502299"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-109"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 17 of The Philadelphia Code, entitled Contracts and Procurement, by providing that if City Council approval is required for a contract for the construction, acquisition, lease or operation of a building or structure owned or leased by the City, or the construction, acquisition, lease or operation of which is financed in whole or in any part by the City, then any consideration that is paid for the naming, designating or titling of such building or structure must be paid to the City; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 17. CONTRACTS AND PROCUREMENT\n\r\n\nCHAPTER 17-100. PROCUREMENT CONTRACTS\n\r\n\n* * *\n\r\n\n{+§17-109. Naming of Facilities in Connection with Certain Contracts.+}\n\r\n\n{+(1) The following definitions shall apply for purposes of this Section 17-109 only:+}\n\r\n\n{+(a) Building Contract. A contract for the construction, acquisition, lease or operation of a building or structure owned or leased by the City, or the construction, acquisition, lease or operation of which is financed in whole or in any part by the City, if any aspect of such contract requires City Council approval pursuant to a provision of the Philadelphia Home Rule Charter or other applicable law.+}\n\r\n\n{+(2) No Building Contract shall be approved by City Council if consideration is to be paid under such Building Contract, or under any other agreement, for the naming, designating or titling of the building or structure which is the subject of such Building Contract, unless such consideration is to be paid to the City.+}\n\r\n\n{+(3) City Council may by ordinance waive the provisions of this Section.+}\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "724645b67996d902932bb0dd08241e3c0ec8672af75ac64641d1096ba2167093"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "080404",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2008",
+ "title": "Authorizing the construction of a sewer and appurtenant work, required to alleviate unsanitary conditions in a portion of East Willow Grove Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232618&GUID=A05A664D-C888-43CF-80F3-7862C38195FD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08040400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197296&GUID=0FBDD9BA-C55F-4591-B5C5-90642493B105"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of a sewer and appurtenant work, required to alleviate unsanitary conditions in a portion of East Willow Grove Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewers to alleviate unsanitary conditions, in the following locations:\n\r\n\n\r\n\nEast Willow Grove Avenue from Germantown Avenue to Winston Road\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a72ae5e63af667c91706cd6f17f4b1c3ba4909cc0747f8e965e4ea97b3859ae8"
+}
