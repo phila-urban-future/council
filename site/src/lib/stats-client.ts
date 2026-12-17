@@ -9,7 +9,7 @@ const COLORS = ["#6A1A49", "#D77A32", "#528F6C", "#A74F39"]; // policy, routine,
 const W = 900;
 let D, V;
 /** Page settings a chart may read (the Members page's share/count switch). */
-export const state = { mode: "share", sort: "policy" };
+export const state = { mode: "share", sort: "policy", subject: "" };
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const fmt = (n) => n.toLocaleString("en-US");
@@ -31,8 +31,8 @@ function sumYears(ys) {
 function members(ys) {
   const out = [];
   for (const [m, byY] of Object.entries(D.per)) {
-    const r = { id: m, name: D.names[m], g: [0, 0, 0, 0], pf: 0, pp: 0, no: 0, votes: 0 };
-    for (const y of ys) { const x = byY[y]; if (!x) continue; x.g.forEach((n, i) => (r.g[i] += n)); r.pf += x.pf; r.pp += x.pp; r.no += x.no; r.votes += x.votes; }
+    const r = { id: m, name: D.names[m], g: [0, 0, 0, 0], pf: 0, pp: 0, nh: 0, no: 0, votes: 0 };
+    for (const y of ys) { const x = byY[y]; if (!x) continue; x.g.forEach((n, i) => (r.g[i] += n)); r.pf += x.pf; r.pp += x.pp; r.nh += x.nh ?? 0; r.no += x.no; r.votes += x.votes; }
     r.total = r.g.reduce((a, b) => a + b, 0);
     if (r.total || r.votes) out.push(r);
   }
@@ -241,6 +241,26 @@ Object.assign(CHARTS, {
     const m = median(days), ma = median(all);
     return frame(`How long it takes to pass a policy bill, ${p.label}`, days.length ? `From introduction to passing Council. Half took ${weeks(m)} or less${ma ? ` (since 2000: ${weeks(ma)})` : ""}.` : "No policy bills from this period have passed yet.", H, body, `${fmt(days.length)} bills that passed`);
   },
+
+  // Hearings: each member's policy bills that passed, that were heard but didn't pass, and that never got a hearing.
+  hearings(p) {
+    const min = p.kind === "year" ? 3 : 8;
+    const rows = members(p.years).filter((r) => r.pf >= min).sort((a, b) => b.nh / b.pf - a.nh / a.pf || b.pf - a.pf);
+    const lw = 190, bw = W - lw - 200, rh = 24, cols = [FLOWK[0][1], FLOWK[3][1], FLOWK[4][1]];
+    let body = [["Passed Council", cols[0]], ["Heard, not passed", cols[1]], ["Never got a hearing", cols[2]]]
+      .map(([l, c], i) => `<rect x="${i * 220}" y="-6" width="12" height="12" rx="2" fill="${c}"/>` + text(i * 220 + 18, 4, l, { size: 12.5 })).join("");
+    rows.forEach((r, k) => {
+      const y = 22 + k * rh, parts = [r.pp, r.pf - r.pp - r.nh, r.nh];
+      body += nameLink(r.id, lw - 10, y + 13, short(r.name), { size: 13, anchor: "end" });
+      let x = lw;
+      parts.forEach((v, i) => { const w = (v / r.pf) * bw; body += (parts.slice(i + 1).every((m) => !m) ? hbarEnd : rect)(x, y + 2, Math.max(0, w - (i < 2 && parts[i + 1] ? 2 : 0)), rh - 8, cols[i]); x += w; });
+      body += `<g><title>${esc(`${r.name}: ${r.pf} policy bills; ${r.pp} passed Council, ${r.nh} never got a hearing`)}</title><rect x="${lw}" y="${y}" width="${bw}" height="${rh}" fill="transparent"/></g>`;
+      body += text(lw + bw + 8, y + 13, `${r.nh} of ${r.pf} never heard (${pct(r.nh, r.pf)})`, { size: 11.5, fill: MUTED });
+    });
+    const t = rows.reduce((a, r) => [a[0] + r.pf, a[1] + r.nh], [0, 0]);
+    return frame(`Whose policy bills get a hearing, ${p.label}`, `Each member's policy bills as prime sponsor, most never heard first. Overall, ${pct(t[1], t[0])} never got a hearing.${open(p) ? " Recent bills can still get one." : ""}`,
+      30 + rows.length * rh, body, `members with ${min} or more policy bills`);
+  },
   // Committees: policy bills referred, how many passed, how many never got a hearing.
   committees(p) {
     const t = {};
@@ -265,7 +285,10 @@ Object.assign(CHARTS, {
 // ---------------------------------------------------------------- Votes
 // Divided decisions come from analysis/divided.py; agreement is worked out here for the picked period the
 // same way it does it: among decisions both members cast Yes or No on, the share they voted the same way.
-const decisionsIn = (p) => V.decisions.filter((d) => p.years.includes(+d.d.slice(0, 4)));
+// Divided decisions in the picked period, and on the picked subject if there is one.
+const onSubject = (d) => !state.subject || d.a === state.subject;
+const decisionsIn = (p) => V.decisions.filter((d) => p.years.includes(+d.d.slice(0, 4)) && onSubject(d));
+const subjLabel = () => (state.subject ? `, ${V.areaNames[state.subject].toLowerCase()}` : "");
 const minShared = (p) => (p.kind === "year" ? 5 : 10);
 function votesStats(p) {
   const ds = decisionsIn(p), mem = {}, pair = {};
@@ -322,9 +345,9 @@ Object.assign(CHARTS, {
     const { mem, pair } = votesStats(p), min = minShared(p);
     const ms = Object.keys(mem).filter((m) => mem[m].cast >= min);
     const ok = Object.values(pair).filter((q) => q.n >= min && ms.includes(q.a) && ms.includes(q.b));
-    if (!ok.length) return frame(`Factions, ${p.label}`, "Too few divided votes in this period to compare pairs.", 20, "");
+    if (!ok.length) return frame(`Factions${subjLabel()}, ${p.label}`, `Too few divided votes${state.subject ? " on this subject" : ""} in this period to compare pairs. Try a whole term, or all subjects.`, 20, "");
     const order = clusterOrder(ms, ok.map((q) => ({ a: q.a, b: q.b, v: q.rate })));
-    return grid(`Factions, ${p.label}`, "How often each pair voted the same way on divided votes. Members who vote alike sit together.", order, (a, b) => {
+    return grid(`Factions${subjLabel()}, ${p.label}`, `How often each pair voted the same way on ${decisionsIn(p).length} divided votes${state.subject ? " on this subject" : ""}. Members who vote alike sit together.`, order, (a, b) => {
       const q = pair[a < b ? `${a}|${b}` : `${b}|${a}`];
       if (!q || q.n < min) return { fill: "#FFFFFF", text: "#4a4a4a", label: "", tip: `${D.names[a]} and ${D.names[b]}: only ${q?.n ?? 0} divided votes together, too few to rate` };
       const [, , fill, tx] = AGREE.find(([m]) => q.rate >= m);
@@ -371,7 +394,7 @@ Object.assign(CHARTS, {
   },
   divided(p) {
     const ys = []; for (let y = D.first; y <= D.last; y++) ys.push(y);
-    const per = Object.fromEntries(ys.map((y) => [y, 0])); for (const d of V.decisions) per[+d.d.slice(0, 4)]++;
+    const per = Object.fromEntries(ys.map((y) => [y, 0])); for (const d of V.decisions) if (onSubject(d)) per[+d.d.slice(0, 4)]++;
     const max = Math.max(1, ...Object.values(per)), H = 200, lw = 30, cw = (W - lw) / ys.length;
     let body = "";
     ys.forEach((y, j) => {
@@ -381,7 +404,7 @@ Object.assign(CHARTS, {
       if (y % 4 === 0 || y === D.last) body += text(lw + j * cw + cw / 2, H - 12, String(y), { size: 11.5, fill: MUTED, anchor: "middle" });
     });
     body += `<line x1="${lw}" x2="${W}" y1="${H - 30}" y2="${H - 30}" stroke="${LINE}"/>`;
-    return frame("Divided votes per year since 2000", `Full-Council votes with at least one Yes and one No. ${p.label} is highlighted.`, H, body, `${D.last} is the year so far`);
+    return frame(`Divided votes per year since 2000${subjLabel()}`, `Full-Council votes with at least one Yes and one No. ${p.label} is highlighted.`, H, body, `${D.last} is the year so far`);
   },
 });
 
@@ -397,10 +420,10 @@ export function votesPage(p) {
     return qs.length ? qs.filter((q) => q.rate === best).map((q) => (q.a === m ? q.b : q.a)).map(link).join(", ") + ` <span class="muted small">(${Math.round(best * 100)}%)</span>` : `<span class="muted">too few shared votes</span>`;
   };
   document.getElementById("v-tiles").innerHTML = [
-    [fmt(ds.length), `divided votes, ${p.label}`],
+    [fmt(ds.length), `divided votes${subjLabel()}, ${p.label}`],
     [rows[0]?.no ? esc(surname(rows[0].id)) : "—", `most No votes (${rows[0]?.no ?? 0})`],
     [joint[0] ? `${esc(surname(joint[0].a))} &amp; ${esc(surname(joint[0].b))}` : "—", `most often No together (${joint[0]?.bothNo ?? 0} times)`],
-    [fmt(V.decisions.length), "divided votes since 2000"],
+    [fmt(V.decisions.filter(onSubject).length), `divided votes since 2000${subjLabel()}`],
   ].map(([n, l]) => `<div class="stat"><div class="stat__n">${n}</div><div class="stat__l">${l}</div></div>`).join("");
   document.getElementById("v-pack").innerHTML = rows.map((r) => `<tr><td>${link(r.id)}</td><td>${r.cast}</td><td>${r.no}</td><td>${r.losing}</td><td>${partners(r.id)}</td></tr>`).join("") || `<tr><td colspan="5" class="muted">No divided votes in this period.</td></tr>`;
   document.getElementById("v-joint").innerHTML = joint.map((q) => `<tr><td>${link(q.a)} and ${link(q.b)}</td><td>${q.bothNo}</td><td>${q.same} of ${q.n} (${Math.round(q.rate * 100)}%)</td></tr>`).join("") || `<tr><td colspan="3" class="muted">No two members voted No together in this period.</td></tr>`;
@@ -410,7 +433,7 @@ export function votesPage(p) {
     const t = V.titles[d.f[0]];
     return `<tr><td style="white-space:nowrap">${fdate(d.d)}</td><td>${d.f.map((f) => `<a href="${D.base}/bills/${f}/"><b>${f}</b></a>`).join(", ")}${d.f.length > 1 ? ' <span class="muted small">(voted together)</span>' : ""}${t ? `<div class="small clamp">${esc(t)}</div>` : ""}</td><td style="white-space:nowrap">${d.y}–${d.n}</td><td class="small">${no}</td></tr>`;
   }).join("") || `<tr><td colspan="4" class="muted">No divided votes in this period.</td></tr>`;
-  for (const el of document.querySelectorAll("[data-period-label]")) el.textContent = p.label;
+  for (const el of document.querySelectorAll("[data-period-label]")) el.textContent = `${p.label}${subjLabel()}`;
 }
 
 export function tiles(p, el) {
@@ -468,6 +491,18 @@ export function mount({ select, toValue = (v) => v, fromHash = (h) => h, after =
     for (const a of document.querySelectorAll("a[data-keep-period]")) a.hash = cur.value;
   }
   sel.addEventListener("change", draw);
+  const subjSel = document.getElementById("subject");
+  if (subjSel) {
+    const q = new URLSearchParams(location.search).get("subject");
+    if (q && [...subjSel.options].some((o) => o.value === q)) subjSel.value = q;
+    state.subject = subjSel.value;
+    subjSel.addEventListener("change", () => {
+      state.subject = subjSel.value;
+      const u = new URL(location.href); if (state.subject) u.searchParams.set("subject", state.subject); else u.searchParams.delete("subject");
+      history.replaceState(null, "", u.pathname + u.search + location.hash);
+      draw();
+    });
+  }
   const sortSel = document.getElementById("sort");
   if (sortSel) sortSel.addEventListener("change", () => { state.sort = sortSel.value; draw(); });
   for (const b of document.querySelectorAll("[data-mode]")) b.addEventListener("click", () => {

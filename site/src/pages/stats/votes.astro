@@ -8,12 +8,18 @@ import StatsChart from "../../components/StatsChart.astro";
 import PeriodPicker from "../../components/PeriodPicker.astro";
 import { fmtDate, memberName } from "../../lib/data";
 import { statsData, votesClientData } from "../../lib/stats";
+import { areas } from "../../lib/data";
 import { termLabel, votesData } from "../../lib/votes";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const V = votesData();
 const term = V.currentTerm;
 const link = (id: string) => `${base}/members/${id}/`;
+// Subjects that have divided votes, most first.
+const VC = votesClientData();
+const subjCount = new Map<string, number>();
+for (const d of VC.decisions) if (d.a) subjCount.set(d.a, (subjCount.get(d.a) ?? 0) + 1);
+const subjects = areas().areas.filter((a) => subjCount.has(a.id)).sort((a, b) => subjCount.get(b.id)! - subjCount.get(a.id)!);
 
 const cos = V.signals.filter((x) => x.signal === "cosponsor" && x.z !== null && !x.thin);
 
@@ -33,7 +39,14 @@ const history = [...V.termList].reverse().map((t) => {
   <p class="lede">Nearly every Council vote is unanimous, and a unanimous vote says nothing about who sides with whom. This page looks only at the <b>divided votes</b>: full-Council roll calls with at least one Yes and one No. There have been {V.decisions.length} since 2000.</p>
   <p class="how">A package of bills voted together, or one bill voted on twice the same way, counts once. Ceremonial resolutions are left out. Absent members are not counted for or against anyone. The numbers are small, so a single vote moves a percentage a lot; a single year has few divided votes, so a pair needs only 5 shared votes to be rated there (10 for a term). From the record&rsquo;s own <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/analysis/divided.py">analysis/divided.py</a>, as of {fmtDate(V.asOf)}.</p>
 
-  <PeriodPicker initial="term" />
+  <PeriodPicker initial="term">
+    <label>Subject
+      <select id="subject">
+        <option value="">All subjects</option>
+        {subjects.map((a) => <option value={a.id}>{a.name} ({subjCount.get(a.id)} since 2000)</option>)}
+      </select>
+    </label>
+  </PeriodPicker>
   <div class="stats" id="v-tiles"></div>
 
   <h2>Factions</h2>
@@ -93,10 +106,10 @@ const history = [...V.termList].reverse().map((t) => {
     </table>
   </div>
 
-  <p class="note small">Coming next: factions by subject, from each divided vote&rsquo;s subject area, once the taxonomy is final. Download the tables behind this page by running <code>analysis/divided.py</code>; see the <a href={`${base}/data/`}>data page</a>.</p>
+  <p class="note small">A divided vote takes its subject from its first bill&rsquo;s area in <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/taxonomy/README.md">the published taxonomy</a> (<code>bill_areas.csv</code>). Download the tables behind this page by running <code>analysis/divided.py</code>; see the <a href={`${base}/data/`}>data page</a>.</p>
 
   <script is:inline type="application/json" id="stats-data" set:html={JSON.stringify(statsData())}></script>
-  <script is:inline type="application/json" id="votes-data" set:html={JSON.stringify(votesClientData())}></script>
+  <script is:inline type="application/json" id="votes-data" set:html={JSON.stringify(VC)}></script>
   <script>
     import { mount, votesPage } from "../../lib/stats-client";
     mount({ select: "period", after: votesPage });
