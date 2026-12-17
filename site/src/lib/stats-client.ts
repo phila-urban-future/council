@@ -187,6 +187,81 @@ export const CHARTS = {
 };
 
 
+// ---------------------------------------------------------------- How bills move (policy bills)
+const FLOWK = [["Became law", "#6A1A49", "#fff"], ["Passed Council, not law", "#A74F39", "#fff"], ["Reported out, never passed", "#D77A32", "#000"],
+  ["Heard in committee only", "#FBB571", "#000"], ["Never got a hearing", "#CFC7CC", "#000"]];
+function flowSum(ys) {
+  const f = [0, 0, 0, 0, 0], days = [];
+  for (const y of ys) { const r = D.flow[y]; if (!r) continue; r.f.forEach((n, i) => (f[i] += n)); days.push(...r.days); }
+  days.sort((a, b) => a - b);
+  return { f, days, n: f.reduce((a, b) => a + b, 0) };
+}
+const median = (xs) => (xs.length ? (xs.length % 2 ? xs[(xs.length - 1) / 2] : (xs[xs.length / 2 - 1] + xs[xs.length / 2]) / 2) : null);
+const weeks = (d) => `${Math.round(d / 7)} weeks`;
+const allTerms = () => { const t = []; for (let s = D.first; s <= D.last; s += 4) t.push(period(`t:${s}-${s + 3}`)); return t.reverse(); };
+const open = (p) => p.partial || p.years.includes(D.last) || p.years.includes(D.last - 1);
+Object.assign(CHARTS, {
+  // What became of policy bills: the picked period, then every term since 2000 for comparison.
+  fate(p) {
+    const rows = [p, ...allTerms().filter((t) => t.value !== p.value)];
+    const lw = 170, bw = W - lw - 60, rh = 30;
+    let body = FLOWK.map(([l, c], i) => `<rect x="${(i % 3) * 250}" y="${Math.floor(i / 3) * 20 - 10}" width="12" height="12" rx="2" fill="${c}"/>` + text((i % 3) * 250 + 18, Math.floor(i / 3) * 20, l, { size: 12.5 })).join("");
+    const top = 42;
+    rows.forEach((r, k) => {
+      const { f, n } = flowSum(r.years), y = top + k * rh + (k ? 14 : 0);
+      body += text(lw - 10, y + 15, r.label.replace(" term", ""), { size: 13, anchor: "end", weight: k ? 400 : 700 });
+      if (k === 1) body += text(0, y - 6, "Every term since 2000", { size: 11.5, fill: MUTED });
+      let x = lw;
+      f.forEach((v, i) => {
+        const w = n ? (v / n) * bw : 0;
+        body += `<g><title>${esc(`${r.label}: ${FLOWK[i][0].toLowerCase()}, ${v} of ${n} policy bills (${pct(v, n)})`)}</title>${(i === 4 || f.slice(i + 1).every((m) => !m) ? hbarEnd : rect)(x, y + 3, Math.max(0, w - 2), rh - 10, FLOWK[i][1])}</g>`;
+        if (w > 36) body += text(x + w / 2 - 1, y + 15, pct(v, n), { size: 11, fill: FLOWK[i][2], anchor: "middle" });
+        x += w;
+      });
+      body += text(lw + bw + 6, y + 15, fmt(n), { size: 12, fill: MUTED });
+    });
+    const { f, n } = flowSum(p.years), died = f[2] + f[3] + f[4];
+    return frame(`What became of policy bills, ${p.label}`, `${pct(f[0] + f[1], n)} passed Council. Of the rest, ${pct(f[4], died)} never got a hearing.${open(p) ? " Recent bills can still move." : ""}`,
+      top + rows.length * rh + 14, body, "by year filed · policy bills only");
+  },
+  // How long passing takes: days from introduction to passing Council, bucketed.
+  speed(p) {
+    const B = [[28, "4 weeks or less"], [56, "5–8 weeks"], [91, "9–13 weeks"], [182, "3–6 months"], [365, "6–12 months"], [Infinity, "over a year"]];
+    const { days } = flowSum(p.years), all = flowSum(Object.keys(D.flow).map(Number)).days;
+    const cnt = B.map(() => 0); for (const d of days) cnt[B.findIndex(([m]) => d <= m)]++;
+    const max = Math.max(1, ...cnt), H = 220, cw = W / B.length;
+    let body = "";
+    B.forEach(([, l], i) => {
+      const h = (cnt[i] / max) * (H - 50), x = i * cw + 14;
+      body += `<g><title>${esc(`${l}: ${cnt[i]} bills (${pct(cnt[i], days.length)})`)}</title>${vbarEnd(x, H - 30 - h, cw - 28, h, COLORS[0])}</g>`;
+      body += text(x + (cw - 28) / 2, H - 36 - h, `${cnt[i]}`, { size: 12, anchor: "middle" });
+      body += text(x + (cw - 28) / 2, H - 12, l, { size: 12, fill: MUTED, anchor: "middle" });
+    });
+    body += `<line x1="0" x2="${W}" y1="${H - 30}" y2="${H - 30}" stroke="${LINE}"/>`;
+    const m = median(days), ma = median(all);
+    return frame(`How long it takes to pass a policy bill, ${p.label}`, days.length ? `From introduction to passing Council. Half took ${weeks(m)} or less${ma ? ` (since 2000: ${weeks(ma)})` : ""}.` : "No policy bills from this period have passed yet.", H, body, `${fmt(days.length)} bills that passed`);
+  },
+  // Committees: policy bills referred, how many passed, how many never got a hearing.
+  committees(p) {
+    const t = {};
+    for (const y of p.years) for (const [c, r] of Object.entries(D.comm[y] ?? {})) { const x = (t[c] ??= [0, 0, 0]); r.forEach((n, i) => (x[i] += n)); }
+    const min = p.kind === "year" ? 2 : 5;
+    const rows = Object.entries(t).filter(([, r]) => r[0] >= min).sort((a, b) => b[1][0] - a[1][0]);
+    const max = Math.max(1, ...rows.map(([, r]) => r[0])), lw = 260, bw = W - lw - 210, rh = 26;
+    let body = [["Passed Council", FLOWK[0][1]], ["Not passed, had a hearing", FLOWK[3][1]], ["Never got a hearing", FLOWK[4][1]]]
+      .map(([l, c], i) => `<rect x="${i * 220}" y="-6" width="12" height="12" rx="2" fill="${c}"/>` + text(i * 220 + 18, 4, l, { size: 12.5 })).join("");
+    rows.forEach(([c, [n, ps, none]], k) => {
+      const y = 24 + k * rh, parts = [ps, n - ps - none, none], cols = [FLOWK[0][1], FLOWK[3][1], FLOWK[4][1]];
+      body += text(lw - 10, y + 14, c, { size: 13, anchor: "end" });
+      let x = lw;
+      parts.forEach((v, i) => { const w = (v / max) * bw; body += (parts.slice(i + 1).every((m) => !m) ? hbarEnd : rect)(x, y + 3, Math.max(0, w - (i < 2 ? 2 : 0)), rh - 10, cols[i]); x += w; });
+      body += `<g><title>${esc(`${c}: ${n} policy bills referred; ${ps} passed Council, ${none} never got a hearing`)}</title><rect x="${lw}" y="${y}" width="${bw}" height="${rh}" fill="transparent"/></g>`;
+      body += text(x + 6, y + 14, `${ps} of ${n} passed · ${none} no hearing`, { size: 11.5, fill: MUTED });
+    });
+    return frame(`Where policy bills go, by committee, ${p.label}`, "Policy bills by the committee they were referred to.", 30 + rows.length * rh, body, `committees with ${min} or more policy bills`);
+  },
+});
+
 // ---------------------------------------------------------------- Votes
 // Divided decisions come from analysis/divided.py; agreement is worked out here for the picked period the
 // same way it does it: among decisions both members cast Yes or No on, the share they voted the same way.

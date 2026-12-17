@@ -11,11 +11,40 @@ export interface StatsData {
   per: Record<string, Record<number, { g: number[]; pf: number; pp: number; no: number; votes: number; a?: Record<string, number> }>>;
   areas: [string, string][];
   base: string;
+  /** Policy bills by filed year: what became of them (FLOW order), and days from introduction to passing Council. */
+  flow: Record<number, { f: number[]; days: number[] }>;
+  /** Policy bills by filed year and committee: [referred, passed Council, never got a hearing]. */
+  comm: Record<number, Record<string, number[]>>;
   names: Record<string, string>;
   groups: [string, string][];
   first: number;
   last: number;
 }
+
+/** What became of a policy bill, furthest step first: became law; passed Council but not law (vetoed, or still with
+ *  the Mayor); reported out of committee but never passed; heard in committee but never reported; never got a
+ *  hearing. From the bill's Legistar actions. */
+export const FLOW = ["law", "passed", "reported", "heard", "none"] as const;
+function flowOf(b: Bill): (typeof FLOW)[number] {
+  if (b.status === "ENACTED") return "law";
+  if (passedCouncil(b) || /VETO/i.test(b.status ?? "")) return "passed";
+  let st = 0;
+  for (const a of b.actions ?? []) {
+    const x = (a.action ?? "").toUpperCase();
+    if (x.includes("PASSED")) return "passed";
+    if (x.includes("REPORTED") || /FIRST READING|SECOND READING|FINAL PASSAGE/.test(x) || x === "READ") st = Math.max(st, 2);
+    else if (x.includes("HEARING HELD")) st = Math.max(st, 1);
+  }
+  return st === 2 ? "reported" : st === 1 ? "heard" : "none";
+}
+const daysToPass = (b: Bill) => {
+  const d = (b.actions ?? []).filter((a) => a.date && /PASSED/i.test(a.action ?? "")).map((a) => a.date!.slice(0, 10)).sort()[0];
+  if (!d || !b.file_created) return null;
+  const n = Math.round((Date.parse(d) - Date.parse(b.file_created.slice(0, 10))) / 864e5);
+  return n >= 0 ? n : null;
+};
+/** "Committee on Streets and Services" -> "Streets and Services"; joint referrals count as "Joint committees". */
+const commName = (c?: string) => !c ? "" : /^Joint|^Committees on/.test(c) ? "Joint committees" : c === "CITY COUNCIL" ? "" : c.replace(/^Committee on (the )?/, "").replace(/^Committee of the Whole$/, "Committee of the Whole");
 
 let cached: StatsData | undefined;
 export function statsData(): StatsData {
@@ -26,6 +55,7 @@ export function statsData(): StatsData {
   const years: StatsData["years"] = {};
   const per: StatsData["per"] = {};
   const yr = (y: number) => (years[y] ??= { g: [0, 0, 0, 0], passed: 0, law: 0, rc: 0, split: 0 });
+  const flow: StatsData["flow"] = {}, comm: StatsData["comm"] = {};
   const pm = (m: string, y: number) => ((per[m] ??= {})[y] ??= { g: [0, 0, 0, 0], pf: 0, pp: 0, no: 0, votes: 0 });
   for (let y = FIRST_YEAR; y <= last; y++) yr(y);
 
@@ -36,6 +66,13 @@ export function statsData(): StatsData {
     if (g && y >= FIRST_YEAR && y <= last) {
       const i = G.indexOf(g);
       yr(y).g[i]++;
+      if (g === "policy" && b.type === "Bill") {
+        const fl = (flow[y] ??= { f: [0, 0, 0, 0, 0], days: [] }), k = flowOf(b);
+        fl.f[FLOW.indexOf(k)]++;
+        const d = daysToPass(b); if (d !== null) fl.days.push(d);
+        const c = commName(b.committee);
+        if (c) { const r = ((comm[y] ??= {})[c] ??= [0, 0, 0]); r[0]++; if (k === "law" || k === "passed") r[1]++; if (k === "none") r[2]++; }
+      }
       if (prime) {
         const r = pm(prime, y);
         r.g[i]++;
@@ -66,7 +103,9 @@ export function statsData(): StatsData {
     years, per, names, groups: OUTPUT_GROUPS.map(([, label, , color]) => [label, color]), first: FIRST_YEAR, last,
     areas: areas().areas.filter((a) => a.id !== "ceremonial" && a.id !== "other").map((a) => [a.id, a.name]),
     base: import.meta.env.BASE_URL.replace(/\/$/, ""),
+    flow, comm,
   };
+  for (const f of Object.values(flow)) f.days.sort((a, b) => a - b);
   return cached;
 }
 
