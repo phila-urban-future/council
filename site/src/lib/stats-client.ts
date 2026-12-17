@@ -318,19 +318,31 @@ export function tiles(p, el) {
 }
 
 // PNG: draw the chart's SVG onto a canvas at 2x. The SVG uses system fonts, so the image matches the page.
-function download(fig, p) {
+// Saved PNGs carry a band along the bottom with the site address and the CPUF map mark, so a chart shared on its
+// own still says where it came from.
+const BAND = 52, M = 28; // the bottom band, and a margin all round
+const loadImg = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+async function download(fig, p) {
   const svg = fig.querySelector("svg"), vb = svg.viewBox.baseVal, s = 2;
-  const img = new Image();
-  img.onload = () => {
-    const c = document.createElement("canvas"); c.width = vb.width * s; c.height = vb.height * s;
-    const ctx = c.getContext("2d"); ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height); ctx.drawImage(img, 0, 0, c.width, c.height);
-    c.toBlob((b) => {
-      const a = document.createElement("a"); a.href = URL.createObjectURL(b);
-      a.download = `phl-council-${fig.dataset.chart}-${p.label.replace(/[^0-9a-z]+/gi, "-")}.png`.toLowerCase(); a.click();
-      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-    });
-  };
-  img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(new XMLSerializer().serializeToString(svg));
+  const chart = await loadImg("data:image/svg+xml;charset=utf-8," + encodeURIComponent(new XMLSerializer().serializeToString(svg)));
+  const mark = await loadImg(`${D.base}/favicon.svg`).catch(() => null);
+  const c = document.createElement("canvas"); const w = vb.width + 2 * M, h = vb.height + BAND + 2 * M;
+  c.width = w * s; c.height = h * s;
+  const ctx = c.getContext("2d"); ctx.scale(s, s);
+  ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h);
+  ctx.drawImage(chart, M, M, vb.width, vb.height);
+  ctx.fillStyle = LINE; ctx.fillRect(M, M + vb.height + 4, vb.width, 1);
+  const mh = 34, mw = mark ? (mh * mark.width) / mark.height : 0, my = M + vb.height + 14, rx = M + vb.width;
+  if (mark) ctx.drawImage(mark, rx - mw, my, mw, mh);
+  ctx.fillStyle = INK; ctx.font = `600 13px ${FONT}`; ctx.textAlign = "right"; ctx.textBaseline = "middle";
+  ctx.fillText(`${location.host}${D.base}/stats/`, rx - mw - 12, my + mh / 2 - 8);
+  ctx.fillStyle = MUTED; ctx.font = `12px ${FONT}`;
+  ctx.fillText("Center for Philadelphia's Urban Future", rx - mw - 12, my + mh / 2 + 9);
+  c.toBlob((b) => {
+    const a = document.createElement("a"); a.href = URL.createObjectURL(b);
+    a.download = `phl-council-${fig.dataset.chart}-${p.label.replace(/[^0-9a-z]+/gi, "-")}.png`.toLowerCase(); a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
 }
 
 /**
