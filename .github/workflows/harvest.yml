@@ -9,16 +9,19 @@ name: Weekly Legistar harvest
 # bypass), after the same checks the repository's own `check` job runs.
 
 on:
-  schedule:
-    # Mondays 09:00 UTC (~4-5am Philadelphia, depending on DST). Council is in
-    # session roughly September-June; the harvest is cheap enough to just run
-    # year-round rather than special-case recess.
-    #
-    # Verified 2026-09-20: temporarily moved to fire imminently (run
-    # 35497612722, event=schedule) to confirm a genuine scheduled trigger
-    # takes the same code path as workflow_dispatch through "Resolve and
-    # validate the years scope" — it does. Reverted here now that's confirmed.
-    - cron: "0 9 * * 1"
+  # Scheduled by the Cloudflare Worker in scheduler/ (GitHub's own cron started runs hours late or not
+  # at all). It dispatches this workflow with dry_run=false on the timetable below; see scheduler/src/index.js.
+  # Was:
+  # schedule:
+  #  # Mondays 09:00 UTC (~4-5am Philadelphia, depending on DST). Council is in
+  #  # session roughly September-June; the harvest is cheap enough to just run
+  #  # year-round rather than special-case recess.
+  #  #
+  #  # Verified 2026-09-20: temporarily moved to fire imminently (run
+  #  # 35497612722, event=schedule) to confirm a genuine scheduled trigger
+  #  # takes the same code path as workflow_dispatch through "Resolve and
+  #  # validate the years scope" — it does. Reverted here now that's confirmed.
+  #  - cron: "0 9 * * 1"
   workflow_dispatch:
     inputs:
       dry_run:

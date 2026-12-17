@@ -22,10 +22,13 @@ name: Weekly committee transcripts
 # seeds the enumerator's sidecar from the committed copy instead of from the release.
 
 on:
-  schedule:
-    # Saturdays 12:00 UTC (7-8am Philadelphia). Transcripts post three to five weeks after a hearing, so the day
-    # matters little; Saturday keeps it clear of Monday's harvest and the weekday refreshes.
-    - cron: "0 12 * * 6"
+  # Scheduled by the Cloudflare Worker in scheduler/ (GitHub's own cron started runs hours late or not
+  # at all). It dispatches this workflow with dry_run=false on the timetable below; see scheduler/src/index.js.
+  # Was:
+  # schedule:
+  #  # Saturdays 12:00 UTC (7-8am Philadelphia). Transcripts post three to five weeks after a hearing, so the day
+  #  # matters little; Saturday keeps it clear of Monday's harvest and the weekday refreshes.
+  #  - cron: "0 12 * * 6"
   workflow_dispatch:
     inputs:
       dry_run:

@@ -16,11 +16,14 @@ name: Daily pending refresh
 # week. See pending_refresh.py for how the restored scrape is cleared.
 
 on:
-  schedule:
-    # Tue-Fri 10:30 UTC (5:30-6:30am Philadelphia). Monday is the weekly harvest.
-    - cron: "30 10 * * 2-5"
-    # Thursday session night, 01:30 UTC Friday (8:30-9:30pm Thursday Philadelphia).
-    - cron: "30 1 * * 5"
+  # Scheduled by the Cloudflare Worker in scheduler/ (GitHub's own cron started runs hours late or not
+  # at all). It dispatches this workflow with dry_run=false on the timetable below; see scheduler/src/index.js.
+  # Was:
+  # schedule:
+  #  # Tue-Fri 10:30 UTC (5:30-6:30am Philadelphia). Monday is the weekly harvest.
+  #  - cron: "30 10 * * 2-5"
+  #  # Thursday session night, 01:30 UTC Friday (8:30-9:30pm Thursday Philadelphia).
+  #  - cron: "30 1 * * 5"
   workflow_dispatch:
     inputs:
       dry_run:

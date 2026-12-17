@@ -17,10 +17,13 @@ name: Agenda watch
 # around the windows that log shows.
 
 on:
-  schedule:
-    # 07:15–22:15 Eastern during daylight time (06:15–21:15 in winter), Mon–Fri.
-    - cron: "15 11-23 * * 1-5"
-    - cron: "15 0-2 * * 2-6"
+  # Scheduled by the Cloudflare Worker in scheduler/ (GitHub's own cron started runs hours late or not
+  # at all). It dispatches this workflow with dry_run=false on the timetable below; see scheduler/src/index.js.
+  # Was:
+  # schedule:
+  #  # 07:15–22:15 Eastern during daylight time (06:15–21:15 in winter), Mon–Fri.
+  #  - cron: "15 11-23 * * 1-5"
+  #  - cron: "15 0-2 * * 2-6"
   workflow_dispatch:
     inputs:
       dry_run:
