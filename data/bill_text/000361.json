@@ -1,0 +1,30 @@
+{
+ "file_number": "000361",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Authorizing the paving of Gaskill street and Philip street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224798&GUID=2FC909A2-52B7-4B48-8F92-D2CFCDE56549&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00036100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198282&GUID=339D1367-7D2E-4B39-8FBF-067CF213909C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Gaskill street and Philip street, under certain terms and conditions.\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Gaskill street from Third street to a point approximately two hundred eighty-four (284) feet eastwardly therefrom, and Philip street from Lombard street to a point approximately one hundred forty-three (143) feet southwardly therefrom.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Gaskill street and Philip street at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within sixty (60) days after this Ordinance becomes law.\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "ecbc7eaaaaf3ba8be71ddb61d9eb8e3107b94b5645f9d6eb9cec2f1cc689cc5d"
+}

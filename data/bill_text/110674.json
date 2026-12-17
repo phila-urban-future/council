@@ -1,0 +1,28 @@
+{
+ "file_number": "110674",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation on Emily street, south side, 11th street to 12th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235711&GUID=54645AAA-84B8-4D22-94E2-602E3B041AF1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11067400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202365&GUID=E4E57F11-7AE8-4B20-BB9D-29FF7E45D5EA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Emily street, south side, 11th street to 12th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n7:00 A.M. to 10:00 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept RPP#24\n\r\n\n\r\n\n\r\n\nEmily street, south side, 11th street to 12th street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e4cc8c80e485d4c03d5b1ccd4e622fd1986e7d8e33dd813a515d9ce4e9999e24"
+}

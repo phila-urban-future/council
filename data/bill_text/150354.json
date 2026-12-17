@@ -1,0 +1,30 @@
+{
+ "file_number": "150354",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/21/2015",
+ "title": "Amending Chapter 12-1000 of The Philadelphia Code, entitled \"Parking Meter Regulations and Penalties,\" to specify the fee for parking meter payments made through mobile payment systems; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2264662&GUID=1218BA14-C246-49ED-9B62-5C25AA1346BF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15035400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3773981&GUID=162A11FC-4E13-4004-B551-05D814FB9899"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-1005"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-1000 of The Philadelphia Code, entitled Parking Meter Regulations and Penalties, to specify the fee for parking meter payments made through mobile payment systems; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-1000 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-1000. PARKING METER REGULATIONS AND PENALTIES.\n\r\n\n\r\n\n* * *\n\r\n\n§ 12-1005. Use of Parking Meters.\n\r\n\n\r\n\n(1) When a vehicle is parked in a parking meter space the operator shall immediately deposit the designated fee in the parking meter, unless there is parking meter time remaining on the meter at the parking meter space. Any vehicle can use the balance of time on the parking meter until such time expires and additional deposits are required. Failure to deposit such fee for a vehicle at a parking meter whose time has expired shall constitute a violation of this Chapter.\n\r\n\n\r\n\n(2) Except in areas otherwise provided for in this Section or expressly provided for by special ordinances, the designated fee to be deposited in all parking meters shall be up to one (1) dollar for one (1) hour of parking.\n\r\n\n\r\n\n(3) (a) The designated fee for one hour of parking in the following areas shall be up to two dollars and fifty cents ($2.50) per hour, as determined by the Department: in the Center City area bounded by Spring Garden street, Bainbridge street, the Schuylkill River and the Delaware River, except for in the Center City Core area, described in subsection (4) below;\n\r\n\n\r\n\n(b) The designated fee for one hour of parking in the following area shall be (i) on or after January 1, 2009, up to one dollar and fifty cents ($1.50) per hour; (ii) on or after January 1, 2010, up to two dollars and fifty cents ($2.50) per hour, as determined by the Department: in the University City area bounded by the Schuylkill River on the east, University avenue/Woodland avenue on the south, Fortieth street on the west, and by a line along Filbert street, between Fortieth street and Thirty-fourth street, along Thirty-fourth street to Arch street, along Arch street, between Thirty-fourth street and the Schuylkill River, on the north.\n\r\n\n\r\n\n(4) The designated fee for one hour of parking in the Center City Core area, meaning the area bounded by Arch Street, 4th Street, Locust Street and 20th Street, shall be up to three (3) dollars per hour, as determined by the Department.\n\r\n\n\r\n\n{+(5) If a mobile payment system for parking meter fees is implemented, the required fee for the initial payment through the system up to the posted time limit shall be the fee designated in subsections 12-1005(2), (3) and (4). If the mobile payment system permits additional time to be added beyond the posted time limit, the required fee for the next time limit period shall be two times the fee for the initial period and three times the fee for the initial period if a second period of additional time is purchased. In each case the additional time permitted shall be up to the posted time limit. The system shall not accept payment for additional time beyond three times the initial time limit.+}\n\r\n\n\r\n\n{+(6) The provisions of subsection 12-1005(5) notwithstanding, all payments at the on-street payment device such as a parking meter or parking meter kiosk, shall be at all times those set forth in subsections 12-1005(2), (3) and (4).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "64b9ba23190a6465dd9d463d938b229eb5a8ac81c19370ba3aedcfd14ab321f6"
+}

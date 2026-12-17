@@ -1,0 +1,30 @@
+{
+ "file_number": "040768",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by providing for a film production tax credit, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228494&GUID=B31CFB5B-75A0-461D-9281-95E7DCD7E4CE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04076800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195194&GUID=A17261C5-032F-4949-B53F-9A650747FBED"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2611"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 23,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled “Business Privilege Taxes,” by providing for a film production tax credit, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES\n\n* * *\n\n{+§19-2611. Film Production Tax Credit.+}\n\n{+(1) Definitions.+}\n\n{+(a) Commonwealth Film Production Tax Credit Law. Article XVII-C of the Tax Reform Code of 1971.+}\n\n{+(b) Philadelphia Film Production Expense. A Production Expense incurred in Philadelphia.+}\n\n{+(c) Qualified Philadelphia Film Production Expense. A Philadelphia Film Production Expense if at least 60% of total Production Expenses are Philadelphia Film Production Expenses.+}\n\n{+(d) The definitions of “Pass-through Entity” and “Production Expense” set forth in Section 1702-C of the Commonwealth Film Production Tax Credit Law shall apply to this Section.+}\n\n{+(2) A taxpayer approved for a tax credit under the Commonwealth Film Production Tax Credit Law shall also be eligible for a tax credit against business privilege tax liability under the provisions of this Section. A taxpayer seeking a credit under this Section must submit an application to the Revenue Department by February 15 for Qualified Philadelphia Film Production Expenses incurred in the prior tax year. Such application must be supplemented by proof that the taxpayer was approved under the Commonwealth Film Production Tax Credit Law in connection with such expenses, prior to the Revenue Department’s approval of the application.+}\n\n{+(3) The amount of the credit provided under this Section shall equal twenty percent (20%) of Qualified Philadelphia Film Production Expenses, provided that the total amount of credits granted under this Section to all taxpayers shall not exceed three million dollars ($3,000,000) for any tax year. Should the Revenue Department approve applications for credits that would exceed $3,000,000 in any tax year, then the $3,000,000 of tax credits shall be apportioned among all approved applicants using the same formula as set forth in Section 1707-C of the Commonwealth Film Production Tax Credit Law.+}\n\n{+(4) The Revenue Department shall determine whether a Production Expense is a Philadelphia Film Production Expense by using the factors set forth in Section 1705-C of the Commonwealth Film Production Tax Credit Law.+}\n\n{+(5) The Revenue Department shall by regulation provide for carry over, sale and assignment of the credit provided under this Section, which regulations shall be consistent with the carry over, sale and assignment provisions of Section 1704-C of the Commonwealth Film Production Tax Credit Law. The Revenue Department shall by regulation provide for the “pass-through” of credits to a Pass-Through Entity, which regulations shall be consistent with the pass-through provisions of Section 1708-C of the Commonwealth Film Production Tax Credit Law. A taxpayer may not carry back or obtain a refund of any unused credits provided under this Section.+}\n\n{+(6) This Section shall apply only to Qualified Philadelphia Film Production Expenses incurred after June 30, 2004, and only to tax year 2004 and tax years thereafter.+}\n\n_________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2e4901b3ea5bdc544fe269c8927f3249053d294b3db177c7905de536739eebf7"
+}

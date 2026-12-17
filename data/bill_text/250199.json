@@ -1,0 +1,35 @@
+{
+ "file_number": "250199",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” to revise tax rates and end certain exclusions from the tax on receipts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7261015&GUID=4B3AC72F-E4D3-4EFC-80F0-CE7BE2B4ED0B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25019900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13938852&GUID=A10A809F-C33E-40B0-BF8B-864D14608B63"
+  },
+  {
+   "name": "CertifiedCopy25019900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14295176&GUID=EA92B5C0-1DEF-4578-8F8A-65099400CCF1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2601",
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 46,
+ "n_deletions": 2,
+ "italic_runs": 47,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” to revise tax rates and end certain exclusions from the tax on receipts, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES\n\n* * *\n\n§ 19-2601. Definitions.\n\nIn addition to the definitions provided in the Act of May 30, 1984, P.L. 345, No. 69, known as the First Class City Business Tax Reform Act, and Chapter 19-500 of this Title, the following definitions shall apply:\n\n* * *\n\nReceipts. Cash, credits, property of any kind or nature, received from conducting any business or by reason of any sale made, including resales of goods, wares or merchandise taken by a dealer as a trade-in or as part payment for other goods, wares or merchandise or services rendered or commercial or business transactions, without deduction therefrom on account of the cost of property sold, materials used, labor, service or other cost, interest or discount paid or any other expense. For the purpose of determining receipts from the business of insurance, such receipts shall mean those from premiums received from risks within the city of the first class, whether by mutual or stock companies, domestic or foreign, without any deductions therefrom for any cost or expenses whatsoever; except, premiums shall not include return premiums, dividends paid or credited to policyholders, if such dividends are in the nature of an adjustment of the premiums charged, and premiums received for reinsurance. Receipts from a person engaged in the business of insurance shall also include receipts from rental real estate situated in cities of the first class, but shall not include interest, dividend and capital gain receipts. Nothing in this definition shall preclude the taxation of other nonpremium business receipts of persons engaged in the business of insurance. For purposes of determining the source of receipts of a Software Company the Market Based Sourcing Rule shall apply in accordance with Section 408(8) of the Department of Revenue Business Privilege Tax Regulations so that the source of receipts from the sale of products and services shall be deemed to be the location where the recipient receives the benefit of the products and services. Receipts of any business shall exclude:\n\n* * *\n\n(14) For tax year 2014, the first fifty thousand dollars ($50,000) in taxable receipts received by any person or business subject to the business privilege tax under this Chapter; for tax year 2015, the first seventy-five thousand dollars ($75,000) in taxable receipts received by any person or business subject to the business privilege tax under this Chapter; for tax year 2016 [and thereafter] {+through tax year 2024+}, the first one hundred thousand dollars ($100,000) in taxable receipts received by any person or business subject to the business privilege tax under this Chapter.\n\n* * *\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (\"Receipts rate in mills\"), and an annual tax on net income at the percentage rate shown in the third column (\"Net income rate %\"), except that a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column:\n\nTax year(s) Receipts rate Net income rate\n\n* * *\n\n2022\n\n1.415 mills\n\n5.99%\n\n2023 [and thereafter]\n\n1.415 mills\n\n5.81%\n\n{+2024+}\n\n{+1.415 mills+}\n\n{+5.81%+}\n\n{+2025+}\n\n{+1.410 mills+}\n\n{+5.71%+}\n\n{+2026+}\n\n{+1.395 mills+}\n\n{+5.65 %+}\n\n{+2027+}\n\n{+1.390 mills+}\n\n{+5.60%+}\n\n{+2028+}\n\n{+1.385 mills+}\n\n{+5.55%+}\n\n{+2029+}\n\n{+1.380 mills+}\n\n{+5.50%+}\n\n{+2030+}\n\n{+1.255 mills+}\n\n{+5.45%+}\n\n{+2031+}\n\n{+1.130 mills+}\n\n{+5.30%+}\n\n{+2032+}\n\n{+0.955 mills+}\n\n{+4.95%+}\n\n{+2033+}\n\n{+0.780 mills+}\n\n{+4.60%+}\n\n{+2034+}\n\n{+0.605 mills+}\n\n{+4.25%+}\n\n{+2035+}\n\n{+0.430 mills+}\n\n{+3.90%+}\n\n{+2036+}\n\n{+0.255 mills+}\n\n{+3.55%+}\n\n{+2037+}\n\n{+0.080 mills+}\n\n{+3.20%+}\n\n{+2038 and thereafter+}\n\n{+0 mills+}\n\n{+2.80%+}\n\n* * *\n\nEnd",
+ "certified_version": "0",
+ "sha256": "27a64f80c2e3b0a7e76844534de56430561ea5f90d7f6fb422cf35027abd16cb"
+}

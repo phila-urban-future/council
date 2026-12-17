@@ -1,0 +1,30 @@
+{
+ "file_number": "130952",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/24/2014",
+ "title": "Establishing a one-way regulation on Marion Street, from Hansberry Street to West Queen Lane, northbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1533629&GUID=454C2CF1-0590-44EA-B8A1-2A658397C029&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13095200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3072053&GUID=55AFCAA0-62BC-478F-B4B0-AAEB69DEF061"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on Marion Street, from Hansberry Street to West Queen Lane, northbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nMarion Street, from Hansberry Street to West Queen Lane, northbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "939b24242474ca3dd7ae5f0f3e1224c947832f90dcd0f3a5b13d90f949e59dd8"
+}

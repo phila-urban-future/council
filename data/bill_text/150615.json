@@ -1,0 +1,34 @@
+{
+ "file_number": "150615",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/8/2015",
+ "title": "To amend the Institutional Development District Master Plan of the Holy Redeemer Lafayette retirement community, located at 8560 Verree Road, by allowing for an addition to the Skilled Nursing Building.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2360996&GUID=6794133C-BECD-4D13-A950-70E08FE09897&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "150615 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3839704&GUID=342F2613-835F-4C54-971C-032CD205DF62"
+  },
+  {
+   "name": "CertifiedCopy15061500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4101790&GUID=9E5B4ED6-C477-4FC2-9521-36F66EC03CE2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 24pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of the Holy Redeemer Lafayette retirement community, located at 8560 Verree Road, by allowing for an addition to the Skilled Nursing Building.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, The Institutional Development District Master Plan of the Holy Redeemer Lafayette retirement community is hereby amended by allowing for the addition of a three-story, approximately 9,000 square feet building to the Skilled Nursing Building, for use as cafeteria, activity, and office uses, as set forth in attached Exhibit A, which is on file with the Chief Clerk's Office, and a copy of which is attached hereto for reference.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEXHIBIT A",
+ "certified_version": "",
+ "sha256": "b32bd173acd3517fc486e1f180ee608bac343cf1934aa59706622fc56b177853"
+}

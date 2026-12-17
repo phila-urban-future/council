@@ -1,0 +1,30 @@
+{
+ "file_number": "160676",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 16-103 of The Philadelphia Code, entitled \"Aesthetic Ornamentation of City Structures,\" to modify the City's \"Percent for Art\" requirement, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2762896&GUID=6DB1B4D8-C6CB-4578-A1B5-C8E19BCDD13A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16067600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4527536&GUID=389810F6-3070-474E-A5FA-80D774200D28"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-103"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 2,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Section 16-103 of The Philadelphia Code, entitled \"Aesthetic Ornamentation of City Structures,\" to modify the City's \"Percent for Art\" requirement, all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 16-103 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 16. PUBLIC PROPERTY.\n\n* * *\n\nCHAPTER 16-100. ACQUISITION OR CONSTRUCTION.\n\n* * *\n\n§ 16-103 Aesthetic Ornamentation of City Structures.\n\n(1) Definition.\n\n(a) Fine Arts. Sculpture, monuments, bas reliefs, mosaics, frescoes, stained glass, murals and fountains which either contain sculpture, or are designed to enhance adjacent accompanying sculpture, and such other forms of original creation of visual art as may be defined by the Mayor in any policy established in connection with the Percent for Art Program.\n\n(2) Expenditures for Fine Arts. [An amount not to exceed] A minimum amount of one per cent of the total dollar amount of any construction contract for a building, bridge and its approaches, arch, gate or other structure or [fixture] fixture, to be paid for either wholly or in part by the City, shall be devoted to the construction or installation of Fine Arts for all projects that cost, or exceed one-hundred thousand dollars provided, that the Art Commission certifies in writing that said ornamentation is fitting and appropriate to the function and location of the structure. For construction contracts of which of the total dollar amount is under one-hundred thousand dollars, an amount not to exceed one per cent of the total dollar amount to be paid for either wholly or in part by the City, shall be devoted to the construction or installation of Fine Arts, provided, that the Art Commission certifies in writing that said ornamentation is fitting and appropriate to the function and location of the structure.\n\n___________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ebc29c0cc94be204ee525595de18f80c3a2eaf0ffd9bc75b1dc2c222e0dfb31c"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "180011",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/10/2018",
+ "title": "Amending Chapter 16-200 of The Philadelphia Code, entitled \"Sales, Leases and Other Grants of City-Owned Buildings and Facilities,\" by requiring appraisals as a condition of approval of certain acquisitions and dispositions of real estate, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3320209&GUID=9186D3DA-BFCD-4724-9453-C1AE43AB760F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18001100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6273467&GUID=F74623CA-7059-4D37-A0CB-46B5DFB7FD99"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-202"
+ ],
+ "sections_cited": [
+  "16-102"
+ ],
+ "n_additions": 8,
+ "n_deletions": 1,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 16-200 of The Philadelphia Code, entitled “Sales, Leases and Other Grants of City-Owned Buildings and Facilities,” by requiring appraisals as a condition of approval of certain acquisitions and dispositions of real estate, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 16-200 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 16-200. SALES, LEASES AND OTHER GRANTS OF CITY-OWNED {+LAND,+} BUILDINGS AND FACILITIES.\n\n* * *\n\n§ 16-202. [Leases (Reserved).] {+Required appraisals.+}\n\n{+(1) Council shall not approve any acquisition by the City of title in real estate unless, prior to Council approval, the Commissioner of Public Property has filed with the Chief Clerk of Council an independent appraisal of the value of such real estate. This subsection (1) shall not apply under any of the following circumstances:+}\n\n{+(a) Acquisitions at Sheriff Sales pursuant to § 16-102.+}\n\n{+(b) Acquisitions to be made pursuant to the City’s exercise of its powers of eminent domain under state law.+}\n\n{+(c) Whenever application of subsection (1) would not be in the best interests of the City.+}\n\n{+(2) Council shall not approve any sale by the City of any real estate where the market value of such real estate, as assigned by the Office of Property Assessment, is in excess of $200,000, unless, prior to Council approval, the Commissioner of Public Property has filed with the Chief Clerk of Council an independent appraisal of the value of the such real estate. This subsection (2) shall not apply whenever its application would not be in the best interests of the City.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "72d357ea54d164b4ea4ebcd853d0d8c4c5d2699ad0958e794317b4214033891e"
+}

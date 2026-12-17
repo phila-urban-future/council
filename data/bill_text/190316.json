@@ -1,0 +1,37 @@
+{
+ "file_number": "190316",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/16/2019",
+ "title": "Amending Section 9-601 of The Philadelphia Code, entitled “Garages, Parking Lots, Sales Lots and Sales Showrooms,” to add requirements for sufficient staff for parking garages, parking lots, and valet services, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3929774&GUID=F3E83389-1C5D-4327-951D-FEE31C805E3D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 19031601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7217451&GUID=28976DAE-C9E2-4661-8B32-C36E349887D8"
+  },
+  {
+   "name": "CertifiedCopy19031601",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7305720&GUID=95EB9CCA-B5EA-45CA-B59E-012723EB27AD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-601"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-601 of The Philadelphia Code, entitled “Garages, Parking Lots, Sales Lots and Sales Showrooms,” to add requirements for sufficient staff for parking garages, parking lots, and valet services, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-601 of The Philadelphia Code is hereby amended to read as follows:\n\n§9-601. Garages, Parking Lots, Sales Lots and Sales Showrooms.\n\n* * *\n\n(2) Public Garages.\n\n(a) Licenses. No license shall be issued to conduct, operate or maintain any public garage unless{+:+}\n\n* * *\n\n{+(.9) the applicant provides evidence, satisfactory to the Department, that sufficient staff will be on the premises at all times to maintain good order and ensure the safety of employees and customers.+}\n\n* * *\n\n(3) Public Parking Lots.\n\n(a) Licenses. No license shall be issued to conduct, operate or maintain any public parking lot unless:\n\n{+* * *+}\n\n{+(.9) the applicant provides evidence, satisfactory to the Department, that sufficient staff will be on the premises at all times to maintain good order and ensure the safety of employees and customers.+}\n\n* * *\n\n(5) Valet Parking Permit\n\n(a) No person shall provide valet parking services at a particular location unless the person has obtained a Valet Parking Permit under this Section. A permit application shall be made on a form provided by the Authority, and shall be accompanied by a proposed Valet Parking Plan submitted in the form required by the Authority, which shall include the following:\n\n{+* * *+}\n\n(b) The Authority shall review the Plan in consultation with the Police Department, and the Department of Streets. The Authority shall approve the Plan if it finds that the Plan contains all information required by subsection 5(a), and if the Authority finds:\n\n(.1) The Plan provides for sufficient staff to handle the projected number of vehicles to be parked during all hours of valet operations {+and to maintain good order and ensure the safety of employees and customers+}; and\n\n* * *\n\n{+(8) Complaints for Insufficient Staff.+}\n\n{+(a) Any customer or employee of a parking garage or parking lot may file a complaint with the Department if there is insufficient staff in violation of Sections 9-601(2)(a)(.9) or 9-601(3)(a)(.9). If the Department determines that there is insufficient staff, it shall require an increase in staff, and may also suspend or revoke a license in accordance with the procedures set forth in Chapter 9-100.+}\n\n{+(b) Any customer or employee of a valet parking operator may file a complaint with the Department or its designee if there is insufficient staff in violation of Section 9-601(5)(b)(.1). If the Department or its designee determines that there is insufficient staff, it shall require an increase in staff, and may also invoke the permit suspension procedures set forth in Section 9-601(5)(d).+}\n\nSECTION 2. Effective Date. This Ordinance shall take effect on January 1, 2020.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "5389e29bbfc56241e4f8bf727a2cfbfeccc2e0c072a7ce5d40d6ef0e9604792c"
+}

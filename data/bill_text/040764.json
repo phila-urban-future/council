@@ -1,0 +1,30 @@
+{
+ "file_number": "040764",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/21/2004",
+ "title": "Amending Title 9 The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by adding a section to prohibit the sale of certain motor vehicles; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228490&GUID=A8F35061-C12E-4EA3-8679-DA47E0AAEFAE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04076400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195197&GUID=85D397C0-F9EF-4E57-9ABD-3C72EF3B1586"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-626"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by adding a section to prohibit the sale of certain motor vehicles; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE BUSINESSES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§9-626. Sale of Motor Vehicle That Cannot Be Registered In Pennsylvania.+}\n\r\n\n\r\n\r\n\n{+No person shall sell or otherwise transfer any motorcycle or motor-driven cycle, as those terms are defined by the Pennsylvania Vehicle Code, that is under 125 pounds, if such motorcycle or motor-driven cycle could not be lawfully registered or could not pass a safety inspection pursuant to the Vehicle Code at the time of sale.+}\n\r\n\n\r\n\n\r\n\n\r\n\n_________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n3",
+ "certified_version": "",
+ "sha256": "f0623828356d13ae55585e84b23d6559d522b684b0694ad6f8ec0728a42e6126"
+}

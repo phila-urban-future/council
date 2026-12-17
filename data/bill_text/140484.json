@@ -1,0 +1,32 @@
+{
+ "file_number": "140484",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2014",
+ "title": "Authorizing the Commissioner of Public Property to acquire all or part of a parcel of land from the Philadelphia Redevelopment Authority, with any improvements thereon, located at 2100-06 Cecil B. Moore Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1801806&GUID=AD222CFE-3290-4F5B-BB05-1CDCE6E0A233&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140484 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3101627&GUID=F56EFAA3-BC84-44B9-A11C-B82266252E2C"
+  },
+  {
+   "name": "CertifiedCopy14048400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3160159&GUID=3CEB2D28-097A-4FED-BF38-5C98F2FCAA21"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to acquire all or part of a parcel of land from the Philadelphia Redevelopment Authority, with any improvements thereon, located at 2100-06 Cecil B. Moore Avenue, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property on behalf of the City of Philadelphia is hereby authorized to acquire all or part of a parcel of land from the Philadelphia Redevelopment Authority, with any improvements thereon, located at 2100-06 Cecil B. Moore Avenue, as legally described on Exhibit \"A\" attached hereto and made a part hereof, and to enter into any agreements required by the Philadelphia Redevelopment Authority to effectuate the foregoing acquisition by the City, all under certain terms and conditions.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to impose such terms and conditions on the transaction authorized by this Ordinance as the City Solicitor deems necessary and proper to protect the interests of the City, and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "941de41ad5baaa96fbf2c0fe2383c5b18ec3fe9e8bf1d8c94849bb3bee33b829"
+}

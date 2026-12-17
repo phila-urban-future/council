@@ -1,0 +1,32 @@
+{
+ "file_number": "000545",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/7/2000",
+ "title": "Amending Section 6-301 of The Philadelphia Code, entitled \"Food Establishments,\" by amending the license fee for family day care homes and certain group child care facilities, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224983&GUID=31A1E79A-D211-4A93-B3B9-2FCD6370200B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00054500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198332&GUID=9B67B66D-B178-464C-BB5D-9BA81E1745EF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-301"
+ ],
+ "sections_cited": [
+  "14-203"
+ ],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 6-301 of The Philadelphia Code, entitled Food Establishments, by amending the license fee for family day care homes and certain group child care facilities, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 6-301 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§6-301. Food Establishments.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Except as provided in §6-301(5) the license fee for food establishments selling food is:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(h) For [family day care homes, as permitted pursuant to §14-203(1)(g)] {+group child care facilities caring for a maximum of 12 children for less than 24 consecutive hours, other than family day care homes+}, fifty (50) dollars.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(j) Food establishments conducted, operated or maintained by any bona fide charitable organization which distributes food without charge{+; and family day care homes;+} shall not be required to pay the license fee imposed by this Chapter.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fc57a02b9a27983ce498bb5c32a01cc62f491b2d594069b0813127b3c6a293ad"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "080373",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2008",
+ "title": "Amending Section 12-1120 of The Philadelphia Code, entitled \"Abandoned Vehicles,\" by providing that towing and storage fees, charged by authorized salvors for the towing and storage of abandoned vehicles, be assessed in accordance with the provisions of Section 12-2406.1, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232587&GUID=6ECD44CE-4680-4F0A-9577-B329EE3B1B74&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08037300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197334&GUID=48E30E75-CE2B-4441-B77A-CFAF3CECDC25"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-1120"
+ ],
+ "sections_cited": [
+  "12-2406"
+ ],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-1120 of The Philadelphia Code, entitled Abandoned Vehicles, by providing that towing and storage fees, charged by authorized salvors for the towing and storage of abandoned vehicles, be assessed in accordance with the provisions of Section 12-2406.1, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-1120 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-1100. MISCELLANEOUS REGULATIONS AND PENALTIES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-1120. Abandoned Vehicles.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\n[The salvor shall not charge more than one hundred dollars ($100) for the towing of the abandoned vehicle and not more than eleven dollars and fifty cents ($11.50) per day for each of the first five days of storage of that same abandoned vehicle, and not more than seventeen dollars and twenty-five cents ($17.25) for each day of storage thereafter.] {+The towing and storage fees that may be charged by an authorized salvor for the towing and storage of an abandoned vehicle shall be assessed in accordance with the provisions of Section 12-2406.1 of this Code.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n______________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicates new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b837ee550b3f5b28ff26005ed843d118700a83bba366b6989ede7a71eaaa8119"
+}

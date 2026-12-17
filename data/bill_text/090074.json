@@ -1,0 +1,33 @@
+{
+ "file_number": "090074",
+ "type": "Bill",
+ "status": "FAILED",
+ "final_action": "6/18/2009",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled \"Service and Other Businesses,\" by adding a new Section 9-614, entitled \"Mandatory Use of Recyclable and Compostable Checkout Bags,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233260&GUID=DC103FB6-FF9D-4250-B0CE-111B80E8B80C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 09007401, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198068&GUID=C02D3358-A34F-4C65-AC49-F64973871249"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-614"
+ ],
+ "sections_cited": [],
+ "n_additions": 18,
+ "n_deletions": 1,
+ "italic_runs": 43,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled Service and Other Businesses, by adding a new Section 9-614, entitled Mandatory Use of Recyclable and Compostable Checkout Bags, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Chapter 9-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-614. [Reserved.] {+Mandatory Use of Recyclable and Compostable Checkout Bags.+}\n\r\n\n\r\n\r\n\n{+Definitions.+}\n\r\n\n\r\n\n\r\n\n{+(a) ASTM Standard. The American Society for Testing and Materials (ASTM) International standard D6400 for compostable plastic, as that standard may be amended from time to time.+}\n\r\n\n\r\n\n{+(b) Compostable Plastic Bag. A plastic bag that is certified and labeled as meeting the current ASTM Standard by a recognized verification entity such as the Biodegradable Product Institute.+}\n\r\n\n\r\n\n{+(c) Checkout bag. A carryout bag that is provided by a store to a customer at the point of sale.+}\n\r\n\n\r\n\n{+(d) Department. The department designated by the Mayor to administer the provisions of this Section.+}\n\r\n\n\r\n\n{+(e) Pharmacy. A retail establishment where the profession of pharmacy is practiced by a pharmacist licensed by the Commonwealth of Pennsylvania and where prescriptions are offered for sale, excluding retail establishments located inside a hospital.+}\n\r\n\n\r\n\n{+(f) Recyclable. Material that can be sorted, cleansed and reconstituted for the purpose of using the altered form in the manufacture of a new product, and which the City has agreed to collect through its curbside recycling collection program. Recycling does not include burning, incinerating, converting or otherwise thermally destroying solid waste.+}\n\r\n\n\r\n\n{+(g) Recyclable Paper Bag. A paper bag that contains no old growth fiber and is 100% recyclable overall and contains a minimum of 40% post-consumer recycled content.+}\n\r\n\n\r\n\n{+(h) Reusable Bag. A bag with handles that is specifically designed and manufactured for multiple reuse and is either made of cloth or other machine washable fabric and/or durable plastic that is at least 2.25 mils thick.+}\n\r\n\n\r\n\n{+(i) Supermarket. A self-service retail establishment which sells a line of dry grocery or canned goods.+}\n\r\n\n\r\n\r\n\n{+Mandatory Use of Recyclable and Compostable Checkout Bags.+}\n\r\n\n\r\n\n\r\n\r\n\n{+No supermarket or pharmacy shall provide checkout bags other than:+}\n\r\n\n\r\n\n{+(i) recyclable paper bags;+}\n\r\n\n\r\n\n{+(ii) compostable plastic bags; and/or+}\n\r\n\n\r\n\n{+(iii) reusable bags.+}\n\r\n\n\r\n\r\n\n{+The Department may adopt regulations to implement this Section.+}\n\r\n\n\r\n\n\r\n\n{+(3) Penalties. The penalty for violating any provision of this Section shall be a fine of one hundred (100) dollars for the first offense, three hundred (300) dollars for the second offense within a year of an earlier offense and five hundred (500) dollars for each subsequent offense within a year of an earlier offense.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect July 1, 2011, provided that the Department is authorized to promulgate any regulations and take any other actions needed to prepare for implementation of this Ordinance immediately after this Ordinance becomes law including, but not limited to, undertaking educational programs, after consulting with retailers and environmental advocacy groups, to explain the requirements of this Ordinance to affected businesses and consumers.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fc673a2eb1e3e3bcca7b8e0b627d57e5f0eca388e525d42df2ec1559df0e8f89"
+}

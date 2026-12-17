@@ -1,0 +1,28 @@
+{
+ "file_number": "020546",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2002",
+ "title": "Establishing a parking regulation on Fifty-fifth street, west side, Ludlow street to Chestnut street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226562&GUID=BB80E113-DC12-4E06-B283-4FD91B3A7A70&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02054600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198805&GUID=0B973D3D-B9FF-4C8A-B3DA-4B1C2453D530"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Fifty-fifth street, west side, Ludlow street to Chestnut street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nFifty-fifth street, west side, Ludlow street to Chestnut street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b3e5ca357d13a1af2290acdd9357d534c12b8c87fe49b1286bcc44fa4dc1b89e"
+}

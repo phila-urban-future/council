@@ -1,0 +1,30 @@
+{
+ "file_number": "070307",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2007",
+ "title": "Amending Chapter 10-600 of The Philadelphia Code, entitled \"Public Places-Prohibited Conduct,\" by amending Section 10-604, entitled \"Alcoholic Beverages,\" by increasing penalties regarding alcoholic beverages in certain City-owned recreation centers, playgrounds and park areas, and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231363&GUID=68BA5E47-FAA0-4845-A4C6-F6C51A71E397&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07030700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196444&GUID=9F189CA5-251D-4F02-AB8E-90BE336098F1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-604"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-600 of The Philadelphia Code, entitled Public Places-Prohibited Conduct, by amending Section 10-604, entitled Alcoholic Beverages, by increasing penalties regarding alcoholic beverages in certain City-owned recreation centers, playgrounds and park areas, and making certain technical changes, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-600. PUBLIC PLACES-PROHIBITED CONDUCT.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-604. Alcoholic Beverages.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Penalties.\n\r\n\n\r\n\n{+(a)+} The penalty for violation of [any of the provisions] {+subsection (2)(b)+} of this Section, {+pertaining to the public right-of-way or private property,+} shall be a fine of at least fifty dollars ($50) per violation but not to exceed three hundred dollars ($300) per violation. The failure to pay the fine within ten (10) days shall result in imprisonment for a period not exceeding ten (10) days, together with costs.\n\r\n\n\r\n\n{+(b) Any person violating subsection (2)(a) of this Section, pertaining to City-owned recreation centers, playgrounds or park areas, with the exception of Fairmount Park, shall have committed a Class III offense and shall be subject to the fines set forth in subsection 1-109(3), or imprisonment for not more than ninety (90) days, or both.+}\n\r\n\n\r\n\n(c) Such penalties shall be enforced by the Philadelphia Police Department.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "416ec7af74df9d150e73e9f982224b76ddc08b309f88aae4ee855363cb42e142"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "150096",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-703 of The Philadelphia Code, entitled \"Special Assembly Occupancies,\" to add additional requirements relating to surveillance cameras; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2170963&GUID=A0BACC6A-C5FF-4C85-A0F9-D4690BA02AD0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15009600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3527849&GUID=147CB570-77C5-47E4-ABDF-26455304270F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-703"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-703 of The Philadelphia Code, entitled Special Assembly Occupancies, to add additional requirements relating to surveillance cameras; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-703 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-703. Special Assembly Occupancies.\n\r\n\n\r\n\r\n\nDefinitions.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(l) \"Surveillance Camera\" shall mean a camera that would qualify for reimbursement under the Department of Commerce's Business Security Camera Program or Storefront Improvement Program, or otherwise meets standards established by the Department of Commerce or the Police Department for effective surveillance cameras.+}\n\r\n\n\r\n\n{+(m) Public Exit shall mean an entrance or exit from a building routinely used by the general public and shall not include loading docks or other access available only to employees or other authorized agents of the licensee.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Operation of Special Assembly Occupancies.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(f) Exterior Surveillance Cameras. It shall be the responsibility of every special assembly occupancy licensee as a condition to the receipt or retention of the special assembly occupancy license to install a Surveillance Camera outside each Public Exit from the special assembly occupancy location. If all exits from the special assembly occupancy location are inside a building, then this requirement may be met by placing Surveillance Cameras outside the two Public Exits from that building with the most pedestrian traffic.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect one hundred and sixty (160) days after it becomes law.\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f5c678e587944a62eed7b17fde554c007f97f8d430ec27ef6a2369709e2d02d6"
+}

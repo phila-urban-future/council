@@ -1,0 +1,35 @@
+{
+ "file_number": "060775",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "11/16/2006",
+ "title": "Confirming the appointment of Pauline Abernathy as a member of the Board of Ethics, to serve in the term ending November 16, 2008.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230848&GUID=AFE74F49-77D2-47AB-A9D1-24317EF61D9D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Resolution No. 06077501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195706&GUID=96A6A59E-DAB0-4C50-820F-39599D637CC6"
+  },
+  {
+   "name": "Resolution No. 06077501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195744&GUID=B793C26F-B5A0-4063-999B-B7992FB3EA29"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nType in here\n\r\n\n\r\n\nBody\n\r\n\nType body here",
+ "certified_version": "",
+ "sha256": "a6efd5781fa9d4bf634f76cc5e24ea7572ab0ecc1a11367f12b014e7c49c47e0"
+}

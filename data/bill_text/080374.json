@@ -1,0 +1,30 @@
+{
+ "file_number": "080374",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2008",
+ "title": "Establishing a one way regulation on Guilford Street, from Crispin Street to Rowland Avenue, westbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232588&GUID=E07D4BBD-1161-4C85-9D89-133C4A1D4DA4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08037400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197293&GUID=E7527FE1-014A-494A-A42A-35CA5CBB524A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #ff0000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 8pt;\r\ncolor: #ff0000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one way regulation on Guilford Street, from Crispin Street to Rowland Avenue, westbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one way regulation, heretofore established on a trial basis, is hereby established.\n\r\n\n\r\n\nGuilford Street, from Crispin Street to Rowland Avenue, westbound.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "35123b204b8ca6193c8b9b7529e70eb1a18bfcb5b57b48a251860d709ec5b817"
+}

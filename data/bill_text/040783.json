@@ -1,0 +1,32 @@
+{
+ "file_number": "040783",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/14/2004",
+ "title": "Amending Section 9-208 of The Philadelphia Code, entitled \"Sidewalk Cafes,\" by permitting sidewalk cafes to be maintained on Ninth street, both sides, between Christian street and Federal street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228509&GUID=DDD4BF30-76BB-4638-AC6B-CDFA9917FDB8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04078300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194983&GUID=A61C2F2E-3DFF-4BE3-A2AC-4B0481088387"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-208"
+ ],
+ "sections_cited": [
+  "9-205"
+ ],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-208 of The Philadelphia Code, entitled Sidewalk Cafes, by permitting sidewalk cafes to be maintained on Ninth street, both sides, between Christian street and Federal street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-208 of The Philadelphia Code is hereby amended as follows:\n\r\n\n§9-208. Sidewalk Cafes.\n\r\n\n* * *\n\r\n\n(2) Location. Notwithstanding any provision of Section 9-205, a sidewalk cafe may be maintained (i) within the area bounded by the Delaware River, the south houseline of South street, the center line of Third street, the south houseline of Bainbridge street, the Schuylkill River and the north houseline of Fairmount avenue; (ii) on Broad street, between Bainbridge street and the north houseline of Washington avenue; (iii) within the area bounded by the south side of Shurs lane to the north side of Green lane and the east side of Cresson street to the Schuylkill River; [and] {+(iv)+} on East Passyunk avenue, both sides, between Broad street and Federal street{+; and on Ninth Street, both sides, between Christian street and Federal street+}, provided that the conditions of this section are complied with.\n\r\n\n* * *\n\r\n\n\r\n\n____________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics indicate new matter added.+}\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "179a5c763a562ce16425ab79ae842da24145d1ef42fb7598e7a360a3030bf271"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "170676",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Regulating the direction of movement of traffic on North 26th Street, from Allegheny Avenue to Clearfield Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3088276&GUID=ED0A0DE8-B6B2-490B-A0DF-2077DDF20A83&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17067600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5285894&GUID=0C2A0B63-90D2-4A21-ADAD-B23B05411474"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on North 26th Street, from Allegheny Avenue to Clearfield Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one way regulation, is hereby terminated:\n\nNorth 26th Street, from Allegheny Avenue to Clearfield Street, southbound\n\nThe following two way regulation is hereby established:\n\nNorth 26th Street from Allegheny Avenue to Clearfield Street\n\nNo change is provided in existing parking regulations.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "53e62aa3cf94dbaea7776881fa32188fd2557dcde6efd4438f676770291cea3e"
+}

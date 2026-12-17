@@ -1,0 +1,36 @@
+{
+ "file_number": "040114",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/29/2004",
+ "title": "Amending Section 10-800 of the Philadelphia Code, entitled \"Safety\" by adding a new Section 10-833 entitled \"Possession of Weapons on School Property\" to prohibit the possession of weapons in and around educational institutions; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227840&GUID=AF310838-9484-4D29-95E4-5D53DCC18402&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04011400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195043&GUID=79D67A6F-8D58-482C-8E90-7C1BD7F2D348"
+  },
+  {
+   "name": "CertifiedCopy04011400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195044&GUID=9CD42662-5214-406B-8E62-3BA82D210BB7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-833"
+ ],
+ "sections_cited": [
+  "10-800"
+ ],
+ "n_additions": 11,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 10-800 of the Philadelphia Code, entitled “Safety” by adding a new Section 10-833 entitled “Possession of Weapons on School Property” to prohibit the possession of weapons in and around educational institutions; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-800 of the Philadelphia Code, entitled “Safety” is amended to add a new Section 10-833 to read as follows:\n\n{+Section 10-833. Possession of Weapons on School Property.+}\n\n{+(a) Definitions.+}\n\n{+“Weapon.\" For purposes of this section the term shall include, but not be limited to, any firearm, shotgun, rifle, knife, cutting instrument, cutting tool, nun-chuck stick, and any other tool, instrument or implement capable of inflicting serious bodily injury.+}\n\n{+(b) Prohibited Conduct.+}\n\n{+No person shall knowingly possess a weapon or knowingly cause a weapon to be present, whether openly or concealed, in the buildings of, within one hundred (100) feet of, or in any conveyance providing transportation to or from any elementary or secondary publicly-funded educational institution, any elementary or secondary private school licensed by the Pennsylvania Department of Education or any elementary or secondary parochial school.+}\n\n{+(c) Exceptions. The prohibitions set forth in subsection (b) shall not apply to:+}\n\n{+(1) The lawful performance of official duties by any full-time officer, agent or employee of the United States, the Commonwealth or a political subdivision who is authorized by law to engage in or supervise the prevention, detection, investigation or prosecution of any violation of law.+}\n\n{+(2) The lawful performance of official duties by a school official.+}\n\n{+(d) Penalties.+}\n\n{+The penalty for violation of this section shall be a fine of not more than three hundred ($300.00) dollars, or imprisonment of not more than ninety (90) days, or both. The fine may be imposed through the confiscation of the illegally possessed weapon by the City of Philadelphia Police Department, said weapon to be melted down or rendered inoperable thereafter.+}\n\nSECTION 2. This Ordinance shall become effective upon the enactment of authorizing legislation by the Pennsylvania Assembly.\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "04527276295188d820f7746ee679ef7c987999b5fbc637761454457a55a6e320"
+}

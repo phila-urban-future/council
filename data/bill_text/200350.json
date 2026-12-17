@@ -1,0 +1,43 @@
+{
+ "file_number": "200350",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Norris Street, American Street, Berks Street, and 3rd Street; and amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to amend certain provisions of Chapter 14-500, entitled “Overlay Zoning Districts,” by creating the “/BNA, Berks and American Overlay District,” all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4553770&GUID=E73AC8B7-98A0-4D8A-83C0-502D345E5D97&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "200350 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8582025&GUID=DEFDF888-6D33-45AE-AB17-D232DE3644F8"
+  },
+  {
+   "name": "Bill No. 20035001, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8619004&GUID=CBA1DA12-0707-4D7D-A32D-D9E6F360ACDE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-527"
+ ],
+ "sections_cited": [
+  "14-106",
+  "14-526",
+  "14-604",
+  "14-701",
+  "14-702"
+ ],
+ "n_additions": 23,
+ "n_deletions": 1,
+ "italic_runs": 36,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Norris Street, American Street, Berks Street, and 3rd Street; and amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to amend certain provisions of Chapter 14-500, entitled “Overlay Zoning Districts,” by creating the “/BNA, Berks and American Overlay District,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Norris Street, American Street, Berks Street, and 3rd Street from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 2. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n{+§ 14-527. /BNA, Berks and American Overlay District.+}\n\n{+(1) Applicability.+}\n\n{+The Berks and American Overlay District shall consist of all lots located in the area bounded by Norris Street, 5th Street, Berks Street, Cadwallader Street, Montgomery Avenue, 4th Street, Berks Street, and American Street.+}\n\n{+(2) Use Regulations.+}\n\n{+(a) On lots located within the RSA-5 zoning district, Two-Family Household living use is allowed in addition to any uses permitted in the underlying zoning, provided that:+}\n\n{+(.1) The lot width is greater than 15.0 ft; and+}\n\n{+(.2) At least one of the two units qualifies as affordable housing, under local or federal guidelines and as governed by a legal agreement in favor of, and in a form satisfactory to, the City of Philadelphia and will not be regulated by Section 14-702(7) of this Code.+}\n\n{+(b) On lots located within the IRMX zoning district:+}\n\n{+(.1) Accessory structures for roof-mounted solar collectors regulated by § 14-604(7)(a) shall not be subject to any height limitation and any setback from the property line, so long as the square footage of solar panels will equal or exceed 5% of the square footage of the roof above residential units.+}\n\n{+(.2) Buildings with more than 4-stories may have balconies that are not set back from the building line.+}\n\n{+(3) Dimensional Standards.+}\n\n{+(a) On lots located within the RSA-5 or RM-1 zoning district, the following standards shall apply:+}\n\n{+(.1) If the lot depth is less than or equal to 60 ft.:+}\n\n{+(.a) The minimum open area requirement shall be waived; and+}\n\n{+(.b) The minimum required rear yard depth shall be 5 ft.;+}\n\n{+(.2) The minimum required lot width is 12 ft.; and+}\n\n{+(.3) The minimum required lot area is 550 sq. ft.+}\n\n{+(b) On lots located within the IRMX zoning district where at least 50% of gross floor area is in use as household living and where any household living use requires the inclusion of units that qualify as affordable housing, under local or federal guidelines and as governed by either the Mixed-Income Housing requirements of the American Street Overlay District provided by §14-526(2)(a)(.2) or a legal agreement in favor of, and in a form satisfactory to, the City of Philadelphia:+}\n\n{+(.1) The maximum occupied area shall be 100% of the lot; and+}\n\n{+(.2) The maximum building height shall be 185 ft. and shall not be subject to the limitations set forth in § 14-701(4)(a) - Notes for Table 14-701-4, Note [5].+}\n\n{+(4) Conflicting Regulations+}\n\n{+In the event of a conflict between any provision of this § 14-527 (Berks and American Overlay District) and any other provision of Chapter 14-500 (Overlay Zoning Districts), the provisions of this § 14-527 shall govern.+}\n\nSECTION 3. This Ordinance shall become effective immediately.\n\n____________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c33a634f51e3c132c6180301b605482c62107a9e31ae73402045a4626d99225e"
+}

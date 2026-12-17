@@ -1,0 +1,32 @@
+{
+ "file_number": "190646",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2019",
+ "title": "Establishing parking regulations in the vicinity of: Stanton street and Frederick street; Warden drive and Henry avenue; Midvale avenue and The Oak road; Calumet street and Cresson street to Ridge avenue; Stokley street and Midvale avenue; Vaux street and Coulter street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133859&GUID=4849081A-6162-4514-8D38-E846E949D093&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19064600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712150&GUID=84644E40-7876-426F-B970-D51E5881DAED"
+  },
+  {
+   "name": "CertifiedCopy19064600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7836491&GUID=F7A10AF2-C2BC-4F45-9D53-C7B569A8FF15"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Stanton street and Frederick street; Warden drive and Henry avenue; Midvale avenue and The Oak road; Calumet street and Cresson street to Ridge avenue; Stokley street and Midvale avenue; Vaux street and Coulter street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #8\n\nStanton street, both sides, Frederick street to Ridge avenue.\n\nSECTION 2. The following parking regulation is hereby established:\n\nOne Hour Parking\n\n8:00 AM - 5:00 PM\n\nMonday - Friday\n\nExcept RPP #8\n\nWarden drive, both sides, Henry avenue to Ridge avenue.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #8\n\nMidvale avenue, north side, The Oak road to Stokley street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #8\n\nCalumet street, both sides, Cresson street to Dobson street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #8\n\nCalumet street, both sides, Ridge avenue to Skidoo street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday - Saturday\n\nExcept RPP #8\n\nStokley street, east side, Midvale avenue to Coulter street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM - 5:00 PM\n\nMonday - Friday\n\nExcept RPP #8\n\nVaux street, both sides, Warden drive to Coulter street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "77328c16bc2ca86ae70866ffa1ec9fc2db67204de61d6982f90cfaa336f04ca9"
+}

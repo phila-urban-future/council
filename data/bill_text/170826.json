@@ -1,0 +1,28 @@
+{
+ "file_number": "170826",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/30/2017",
+ "title": "Revising parking restrictions on Maplewood Avenue, between Greene Street and Wayne Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3165457&GUID=2CC7EA79-246F-4EB5-9186-865CEAF02233&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17082600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5704073&GUID=FE5C19E2-4F15-45C6-9DBD-B81F8F9D1B85"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRevising parking restrictions on Maplewood Avenue, between Greene Street and Wayne Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulations, currently in effect are hereby established:\n\nNO PARKING ANY TIME\n\nMaplewood Avenue, Greene Street to Wayne Avenue, south side\n\nSECTION 3. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "03f8fe1a05f1ba2c73bbba848e455d5f37c874a1bece096098ff93c1252e1e11"
+}

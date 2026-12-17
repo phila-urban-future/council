@@ -1,0 +1,30 @@
+{
+ "file_number": "110140",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1801 of The Philadelphia Code, entitled \"Authorization of Tax,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235176&GUID=86C5C7DF-8521-46EF-906F-6FE0D4B27129&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11014000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201783&GUID=C8299AC2-5EA7-43B4-A4E2-0B8B6B75434F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1801 of The Philadelphia Code, entitled \"Authorization of Tax,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1801 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\n§ 19-1801. Authorization of Tax.\n\r\n\n\r\n\n(1) The Board of Education of The School District of Philadelphia is authorized to impose an annual tax for school district purposes on real estate within the City of Philadelphia for the years 1964 through [2011] {+2012+} and thereafter.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "9bb141fc0fd23d32ed28fb12f2046cd441b4cc65b37045704cb31850265d3b0d"
+}

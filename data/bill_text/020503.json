@@ -1,0 +1,28 @@
+{
+ "file_number": "020503",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Establishing a parking regulation on Fairmount avenue, north side, Corinthian avenue to Twenty-second street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226519&GUID=AE3C15C9-0CD3-4F26-B8E4-25D292CDCAF3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02050300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198795&GUID=734BA5F5-42AE-4F7C-80E4-46CF20CF56C9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Fairmount avenue, north side, Corinthian avenue to Twenty-second street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTHREE-HOUR PARKING\n\r\n\n10:00AM to 10:00PM\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nFairmount avenue, north side, Corinthian avenue to Twenty-second street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "eff773f9a439c62cb517d68bf5594744f4526258a920baf053dab7c885a8f5d3"
+}

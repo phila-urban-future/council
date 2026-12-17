@@ -1,0 +1,28 @@
+{
+ "file_number": "110679",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation Iseminger street, east side, Oregon avenue to Shunk street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235716&GUID=AB5A7E75-97EB-40F0-A072-618A00A017BB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11067900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202377&GUID=80255F9C-DC49-4AAF-BB7B-62488D9B49D3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation Iseminger street, east side, Oregon avenue to Shunk street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept RPP #24\n\r\n\n\r\n\nIseminger street, east side, Oregon avenue to Shunk street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2470e8b43d15ba0d06dfca331bc0791e55427e0cea50c1631624ba52b32e1d03"
+}

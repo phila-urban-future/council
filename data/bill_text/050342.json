@@ -1,0 +1,30 @@
+{
+ "file_number": "050342",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/2/2005",
+ "title": "Amending Chapter 10-1800 of The Philadelphia Code, entitled \"Vicarious Liability for Student Conduct,\" by amending the definitions of Educational Housing District to include the Eighth Councilmanic District.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229170&GUID=5DB87F4C-0BB2-4012-B855-94D4D2EDC909&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05034200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193539&GUID=0C89F328-ED82-4BE2-ABFC-1028841ABF21"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-1800 of The Philadelphia Code, entitled \"Vicarious Liability for Student Conduct,\" by amending the definitions of Educational Housing District to include the Eighth Councilmanic District.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-1800 of The Philadelphia Code, entitled \"Vicarious Liability for Student Conduct,\" is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-1800. VICARIOUS LIABILITY FOR STUDENT CONDUCT.\n\r\n\n\r\n\n§10-1801. Definitions.\n\r\n\n\r\n\n(1) \"Educational Housing District\" shall mean the following geographic areas:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(b) The Eighth Councilmanic District.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n_________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b61f567b5059f3a73b2bc946f42db984165c7a4a7bacece9b903332c2bf669a6"
+}

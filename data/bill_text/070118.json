@@ -1,0 +1,30 @@
+{
+ "file_number": "070118",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2007",
+ "title": "Amending Section 19-1801 of The Philadelphia Code, entitled \"Authorization of Tax,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231174&GUID=E342D5DC-4948-4B5B-BD53-967B089F0F83&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07011800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196294&GUID=49685B26-7FE8-46DB-A1D3-9D0ED335356E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1801 of The Philadelphia Code, entitled \"Authorization of Tax,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1801 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-1801. Authorization of Tax.\n\r\n\n\r\n\n(1) The Board of Education of The School District of Philadelphia is authorized to impose an annual tax for school district purposes on real estate within the City of Philadelphia for the years 1964 through [2007] {+2008+} and thereafter.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "e7fb388f1715614ed7d1c4d77104f1caf85aee872a6f07eb825472e970fe8dbd"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "051062",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Section 14-104, entitled \"Non-Conforming Structures and Uses,\" by amending provisions relating to the reconstruction of non-conforming structures, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229890&GUID=D512030E-672D-4EA4-A2A0-F842ECE1A789&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05106200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194153&GUID=552AEF8A-6DFF-4083-A39A-6BC96FB5027C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-104"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Section 14-104, entitled \"Non-Conforming Structures and Uses,\" by amending provisions relating to the reconstruction of non-conforming structures, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-104 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING\n\r\n\n\r\n\nCHAPTER 14-100. GENERAL PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-104. Non-Conforming Structures and Uses.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(6) Reconstruction of Demolished, Destroyed, or Condemned Structures.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(e) As an exception to paragraphs (a), (b) and (c) of this Section, a structure located in a district zoned R-1, R-2, R-3, R-4, R-5, R-9, R-9A, R-10 or R-10A may be reconstructed to its configuration prior to the demolition, destruction or condemnation of the structure, and in such case, shall be exempt from any current off street parking requirements. This exception shall apply only where at least seventy-five percent (75%) of the structures in the block are still in place and shall apply only to the Eighth Councilmanic District.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d9223942ae9625770b9bc944e7f6591d8f9c2e12475099469744a32688fc4ec7"
+}

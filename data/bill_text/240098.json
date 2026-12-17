@@ -1,0 +1,31 @@
+{
+ "file_number": "240098",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 17-1600 of The Philadelphia Code, entitled “Economic Opportunity Plans,” to define development projects and providing for additional requirements for Economic Opportunity Plan approval, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6516564&GUID=E3CD6300-EAA9-4169-A60A-220007C4DA56&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24009800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12669972&GUID=D6DF847F-4E7A-436A-9864-135BD68F249D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-1601",
+  "17-1602"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1600 of The Philadelphia Code, entitled “Economic Opportunity Plans,” to define development projects and providing for additional requirements for Economic Opportunity Plan approval, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT\n\n* * *\n\nCHAPTER 17-1600. ECONOMIC OPPORTUNITY PLANS\n\n* * *\n\n§ 17-1601. Definitions.\n\n(1) Covered Project or Contract. Any of the following, so long as the total value of such contract, development project or financial assistance is reasonably anticipated to exceed one hundred thousand dollars ($100,000) (notwithstanding any other dollar or percentage minimums set forth in any incorporated definition):\n\n* * *\n\n(e) A development project or contract that requires an action of the Zoning Board of Adjustment pursuant to subsection 14-303(7) or (8), other than a project or contract for the development [exclusively of one single family home] {+of less than four residential units.+}\n\n* * *\n\n{+(12) Development Project. Any new construction, development or infrastructure project with one or more buildings or other improvements which require the issuance of a building permit.+}\n\n* * *\n\n§ 17-1602. Economic Opportunity Plan Required.\n\n(1) No Covered Project or Contract, shall be approved by City Council {+or the Zoning Board of Adjustment+} unless the Covered Project or Contract contains (a) an Economic Opportunity Plan that comports with the provisions of this Chapter; and (b) a commitment by the applicable contractor, developer or recipient of City financial assistance to comply with the terms of such Plan.\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0d353c1f45663c2bb6b07e8579ec25a6cb73c091ed707f1b0188ff3902f86034"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "170113",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2017",
+ "title": "Amending Section 9-204 of The Philadelphia Code, entitled \"Sidewalk Vendors in Center City,\" by eliminating previously designated vendor locations in Center City; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2957513&GUID=C6BA4079-78E7-428B-BC4C-804ED0AD1045&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17011300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5132756&GUID=6B2F46C9-EC1A-4B13-AFEB-2BE7E73246F6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 5,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-204 of The Philadelphia Code, entitled “Sidewalk Vendors in Center City,” by eliminating previously designated vendor locations in Center City; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-204 of The Philadelphia Code is hereby amended to read as follows:\n\n§9-204. Sidewalk Vendors in Center City.\n\n* * *\n\n(8) Vending Locations.\n\n(a) The following vendor locations are hereby designated as locations from which vending shall be permitted, provided Council shall not ever designate more than 300 such locations in all of Center City:\n\nSTREET\n\nFROM:\n\nTO:\n\nSIDE\n\nNUMBER OF LOCATIONS\n\n[3RD]\n\n[CHURCH]\n\n[MARKET]\n\n[EAST]\n\n[1]\n\n***\n\n***\n\n***\n\n***\n\n***\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3ae2297e7626bac7d0817960deabdec1fcf260fd047ce4eb23cd3ec3a50ef780"
+}

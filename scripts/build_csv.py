@@ -19,7 +19,7 @@ pandas or a spreadsheet.
 | members.csv                 | member                                        |
 | committee_hearings.csv      | committee hearing transcript                  |
 | committee_participation.csv | committee motion x member x role              |
-| bill_text.csv               | enacted bill with text (body not included)    |
+| bill_text.csv               | bill or resolution with text (body excluded)  |
 """
 from __future__ import annotations
 

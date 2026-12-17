@@ -1,0 +1,30 @@
+{
+ "file_number": "180603",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/13/2018",
+ "title": "Amending Chapter 19-2900 of The Philadelphia Code, entitled \"Senior Citizen Low Income Special Tax Provisions,\" by providing for regulations relating to eligibility, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3523281&GUID=F17E8EEB-2F87-475D-B489-E25F875FFEF2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18060300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6630992&GUID=25DCB5C5-C2B6-486A-B46E-AD58B2E0A09B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2905"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2900 of The Philadelphia Code, entitled “Senior Citizen Low Income Special Tax Provisions,” by providing for regulations relating to eligibility, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2900 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2900. SENIOR CITIZEN LOW INCOME SPECIAL TAX PROVISIONS.\n\n* * *\n\n§ 19-2905. Rules and Regulations.\n\n{+(1) The Department may promulgate regulations both (i) to clarify which taxpayers qualify for the special tax provision of this Chapter; and (ii) to provide rules for the proper calculation of the special tax provision of this Chapter in specific situations, including, but not limited to, cooperative buildings.+}\n\n[(1)] {+(2)+} * * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "62d790fcb6b625a1396fc3f2993d400308f74918d0d0b9c630b0419a58d636e8"
+}

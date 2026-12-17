@@ -1,0 +1,36 @@
+{
+ "file_number": "100499",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Richmond Street, Cumberland Street, Beach Street, and Schirra Drive; and amending Section 14-304 of The Philadelphia Code, entitled \"'C-3' Commercial District,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234641&GUID=3ACD80A0-60E3-4DAF-8417-7B784A435487&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "(100499) Exhibits - Map Set As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201357&GUID=41F56122-E684-4216-A7EF-1B3B6B33E2A0"
+  },
+  {
+   "name": "Bill No. 10049900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201358&GUID=F65855E2-10B3-4C7A-A74C-51DADB714E3E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-304"
+ ],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Richmond Street, Cumberland Street, Beach Street, and Schirra Drive; and amending Section 14-304 of The Philadelphia Code, entitled 'C-3' Commercial District, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Richmond Street, Cumberland Street, Beach Street, and Schirra Drive, from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\r\n\n\r\n\nSECTION 2. Section 14-304 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 14-304. \"C-3\" Commercial District.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(9) Notwithstanding anything to the contrary in this Title, the following shall apply in the area bounded by Richmond Street, Cumberland Street, Beach Street, and Schirra Drive:+}\n\r\n\n\r\n\n{+(a) Dancehall and nightclubs are allowable without restrictions to any special control districts;+}\n\r\n\n\r\n\n{+(b) Parking shall be provided on-site, or within a 1000 feet from the lot, at a ratio of 1 space for every 125 square feet of gross floor area. Landscaping shall not be required.+}\n\r\n\n\r\n\nSECTION 3. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_____________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4f1ca616b5afed84eb68d61445e13befea808e31be6c1b66dc58391cfcbf8d55"
+}

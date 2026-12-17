@@ -1,0 +1,34 @@
+{
+ "file_number": "130383",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Haines Street, 20th Street, Rittenhouse Street, and Limekiln Pike.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1426751&GUID=11C24290-01C8-448B-9843-C2E2F91ED6A8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130383 Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2561643&GUID=EF61C5D0-E4C1-4B03-8975-CAE7041A3C79"
+  },
+  {
+   "name": "Bill No. 13038300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2561645&GUID=9DACB8A4-E1F4-4FE9-A279-FA2588D75F0E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Haines Street, 20th Street, Rittenhouse Street, and Limekiln Pike.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Haines Street, 20th Street, Rittenhouse Street, and Limekiln Pike, from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d978022b5e0e7604310fd272cc83271e26b3c870d085ad1289c410d6f1bd0dc7"
+}

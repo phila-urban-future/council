@@ -1,0 +1,28 @@
+{
+ "file_number": "120777",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/6/2012",
+ "title": "Establishing a no truck parking regulation on 74th Avenue, between Ogontz Avenue and Washington Lane, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236761&GUID=06D87C26-6006-4C55-9FD4-1D25EF9EA9AB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12077700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2419101&GUID=4C23626C-EC79-469E-82A7-B3C795336269"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on 74th Avenue, between Ogontz Avenue and Washington Lane, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n74th Avenue between Ogontz Avenue and Washington Lane, both sides.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "6fee4d11cb8427630b58225d8d4803e3b3593cb78cb419046d72fa259c71db1a"
+}

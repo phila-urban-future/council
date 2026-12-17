@@ -1,0 +1,30 @@
+{
+ "file_number": "050741",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2005",
+ "title": "Amending Chapter 19-1500 of The Philadelphia Code, entitled \"Wage and Net Profits Tax,\" by excluding from tax any compensation paid to active duty military personnel, or to members of the National Guard who are called to active duty; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229569&GUID=07986A59-C90C-4F45-B645-A16BE05F681C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05074100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194308&GUID=3F5B76A7-DCFB-4A70-A0FD-515F0480313E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1501"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1500 of The Philadelphia Code, entitled Wage and Net Profits Tax, by excluding from tax any compensation paid to active duty military personnel, or to members of the National Guard who are called to active duty; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1500 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 19-1500. WAGE AND NET PROFITS TAX\n\r\n\n§19-1501. Definitions.\n\r\n\n* * *\n\r\n\n(10) Salaries, Wages, Commissions and Other Compensation. All salaries, wages, commissions, bonuses, incentive payments, fees and tips that may accrue or be received by an individual, whether indirectly or through an agent and whether in cash or in property, for services rendered, but excluding:\n\r\n\n* * *\n\r\n\n(c) any wages or compensation paid [by the United States] to any person for active service in the Army, Navy or Air Force of the United States{+, or to a member of the National Guard for active federal duty+};\n\r\n\n(d) any bonus or additional compensation paid by the United States, this Commonwealth, or any other state for such service;\n\r\n\n* * *\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "db42dc68629bb60ebfb0c6e63aa939c7eb4bd089d42ca94eb7da38743e99ba76"
+}

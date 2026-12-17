@@ -1,0 +1,30 @@
+{
+ "file_number": "260396",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding provisions prohibiting retail establishments from rounding transaction totals upward when a customer tenders cash without exact coinage, and requiring rounding downward to the nearest five-cent increment; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7992227&GUID=3A292EA9-F04E-4C62-9D12-D34DDB172531&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26039600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15419639&GUID=4AC90ACA-F257-4FFA-A0A4-DB2703C523BA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-648"
+ ],
+ "sections_cited": [],
+ "n_additions": 21,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding provisions prohibiting retail establishments from rounding transaction totals upward when a customer tenders cash without exact coinage, and requiring rounding downward to the nearest five-cent increment; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to add a new Section as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\n* * *\n\n{+§ 9-648. Prohibition on Upward Rounding of Cash Transactions.+}\n\n{+(1) Definitions.+}\n\n{+(a) Cash Transaction shall mean any retail sale in which payment is made in physical United States currency.+}\n\n{+(b) Retail Establishment shall mean any person, firm, partnership, corporation, or other entity selling goods or services directly to consumers within the City of Philadelphia.+}\n\n{+(c) Rounding shall mean adjusting the final transaction total to the nearest increment of five cents ($0.05) or ten cents ($0.10) due to the absence of exact coinage.+}\n\n{+(2) Prohibited Conduct. No retail establishment shall round the total amount of a cash transaction upward to the nearest five-cent ($0.05) or ten-cent ($0.10) increment when a customer tenders payment without exact change.+}\n\n{+(3) Required Rounding Practice.+}\n\n{+(a) In any cash transaction where exact change in one-cent increments is unavailable, the retail establishment shall round the total transaction amount downward to the nearest five-cent ($0.05) increment.+}\n\n{+(b) Under no circumstances shall the rounded amount exceed the originally calculated total.+}\n\n{+(4) Consumer Protection.+}\n\n{+(a) Retail establishments shall clearly disclose, at the point of sale, their rounding policy in a manner visible to consumers.+}\n\n{+(b) Any practice that results in a net financial disadvantage to the consumer through systematic upward rounding is considered an unfair trade practice.+}\n\n{+(5) Enforcement and Penalties.+}\n\n{+(a) The Department of Licenses and Inspections, or such other agency as designated by the Mayor, shall enforce the provisions of this Section+}\n\n{+(b) Any retail establishment found in violation shall be subject to:+}\n\n{+(i) A warning for a first offense;+}\n\n{+(ii) A fine of not less than $100 and not more than $300 for a second offense;+}\n\n{+(iii) A fine of not less than $300 and not more than $1,000 for each subsequent+}\n\n{+offense.+}\n\n{+(6) Severability. If any provision of this Ordinance is held invalid by a court of competent jurisdiction, such invalidity shall not affect the remaining provisions.+}\n\nSECTION 2. This Ordinance shall take effect immediately after enactment.\n\n______________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cb61dde920af6cad15e2c1c5ef3edf320b94501a1f223ca656e329b68b7680d3"
+}

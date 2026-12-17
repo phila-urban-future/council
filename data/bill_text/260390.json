@@ -1,0 +1,34 @@
+{
+ "file_number": "260390",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Chapter 9-200 of The Philadelphia Code, entitled “Commercial Activities on Streets” to make certain changes to permissible locations for farmers’ markets, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7992203&GUID=D79665E2-BAA5-483C-8787-29ABB5E5648B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26039000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15419581&GUID=FE97DF6A-2570-46E7-A4B2-86A78F2BA812"
+  },
+  {
+   "name": "CertifiedCopy26039000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651643&GUID=685C6DE8-5607-4A62-BF44-25CC2C7D1B51"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 14,
+ "n_deletions": 4,
+ "italic_runs": 15,
+ "strike_runs": 4,
+ "markup": "Title\n\nAmending Chapter 9-200 of The Philadelphia Code, entitled “Commercial Activities on Streets” to make certain changes to permissible locations for farmers’ markets, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITES ON STREETS\n\n* * *\n\n§ 9-213. Farmers’ Markets.\n\n* * *\n\n(7) Permissible Locations. Farmers’ Markets at the following locations shall be permitted:\n\n* * *\n\n(a) The sidewalk {+and curb lane+} of the south side of Walnut Street {+between 18th Street and 19th Street;+} [-and -]the {+sidewalk of the+} west side of 18th Street between Walnut Street and Locust Street[- abutting Rittenhouse Square;-] {+the curb lane of the west side of 18th Street from 120 feet south of Walnut Street to Locust Street; the sidewalk and curb lane of the east side of W. Rittenhouse from Walnut Street to Locust Street; the curb lane of the west side of W. Rittenhouse from 100 to 130 feet south of Walnut Street; and the sidewalk and curb lane of the north side of Rittenhouse (south) from 18th Street to 19th Street.+}\n\n* * *\n\n(f) The sidewalk {+and curb lane+} of the north side of the 2700 block of Girard Avenue.\n\n* * *\n\n(u) The sidewalk {+and curb lane+} of the north side of the 5200 block of Haverford Avenue.\n\n* * *\n\n(z) The sidewalk {+and curb lane+} of {+both sides of+} the median of the 400 block of South 2nd Street, also known as Headhouse Square, and the north bound travel lane of South 2nd Street between Lombard Street and Pine Street.\n\n(aa) [-the-] {+The+} sidewalk {+and curb lane+} of the west side of the [-300 block of-] south 25th Street {+between Spruce Street and Cypress Street+}.\n\n* * *\n\n(oo) The sidewalk {+and curb lane+} of the west side of south 58th Street between Chester Avenue and Kingsessing Avenue.\n\n* * *\n\n(ss) The sidewalk {+and curb lane+} of the south side of Lehigh Avenue between North Lawrence Street and 4th Street.\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n___________________________________\n\nExplanation:\n\nStrikethrough indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "6bb5dc44cb6469e5c9184d6590a04616af2f877be54fd101b9039cb3e5db74a6"
+}

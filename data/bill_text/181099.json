@@ -1,0 +1,35 @@
+{
+ "file_number": "181099",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/21/2019",
+ "title": "Establishing parking regulations in the vicinity of: Locust street and S. 45th street; S. 46th street and Spruce street; S. 45th street and Kingsessing avenue; Wiota street and Powelton avenue; Stiles street and N. 50th Street; Springfield avenue and Farragut street; St. Marks street and Spruce street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3780761&GUID=5CAAB7C0-F03C-49A0-8712-48F7DF7C8876&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 18109901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7035660&GUID=B5161883-6070-4F32-9169-7A7852A71A01"
+  },
+  {
+   "name": "CertifiedCopy18109901",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7089333&GUID=4D091A09-9197-4CCB-8599-6D54E9B93264"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Locust street and S. 45th street; S. 46th street and Spruce street; S. 45th street and Kingsessing avenue; Wiota street and Powelton avenue; Stiles street and N. 50th Street; Springfield avenue and Farragut street; St. Marks street and Spruce street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 2\n\nLocust street, both sides S. 45th street to S. 46th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 6:30 PM\n\nMonday - Friday\n\nExcept RPP #2\n\nS. 46th street, both sides, Spruce street to Locust street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nOne Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Friday\n\nExcept RPP# 2\n\nS. 45th street, west side, Kingsessing avenue to Baltimore avenue.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP# 3\n\nWiota street, east side, Powelton avenue to Baring street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 6:30 PM\n\nMonday - Friday\n\nExcept RPP #3\n\nStiles street, south side, N. 51st street to N. 50th street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #2\n\nSpringfield avenue, both sides, Farragut street to 46th street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #2\n\nSt. Marks street, both sides, Spruce street to Pine street.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "b7a8f281534f37141f74b4c6788f0939543f08da13b18d74bbfec258ad9a42b4"
+}

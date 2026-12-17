@@ -1,0 +1,32 @@
+{
+ "file_number": "090670",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2009",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by providing for additional penalties and consequences for short dumping, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233857&GUID=9EA6DEE1-9968-4AFF-9BBF-A16E0AACBA93&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09067000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200702&GUID=76F0808C-4CA0-4F3F-923F-86EBEBE19868"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-719"
+ ],
+ "sections_cited": [
+  "10-710"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled Refuse and Littering, by providing for additional penalties and consequences for short dumping, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-719. Penalties.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) The penalty for violation of Section 10-710(2) shall be:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(c) such equitable remedy as the court may deem proper, including, without limitation, an order to clean up the location at which the violator dumped trash, garbage or debris {+or to clean up other sites where short dumping has occurred+} or to pay the costs of cleanup.\n\r\n\n\r\n\n{+(4.1) The Department of Licenses and Inspections may revoke the business privilege license of any person, for a period not to exceed one year, for a violation of Section 10-710(2). In making a determination regarding whether and for how long to revoke, the Department shall consider the recommendation of the enforcing agency, the willfulness of the violation and any past violations.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "337abc68ebb81d9784b9bc73080799dc7c029681394a65e507862fb7dc09fd4a"
+}

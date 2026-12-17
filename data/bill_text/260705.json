@@ -1,0 +1,28 @@
+{
+ "file_number": "260705",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Pine Road and Susquehanna Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8216676&GUID=D4FB4A64-976D-45F4-BA2F-89FA5364F311&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26070500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15930024&GUID=FBE0474B-24E4-4D8F-8DD8-95F8301CD748"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the installation of all-way stop signs at the intersection of Pine Road and Susquehanna Road.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\n(a) Pine Road and Susquehanna Road\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4b10d52f2b10ca7d8ef89035264673861a820e86ef49328e6b67cc93636c8591"
+}

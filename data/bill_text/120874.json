@@ -1,0 +1,28 @@
+{
+ "file_number": "120874",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/6/2012",
+ "title": "Establishing a parking regulation on 39th street, both sides, Baring street to Powelton avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236862&GUID=5DF7FEC4-5A2F-43C3-A337-51BB4FACDB08&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12087400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2523670&GUID=6D5696EA-D48B-4063-A9A5-B8866617D2DD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 39th street, both sides, Baring street to Powelton avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept #3\n\r\n\n\r\n\n\r\n\n\r\n\n39th street, both sides, Baring street to Powelton avenue.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c7f98b235e72f1204869c5caa4d0d5055a6d3b627a01093c67efba9d9abf5357"
+}

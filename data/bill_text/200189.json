@@ -1,0 +1,37 @@
+{
+ "file_number": "200189",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 6-1100 of The Philadelphia Code, entitled “Nuisance Health Establishments,” by adding a definition for Supervised Injection Sites, creating a presumption that they are Nuisance Health Establishments and establishing criteria to obtain the support of the community by requiring a hearing before City Council.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4345800&GUID=0C2E2467-676F-4260-AD1C-F653C1725E21&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20018901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8187268&GUID=098DEF7E-A77E-4C88-B411-BCF901E6B8D3"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-1101",
+  "6-1102",
+  "6-1103"
+ ],
+ "sections_cited": [
+  "6-103"
+ ],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 6-1100 of The Philadelphia Code, entitled “Nuisance Health Establishments,” by adding a definition for Supervised Injection Sites, creating a presumption that they are Nuisance Health Establishments and establishing criteria to obtain the support of the community by requiring a hearing before City Council.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE.\n\n* * *\n\nCHAPTER 6-1100. NUISANCE HEALTH ESTABLISHMET\n\n§ 6-1101. Definitions.\n\n(1) Controlled Substance{+.+} Any drug, substance, or immediate precursor included in Schedules I through IV of the Pennsylvania Controlled Substance Drug, Device and Cosmetic Act, P.L. 233, No. 64 of 1972, 35 P.S. § 780-104.\n\n(2) Health Establishment{+.+} Any Establishment owned by or employing a Practitioner at which Controlled Substances are administered, dispensed, delivered, given as gifts, or prescribed.\n\n(3) Nuisance Health Establishment{+.+} Any Health Establishment determined by the Department to be a menace to public health because of controlled substance use, sale or the exchange of compensation for prescriptions for Controlled Substances or because of conditions arising from those activities.\n\n(4) Practitioner{+.+} A physician, osteopath, dentist, veterinarian, pharmacist, podiatrist, nurse, scientific investigator, or other person licensed, registered or otherwise permitted to prescribe, distribute, dispense, administer or conduct research with respect to a controlled substance in the course of professional practice or research in the Commonwealth of Pennsylvania.\n\n{+(5) Supervised Injection Site. A Health Establishment, including mobile facilities, staffed by Practitioners for the purpose of monitoring the injection of Controlled Substances.+}\n\n§ 6-1102. Identifying Nuisance Health Establishments.\n\n(1) The Commissioner and his designees may enter and inspect at reasonable times and in a reasonable manner any Health Establishment within the City for the purpose of determining whether it is a Nuisance Health Establishment.\n\n(2) A Health Establishment shall not be considered a Nuisance Health Establishment unless the Department finds that the Health Establishment provides for the administration, dispensing, delivery, gift or prescription by any Practitioner of a Controlled Substance other than in accordance with generally accepted standards of care for medical practices. Additional factors to be considered by the Department in determining whether a Health Establishment is a Nuisance Health Establishment include, but are not limited to:\n\n(a) Loitering or idling, as those terms are commonly understood, in the vicinity of the Health Establishment;\n\n(b) The presence of armed guards and/or large quantities of cash or money orders in the Health Establishment;\n\n(c) Criminal activity in the immediate vicinity of the Health Establishment that reasonably can be linked to Controlled Substance use, sale or the exchange of compensation for prescriptions for Controlled Substances.\n\n{+(3) Unless the process established under (a) through (d) of this section is followed, a Supervised Injection Site is presumed to be a Nuisance Health Establishment because it relies on drug addicted individuals bringing illegal controlled substances into the health establishment to consume on the premises and depart at will regardless of their condition and the safety of themselves and the public.+}\n\n{+(a) Any plan to operate a Supervised Injection Site shall be publicized to every resident, business, and institution within a half mile radius of the proposed location at least six months prior to planned operation of such site.+}\n\n{+(b) The proposed Supervised Injection Site shall provide a detailed plan of operation to the residents, businesses, and institutions three months prior to holding a public hearing.+}\n\n{+(c) The hearing must be held at least three months prior to the planned date of operation.+}\n\n{+(d) The proposed Supervised Injection Site may not operate without approval of 80% of the residents, businesses, and institutions within the half mile radius of the facility.+}\n\n{+(e) If criteria (a) through (d) are satisfied, then City Council shall vote to approve or disapprove the operation of the proposed Supervised Injection Site unless its operation is already determined to be a violation of Commonwealth or Federal criminal laws in which case, such facility shall not operate.+}\n\n§ 6-1103. Response to Nuisance Health Establishments.\n\n(1) Upon identifying a Nuisance Health Establishment, the Department shall be authorized to proceed against that public nuisance under § 6-103(5); and\n\n(2) Upon identifying a Nuisance Health Establishment, the Department shall promptly notify the appropriate federal and Commonwealth authorities, as well as local law enforcement.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_________________________________\n\nExplanation:\n\n[Brackets] indicate language deleted.\n\n{+Italics+} indicate new language added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "246c1c9a0f2667e4f875b82c941933b4fbcd0d0acbe04859dc90b735cff015d0"
+}

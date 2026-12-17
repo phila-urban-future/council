@@ -1,0 +1,30 @@
+{
+ "file_number": "080426",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2008",
+ "title": "Authorizing the paving of Delaware Avenue from Lewis Street to Orthodox Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232640&GUID=16ECA0A6-1F4B-45F6-841C-35D31F5E0A8E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08042600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197381&GUID=D7FAA5A9-1C2A-428E-A908-30507EE9331F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Delaware Avenue from Lewis Street to Orthodox Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Delaware Avenue from Lewis Street to Orthodox Street.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "fd0102529f8093c8a7cf81867451723d11c3d0a996466750222f306555b09b23"
+}

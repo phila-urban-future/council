@@ -1,0 +1,32 @@
+{
+ "file_number": "060469",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2006",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements\" by amending certain requirements of City depositories; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230542&GUID=D4EA08A0-5D96-41A0-AF4E-095BFEB0CD7B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06046900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194887&GUID=BA5369D9-3171-474B-8B17-EBBF721DF62F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "17-104"
+ ],
+ "n_additions": 1,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements\" by amending certain requirements of City depositories; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-200 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-200. CITY FUNDS – DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\n§19-201. City Depositories.\n\n* * *\n\n(2) Each depository shall:\n\n(f) provide the City with an annual statement of community reinvestment goals including the number of small business loans, home mortgages, home improvement loans, and community development investments to be made within low and moderate-income neighborhoods in the City of Philadelphia. Each depository shall also [certify compliance with Section 17-104 of the Philadelphia Code and] provide the city with a long term strategic plan to address disparities in its lending and investment activities. The strategic plan shall address how the depository will match or exceed peer lending performance in targeting capital access and credit needs disclosed in disparity studies commissioned by the City. On July 1 of each year, the City Treasurer shall certify to the President of City Council whether or not each bank and institution on the list of potential City depositories set forth in this section has complied with each requirement of this subsection in the preceding fiscal year and shall withdraw all City funds from any bank or institution that has not complied with each requirement. No funds shall thereafter be deposited in such bank or institution until the bank or institution comes into compliance with each requirement and the City Treasurer has so certified to the President of City Council. The City Treasurer shall provide the President of City Council notification of the withdrawal of, and redeposit of, any City funds pursuant to this subsection.\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d8d4b77c2ed7d59389644fefbb83e2d0af14acdb6556604f8979f1f06cbf3976"
+}

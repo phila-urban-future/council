@@ -1,0 +1,33 @@
+{
+ "file_number": "040034",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/26/2004",
+ "title": "Requiring the Philadelphia Authority for Industrial Development to enter into a certain agreement with the City regarding Authority transactions involving non-City government agencies as a condition of Council approval of future Authority transactions under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227760&GUID=01DC17A9-72DA-4CB3-8F3E-079BFD6DD69B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04003401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195020&GUID=E5A1CB0F-599E-487F-AB62-02089905D96E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "2-307"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRequiring the Philadelphia Authority for Industrial Development to enter into a certain agreement with the City regarding Authority transactions involving non-City government agencies as a condition of Council approval of future Authority transactions under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. City Council shall not approve any real estate transactions involving the Philadelphia Authority for Industrial Development (\"PAID\"), authorized pursuant to Bill No. 1048 (1974 Ordinances p.316), until such time as the City and PAID have entered into an agreement requiring PAID to obtain the approval of City Council, by Resolution, before acquiring property from any non-City government agency.\n\r\n\n\r\n\nSECTION 2. Amend Section 3 of Bill No. 1048 (1974 Ordinances P.316) to read as follows:\n\r\n\n\r\n\nSECTION 3. Upon recommendation by the Mayor and approval of the Council, the City may from time to time by ordinance authorize the conveyance, by sale or lease, of real property of the City to the Authority, with or without consideration, pursuant to the Industrial and Commercial Development Authority Law, Act of August 23, 1967, P.L.251, 73 P.S. 371 et seq., as amended. No ordinances authorizing such conveyance shall be enacted by the Council without first receiving the recommendation of the City Planning Commission as provided in Section 2-307 of the Home Rule Charter. Provided that no conveyance of real estate by the City to the Authority shall be effective until such time as the City and the Authority have entered into an agreement requiring the Authority to obtain the approval of City Council, by Resolution, before acquiring property from any non-City government agency.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3484569ec386f1455816ad4e6fa92b5a9a7ab4da18688729877947ef1a6747e0"
+}

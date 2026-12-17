@@ -1,0 +1,41 @@
+{
+ "file_number": "250709",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/4/2025",
+ "title": "Amending Section 9-4403 of The Philadelphia Code, entitled “Enforcement,” to provide for the continuation of nuisance business enforcement following a change in business, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7658547&GUID=B4105CD5-1C18-4F6D-99E8-5FAD5C647A6B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25070900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14782274&GUID=4AEFB8EA-2302-4899-B1DF-FBC879FFD53A"
+  },
+  {
+   "name": "Bill No. 250709, As Amended in Committee",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14878858&GUID=2C46D2D6-463C-4FE7-A00B-F68497CFE9CF"
+  },
+  {
+   "name": "CertifiedCopy25070901",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15062580&GUID=D673FF3B-88F9-4CCB-A7F6-1A2D86BAFDEA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-4403"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-4403 of The Philadelphia Code, entitled “Enforcement,” to provide for the continuation of nuisance business enforcement following a change in business, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-4403 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-4400. RESPONSIBLE BUSINESS OPERATIONS\n\n* * *\n\n§ 9-4403. Enforcement.\n\n* * *\n\n(6) [Transfer of business ownership shall not terminate any Notice of Intent to Cease Operations, Cease Operations Order or nuisance abatement plan in effect with respect to a nuisance business. The acquiring business owner shall be responsible for compliance with any enforcement action pending against the nuisance business and prior business owner.] {+Change in the name, ownership or structure of a business subject to enforcement under this Section shall not relieve a successor business from liability if such successor business is merely a continuation of the prior business, conducts the same operations as the prior business in essentially an unchanged manner, or was established to escape liability under this Chapter. Such successor business shall be responsible for compliance with any notices and orders issued to, and any nuisance abatement plans executed by, the prior business.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "ae320d0389bece3c2eafacf502bf282006db6c5bf0ad455bb2cb669935173ca4"
+}

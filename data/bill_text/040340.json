@@ -1,0 +1,28 @@
+{
+ "file_number": "040340",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/3/2004",
+ "title": "Authorizing the construction of sewers and appurtenant work in portions of Garnet Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228066&GUID=DB70F849-73B2-483A-A486-25DB4BB0E6E8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04034000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195109&GUID=5BEB549B-A255-4F4E-AD5F-6B6AA472DBEF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of sewers and appurtenant work in portions of Garnet Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewers, in the following locations:\n\r\n\n\r\n\nGarnet Street from Dauphin Street to York Street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cbaec5f68c2fd88bcda1a67316100e72cec0764e35673ce32b894d59e8023929"
+}

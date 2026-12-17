@@ -1,0 +1,28 @@
+{
+ "file_number": "120566",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/4/2012",
+ "title": "Establishing a parking regulation on Iseminger street, west side, Porter street to Ritner street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236543&GUID=DAF1F58A-B4DF-4994-89C3-BBBE76E866D3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12056600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203181&GUID=5A147A25-590F-4BC8-9D75-A6B34E8525C1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Iseminger street, west side, Porter street to Ritner street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 9:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#24\n\r\n\n\r\n\n\r\n\nIseminger street, west side, Porter street to Ritner street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5a1fd7529b34f7629151735d8b3aaa557eec645202acb2a2631dbb2d5fd979b7"
+}

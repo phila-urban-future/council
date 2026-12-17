@@ -1,0 +1,33 @@
+{
+ "file_number": "050204",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/2/2005",
+ "title": "Amending Title 4 of The Philadelphia Code, entitled \"The Philadelphia Building Construction and Occupancy Code,\" by amending Subcode A, Section A-202, entitled \"Duties and Powers of the Code Official,\" by providing that no license or permit required by Title 4 shall be issued or renewed if the applicant is delinquent in the payment of any City or School District taxes, charges, fees, rents or claims, or is delinquent in the payment of certain penalties or fines, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229032&GUID=81C4D0B3-D901-4113-B380-D03395801ABA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05020401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193532&GUID=D2F3EE93-FEBA-4FDB-9772-905A749B8E1C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "A-202"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 4 of The Philadelphia Code, entitled The Philadelphia Building Construction and Occupancy Code, by amending Subcode A, Section A-202, entitled Duties and Powers of the Code Official, by providing that no license or permit required by Title 4 shall be issued or renewed if the applicant is delinquent in the payment of any City or School District taxes, charges, fees, rents or claims, or is delinquent in the payment of certain penalties or fines, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 4 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE A (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION A-202 DUTIES AND POWERS OF THE CODE OFFICIAL\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+A-202.7 Issuance Requirement. No license or permit required by any provision of Title 4 shall be issued or renewed if the applicant is delinquent in the payment of any City or School District of Philadelphia taxes, charges, fees, rents or claims, or any penalties or fines related to the applicant's business for which the applicant is responsible, unless the applicant has entered into an agreement to pay any such delinquency and is abiding by the terms of such agreement. The requirements of this subsection A-202.7 may be waived upon the code official's written determination that the license or permit is required for work needed to correct a violation of The Philadelphia Code, and that immediate issuance of such license or permit is necessary to protect public safety.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect December 31, 2005.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "235e28ffe61fda7833043ea234af675a5aba3126aac94bc3d9b1a6e4cc22e0bb"
+}

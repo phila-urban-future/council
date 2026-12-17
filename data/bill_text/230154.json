@@ -1,0 +1,32 @@
+{
+ "file_number": "230154",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Establishing parking regulations in the vicinity of: Passyunk avenue to Queen street; Queen street and S. 5th street; Washington avenue to S. Front street; League street and S. Front street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048736&GUID=3127ED1D-A904-4F7A-BDCE-C6C55F7895A1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23015400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11698904&GUID=01125E5D-9E96-40E6-BC3E-166772712EA3"
+  },
+  {
+   "name": "CertifiedCopy23015400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11900197&GUID=C7316B9C-27AA-4D89-B209-4646AADF4BC7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Passyunk avenue to Queen street; Queen street and S. 5th street; Washington avenue to S. Front street; League street and S. Front street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 10:00PM\n\nMonday - Friday\n\nExcept RPP#7/22\n\nPassyunk avenue, east side, Queen street to Christian street\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 10:00PM\n\nMonday - Wednesday\n\n8:00 AM - 12:00 AM\n\nThursday - Saturday\n\nExcept RPP#7\n\nQueen street, both sides, S. 5th street to S. 4th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM- 10:00 PM\n\nMonday - Sunday\n\nExcept RPP#7/33\n\nWashington avenue, south side, S. Front street to Alter street\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:30 AM- 6:30 PM\n\nMonday - Saturday\n\nExcept RPP#7\n\nLeague street, both sides, S. Front street to S. 2nd street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ff1d30903e32cdc87a62095a253cd04a6531d84e74c8d51f06f360f487d7ac04"
+}

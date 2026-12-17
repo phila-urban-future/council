@@ -1,0 +1,30 @@
+{
+ "file_number": "020258",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by providing for an administrative fee for the issuance of a license to carry a firearm, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226274&GUID=D39083FE-80EC-4A2F-BAFF-5CD7AD8E33B2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02025800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199289&GUID=423379D9-64E3-4241-9303-6033208B013C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-831"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by providing for an administrative fee for the issuance of a license to carry a firearm, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-800 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-800. SAFETY\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§10-831. Fee for Firearms License.+}\n\r\n\n\r\n\n{+(1) In addition to any fee provided by State statute, no person shall be issued a license to carry a firearm concealed on or about one's person or in a vehicle without first paying an administrative fee of nineteen dollars ($19) to the Police Department.+}\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n{+End+}",
+ "certified_version": "",
+ "sha256": "b486530f190cb5b83a8d3e479c98fc236314cc3957c4b692eed04f0f43d0e0d7"
+}

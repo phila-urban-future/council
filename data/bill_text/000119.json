@@ -1,0 +1,28 @@
+{
+ "file_number": "000119",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2000",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 950316) approved July 24, 1995, entitled \"An Ordinance authorizing the striking from City Plan No. 58 and vacating of Shamokin street from Eleventh street to Ridge avenue and reserving and placing on the City Plan a certain right-of-way for drainage purposes and water main purposes, under certain terms and conditions\" therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224556&GUID=22BE6FBC-1146-43F8-90BA-BC7C9A78FD5D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00011900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198209&GUID=2C1C7C0D-FAEC-4964-BDFB-4001ADFF3209"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 950316) approved July 24, 1995, entitled An Ordinance authorizing the striking from City Plan No. 58 and vacating of Shamokin street from Eleventh street to Ridge avenue and reserving and placing on the City Plan a certain right-of-way for drainage purposes and water main purposes, under certain terms and conditions therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 950316) approved July 24, 1995, is hereby amended as follows:\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements [within one year from the date of approval of this Ordinance]{+, by March 31, 2001:+}\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d7e9bff4701928cdb0e81fc641c916dd7bfd55ba8888281470f9143fe843a6be"
+}

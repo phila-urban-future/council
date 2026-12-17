@@ -1,0 +1,28 @@
+{
+ "file_number": "040152",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no stopping anytime regulation on the east side of State Road, between Ashburner Street and Linden Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227878&GUID=657EB227-8D90-4B9E-AC3E-290AE8D6D36C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04015200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195055&GUID=D672701B-A152-4D03-BAD2-8CF40F5260CA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no stopping anytime regulation on the east side of State Road, between Ashburner Street and Linden Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO STOPPING ANYTIME\n\r\n\n\r\n\nThe east side of State Road, between Ashburner Street and Linden Avenue.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "da65058e23b3290840cb00201913510a9c202f302fb04bc71c463c23d9b4c388"
+}

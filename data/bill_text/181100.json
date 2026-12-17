@@ -1,0 +1,32 @@
+{
+ "file_number": "181100",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/28/2019",
+ "title": "Establishing a parking regulation on Park avenue, both sides, Dauphin street to Susquehanna avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3780762&GUID=FA52E086-69AD-4AEB-904F-EE9555F809B3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18110000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6902486&GUID=ACD2BAF1-5A70-4BF2-861E-D441BFF211F3"
+  },
+  {
+   "name": "CertifiedCopy18110000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7171519&GUID=7815E08A-AB20-4243-9BB4-1F73114E34F2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on Park avenue, both sides, Dauphin street to Susquehanna avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 6:00 P.M.\n\nMonday - Friday\n\nExcept #30\n\nPark avenue, both sides, Dauphin street to Susquehanna avenue.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1dd3ba1aff12a92498af908e2e35e38361f2a8bdb35aca0ccb6b79bce0f9def8"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "210679",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/2/2021",
+ "title": "Amending Section 9-203 of The Philadelphia Code, entitled “Street Vendors,” by permitting vending on certain sections of 49th street; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5143669&GUID=4C6491FF-E5E6-4C19-A426-C733E60943F9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21067900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9830155&GUID=5840E18D-3BF5-4014-BB98-B28F42DB7316"
+  },
+  {
+   "name": "CertifiedCopy21067900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10364300&GUID=015A91DF-0DD8-4931-9F1E-0C9685FA7C88"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-203 of The Philadelphia Code, entitled “Street Vendors,” by permitting vending on certain sections of 49th street; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is amended to read as follows:\n\n* * *\n\nCHAPTER 9-200\n\nCOMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§9-203. Street Vendors.\n\n* * *\n\n(9) Street Vending on Designated Streets\n\n* * *\n\n{+(e) Street vending shall be permitted on the following streets only from Monday through Sunday, and only between the hours of 9:00 AM and 9:00 PM:+}\n\n{+(.1) 49th street, both sides, from Parkside avenue to Jefferson street.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ded2886cacada076392ac6dd8c317c8011a0f9c80253a7ab511682dcb1a984f9"
+}

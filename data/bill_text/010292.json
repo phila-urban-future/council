@@ -1,0 +1,28 @@
+{
+ "file_number": "010292",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/11/2001",
+ "title": "Establishing a parking regulation on Rosewood street, east side, Jackson street to Wolf street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225547&GUID=E23AD45E-7F59-4AD3-A1B6-82F4E4874518&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01029200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198471&GUID=1D4A9195-8481-419F-8F34-8C3D9466ECA8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Rosewood street, east side, Jackson street to Wolf street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM TO 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nRosewood street, east side, from Jackson street to Wolf street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "58ed456faed8f0a66479a02455d78e71cb6579b71e9f84465ec6f7990221a2c3"
+}

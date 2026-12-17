@@ -1,0 +1,30 @@
+{
+ "file_number": "161006",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2016",
+ "title": "Amending Chapter 16-700 of The Philadelphia Code, entitled \"Philadelphia Land Bank,\" to exempt the Land Bank from certain municipal claims and charges; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2892207&GUID=BB2232AB-E3EB-4AC9-AB81-4817DB3EB566&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16100600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4884126&GUID=1AF28DEB-97FC-4444-86B7-872294463155"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-705"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 16-700 of The Philadelphia Code, entitled “Philadelphia Land Bank,” to exempt the Land Bank from certain municipal claims and charges; all under certain terms and conditions.\n\nBody\n\nWHEREAS, Chapter 16-700 of The Philadelphia Code authorized the creation of the Philadelphia Land Bank and provides, in part, that a primary purpose of the Land Bank is to acquire and consolidate surplus property of the City of Philadelphia with due speed and diligence; and\n\nWHEREAS, The Commonwealth enabling legislation allows the City to exempt the land bank from certain municipal claims and charges; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 16-700 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 16-700 PHILADELPHIA LAND BANK.\n\n* * *\n\n§ 16-705. Acquisition.\n\n* * *\n\n(5) For the duration of the time a property is held by the Land Bank, the Land Bank is authorized to exempt such property from all real estate taxes, water{+,+} [and] sewer{+, stormwater+} [charges,] and other municipal charges to the extent permitted by law.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "29dec9aa7bc95f88db3b6a8843bcbef70385d122854cf978a828272b54f269fa"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "160873",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements\", by revising the list of City depositories; under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2854074&GUID=CCC64523-5456-4087-859E-13618C8C5B64&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16087300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4716801&GUID=D2859C60-F6C8-4E81-9291-7F4C200221C8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 0,
+ "n_deletions": 10,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements\", by revising the list of City depositories; under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\n§19-201. City Depositories.\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\n[(a) Wells Fargo Bank, N.A.;]\n[(b)] (a) PNC Bank, N.A.;\n[(c)] (b) United Bank of Philadelphia;\n[(d)] (c) TD Bank, National Association;\n[(e)] (d) Citizens Bank;\n[(f)] (e) Bank of America;\n[(g)] (f) Republic First Bank;\n[(h)] (g) Citibank, N.A.;\n[(i)] (h) Bank of New York Mellon;\n[(j)] (i) U.S. Bank.\n\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3829c92b812d1fb54c1d5a3bf68f9e96d32f27b52b11802201b9e72d9cb94f4d"
+}

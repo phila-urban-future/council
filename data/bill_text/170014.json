@@ -1,0 +1,30 @@
+{
+ "file_number": "170014",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2017",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting vending on the east side of the 5800-6500 block of Castor Avenue between Oxford Avenue to Magee Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2947967&GUID=64D13F2F-B548-4961-843F-D7C4815AD746&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17001400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5132731&GUID=0655C294-B2AF-41A9-A2CD-35BB3C476849"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by prohibiting vending on the east side of the 5800-6500 block of Castor Avenue between Oxford Avenue to Magee Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n{+(.396) East side of the 5800-6500 block of Castor Avenue between Oxford Avenue to Magee Avenue.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\nEnd",
+ "certified_version": "",
+ "sha256": "aab435411d4b7835709ba58167d3201cdb9bd1af560f639a093e9fbb7e16a776"
+}

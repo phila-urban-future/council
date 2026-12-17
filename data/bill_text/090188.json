@@ -1,0 +1,30 @@
+{
+ "file_number": "090188",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Section 22-310, entitled \"Deferred Retirement Option Plan (DROP),\" by revising the interest rate applied to DROP account balances; under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233374&GUID=D7AB75A1-9C6F-4DE6-B344-6019A535B111&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09018800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197803&GUID=76821980-B733-445C-9984-FA062FB502F2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 22 of The Philadelphia Code, entitled Public Employees Retirement Code, by amending Section 22-310, entitled Deferred Retirement Option Plan (DROP), by revising the interest rate applied to DROP account balances; under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 22 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 22-300. RETIREMENT BENEFITS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 22-310. Deferred Retirement Option Plan (DROP).\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(5) Benefit Requirements and Calculation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Credits to a DROP participant's DROP account consist of:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.2) interest on the member's DROP account balance computed at a rate determined by the Board and compounded monthly. The rate shall be 4.5% upon the effective date of the ordinance amending this Title to provide for this test DROP and shall be reviewed not less than annually by the Board at the beginning of each plan year. The Board [may] {+shall+} adjust the interest rate prospectively [or retrospectively] following such review {+so that the rate for each year shall equal the earnings rate for the fund for the previous year, subject to appropriate timing adjustments as determined by the Board+}, provided that the rate shall not exceed [10% and shall not fall below 4.5%] {+fifty percent (50%) of the actuarial assumed earnings rate of the pension system+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately; provided that nothing in this Ordinance shall be applied to affect the rights of any person enrolled in the DROP prior to adoption of this Ordinance.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4b59fc1140d2f6587fe658d40527d29438df0835e5d146748d777b6142653464"
+}

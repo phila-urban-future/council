@@ -1,0 +1,30 @@
+{
+ "file_number": "100364",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2010",
+ "title": "Authorizing the paving of Fourth Street from Westmoreland Street to Ontario Street and Westmoreland Street from Lawrence Street to Fourth Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234506&GUID=0F77EB28-B557-43B6-82BB-35D2ED815ACD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10036400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201376&GUID=60731442-276E-4758-A384-7DA39C999E73"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Fourth Street from Westmoreland Street to Ontario Street and Westmoreland Street from Lawrence Street to Fourth Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Fourth Street from Westmoreland Street to Ontario Street and Westmoreland Street from Lawrence Street to Fourth Street, required for new residential development.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the City Solicitor and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Fourth Street from Westmoreland Street to Ontario Street and Westmoreland Street from Lawrence Street to Fourth Street at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. No contract or agreement for the paving work authorized herein shall be entered into unless and until the said streets have been properly dedicated or opened to the use of the public.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "9e81cb4beadfb78d5a9dafe01ee117f6a117683722396cdd9fd5ee81ad136048"
+}

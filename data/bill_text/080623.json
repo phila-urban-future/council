@@ -1,0 +1,35 @@
+{
+ "file_number": "080623",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2008",
+ "title": "Amending Section 11-611 of The Philadelphia Code, entitled \"Sidewalk and Roadway Lane Closures,\" by amending the provisions regulating the application for and issuance of permits for the temporary closure of a sidewalk or roadway lane, including adding new conditions to such permits, providing for building permit revocation and stop work orders for violations, by clarifying that such permits are issued by the Streets Department, and by making certain technical amendments, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232839&GUID=6A5AC007-BFD7-4CBE-BFE5-275BACF7A972&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08062301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197664&GUID=A8A358F4-40E0-4E2B-8CAF-8490D0AD86B6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-611"
+ ],
+ "sections_cited": [
+  "11-612"
+ ],
+ "n_additions": 8,
+ "n_deletions": 3,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 11-611 of The Philadelphia Code, entitled “Sidewalk and Roadway Lane Closures,” by amending the provisions regulating the application for and issuance of permits for the temporary closure of a sidewalk or roadway lane, including adding new conditions to such permits, providing for building permit revocation and stop work orders for violations, by clarifying that such permits are issued by the Streets Department, and by making certain technical amendments, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 11-611 of The Philadelphia Code, entitled “Sidewalk and Roadway Lane Closures,” is hereby amended to read as follows:\n\n[§ 11-611] {+§11-612.+} Sidewalk and Roadway Lane Closures.\n\n(1) Notwithstanding any other provision of this Code to the contrary, no permit that authorizes the temporary closure of a sidewalk or roadway lane, whether issued pursuant to any provision of this Code or any regulation promulgated under this Code, shall be issued unless such permit includes the following conditions:\n\n* * *\n\n(b) The permit shall be valid for a period not to exceed one year from the date it was issued, provided: (i) the permit may be renewed for additional periods not to exceed one year upon a showing that continued closure is necessary to complete the activity for which the permit was obtained; and (ii) the [department that issued the permit] {+Department+} may at any time order the immediate reopening of any sidewalk or roadway lane that has been temporarily closed if the [department] {+Department+} finds that the closure is no longer necessary for the activity for which the permit was issued, even if the permit has not yet expired.\n\n{+(c) Copies of the permit shall be posted at the site during the entire time of the closure at such locations and in such manner as the Department specifies, so as to permit public inspection of such permit.+}\n\n{+(2) The Department shall not issue any permit authorizing the closure of any sidewalk under the provisions of this Title 11, any regulation promulgated under this Title, or any other authority, without first making a written determination that a covered walkway in compliance with Title 4 is impracticable in the circumstances. If a permit application seeks closure of a sidewalk that will extend beyond one week, then the permit application must be accompanied by an analysis prepared by an engineer licensed by the Commonwealth of Pennsylvania concluding that a covered walkway in compliance with Title 4 is impracticable in the circumstances, and the Department shall consider such analysis before making its own written determination.+}\n\n{+(3) The Department shall issue regulations addressing signage, barriers, and other means to create safe and adequate walkways, closures and sidewalk detours.+}\n\n{+(4) Closing a sidewalk without first obtaining a sidewalk closure permit from the Department may result in revocation of any associated building permits and/or the issuance of a Stop Work Order.+}\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "96a9bff6983edb99eccfc7ddbed455095a373169af18fbb246190ef9d607c979"
+}

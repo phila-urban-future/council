@@ -1,0 +1,34 @@
+{
+ "file_number": "180076",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/22/2018",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled \"Bicycle Lanes,\" by authorizing the Department of Streets to designate bicycle lanes, in both directions, on Island Avenue from Penrose Avenue to Enterprise Avenue, and on Enterprise Avenue, for its entire length, and authorizing the removal of travel lanes on both Island Avenue and Enterprise Avenue, in the same limits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3333986&GUID=76242697-06FC-4D88-982F-B153BF42C703&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18007600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5784283&GUID=B4DDBB6C-5400-463C-BC50-1880B3C65C7C"
+  },
+  {
+   "name": "CertifiedCopy18007600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5878235&GUID=904FECAD-9FF4-4D2A-AE7F-FAF628DFD00E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Bicycle Lanes,” by authorizing the Department of Streets to designate bicycle lanes, in both directions, on Island Avenue from Penrose Avenue to Enterprise Avenue, and on Enterprise Avenue, for its entire length, and authorizing the removal of travel lanes on both Island Avenue and Enterprise Avenue, in the same limits, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-700. BICYCLE LANES.\n\n§ 12-701. Designation of Bicycle Lanes.\n\n(1) A bicycle lane that requires the removal of a parking lane, a travel lane, or both, may be designated upon a street only when authorized by subsection (2) of this Section.\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(e) Island Avenue, from Penrose Avenue to Enterprise Avenue: One bicycle lane in each direction and the removal of a travel lane in each direction on that portion of Island Avenue.+}\n\n{+(f) Enterprise Avenue, entire length: One bicycle lane in each direction and the removal of one eastbound travel lane.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7d324c79f4e40c59cbb894bc896f78b7da938ad5e38a788eea8869eafec6b480"
+}

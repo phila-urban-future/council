@@ -1,0 +1,30 @@
+{
+ "file_number": "090782",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/17/2009",
+ "title": "Amending Section 11-603 of The Philadelphia Code, entitled \"Projections Over the Street,\" to revise the permitting requirements for the erection or maintenance of canopies and marquees, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233970&GUID=36EE43FA-5D05-407B-AF9C-BB008261E1D8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09078200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200984&GUID=25B723E7-35B0-432F-80F7-A539BBBABD46"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-603"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Arial;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 11-603 of The Philadelphia Code, entitled Projections Over the Street, to revise the permitting requirements for the erection or maintenance of canopies and marquees, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Section 11-603 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\n§ 11-603. Projections Over the Street.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nCanopies.\n\r\n\n\r\n\n\r\n\n(a) No person shall erect or maintain a canopy unless he has obtained a {+building+} permit from the Department of Licenses and Inspections.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n(3) Marquees.\n\r\n\n\r\n\n(a) No person shall erect or maintain a marquee unless he has obtained a {+building+} permit from the Department of Licenses and Inspections.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "086a44067a279b0c83b2e4ea4444ce135ac2223d0fce5c0bcbed8752044779c8"
+}

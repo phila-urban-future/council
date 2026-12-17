@@ -1,0 +1,37 @@
+{
+ "file_number": "220655",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/13/2022",
+ "title": "Amending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to modify requirements and authorizations related to the City’s residential eviction diversion program, including associated changes to the landlord and tenant relationship, and to make certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5843377&GUID=2C1F68C2-2053-4B0D-B7D6-D4953F2C77AA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 22065501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11285609&GUID=B3DCCFB1-4D74-4DC2-938D-2A7D70EE3C2D"
+  },
+  {
+   "name": "CertifiedCopy22065501",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11357083&GUID=E7622CB6-7CFF-4B9E-AD2F-82C487A63A7A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-811"
+ ],
+ "sections_cited": [],
+ "n_additions": 15,
+ "n_deletions": 18,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to modify requirements and authorizations related to the City’s residential eviction diversion program, including associated changes to the landlord and tenant relationship, and to make certain technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-800 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-800. LANDLORD AND TENANT\n\n* * *\n\n§ 9-811. Eviction Diversion Program.\n\n(1) Authorization and Program Structure. The Department of Planning and Development, or such other City department or office as the Mayor may designate, is authorized to continue operating a pre-filing residential eviction diversion program to facilitate dispute resolution between landlords and tenants or acquisition of rental assistance, if available. Landlords shall enroll in the eviction diversion program by completing an application [for rental assistance or similar financial assistance,] or in such other manner as directed by the Department. It is not Council's expectation that the diversion program will continue {+(a)+} [unless] {+if there is+} [sufficient] {+insufficient+} funding [is] available {+to operate the program; or (b) if a post-filing diversion program is established that allows a meaningful opportunity to resolve landlord and tenant disputes without an eviction filing against a tenant becoming known to third parties, provided that a pre-filing diversion program may continue to be offered on a voluntary basis.+}\n\n(2) So long as the City is running a {+mandatory+} pre-filing eviction diversion program consistent with subsection (1), above, [that includes rental assistance funds,] no landlord shall have a lawful basis to evict a tenant unless the landlord has complied with the following requirements:\n\n(a) The landlord has enrolled with the eviction diversion program consistent with subsection (1), and provided a notice of diversion rights to the tenant consistent with subsection [(6);] {+(5);+} and\n\n(b) The landlord participates in the eviction diversion program in reasonable good faith, as defined by the City, for no less than {+thirty (30) days.+} [forty-five (45) days; provided that such landlord shall thereafter continue to participate in the eviction diversion program in reasonable good faith.]\n\n[(3) If at any time the financial rental assistance portion of the eviction diversion program is in a hiatus status due to lack of available funds, no landlord shall have a lawful basis to evict a tenant unless the landlord has complied with the following requirements:\n\n(a) The landlord has enrolled with the eviction diversion program in the manner directed by the Department of Planning and Development and provided a notice of diversion rights to the tenant consistent with subsection (6), below, both concurrently with serving any notice to vacate on the tenant; and\n\n(b) The landlord has participated in the eviction diversion program in reasonable good faith, as defined by the City, for no less than thirty (30) days; provided that the landlord shall thereafter continue to participate in the diversion program in reasonable good faith.]\n\n[(4)]{+(3)+} Exceptions. [Subsections] {+Subsection+} (2) [and (3)] shall not apply if eviction is necessary to cease or prevent an imminent threat of harm by the person being evicted, including physical harm or harassment.\n\n[(5)]{+(4)+} Lawful Basis to Evict Required.\n\n* * *\n\n[(6)]{+(5)+} Notice, Forms, and Regulation.\n\n(a) Required Notice. The notice a landlord is required to provide a tenant under this Section 9-811 shall be provided in writing, by hand delivery or mail with proof of mailing, and must provide notice of the tenant's right to engage in diversion under this Section 9-811, as well as clear information on how the tenant may exercise such rights, including such specific text or such other language that may be included in a form created by the City pursuant to subsection [(6)(b),] {+(5)(b),+} \"Forms and Regulations\" (below).\n\n* * *\n\n[(7)]{+(6)+} Defenses.\n\n* * *\n\n[(8)] {+(7)+} Effective Dates. This Section 9-811 shall [be effective January 1, 2022 and shall] expire [December 31, 2022] {+June 30, 2024+}.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "414c43addbb9bf30384d6cbd441c830c0ac0e94108fd3da718839492f1870460"
+}

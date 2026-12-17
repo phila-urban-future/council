@@ -1,0 +1,34 @@
+{
+ "file_number": "180844",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wharton Street, 11th Street, Reed Street, and 12th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3691049&GUID=C5F04C22-ADDD-4C78-AC47-495AFFAB892D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "180844 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6654076&GUID=E0AFAE40-56D2-43BC-AD34-37809DF5F865"
+  },
+  {
+   "name": "Bill No. 18084400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6654084&GUID=996212F9-D095-4659-BB42-AB92E538AB33"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wharton Street, 11th Street, Reed Street, and 12th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Wharton Street, 11th Street, Reed Street, and 12th Street from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8540d5c6808fb4bc4b77a02cd17258db9ab5f18f9556e9e3ebb81d4a8690943e"
+}

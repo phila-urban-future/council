@@ -1,0 +1,35 @@
+{
+ "file_number": "140637",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/30/2014",
+ "title": "Amending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by revising the penalties for the selling of any gun or implement, that is not a firearm, which forcefully impels a pellet of any kind, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1906054&GUID=6787D791-DF93-43DB-A99F-B62642D7A18D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14063701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3374060&GUID=D62F4758-D957-403A-BCA9-ED0089EC4C23"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-810"
+ ],
+ "sections_cited": [
+  "10-821"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-800 of The Philadelphia Code, entitled Safety, by revising the penalties for the selling of any gun or implement, that is not a firearm, which forcefully impels a pellet of any kind, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-800 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-800. SAFETY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-810. Weapons and Dangerous Devices.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(6) Penalties.\n\r\n\n\r\n\n{+(a)+} Whoever violates any provision of this Section or Section 10-821 shall, in addition to other penalties provided, forfeit the weapon, contraband, or dangerous device giving rise to the violation of such Section.\n\r\n\n\r\n\n{+(b) In addition to any other penalties, any person who sells or offers for sale at retail to a minor, any air gun, spring gun, or any implement, not a firearm, which forcefully impels a pellet of any kind, in violation of subsection 10-810(3)(a), shall have committed a Class III offense and shall be subject to the fines set forth in subsection 1-109(3), and upon referral from the Police Department the Department of Licenses and Inspections, after providing notice and an opportunity to be heard, may suspend the commercial activity license of such person for no less than six months and no more than one year.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n_______________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6d541d844798492e34b41d35b63f213f2cc06a1b9f68f04329d42b57869f6396"
+}

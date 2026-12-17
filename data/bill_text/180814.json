@@ -1,0 +1,30 @@
+{
+ "file_number": "180814",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Amending Section 9-206 of The Philadelphia Code, entitled \"Sidewalk Vendors in Neighborhood Business Districts,\" by adding a designated vendor location in the University City District; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3682209&GUID=5D3F73C6-7D17-484B-958F-6184EA8F8CBA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18081400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6730103&GUID=467E3A78-3E64-41A5-89A1-6C8F51A7375E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-206"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-206 of The Philadelphia Code, entitled “Sidewalk Vendors in Neighborhood Business Districts,” by adding a designated vendor location in the University City District; all under certain terms and conditions.\n\nBody\n\nSECTION 1. Section 9-206 of The Philadelphia Code is hereby amended to read as follows:\n\n§9-206. Sidewalk Vendors in Neighborhood Business Districts.\n\n* * *\n\n(10) Designated Neighborhood Business Districts.\n\n(b) University City District.\n\n(.1) Within the University City District a combined one hundred (100) locations, including locations for both sidewalk vendors (as defined in 9-206) and street vendors (as defined in 9-203) shall be designated for vending in the public right-of-way. Vending shall be permitted on the following blockfaces subject to the limits specified below:\n\n* * *\n\n{+(U) The western side of Thirty-sixth Street between Market Street and Chestnut Street (up to one (1) sidewalk vending location).+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "725cbba10c6d066f005f0621148970d79db4d155a2fcf1fe334aad6e5d799de7"
+}

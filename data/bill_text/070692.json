@@ -1,0 +1,32 @@
+{
+ "file_number": "070692",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1402 of The Philadelphia Code, entitled \"Parking in Residential Districts,\" by reducing parking requirements when spaces for car sharing organizations are voluntarily provided, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231747&GUID=EB8386B6-6613-4A48-B4CD-96F129310664&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07069200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196476&GUID=4244E05E-5DF0-4B25-AC24-81C60CF7CF4B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1402"
+ ],
+ "sections_cited": [
+  "12-918"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-1402 of The Philadelphia Code, entitled Parking in Residential Districts, by reducing parking requirements when spaces for car sharing organizations are voluntarily provided, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-1402 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§14-1402. Parking in Residential Districts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Number of Spaces Required. For all dwellings one space for each family, except as follows:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(b) The above parking requirements may be reduced by twenty-five percent (25%) if two (2) or more parking spaces are provided for the exclusive use of car sharing organizations, as defined by Section 12-918 of The Philadelphia Code, for each one hundred (100) residential units, or part thereof.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "976f136f672775d318bb2d70a5953c8ba9080dae67243407c1bb359a00dd8c5c"
+}

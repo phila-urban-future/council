@@ -1,0 +1,32 @@
+{
+ "file_number": "060628",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2006",
+ "title": "Naming and designating the \"Mallery Recreation Center\" located at Johnson Street and Morton Street as the \"Daniel E. Rumph II Recreation Center.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230701&GUID=36B6060C-13E1-45C1-88D8-5AE708AF8CED&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06062800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195493&GUID=618EF63C-C050-433E-B079-8D63EF9BA956"
+  },
+  {
+   "name": "CertifiedCopy06062800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195856&GUID=C5ED0A60-B7F2-427D-9DA0-6A52C207AEB6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nNaming and designating the Mallery Recreation Center located at Johnson Street and Morton Street as the \"Daniel E. Rumph II Recreation Center.\"\n\r\n\nBody\n\r\n\nWHEREAS, Daniel E. Rumph II was an outstanding community leader; and\n\r\n\n\r\n\nWHEREAS, His commitment and contribution to the Germantown area and the community at large is indelibly etched in the hearts and minds of the residents of Germantown; and\n\r\n\n\r\n\nWHEREAS, Daniel E. Rumph II was offered a full scholarship to go to Western Kentucky University, but came home every summer to mentor the young people in and around the Mallery Recreation Center; and\n\r\n\n\r\n\nWHEREAS, The residents of the community, especially the young people in and around the Mallery Recreation Center wish to honor the memory of Daniel E. Rumph II with a fitting tribute; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Mallery Recreation Center located at Johnson Street and Morton Street is hereby named and designated as the \"Daniel E. Rumph II Recreation Center.\"\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c8611a243c2f7096ea61c107cb823e9b1d1028da907b1aa378683e3b1f3f5050"
+}

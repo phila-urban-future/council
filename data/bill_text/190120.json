@@ -1,0 +1,30 @@
+{
+ "file_number": "190120",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 16-103 of The Philadelphia Code, entitled “Aesthetic Ornamentation of City Structures,” to modify the City’s “Percent for Art” requirement, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3867464&GUID=D05C57EC-9D19-4307-89D4-F3F3C8E41835&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19012000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7057338&GUID=AA6118B0-2CA0-467F-901A-7EC4478037DB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-103"
+ ],
+ "sections_cited": [],
+ "n_additions": 13,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 16-103 of The Philadelphia Code, entitled “Aesthetic Ornamentation of City Structures,” to modify the City’s “Percent for Art” requirement, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 16-103 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 16. PUBLIC PROPERTY\n\n* * *\n\nCHAPTER 16-100. ACQUISITION OR CONSTRUCTION\n\n* * *\n\n§ 16-103 Aesthetic Ornamentation of City Structures.\n\n(1) Definition.\n\n(a) Fine Arts. Sculpture, monuments, bas reliefs, mosaics, frescoes, stained glass, murals and fountains which either contain sculpture, or are designed to enhance adjacent accompanying sculpture{+, and such other forms of original creation of visual art as may be defined by the Mayor in any policy established in connection with the Percent for Art Program+}.\n\n{+(b) Office of Arts, Culture and the Creative Economy (OACCE). Shall have the meaning given in Executive Order No. 10-08.+}\n\n{+(c) Artistic Organization. An organization with a defined leadership team, which is also composed of individual artists.+}\n\n{+(d) Independent Artist. An artist that operates outside of the direction from an overarching organization, and retains full creative control and direction over their product.+}\n\n(2) Expenditures for Fine Arts. An amount not to exceed one per cent of the total dollar amount of any construction contract for a building, bridge and its approaches, arch, gate or other structure or fixture to be paid for either wholly or in part by the City, shall be devoted to the Fine Arts; provided, that the Art Commission certifies in writing that said ornamentation is fitting and appropriate to the function and location of the structure.\n\n{+(3) Percent for Art Selection Process.+}\n\n{+(a) The Office of Arts, Culture and Innovative Economy shall issue Calls to Artists or Requests for Qualifications for projects, which shall be open to all independent artists, artist teams, and artistic organizations under Section VII, subsection A of Executive Order 08-14.+}\n\n{+(b) The Public Art Director and Coordinator shall present all applicants of the Request for Qualifications to the selection jury for consideration. The selection jury shall have the ability to determine whether or not the applicant meets the requirements of the Request for Qualifications under Section VII, subsection B of Executive Order 08-14.+}\n\n{+(.1) There shall be no prior screening undertaken by the Chief Cultural Officer, the Public Art Director, or any other City staff member of the OACCE before an application is presented to the selection jury.+}\n\n{+(c) The Office of Arts, Culture and Innovative Economy shall prepare quarterly reports detailing the contract recipients for all “Percent for Art” eligible projects.+}\n\n{+(.1) This report shall be made available to the public, as well as distributed to the Mayor and members of City Council.+}\n\n{+(d) The Selection Jury.+}\n\n{+(.1) The jury shall be composed of seven individuals whose qualifications are consistent with those outlined in Section VI, subsection C of Executive Order 08-14.+}\n\n_________________________\n\nExplanation:\n\n{+Italics+} indicate matter added\n\nEnd",
+ "certified_version": "",
+ "sha256": "67fe78d499396469076714d52fb1d5eb32de44d482d26dfacd9cced23a93a9f0"
+}

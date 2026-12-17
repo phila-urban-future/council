@@ -1,0 +1,34 @@
+{
+ "file_number": "250006",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/6/2025",
+ "title": "Amending Chapter 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on N. 13th Street, from Cecil B. Moore Avenue to Diamond Street, all under certain terms and conditions",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7104693&GUID=F69BEB82-BC39-4DD3-91A9-5D07DD35C8A8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25000600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13704003&GUID=E721AA06-539F-45BB-B342-A0DFCA254CF8"
+  },
+  {
+   "name": "CertifiedCopy25000600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13948664&GUID=488C0776-FC3E-487F-8ED4-95F946E8F6CD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on N. 13th Street, from Cecil B. Moore Avenue to Diamond Street, all under certain terms and conditions\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-700. BICYCLE LANES\n\n* * *\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) North 13th Street, west side, from Cecil B. Moore Avenue to Diamond Street: one buffered bicycle lane, and the removal of a parking lane within the same limits.+}\n\n* * *\n\nSECTION 2. The following parking regulations shall be amended on N. 13th street from Cecil B. Moore Avenue to Diamond Street to:\n\nNO STOPPING ANYTIME\n\n* * *\n\nSECTION 3. This Ordinance shall take effect upon replacement of parking regulation signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "6680403fc98d654b6d158e4a7de40b1e6a55c6d2018fa69ee7789b66d08877bf"
+}

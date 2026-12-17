@@ -1,0 +1,34 @@
+{
+ "file_number": "040182",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting vending on portions of Chestnut and Market Streets between 55th and 57th Streets, portions of 56th and 57th Streets in the area of Chestnut and Market Streets, and Ludlow Street between 57th and 58th Streets.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227908&GUID=6F4D7EDB-EF70-4B75-95D4-3E47318F2BA9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04018200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195064&GUID=49631EB1-D0E0-4FAF-980C-369C1E2A8C37"
+  },
+  {
+   "name": "Bill No. 04018200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195065&GUID=8B0C9488-FD2A-4734-A52D-A67327615794"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting vending on portions of Chestnut and Market Streets between 55th and 57th Streets, portions of 56th and 57th Streets in the area of Chestnut and Market Streets, and Ludlow Street between 57th and 58th Streets.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) Chestnut Street between Fifty-fifth and Fifty-eighth Streets;+}\n\r\n\n\r\n\n{+( ) Market Street between Fifty-fifth and Fifty-eighth Streets;+}\n\r\n\n\r\n\n{+( ) Fifty-sixth Street, between Walnut and Arch Streets;+}\n\r\n\n\r\n\n{+( ) Fifty-seventh Streets, between Walnut and Arch Streets;+}\n\r\n\n\r\n\n{+( ) Ludlow Street, between Fifty-seventh and Fifty-eighth Streets.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "574d2ae1bb9d2a6daccbc683615c8d6341751c3116a9ea8ba8f6b2ed2106720b"
+}

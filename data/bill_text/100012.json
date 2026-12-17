@@ -1,0 +1,30 @@
+{
+ "file_number": "100012",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled \"Health Code,\" by defining \"Supermarkets,\" and excluding Supermarkets from the definition of Chain Restaurants, thereby exempting Supermarkets from menu labeling requirements applicable to Chain Restaurants, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234154&GUID=8E4C98C2-B2A1-493F-8293-DBF3011F85BF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10001200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201027&GUID=74161C36-DB30-44FA-8323-358953E4B622"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-102"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 6 of The Philadelphia Code, entitled Health Code, by defining Supermarkets, and excluding Supermarkets from the definition of Chain Restaurants, thereby exempting Supermarkets from menu labeling requirements applicable to Chain Restaurants, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 6. HEALTH CODE.\n\r\n\n\r\n\nCHAPTER 6-100. GENERAL PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 6-102. Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(6.2) Chain Restaurant. A restaurant or retail food establishment, including but not limited to a convenience store, deli, bakery, cookie counter, ice cream shop or coffee shop, that does business under the same trade name as used by fifteen (15) or more other establishments (whether such other establishments are located in the City or elsewhere and regardless of the type of ownership of each individual establishment). {+For purposes of this Chapter, the definition excludes Supermarkets but includes chain restaurant outlets located within another business, regardless of whether that business is a Supermarket.+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n{+(49.1) Supermarket. A Food Establishment primarily engaged in the retail sale of packaged food, located in a permanent structure that exceeds 10,000 square feet in size.+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0c9c490932862c5187bad8dbeb1b61cc77781a13aa2c7f6ad1962689db44fd58"
+}

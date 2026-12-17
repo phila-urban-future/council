@@ -1,0 +1,28 @@
+{
+ "file_number": "000107",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a four way stopping regulation at the intersection of Tulip and Wakeling streets.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224544&GUID=A11C0548-B62C-4C5C-BF86-038CF7F1DCCD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00010700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199155&GUID=40D4D4FE-6ADA-411A-9E08-4F9FF0060248"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a four way stopping regulation at the intersection of Tulip and Wakeling streets.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following stopping regulation is hereby established:\n\r\n\n\r\n\n(a) Multi - way stop signs shall be placed and maintained at the intersection of Tulip and Wakeling streets.\n\r\n\n\r\n\nSECTION 2. Effective Date\n\r\n\n\r\n\nThis Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "31f8c3701cf6b6aa663480eebc5d0312428e60012fdd04396e67ba50ff118fa6"
+}

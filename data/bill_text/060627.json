@@ -1,0 +1,34 @@
+{
+ "file_number": "060627",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2006",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Section 22-1303, entitled \"Exemption from Attachment,\" by adding Local 22 Fire Political Action Committee (FIREPAC) to the list of designated payees to whom a member may direct deductions from benefits payments, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230700&GUID=F3BD479E-3C55-42E8-BF83-3A27E0B027B7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06062700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195494&GUID=1B10E539-91C5-47C1-932B-0CC4840C83F0"
+  },
+  {
+   "name": "CertifiedCopy06062700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195718&GUID=AD58AA5F-86D4-499C-A205-83A946211DD2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 22 of The Philadelphia Code, entitled Public Employees Retirement Code, by amending Section 22-1303, entitled Exemption from Attachment, by adding Local 22 Fire Political Action Committee (FIREPAC) to the list of designated payees to whom a member may direct deductions from benefits payments, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 22 of The Philadelphia Code is hereby amended to reads as follows:\n\r\n\n\r\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 22-1300. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 22-1303. Exemption From Attachment.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Designated payees. The Director of Finance is authorized, when directed in writing by any member, survivor or beneficiary, to pay from that person's benefits, such sum or sums as that person may authorize to any designated payee or representative thereof among the following organizations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(v) Local 22 Fire Political Action Committee (FIREPAC)+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_______________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a4dcb0697062c95db7ad06c11916c23cdd882d6b5c649f2966013eee76d1cd18"
+}

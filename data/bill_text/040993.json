@@ -1,0 +1,30 @@
+{
+ "file_number": "040993",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 17-109 of The Philadelphia Code to create a bid preference for local towing companies when the City contracts for towing services, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228719&GUID=3443D5B6-FA73-419E-BC0B-25D2E8D9B1F5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04099300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194934&GUID=D79C6ADC-8485-40BE-AF0D-E1ED1D999428"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-109"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 17-109 of The Philadelphia Code to create a bid preference for local towing companies when the City contracts for towing services, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Title 17 of The Philadelphia Code is amended as follows:\n\r\n\n\r\n\nTITLE 17. CONTRACTS AND PROCUREMENT.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 17-100. PROCUREMENT CONTRACTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§17-109. Local Bidding Preferences.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nAward of City Contracts.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) The bid preference awarded in connection with a bid for City towing services to a Local Business Entity that is a towing company shall be 25%. In all other respects, the bid preferences shall be implemented pursuant to the terms of this section.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6bd576fa212c3246a04ef87369bb04cea13a8ee5b643a80aeceec1a4347b7fe2"
+}

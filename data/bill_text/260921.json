@@ -1,0 +1,32 @@
+{
+ "file_number": "260921",
+ "type": "Bill",
+ "status": "IN MAYOR'S OFFICE",
+ "final_action": "12/10/2026",
+ "title": "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts” by amending Section 14-520, entitled “/NDO, Ninth District Overlay District,” by making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8303612&GUID=613DA591-29D0-4405-ABA8-0516CA21FA2D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26092100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16111533&GUID=CCDDC83B-1853-4477-9AF1-251DED6351A8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-520"
+ ],
+ "sections_cited": [
+  "14-500"
+ ],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts” by amending Section 14-520, entitled “/NDO, Ninth District Overlay District,” by making technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n§ 14-520. /NDO, Ninth District Overlay District.\n\n* * *\n\n(3) Supplemental Use Regulations.\n\n* * *\n\n(b) Commercial Review Areas.\n\nNotwithstanding the principal uses allowed within Commercial Review Areas, the following uses shall require a Special Exception:\n\n(.1) Convenience Sales.\n\n(.2) Vehicle and Vehicular Equipment Sales and Services.\n\n(.3) Event Assembly Facility.\n\n(.4) Medical Marijuana Dispensary\n\n* * *\n\n{+(d) Commercial Review Areas - Fifth Street+}\n\nIn addition to the uses listed in §14-520(3)(b), the following uses shall require a Special Exception:\n\n{+(.1) Child Care Center+}\n\n{+(.2) Food, Beverages, and Groceries+}\n\n{+(.3) Prepared Food Shop+}\n\n{+(.4) Personal Services+}\n\n* * *\n\n___________________________\n\nExplanation:\n\n{+Italics indicate new matter added.+}\n\nEnd",
+ "certified_version": "",
+ "sha256": "fc2c56ae44b38e7c271d64cb7d0a7828ef928b303efa7b574be366d453266cf4"
+}

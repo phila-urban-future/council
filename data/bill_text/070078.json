@@ -1,0 +1,28 @@
+{
+ "file_number": "070078",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/8/2007",
+ "title": "Regulating the direction of movement of traffic on Oxford Street between Broad Street and 13th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231134&GUID=2330D7C9-7D4E-4C06-9BEE-D4A1EB3A7A87&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07007800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196062&GUID=D43CB2F3-D1D7-442C-83BB-8D042B3C29B4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on Oxford Street between Broad Street and 13th Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following two-way regulation is hereby established:\n\r\n\n\r\n\nOxford Street between Broad Street and 13th Street two-way Eastbound and Westbound.\n\r\n\n\r\n\nSection 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6fd2bdf3493fde241969b3e3a0878b44969038f8d368841254da217af9b42f2e"
+}

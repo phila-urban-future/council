@@ -1,0 +1,33 @@
+{
+ "file_number": "050952",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2005",
+ "title": "Authorizing and directing the revision of lines and grades on a portion of City Plan No. 271 by placing on the City Plan Florist Street from a point on 2nd Street approximately 131' north of the north side of Race Street to a point on 3rd Street approximately 157' north of the north side of Race Street, under certain terms and conditions, including the dedication to the City, free and clear of all encumbrances, of the bed of Florist Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229780&GUID=8D2624C8-CC04-45C6-88E9-AAB35BB14CCC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05095201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194344&GUID=EC61C196-5ED0-4002-ACD4-902C01E4DB2D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-402"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing and directing the revision of lines and grades on a portion of City Plan No. 271 by placing on the City Plan Florist Street from a point on 2nd Street approximately 131’ north of the north side of Race Street to a point on 3rd Street approximately 157’ north of the north side of Race Street, under certain terms and conditions, including the dedication to the City, free and clear of all encumbrances, of the bed of Florist Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 11-402 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is authorized and directed to revise the lines and grades on a portion of City Plan No. 271 by:\n\n(a) Placing Florist Street, variable width, from a point on 2nd Street approximately 131’ north of the north side of Race Street to a point on 3rd Street approximately 157’ north of the north of the north side of Race Street.\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements within two (2) years from the date this Ordinance becomes law.\n\n(a) The filing of an agreement, satisfactory to the Law Department, by the owner or owners of property affected thereby, to release the City from all damages or claims for damages which may arise by reason of the City Plan changes authorized herein; in lieu thereof, only after the party in interest has demonstrated best efforts to locate any owner or owners of property affected and has been unable to do so, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department, to indemnify the City as aforesaid.\n\n(b) The filing of an agreement, satisfactory to the Law Department, by the party in interest, to release, indemnify and defend the City from all damages or claims for damages, which may arise by reason of the City Plan changes authorized herein.\n\n(c) The dedication to the City, without cost and free and clear of all encumbrances, except that the dedication is limited to 24.50’ above the present grade, of the bed of Florist Street, as proposed to be placed on the City Plan by the authority of this Ordinance.\n\nSECTION 3. In the event that the City ceases to use the subject property as a public street, either (i) title to the property shall revert to the Delaware River Port Authority or (ii) the Delaware River Port Authority shall be paid the full fair market value of the property at the time that it ceases to be used as a public street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cc35ca5d79371ccb2424ac5907f0745165c56d99a99c77a86330fe002735735f"
+}

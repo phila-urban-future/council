@@ -1,0 +1,42 @@
+{
+ "file_number": "000715-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/5/2001",
+ "title": "Enacting a new Chapter 9-2400 of The Philadelphia Code, entitled \"Prohibition Against Predatory Lending,\" and amending Section 19-201 entitled \"City Depositories,\" Section 19-2602 entitled \"Licenses\" and Section 22-1001 entitled \"Investments,\" to prohibit all business entities and their affiliates from making, issuing or arranging any subprime or high-cost loan, or assisting others in doing so, in any manner which has been determined to be abusive, unscrupulous and misleading, providing penalties for non-compliance, establishing a Predatory Lending Review Committee to investigate alleged preda",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225153&GUID=16E2317A-140B-4514-902E-F4FEA1DAF32D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy000715-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198378&GUID=81E1BD3A-CA56-4262-9BCC-0DC4C945BAC2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-2401",
+  "9-2402"
+ ],
+ "sections_cited": [
+  "19-201",
+  "19-2602",
+  "22-1001"
+ ],
+ "n_additions": 23,
+ "n_deletions": 0,
+ "italic_runs": 41,
+ "strike_runs": 0,
+ "markup": "Title\n\nEnacting a new Chapter 9-2400 of The Philadelphia Code, entitled “Prohibition Against Predatory Lending,” and amending Section 19-201 entitled “City Depositories,” Section 19-2602 entitled “Licenses” and Section 22-1001 entitled “Investments,” to prohibit all business entities and their affiliates from making, issuing or arranging any subprime or high-cost loan, or assisting others in doing so, in any manner which has been determined to be abusive, unscrupulous and misleading, providing penalties for non-compliance, establishing a Predatory Lending Review Committee to investigate alleged predatory loans and to make enforcement recommendations against business entities who have made, assisted with, issued or arranged a loan determined to be predatory, and granting remedies to aggrieved parties and community organizations; all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\nSECTION 1. A new Chapter 9-2400 of The Philadelphia Code entitled “Prohibition Against Predatory Lending”, is hereby enacted, to read as follows:\n\n{+CHAPTER 9-2400. PROHIBITION AGAINST PREDATORY LENDING PRACTICES.+}\n\n{+§ 9-2401. Legislative Findings.+}\n\n{+(1) The City Council of the City of Philadelphia finds:+}\n\n{+(a) that citizens from many lower and moderate income neighborhoods in Philadelphia have been unable to access legitimate financing for home purchases and renovations, allowing predatory lenders to thrive; and+}\n\n{+(b) that these predatory lenders are charging exorbitant fees and interest rates and are persuading citizens to incur mortgage debt in excess of their needs or ability to pay, often through fraudulent means; and+}\n\n{+(c) these predatory lending practices appear to be targeting elderly and vulnerable borrowers; and+}\n\n{+(d) that to protect the citizens of Philadelphia and its neighborhoods from lending practices which strip hard earned equity from city residents and contribute to the problem of vacant and abandoned houses by making loans that families cannot afford to repay.+}\n\n{+(2) It is the intent and purpose of this Chapter:+}\n\n{+(a) to collect and make available to the public information necessary for city residents to protect themselves against predatory lending practices; and+}\n\n{+(b) to prevent the lenders engaged in predatory lending and those persons providing referrals and services to those lenders from enjoying the privilege of doing business with our City; and+}\n\n{+(c) to prevent predatory lenders and those persons providing referrals and services to those lenders from taking advantage of city programs designed to encourage home ownership and home repair.+}\n\n{+§ 9-2402. Definitions.+}\n\n{+The following definitions shall apply throughout this Chapter:+}\n\n{+(1) “Affiliate”. Any entity that controls, is controlled by, or is under common control with, another entity, including any successors in interest or alter egos.+}\n\n{+(2) “Annual percentage rate” means the annual percentage rate for the loan calculated according to the provisions of the federal Truth in Lending Act (15 U.S.C. §1601 et. seq.), and the regulations promulgated thereunder by the Federal Reserve Board (as said Act and regulations are amended from time to time).+}\n\n{+(3) “Business Entity”. Any individual, domestic corporation, foreign corporation, association, syndicate, joint stock company, partnership, joint venture, or unincorporated association, including any parent company, subsidiary, exclusive distributor or company affiliated therewith, engaged in a business or commercial enterprise;+}\n\n{+(4) “City”. The City of Philadelphia;+}\n\n{+(5) \"City Agency”. The City of Philadelphia, its departments, boards and commissions;+}\n\n{+(6) “City-related Agency”. All authorities and quasi-public corporations which either:+}\n\n{+(a) receive appropriations from the City; or+}\n\n{+(b) have entered into continuing contractual or cooperative relationships with the City; or+}\n\n{+(c) operate under legal authority granted to them by City ordinance.+}\n\n--\n\nCity of Philadelphia",
+ "certified_version": "",
+ "sha256": "ae5b1937691832b011fe95d5a6ab0caefd28c76193fea30978e070f586943bed"
+}

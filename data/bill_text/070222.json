@@ -1,0 +1,32 @@
+{
+ "file_number": "070222",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by adding a new Chapter providing for notice requirements whenever any deed, mortgage, lien or other legal instrument connected with real property is presented for recording, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231278&GUID=B7D604C2-C4B7-4571-AF54-3EEE57A8FB95&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07022200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196088&GUID=CA7AE193-8A4F-41DC-8CD8-3EFD638EAEBC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-1701",
+  "21-1702",
+  "21-1703"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by adding a new Chapter providing for notice requirements whenever any deed, mortgage, lien or other legal instrument connected with real property is presented for recording, all under certain terms and conditions.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 21. MISCELLANEOUS.\n\n* * *\n\nCHAPTER 21-1700. RECORDING OF DOCUMENTS.\n\n§ 21-1701. Purpose. The purpose of this Chapter is to prevent the fraudulent transfer of real property and the recording of fraudulent deeds, mortgages, liens or other legal instruments against real property, without the knowledge of the record owner, by requiring that, upon the presentation for recording of any deed, mortgage, lien or other legal instrument connected with real property, the Department of Records provide written notice of such presentation to the record property owner; publish such notice on the City's official website; and arrange for publication of such notice in a newspaper of general circulation in the City.\n\n§21-1702. Definitions.\n\n(1) Department. The Department of Records;\n\n(2) Document. A deed, mortgage, lien or other legal instrument.\n\n§ 21-1703. Notice. The Department shall comply with the following requirements whenever any document connected with real property is presented to the Department for recording:\n\n(1) Within three (3) days of the presentation of the document for recording, the Department shall send, by first class mail, written notice of such presentation to the record property owner;\n\n(2) Within three (3) days of the presentation of the document for recording, the Department shall publish notice of such presentation on the City's official website, in a searchable format, for a period of thirty (30) days; and\n\n(3) Within three (3) days of the presentation of the document for recording, the Department shall arrange for the publication of notice of such presentation for a period of three (3) consecutive days in a newspaper of general circulation in the City.\n\nAll notices required under this Section shall include information regarding action that may be taken by the record property owner, if the property owner has no knowledge of the document, and such other information as the Department deems appropriate.\n\nSECTION 2. This Ordinance shall become effective 60 days after enactment.\n_________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd\n\n|10\u000213|",
+ "certified_version": "",
+ "sha256": "fd66deed0e6d25a9ee0c8374aa1502104cf6b16cbde38ba505e3b6d419f1f948"
+}

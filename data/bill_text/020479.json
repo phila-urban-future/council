@@ -1,0 +1,28 @@
+{
+ "file_number": "020479",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Establishing a parking regulation on Wyoming avenue, both sides, \"C\" street to \"D\" street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226495&GUID=CBC44152-B62A-4A61-919F-2A6B32900FD8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02047900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198779&GUID=C99BDBF3-0956-42F2-B130-F678EBB38D73"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Wyoming avenue, both sides, \"C\" street to \"D\" street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nWyoming avenue, both sides, \"C\" street to \"D\" street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e43d46a3ea75d2c59cb911e7d3b716aeda5bed06c11ba8b9e9a55186463e1be5"
+}

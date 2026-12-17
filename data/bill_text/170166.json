@@ -1,0 +1,37 @@
+{
+ "file_number": "170166",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2017",
+ "title": "Amending Chapter 9-500 of The Philadelphia Code (entitled \"Boilers, Fuel, Heat and Refrigeration\") to revise certain provisions relating to licenses and fees and delete provisions relating to warm air heating apparatus; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2968627&GUID=4F0CC41A-ECC5-4D15-A47D-3C362B4A1D87&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17016600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4989222&GUID=2F1024A6-EF32-4679-9F35-D38730AAB6A5"
+  },
+  {
+   "name": "CertifiedCopy17016600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5102811&GUID=D174A6D5-7A97-463E-B676-9C4150CA4C07"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-501",
+  "9-504"
+ ],
+ "sections_cited": [
+  "3-301"
+ ],
+ "n_additions": 16,
+ "n_deletions": 21,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-500 of The Philadelphia Code (entitled “Boilers, Fuel, Heat and Refrigeration”) to revise certain provisions relating to licenses and fees and delete provisions relating to warm air heating apparatus; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-500 of The Philadelphia Code is amended to read as follows\n\nCHAPTER 9-500. BOILERS, FUEL, HEAT AND REFRIGERATION.\n\n§ 9-501. Boilers, Engines, and Refrigeration Machinery.\n\n* * *\n\n(2) Licenses.\n\n(a) Licenses shall be divided into the following [five] {+four+} grades:\n\n(.1) Grade A – steam boiler, stationary and refrigeration engineer;\n\n(.2) [Grade A-1 – steam boiler, stationary or refrigeration engineer employed exclusively by and for the School District of Philadelphia;\n\n(.3)] Grade B – refrigeration engineer;\n\n[(.4)] {+(.3)+} Grade C – portable and stationary engineer;\n\n[(.5)] {+(.4)+} Grade D – fireman.\n\n(b) No license shall be issued unless the applicant:\n\n(.1) is 18 years of age;\n\n(.2) [for Grades A, B, C and D] has had at least two (2) years {+of+} experience as an assistant engineer or helper, and is recommended by two licensed engineers{+;+} [. Experience as a Grade A-1 engineer employed by the School District of Philadelphia does fulfill the requirements of this Section;]\n\n[(.3) if an applicant for the Grade A-1 license, has been recommended by the School District of Philadelphia Administrator of Management Services;]\n\n[(.4)] {+(.3)+} has passed [the] {+an+} examination [or investigation] prescribed by [regulation of] the Department, to determine professional qualifications [and good moral character];\n\n[(.5)] {+(.4) in connection with an initial license,+} pays [an examination] {+a non-refundable application+} fee of [twenty-five (25) dollars for Grades A, B, C and D and thereafter] {+$20, which shall be credited toward the annual fee if the license is issued; and+}\n\n{+(.5)+} {+pays+} an annual license fee of [twenty (20) dollars for Grades A, A-1, B, C and D] {+$50+}.\n\n(c) All licenses shall be conditioned upon continued compliance by the licensee with the applicable provisions of this Chapter and Title [5] {+4 of this Code (The Philadelphia Building and Construction Occupancy Code)+}.\n\n[(d) Grade A-1 license shall be limited to employees of the School District of Philadelphia and shall expire immediately upon termination of employment from the School District.]\n\n[(e) Sunset Provision. Three years from the date the ordinance adding this sunset provision became law, all provisions of this Section relating to the Grade A-1 license shall be repealed, except for the provision of subsection 9-501(2)(b)(.2) relating to experience as a Grade A-1 engineer fulfilling the experience requirements for the Grade A, B, C and D licenses. On and after such date, no new Grade A-1 licenses shall be issued, and possession of a Grade A-1 license shall not satisfy the license requirement of this Section.]\n\n* * *\n\n§ 9-504. [Warm Air Heating Apparatus.] {+Reserved.+}\n\n[(1) Licenses.\n\n(a) No person shall engage in the business of installing or repairing warm air heating apparatus connected with flues or chimneys in any dwelling or building unless he has obtained a license from the Department of Licenses and Inspections.\n\n(b) No license shall be issued unless the applicant:\n\n(.1) is 21 years of age;\n\n(.2) has satisfactorily passed the examination or investigation prescribed by the Department to determine professional qualifications and good moral character;\n\n(.3) pays an original license fee of $50.00 and thereafter an annual renewal license fee of $40.00.\n\n(c) All licenses shall be conditioned upon continued compliance with the provisions of this Section.\n\n(2) Permits. No person shall install any warm air heating apparatus in any dwelling or building unless he has obtained a permit pursuant to § 3-301.\n\n(3) Manner of Installation or Repair. No person shall install or repair any warm air heating apparatus so that:\n\n(a) it is connected with any flue or outlet which is not properly protected or found to be unsafe;\n\n(b) it is not in compliance with the requirements of Titles 3 and 5.\n\n(4) Certification. Upon completion of any installation or repair, the licensee shall so certify to the Fire Department.]\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d29985941f890a23e12ebab9916b279789af5dbb08313b1eedbb93babbee3d53"
+}

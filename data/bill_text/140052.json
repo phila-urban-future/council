@@ -1,0 +1,30 @@
+{
+ "file_number": "140052",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/22/2014",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity,\" by allowing the granting of permanent licenses for guide dogs for the blind, handicapped persons, or government-owned dogs used for law enforcement; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1653884&GUID=DDF616CB-75EA-48C7-B0A1-B355DCD3E9FA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14005200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3119871&GUID=06C32C4B-EC6D-47D1-B09B-799B74560989"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-103"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, by allowing the granting of permanent licenses for guide dogs for the blind, handicapped persons, or government-owned dogs used for law enforcement; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 10-100. ANIMALS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-103. Licensing and Rabies Vaccination.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Senior Citizen, Guide Dog and Government Discounts. Any person over sixty-five (65) years of age who licenses any dog shall receive a discount in the licensing fee of fifty (50%) percent. All licensing fees for guide dogs for the blind, or guide dogs for any other handicapped person or for government-owned dogs used for law enforcement shall be waived. {+Permanent licenses shall be granted for guide dogs for the blind, guide dogs for any other handicapped person or for government-owned dogs used for law enforcement+}. All other licensing provisions shall apply.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6d95f97cc4d6c4bf94f94972ddea84ad090c139ce030b2d9c4fe30b09b4a0f16"
+}

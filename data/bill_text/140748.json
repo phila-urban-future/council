@@ -1,0 +1,32 @@
+{
+ "file_number": "140748",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/30/2014",
+ "title": "Amending Bill No. 140145-A (approved June 19, 2014), entitled \"An Ordinance to adopt a Fiscal 2015 Capital Budget,\" by adding and revising certain projects, amounts and sources, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1935641&GUID=077A4CCC-2F21-4589-A58F-851607A1A7DC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140748 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3275555&GUID=151D1449-4BB9-44BB-B231-B6BFEE5F5562"
+  },
+  {
+   "name": "CertifiedCopy14074800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3375339&GUID=C30B85DA-4574-4E60-98D4-76E257B96EF3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 6,
+ "italic_runs": 2,
+ "strike_runs": 6,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Bill No. 140145-A (approved June 19, 2014), entitled An Ordinance to adopt a Fiscal 2015 Capital Budget, by adding and revising certain projects, amounts and sources, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 1 of Bill No. 140145-A (approved June 19, 2014), is hereby amended to read as follows (matter added by amendment is in bold; matter deleted by amendment is in [-strikeout-]):\n\r\n\n\r\n\nSECTION 1. A Capital Budget for the Fiscal Year 2015 totaling three billion [-thirty-nine-] forty-two million [-three-] two-hundred-[-eighty-seven-] thirty thousand ([-3,039,387,000-] 3,042,230,000) dollars, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\n\r\n\nSECTION 2. Exhibit A of Bill No. 140145-A (approved June 19, 2014) is amended to read as follows (matter added by amendment is in bold; matter deleted by amendment is in [-strikeout-]; matter not shown is not being amended):\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3a6981cb52e1ff05d4c4a3473d21d248c92f982e1f9317dc8073bd3ae44317a0"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "260700",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 14-600 of The Philadelphia Code, entitled “Use Regulations,” by requiring special exception approval for limited lodging in the RSA-5 zoning district; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8216671&GUID=4F84B635-26D9-483A-AF76-54D71FD2D677&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26070000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15953622&GUID=0E8CE8E0-410C-44E7-9E84-CC73C52C4562"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-604"
+ ],
+ "sections_cited": [
+  "14-303"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "title\n\nAmending Chapter 14-600 of The Philadelphia Code, entitled “Use Regulations,” by requiring special exception approval for limited lodging in the RSA-5 zoning district; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 14-600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 14-600. USE REGULATIONS\n\n* * *\n\n§ 14-604. Accessory Uses and Structures.\n\n* * *\n\n(13) Limited Lodging.\n\n* * *\n\n{+(c) Special Exception Approval in the RSA-5 District. Limited lodging in the RSA-5 district shall require special exception approval in accordance with § 14-303(7) (Special Exception Approval).+}\n\nSECTION 2. This Ordinance shall become effective sixty (60) days after it becomes law.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d0d7a01230dbea93b6f7f1067f6788d1c8e8f759490c926d56d59a1f1d527d87"
+}

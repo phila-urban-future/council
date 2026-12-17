@@ -1,0 +1,28 @@
+{
+ "file_number": "020539",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/31/2002",
+ "title": "Establishing a parking regulation on Thirty-first street, west side, Baring street to Hamilton street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226555&GUID=9CAFE483-382D-4AD3-9D2D-73C2C271686F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02053900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198798&GUID=82DC79E4-948C-4D10-BE7B-AEFCC3A59A24"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Thirty-first street, west side, Baring street to Hamilton street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nThirty-first street, west side, Baring street to Hamilton street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9bd2566e9c8f38fba3efba79077a3b81ceb03f7f135551205af38b6082d8adca"
+}

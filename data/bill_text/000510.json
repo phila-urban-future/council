@@ -1,0 +1,30 @@
+{
+ "file_number": "000510",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/2/2000",
+ "title": "Amending Section 12-2409 of The Philadelphia Code, entitled \"Towing Zone Locations and Hours,\" by adding as a towing zone location the north and south sides of Green street, between Tenth street and Eleventh street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224948&GUID=4E52266D-134F-43A2-9142-FB2EEDA93F9F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00051000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198315&GUID=FF8E03F4-147F-4CCB-A97E-01BDA3EE2DEF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2409"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-2409 of The Philadelphia Code, entitled \"Towing Zone Locations and Hours,\" by adding as a towing zone location the north and south sides of Green street, between Tenth street and Eleventh street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-2409 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§12-2409. Towing Zone Locations and Hours.\n\r\n\n\r\n\n(3) Hours as posted:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+Green street, from Tenth street to Eleventh street, both sides.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "",
+ "sha256": "a7c1a892c814dd4229ae12a7168fbaed5e4eb55de61e63f4bd6226bd364a0f77"
+}

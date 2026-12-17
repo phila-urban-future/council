@@ -1,0 +1,32 @@
+{
+ "file_number": "200119",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-633 of The Philadelphia Code, entitled “Sale of Electronic Smoking Devices and Unapproved Nicotine Delivery Products,” to modify provisions concerning enforcement and penalties for noncompliance, and make certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4326216&GUID=243C1F1A-E867-4B08-8ED0-F12EE37B4929&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20011900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8063066&GUID=BC424852-05C1-448D-8D6F-FB0CBD40A946"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-633"
+ ],
+ "sections_cited": [
+  "9-622"
+ ],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-633 of The Philadelphia Code, entitled “Sale of Electronic Smoking Devices and Unapproved Nicotine Delivery Products,” to modify provisions concerning enforcement and penalties for noncompliance, and make certain technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-600 SERVICES AND OTHER BUSINESSES\n\n* * *\n\n§ 9-633. Sale of Electronic Smoking Devices and Unapproved Nicotine Delivery Products.\n\n* * *\n\n(6) Enforcement and Penalties.\n\n* * *\n\n(e) Upon a finding of a third violation of this Section committed at a single location or within a single business establishment, or of a combination of three or more violations of this Section or § 9-622(1)-(4), within a two-year period, the person shall also be subject, depending on the severity of the violations, to an order of the Department to either (A) cease the sale of electronic smoking devices, unapproved nicotine delivery products, and cigarettes; or (B) cease operations. Such order shall be for a period not less than forty-eight (48) hours and not to exceed [one year,] {+three years,+} at the Department's discretion, based on the severity of the violations. For purposes of this subsection (e), multiple violations shall be considered to have occurred at a single location or within a single business establishment, even if ownership of the location or business has been transferred between the time of violations, unless the transfer was pursuant to an arm's length transaction for fair market value between two unrelated persons or unaffiliated companies.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "47e17732d9823dafe13e8fff7a82a0c5b5dcf889a6e88d106af5cac19fab2905"
+}

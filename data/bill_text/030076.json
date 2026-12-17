@@ -1,0 +1,28 @@
+{
+ "file_number": "030076",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/27/2003",
+ "title": "Authorizing the construction of sanitary sewers and appurtenant work in portions of Lemonte street and in Fairmount Park Property.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226933&GUID=A8B4FEB2-F806-41A8-83D9-B921B507F85B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03007600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198931&GUID=59857728-3C4D-4407-81F3-B824950730BF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of sanitary sewers and appurtenant work in portions of Lemonte street and in Fairmount Park Property.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of sanitary sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide a public water main, in the following locations:\n\r\n\n\r\n\nLemonte street from Fowler street to Mansion street.\n\r\n\n\r\n\nFairmount Park Property adjacent to Mansion street from Lemonte street to Cinnaminson street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "45ccd1978abf993969650b17246b25b7b119f6278aeb4f85d613874e4ce82403"
+}

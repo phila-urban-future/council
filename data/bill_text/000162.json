@@ -1,0 +1,30 @@
+{
+ "file_number": "000162",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/4/2000",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales\" by prohibiting sidewalk sales at various locations within the area bounded by Reed street, Twenty-first street, Morris street, and Twenty-fifth street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224599&GUID=D0FA7700-0E4A-4A75-8B46-37095AF5D399&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00016200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198220&GUID=CB9D8A20-FF6B-4492-8CC0-BC79DFF7F7FE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 13,
+ "n_deletions": 0,
+ "italic_runs": 29,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled Sidewalk Sales by prohibiting sidewalk sales at various locations within the area bounded by Reed street, Twenty-first street, Morris street, and Twenty-fifth street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code, entitled Sidewalk Sales, is amended to read as follows:\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No person or vendor shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(. ) 2300 and 2400 blocks of Dickinson street.+}\n\r\n\n\r\n\n{+(. ) 2200 and 2300 blocks of Cross street.+}\n\r\n\n\r\n\n{+(. ) 2300 block of Wilder street.+}\n\r\n\n\r\n\n{+(. ) 2300 block of Gerritt street.+}\n\r\n\n\r\n\n{+(. ) 2200 block of Greenwich street.+}\n\r\n\n\r\n\n{+(. ) 1400 block of South Twenty-first street.+}\n\r\n\n\r\n\n{+(. ) 1400-1600 blocks of South Twenty-third street.+}\n\r\n\n\r\n\n{+(. ) 1400 and 1500 blocks of South Twenty-fourth street.+}\n\r\n\n\r\n\n{+(. ) 1400 and 1500 blocks of South Twenty-fifth street.+}\n\r\n\n\r\n\n{+(. ) 1400 and 1500 blocks of South Ringgold street.+}\n\r\n\n\r\n\n{+(. ) 1400 and 1500 blocks of South Taylor street.+}\n\r\n\n\r\n\n{+(. ) 2200 block of Tasker street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cf14748f9e4ed96afd00a51c5bc316e6a86957bdc8bcb61b24f7179a5d849fc9"
+}

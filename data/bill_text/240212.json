@@ -1,0 +1,32 @@
+{
+ "file_number": "240212",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2024",
+ "title": "Establishing a parking regulation on Green street and N. 40th street; N. 41st street and Spring Garden street; N. 41st street and Powelton avenue; N. 32nd street and Haverford avenue; Brandywine street and N. 36th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6600728&GUID=4A475CFA-18B1-404F-8753-E3E2E58556A7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24021200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12809590&GUID=50C150DE-8E71-4383-8465-7A86EA143B4C"
+  },
+  {
+   "name": "CertifiedCopy24021200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12913630&GUID=E1A64AE5-C483-433D-80A4-5C42F7AAA46F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on Green street and N. 40th street; N. 41st street and Spring Garden street; N. 41st street and Powelton avenue; N. 32nd street and Haverford avenue; Brandywine street and N. 36th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP# 3\n\nGreen street, north side, N. 40th street to Preston street\n\nOne Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #3\n\nN. 41st street, both sides, Spring Garden street to Brandywine street\n\nTwo Hour Parking\n\n7:30 AM - 6:30 PM\n\nMonday - Friday\n\nExcept RPP #3\n\nN. 41st street, both sides, Powelton avenue to Baring street\n\nTwo Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday - Friday\n\nExcept RPP #3\n\nN. 32nd street, both sides, Haverford avenue to Mantua avenue\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Friday\n\nExcept RPP #3\n\nBrandywine street, south side, N. 36th street to N. 37th street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d8e93373186c1dedd3d5d332e627f350b8c13cfc52cb16dc09d25837f62225dc"
+}

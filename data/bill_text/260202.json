@@ -1,0 +1,31 @@
+{
+ "file_number": "260202",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 19-2400 of The Philadelphia Code, entitled “Hotel Room Rental Tax,” by providing for an additional excise tax on hotel room rentals, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7948818&GUID=4B1766B8-05A2-4F38-B996-DD8CA2B3ACEF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26020200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15317345&GUID=645B4B3F-B011-47D8-B226-32C7AEE51F7D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2402",
+  "19-2403"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2400 of The Philadelphia Code, entitled “Hotel Room Rental Tax,” by providing for an additional excise tax on hotel room rentals, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2400 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-2400. HOTEL ROOM RENTAL TAX\n\n* * *\n\n{+§ 19-2402.3. Imposition and Rate of Supplemental Hotel Room Rental Tax.+}\n\n{+(1) There is hereby imposed, in addition to the tax imposed by the preceding Sections 19-2402, 19-2402.1 and 19-2402.2, and notwithstanding any maximum rate of tax set forth therein, an excise tax of two percent (2%) on the consideration received by each operator of a hotel within the City from each transaction of renting a room or rooms to accommodate transients.+}\n\n{+(2) The tax imposed pursuant to this Section shall be collected by the operator from the patron of the room and paid over to the City pursuant to Sections 19-2403 and 19-2405 and shall be known as the Supplemental Hotel Room Rental Tax. However, a booking agent, acting for an operator, may collect and remit the tax, and an operator shall not be responsible for collecting and remitting the Supplemental Hotel Room Rental Tax on any transaction for which it has received confirmation that the booking agent has collected and remitted the tax, and further provided that in the case of a booking agent acting for an operator of a dwelling unit used for limited lodging, as defined in subsection 14-604(13) of the Code, in connection with the collection of the consideration for the rental from the purchaser, the booking agent shall collect and remit the tax.+}\n\n* * *\n\n§ 19-2403. Deposit and Distribution of Tax Revenues.\n\n(1) [The] {+Except as provided in subsection (6) below, the+} Department shall collect the tax from the operator or booking agent and deposit the revenues received from the tax in special funds established for purposes set forth herein.\n\n* * *\n\n{+(6) With respect to revenues received pursuant to Section 19-2402.3, relating to Imposition and Rate of Supplemental Hotel Room Rental Tax, they shall be deposited and utilized in a manner consistent with any requirements established by Commonwealth authorizing legislation.+}\n\n* * *\n\nSECTION 2. Effective date. This ordinance shall be effective 60 days after the effective date of authorizing legislation of the Commonwealth.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a0f43ea88073eb6b1f66029844270f3c546c97fabd397f485bb0b05c56ce0cff"
+}

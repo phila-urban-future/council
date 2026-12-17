@@ -1,0 +1,33 @@
+{
+ "file_number": "120014",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" to provide for the sale of liquor and malt or brewed beverages until 3:00 A.M. by certain or all liquor licensees, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235986&GUID=A71EE1F3-81D8-464B-8AE7-6054F3BE20BE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12001400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202542&GUID=60270451-E02C-4345-A480-B9A32888F330"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-2701",
+  "9-2703"
+ ],
+ "sections_cited": [
+  "1-101"
+ ],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, to provide for the sale of liquor and malt or brewed beverages until 3:00 A.M. by certain or all liquor licensees, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-2700 of The Philadelphia Code, entitled Sales of Alcohol; Verification of Age, is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-2700. SALES OF ALCOHOL[; VERIFICATION OF AGE]\n\r\n\n\r\n\n§ 9-2701. Definitions.\n\r\n\n\r\n\n(1) Electronic age verification equipment. Equipment that electronically scans an identification card and displays the age of the person as indicated on the card.\n\r\n\n\r\n\n(2) {+Liquor Code. The Act of April 12, 1951, P.L. 90, No. 21, reenacted and amended by the Act of June 29, 1987, P.L. 32, No. 14 (47 P.S. § 1-101 et seq.), as amended from time to time.+}\n\r\n\n\r\n\n{+(3)+} Liquor sales establishment. An establishment that sells alcoholic beverages at retail for consumption on or off the premises.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 9-2703. Extended hours for sales of alcohol.+}\n\r\n\n\r\n\n{+(1) Wherever any provision of Article IV of the Liquor Code indicates 2:00 A.M. as a time after which any liquor licensee or holder of a permit may not sell liquor and malt or brewed beverages, such time is, in the City of Philadelphia, hereby extended until 3:00 A.M.+}\n\r\n\n\r\n\n{+(2) Except as provided in subsection (1), sales pursuant to this Section shall, in every other respect, remain subject to the Liquor Code and the terms of any license or permit issued thereunder.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective upon the enactment of authorizing legislation by the General Assembly.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "912bc36b75ab61b2f24ceba95b14510a44af61b705de520e36c70a8a0aaea71d"
+}

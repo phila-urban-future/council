@@ -1,0 +1,32 @@
+{
+ "file_number": "040329",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by adding New Life Credit Union to the list of City depositories.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228055&GUID=DE1B1A74-4E0D-4D85-9910-10C95F188E1F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04032900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195097&GUID=215F3653-23E8-430E-BCF6-E150EFBE51F2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by adding New Life Credit Union to the list of City depositories.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-200.\n\r\n\nCITY FUNDS - DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\r\n\n\r\n\n§19-201. City Depositories.\n\r\n\n\r\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) New Life Credit Union+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7e56341b733ce5ac7a6fa6b16aa838205ecde237034029809e6d6d1d9120bdf3"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "250902",
+ "type": "Resolution",
+ "status": "IN COMMITTEE",
+ "final_action": "10/16/2025",
+ "title": "Authorizing the Committee on Technology and Information Services to hold hearings exploring the context of data center development and operations in the Philadelphia region, the demand for technology infrastructure to support increased use of digital services, and the impacts of its development on Philadelphia’s communities.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7705822&GUID=B88B4D90-EBAC-4395-91D7-943ADF2AF040&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Signature25090200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14875318&GUID=C99DDEAA-6697-438A-8CE0-B9317FAB6985"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Committee on Technology and Information Services to hold hearings exploring the context of data center development and operations in the Philadelphia region, the demand for technology infrastructure to support increased use of digital services, and the impacts of its development on Philadelphia’s communities.\n\nBody\n\nWHEREAS, Data centers are specialized facilities that house computing, storage, and network equipment used by cloud providers, enterprises, government agencies, and research institutions which are critical to the tech industry; and\n\nWHEREAS, Data centers support the digital economy, enabling services such as cloud computing, artificial intelligence (AI), data analytics, telemedicine, and critical public information systems; and\n\nWHEREAS, Having a forward-looking strategy concerning online infrastructure, including data centers, signals a commitment to the future of the technology industry locally, with impacts for the startup community, technology sector, and the possibility for high-skilled jobs offering family sustaining wages; and\n\nWHEREAS, Data centers consume large amounts of electricity, produce substantial heat, and require cooling, backup power, and resilient infrastructure. A recent academic assessment of U.S. data centers found that they currently account for more than 4% of total U.S. electricity consumption, with 56% of that electricity derived from fossil fuels, yielding more than 105 million metric tons of CO₂e per year; and\n\nWHEREAS, National studies indicate rapid growth in data center energy demand. The U.S. Department of Energy reports that data center loads have tripled over the past decade and are projected to double or triple again by 2028; and\n\nWHEREAS, The proposed development of data centers poses the opportunity for positive impacts on economic and workforce development, for both the technology, research and development and the construction industries; and\n\nWHEREAS, The growth of data centers in the region and the need for such facilities presents challenges for Philadelphia; including strain on the electric grid and possible price volatility or supply constraints, increases in carbon emissions if powered by fossil-dominated electricity generation, high demand for water to meet cooling demands, in some designs localized thermal impacts and potential heat island effects, infrastructure impacts such as roads, site runoff, and local utility capacity upgrades, as well as community impacts including noise from cooling fans or backup generators, land use, water use, and equity concerns if siting of such facilities is concentrated near disadvantaged neighborhoods; and\n\nWHEREAS, To manage these impacts and capture benefits of infrastructure development, including economic development, technology leadership, construction and high-skilled jobs, while protecting the public interest, Philadelphia must consider a forward-looking, strategic, and equitable approach to data center development which takes into account possible regulatory necessities; now, therefore, be it\n\nRESOLVED, By The Council Of The City of Philadelphia, that we hereby authorize the Committee on Technology and Information Services to hold hearings exploring the status of data center development and operations in the Philadelphia region, the demand for technology infrastructure to support increased use of digital services, and the impacts of its development on Philadelphia’s communities.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2e8a735d2443886c414fa14debd3ce45c8f5bfecfd27edec6baeb778278e6add"
+}

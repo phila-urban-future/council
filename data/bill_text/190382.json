@@ -1,0 +1,30 @@
+{
+ "file_number": "190382",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by providing that no variance shall be granted to permit the multi-family use of a property located in certain defined Single Family Preservation Districts, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3943385&GUID=2753F024-8550-44CA-92B2-3674D814B5E3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19038200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7224022&GUID=2EEAFB4B-A4E6-47E9-B981-FED07FDF41A7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-303"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by providing that no variance shall be granted to permit the multi-family use of a property located in certain defined Single Family Preservation Districts, under certain terms and conditions.\n\nBody\n\nWHEREAS, The Zoning Code establishes strict criteria that must be met before the Zoning Board of Adjustment (ZBA) is permitted to grant a variance to allow development forbidden by the Zoning Code; and\n\nWHEREAS, Even though the ZBA does not have the discretion to ignore these strict criteria, it nevertheless continues to grant variances at disturbingly high rates; and\n\nWHEREAS, In particular, the ZBA is granting a steady stream of variances allowing the conversion of single-family properties into multi-family properties, even in neighborhoods reserved by the Zoning Code for single-family homes; and\n\nWHEREAS, This disturbing trend contributes to the rapid gentrification of the affected neighborhoods, thereby jeopardizing the ability of long-term residents to remain in their homes; and\n\nWHEREAS, A February, 2019, request for data concerning zoning variances has gone unanswered despite the fact that the ZBA is required to state in writing its reasons for granting or denying every variance request; and\n\nWHEREAS, Every time the ZBA grants a variance, the Zoning Code is undercut, and the character of a neighborhood is permanently changed; and\n\nWHEREAS, Council now wishes to address these concerns directly by limiting the circumstances under which the ZBA may grant certain variances; and\n\nWHEREAS, The multi-family use of a property, as defined in the Zoning Code, is the use of a lot as a residence for three or more families with each family occupying a single dwelling unit; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-100. GENERAL PROVISIONS.\n\n* * *\n\nCHAPTER 14-300. ADMINISTRATION AND PROCEDURES.\n\n§ 14-303. Common Procedures and Requirements.\n\nProcedures that are common to several types of applications for permits, approvals, or\n\nvariances are provided for in this section.\n\n* * *\n\n(8) Zoning Variances.\n\n* * *\n\n(e) Criteria for Approval.\n\nThe Zoning Board shall grant a variance only if it determines that the applicant has demonstrated that the criteria of this § 14-303(8)(e) (Criteria for Approval) have been met and that any applicable criteria in §§ 14-303(8)(f) (Additional Criteria for Floodplain Variances) through [14-303(8)(h) (Additional Criteria for Height Variances Near the Airport)] {+14-303(8)(i) (Additional Criteria for Variances in Single Family Housing Preservation Districts)+} have been met. Otherwise, the Zoning Board shall deny the variance.\n\n* * *\n\n{+(i) Additional Criteria for Variances in Single Family Housing Preservation Districts.+}\n\n{+If all or part of a property is located within a Single Family Preservation District as listed in this subsection, the Zoning Board shall not grant any use variance to authorize a multi-family use of the property. Single Family Preservation Districts are as follows:+}\n\n{+(.1) Within the Fifth Councilmanic District, all areas zoned RSD-1, RSD-2, RSD-3, RSA-1, RSA-2, RSA-3, RSA-4, RSA-5, and RTA-1.+}\n\n* * *\n\n_____________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a1710fbb06ca665afada4965255cbcfac8223bef31553c67877af0001749263d"
+}

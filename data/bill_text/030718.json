@@ -1,0 +1,28 @@
+{
+ "file_number": "030718",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no parking regulation on Laurie Lane, Wissahickon Avenue to Clyde Lane, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227575&GUID=E72D320D-FBB9-4606-916F-B55C9F118DB4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03071800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199511&GUID=BF320205-591F-40D7-92B8-9B78083E8AA0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on Laurie Lane, Wissahickon Avenue to Clyde Lane, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no parking regulation is hereby established:\n\r\n\n\r\n\nNO PARKING FROM 9:30 PM TO 6:00 AM\n\r\n\n\r\n\nLaurie Lane, Wissahickon Avenue to Clyde Lane, both sides.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9f824e553eacb77137e3122f9cc172a60c37520d0de3936059e1bd25ac92dded"
+}

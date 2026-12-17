@@ -1,0 +1,32 @@
+{
+ "file_number": "000673",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2000",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" to provide for the towing of vehicles illegally parked on sidewalks, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225111&GUID=87D75F55-F1D5-4FC1-A0BE-E946023DF80D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00067300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198361&GUID=9F483D8F-47DB-401B-9E91-8E6386D468D9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2405"
+ ],
+ "sections_cited": [
+  "12-913"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" to provide for the towing of vehicles illegally parked on sidewalks, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" is amended to read as follows:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 12-2400. TOWING AND IMMOBILIZING OF PARKED\n\r\n\nOR ABANDONED VEHICLES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-2405. Removal or Immobilization of Parked Vehicles; Notice.\n\r\n\n\r\n\n(1) Any vehicle may be removed, by means of towing to the nearest Official Towing Station or immobilized for up to seventy-two (72) hours by means of applying a boot and then towed to the nearest Official Towing Station if not reclaimed, by or under the direction of a member of the Department, or its designated agent whenever any vehicle is:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(h) parked on a sidewalk in violation of Section 12-913(1)(a)(ii).+}\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "715c68b304b7ec039773bca2714a56dd3e920ae9c4e4875a628c0c05ad6c15fb"
+}

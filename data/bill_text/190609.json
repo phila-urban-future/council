@@ -1,0 +1,32 @@
+{
+ "file_number": "190609",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2019",
+ "title": "Establishing no parking and tow-away regulations on the East side of Academy Road from Grant Avenue to Glenn Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3991977&GUID=BC8D3ED6-4142-4BA3-A0E4-AD33CB81C262&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19060900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7336580&GUID=136EF5AC-20B9-412F-ABA8-3370E4819026"
+  },
+  {
+   "name": "CertifiedCopy19060900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7827803&GUID=E8994E66-9B58-4CC2-9644-89C4D0A3ADF8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing no parking and tow-away regulations on the East side of Academy Road from Grant Avenue to Glenn Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no parking regulation is hereby established:\n\nNO PARKING ANYTIME\n\nTOW AWAY ZONE\n\nEast side of Academy Road from Grant Avenue to Glenn Street.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "8a20bb77716f4cc8f865d04323c3d8003f34334d767bf7a9d4b808e5be37f54d"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "080406",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2008",
+ "title": "Amending Chapter 12-2400 of The Philadelphia Code, entitled \"Towing And Immobilizing Of Parked Or Abandoned Vehicles,\" by the addition and changing of towing zone locations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232620&GUID=7FFB52A3-7B61-4E56-82A3-E263441D659C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08040601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197337&GUID=61555A1F-B011-4C81-B88F-C758568900C3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2409"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-2400 of The Philadelphia Code, entitled Towing And Immobilizing Of Parked Or Abandoned Vehicles, by the addition and changing of towing zone locations, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-2400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-2400. TOWING AND IMMOBILIZING OF PARKED OR ABANDONED VEHICLES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-2409. Towing Zone Locations and Hours.\n\r\n\n\r\n\n(1) Hours as posted:\n\r\n\n\r\n\nOn all streets from [Spruce] {+Bainbridge+} to [Vine] {+Spring Garden+} street and between the Schuylkill River and the Delaware River.\n\r\n\n\r\n\n{+Broad street, from Spring Garden street to Hunting Park avenue, both sides.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n\r\n\n_________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5fea3036875d0167857888bc738b13a4e99e4cc9b09b9b1df3309f1e5c926681"
+}

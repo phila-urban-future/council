@@ -1,0 +1,30 @@
+{
+ "file_number": "140649",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/19/2015",
+ "title": "Amending Section 10-602 of The Philadelphia Code, known as the \"Clean Indoor Air Worker Protection Law,\" by providing a limited period of time during which certain Drinking Establishments may apply for and obtain a waiver of the provisions of the Section prohibiting smoking in certain places, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1906231&GUID=A47C9E6C-F947-48F5-8A90-721598CDBBE1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14064900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3654006&GUID=F7EAE58E-898C-41CD-967A-5E1E87D314A5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-602"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-602 of The Philadelphia Code, known as the Clean Indoor Air Worker Protection Law, by providing a limited period of time during which certain Drinking Establishments may apply for and obtain a waiver of the provisions of the Section prohibiting smoking in certain places, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 10-602 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§10-602. Smoking.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Smoking Prohibited.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Exceptions. The provisions of subsection 10-602(3)(a) shall not apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.5) In a Drinking Establishment provided that all of the following conditions are satisfied:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(ii)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.d) in the case of a Drinking Establishment located at 1525 South 9th Street, such Drinking Establishment applies for a waiver from the Health Department no later than 30 days after the effective date of the Ordinance adding this subsection (.d), and qualifies for, and maintains, an exception under the state Clean Indoor Air Act, Act of June 13, 2008, P.L. 182, No. 27 (35 P.S. § 637.1 et seq.);+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c01d82e446b970536d78ac5a25ca2a2f219f05b15e61b9d954de6d4a93e724b8"
+}

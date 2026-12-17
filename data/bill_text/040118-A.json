@@ -1,0 +1,33 @@
+{
+ "file_number": "040118-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/3/2007",
+ "title": "Amending Chapter 10-800 of the Philadelphia Code, entitled \"Safety\" by adding a new Section 10-834 entitled \"Sale or Transfer of Ammunition\" to require all sales of ammunition for firearms to be reported to the City of Philadelphia Police Department and to require that Department to maintain a registry of such reports; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227844&GUID=298D82E0-B85C-482E-B7A6-52B5306A40F7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy040118-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196218&GUID=E52C8A3B-705D-48CA-B763-D208711501D8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-834"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-800 of the Philadelphia Code, entitled Safety by adding a new Section 10-834 entitled Sale or Transfer of Ammunition to require all sales of ammunition for firearms to be reported to the City of Philadelphia Police Department and to require that Department to maintain a registry of such reports; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-800 of the Philadelphia Code, entitled Safety is amended to add a new Section 10-834 to read as follows:\n\r\n\n\r\n\n{+Section 10-834. Sale or Transfer of Ammunition.+}\n\r\n\n\r\n\n{+Any person that sells ammunition for a firearm, pistol, revolver, rifle or shotgun shall make a report to the City of Philadelphia Police Department of all of the following within seven (7) days of each such sale:+}\n\r\n\n\r\n\n{+(a) Description of the purchase, including type and quantity.+}\n\r\n\n{+(b) Name and address of purchaser.+}\n\r\n\n{+(c) Date of purchase.+}\n\r\n\n\r\n\n{+The City of Philadelphia Police Department shall establish and maintain a registry of reports received under this section.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective upon the enactment of authorizing legislation by the Pennsylvania General Assembly.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f669374732c771e975c85f1ddb3f984f5311a5f7fcd6432023b4ec128e715868"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "170895",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing parking regulations on: the 4700 block of Locust Street; the 4700 block of Spruce Street; and the 200 block of S. 47th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3192443&GUID=ACEF0C22-2F27-4489-88B1-86D46EC4B7D5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17089500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5514406&GUID=4E94388B-9AC6-4C5B-8352-4415F4146EC0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations on: the 4700 block of Locust Street; the 4700 block of Spruce Street; and the 200 block of S. 47th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nAuthorized Use\n\nSchool Parking Only\n\n7:00 AM – 4:30 PM\n\nMonday – Friday\n\n4700 block of Locust Street, half the block, south side.\n\nSECTION 2. The following parking regulation is hereby established:\n\nAuthorized Use\n\nSchool Parking Only\n\n7:00 AM – 4:30 PM\n\nMonday – Friday\n\n4700 block of Spruce Street, half the block, north side.\n\nSECTION 3. The following parking regulation is hereby established:\n\nAuthorized Use\n\nSchool Parking Only\n\n7:00 AM – 4:30 PM\n\nMonday – Friday\n\n200 block of S. 47th Street, half the block, west side.\n\nSECTION 4. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7a3e6b6b31062067fdee285572a05cca88068461051f0fb670749e00869b444f"
+}

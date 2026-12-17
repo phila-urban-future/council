@@ -1,0 +1,28 @@
+{
+ "file_number": "110737",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Camac street, west side, Shunk street to Oregon avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235774&GUID=A792670E-5FB2-4266-815A-A5BF37F9A586&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11073700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202480&GUID=71DB80DA-8656-4042-B342-87649F0B81C9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Camac street, west side, Shunk street to Oregon avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n6:00 A.M. to 11:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\nExcept #24\n\r\n\n\r\n\nCamac street, west side, Shunk street to Oregon avenue.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "75b9a67ea0650f8704c5851cbe0591017526155222618b18f4ebf0a1ddddbba7"
+}

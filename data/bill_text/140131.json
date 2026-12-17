@@ -1,0 +1,35 @@
+{
+ "file_number": "140131",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/8/2014",
+ "title": "Amending Chapter 21-1700 of The Philadelphia Code, entitled \"Publication of Notices by City,\" by revising provisions concerning how notices of regulations proposed by departments, boards and commissions shall be published and advertised; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1673671&GUID=44BBA223-FF25-4824-A09B-03267A5881A0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14013101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3102536&GUID=4E84B451-4E8B-4E94-A133-4DB5812D15FB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1703"
+ ],
+ "sections_cited": [
+  "8-407"
+ ],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 21-1700 of The Philadelphia Code, entitled Publication of Notices by City, by revising provisions concerning how notices of regulations proposed by departments, boards and commissions shall be published and advertised; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 21. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 21-1700. PUBLICATION OF NOTICES BY CITY.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 21-1703. Notice of Regulations Proposed by Departments, Boards and Commissions.\n\r\n\n\r\n\n(1) This section, enacted pursuant to Section 8-407(b) of the Philadelphia Home Rule Charter (\"Charter\"), supersedes the notice requirements specified in that Section of the Charter.\n\r\n\n\r\n\n(2) The following notice requirement applies to any proposed regulation that must be filed with the Department of Records and made available for public inspection for thirty days pursuant to Section 8-407(a) of the Charter:\n\r\n\n\r\n\n(a) The Department of Records shall give public notice of such filing by advertising as provided in subsections (b), (c) and (d) the fact that regulations relating to a particular subject have been filed with it, and that any person affected thereby may request a hearing.\n\r\n\n\r\n\n(b) Notice shall be given by advertising in the {+following two newspapers: the+} daily newspaper of the City having the largest paid circulation{+, and+} the official legal newspaper issued in the City{+.+}\n\r\n\n\r\n\n(c) If one of the newspapers listed in subsection (b) is not publishing at the time notice is required to be advertised, notice shall be given in the newspaper that is publishing and in the daily newspaper of the City having the second largest paid circulation, if such newspaper exists and is then publishing, and on the City's official website.\n\r\n\n\r\n\n(d) If neither of the newspapers listed in subsection (b) is publishing at the time notice is required to be advertised, notice shall be given in the daily newspaper of the City having the second largest paid circulation, if such newspaper exists and is then publishing, on the City's official website, and in accordance with applicable law.\n\r\n\n\r\n\n{+(e) Notice shall also be given on the City's official website, and shall include the full text of the regulation as proposed and shall be updated to include the final version of the regulation following its adoption.+}\n\r\n\n\r\n\n[(e)] {+(f)+} In addition, such other notice may be given as will bring proposed regulations to the attention of interested citizens.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This ordinance shall be effective 90 days after adoption into law.\n\r\n\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "229d6b44b506b1559660e25a45e9ddba9d32404be75e5ee15c28bb9c5f0a526a"
+}

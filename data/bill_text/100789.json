@@ -1,0 +1,34 @@
+{
+ "file_number": "100789",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2010",
+ "title": "Authorizing the Commissioner of Public Property on behalf of the City of Philadelphia to convey to the Philadelphia Authority for Industrial Development, all or part of a parcel of land and any improvements located on the southwest corner of North Christopher Columbus Boulevard and Race Street, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234931&GUID=10235D08-BA70-494B-A98F-48A4BEB8DA5B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "100789 Exhibit A.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201592&GUID=FFBD90E2-2344-41F1-965D-4FDE8EED7422"
+  },
+  {
+   "name": "CertifiedCopy10078900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201655&GUID=A0F406BD-E4C2-42B8-B485-06373491C1EA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property on behalf of the City of Philadelphia to convey to the Philadelphia Authority for Industrial Development, all or part of a parcel of land and any improvements located on the southwest corner of North Christopher Columbus Boulevard and Race Street, for further conveyance, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property on behalf of the City of Philadelphia is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID), all or part of a parcel of land and any improvements located on the southwest corner of North Christopher Columbus Boulevard and Race Street, as more particularly identified in the map attached hereto as Exhibit \"A\", for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nSECTION 2. Conveyance of the property to PAID is conditioned upon a commitment to an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code, as amended.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nExhibit \"A\"\n\r\n\n\r\n\n\r\n\n\r\n\nProperty Map\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2049a83e900ab67720def5e05177166a190ce76944f190878b824381c75d4874"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "130813",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lindbergh Boulevard, 84th Street, Cobbs Creek, Springfield Avenue, and 54th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1502905&GUID=5ECBBBE9-DB8F-4CB1-9EE8-44D0B5B0DD5C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130813 Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2669059&GUID=994A2AEA-71C4-4EDB-B0B8-DB98850717D2"
+  },
+  {
+   "name": "Bill No. 13081300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2717746&GUID=3D9A8FF5-7F64-43E9-AC84-F9830B911390"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lindbergh Boulevard, 84th Street, Cobbs Creek, Springfield Avenue, and 54th Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Lindbergh Boulevard, 84th Street, Cobbs Creek, Springfield Avenue, and 54th Street, from the existing zoning designations indicated on Maps A1 A2 A3 A4 and A5 set forth below to the zoning designations indicated on Maps B1 B2 B3 B4 and B5 set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bfa25921640648c6eb64f3f39cfdd2a97f988ff2371fe14646e548cdbacf5600"
+}

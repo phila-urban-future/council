@@ -1,0 +1,30 @@
+{
+ "file_number": "130380",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2013",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding the north side of Fairmount Avenue between 19th street and Uber street, as a permissible location, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1426256&GUID=D94EAB22-677F-4B22-AD1E-58E546255430&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13038000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2550159&GUID=63E1144A-A41A-46D4-B83E-05CD8614FC12"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding the north side of Fairmount Avenue between 19th street and Uber street, as a permissible location, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n(7) Permissible Locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(vv) Fairmount Avenue, north side between 19th street and Uber Street, Philadelphia, PA 19130, from June 7th to November 15th, Fridays 1:00 pm to 8:00 pm.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3e44bcc74bd93e55c4bb118560a74cc6a9a25ae21819660eab85f0060e20f507"
+}

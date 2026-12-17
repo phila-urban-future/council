@@ -1,0 +1,36 @@
+{
+ "file_number": "171013",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2017",
+ "title": "Amending Section 9-206 of The Philadelphia Code, entitled \"Sidewalk Vendors in Neighborhood Business Districts,\" by creating a special sidewalk vending district on North Twentieth street between West Clarkson avenue and Belfield avenue, and amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" to prohibit sidewalk vending on certain portions of Olney avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3214046&GUID=C9997AD4-0E85-4E84-9B52-50745D27EECF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17101301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5736639&GUID=4C6EB3C4-E461-4CE9-9DF4-F51E45865FA2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205",
+  "9-206"
+ ],
+ "sections_cited": [
+  "9-203"
+ ],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-206 of The Philadelphia Code, entitled “Sidewalk Vendors in Neighborhood Business Districts,” by creating a special sidewalk vending district on North Twentieth street between West Clarkson avenue and Belfield avenue, and amending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” to prohibit sidewalk vending on certain portions of Olney avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is amended to read as follows:\n\n§ 9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n{+(.397) West Olney avenue, from Church Lane to Ogontz avenue.+}\n\n* * *\n\nSECTION 2. Section 9-206 of The Philadelphia Code is amended to read as follows:\n\n§ 9-206. Sidewalk Vendors in Neighborhood Business Districts.\n\n* * *\n\n(10) Designated Neighborhood Business Districts.\n\n* * *\n\n{+(j) North 20th Street.+}\n\n{+(.1) A special vendor district is hereby created, by this Section and by Section 9-203(8.1) of this Code, exclusively for sidewalk vendors and street vendors on North Twentieth street, west side, between West Clarkson avenue and Belfield avenue. The following provisions shall apply to such special district:+}\n\n{+(.2) Sidewalk vending and street vending shall be permitted only from Monday through Saturday, and only between the hours of 8:00 AM and 5:00 PM.+}\n\n{+(.3) The Department shall designate two (2) permitted sidewalk vendor locations within the special district. No sidewalk vendor may vend within the special district unless such vendor has been assigned by the Department to a particular location within the special district.+}\n\n{+(.4) Sidewalk vendors shall vend at a distance of at least thirty (30) feet from other sidewalk vendors.+}\n\n{+(.5) The Department shall determine which sidewalk vendors shall initially be assigned to the two (2) permitted locations within the special district, provided that priority shall be given to sidewalk vendors located on West Olney avenue from Church Lane to Ogontz avenue as of September 25, 2017. Thereafter, the Department shall maintain a waiting list for any sidewalk vending locations within the special district which may later become available.+}\n\n{+(.6) Sidewalk vendors within the special district shall be subject to all provisions applicable to sidewalk vendors generally, as provided in this Section and any other provision of this Code or other applicable law.+}\n\n{+(.7) Vending other than by sidewalk vendors permitted under this Section 9-206(10)(j), or by street vendors permitted under Section 9-203(8.1), is prohibited within the special district.+}\n\n* * *\n\n_______________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7c03a8a3c8e442f3c660f7db7090698afb20e9f70ca1654f526fff25efccec6c"
+}

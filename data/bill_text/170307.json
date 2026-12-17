@@ -1,0 +1,28 @@
+{
+ "file_number": "170307",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Prohibiting the parking of buses for the 7100 and 7200 blocks of Edmund Street between Cottman Avenue and Princeton Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3010642&GUID=45C63E19-CE8E-42D1-B0D3-D4374EC43B03&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17030700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5089633&GUID=FB44357A-2F17-4678-94EE-C6A23AC6B29E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nProhibiting the parking of buses for the 7100 and 7200 blocks of Edmund Street between Cottman Avenue and Princeton Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nProhibition of bus parking on the 7100 and 7200 blocks of Edmund Street between Cottman Avenue and Princeton Avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c62d8e9ac8c97a0aa10993217c7f92c1e2d215f095c5cc185955223566cf7835"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "120215",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Repealing Chapter 21-1200 of The Philadelphia Code, entitled \"Police Advisory Board\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236190&GUID=06E80020-0ACC-4FA6-AC79-526D5907DF19&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12021500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202654&GUID=F6E08CC2-B2BA-4AEB-9175-11319C9C457C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRepealing Chapter 21-1200 of The Philadelphia Code, entitled Police Advisory Board.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 21-1200 of The Philadelphia Code, entitled Police Advisory Board is hereby repealed in its entirety.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective upon passage of an amendment to The Philadelphia Home Rule Charter establishing an Independent Police Advisory Commission.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "20f45631ef7e6b0c7215c329def0627f5c8953298089f94ab78f1981258c4374"
+}

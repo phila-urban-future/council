@@ -1,0 +1,28 @@
+{
+ "file_number": "190131",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on both sides of Torresdale Avenue, from Linden Avenue to Rhawn Street and both sides of Megargee Street, from Torresdale Avenue to Frankford Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3873774&GUID=3DF77C4A-C8EB-4E5F-8264-F2D47EFB807D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19013100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7070140&GUID=E587B65F-4F90-4536-B1D8-8128AA6B93BC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Torresdale Avenue, from Linden Avenue to Rhawn Street and both sides of Megargee Street, from Torresdale Avenue to Frankford Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Torresdale Avenue from Linden Avenue to Rhawn Street.\n\nBoth sides of Megargee Street from Torresdale Avenue to Frankford Avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7686686ab3db2dea3c3995e8e1de459779e533014db32ce5f4ff90cdb27efa42"
+}

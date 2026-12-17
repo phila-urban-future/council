@@ -1,0 +1,35 @@
+{
+ "file_number": "220737-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2022",
+ "title": "Establishing parking regulations in the vicinity of: S. 17th street and Dickinson street; Ellsworth street and S. 20th street; Federal street and S. 15th street; Federal street and S. 20th street; Federal street and S. 21st street; Federal street and S. 22nd street; Federal street and S. 23rd street and Alter street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5848942&GUID=94E1E4B8-DCC3-4FC1-9766-475A94C3CE54&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 220737-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11469081&GUID=6CEDB259-FFF0-4A3F-B560-BCF5D2C76AE3"
+  },
+  {
+   "name": "CertifiedCopy220737-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11539894&GUID=9532B17A-9CEA-4E56-963D-5961B6A13A93"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: S. 17th street and Dickinson street; Ellsworth street and S. 20th street; Federal street and S. 15th street; Federal street and S. 20th street; Federal street and S. 21st street; Federal street and S. 22nd street; Federal street and S. 23rd street and Alter street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Saturday\n\nExcept RPP#26\n\nS. 17th street, west side, Dickinson street to Tasker street\n\nSection 2. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Saturday\n\nExcept RPP#26\n\nEllsworth street, both sides, S. 20th street to S. 19th street.\n\nSection 3. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 8:00 PM\n\nMonday - Sunday\n\nExcept RPP#26\n\nFederal street, both sides, S. 15th street to S. 16th street.\n\nSection 4. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n6:30 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#26\n\nFederal street, both sides, S. 21st street to S. 22nd street.\n\nSection 5. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#26\n\nFederal street, north side, S. 22nd street to S. 23rd street.\n\nSection 6. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#26\n\nFederal street, both sides, S. 20th street to S. 21st street.\n\nSection 7. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n6:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#26\n\nFederal street, both sides, S. 23rd street to S. 24th street.\n\nSection 8. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n6:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#26\n\nS. 23rd street, both sides, Alter street to Federal street.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "8e46fbadd634c105b8fb6cd7fe500bf676a74df73c1569a79c508b47ff1785c6"
+}

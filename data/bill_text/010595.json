@@ -1,0 +1,32 @@
+{
+ "file_number": "010595",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/14/2002",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"City of Philadelphia Public Employees Retirement Code,\" by providing that employees may purchase credited service for approved leaves of absence taken to participate in United Nations Peacekeeping or Police Missions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225850&GUID=5947B8F7-6514-4764-BCC2-5AEBB6B01687&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01059500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198584&GUID=B1E5E660-94BD-4DFD-9DED-DB9A7E75EDEE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-801"
+ ],
+ "sections_cited": [
+  "22-807"
+ ],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 22 of The Philadelphia Code, entitled \"City of Philadelphia Public Employees Retirement Code,\" by providing that employees may purchase credited service for approved leaves of absence taken to participate in United Nations Peacekeeping or Police Missions, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 22 of The Philadelphia Code, entitled \"City of Philadelphia Public Employees Retirement Code,\" is amended to read as follows:\n\nTITLE 22. CITY OF PHILADELPHIA PUBLIC EMPLOYEES RETIRMENT CODE\n\n* * *\n\nCHAPTER 22-800. PURCHASE OF CREDITED SERVICE\n\n§22-801. Leaves of Absence Without Pay.\n\n* * *\n\n(2) Leaves for more than ninety (90) days. If a member receives approval for a leave of absence without pay for a period of more than ninety (90) days, the member may neither contribute to the Retirement System nor accrue credited service for retirement and death benefits for the period of the leave of absence except in the following cases:\n\n* * *\n\n{+(e) The member is granted a leave of absence to serve in a United Nations International Peacekeeping or Police Mission.+}\n\n* * *\n\n(4) Time within which to make contributions. If a member makes contributions to the Retirement System for the period of an unpaid leave of absence, other than an unpaid leave of absence which is subject to USERRA{+,+} [or] 51 Pa. C.S. Ch. 73, {+or for service in a United Nations Peacekeeping or Police Mission,+} the member must complete payments for credited service within ninety (90) days of the last day of the leave of absence. If a member does not complete payments within the prescribed time period, the member will not receive credited service for the period of the leave of absence. Provided, however, that members who file beyond the 90-day deadline may make such purchase by paying the additional interest provided in Section 22-807.\n\n(5) Time within which to make contributions for USERRA service {+or for service in a United Nations Peacekeeping or Police Mission+}. If a member makes contributions to the Retirement System for a period of unpaid leave of absence and such leave of absence is subject to USERRA or 51 Pa. C.S. Ch . 73, {+or the leave of absence was taken to serve in a United Nations Peacekeeping or Police Mission+}, the member must complete the payments for credited service on or before the earlier of:\n\n(a) a period which is three times the duration of such leave of absence; or\n\n(b) five years.\n\nIf a member does not complete the required payments within the prescribed time period, the member will receive credited service for purposes of calculating retirement, death and disability benefits under Chapters 22-300, 22-400 and 22-500, respectively, in an amount equal to that portion of the required payments which is made within the prescribed time period. The member will receive credited service for purposes of determining vested status regardless of whether such payments are completed within the prescribed time period. Provided, however, that if a member does not complete the required payments within the prescribed time period, the member may purchase service credit for the remaining leave of absence service by paying the required payments, plus the additional interest provided in Section 22-807.\n\n* * *\n\nSECTION 2. This Ordinance shall apply to leaves of absence which began on or after January 13, 1999.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "89fb4cea4965216b71cd18d4af063f53eeb00b8b9cb0e5c9e567f8f5a9605dbb"
+}

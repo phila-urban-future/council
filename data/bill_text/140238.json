@@ -1,0 +1,30 @@
+{
+ "file_number": "140238",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes And Collections,\" to provide for automatic transfer of delinquent taxes and fees to a qualified third party law firm or collection agency; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1689382&GUID=4BC29CA5-F9EF-4E47-893E-A64225A10076&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14023800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2953613&GUID=23FDDF06-EAE9-4AFF-8025-FDF6EBCB16DE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-513"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #365f91;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st6 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 19 of The Philadelphia Code, entitled Finance, Taxes And Collections, to provide for automatic transfer of delinquent taxes and fees to a qualified third party law firm or collection agency; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 19-500. TAXES AND RENTS - GENERAL.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-513. Administration and Enforcement.\n\r\n\n\r\n\n(1) The Commissioner of Revenue is hereby charged with the enforcement of the provisions of this Title and is hereby authorized to promulgate regulations governing the administration, enforcement and interpretation of the provisions of this Title.\n\r\n\n\r\n\n{+(2) The Commissioner of Revenue is hereby required to transfer any and all delinquencies of taxes or fees due to the City of Philadelphia or the School District of Philadelphia to a qualified third party law firm or collection agency upon such delinquency reaching 366 days with no repayment arrangement being entered into by the debtor. In the event of default on an agreed upon repayment arrangement, the delinquency shall be immediately transferred to a qualified third party law firm or collection agency.+}\n\r\n\n\r\n\n{+(3) On a monthly basis the Department of Revenue shall provide a report to the City Controller containing any and all tax delinquencies that have occurred in the previous month without entering into a repayment agreement prior to becoming 366 days delinquent. For any delinquent accounts that have not been transferred to a qualified third party law firm or collection agency, the City Controller may submit written notification to the Department of Revenue requesting the transfer of such accounts whereby the Department of Revenue must complete the transfer within 30 days, thereby allowing the City Controller to assume responsibility for the account and transfer the collection process to a qualified third party law firm or collection agency.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect on July 1, 2014.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "abdf101a511201ac60d62ae06bb7135fdac0e6f7b4d1ff88dccbacee88185b45"
+}

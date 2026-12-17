@@ -1,0 +1,38 @@
+{
+ "file_number": "190804",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2019",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” to add a new Section 9-638, entitled “Sale of Electronic Smoking Devices in Youth-Accessible Establishments,” prohibiting selling and offering for sale certain electronic smoking devices in youth-accessible establishments and fixing penalties; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4197246&GUID=8BA4A2FD-EF53-440F-8CE1-7929F2CA5649&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19080400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7814355&GUID=7B254BFF-8F1E-4AB3-B605-16BC00E8A5AC"
+  },
+  {
+   "name": "CertifiedCopy19080400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7972141&GUID=20A7A09A-90A9-4D80-9B39-423C96D54B7B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-638"
+ ],
+ "sections_cited": [
+  "1-112",
+  "9-622",
+  "9-631"
+ ],
+ "n_additions": 19,
+ "n_deletions": 0,
+ "italic_runs": 35,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” to add a new Section 9-638, entitled “Sale of Electronic Smoking Devices in Youth-Accessible Establishments,” prohibiting selling and offering for sale certain electronic smoking devices in youth-accessible establishments and fixing penalties; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n{+§ 9-638. Sale of Electronic Smoking Devices in Youth-Accessible Establishments.+}\n\n{+(1) Definitions. For purposes of this Section, the following terms shall have the following meanings:+}\n\n{+“Adults-Only Establishment.” An establishment that holds an active Adults-Only ESD Establishment License issued pursuant to Section 9-638(6).+}\n\n{+“Department.” The Department of Public Health.+}\n\n{+“Electronic Smoking Device” or “ESD.” Set forth in Section 9-631(1).+}\n\n{+(2) Sale of Electronic Smoking Devices with a Characterizing Flavor Restricted. Except at an Adults-Only Establishment, no person shall sell or offer for sale, or possess with intent to sell or offer for sale, any Electronic Smoking Device with a Characterizing Flavor, defined as a taste or aroma, other than the taste or aroma of tobacco, imparted either prior to or during use of an Electronic Smoking Device or of any byproduct produced by the Electronic Smoking Device, including, but not limited to, any taste or aroma relating to fruit, chocolate, vanilla, honey, candy, cocoa, dessert, alcoholic beverage, menthol, mint, wintergreen, herb, or spice; provided, however, that an Electronic Smoking Device shall not be determined to have a Characterizing Flavor solely because of the use of additives or flavorings or the provision of ingredient information.+}\n\n{+(3) Sale of Electronic Smoking Devices with Nicotine Salt Restricted. Except at an Adults-Only Establishment, no person shall sell or offer for sale, or possess with intent to sell or offer for sale, any Electronic Smoking Device with nicotine salt.+}\n\n{+(a) This Section 9-638(3) shall not apply to Electronic Smoking Devices that contain 20mg/ml or less of nicotine in any form.+}\n\n{+(4) Overriding Clause Restricting the Sale of All Electronic Smoking Devices to Adults-Only Establishments. If and only if Section 9-638(3) or (3)(a) is held by a court to be illegal, invalid, or unconstitutional, then this subparagraph (4) shall be effective. No person shall sell or offer for sale, or possess with intent to sell or offer for sale, any Electronic Smoking Device, except at an Adults-Only Establishment.+}\n\n{+(5) Except at an Adults-Only Establishment, no person shall sell or offer for sale, or possess with intent to sell or offer for sale, any Electronic Smoking Device, unless such Device or category of Devices has been approved by the Department as permitted for sale under this Section. The Department, by regulation, shall provide an expeditious approval process.+}\n\n{+(6) Adults-Only ESD Establishment License. The Department shall issue and renew an Adults-Only ESD Establishment License, which shall be issued and renewed annually on a calendar year basis, to an establishment that adequately demonstrates via application to the Department on a form developed by the Department that the establishment:+}\n\n{+(a) holds a valid Tobacco Retailer Permit issued pursuant to Section 9-631;+}\n\n{+(b) does not permit persons under 18 years of age, or persons of such other higher age who are legally prohibited from purchasing an Electronic Smoking Device in the Commonwealth of Pennsylvania as may be established by law, to enter any portion of the establishment, at any time of day;+}\n\n{+(c) has a formal, written employee training and compliance protocol for exclusion of persons whose entry is to be restricted in accordance with subsection (6)(b), including implementation of identification checks at entry; and+}\n\n{+(d) has cumulatively violated Sections 9-622 (Cigarettes and Tobacco Products) or 9-633 (Sale of Electronic Smoking Devices and Unapproved Nicotine Delivery Products) fewer than two (2) times in the immediately preceding twenty-four (24) month period.+}\n\n{+(7) Enforcement.+}\n\n{+(a) A violation of this Section shall be a Class III offense. Each day a violation continues shall constitute a separate offense. The amount required to be remitted in response to a notice of violation of this Section pursuant to § 1-112 shall be two hundred and fifty dollars ($250).+}\n\n{+(b) Any person applying for or renewing a Tobacco Retailer Permit pursuant to § 9-631 shall be denied such permit if the person has violated this Section 9-638 two or more times in the immediately preceding twenty-four (24) month period.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "7d3e1b3303fbcf07779c0a610011e69596abdb9b5868ef5cb62427966274a27b"
+}

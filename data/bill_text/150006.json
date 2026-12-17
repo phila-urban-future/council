@@ -1,0 +1,28 @@
+{
+ "file_number": "150006",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/12/2015",
+ "title": "Establishing parking regulations in the vicinity of: Fairmount avenue and 18th street; Melon street and 15th street; 4th street and Thompson street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2141908&GUID=4755B09B-DF99-4BBE-A4EE-97A60B066A23&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15000600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3677953&GUID=09AFA727-7BA9-4053-8F69-C074C3EC5A09"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of: Fairmount avenue and 18th street; Melon street and 15th street; 4th street and Thompson street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nFairmount avenue, both sides, 18th street to 19th street.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\nMonday to Friday\n\r\n\nExcept RPP#6/17\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nMelon street, north side, 15th street to Sydenham street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday to Sunday\n\r\n\nExcept RPP #6\n\r\n\n\r\n\nSECTION 3. The following parking regulation is hereby established:\n\r\n\n\r\n\n4th street, both sides, Thompson street to Girard avenue.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nMonday to Sunday\n\r\n\nExcept RPP #25\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "207fbb4a50bfba4e75dbfc4a51b0be44faecdffbb22b2360ac67aa4c5e4f5dbe"
+}

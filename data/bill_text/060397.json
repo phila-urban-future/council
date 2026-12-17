@@ -1,0 +1,34 @@
+{
+ "file_number": "060397",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by providing for height limits in districts zoned \"R-15,\" under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230470&GUID=DFCDF458-6727-461D-9EAF-52FE5688A146&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06039700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194661&GUID=74AE6730-8AAD-481D-B905-4BFC3FC148A7"
+  },
+  {
+   "name": "Bill No. 06039700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194662&GUID=D4891EDD-CF82-486E-BD04-F8C5E4AEB575"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Arial Narrow;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Arial Narrow;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\nspan.st6 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by providing for height limits in districts zoned R-15, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-200. RESIDENTIAL DISTRICTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-205.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nDISTRICT\n\r\n\nR-15\n\r\n\nR-16\n\r\n\nR-18\n\r\n\nR-19\n\r\n\nR-20\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nZONING REQUIREMENTS\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nBUILDING HEIGHT LIMIT (FT.)\n\r\n\n[No limit] {+250+}\n\r\n\nNo limit\n\r\n\n35 + add'l height 1\n\r\n\nsfd & dup: 35;\n\nmultiple dwel.: 50;\n\nothers: 35 + add'l height 1\n\r\n\n35 + add'l height 1\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3dfb5cb14a4d0ea1effaa486fd44698207df07deafb98b740afae559f5eb60e3"
+}

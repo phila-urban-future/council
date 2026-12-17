@@ -1,0 +1,34 @@
+{
+ "file_number": "040422",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2004",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by adding a new Section establishing a fee schedule for reinspections conducted by the Department of Licenses and Inspections for failure to comply with the provisions of Title 9; and amending Title 4, Subcode \"A,\" Section A-901.10, entitled \"Reinspection Fees,\" to amend the fee schedule for reinspections conducted by the Department of Licenses and Inspections for failure to comply with the provisions of certain technical codes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228148&GUID=32DAA9D0-5510-4C44-A56A-18BC7028A664&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04042201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195129&GUID=A6196919-0AE9-4D7E-AB2E-9BBFBF7F010D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-104",
+  "A-901"
+ ],
+ "sections_cited": [],
+ "n_additions": 22,
+ "n_deletions": 4,
+ "italic_runs": 28,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Section establishing a fee schedule for reinspections conducted by the Department of Licenses and Inspections for failure to comply with the provisions of Title 9; and amending Title 4, Subcode “A,” Section A-901.10, entitled “Reinspection Fees,” to amend the fee schedule for reinspections conducted by the Department of Licenses and Inspections for failure to comply with the provisions of certain technical codes; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\nCHAPTER 9-100. GENERAL PROVISIONS.\n\n* * *\n\n{+§9-104. Reinspection fees.+}\n\n{+(1) The Department is authorized to charge a fee, as follows, for all second and subsequent reinspections of business operations or activities regulated under this Title when, upon reinspection, the Department determines that operations or activities previously found not in compliance with a provision of this Title continue not to be in compliance:+}\n\n{+Second reinspection+} . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . {+$75.00+}\n\n{+Third reinspection+} . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . {+$150.00+}\n\n{+Fourth and subsequent reinspections+} . . . . . . . . . . . . . . . . . . . . {+$300.00+}\n\n{+(2) In addition to other penalties outlined in this Title, any person who fails to remit the required reinspection fee to the Department when requested, shall have his or her license or permit to conduct the business activity or operation suspended, and the business activity or operation shall cease until the payment of fees owed has been received by the Department.+}\n\n* * *\n\nSECTION 2. Title 4 of The Philadelphia Code is amended to read as follows:\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION\n\nAND OCCUPANCY CODE\n\n* * *\n\nCHAPTER 4-200. TEXT OF SUBCODES\n\nSUBCODE “A” (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\n* * *\n\nCHAPTER 9. FEES\n\nSECTION A-901.0 GENERAL\n\n* * *\n\nA-901.12 Inspection fee: The Department is authorized to charge inspection fees in accordance with Sections A-901.12.1 [and] {+through+} A-901.12.[2]{+3+}.\n\nA-901.12.1 Reinspection fee: The Department is authorized to charge a reinspection fee of [$50.00] {+$75.00+} for each additional inspection that is required as a result of the need to re-schedule a scheduled inspection for one or more of the following reasons, and the Department shall have the discretion to require that such fee be paid in advance of any re-inspection:\n\n1. The work is not constructed in accordance with the applicable code;\n\n2. The work is not ready for inspection;\n\n3. Access to the work to be inspected is not provided.\n\n{+A-901.12.2 Code violation reinspection fee: When, upon reinspection, the Department determines that work or a condition previously found not in compliance with a provision of the technical codes or regulations promulgated thereunder continues not to be in compliance, the Department is authorized to charge a further reinspection fee for all second and subsequent reinspections, as follows:+}\n\n{+Second reinspection+} . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . {+$75.00+}\n\n{+Third reinspection+} . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . {+$150.00+}\n\n{+Fourth and subsequent reinspections+} . . . . . . . . . . . . . . . . . {+$300.00+}\n\n{+A-901.12.2.1 License or Permit Suspension: In addition to other penalties provided for in this code, any person who fails to remit the required reinspection fee to the Department when requested, shall have his or her license or permit to conduct the business activity or operation suspended, and the business activity or operation shall cease until the payment of fees owed has been received by the Department.+}\n\nA-901.12.[2]{+3+} Overtime fee: An overtime fee of $50.00 per hour, with a minimum charge of four hours, shall be charged to any person requesting an inspection at any time other than normal working inspection hours.\n\n* * *\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "fcbd0b431067c688a5ced98aaf7a27fa1c7f6e60f1e296610a89566a98b08d6c"
+}

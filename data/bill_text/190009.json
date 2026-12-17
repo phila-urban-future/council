@@ -1,0 +1,32 @@
+{
+ "file_number": "190009",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/21/2019",
+ "title": "Establishing a no parking regulation on Ivy Hill Road in the vicinity of Mansfield Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3847150&GUID=D4C54838-E48D-435F-816C-0541EF0E9B3B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19000900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7007070&GUID=D41AEBEB-AB15-4279-8F14-2261BD591511"
+  },
+  {
+   "name": "CertifiedCopy19000900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7089356&GUID=A94A0A4B-E2AB-4EDA-96BA-2334F29BFA55"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no parking regulation on Ivy Hill Road in the vicinity of Mansfield Avenue.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. The following no parking regulation is hereby established:\n\nNO PARKING ANY TIME\n\nIvy Hill Road, between Mansfield Avenue and a point 315 feet northeastward thereof, southeast side.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "86a52b4a1155718316d9409c1edddd5452c4b23a3255b2742120a53857d79f5b"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "200178",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on the 800 block of E. Godfrey Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4345694&GUID=0704A2AF-BD40-41E7-8B86-9F808CCEBFF6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20017800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8154216&GUID=48AFDEB1-16E6-45E7-9EDC-541DAEE61C69"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on the 800 block of E. Godfrey Avenue, both sides.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of the 800 block of E. Godfrey Avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.",
+ "certified_version": "",
+ "sha256": "5ff3a9da897049ebde8044d9aacf7f12015fe2a3d79ce7990739c39847e1777f"
+}

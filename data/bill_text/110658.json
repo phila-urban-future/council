@@ -1,0 +1,28 @@
+{
+ "file_number": "110658",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation on Bainbridge street south side, 15th street to Broad street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235695&GUID=924A2DD3-7241-4FF9-B231-7A7DD5893E5C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11065800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202363&GUID=A3EDAD58-8E6C-43C2-8D4A-E2C9E70A1603"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Bainbridge street south side, 15th street to Broad street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\n\r\n\nBainbridge street south side, 15th street to Broad street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ea7e41a11f96d944eb653a8e4057e1bf21fb22bf72d429f2e684ec94d7f53467"
+}

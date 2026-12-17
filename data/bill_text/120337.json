@@ -1,0 +1,30 @@
+{
+ "file_number": "120337",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code (\"Service and Other Businesses\") to provide for a requirement that convenience stores provide receipts to minors, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236313&GUID=64E45B9F-B78D-44EA-A65F-3321FC52B1F2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12033700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202763&GUID=23DD5242-496C-4F33-85BB-5D6ADBFD90DA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-633"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-600 of The Philadelphia Code (Service and Other Businesses) to provide for a requirement that convenience stores provide receipts to minors, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended by adding a new Section as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 9-633. Convenience Store Receipts.+}\n\r\n\n\r\n\n{+(1) Definitions.+}\n\r\n\n\r\n\n{+Convenience Store. Either of the following:+}\n\r\n\n\r\n\n{+(i) Any store that is primarily engaged in the retail sale of a limited line of goods that includes, but is not limited to, milk, bread, soda, and snacks.+}\n\r\n\n\r\n\n{+(ii) Any store that sells automotive fuel, and also engages in the retail sale of a limited line of goods that includes, but is not limited to, milk, bread, soda, and snacks.+}\n\r\n\n\r\n\n{+Minor. Any person under the age of 18 years.+}\n\r\n\n\r\n\n{+(2) Receipts required. No Convenience Store shall make any sale to a Minor unless the Convenience Store provides a receipt to the Minor at the time of the sale. Such receipt shall, at a minimum, clearly set forth the following: the name and address of the Convenience Store, the date of sale, the quantity and cost of each item purchased, any applicable tax, and the total amount paid.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2d27c0f20ea8a9e9b7edb178ca34f6d179c9076a1f03d814031ba5edbb403435"
+}

@@ -1,0 +1,37 @@
+{
+ "file_number": "220245",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Amending Chapter 12-900 of The Philadelphia Code, entitled “Parking Regulations and Penalties,” by regulating on-street parking of unpermitted semitrailers and truck tractors, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5528167&GUID=6A6608C0-7E57-49E6-9EE6-0DD8C0FF367C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 22024501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10981793&GUID=2D18D995-722D-43DF-BBD2-D8D29984B63E"
+  },
+  {
+   "name": "CertifiedCopy22024501",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11247622&GUID=4E9AA891-C30B-4251-A3FA-CBEA1134473B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-919"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 1,
+ "markup": "Title\n\nAmending Chapter 12-900 of The Philadelphia Code, entitled “Parking Regulations and Penalties,” by regulating on-street parking of unpermitted semitrailers and truck tractors, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Chapter 12-900 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES.\n\n* * *\n\n§ 12-919. On-Street Parking of Boats, Motor Homes, Truck Campers{+, Semitrailers, Truck Tractors,+} and Vending Carts.\n\n(1) Definitions. In this Section, the following definitions shall apply:\n\n(a) Block. An area of land bounded by streets which are confirmed on the City Plan and legally open.\n\n(b) Motor Home. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(c) Truck Camper. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n{+(d) Semitrailer. As defined in the Vehicle Code at 75 Pa. C.S. § 102.+}\n\n{+(e) Truck Tractor. As defined in the Vehicle Code at 75 Pa. C.S. § 102.+}\n\n(2) Prohibited Conduct.\n\n{+(a)+} No person shall park a boat, motor home, truck camper or vending cart for more than fifteen (15) days in any on-street parking space located on a single block of any street or highway. Any boat, motor home, truck camper or vending cart parked in an on-street parking space shall be on wheels and readily movable.\n\n{+(b) No person shall park a semitrailer or truck tractor on a single block of any residential street.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________\n\nExplanation:\n\n[-Strikethrough-] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "8195bcf1288b1bd45700e8354332667a9aeae8083337adf333b80a841a658cca"
+}

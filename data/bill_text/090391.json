@@ -1,0 +1,30 @@
+{
+ "file_number": "090391",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Amending Chapter 12-3000 of The Philadelphia Code, entitled \"Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations,\" by authorizing the installation of red light enforcement systems at the intersection of Aramingo Avenue at York Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233577&GUID=9D7CEF93-F8E0-4E8F-B1A9-2D199AE66DFD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09039100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198146&GUID=B74FF060-7859-494A-B87F-25A2AB228277"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3005"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-3000 of The Philadelphia Code, entitled Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations, by authorizing the installation of red light enforcement systems at the intersection of Aramingo Avenue at York Street, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-3000 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-3000. USE OF AN AUTOMATED RED LIGHT ENFORCEMENT SYSTEM TO PREVENT RED LIGHT VIOLATIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-3005. Intersections At Which This Chapter Applies.\n\r\n\n\r\n\n(1) Automated red light enforcement systems that are approved by the Pennsylvania Department of Transportation may be used to enforce this Chapter only at the following intersections, and as this list may be amended from time to time by ordinance, subject to the designation of such intersections by agreement of the System Administrator and the Pennsylvania Secretary of Transportation:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(u) Aramingo Avenue at York Street+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2a8404c33162f693e6ad8fea672d2f5aa3abe9ec1a38031c7c7f519736730318"
+}

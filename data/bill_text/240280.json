@@ -1,0 +1,34 @@
+{
+ "file_number": "240280",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2024",
+ "title": "Amending Chapter 10-2200 of the Philadelphia Code entitled “Hate Crimes,” to expand the scope of qualifying crimes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6633419&GUID=0A163DD4-8E2D-4F7E-9F35-52A0397A11F0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24028000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12853130&GUID=BCE82B10-C7EE-4C17-985F-2CDA66045A22"
+  },
+  {
+   "name": "CertifiedCopy24028000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13284765&GUID=225990C8-9C2D-4C4E-AEE6-F70816B8D4B7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-2201"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-2200 of the Philadelphia Code entitled “Hate Crimes,” to expand the scope of qualifying crimes, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-2200 of the Philadelphia Code is hereby amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\n* * *\n\nCHAPTER 10-2200. HATE CRIMES\n\n* * *\n\n§ 10-2201. Definitions.\n\n(1) Hate crime{+.+} Commission of an offense under Title 18, Chapter 25 (relating to criminal homicide), Chapter 27 (relating to assault), Chapter 29 (relating to kidnapping), Chapter 31 (relating to sexual offenses), Chapter 33 (relating to arson, criminal mischief and other property destruction), Chapter 35 (relating to burglary and other criminal intrusion), Chapter 37 (relating to robbery), Chapter 39 (relating to theft and related offenses), or Chapter 41 (relating to forgery and fraudulent practices) of the Pennsylvania Crimes Code, or Title 35, Section 5310(a) (relating to misuse of the 911 emergency response system), against an individual or group of [individuals or] {+individuals,+} the property of an individual or group, {+or the business of an individual or group of individuals+} accompanied by malicious intent as defined in subsection (2) hereof.\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "1da6ef76308b6d0598abb15954585d6a1d8b8d50839dc518459657f1c6aabc23"
+}

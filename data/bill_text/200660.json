@@ -1,0 +1,28 @@
+{
+ "file_number": "200660",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2020",
+ "title": "Establishing a no truck park regulation on Henry Avenue, both sides, from Allegheny Avenue to Abbotsford Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4700022&GUID=39F243CE-A95A-4FB6-8FBB-DCF58B3166CA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20066000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9079434&GUID=F23F677C-966E-4AF9-A13E-2AAB23054EA2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck park regulation on Henry Avenue, both sides, from Allegheny Avenue to Abbotsford Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following No Truck Parking Anytime Regulation is hereby established:\n\nNo Truck Parking Anytime\n\n-Henry Avenue, both sides, from Allegheny Avenue to Abbotsford Avenue\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cd77bb6e2c86c72e549c4a880be4cfe33f7c67a3a005d88111e2b58f32ce486f"
+}

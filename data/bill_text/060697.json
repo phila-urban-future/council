@@ -1,0 +1,33 @@
+{
+ "file_number": "060697",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 5th Street, Jefferson Street, Orkney Street and Master Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230770&GUID=CDAA21BD-FCD1-4A28-AA08-1D2C544B7A78&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 06069701, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195840&GUID=0DB90EF0-85F4-4A39-9F7A-9A689FBCB030"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1708"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, relating to \"Zoning and Planning,\" by amending Chapter 14-1700, entitled “Administration and Enforcement,” by amending Section 14-1708, entitled \"Procedure for Enactment of Ordinances,” under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code, relating to \"Zoning and Planning,” is hereby amended by amending Chapter 14-1700, entitled “Administration and Enforcement,” by amending Section 14-1708, entitled \"Procedure for Enactment of Ordinances” as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-1700. ADMINISTRATION AND ENFORCEMENT.\n\n* * *\n\n§14-1708. Procedure for Enactment of Ordinances.\n\n(1) The procedure to be followed in enacting ordinances which deal with zoning classifications, reclassifications, conditions, restrictions, and any other zoning matter, shall and need only conform in every respect to the procedure for the enactment of all other ordinances of the City as prescribed in the Home Rule Charter, except that not less than 15 days' notice shall be given of public hearings on all zoning ordinances [; provided, that any]. {+Notice of a public hearing, having been completed by the City Planning Commission, shall be posted by the party-at-interest on each street frontage of the premises with which the proposed zoning ordinance is concerned, for at least 15 days immediately prior to and including the day of the hearing before the Council. Such notice shall be conspicuously displayed and shall be clearly visible to the public, shall be on the forms provided by the Chief Clerk of Council and shall contain, in legible print, all the information therein required, including, but not limited to, the name and address of the party at interest and the date, time and location of the public hearing. Such posted notices shall be properly removed by the party-at-interest after the day of the hearing. Any+} additional requirements relating to the enactment of zoning ordinances prescribed in the Charter shall also be complied with.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d8f3b549339b6600aeab3f2bc1a9e14c8a8b8f41d7fd106fe599ab1c32783b0f"
+}

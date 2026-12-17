@@ -1,0 +1,32 @@
+{
+ "file_number": "210866",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Adding new subsections to Sections 12-102, 12-906.2, and 12-914 of The Philadelphia Code, allowing for the establishment of programs, by regulation, for use of loading zone parking spaces and metered parking spaces in innovative ways, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5198741&GUID=FDF7ADE7-C741-4561-B678-A4DE05F80051&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21086600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9933579&GUID=314611CD-48B2-44EE-A11D-E46446DE09C0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-102",
+  "12-906",
+  "12-914"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAdding new subsections to Sections 12-102, 12-906.2, and 12-914 of The Philadelphia Code, allowing for the establishment of programs, by regulation, for use of loading zone parking spaces and metered parking spaces in innovative ways, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: Section 12-102(6.1) is added to Title 12 of The Philadelphia Code as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-100. GENERAL PROVISIONS\n\n* * *\n\n{+§ 12-102(6.1) Dynamic Parking Pricing. The real-time adjustment of on-street parking pricing dependent on demand and supply.+}\n\n* * *\n\nSECTION 2: Section 12-906.2 is added to Title 12 of The Philadelphia Code as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\n* * *\n\n{+§ 12-906.2. Experimental Loading Zone Regulations.+}\n\n{+(1) The Department is authorized to establish by regulation, for renewable periods of up to one year, experimental rules for the use of any parking space designated as a “loading zone” in specialized ways, including with systems for payment for priority use and other means useful to facilitate optimal use of such parking spaces.+}\n\n* * *\n\nSECTION 3: Section 12-914(3) is added to Title 12 of The Philadelphia Code as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\n{+§ 12-914(3). Dynamic Parking Pricing Regulations.+}\n\n{+(1) The Department is authorized to establish by regulation, for renewable periods of up to one year, rules for the use of Dynamic Parking Pricing in any parking areas served by a Parking Meter.+}\n\n* * *\n\nSECTION 4: This Ordinance is effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3b8f65598e57c64c804a470e831a8e2b4bb2b534a563f032ceb51e810f05c1b2"
+}

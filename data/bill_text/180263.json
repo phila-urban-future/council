@@ -1,0 +1,32 @@
+{
+ "file_number": "180263",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled \"Bicycle Lanes,\" by authorizing the Department of Streets to designate bicycle lanes, in both directions, on Lansdowne Drive and South Concourse Drive from Sweet Briar Drive to 41st Street Drive in Fairmount Park and authorizing the removal of parking, pursuant to Section 12-203, on both Lansdowne Drive and South Concourse Drive, in the same limits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3458730&GUID=E762CB84-E1F6-41CC-9C50-BC6D80C909DD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18026300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6236226&GUID=7A86948F-8541-4A04-A204-6B6246065723"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Bicycle Lanes,” by authorizing the Department of Streets to designate bicycle lanes, in both directions, on Lansdowne Drive and South Concourse Drive from Sweet Briar Drive to 41st Street Drive in Fairmount Park and authorizing the removal of parking, pursuant to Section 12-203, on both Lansdowne Drive and South Concourse Drive, in the same limits, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-700. BICYCLE LANES.\n\n§ 12-701. Designation of Bicycle Lanes.\n\n(1) A bicycle lane that requires the removal of a parking lane, a travel lane, or both, may be designated upon a street only when authorized by subsection (2) of this Section.\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Lansdowne Drive, from Sweet Briar Drive to South Concourse Drive: One bicycle lane in each direction and the removal of parking on both sides of the roadway.+}\n\n{+(*) South Concourse Drive, from Lansdowne Drive to 41st Street Drive: One bicycle lane in each direction and the removal of parking on both sides of the roadway.+}\n\nSECTION 2. The following no parking regulations are hereby established, pursuant to Section 12-203:\n\nNO PARKING ANYTIME\n\nLansdowne Drive, from Sweet Briar Drive to South Concourse Drive, both sides.\n\nNO PARKING ANYTIME\n\nSouth Concourse Drive, from Lansdowne Drive to 41st Street Drive, both sides.\n\nSECTION 3. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6815e96209bf0c2791333110fe6f780e56b08bf247506f57c08169de96ef547d"
+}

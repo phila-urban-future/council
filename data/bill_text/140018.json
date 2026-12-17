@@ -1,0 +1,30 @@
+{
+ "file_number": "140018",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/24/2014",
+ "title": "Authorizing and directing the changing of the name of Wishart Street, from Seventeenth Street westwardly and northwestwardly to Allegheny Avenue, to Lippincott Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1638672&GUID=98D98B51-F62E-4C3C-96B0-CB104AA9CAE1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14001800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3072170&GUID=FCBC6D8B-C3B4-48B0-A241-584E3C3165E4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAuthorizing and directing the changing of the name of Wishart Street, from Seventeenth Street westwardly and northwestwardly to Allegheny Avenue, to Lippincott Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-304 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized and directed to change the name of Wishart Street, from Seventeenth Street westwardly and northwestwardly to Allegheny Avenue, to Lippincott Street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "42e7cf0e983f4d0616fbc021bc88149186730d27268a97621bf1207b8f4a15a9"
+}

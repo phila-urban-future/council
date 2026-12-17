@@ -1,0 +1,30 @@
+{
+ "file_number": "170400",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2017",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled \"Designation of Bicycle Lanes,\" by authorizing the Department of Streets to designate a buffered bicycle lane, in the eastbound direction, on Chestnut Street from South 45th Street to South 34th Street, and to remove a travel lane on Chestnut Street in the same limits, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3035685&GUID=F5A2B896-DD68-436F-9F23-0BBF206DD23B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17040000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5318449&GUID=9F81A79B-FFE2-47EF-BE6E-BA5A5CA75CAD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” by authorizing the Department of Streets to designate a buffered bicycle lane, in the eastbound direction, on Chestnut Street from South 45th Street to South 34th Street, and to remove a travel lane on Chestnut Street in the same limits, under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(c) Chestnut Street, eastbound, from South 45th Street to South 34th Street, and the removal of a travel lane in the same portion of Chestnut Street.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect on June 1, 2017.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d55c44be0ee1f3c57f9978e7cb6758f4ecaa1333852f27fed2b802733019d6d4"
+}

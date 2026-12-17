@@ -1,0 +1,30 @@
+{
+ "file_number": "110439",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Section 9-213 of the Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location on the sidewalk of the north side of Diamond Street from 33rd Street for 200 feet west.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235476&GUID=DE2028E1-D42E-432F-9412-A7DF9540C7BC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11043900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202145&GUID=16ABFFB8-48C3-4430-8EA0-102CC3975174"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of the Philadelphia Code, entitled Farmers' Markets, by adding a permissible location on the sidewalk of the north side of Diamond Street from 33rd Street for 200 feet west.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nPermissible Locations:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) The sidewalk of the north side of Diamond Street from 33rd Street for 200 feet west.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7a023cded3d5d132f308f509ce18698c761093d09ee423aab7350270e5679360"
+}

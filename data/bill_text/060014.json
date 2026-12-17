@@ -1,0 +1,37 @@
+{
+ "file_number": "060014",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/25/2006",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by adding a new exception from the definition of \"Receipts\" under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230087&GUID=B6559D85-D965-467B-886F-2C177D1DE54D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 06001401, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194627&GUID=2C445450-2944-4822-95A0-703F5256686A"
+  },
+  {
+   "name": "CertifiedCopy06001401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194760&GUID=1170A8D2-DE8E-48C3-8B88-E6D18E125CA0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2601"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by adding a new exception from the definition of Receipts under certain terms and conditions.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HERBY ORDAINS:+}\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n* * *\n\r\n\n§19-2601 Definitions.\n\r\n\n* * *\n\r\n\n{+Receipts.+} Cash, credits, property of any kind or nature, received from conducting any business or by reason of any sale made, including resales of goods, wares or merchandise taken by a dealer as a trade-in or as part payment for other goods, wares or merchandise or services rendered or commercial or business transactions, without deduction there from on account of the cost of property sold, materials used, labor, service or other cost, interest or discount paid or any other expense. For the purpose of determining receipts from the business of insurance, such receipts shall mean those from premiums received from risks within the city of the first class, whether by mutual or stock companies, domestic or foreign, without any deductions there from for any cost or expenses whatsoever; except, premiums shall not include return premiums, dividends paid or credited to policyholders, if such dividends are in the nature of an adjustment of the premiums charged, and premiums received for reinsurance. Receipts from a person engaged in the business of insurance shall also include receipts from rental real estate situated in cities of the first class, but shall not include interest, dividend and capital gain receipts. Nothing in this definition shall preclude the taxation of other nonpremium business receipts of persons engaged in the business of insurance. Receipts of any business shall exclude:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(12) Beginning with the tax year 2006 and thereafter, receipts, or portion of receipts, attributable to the bona fide delivery of goods, wares or merchandise by persons engaged in bookbinding, which shall mean any business categorized as tradebinding (NAIC 323121) under the North American Industry Classification System, 2002 (\"NAIC\") codes established by the Office of Management and Budget, Executive Office of the President, to a location regularly maintained by the other party to the transaction outside the limits of the city of the first class, and not for the purpose of evading or avoiding payment of the tax, or anyportion thereof, imposed under this chapter.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall become effective for tax year 2006.\n\r\n\n\r\n\nEnd\n\r\n\n2 PHDATA 1334659_1",
+ "certified_version": "",
+ "sha256": "9d3e9e7bac05378e807ec099906edb0bffd455c8e067db5a56be8a7d29ee7635"
+}

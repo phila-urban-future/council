@@ -1,0 +1,31 @@
+{
+ "file_number": "000120-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/27/2000",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 980897) approved January 5, 1999, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 307 by relocating a portion of the northerly curb line of Clover street between Twelfth street and Camac street and relocating a portion of the southerly curb line of Market street between Twelfth street and Thirteenth street, under certain terms and conditions,\" by extending the period for compliance with the authorization conditions therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224557&GUID=2CCCE7C2-71C4-49AA-9F93-F8A0E28178EB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy000120-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198210&GUID=715E78B3-D7FE-4A40-9D52-8AFF7EDAD8F0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 980897) approved January 5, 1999, entitled An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 307 by relocating a portion of the northerly curb line of Clover street between Twelfth street and Camac street and relocating a portion of the southerly curb line of Market street between Twelfth street and Thirteenth street, under certain terms and conditions, by extending the period for compliance with the authorization conditions therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 980897) approved January 5, 1999 is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements [within one (1) year from the date this Ordinance becomes law] {+by March 31, 2001.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the costs thereof, is paid into the City Treasury within sixty (60) days after this Ordinance becomes law.\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f48eb545ab37549ec5e7df8dba7aed84a96e0b522accf0824f9acb0563283a26"
+}

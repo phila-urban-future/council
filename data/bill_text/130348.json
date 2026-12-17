@@ -1,0 +1,30 @@
+{
+ "file_number": "130348",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing and directing the revision of curb lines and grades on a portion of City Plan No. 119 by relocating the easterly curb line of Hutchinson Street approximately six feet eastwardly, between Thompson Street and Girard Avenue and increasing the width of the cartway to twenty-six feet, and by regulating the direction of traffic on Hutchinson Street, between Thompson Street and Girard Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1423795&GUID=016B2253-A2F0-453A-BAA1-795BB32612CC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13034800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2499857&GUID=BBA035DB-B89D-4121-85B9-D88E993B3869"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-404"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing and directing the revision of curb lines and grades on a portion of City Plan No. 119 by relocating the easterly curb line of Hutchinson Street approximately six feet eastwardly, between Thompson Street and Girard Avenue and increasing the width of the cartway to twenty-six feet, and by regulating the direction of traffic on Hutchinson Street, between Thompson Street and Girard Avenue, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-404 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is authorized and directed to revise the curb lines and grades on a portion of City Plan No. 119 by relocating the easterly curb line of Hutchinson Street approximately six feet eastwardly between Thompson Street and Girard Avenue and thereby increasing the width of the cartway to twenty-six feet.\n\r\n\n\r\n\nSECTION 2. The following one way regulation is hereby terminated:\n\r\n\n\r\n\nHutchinson Street from Girard Avenue to Thompson Street, southbound.\n\r\n\n\r\n\nSECTION 3. The following two way regulation is hereby established:\n\r\n\n\r\n\nHutchinson Street from Girard Avenue to Thompson Street.\n\r\n\n\r\n\nSECTION 4. This Ordinance shall become effective immediately.\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n\r\n\n\r\n\n132591.00411/12303226v.2",
+ "certified_version": "",
+ "sha256": "73472ee95410a404e296d2b56bb5fff333ed398c8b739ee8f0c833df31ff4d84"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "090020",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/2/2009",
+ "title": "Establishing a parking regulation on Federal street, both sides, 12th street to 13th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233206&GUID=5D54543E-E352-49C0-B6CA-80C2142C56EA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09002000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197889&GUID=E5AFAD50-5FAB-4101-9EAD-651E903E44A8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Federal street, both sides, 12th street to 13th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour parking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nFederal street, both sides, 12th street to 13th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "56c2b8040e63b3964cc5208c8b8710bde11842068ade142b90cebe017ac0fda3"
+}

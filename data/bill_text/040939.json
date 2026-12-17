@@ -1,0 +1,28 @@
+{
+ "file_number": "040939",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Franklin Town Boulevard and Woods Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228665&GUID=301E86C7-B3CC-4F10-888B-0C2C06F464F8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04093900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194945&GUID=83892F00-4064-4F9A-8D0A-68DF5CD98C75"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Franklin Town Boulevard and Woods Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Franklin Town Boulevard and Woods Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ca092a75108ba4d402d7e194176c545eb16f37e6ecf37b40c3ac645a968a0335"
+}

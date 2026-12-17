@@ -1,0 +1,37 @@
+{
+ "file_number": "260461",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Section 9-208 of The Philadelphia Code, entitled “Sidewalk Cafés,” to authorize additional locations for sidewalk cafés, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8006952&GUID=A37BC0D9-A609-49CE-BCF4-8D4FE2508C59&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26046100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15471716&GUID=9F0F2012-A59E-47E1-8813-DF9E8E6A6555"
+  },
+  {
+   "name": "CertifiedCopy26046100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651784&GUID=625A905E-A7C3-4FAA-BAF2-677FC3923118"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-208"
+ ],
+ "sections_cited": [
+  "14-503",
+  "9-205"
+ ],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-208 of The Philadelphia Code, entitled “Sidewalk Cafés,” to authorize additional locations for sidewalk cafés, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Section 9-208 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-208. Sidewalk Cafés.\n\n* * *\n\n(2) Location. Notwithstanding any provision of Section 9-205, a sidewalk café may be [maintained] {+maintained: * * *+}\n\n{+(*) within the area bounded by the east side of Trenton Avenue, the southern side of the Conrail Railroad lines, the west side of Richmond street, the north side of Cumberland street, the east side of Thompson street, the north side of East Huntingdon street, the west side of Moyer street, the west side of Almond street, the south side of Cumberland street, the west side of Aramingo avenue, and the north side of York street; (*) within the geographic boundaries of the East Falls Neighborhood Commercial Area Overlay District, as defined in §14-503(2);+} and {+(*)+} within the geographic boundaries of the following Special Services and Business Improvement Districts:\n\n(a) Manayunk Special Services District;\n\nsubject to license approval and provided that the conditions of this Section are complied with.\n\nSECTION 2. This Ordinance shall take effect immediately.",
+ "certified_version": "0",
+ "sha256": "545ccfa157741f099dfcc379d688e72858eb3dffb3aa52366e29208bd30dbd4e"
+}

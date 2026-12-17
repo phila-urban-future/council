@@ -1,0 +1,30 @@
+{
+ "file_number": "080489",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2008",
+ "title": "Authorizing the paving of Health Sciences Drive from Civic Center Boulevard to Convention Avenue, East Service Drive from Civic Center Boulevard to Health Sciences Drive, and West Service Drive from Civic Center Boulevard to Health Sciences Drive, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232704&GUID=900AB66F-CBBD-4169-A28C-071F8A21650A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08048900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197395&GUID=EAEED904-3651-427D-A420-B6E880116D77"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Health Sciences Drive from Civic Center Boulevard to Convention Avenue, East Service Drive from Civic Center Boulevard to Health Sciences Drive, and West Service Drive from Civic Center Boulevard to Health Sciences Drive, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Health Sciences Drive from Civic Center Boulevard to Convention Avenue, East Service Drive from Civic Center Boulevard to Health Sciences Drive, and West Service Drive from Civic Center Boulevard to Health Sciences Drive.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the Trustees of the University of Pennsylvania and the Children's Hospital of Philadelphia (the Parties in Interest) shall file an agreement and bond with corporate surety, satisfactory to the City Solicitor and in an amount determined by the Department of Streets, to cover the cost of the work required to completely pave the portions of Health Sciences Drive, East Service Drive, and West Service Drive referenced in Section 1 at their sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the costs thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "031767a654db0235e72db871332f2d31936e56fa584be065127590d36ac5cf63"
+}

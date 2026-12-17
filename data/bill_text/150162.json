@@ -1,0 +1,35 @@
+{
+ "file_number": "150162",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2016-2021 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2237839&GUID=2E963AB6-DDF4-4ADC-908B-858A842FC0DE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "150162 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3824364&GUID=47C8F35E-1EC2-4819-B926-9943A4C7C2B7"
+  },
+  {
+   "name": "CertifiedCopy15016201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3839156&GUID=2593B364-21F0-49A8-B726-1B9548D10B57"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo adopt a Capital Program for the six Fiscal Years 2016-2021 inclusive.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A Capital Program for the six Fiscal Years 2016 to 2021, inclusive, totaling eight billion nine hundred sixty-four million eight hundred forty-seven thousand (8,964,847,000) dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "42822fd1d064379ef8eb02a4447d6ac792389668d79e4d5a48e22249b9b43f20"
+}

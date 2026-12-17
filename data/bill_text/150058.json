@@ -1,0 +1,28 @@
+{
+ "file_number": "150058",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2015",
+ "title": "Establishing parking regulations in the vicinity of: Camac street, both sides, Chew avenue to Olney avenue; Church lane, east side, Ogontz avenue to Limekiln pike; Westmoreland street, both sides, 16th street to 17th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2160811&GUID=06F3B721-FD9F-47B3-A7C8-080D9006020B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15005800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4113649&GUID=02209671-A564-44C3-ACDB-37E35A9DBC06"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of: Camac street, both sides, Chew avenue to Olney avenue; Church lane, east side, Ogontz avenue to Limekiln pike; Westmoreland street, both sides, 16th street to 17th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nCamac street, both sides, Chew avenue to Olney avenue.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept #11\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nChurch lane, east side, Ogontz avenue to Limekiln pike.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept #14\n\r\n\n\r\n\nSECTION 3. The following parking regulation is hereby established:\n\r\n\n\r\n\nWestmoreland street, both sides, 16th street to 17th street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept #16\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cc6b0aba93386c6ed2062d77a3b6e3dcaedbe922dfb01524d59b5a10d9dbff50"
+}

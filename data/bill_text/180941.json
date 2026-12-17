@@ -1,0 +1,32 @@
+{
+ "file_number": "180941",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2018",
+ "title": "Establishing parking regulations in the vicinity of: 45th street and Spruce street; Cedar avenue and 47th street; 34th street and Brandywine street; Farragut street and Walnut street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3710541&GUID=540B5412-B7AB-4CA4-89AF-9ABD53AAF179&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18094100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6701886&GUID=9D0916A1-BA04-49EF-8D3B-4917C81AAC5C"
+  },
+  {
+   "name": "CertifiedCopy18094100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6973035&GUID=BBD6BECD-49F7-416F-A5B5-439B24197E6C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: 45th street and Spruce street; Cedar avenue and 47th street; 34th street and Brandywine street; Farragut street and Walnut street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\n45th street, east side, Spruce street to Locust street.\n\nTwo_Hour Parking\n\n8:00 A.M. to 10:30 P.M.\n\nMonday - Friday\n\nExcept RPP#2\n\nSECTION 2. The following parking regulation is hereby established:\n\nCedar avenue, both sides, 47th street to 48th street.\n\nTwo_Hour Parking\n\n8:00 A.M. to 10:00 P.M.\n\nMonday - Friday\n\nExcept RPP #2\n\nSECTION 3. The following parking regulation is hereby established:\n\n34th street, west side, Brandywine street to Spring Garden street.\n\nTwo_Hour Parking\n\n8:00 AM to 6:30 PM\n\nMonday - Friday\n\nExcept RPP #3\n\nSECTION 4. The following parking regulation is hereby established:\n\nFarragut street, both sides, Walnut street to Locust street.\n\nTwo_Hour Parking\n\n8:00 AM to 10:00 PM\n\nMonday - Friday\n\nExcept RPP #2\n\nEnd",
+ "certified_version": "0",
+ "sha256": "68ab6ee2cdebda0793fa3c1819bdab0b73f281b874203d19cdd667fc1840f0ed"
+}

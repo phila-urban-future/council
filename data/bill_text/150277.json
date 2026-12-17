@@ -1,0 +1,28 @@
+{
+ "file_number": "150277",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/14/2015",
+ "title": "Establishing parking regulations in the vicinity of 57th Street and Lansdowne Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259788&GUID=A7A7A749-5F8F-410B-A0A6-C0E7E9A65C45&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15027700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3800405&GUID=F84DD559-4FDC-42F8-9812-DAE5AB5CC7DC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of 57th Street and Lansdowne Avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n57th Street, both sides, Lansdowne Avenue - Media Street\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n6:00 P.M. to Midnight\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP #3\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately after it becomes law.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1c3a8695c43b747b045314ef539f53b1f29c01dc99511d47b853084374dc3645"
+}

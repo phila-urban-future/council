@@ -1,0 +1,28 @@
+{
+ "file_number": "010315",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2001",
+ "title": "Establishing a parking regulation on Fairmount avenue, south side, Third street to Fourth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225570&GUID=33E2D915-B6CE-4F3D-A706-424A1523FCD5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01031500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198491&GUID=8E1A9BC6-204E-4BDC-B6AF-649F93B5102D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Fairmount avenue, south side, Third street to Fourth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to Midnight\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nFairmount avenue, south side, Third street to Fourth street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "34bc0b6196b425a8db584bcdfdac1ce3f022e69dfdddad33121d09c33f97ea2e"
+}

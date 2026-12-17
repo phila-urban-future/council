@@ -1,0 +1,37 @@
+{
+ "file_number": "150531",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Authorizing the Director of Commerce to enter into Use and Lease Agreements between the City and each of the airlines servicing Philadelphia International Airport, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2352189&GUID=F9DDBAF3-5896-4DE1-BA91-A765D0BCCD38&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "150531 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3824077&GUID=B75091D5-83C2-4177-8CE6-3DFE1015CD47"
+  },
+  {
+   "name": "CertifiedCopy15053101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3840401&GUID=0B381015-CE7F-4607-906D-812C8351B1EF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "18-201"
+ ],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Director of Commerce to enter into Use and Lease Agreements between the City and each of the airlines servicing Philadelphia International Airport, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, The City of Philadelphia and certain airlines providing regularly scheduled service to Philadelphia International Airport desire to enter into Agreements memorializing their respective rights and responsibilities and to establish a methodology for the rates and charges imposed at the Airport; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Department of Commerce, on behalf of the City of Philadelphia, is hereby authorized to enter into and execute a certain Use & Lease Agreement (Agreement) in substantially the form of Exhibit A hereto with each Airline providing regular scheduled service to Philadelphia International Airport, or which shall in the future provide such regularly scheduled service, that agrees to meet the terms and conditions contained therein.\n\r\n\n\r\n\nSECTION 2. The Airlines shall have the use and occupancy of the space as set forth in the Exhibits to the Agreement and the Airlines shall pay the rents, rates, charges, for such space and at such times, in accordance with the formulae and in the manner set forth in the Agreement.\n\r\n\n\r\n\nSECTION 3. The requirements of Philadelphia Code Section 18-201(8) are deemed to be satisfied fully by the inclusion of Section 16.16 in the Agreement, and no additional language regarding the subject of Philadelphia Code Section 18-201(8) need be included in such Agreement.\n\r\n\n\r\n\nSECTION 4. The Department of Commerce is authorized to takes all further actions as may be necessary in order to accomplish the intent and purposed of this Ordinance.\n\r\n\n\r\n\nSECTION 5. The City Solicitor is hereby authorized to include in the Agreement such other terms and provisions as she shall deem necessary or appropriate to protect the interests of the City.\n\r\n\n\r\n\nSECTION 6. The Chief Clerk of City Council shall keep on file the document referred to as Exhibit A and shall make it available for inspection by the public during regular office hours.\n\r\n\n\r\n\n\r\n\n[Note: Exhibits to this Bill are on file in the Office of the Chief Clerk.]\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7db8fd24d8e5ea93e755f1ea9bb375afc96fcff11003f2e61f35640b2d17cc11"
+}

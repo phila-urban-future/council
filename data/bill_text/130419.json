@@ -1,0 +1,28 @@
+{
+ "file_number": "130419",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing an amendment of the Philadelphia Facilities Management Corporation Agreement to increase the annual payment by the Philadelphia Gas Works to the City, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1429415&GUID=DDD84811-7530-4BE0-B597-CDA2DC158371&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13041900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2513482&GUID=426A8B81-E981-4D28-ABE5-3EF13557F341"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 2,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing an amendment of the Philadelphia Facilities Management Corporation Agreement to increase the annual payment by the Philadelphia Gas Works to the City, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. City Council hereby authorizes the amendment of that certain Agreement Between The City of Philadelphia and the Philadelphia Facilities Management Corporation for the Management and Operation of the Philadelphia Gas Works, originally dated December 29, 1972, authorized pursuant to an Ordinance of City Council, approved December 29, 1972 (Bill No. 455), as amended, as follows:\n\r\n\n\r\n\nTo revise Section VII (Gas Rates) to read as follows, with new text in bold and deleted text stricken through:\n\r\n\nSECTION VII\n\r\n\n\r\n\n{+Gas Rates+}\n\r\n\n\r\n\n1. The Gas Commission shall fix and regulate rates and charges for supplying gas to customers, other than the City and the Board of Education, without further authorization of City Council, which (together with revenues for gas supplied to the City and to the Board of Education and other revenues of the Gas Works qualifying as project revenues as such term is defined in Section 2 of The First Class City Revenue Bond Act) will, in each fiscal year produce revenues, at a minimum:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) Sufficient also (together with the excess on a cumulative basis of internally generated funds available for the purposes set forth below in this subparagraph (b) of prior years beginning after June 30, 1974, to the extent that such excess shall not have been applied to such purposes and shall be available for the payment of general expenses of such fiscal year and, subject and subordinate to the payment or provision for payment of all operation and maintenance costs and all sinking fund and sinking fund reserve requirements as set forth in subparagraph (a) of this subsection 1., together with the excess funds provided by revenues of such fiscal year not required for such purposes):\n\r\n\n\r\n\n(i) To make base payments to the City in the aggregate annual principal amount of [-$18,000,000 -] $19,800,000 payable in the amount of [-$4,500,000-] $4,950,000 on each February 1, March 1, April 1 and May 1, provided that the Gas Works may defer this payment to any time between said due date and June 30 of each year in which event it shall be assessed interest on the principal amount at prevailing rates, to be determined by the Director of Finance and the Gas Works, from the said due date of the date of payment or such different amounts at such different times, not greater in annual aggregate principal amount, as City Council shall prescribe; provided further that the Gas Commission may determine and recommend to City Council that payment of any amount in excess of $18,000,000 would adversely affect the Gas Works' financial situation, in which case such excess amount of the payment may be suspended by ordinance of City Council.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n3",
+ "certified_version": "",
+ "sha256": "6b25d1456c4e215a264a1ea46a92a2fb8de2cb367dcfcc5606f9a2e80c175018"
+}

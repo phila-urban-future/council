@@ -1,0 +1,31 @@
+{
+ "file_number": "100268",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 16-400 of The Philadelphia Code, entitled \"Vacant and Surplus Properties,\" by providing additional requirements for the disposition of properties pursuant to that Chapter, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234410&GUID=7A1A53CF-7FB6-4BE3-92F6-A7DC85A23E7B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10026800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201165&GUID=6DD4FB8B-AADE-4C15-8BB4-DE464852973F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-404",
+  "16-405"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-400 of The Philadelphia Code, entitled Vacant and Surplus Properties, by providing additional requirements for the disposition of properties pursuant to that Chapter, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Chapter 16-400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 16-400. VACANT AND SURPLUS PROPERTIES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§16-404. The Vacant Property Review Committee.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) The Vacant Property Review Committee shall determine what City surplus properties are suitable to effectuate the purposes of this Chapter and shall give its recommendation to the Commissioner of Public Property that these properties be made available for disposition in accordance with the provisions of this Chapter. {+At least thirty (30) days before it makes such determination with respect to any property, the Vacant Property Review Committee shall provide written notice to the Councilmember who represents the district in which the property is located that it is considering whether to recommend that such property be made available for disposition. Such written notice shall include a copy of the application for the property and all other documents relating to the property in the possession of the Vacant Property Review Committee. The Vacant Property Review Committee shall provide the Commissioner of Public Property with a copy of such notice at the time it gives its recommendation to the Commissioner. If the Vacant Property Review Committee fails to provide such timely notice with respect to any property, then (i) the Vacant Property Review Committee shall not be authorized to make any recommendation to the Commissioner of Public Property with respect to that property; and (ii) the Commissioner of Public Property shall not be authorized to convey such property without the further express authorization of the Council by ordinance or resolution, and nothing in this Chapter shall be construed to constitute such authorization.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§16-405. Transfer of Title.\n\r\n\n\r\n\n(1) [The] {+Subject to all requirements of this Chapter, including, but not limited to, the notice requirement of §16-404(4), the+} Commissioner of Public Property is hereby authorized to transfer title to any property or ground to which he has accepted title under the provisions and conditions of this Chapter or any surplus property or ground made available for distribution in accordance with the terms of this Chapter to the Redevelopment Authority of the City of Philadelphia, with or without consideration. The Commissioner of Public Property shall execute and deliver to the Redevelopment Authority deeds conveying fee simple title to City-owned property for the purpose of rehabilitation and use in accordance with the Comprehensive Land Use Plan of the City of Philadelphia providing the Redevelopment Authority shall reimburse the City, upon sale of the property so conveyed, to the extent of the net proceeds thereof and that the property or ground so transferred shall be held by the Redevelopment Authority for a period not to exceed three (3) years after which time it shall be transferred back to the City if the Vacant Property Review Committee determines that the property or ground can be used to further accomplish the provisions of this Chapter.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "73eb1fc3de4523b9d3c2eaee3a912a665ec08c26c40e22714d163dca4430072d"
+}

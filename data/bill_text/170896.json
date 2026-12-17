@@ -1,0 +1,28 @@
+{
+ "file_number": "170896",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing parking regulations on: the 300 block of N. 36th Street; the 300 block of N. 35th Street; and the 3500 block of Powelton Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3192444&GUID=500AA5CF-A9CC-447F-B6EC-FEDC4989F7C1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17089600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5514446&GUID=57D66DE8-BDB7-4CCD-8407-010247D03E72"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations on: the 300 block of N. 36th Street; the 300 block of N. 35th Street; and the 3500 block of Powelton Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nAuthorized Use\n\nSchool Parking Only\n\n7:00 AM – 4:30 PM\n\nMonday – Friday\n\n300 block of N. 36th Street, east side.\n\nSECTION 2. The following parking regulation is hereby established:\n\nAuthorized Use\n\nSchool Parking Only\n\n7:00 AM – 4:30 PM\n\nMonday – Friday\n\n300 block of N. 35th Street, west side.\n\nSECTION 3. The following parking regulation is hereby established:\n\nAuthorized Use\n\nSchool Parking Only\n\n7:00 AM – 4:30 PM\n\nMonday – Friday\n\n3500 block of Powelton Avenue, half the block, north side.\n\nSECTION 4. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2c17583467d50e1a824b74cb554efd8efed5c7401a25785b8c5185b224afd729"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "030770",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Tacony Street, Barnett Street, Levick Street, The Delaware River, Cottman Avenue and New State Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227627&GUID=1D0B9D67-9883-46E8-B197-30848CC8CBDA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03077000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199515&GUID=BB2440E3-A7EA-49E9-AC20-9FB1D76593B0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Tacony Street, Barnett Street, Levick Street, The Delaware River, Cottman Avenue and New State Road.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Tacony Street, Barnett Street, Levick Street, The Delaware River, Cottman Avenue and New State Road from the existing zoning designations indicated on Maps A1 \"A2\" and \"A3\" set forth below to the zoning designations indicated on Maps B1 \"B2\" and \"B3\" set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "30af3913bca9df7ef96919018107bad515a0b86b00004c1a2978351c819d31ad"
+}

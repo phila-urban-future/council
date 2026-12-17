@@ -1,0 +1,34 @@
+{
+ "file_number": "220321",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2022",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on Woodland Avenue from The Woodlands driveway to the VA Medical Center Driveway; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5547689&GUID=E3FEB156-BAEA-4EDA-8C14-C7164A8E480D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22032100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10711618&GUID=54BFE7BA-EA94-4809-B800-B9EE232A27A3"
+  },
+  {
+   "name": "CertifiedCopy22032100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246957&GUID=37B51A12-A997-4852-AF31-3E8BA5949019"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on Woodland Avenue from The Woodlands driveway to the VA Medical Center Driveway; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Woodland Avenue, from The Woodlands driveway to VA Medical Center Driveway: One bicycle lane in each direction, and the removal of a parking lane on the south side of the street within the same limits.+}\n\nSECTION 2. All existing street specific parking regulations on the following street is hereby terminated:\n\nWoodland Avenue, south side, from The Woodlands driveway to VA Medical Center Driveway.\n\nSECTION 3. The following parking regulations are hereby established:\n\nWoodland Avenue, south side, from The Woodlands driveway to VA Medical Center Driveway.\n\nNO STOPPING ANYTIME\n\nSECTION 4: This Ordinance shall take effect as follows:\n\n(a) Section 1: Immediately.\n\n(b) Section 2: Upon replacement of parking signage consistent with this Ordinance.\n\n(c) Section 3: Upon replacement of parking signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "7183e45d0104a96cd0980e2d8e1c24f9c895e5e722fa327b0cc80a098f642c0a"
+}

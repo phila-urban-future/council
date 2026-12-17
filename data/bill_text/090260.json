@@ -1,0 +1,30 @@
+{
+ "file_number": "090260",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2009",
+ "title": "Amending Section 6-403 of Title 6 (\"Health Code\") of The Philadelphia Code, to establish prohibitions on items containing lead and to add jewelry to the list of items that may not receive or maintain a lead-based coating, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233446&GUID=1584052F-CADE-4743-AE5A-5159A32AE685&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09026000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200051&GUID=ECAB9B30-4858-42BB-8BF6-4B92C43C2124"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-403"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 6-403 of Title 6 (“Health Code”) of The Philadelphia Code, to establish prohibitions on items containing lead and to add jewelry to the list of items that may not receive or maintain a lead-based coating, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE.\n\n* * *\n\nCHAPTER 6-400. MISCELLANEOUS STANDARDS AND REQUIREMENTS.\n\n* * *\n\n§ 6-403. Residential and Occupancy Hygiene.\n\n(1) Definition{+s+}.\n\n* * *\n\n{+(b) Containing Lead. Having a content that includes lead or lead compound in excess of the limits set forth in the Consumer Product Safety Improvement Act of 2008, P.L. 110-314, Sec. 101 (codified at 12 U.S.C. § 1278a (a)(2)), unless the Board of Health determines that the amount of lead in the content of a specific product or type of product does not constitute “Containing Lead” for purposes of this Section+}.\n\n(2) Prohibited Conduct.\n\n(a) No person shall apply or cause to be applied any lead based coating to toys, furniture, food utensils, {+jewelry,+} household products or the interior or exterior surfaces, fixtures or appurtenances of any dwelling, rooming house, dwelling unit, rooming unit, institution or similar type facility, except at those locations permitted by Federal Law or Regulation.\n\n(b) No person shall sell, transfer or deliver toys, furniture, food utensils, {+jewelry,+} or household products {+containing lead, or+} to which lead based coating has been applied.\n\n* * *\n\n(d) No person shall permit lead based coating to remain on any toy, furniture, food utensil, {+jewelry,+} household product or the exterior or interior surfaces, fixtures or appurtenances of any dwelling, rooming house, dwelling unit, rooming unit, institution or similar type facility where the surface may be readily accessible to children under the age of six years and where the Department determines that the presence of lead based coating creates a health hazard to children under the age of six.\n\n{+(e) No person shall permit any toy, furniture, food utensil, jewelry, household product or exterior or interior surfaces, fixtures or appurtenances containing lead to remain in or on any dwelling, rooming house, dwelling unit, rooming unit, institution or similar type facility where the object or material may be readily accessible to children under the age of six years.+}\n\n* * *\n\n______________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3cd531aef24fec0f918bb22c2aeb36183b755fbd7f4f1f2fa4ff5547dca4d184"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "040776",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228502&GUID=5B8B5BA3-A0EB-440C-A03C-03DE5B684821&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 04077601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199531&GUID=04763290-13ED-4E78-95B9-3DA2551165D9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 31,
+ "n_deletions": 0,
+ "italic_runs": 42,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Subsection 1 of Section 19-2604 of The Philadelphia Code is hereby repealed in its entirety, and a new subsection is added that reads as follows:\n\r\n\n\r\n\n{+§19-2604. Tax Rates, Credits, and Alternative Tax Computation.+}\n\r\n\n\r\n\n{+(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (Receipts rate in mills), and an annual tax on net income at the percentage rate shown in the third column (Net income rate %), except that a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column:+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+Tax year (s)+}\n\r\n\n{+Receipts rate in mills+}\n\r\n\n{+Net income rate%+}\n\r\n\n\r\n\n\r\n\n{+2003+}\n\r\n\n{+2.30 mills+}\n\r\n\n{+6.50%+}\n\r\n\n\r\n\n\r\n\n{+2004+}\n\r\n\n{+2.10 mills+}\n\r\n\n{+6.50%+}\n\r\n\n\r\n\n\r\n\n{+2005+}\n\r\n\n{+1.90 mills+}\n\r\n\n{+6.50%+}\n\r\n\n\r\n\n\r\n\n{+2006+}\n\r\n\n{+1.75 mills+}\n\r\n\n{+6.50%+}\n\r\n\n\r\n\n\r\n\n{+2007+}\n\r\n\n{+1.50 mills+}\n\r\n\n{+6.50%+}\n\r\n\n\r\n\n\r\n\n{+2008+}\n\r\n\n{+1.00 mills+}\n\r\n\n{+6.50%+}\n\r\n\n\r\n\n\r\n\n{+2009+}\n\r\n\n{+0.5 mills+}\n\r\n\n{+6.50%+}\n\r\n\n\r\n\n\r\n\n{+2010+}\n\r\n\n{+0.0 mills+}\n\r\n\n{+6.50%+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+(1.1) The rates set forth in §19-2604 (1) for tax years 2007 and thereafter shall not take effect unless Council so provides, by separate ordinance. Until such time as such separate ordinance is adopted, the rates for tax years 2007 and thereafter shall be that set forth for tax year 2006.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. Effective dates. This Ordinance shall be effective immediately.\n\r\n\n_________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "014ea26d4e6360c791d45139b26dc06a6e9703dd88fc712df63e0c109c3f6440"
+}

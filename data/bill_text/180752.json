@@ -1,0 +1,32 @@
+{
+ "file_number": "180752",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Establishing parking regulations in the vicinity of: Mentor street at Old York road; Carlisle street at Louden street; 19th street at Olney avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678681&GUID=52ED7461-A796-46EB-ACBB-9250FD96B5CC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18075200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6625602&GUID=B38AF8A3-B832-44A7-A59C-32B64A79A8BB"
+  },
+  {
+   "name": "CertifiedCopy18075200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6732624&GUID=6A2CCA67-6292-4F92-9A44-C6E861EAD87E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Mentor street at Old York road; Carlisle street at Louden street; 19th street at Olney avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00 AM—6:00PM\n\nMonday—Saturday\n\nExcept RPP# 11\n\nMentor street, south side, Old York road to 13th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00 AM—8:00 PM\n\nMonday—Sunday\n\nExcept RPP# 14\n\nCarlisle street, west side, Louden street to Wyoming avenue.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM—8:00 PM\n\nMonday—Friday\n\nExcept RPP# 14\n\n19th street, both sides, Olney avenue to Chew avenue.\n\nEnd",
+ "certified_version": "",
+ "sha256": "62b17198543652b28861da845335f62a2329d198541950a4c34db49ebe31abb6"
+}

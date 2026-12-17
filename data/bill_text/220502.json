@@ -1,0 +1,34 @@
+{
+ "file_number": "220502",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Regulating the direction of movement of traffic on Gillingham street between Mulberry street and Tackawanna street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663688&GUID=693F85ED-60F9-4505-8089-B860708F4368&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22050200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10924867&GUID=EF061334-6605-406A-B8BE-A9E0B514ABE7"
+  },
+  {
+   "name": "CertifiedCopy22050200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246949&GUID=A78ADF87-8481-4DB5-9627-8D3E442E193C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on Gillingham street between Mulberry street and Tackawanna street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following two-way regulation is hereby established:\n\nGillingham street, between Mulberry street and Tackawanna street.\n\nSECTION 2. This Ordinance shall take effect upon placement of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0141053f5312c4367e4b016deb19a14ee3106baa2c0d233eaae88aa16d12389f"
+}

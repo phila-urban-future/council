@@ -1,0 +1,39 @@
+{
+ "file_number": "240022",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2024",
+ "title": "Establishing parking regulations in the vicinity of Rockland street and N. 2nd street; Lawrence street and Rockland street; Ruscomb street and N. 2nd street; Ashdale street to N. 3rd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6496941&GUID=E3E45ED5-CF20-460E-9593-7CF902A8A442&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24002200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12628143&GUID=D5E438BF-0757-4B50-ADD7-A9BD4A69B4AF"
+  },
+  {
+   "name": "Bill No. 24002201, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12831614&GUID=3D73B330-68E4-41D7-A948-2ADA6B9AD4C1"
+  },
+  {
+   "name": "CertifiedCopy24002201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12913559&GUID=052F1754-5B5E-48F5-9CE0-AD01A490D39F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of Rockland street and N. 2nd street; Lawrence street and Rockland street; Ruscomb street and N. 2nd street; Ashdale street to N. 3rd street.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSection 1. The following parking regulation is hereby established.\n\nOne Hour Parking\n\n9:00 AM - 9:00 PM\n\nMonday - Sunday\n\nExcept RPP #18\n\nRockland street, north side, N. 2nd street to N. 3rd street.\n\nSection 2. The following parking regulation is hereby established.\n\nOne Hour Parking\n\n8:00 AM - 1:00 AM\n\nMonday - Sunday\n\nExcept RPP #18\n\nLawrence street, both sides, Rockland street to Ruscomb street\n\nSection 3. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:30 AM - 9:30 PM\n\nMonday - Sunday\n\nExcept RPP #18\n\nRuscomb street, both sides, N. 2nd street to N. 3rd street\n\nSection 4. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP #18\n\nAshdale street, both sides, N. 3rd street to N. 4th street.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "c071385bb3287dd86c8249fca8e6b22bc69aa05c0263e82beee2ea32f1ab0bae"
+}

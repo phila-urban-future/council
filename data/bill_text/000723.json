@@ -1,0 +1,31 @@
+{
+ "file_number": "000723",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/20/2000",
+ "title": "Amending an Ordinance approved April 11, 2000 (Bill No. 000003) relating to the Capital Program for the six Fiscal Years 2001-2006 by adding a project and an amount in the Department of Public Property.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225161&GUID=2420AF88-F38C-40AA-9C26-2F6A1C8EFFB9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00072301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198385&GUID=E16C2EA5-A95D-4A5A-8B15-45B25A6B83EA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending an Ordinance approved April 11, 2000 (Bill No. 000003) relating to the Capital Program for the six Fiscal Years 2001-2006 by adding a project and an amount in the Department of Public Property.\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Ordinance approved April 11, 2000 (Bill No. 000003) relating to the Capital Program for the six Fiscal Years 2001-2006 is hereby amended by adding a project and an amount as follows:\n\r\n\n\r\n\nDEPARTMENT OF PUBLIC PROPERTY\n\r\n\n\r\n\nBy adding under the category Buildings and Facilities a project, Line 93H, Sports Complex - Land Acquisition in the amount of one hundred million ($100,000,000) dollars in the columns labeled 2001 and 2001-2006 from Other Governments / Agencies.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b5d2c0e1e00c46c2e4f2da83f635930e1d961ec9b91e4092a128a298c819c62a"
+}

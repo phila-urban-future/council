@@ -1,0 +1,32 @@
+{
+ "file_number": "260132",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/26/2026",
+ "title": "Regulating the direction of movement of traffic on Hermit Street between Manor Street and Manayunk Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7932232&GUID=245A073B-EF67-465A-9F97-9598E8E8DE91&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26013200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15281420&GUID=F187335D-BFCC-40C4-A692-456A8076F7B9"
+  },
+  {
+   "name": "CertifiedCopy26013200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15385040&GUID=013E62B6-C221-4A9C-9BD3-B2C2D5981B2E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on Hermit Street between Manor Street and Manayunk Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following one-way regulation is hereby established:\n\nHermit Street between Manor Street and Manayunk Avenue, one-way eastbound.\n\nSECTION 2. This Ordinance shall take effect upon placement of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ad3ba9eb85aa6af58bb3a19c7d05a6e5f67d1ddfa2ff41cf5c9bfd0974027964"
+}

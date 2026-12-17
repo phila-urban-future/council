@@ -1,0 +1,28 @@
+{
+ "file_number": "160721",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/20/2016",
+ "title": "Establishing a no truck parking regulation on Gorsten Street, between Gorgas Lane and Vernon Road, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2831231&GUID=1FEA3EB2-3852-4798-BB0C-B7F6DD6D5DAE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16072100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4767700&GUID=F552C0EA-CDD9-423E-987B-C07A77F005D1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on Gorsten Street, between Gorgas Lane and Vernon Road, both sides.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nGorsten Street, between Gorgas Lane and Vernon Road, both sides.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1a0d1cadd20f560d4847032acc0f0cba29cddc799baa78e954aa7f099853d131"
+}

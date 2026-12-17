@@ -1,0 +1,28 @@
+{
+ "file_number": "000588",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/11/2001",
+ "title": "Revising parking regulations on Fitzwater street, both sides, from Eighth street to Ninth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225026&GUID=C9700062-E3EB-4162-A7C0-EC547216067E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00058800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198343&GUID=12F54A06-E73B-4862-9A2A-5F3C473D0B75"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising parking regulations on Fitzwater street, both sides, from Eighth street to Ninth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulations are hereby terminated:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00 AM to 6:00 PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nFitzwater street, both sides, from Eighth street to Ninth street.\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00 AM to 10:00 PM\n\r\n\nMonday through Wednesday\n\r\n\n8:00 AM to Midnight\n\r\n\nThursday through Sunday\n\r\n\n\r\n\nFitzwater street, both sides, from Eighth street to Ninth street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "89d7a16f6b9e01f9d90c94451c1857d265e3a0d8a64c926d24e4639bf7b76190"
+}

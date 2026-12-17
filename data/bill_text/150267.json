@@ -1,0 +1,33 @@
+{
+ "file_number": "150267",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Amending Section 9-203 of The Philadelphia Code, entitled \"Street Vendors,\" by permitting street vending on the 5500 block of North 13th Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259777&GUID=6F8C4CFB-3D60-4C7A-A4F5-3D0772D2BE85&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15026701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3848569&GUID=2096F7AD-A707-4C07-B8F9-504E6B973C2A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-203 of The Philadelphia Code, entitled Street Vendors, by permitting street vending on the 5500 block of North 13th Street, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-203 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-203. Street Vendors.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(9) Street Vending on Designated Streets.\n\r\n\n\r\n\n(a) Street vending shall be permitted on the following streets from Monday through Saturday, between the hours of 10:00 AM and 4:00 PM, with the limitations set forth below:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.5) The east side of North 54th Street, between Columbia Avenue and Lebanon Avenue, for one (1) vending location[.]{+; and+}\n\r\n\n\r\n\n{+(.6) The east side of North 13th Street, between West Olney Avenue and West Tabor Road, for one (1) vending location.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n{+__________________+}\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "5b7d525fd1cb8ced7297ef19b50aa3b7eb7526fd3f11f4c57aa87a3081c7ef3a"
+}

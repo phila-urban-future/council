@@ -1,0 +1,28 @@
+{
+ "file_number": "010268",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2001",
+ "title": "Authorizing the Board of Surveyors to adopt a resolution vacating River road, from a point approximately ten (10) feet southwest of the Philadelphia and Montgomery County Line, northeastwardly to the Philadelphia and Montgomery County Line.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225523&GUID=021189BE-5BF4-4C3F-8F6D-30C800B40828&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01026800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198462&GUID=C2F26544-BAE1-4816-9D49-FAE8BA5E473D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Board of Surveyors to adopt a resolution vacating River road, from a point approximately ten (10) feet southwest of the Philadelphia and Montgomery County Line, northeastwardly to the Philadelphia and Montgomery County Line.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Because River road is a country lane and not on the City Plan, the Board of Surveyors is authorized to adopt a resolution to vacate River road, from a point approximately ten (10) feet southwest of the Philadelphia and Montgomery County Line, northeastwardly to the Philadelphia and Montgomery County Line.\n\r\n\n\r\n\nSECTION 2. The authority granted to the Board of Surveyors to adopt a resolution to vacate River road as set forth in Section 1, shall expire without any further action by the City of Philadelphia if the Board of Surveyors has not adopted such a resolution within one (1) year after this Ordinance becomes law.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6584b9a42e3cec83157c5c3e2d81e4d5a60a4afdc5bb03af8f9ab3fd9e692189"
+}

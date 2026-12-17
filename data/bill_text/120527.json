@@ -1,0 +1,28 @@
+{
+ "file_number": "120527",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2012",
+ "title": "Establishing a parking regulation on Pemberton street, south side, 22nd street to 23rd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236503&GUID=073E108C-9612-4A7D-BDAB-99A31907A246&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12052700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203225&GUID=3177A1D6-A2B3-4817-A7CC-3FA21509046A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Pemberton street, south side, 22nd street to 23rd street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept #1\n\r\n\n\r\n\n\r\n\nPemberton street, south side, 22nd street to 23rd street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "03a72deda3a7c3fb2d505e20f7c4d8984b592c969c9eeeb41e9c7b9199e1bb87"
+}

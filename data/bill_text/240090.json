@@ -1,0 +1,32 @@
+{
+ "file_number": "240090",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2024",
+ "title": "Establishing parking regulations in the vicinity of Old York Road and Courtland Street and Loudon Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6509976&GUID=6870FD7C-7B99-4BEA-9CE9-1CB291932111&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24009000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12660158&GUID=F3807D97-8183-4909-A3B6-50FFEDA7E075"
+  },
+  {
+   "name": "CertifiedCopy24009000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12913564&GUID=43100A36-1FD6-4F6E-89A7-0A7F99056CF5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of Old York Road and Courtland Street and Loudon Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP#11\n\nOld York Road, both sides, Courtland Street to Wyoming Avenue\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP#11\n\nOld York Road, east side, Loudon Street to Rockland Street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "57fdf7e19cda5e9031e5c722c6ecfbd99d229ec40047612bcd18125cf33eca86"
+}

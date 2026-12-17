@@ -1,0 +1,30 @@
+{
+ "file_number": "230132",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 14-600 of The Philadelphia Code (“Use Regulations”) to clarify that the sale of marijuana for recreational use is not included in the Medical Marijuana Dispensary use category, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6040606&GUID=397FF569-768F-4719-B7B5-1FF9FA8CEFFD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23013200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11681291&GUID=46463181-90F5-4329-8717-BCFA923A3644"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-601"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 14-600 of The Philadelphia Code (“Use Regulations”) to clarify that the sale of marijuana for recreational use is not included in the Medical Marijuana Dispensary use category, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 14-601 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-600. USE REGULATIONS\n\n§ 14-601. Use Categories.\n\n* * *\n\n(6) Retail Sales Use Category.\n\nThis category includes uses involving the sale, lease, or rental of new or used goods to the ultimate consumer within an enclosed structure, unless otherwise specified, provided the sale, lease, or rental payment transaction may be conducted prior to receipt by the ultimate consumer at the retail sales establishment. The retail sales subcategories are\n\n* * *\n\n(c) Consumer Goods.\n\nUses that sell or otherwise provide furniture, appliances, equipment, and similar consumer goods, large and small, functional and decorative, for use, entertainment, comfort, or aesthetics. This use subcategory shall include establishments that sell cigarettes and other lawful smoking tobacco products. The following are consumer goods specific use types:\n\n* * *\n\n(.3) Medical Marijuana Dispensary.\n\nA person who holds a permit issued by the Department of Health of the Commonwealth pursuant to the Act of April 17, 2016, P.L. 84, No. 16, to dispense medical marijuana. {+Does not include a person authorized to dispense marijuana for recreational or other non-medical purposes.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "43105e28c34caf45afb699bb39d50e77118d673f57481369a45eddddcb7ed369"
+}

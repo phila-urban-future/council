@@ -1,0 +1,28 @@
+{
+ "file_number": "150347",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on 16th street, both sides, Catharine street to Fitzwater street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2264583&GUID=3F6009A6-646E-4916-A0E0-BB88A38F12E7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15034700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3711881&GUID=8987CDA7-808B-4FCC-9A49-3BED7C27FBA9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 16th street, both sides, Catharine street to Fitzwater street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 AM to 6:30 PM\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\n16th street, both sides, Catharine street to Fitzwater street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7f563eb655e722015944d21231bd892b8999a9427311f334c1d38034dad39ace"
+}

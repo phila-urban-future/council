@@ -1,0 +1,30 @@
+{
+ "file_number": "250101",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to place limits on late fees that may be charged to residential tenants, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7137948&GUID=2A32DB49-F59D-4C32-8EDF-BF2F28A8F711&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25010100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13773955&GUID=C065D01A-7E53-4502-B0C0-5077E4747E1C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-804"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to place limits on late fees that may be charged to residential tenants, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-800 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-800. LANDLORD AND TENANT\n\n* * *\n\n§ 9-804. Unfair Rental Practices.\n\n* * *\n\n{+(16) It shall be unlawful for any owner, landlord, agent or other person operating or managing any premises to charge or accept the payment of late fees, interest, or similar charges or penalties as the result of the non-payment of rent for a residential premises where such rental payment was withheld by the tenant or deducted to cover costs incurred by the tenant for the purpose of rendering the premises habitable, provided that such withholding or deduction was:+}\n\n{+(a) Consistent with the requirements of the City Rent Withholding Act, codified as 35 P.S. § 1700-1; or+}\n\n{+(b) Determined by the Commission or a court of competent jurisdiction to be based on a breach of the implied warranty of habitability and, consistent with common law requirements, the tenant provided the landlord proper notice of the defect or condition giving rise to the alleged breach of the implied warranty of habitability and, if applicable, of the tenant’s intention to withhold rent or to deduct the reasonable cost of repair of such defect or condition from the rental payment.+}\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5d373f05b5ffb9fabed49ebc4f568d60929807e0221b734a06eb0a7b13191d07"
+}

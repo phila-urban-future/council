@@ -1,0 +1,34 @@
+{
+ "file_number": "230417",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane, in the southbound direction, on North 2nd street from Race street to Market street; and removing a travel lane on North 2nd street within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6203813&GUID=D905B987-0B68-419B-8456-1286A6DF2392&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23041700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11986118&GUID=3B4EE7A6-19C1-4FC5-B628-5D87641DEC7F"
+  },
+  {
+   "name": "CertifiedCopy23041700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12195130&GUID=C9234514-77E2-40E9-9BA6-26FCA4D29BD8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane, in the southbound direction, on North 2nd street from Race street to Market street; and removing a travel lane on North 2nd street within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) North 2nd street, southbound, from Race street to Market street: One bicycle lane, and the removal of a travel lane within the same limits.+}\n\n* * *\n\nSECTION 2. The following parking regulations shall be amended on North 2nd street, east side, from Race street to Market street to:\n\nNO STOPPING ANYTIME\n\nSECTION 3. This Ordinance shall take effect as follows:\n\n(a) Section 1: Immediately.\n\n(b) Section 2: Upon replacement of parking signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "",
+ "sha256": "41c68ea4df49cac0d7be7f12cbb25f84489c20d1c32bfdf3082595efd2eff051"
+}

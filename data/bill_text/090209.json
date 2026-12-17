@@ -1,0 +1,34 @@
+{
+ "file_number": "090209",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Section 22-310, entitled \"Deferred Retirement Option Plan (DROP),\" by making certain changes to the DROP plan, including making elected officials ineligible to participate in the DROP; and providing for an annual report concerning the DROP; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233395&GUID=BB962313-06F6-46C2-B14C-4BA08CB00A35&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09020900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197821&GUID=BED294CE-FF49-4878-9051-C24D77417F36"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [
+  "22-105",
+  "22-301",
+  "22-309"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 22 of The Philadelphia Code, entitled “Public Employees Retirement Code,” by amending Section 22-310, entitled “Deferred Retirement Option Plan (DROP),” by making certain changes to the DROP plan, including making elected officials ineligible to participate in the DROP; and providing for an annual report concerning the DROP; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 22 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\n* * *\n\nCHAPTER 22-300. RETIREMENT BENEFITS.\n\n* * *\n\n§ 22-310. Deferred Retirement Option Plan (DROP).\n\n* * *\n\n(4) Eligibility. In order to be eligible to participate in this program, a member must be an active employee of the City and be otherwise eligible to retire under Section 22-301 and must have a minimum of ten (10) years of credited service, all as of the DROP entry date. In lieu of separating from employment and commencing receipt of service retirement benefits, any such member may enter into this program (\"the DROP\") on or after the date the member attains his or her \"minimum retirement age\" as that term is defined in Section 22-105(25), provided that the member’s DROP entry date shall meet the requirements in Section 22-310(5)(a) below. For participation in the DROP to be effective, the application must be approved by the Board pursuant to Section 22-309. {+No elected official shall be eligible to participate in the DROP program.+}\n\nSECTION 2. Title 22 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\n* * *\n\nCHAPTER 22-300. RETIREMENT BENEFITS.\n\n* * *\n\n§ 22-310. Deferred Retirement Option Plan (DROP).\n\n* * *\n\n{+(7) Annual Report. No later than sixty days after the close of each fiscal year, the Board shall produce a report to the Mayor and the Council setting out the pension system’s experience regarding the DROP through and including the most recent fiscal year. The report shall set out, on an annual basis and from inception, the number of persons enrolled in the DROP, the number of persons to have retired after entry into the DROP, the average length of enrollment in the DROP, the average lump sum payment made to such persons, the breakdown of enrollees and retirees by department and by years of employment with the City, and such other data as the Board deems relevant to determining the efficacy of the DROP in terms of either its cost-effectiveness or as a management tool. Based on the foregoing data and such other information as the Board may deem relevant, the Board shall include in the report its recommendations for retaining, revising, curtailing or terminating the DROP.+}\n\n* * *\n\nSECTION 3. Effective date.\n\n(a) Section 1 of this Ordinance shall be effective January 1, 2010; provided that nothing in Section 1 shall be applied to affect the rights of any person enrolled in the DROP prior thereto.\n\n(b) Section 2 of this Ordinance shall be effective immediately.\n\n______________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "bc10a7537943853f89cf49546209392749370e9619fb7280e585945402d5e0a5"
+}

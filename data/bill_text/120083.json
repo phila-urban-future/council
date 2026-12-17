@@ -1,0 +1,28 @@
+{
+ "file_number": "120083",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/29/2012",
+ "title": "Establishing a no truck parking regulation on Front Street, from Olney Avenue to 65th Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236054&GUID=CF9F9D15-92AB-4581-A8C5-BE00F3C53626&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12008300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202710&GUID=28EB6C5D-05EF-496F-A1B8-DD82814FF7A2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Front Street, from Olney Avenue to 65th Avenue, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\nNO TRUCK PARKING\n\r\n\nFront Street, from Olney Avenue to 65th Avenue, both sides.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "db6927aa9c10eba4b1262d298bb19c7fd6a92c52a6ceaafbc2a1e61e3fc00b90"
+}

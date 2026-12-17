@@ -1,0 +1,30 @@
+{
+ "file_number": "071000",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 15 of The Philadelphia Code, entitled \"Parks and Recreation,\" by requiring the Recreation Department to install surveillance cameras in all Class A and Class B Recreational Facilities, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232055&GUID=AA4B4F46-5C25-46BD-ABDC-D1BA4A0C02D9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07100000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196697&GUID=1E31C9B8-1BE0-49AA-A1C7-6E9E4DBEA086"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "15-602"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 15 of The Philadelphia Code, entitled Parks and Recreation, by requiring the Recreation Department to install surveillance cameras in all Class A and Class B Recreational Facilities, under certain terms and conditions.\n\r\n\nBody\n\r\n\nWHEREAS, Surveillance cameras have been shown to reduce the prevalence of violence in areas of the City; and\n\r\n\n\r\n\nWHEREAS, The safety of persons who use these facilities is paramount; and\n\r\n\n\r\n\nWHEREAS, The safety and welfare of Philadelphia's citizens is vital to this Body; now, therefore\n\r\n\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELHIA HEREBY ORDAINS:+}\n\r\n\n\r\n\nSECTION 1. Title 15 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 15. PARKS AND RECREATION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 15-600. RECREATION CENTERS.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 15-602. Surveillance Cameras in Class A and Class B Recreational Facilities.+}\n\r\n\n\r\n\r\n\n{+The Recreation Department shall install surveillance cameras in all Class A and Class B Recreational Facilities to further enhance the safety of all persons utilizing such facilities.+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7dcedfc84fa9302b61a8ffbd70734e02ef30a0402255bbe179cdec2b90978ed7"
+}

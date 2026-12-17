@@ -1,0 +1,30 @@
+{
+ "file_number": "110549",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-605 of The Philadelphia Code, entitled \"Towing,\" by providing that a vehicle may be towed from the premises of a hospital without first being ticketed, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235586&GUID=A4E827C3-6191-4066-90A3-1F46AB1534F6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11054900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202171&GUID=895310E4-3D88-49E9-AE1F-30CC019FCB76"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-605"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-605 of The Philadelphia Code, entitled Towing, by providing that a vehicle may be towed from the premises of a hospital without first being ticketed, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-605 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§9-605. Towing.\n\r\n\n* * *\n\r\n\n(11) Towing From Private Lots, Private Property and Driveways. Only towing companies licensed under paragraph (3) of this Section shall be permitted to tow any illegally parked vehicle from any licensed or unlicensed parking lot, from private property, from any common driveway and from in front of any driveway where the vehicle is blocking access to that driveway.\n\r\n\n* * *\n\r\n\n(d) No vehicle shall be hooked, towed, or handled in any manner under this subsection unless the vehicle has been ticketed for a violation at the location where the vehicle is to be towed, except as provided in §9-605(11)(d)(i), and until the towing company has notified the Police Department that the vehicle is to be towed, except that in a licensed parking lot, a vehicle may be moved to another location in the parking lot prior to ticketing. Upon such notice, the Police Department shall determine whether or not the vehicle has been reported stolen. If the vehicle has been reported stolen, and except in the case of an immediate threat to public safety as determined by the Police, or a case where a vehicle is blocking access to a public or private driveway, no such vehicle shall be towed unless the Police have either notified, or attempted to notify, the owner of the vehicle of its recovery by calling the contact number provided to the Police at the time it was reported stolen and, unless the Police are unable to contact the owner or leave a message for the owner, or the owner elects to have the Police tow the vehicle, the owner has been given 24 hours from the time of such notification or attempted notification to recover the vehicle in lieu of the tow. If the vehicle is towed, the towing company must comply with all of the requirements of §9-605(15). Within 24 hours following the towing of the vehicle the towing company must, in writing, notify the Police Department of the vehicle's removal.\n\r\n\n(i) An authorized tow company may [temporarily move] {+remove+} a vehicle that is illegally parked on the premises of a hospital without first being ticketed for a violation, provided:\n\r\n\n(.a) Prior to the tow to relocate the vehicle, an employee designated by the hospital completes a form that includes a description, including license number, of the vehicle to be towed, its location, and the date and time the hospital requested the tow. A copy of the completed form shall be affixed to the vehicle in a conspicuous place and shall not be removed except by the vehicle owner, and the original shall be kept on file by the hospital and made available to the vehicle owner upon request; and\n\r\n\n[(.b) The tow company stays at the temporary location with the vehicle and awaits the arrival of an enforcement officer who will determine if the vehicle should be ticketed. If an enforcement officer issues a ticket, the tow company may then tow the vehicle to the location listed on the towing sign posted at the original location from where the vehicle was towed; and]\n\r\n\n[(.c)] {+(.b)+} There is compliance with all other requirements of §9-605(11)(d) with respect to notification of the Police Department prior to the tow.\n\r\n\n* * *\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1083b31afcc10162224e735521820aec71ee0516171fab5d47bfaefaf7264d5f"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "230187",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing a no truck parking regulation on both sides of Conshohocken Avenue between Belmont Avenue and City Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6055985&GUID=8C967413-4A4C-4C89-AC34-8C4E48387A77&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23018700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11708538&GUID=BE4E6C93-259B-4ACD-AFCD-5A1083B8CBBF"
+  },
+  {
+   "name": "CertifiedCopy23018700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12178370&GUID=AFB74761-AC8C-4596-8BFA-9BE10B66844A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Conshohocken Avenue between Belmont Avenue and City Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation in hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of Conshohocken Avenue between Belmont Avenue and City Avenue.\n\nSECTION 2. This Ordinance will take effect upon postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "f0bdee6a9728f850a7b625cff2cdb756614fd66e3701aab7f9eb5936e07dfc82"
+}

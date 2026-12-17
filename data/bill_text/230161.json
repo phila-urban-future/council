@@ -1,0 +1,35 @@
+{
+ "file_number": "230161",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "3/9/2023",
+ "title": "Authorizing the Philadelphia Land Bank to execute and deliver to the Philadelphia Housing Authority a deed conveying fee simple title to 800 W. Cumberland Street located in the Fifth Councilmanic District of the City of Philadelphia pursuant to Section 16-706 of The Philadelphia Code.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048743&GUID=6056EE08-3200-4882-88FC-F090A6DD8BA5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 23016100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11688349&GUID=0A7947C2-1AA9-4D46-B7D0-6948725898F0"
+  },
+  {
+   "name": "Signature23016100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11706503&GUID=46099F01-D34B-4DC5-B8F9-4B91DA3BA63C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "16-400",
+  "16-706"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Philadelphia Land Bank to execute and deliver to the Philadelphia Housing Authority a deed conveying fee simple title to 800 W. Cumberland Street located in the Fifth Councilmanic District of the City of Philadelphia pursuant to Section 16-706 of The Philadelphia Code.\n\nBody\n\nWHEREAS, Section 16-706 of The Philadelphia Code authorizes the Philadelphia Land Bank to convey, exchange, sell, transfer, lease, grant or mortgage interests in real property in the form and by the method determined to be in the best interests of the Land Bank in accordance with the requirements of Section 16-400 to the Philadelphia Housing Authority or otherwise; now, therefore, be it\n\n{+RESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, AS FOLLOWS:+}\n\nSECTION 1. The Philadelphia Land Bank is hereby authorized to transfer to the Philadelphia Housing Authority fee simple title to 800 W. Cumberland Street pursuant to Section 16-706 of The Philadelphia Code.\n\nEnd",
+ "certified_version": "",
+ "sha256": "40f2737c873a480240a53a9e2f1d5b48bc77f46713e9a0dd47e7d2d6022699ab"
+}

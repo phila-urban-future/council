@@ -1,0 +1,35 @@
+{
+ "file_number": "100782-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/10/2011",
+ "title": "Amending Section 3 of an Ordinance (Bill No. 090840) approved September 1, 2010, entitled \"An Ordinance granting permission to ABEER, LP, owner of the property Oak Lane Diner, 6528 N. Broad Street, to legalize a one-story concrete masonry construction, under certain terms and conditions,\" by extending the period for compliance therewith.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234924&GUID=879DB8B1-6C06-4BCB-BA21-89393150F636&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 100782-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201776&GUID=9303DBE1-29B6-48DA-9211-813F0D5BD347"
+  },
+  {
+   "name": "CertifiedCopy100782-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201802&GUID=2F428004-90B1-42B0-9F16-40B7254E9FA5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 3 of an Ordinance (Bill No. 090840) approved September 1, 2010, entitled An Ordinance granting permission to ABEER, LP, owner of the property Oak Lane Diner, 6528 N. Broad Street, to legalize a one-story concrete masonry construction, under certain terms and conditions, by extending the period for compliance therewith.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 3 of an Ordinance (Bill No. 090840) approved September 1, 2010, is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00) is paid into the City Treasury [within thirty (30) days after this Ordinance becomes law] {+by March 31, 2011+}.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bf2095d4b1515cd751aa408c31f19c68ae057510621199f72a2342ffdf0f2b85"
+}

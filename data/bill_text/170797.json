@@ -1,0 +1,30 @@
+{
+ "file_number": "170797",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2017",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by repealing Section 10-712 (relating to dropping litter from an aircraft), all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3160650&GUID=FF604CF8-5778-45F9-BF20-C9DC47E9821A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17079700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5734347&GUID=BEB5D812-0F28-4E6D-B2B6-EA040E05AA53"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-712"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled “Refuse and Littering,” by repealing Section 10-712 (relating to dropping litter from an aircraft), all under certain terms and conditions.\n\nBody\n\nWHEREAS, On March 2, 2017, Philadelphia City Council adopted Resolution No. 170179, authorizing the creation of a “Special Committee on Regulatory Review and Reform” to identify archaic, superfluous, and confusing provisions in The Philadelphia Code and in departmental regulations; and to recommend revisions that streamline, clarify and enhance the City’s regulatory environment, for the purpose of accelerating the growth of well-paying jobs in Philadelphia while ensuring the safety and well-being of its residents; and\n\nWHEREAS, The Special Committee on Regulatory Review and Reform has identified the provisions described in the title to this proposed Ordinance as non-essential and overdue for repeal; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\n* * *\n\n§ 10-712. [Dropping Litter from Aircraft.] {+Reserved.+}\n\n[(1) No person shall throw out, drop or deposit any litter, handbill or other object from an aircraft, so as to cause it to fall within the City.]\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "92e2b055f219a44ac28751984ff864dbeac6d35ee4bfba22d0b4b573868b4ddc"
+}

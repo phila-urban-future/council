@@ -1,0 +1,33 @@
+{
+ "file_number": "140441",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2014",
+ "title": "Amending Chapter 12-2800 of The Philadelphia Code, entitled \"Administrative Adjudication of Parking Violations,\" by providing further regarding procedures for appealing adjudications of parking violations and making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1798386&GUID=65DCD11F-2128-462C-9620-D216CD1DD0D9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14044101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3258698&GUID=2B3E0562-4833-4EFE-B4A0-6BB059E18AF9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2808"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 6,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-2800 of The Philadelphia Code, entitled Administrative Adjudication of Parking Violations, by providing further regarding procedures for appealing adjudications of parking violations and making technical changes, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-2800 is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-2800. ADMINISTRATIVE ADJUDICATION\n\r\n\nOF PARKING VIOLATIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-2808. Administrative Review.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) A party aggrieved by the final determination of a Parking Hearing Examiner may obtain a review thereof by serving upon the Parking Authority, within thirty (30) days of the entry of such final determination, a notice of appeal on a form provided by the Parking Authority, setting forth the reasons why the final determination should be reversed or modified. Service of the notice of appeal upon the Parking Authority shall be made by certified or registered mail, return receipt [requested.] {+requested; by first-class United States mail; by commercial delivery service; or in person+}. {+Appellant bears the burden of proving he or she timely appealed and cannot blame delivery service, unless using a method that provides proof of delivery+}. Upon receipt of such notice of appeal, the Finance Director's Office shall furnish to the appellant [upon request] {+written acknowledgement of the date the appeal was filed+} [and] {+and, upon request and+} at the appellant's expense, a [record or transcript]{+copy of the audio recording+} of the original [contested violation certified] {+hearing+} by the Bureau of Administrative Adjudication. No appeal shall be conducted less than ten (10) days after the mailing of the [record or transcript] {+audio recording+} to the appellant.\n\r\n\n\r\n\n{+For purposes of calculating the time period for filing a notice of appeal, pursuant to this subsection, the 30 day period shall be computed so as to exclude the first and include the last day of such period. Whenever the 30th day shall fall on Saturday or Sunday, or on any day made a legal holiday by the laws of this Commonwealth or of the United States, such day shall be omitted from the computation.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect in ninety (90) days.\n\r\n\n\r\n\n\r\n\n\r\n\n_________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "87c69636dc88a3cbaf1143ae7fc32e8e2b8850dc7bc0273b30a608af10b24541"
+}

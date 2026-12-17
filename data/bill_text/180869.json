@@ -1,0 +1,35 @@
+{
+ "file_number": "180869",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2018",
+ "title": "Establishing parking regulations in the vicinity of: Mole street and Ellsworth street; St. Albans street and 23rd street; Kimball street and 20th street; Kater street and 21st street; Dickinson street and 15th street; Carpenter street to 20th street; 8th street and Oregon avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3693928&GUID=F5777ACE-3542-4F99-9E06-929634C1520F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 18086901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6778403&GUID=AEC9FAC1-109B-47E5-8575-9BAE4FEC1BC3"
+  },
+  {
+   "name": "CertifiedCopy18086901",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6912680&GUID=9158F2DC-8FDB-4F86-88E0-98BD938D3BF2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Mole street and Ellsworth street; St. Albans street and 23rd street; Kimball street and 20th street; Kater street and 21st street; Dickinson street and 15th street; Carpenter street to 20th street; 8th street and Oregon avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nMole street, west side, Ellsworth street to Federal street.\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP #26\n\nSECTION 2. The following parking regulation is hereby established:\n\nSt. Albans street, south side, 23rd street to 22nd street.\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #1\n\nSECTION 3. The following parking regulation is hereby established:\n\nKimball street, south side, 20th street to 21st street.\n\nTwo Hour Parking\n\n8:00 AM - 9:00 PM\n\nMonday - Friday\n\nExcept RPP #1\n\nSECTION 4. The following parking regulation is hereby established:\n\nKater street, north side, 21st street to 22nd street.\n\nTwo Hour Parking\n\n8:00 AM - Midnight\n\nMonday – Sunday\n\nExcept RPP #1\n\nSECTION 5. The following parking regulation is hereby established:\n\nDickinson street, both sides, 15th street to Broad street.\n\nTwo Hour Parking\n\n8:00 AM – 8:00 PM\n\nMonday - Friday\n\nExcept RPP #26\n\nSECTION 6. The following parking regulation is hereby established:\n\nCarpenter street, both sides, 20th street to 19th street.\n\nTwo Hour Parking\n\n8:00 AM - Midnight\n\nMonday – Saturday\n\nExcept RPP #1\n\nSECTION 7. The following parking regulation is hereby established:\n\n8th street, west side, Oregon avenue to Johnston street.\n\nTwo-Hour Parking\n\n8:00 A.M. to Midnight\n\nMonday - Sunday\n\nExcept RPP #29\n\nEnd",
+ "certified_version": "1",
+ "sha256": "9a500b7864387a1a4aef255294aac52148ed4697876c4de987e05856806a5773"
+}

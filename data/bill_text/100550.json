@@ -1,0 +1,30 @@
+{
+ "file_number": "100550",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2010",
+ "title": "Amending Section 9-410 of The Philadelphia Code, entitled \"Pedicabs,\" by broadening the definition of \"Pedicab,\" and by making certain changes in the requirements for licensing and operation of Pedicabs, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234693&GUID=7AA629A2-39DA-49D3-A579-F6D29C26F010&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10055000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201692&GUID=D06AD5A1-9F1A-4364-BE90-4060BCA32671"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-410"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-410 of The Philadelphia Code, entitled Pedicabs, by broadening the definition of Pedicab, and by making certain changes in the requirements for licensing and operation of Pedicabs, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-410 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-410. Pedicabs.\n\r\n\n\r\n\n(1) Definitions.\n\r\n\n\r\n\n(a) Pedicab. A pedalcycle with three or more wheels, propelled [solely]{+primarily+} by human power, constructed and operated to transport passengers for hire.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) License Required.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(c) In addition to such information as the Department may require to establish eligibility for a license, the applicant must submit the following to the Department:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.2) A copy of the [Pennsylvania] Driver's License for each of the applicant's drivers, as required by subsection 9-410(3)(b);\n\r\n\n\r\n\n* * *\n\r\n\n(3) License Requirements. Every Pedicab business licensee shall, as a condition of retaining such license, comply with each of the following:\n\r\n\n\r\n\n(a) The licensee shall maintain liability and workers' compensation insurance {+consistent with state law,+} in an amount determined by the Risk Manager.\n\r\n\n\r\n\n(b) All Pedicab drivers employed by the licensee must be at least 18 years of age and possess a valid [Pennsylvania]Driver's License. A driver shall carry such license at all times when operating a Pedicab.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bcbc68b3b90c6b8a415c89b000631467789381d3740842bba6d7bafe122859a2"
+}

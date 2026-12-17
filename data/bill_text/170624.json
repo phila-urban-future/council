@@ -1,0 +1,28 @@
+{
+ "file_number": "170624",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Germantown Avenue, west side, W. Phil-Ellena Street - Westview Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3085702&GUID=4E4B04A4-C939-41AB-A0A4-4FCFE0B6FFF0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17062400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5273100&GUID=261CB4D8-3627-4FF0-91D3-482B303691DB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on Germantown Avenue, west side, W. Phil-Ellena Street – Westview Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo – Hour Parking\n\n8:00 AM – 6:00 PM\n\nMonday through Saturday\n\n6600 Germantown Avenue, west side, W. Phil-Ellena Street – Westview Avenue.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ae3950646c61a9e2c68821e3697a716645f89b2df47f7b5f761ab576db1e5b9a"
+}

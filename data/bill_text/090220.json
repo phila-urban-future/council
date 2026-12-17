@@ -1,0 +1,30 @@
+{
+ "file_number": "090220",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/21/2009",
+ "title": "Amending Section 10-1001 of Title 10 (\"Regulation of Individual Conduct and Activity\") of The Philadelphia Code relating to the fees charged by the Commissioner of Records by modifying the amount of such fees, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233406&GUID=3DBEF53B-2EF3-4BFE-BB2A-ACA9F0126A73&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09022000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198007&GUID=0B768E35-C9C1-4C4C-9FF7-2D7F90ADAE90"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-1001"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 7,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-1001 of Title 10 (Regulation of Individual Conduct and Activity) of The Philadelphia Code relating to the fees charged by the Commissioner of Records by modifying the amount of such fees, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 10-1000. FEES.\n\r\n\n\r\n\n§ 10-1001. Fees of Commissioner of Records.\n\r\n\n\r\n\n(1) Unless otherwise specified by law, the fees to be charged and collected by the Commissioner of Records shall be as follows:\n\r\n\n\r\n\n(a) for recording deeds, [$144.00] {+$174.00+}: [$72.00] {+$102.00+} to be placed in the General Fund; and $72.00 to be placed in the Housing Trust Fund to be used for the purposes specified in Chapter 21-1600 of this Code;\n\r\n\n\r\n\n(b) for recording mortgages, [$114.00] {+$144.00+}: [$57.00] {+$87.00+} to be placed in the General Fund; and $57.00 to be placed in the Housing Trust Fund to be used for the purposes specified in Chapter 21-1600 of this Code;\n\r\n\n\r\n\n(c) for recording mortgage satisfaction pieces and the release and assignment of mortgages, [$112.00] {+$142.00+}: [$56.00] {+$86.00+} to be placed in the General Fund; and $56.00 to be placed in the Housing Trust Fund, to be used for the purposes specified in Chapter 21-1600 of this Code;\n\r\n\n\r\n\n(d) for notary public commissions, City, county, or special police officer commissions, powers of attorney, and any other instrument of writing, including filings under the Uniform Commercial Code, [$56.00] {+$86.00+};\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7e736f973687039111415036461e60b25f0795a326178fbfce8d4afc1dea0203"
+}

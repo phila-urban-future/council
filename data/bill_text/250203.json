@@ -1,0 +1,32 @@
+{
+ "file_number": "250203",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/24/2025",
+ "title": "Establishing parking regulations in the vicinity of: Ogden street between N. 13th street and Camac street; Wood street between N. 18th street and N. 19th street; N. 21st street between Hamilton street and Pennsylvania avenue; Franklin Town boulevard between Callowhill street and Wood street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7261019&GUID=785FD2E8-00B7-4C03-965D-675E9CF81AB8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25020300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13938856&GUID=D933B7B6-C61C-4E75-8F47-4971F84B92A2"
+  },
+  {
+   "name": "CertifiedCopy25020300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14202828&GUID=BF3B89DA-F634-4131-84D6-F3AC38867188"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Ogden street between N. 13th street and Camac street; Wood street between N. 18th street and N. 19th street; N. 21st street between Hamilton street and Pennsylvania avenue; Franklin Town boulevard between Callowhill street and Wood street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 A.M. - 10:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #10\n\nOgden street, north side, N. 13th street to Camac street.\n\nSection 2. The following parking regulation is hereby established.\n\nThree-Hour Parking\n\n8:00 A.M. - 8:00 P.M.\n\nMonday - Saturday\n\nExcept RPP #6\n\nWood street, south side, N. 18th street to N. 19th street.\n\nSection 3. The following parking regulation is hereby established.\n\nTwelve-Hour Parking\n\n7:00 A.M. - 7:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #6\n\nN. 21st street, east side, Hamilton street to Pennsylvania avenue.\n\nSection 4. The following parking regulation is hereby established.\n\nFour-Hour Parking\n\n8:00 A.M. - 8:00 P.M.\n\nMonday - Saturday\n\nExcept RPP #6\n\nFranklin Town boulevard, both sides, Callowhill street to Wood street.\n\nThis ordinance is approved as to form\n\n_________________________\n\nDate: __________________\n\nEnd",
+ "certified_version": "0",
+ "sha256": "6cfe0a94ff0c60c83d67f248e79d4b11a9047a0db0c574290a9ecdd93a3ea731"
+}

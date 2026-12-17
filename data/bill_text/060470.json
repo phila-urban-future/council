@@ -1,0 +1,36 @@
+{
+ "file_number": "060470",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2006",
+ "title": "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development a deed for nominal consideration conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate at 1328 Race Street in the City of Philadelphia, for further conveyance at nominal consideration to the Commonwealth of Pennsylvania or its designee for use in the expansion of the Pennsylvania Convention Center.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230543&GUID=7BAD4B98-8AD6-41BB-822A-9AB5605A9657&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06047000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194719&GUID=32853707-8DB5-4577-85A3-098810E8EB47"
+  },
+  {
+   "name": "CertifiedCopy06047000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195525&GUID=74F290E7-D876-45C0-970A-E4F1BDD40909"
+  },
+  {
+   "name": "Bill No. 06047000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194720&GUID=A35CC217-642B-42D3-AA8E-94CB77E8C91B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development a deed for nominal consideration conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate at 1328 Race Street in the City of Philadelphia, for further conveyance at nominal consideration to the Commonwealth of Pennsylvania or its designee for use in the expansion of the Pennsylvania Convention Center.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development a deed for nominal consideration conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate at 1328 Race Street in the City of Philadelphia, for further conveyance at nominal consideration to the Commonwealth of Pennsylvania or its designee for use in the expansion of the Pennsylvania Convention Center.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interest of the City.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "892f37b17f3e38b6c06c2adcaa5a0ad9691a74f39809ab0d2389756015c4caf2"
+}

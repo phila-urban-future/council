@@ -1,0 +1,32 @@
+{
+ "file_number": "190365",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Establishing parking regulations in the vicinity of: S. 12th street and Passyunk avenue; Emily street and S. 8th street; Dudley street and S. 7th street through S. 9th street; Winton street and S. 11th street; S. 9th street and McKean street; S. 13th street and Morris street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3936248&GUID=17815FCE-49F4-4A07-9B72-B577537189D6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19036500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7203643&GUID=FDF960AA-62CB-45E1-A2B8-DF48176DD786"
+  },
+  {
+   "name": "CertifiedCopy19036500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7556842&GUID=9FDE6315-AE1A-4544-AFB5-DDCF2FE66152"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: S. 12th street and Passyunk avenue; Emily street and S. 8th street; Dudley street and S. 7th street through S. 9th street; Winton street and S. 11th street; S. 9th street and McKean street; S. 13th street and Morris street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#24/23\n\n12th street, both sides, Passyunk avenue to Moore street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP# 24\n\nEmily street, south side, S. 8th street to S. 7th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 24\n\nDudley street, south side, S. 8th street to S. 7th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#24\n\nDudley street, south side, S. 9th street to S. 8th street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 8:00 PM\n\nMonday - Saturday\n\nExcept RPP# 24\n\nWinton street, north side, S. 11th street to S. 12th street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM to 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #24\n\nS. 9th street, east side, McKean street to Dudley street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 AM to 8:00 PM\n\nMonday - Friday\n\nExcept #24\n\nS. 13th street, both sides, Morris street to Moore street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "a42d352807a8f2b73f2b06d4872c247339d197a328b5cbd9b9b26ca50cbe7743"
+}

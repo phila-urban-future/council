@@ -1,0 +1,28 @@
+{
+ "file_number": "130015",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2013",
+ "title": "Renaming and designating Conshohocken Windemere Park, located at 3910 Conshohocken Avenue, as Woodside Park.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1306768&GUID=A8C59DA1-13F2-4B5C-A38A-EC1ECC1C2A57&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13001500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2553995&GUID=EB022CDD-B1C5-45C5-AB5D-DA9CF5A40DEB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating Conshohocken Windemere Park, located at 3910 Conshohocken Avenue, as Woodside Park.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Conshohocken Windemere Park, located at 3910 Conshohocken Avenue, is hereby renamed and designated as Woodside Park.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7787136284ad72501118583909c180473e547d757fca682e232c1d47db8cf007"
+}

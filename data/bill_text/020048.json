@@ -1,0 +1,32 @@
+{
+ "file_number": "020048",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2002",
+ "title": "Enacting a new Chapter 19-3400 of The Philadelphia Code authorizing the Board of Revision of Taxes to grant tax deferrals to longtime owner-occupants of certain properties in the City of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226064&GUID=B08F12C1-4174-4266-906E-9D5B055427F5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02004800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198646&GUID=13948926-E669-4763-909C-B52F3BDC8EDD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Citizens Bank, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nSection 19-201. City Depositories.\n\r\n\n\r\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(dd) Citizens Bank\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "74d8f1622961a6cd12c1c7ea619beee0390d51597f7a73592e1f5bd1e9d4944b"
+}

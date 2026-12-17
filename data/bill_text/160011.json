@@ -1,0 +1,28 @@
+{
+ "file_number": "160011",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/25/2016",
+ "title": "Establishing a no truck parking regulation on both sides of Torresdale Avenue, from Linden Avenue to Ashburner Street and both sides of Megargee Street, from Torresdale Avenue to Frankford Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2554761&GUID=9C6399B5-3274-4B85-B755-7DE3844F0D33&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16001100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4296277&GUID=66CEF24B-5100-4631-92FC-FC793B8CFA35"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Torresdale Avenue, from Linden Avenue to Ashburner Street and both sides of Megargee Street, from Torresdale Avenue to Frankford Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Torresdale Avenue from Linden Avenue to Ashburner Street.\n\nBoth sides of Megargee Street from Torresdale Avenue to Frankford Avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1baeffa990c114e4ccb6326c95e6a16b9605456e2361530dba337c5271ec1c8d"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "210414",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Establishing a no parking regulation on N. 3rd street, both sides, between W. Erie avenue and W. Sedgley avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4938334&GUID=8CCE5474-CE54-4E4B-BF29-9F2DD10D1EDB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21041400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9537001&GUID=E8A6DED4-2175-4F74-BE14-53337D7D90CE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no parking regulation on N. 3rd street, both sides, between W. Erie avenue and W. Sedgley avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no parking regulation is hereby established:\n\nNO PARKING\n\n10:00 PM-6:00 AM\n\nN. 3rd street, both sides, between W. Erie avenue and W. Sedgley avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5255f4068f3514fd48f40a1d7c442aefa15a3ae1d8fddd44742403655c2d2e16"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "110656",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation on Fitzwater street, both sides, 23rd street to 22nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235693&GUID=8FC5475D-C13B-4C47-8A27-E2630B282C19&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11065600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202361&GUID=5A936FDA-50CB-4205-9FFA-6F64262D15CE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Fitzwater street, both sides, 23rd street to 22nd street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\nFitzwater street, both sides, 23rd street to 22nd street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "46bfb3b27f5c0bf7df51839265493115b03d5482fea8c0725583df99ccbd51d7"
+}

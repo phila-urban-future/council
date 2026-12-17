@@ -1,0 +1,28 @@
+{
+ "file_number": "171014",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Germantown Avenue, west side, W. Phil-Ellena Street to Gorgas Lane.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3214047&GUID=528A57BE-0DDD-44E4-AF55-FE7165C9F461&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17101400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5564485&GUID=528ACDE6-156B-4129-BDCD-357556F67DED"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on Germantown Avenue, west side, W. Phil-Ellena Street to Gorgas Lane.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo – Hour Parking\n\n8:00 AM – 6:00 PM\n\nMonday through Saturday\n\nGermantown Ave, West Phil Ellena Street to Carpenter, west side\n\nGermantown Ave, East Phil Ellena Street to Gorgas Lane, east side\n\nEnd",
+ "certified_version": "",
+ "sha256": "5c503af1b7cb75c3baeef358966a00f3291ee9cd984937208de8c6fdbd714fe8"
+}

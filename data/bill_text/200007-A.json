@@ -1,0 +1,38 @@
+{
+ "file_number": "200007-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2022",
+ "title": "Amending Chapter 20-1100 of The Philadelphia Code, entitled “Civil Service Preferences,” to provide for a civil service preference for qualified graduates of Career Technical Education Programs in the School District of Philadelphia, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4314024&GUID=2C4F335F-E315-40ED-8142-6B1A17CD0744&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 200007-A02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11001369&GUID=37F69548-8C06-4AC4-9943-DE1612901F99"
+  },
+  {
+   "name": "CertifiedCopy200007-A02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246955&GUID=2071ED83-E8BB-4F36-9400-9E31F596F040"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-1102"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 20-1100 of The Philadelphia Code, entitled “Civil Service Preferences,” to provide for a civil service preference for qualified graduates of Career Technical Education Programs in the School District of Philadelphia, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 20-1100 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 20-1100. CIVIL SERVICE PREFERENCES\n\n* * *\n\n{+§ 20-1102. Preference for graduates of Philadelphia Career Technical Education Programs.+}\n\n{+(1) A graduate of a Career Technical Education (“CTE”) program in the School District of Philadelphia shall be accorded a preference of five (5) points in all civil service entrance examinations, provided that the preference shall not apply when application of the CTE bonus would place a CTE applicant above a veteran on the relevant eligible list+}\n\n{+(2) The graduate shall be entitled to the preference strictly during the thirty-six (36) month period immediately following graduation from the CTE program.+}\n\n{+(3) The preference shall apply equally whether the applicant graduated from a CTE high school or CTE program conducted within any other high school in the School District of Philadelphia.+}\n\n{+(4) The preference awarded to graduates of CTE programs under this section shall not apply to applications for positions in the Police Department or the Fire Department. Nothing in this section shall be interpreted to modify any examination preference granted to applicants to the Police Department or the Fire Department under any other law or regulation.+}\n\n{+(5) The Civil Service Commission shall implement this Section by regulation, provided that such regulations shall define “graduate” as any person who graduated from a CTE program as defined by the Office of Career and Technical Education of the School District of Philadelphia.+}\n\nSECTION 2. This Ordinance shall take effect upon approval of an amendment to The Philadelphia Home Rule Charter authorizing the creation of this preference.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "4179b6d8d6a6731c96e05b219456dda80f09d39c15f2b27f90f186edd5af4f3c"
+}

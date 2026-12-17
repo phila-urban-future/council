@@ -1,0 +1,30 @@
+{
+ "file_number": "140206",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/8/2014",
+ "title": "Amending Section 22-310 of The Philadelphia Code, entitled \"Deferred Retirement Option Plan (DROP),\" by revising and clarifying requirements relating to separation from employment, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1685707&GUID=B9341098-718A-462F-90C9-E086B175EB27&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14020600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3093824&GUID=412196BA-4606-499F-BF4D-3990BAE6292D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 22-310 of The Philadelphia Code, entitled Deferred Retirement Option Plan (DROP), by revising and clarifying requirements relating to separation from employment, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 22-310 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\n§ 22-310. Deferred Retirement Option Plan (DROP).\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(5) Benefit Requirements and Calculation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(f) Separation and Payment of DROP benefit. A DROP participant who separates from active service with the City {+(including a layoff or furlough of fifteen or more consecutive days, but not including a layoff or furlough of fewer than fifteen consecutive days)+} is entitled to receive the member's DROP benefit in a lump sum. In addition, upon the effective date of such separation, the member shall be retired, and becomes eligible to receive a service retirement benefit, in the monthly amount calculated in Section 22-310(5)(b)(.1) above.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ffcb37af8292a7a038774defac9e5d36cbeadefce337f6d9ca18b008a038f407"
+}

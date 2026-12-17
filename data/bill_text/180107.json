@@ -1,0 +1,32 @@
+{
+ "file_number": "180107",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-627 of The Philadelphia Code, entitled \"Commercial Establishments on Residential Blockfaces,\" by revising requirements and making related changes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3345497&GUID=8DD1ABB3-6E1F-4C46-AB82-953782ECD292&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18010700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5810882&GUID=33118FC9-E790-415B-BD78-CF7D25C68250"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-627"
+ ],
+ "sections_cited": [
+  "19-1304"
+ ],
+ "n_additions": 9,
+ "n_deletions": 8,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-627 of The Philadelphia Code, entitled “Commercial Establishments on Residential Blockfaces,” by revising requirements and making related changes, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-627 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-627. [Commercial Establishments on Residential Blockfaces.] {+Take-Out Restaurants.+}\n\n* * *\n\n(3) Definitions.\n\n{+(a) Block. One side of a street that does not extend beyond any intersection with another street.+}\n\n[(a)] {+(b)+} Commercial Establishment. An establishment involved in the buying and selling of goods [where consumers primarily purchase goods intended for consumption or use off premises].\n\n[(b) Dwelling. A building which is used or intended to be used exclusively for living or sleeping by human occupants.]\n\n[(c) Residential Blockface. One side of a segment of a street that does not extend beyond any intersection with another street, or a portion thereof, and where eighty percent (80%) or more of the buildings are dwellings. A blockface shall not be considered a residential blockface if, geographically, fifty percent (50%) or more of the block frontage is comprised of commercial establishments.]\n\n{+(c) Commercial Block+}. {+A block that is zoned entirely commercial or commercial mixed-use.+}\n\n(d) Take-out Restaurant. [A commercial establishment engaged in the preparation and retail sale of food and beverages where the serving of prepared food and/or beverages in disposable packaging and/or containers for consumption by patrons off the premises constitutes more than fifty (50) percent of the establishment's gross revenues.] {+An establishment, the principal use of which is the preparation or service of food or beverages for retail purchase; and that either has no more than ten seats available for consumption of food or beverages by customers or has no restroom available for customers. A restroom accessible only by walking through a food preparation area shall not qualify as available for customers.+}\n\n(4) Prohibited Conduct. [Notwithstanding any other provision of this Code, no commercial establishment located on a residential blockface shall be open to the public between 11 P.M. and 6 A.M. For purposes of this ordinance, the location of a commercial establishment shall be determined by the street address assigned by the Board of Revision of Taxes under Section 19-1304(2).Where a take-out restaurant is located on a corner lot where two streets intersect, such establishment shall be considered to be located on a residential blockface if either of the streets which intersect at that corner meet the definition of residential blockface under this Section, notwithstanding the establishment's assigned street address.] {+Except as provided in subsection (5), below, no take-out restaurant shall be open to the public between midnight and 6 A.M., unless each of the following is satisfied:+}\n\n{+(a) The take-out restaurant is on a commercial block. If the take-out restaurant is located on a corner lot, both intersecting streets must be commercial blocks.+}\n\n{+(b) The take-out restaurant displays in a manner easily visible by customers a poster, provided by the Department, indicating that the establishment is permitted to remain open during such hours.+}\n\n[(5) Required Posting. Every commercial establishment located on a residential blockface must display a poster, supplied by the Department of Licenses and Inspections upon the payment by the establishment of a reasonable fee, which indicates that the establishment is subject to the terms of this Ordinance. The poster shall be prominently displayed in a conspicuous place which can be readily observed by passersby at or near the entrance to the establishment.]\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "1e091a8e238e3ccd29edc4fa734c44bef3f6c0fb95164948b36650ccb95d72b6"
+}

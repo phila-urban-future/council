@@ -1,0 +1,28 @@
+{
+ "file_number": "160007",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "Repealing an Ordinance (Bill No. 150894) entitled \"An Ordinance authorizing the striking from City Plan No. 119 and abandoning of a certain pedestrian walkway reserved within the bed of former Thompson Street, from Watts Street to Thirteenth Street, and the modifying of a certain right-of-way for drainage purposes, water main purposes, gas main purposes, and public utility purposes, also reserved within the bed of said former Thompson Street, by abandoning the right-of-way as to water main purposes, gas main purposes, and public utility purposes, but retaining the said right-of-way on the City",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2554757&GUID=75C695E0-A196-49DB-B3EF-513450916D28&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16000700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4218634&GUID=D0FB306C-5B5A-489E-A6C2-A4A911BDB301"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRepealing an Ordinance (Bill No. 150894) entitled “An Ordinance authorizing the striking from City Plan No. 119 and abandoning of a certain pedestrian walkway reserved within the bed of former Thompson Street, from Watts Street to Thirteenth Street, and the modifying of a certain right-of-way for drainage purposes, water main purposes, gas main purposes, and public utility purposes, also reserved within the bed of said former Thompson Street, by abandoning the right-of-way as to water main purposes, gas main purposes, and public utility purposes, but retaining the said right-of-way on the City Plan as a right-of-way for drainage purposes only, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Bill Number 150894, passed by Council on December 10, 2015, is hereby repealed in its entirety.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "49cda000c277e138d60c0d66eac136e1e4f4ea4d36e634d31cbac4555714dfa2"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "250715",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/16/2025",
+ "title": "Establishing a parking regulation on Hobart street between Thompson street and Master street; Lancaster avenue between Jefferson street and N. 54th street; N. 59th street between Malvern avenue and Woodcrest avenue; Bambrey street between Willard street and Allegheny avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7658553&GUID=D3794D52-688B-453C-A84C-50E99604135A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25071500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14782280&GUID=D61055FC-49FD-43F9-849C-B699A254013E"
+  },
+  {
+   "name": "CertifiedCopy25071500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14898619&GUID=11624BDF-F4C5-4CBF-9480-0C97850C7759"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on Hobart street between Thompson street and Master street; Lancaster avenue between Jefferson street and N. 54th street; N. 59th street between Malvern avenue and Woodcrest avenue; Bambrey street between Willard street and Allegheny avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP# 3\n\nHobart street, east side, Thompson street to Master street.\n\nSection 2. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n8:00 AM - 2:00 AM\n\nMonday - Sunday\n\nExcept RPP # 3\n\nLancaster avenue, south side, Jefferson street to N. 54th street.\n\nSection 3. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n8:00 AM - 4:00 PM\n\nMonday - Friday\n\nExcept RPP #3\n\nN. 59th street, east side, Malvern avenue to Woodcrest avenue.\n\nSection 4. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n9:00AM - 12:00AM\n\nMonday - Saturday\n\nExcept RPP #16\n\nBambrey street, west side, Willard street to Allegheny avenue.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "dd16b28e61b62e692bcdd95e4209d9047ba7690be9ef445e83f75e71a98dba66"
+}

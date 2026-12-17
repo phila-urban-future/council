@@ -1,0 +1,28 @@
+{
+ "file_number": "040016",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Repealing Chapter 19-2500 of the Philadelphia Code, entitled \"Real Estate Non-Utilization Tax;\" effective January 1, 2005, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227742&GUID=AB00CA52-E60B-4A8B-B3E0-0709E84BFD9F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04001600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195003&GUID=9568F95C-ABC0-4D0E-AE03-8C8039D58E27"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRepealing Chapter 19-2500 of the Philadelphia Code, entitled Real Estate Non-Utilization Tax; effective January 1, 2005, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2500 of the Philadelphia Code entitled Real Estate Non-Utilization Tax is hereby repealed in its entirety.\n\r\n\n\r\n\nSECTION 2. This ordinance shall take effect with tax years beginning on or after January 1, 2005.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0848b17a3567dd8ac4b8ace77b9c4396225e1a336f3e53dab2ffb1f36cadff08"
+}

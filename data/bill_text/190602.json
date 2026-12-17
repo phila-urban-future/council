@@ -1,0 +1,32 @@
+{
+ "file_number": "190602",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 16 of The Philadelphia Code, entitled “Public Property,” to provide for the availability of a person trained in the use of defibrillators at all times during the use by permit or license of a City facility, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3991748&GUID=E43BCB66-5812-4965-9E36-1A8F240B12AC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19060200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7337802&GUID=363ECEBE-3977-4F64-870C-34B38790EA2C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-311"
+ ],
+ "sections_cited": [
+  "15-604"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 16 of The Philadelphia Code, entitled “Public Property,” to provide for the availability of a person trained in the use of defibrillators at all times during the use by permit or license of a City facility, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 15-604 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 16. PUBLIC PROPERTY\n\n* * *\n\nCHAPTER 16-300. MAINTENANCE AND SUPERVISION\n\n* * *\n\n{+§ 16-311. Access to Life Sustaining Equipment in City Buildings and Facilities.+}\n\n{+(1) No permit or license for the use of any City building or facility, including but not limited to any park or recreation facility, library building, or government office building, shall be issued, if an automated external defibrillator is available in or at the facility, unless either:+}\n\n{+(a) A City staff person, trained in the use of the defibrillator, will be on duty at all times during the use of the facility by the permittee or licensee; or+}\n\n{+(b) The permittee or licensee certifies that a person associated with the permittee or licensee, trained in the use of the defibrillator, will be on the premises at all times with access to the defibrillator, during the use of the facility by the permittee or licensee.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c25d0c571704c45349cc39cd8665fa9e9ee8901fd60b022253bc297fdac75662"
+}

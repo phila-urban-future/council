@@ -1,4 +1,4 @@
-"""Stage 7 — enacted bill text, with the amendment markup kept.
+"""Stage 7 — the full text of every bill and resolution, with the amendment markup kept.
 
 The grid and detail pages say WHICH bills amended the Code. The code-JSON
 refresh needs WHAT they changed. Legistar renders each bill's full text at
@@ -18,12 +18,20 @@ the version count are recorded, and so is whether a CertifiedCopy PDF is
 attached, so a bill whose web text and certified copy might differ is visible
 rather than assumed away.
 
-Output: one committed JSON per bill in data/bill_text/<file_number>.json.
-Enacted text does not change, so the cache is append-only: CI (stateless, see
-the workflow) only fetches bills that have no file yet. --refresh refetches.
+Every Bill, Resolution and Privileged Resolution is a target, passed or not
+(Mayor's communications are not: they carry no legislative text). For an item
+that never passed, the page shows its last version, which is the text Council
+last had in front of it.
 
-    python harvest_text.py                 # every ENACTED bill without a file
-    python harvest_text.py --titles 14     # only bills amending Title 14
+Output: one committed JSON per item in data/bill_text/<file_number>.json.
+The text of a finished item (passed, or died with its session) does not change,
+so for those the cache is append-only. An item still live (pending, or in or held
+in committee) can still be amended, so each run refetches it; its file is rewritten
+only when the text or the version list changed, so an unchanged item doesn't churn
+the record every week. --refresh refetches everything.
+
+    python harvest_text.py                 # every item without a file, and every live item
+    python harvest_text.py --titles 14     # only enacted bills amending Title 14
     python harvest_text.py --titles 14 4 15 --limit 20
     python harvest_text.py --files 240058 210474-AA --refresh
 """
@@ -364,6 +372,8 @@ def _harvest_one(row: dict) -> dict:
         return {"file_number": row["file_number"], "error": "fetch failed"}
     rec = {
         "file_number": row["file_number"],
+        "type": row.get("type", ""),
+        "status": row.get("status", ""),
         "final_action": row.get("final_action", ""),
         "title": row.get("title", ""),
         "url": url,
@@ -391,16 +401,26 @@ def _harvest_one(row: dict) -> dict:
     return rec
 
 
+TEXT_TYPES = {"Bill", "Resolution", "Privileged Resolution"}
+LIVE_OUTCOMES = {"pending", "in-or-held-committee"}
+
+
+def is_live(row: dict) -> bool:
+    """Still before Council, so its text can still be amended."""
+    return row.get("outcome", "") in LIVE_OUTCOMES
+
+
 def targets(titles: list[str] | None, files: list[str] | None) -> list[dict]:
     rows = [r for r in csv.DictReader(LEGISLATION.open(encoding="utf-8"))
-            if r["status"] == "ENACTED" and r["type"] == "Bill" and r["url"]]
+            if r["type"] in TEXT_TYPES and r["url"]]
     if files:
         want = set(files)
         return [r for r in rows if r["file_number"] in want]
     if titles:
         hit = {c["file_number"] for c in csv.DictReader(CODE_SECTIONS.open(encoding="utf-8"))
                if c["title_num"] in titles}
-        rows = [r for r in rows if r["file_number"] in hit]
+        rows = [r for r in rows
+                if r["file_number"] in hit and r["type"] == "Bill" and r["status"] == "ENACTED"]
     return rows
 
 
@@ -416,7 +436,7 @@ def write_index() -> int:
     """
     recs = sorted((json.loads(f.read_text(encoding="utf-8")) for f in OUT_DIR.glob("*.json")),
                   key=lambda r: r["file_number"])
-    cols = ["file_number", "final_action", "source", "version", "has_certified_copy",
+    cols = ["file_number", "type", "status", "final_action", "source", "version", "has_certified_copy",
             "n_additions", "n_deletions", "sections_amended", "sections_cited",
             "chars", "sha256", "retrieved", "error", "title"]
     with INDEX.open("w", newline="", encoding="utf-8") as f:
@@ -431,6 +451,10 @@ def write_index() -> int:
         w = csv.writer(f)
         w.writerow(["file_number", "final_action", "section"])
         for r in recs:
+            # The code-refresh join: only law. A bill that never passed reprints
+            # sections it would have changed, which the Code never saw.
+            if r.get("type", "Bill") != "Bill" or r.get("status", "ENACTED") != "ENACTED":
+                continue
             for sec in r.get("sections_amended", []):
                 w.writerow([r["file_number"], r.get("final_action", ""), sec])
     return len(recs)
@@ -451,7 +475,7 @@ def main(argv: list[str] | None = None) -> int:
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     todo = [r for r in targets(args.titles, args.files)
-            if args.refresh or not out_path(r["file_number"]).exists()]
+            if args.refresh or is_live(r) or not out_path(r["file_number"]).exists()]
     if args.limit:
         todo = todo[: args.limit]
     print(f"bill text: {len(todo)} to fetch", flush=True)
@@ -467,8 +491,14 @@ def main(argv: list[str] | None = None) -> int:
             if rec.get("error"):
                 errors.append(f"{rec['file_number']}: {rec['error']}")
                 return  # no file written: the next run retries it
-            out_path(rec["file_number"]).write_text(
-                json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            path = out_path(rec["file_number"])
+            if path.exists():
+                old = json.loads(path.read_text(encoding="utf-8"))
+                same = all(old.get(k) == rec.get(k) for k in
+                           ("sha256", "versions", "version", "status", "attachments", "title"))
+                if same:
+                    return  # unchanged: keep the file (and its retrieved date) as it is
+            path.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             if done % 50 == 0:
                 print(f"  {done}/{len(todo)}", flush=True)
 

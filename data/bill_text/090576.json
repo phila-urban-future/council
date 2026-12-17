@@ -1,0 +1,30 @@
+{
+ "file_number": "090576",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2009",
+ "title": "Authorizing the paving of Twenty-sixth Street from Penrose Avenue to a point southwardly therefrom, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233763&GUID=A81F38A6-443F-4F50-98F3-88756A9AEF9C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09057600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200235&GUID=E6DF4B6E-1950-4707-BFB4-0D9C632A011B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Twenty-sixth Street from Penrose Avenue to a point southwardly therefrom, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Twenty-sixth Street from Penrose Avenue to a point approximately oneeightthirtyfeet southwardly therefrom; {+Provided+}, that the said Twenty-sixth Street shall first be properly dedicated or opened to the use of the public.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the City Solicitor and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Twenty-sixth Street from Penrose Avenue to a point approximately oneeightthirtyfeet southwardly therefrom at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the costs thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "29e6cbd3bcf17b3768f68fc7422c3ceb32af4a8c076be6e618d178bbf66bde3a"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "100008",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in Advance Bank, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234150&GUID=B540C383-3F8D-438E-AE3D-D757FE3288CE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10000800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201025&GUID=05E98E4C-CFBA-4D6B-81DA-A61EEA8DC0EA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by amending Section 19-201, entitled City Depositories, by authorizing the City Treasurer to deposit funds in Advance Bank, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-200. CITY FUNDS-DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\r\n\n\r\n\n§ 19-201. City Depositories.\n\r\n\n\r\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n\r\n\n{+(j) Advance Bank+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "503ee1a4782bcfd8b9f74f3d2cd53de73cdcca09316506a2705635cb67f5271f"
+}

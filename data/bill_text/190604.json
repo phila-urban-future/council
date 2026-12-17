@@ -1,0 +1,38 @@
+{
+ "file_number": "190604",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending various sections of Title 9, entitled “Regulation of Businesses, Trades and Professions,” and Title 10, entitled “Regulation of Individual Conduct and Activity,” of The Philadelphia Code relating to duties of individuals and their weapons, firearms, ammunition and other related items that involve weapons and firearms by making these sections effective immediately; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3991750&GUID=F7F19957-B1A5-49B9-A0E9-CE4A015450FA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19060400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7336538&GUID=81A20C2A-4DBE-4706-B8FC-B26D292353D2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-810",
+  "10-818",
+  "10-822",
+  "10-828",
+  "10-832",
+  "10-833",
+  "10-837",
+  "9-606",
+  "9-607"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending various sections of Title 9, entitled “Regulation of Businesses, Trades and Professions,” and Title 10, entitled “Regulation of Individual Conduct and Activity,” of The Philadelphia Code relating to duties of individuals and their weapons, firearms, ammunition and other related items that involve weapons and firearms by making these sections effective immediately; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following provisions of The Philadelphia Code shall be effective immediately upon enactment of this Ordinance:\n\n§ 9-606. Ammunition.\n\n§ 9-607. Firearms.\n\n§ 10-810. Weapons and Dangerous Devices.\n\n(1) Discharging Firearms. No person shall fire or discharge recklessly and\n\nwithout reasonable cause any rifle, gun, pistol, or other firearm.\n\n.\n\n§ 10-814a. Acquisition or Transfer of Firearms.\n\n§ 10-818. Firearms in Public Places.\n\n§ 10-821b. Contraband Weapons, Accessories and Ammunition.\n\n§ 10-822. Carrying of Weapons in or on Public and Private Buildings.\n\n§ 10-828. Strict Liability for Damages Caused by Certain Firearms.\n\n§ 10-830a. Reporting Requirements Upon the Application for or Renewal of a License to\n\nCarry a Firearm.\n\n§ 10-831a. Straw and Multiple Handgun Purchase Reduction.\n\n§ 10-832. Firearms Tracing.\n\n§ 10-833. Possession of Weapons on School Property.\n\n§ 10-835a. Prohibited Possession, Sale and Transfer of Firearms by Persons Subject to\n\nProtection From Abuse Orders.\n\n§ 10-837. Sale or Transfer of Ammunition.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1eb71f9ee261d97fe3d2748b72021e4c7b4c3b947dfc78fc8d1fb3ca9049a4ae"
+}

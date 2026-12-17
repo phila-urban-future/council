@@ -1,0 +1,30 @@
+{
+ "file_number": "040336",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-305 of The Philadelphia Code, relating to \"C-4\" commercial and \"C-5\" commercial districts, by requiring that prior to the issuance of certain permits, a Zoning Board of Adjustment Certificate be obtained.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228062&GUID=572F45E1-6922-4157-A06D-1B1A9E2E44A7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04033600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195104&GUID=AED3D08C-ED9D-4DB1-BF4D-0EFFEB7ED9D8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-305"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-305 of The Philadelphia Code, relating to \"C-4\" commercial and \"C-5\" commercial districts, by requiring that prior to the issuance of certain permits, a Zoning Board of Adjustment Certificate be obtained.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-305 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nSection 14-305. \"C-4\" Commercial and \"C-5\" Commercial Districts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Use Regulations. It is the intention of this section of the Code to allow for types of uses that are commonly found in and compatible with, a high-density business core. The uses permitted in these districts are those which minimize negative impact upon and which are compatible with the use and enjoyment of the public sidewalks and public space by large numbers of people and which enliven and enhance the public use, experience and enjoyment of these spaces. Therefore, the specific uses permitted in these districts shall be the erection, construction, alteration or use of buildings and/or land for:\n\r\n\n\r\n\n(a) Parking garages, whether above or below ground level when the lot on which it is located has frontage on any of the following streets:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) {+With Certificate.+} The uses permitted in \"C-3\" Commercial Districts subject to all the use qualifications set forth therein, {+and provided that a Zoning Board of Adjustment Certificate, as hereinafter provided, is obtained,+} except:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4734e02e3a35d7acb9a31b0522d91bd37815a54fe988c4d05ab5661343dc55d8"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "141025",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 16 of The Philadelphia Code, entitled \"Public Property,\" by amending Chapter 16-300 of The Philadelphia Code, entitled \"Maintenance and Supervision,\" prohibiting the parking of certain vehicles on certain sections of City-owned property; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2101249&GUID=4DF510B2-FB76-41CA-BBD0-48AC4F3C14CF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14102500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3420876&GUID=C8FF6870-3972-4B73-BEE3-331D161371AA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-301"
+ ],
+ "sections_cited": [
+  "12-2902"
+ ],
+ "n_additions": 12,
+ "n_deletions": 6,
+ "italic_runs": 20,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 16 of The Philadelphia Code, entitled Public Property, by amending Chapter 16-300 of The Philadelphia Code, entitled Maintenance and Supervision, prohibiting the parking of certain vehicles on certain sections of City-owned property; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 16 of The Philadelphia Code is hereby amended as follows:\n\r\n\nTITLE 16. PUBLIC PROPERTY.\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 16-300. MAINTENANCE AND SUPERVISION.\n\r\n\n\r\n\n§ 16-301. City Hall Aprons.\n\r\n\n\r\n\n{+(1)+} [Automobile] {+Vehicle+} parking shall {+not+} be permitted on the aprons of City Hall designated as north side, east side and south side [in accordance with the following:] {+with the following exceptions:+}\n\r\n\n\r\n\n{+(a) Vehicles operated by licensed contractors with a Contractor Parking Permit as defined by § 12-2902 of The Philadelphia Code may park on the apron when performing active work within City Hall, and with the approval of the Commissioner of Public Property.+}\n\r\n\n\r\n\n{+(b) Vehicles operated by the Center City District or such successor entity with the responsibility of maintaining Dilworth Park.+}\n\r\n\n\r\n\n{+(c) Other vehicles granted a permit by the Commissioner of Public Property for special purposes and for a period not to exceed thirty (30) days.+}\n\r\n\n\r\n\n[(1) The Commissioner of Public Property shall within thirty (30) days prepare a plan for the allotment of spaces.\n\r\n\n\r\n\n(2) Said plan shall have spaces allotted to the Mayor and no less than 20 spaces allotted to the Council on a 24 hour day basis.\n\r\n\n\r\n\n(3) Each space shall be marked and identified for use by designated vehicles only.\n\r\n\n\r\n\n(4)] {+(2)+} The entire area shall be designated a tow-away zone for unauthorized vehicles and subject to the regulations for such zones.\n\r\n\n\r\n\n[(5)] {+(3)+} Sufficient identification shall be visible on each vehicle to [check the usage of] {+verify permission to park in such+} space.\n\r\n\n{+(4) The Department shall maintain an online public listing of permits granted for the purpose of parking on the aprons of City Hall.+}\n\r\n\n\r\n\n[(6) The plan shall not be in effect until Council has passed a resolution approving it.]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect in thirty (30) days.\n\r\n\n\r\n\n\r\n\n________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicates new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3e37dd3b644959ab14aa029706dc9688664d97b8144dbd236d8c797f3588686a"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "010556",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "12/31/2003",
+ "title": "Establishing a \"No Parking Any Time\" regulation on the east side of North Third street between Clearfield street and Allegheny avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225811&GUID=1642AE83-66A6-4DA7-B693-670FDF60DFD5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01055600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199251&GUID=F6073A5A-CE55-410F-A9CF-30BA8B5AB2F8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a \"No Parking Any Time\" regulation on the east side of North Third street between Clearfield street and Allegheny avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following \"No Parking Any Time\" regulation is hereby established:\n\r\n\n\r\n\nNO PARKING ANY TIME\n\r\n\n\r\n\nEast side of North Third street between Clearfield street and Allegheny avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c80153ef8dcb20677c18277bfa8f7e921d435a36fa2f9e57ddb7879b8cefe065"
+}

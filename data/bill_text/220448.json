@@ -1,0 +1,27 @@
+{
+ "file_number": "220448",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "9/14/2023",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to provide for a height allowance for certain solar collectors; all under terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5657757&GUID=6D80E4EF-DDFA-4BC6-95F0-0F17CB2756F4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-203",
+  "14-604",
+  "14-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 15,
+ "n_deletions": 5,
+ "italic_runs": 19,
+ "strike_runs": 1,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to provide for a height allowance for certain solar collectors; all under terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 4 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-200. DEFINITIONS\n\n* * *\n\n§ 14-203. Definitions.\n\n* * *\n\n{+(*) Roof-mounted solar collector system.+}\n\n{+A system that incorporates solar collectors, apparatuses that affix the system to a roof, and associated photovoltaic-related equipment.+}\n\n{+(*) Solar collector.+}\n\n{+A device used to convert solar radiation into electricity.+}\n\n{+(*) Solar collector support structure.+}\n\n{+A supplemental structure that hosts solar collectors with the purpose of sufficiently elevating the system above the surface of the roof to maintain the function of the area beneath the system.+}\n\n* * *\n\nCHAPTER 14-600. USE REGULATIONS\n\n* * *\n\n§ 14-604. Accessory Uses and Structures.\n\n* * *\n\n(7) Solar Collectors.\n\n(a) Roof-mounted solar {+collector systems+} [collectors and associated solar collector support structures] {+are permitted accessory structures in all zoning districts.+}\n\n{+(b) Solar collector support structures are permitted accessory structures in all zoning districts+} are permitted accessory structures in all zoning districts, subject to the following standards:\n\n* * *\n\n[-(b)-]{+(c)+} ***\n\n* * *\n\n§ 14-701. Dimensional Standards.\n\n* * *\n\n(6) Exceptions to Dimensional Standards.\n\n* * *\n\nTable 14-701-6: Exceptions to Dimensional Standards\n\nExceptions to Height Limits\n\nType of District\n\nPermitted Encroachment\n\nAll Districts\n\n* * *\n\nSolar {+collector+} [collectors and related] support structures may extend above the height limits up to 9 ft.; see § 14-604(7) (Solar Collectors).\n\n* * *\n\nExceptions to Yard, Setback, and Open Area Requirements\n\nType of District\n\nPermitted Encroachment\n\nResidential Districts\n\n* * *\n\n{+Roof-mounted solar collector system.+}\n\nSolar [energy collectors:] {+collector support structure:+} see § 14-604(7) (Solar Collectors).\n\n* * *\n\nCommercial, Industrial, and Special Purpose districts\n\n* * *\n\n{+Roof-mounted solar collector system.+}\n\nSolar [energy collectors:] {+collector support structure:+} see § 14-604(7) (Solar Collectors).\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "563ac1c3ff231a933e26733a17d32daa696b6f93d9a0044d1af4569349200704"
+}

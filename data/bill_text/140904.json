@@ -1,0 +1,43 @@
+{
+ "file_number": "140904",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/5/2015",
+ "title": "Amending various sections of Title 9, entitled \"Regulation of Businesses, Trades and Professions,\" and Title 10, entitled \"Regulation of Individual Conduct and Activity,\" of The Philadelphia Code, to provide for suspension of their effectiveness pending State authorizing legislation; and amending Section 10-819, entitled \"State of Emergency,\" to delete certain language; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2016353&GUID=C7581858-5F69-49B6-B980-57FB9148299E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14090401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3636353&GUID=20C318F6-4E28-4251-9217-10B39E09AF99"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-810",
+  "10-814",
+  "10-818",
+  "10-822",
+  "10-828",
+  "10-830",
+  "10-832",
+  "9-606",
+  "9-607"
+ ],
+ "sections_cited": [
+  "10-819"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending various sections of Title 9, entitled Regulation of Businesses, Trades and Professions, and Title 10, entitled Regulation of Individual Conduct and Activity, of The Philadelphia Code, to provide for suspension of their effectiveness pending State authorizing legislation; and amending Section 10-819, entitled State of Emergency, to delete certain language; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following provisions of The Philadelphia Code shall not be effective until the enactment of authorizing legislation by the Pennsylvania General Assembly:\n\r\n\n\r\n\n§ 9-606. Ammunition.\n\r\n\n\r\n\n§ 9-607. Firearms.\n\r\n\n\r\n\n§ 10-810. Weapons and Dangerous Devices.\n\r\n\n\r\n\n(1) Discharging Firearms. No person shall fire or discharge recklessly and without reasonable cause any rifle, gun, pistol, or other firearm.\n\r\n\n\r\n\n§ 10-814. Acquisition or Transfer of Firearms.\n\r\n\n\r\n\n§ 10-818. Firearms in Public Places.\n\r\n\n\r\n\n§ 10-821b. Contraband Weapons, Accessories and Ammunition.\n\r\n\n\r\n\n§ 10-822. Carrying of Weapons in or on Public and Private Buildings.\n\r\n\n\r\n\n§ 10-828. Strict Liability for Damages Caused by Certain Firearms.\n\r\n\n\r\n\n§ 10-830. Reporting Requirements Upon the Application or Renewal of a License to Carry a Firearm.\n\r\n\n\r\n\n§ 10-831a. Straw and Multiple Handgun Purchase Reduction.\n\r\n\n\r\n\n§ 10-832. Firearms Tracing.\n\r\n\n\r\n\n§ 10-835a. Prohibited Possession, Sale and Transfer of Firearms by Persons Subject to Protection From Abuse Orders.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b64649b4dc243e8b2bb0cd0e1e9dad8e72663d1b93ab2698cb77ec82ce787470"
+}

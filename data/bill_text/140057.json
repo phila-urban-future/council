@@ -1,0 +1,32 @@
+{
+ "file_number": "140057",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/27/2014",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a lease agreement with the Philadelphia Municipal Authority to lease from the City of Philadelphia the premises commonly known as the Chalfont Recreation Center, for further sublease, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1653907&GUID=24EBE09F-5153-4C98-93B4-538A22FB44D4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140057 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2898552&GUID=26A1EEF7-2A2D-424F-951A-DEDBDA61C320"
+  },
+  {
+   "name": "CertifiedCopy14005700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2944313&GUID=A4F24048-9F31-483D-A68A-B74FC41175AA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a lease agreement with the Philadelphia Municipal Authority to lease from the City of Philadelphia the premises commonly known as the Chalfont Recreation Center, for further sublease, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to enter into an agreement, under the terms and conditions set forth in Exhibit A attached hereto, to lease to the Philadelphia Municipal Authority the premises commonly known as the Chalfont Recreation Facility, for further sublease to the Calvary Athletic Association.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and carry out the purpose of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7380b7724931fecd537a03a3c9a69a7b979d25c248b6b61d5a51303bea54e500"
+}

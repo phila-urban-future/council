@@ -1,0 +1,38 @@
+{
+ "file_number": "220943",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Authorizing the paving of 34th Street from Maiden Lane to Jackson Street, Forten Way from Maiden Lane to Jackson Street, and Jackson Street from 34th Street to Vare Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5954072&GUID=57C9ECBE-B97E-4220-AED3-9EB0BAAC1451&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L220943 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11491769&GUID=A4B1A8A9-4806-4E29-855F-8611A326DB17"
+  },
+  {
+   "name": "Bill No. 22094300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11505274&GUID=1FFF1654-C8E1-4577-B7B7-D539E993BFCD"
+  },
+  {
+   "name": "CertifiedCopy22094300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11896521&GUID=C15308DB-1C72-40BC-94EA-C3FC0959B303"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the paving of 34th Street from Maiden Lane to Jackson Street, Forten Way from Maiden Lane to Jackson Street, and Jackson Street from 34th Street to Vare Avenue, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of 34th Street from Maiden Lane to Jackson Street, Forten Way from Maiden Lane to Jackson Street, and Jackson Street from 34th Street to Vare Avenue.\n\nSubject to all other sections of this Ordinance, the locations of the roads to be paved, including, 34th Street, Forten Way, and Jackson Street are generally shown on the Proposed Street Plan, dated October 5, 2022, prepared by Pennoni Associates Inc., attached to this Ordinance as Exhibit “A” and incorporated herein by this reference.\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the City Solicitor and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave 34th Street from Maiden Lane to Jackson Street, Forten Way from Maiden Lane to Jackson Street, and Jackson Street from 34th Street to Vare Avenue, at its sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\nSECTION 3. No contract or agreement pursuant to Sections 1 and 2 of this Ordinance for the paving work authorized herein shall be entered into unless and until the said streets have been properly dedicated or opened to the use of the public.\n\nSECTION 4. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "6ad5da44daae25306e788a1daf69fc6320cf0391d771ac075c2b8d96f9399b3f"
+}

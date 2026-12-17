@@ -1,0 +1,41 @@
+{
+ "file_number": "240492",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2024",
+ "title": "Amending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6700341&GUID=34CCA6D2-F21A-45BA-8876-237A7BC25B90&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24049200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12977727&GUID=8D4C7562-2454-443B-B296-ADF33891040C"
+  },
+  {
+   "name": "Bill No. 240492, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13007987&GUID=1CC77BE7-960E-4AFC-AFE9-5B69426521E6"
+  },
+  {
+   "name": "CertifiedCopy24049201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13038021&GUID=01AF34ED-9784-4A13-A313-8175822B62BC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1301.1 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-1301.1. Homestead Exclusion.\n\n* * *\n\n(2.3) Commencing in tax year 2023, and continuing [thereafter,] {+through and including tax year 2024,+} a homestead exclusion is hereby provided in the amount of eighty thousand dollars ($80,000).\n\n{+(2.4) Commencing in tax year 2025, and continuing thereafter, a homestead exclusion is hereby provided in the amount of one hundred thousand dollars ($100,000).+}\n\n* * *\n\nEnd",
+ "certified_version": "1",
+ "sha256": "65668bbc3aa0a6465d2829df59839d5170019cc41ea803dea25218bf9b7ea097"
+}

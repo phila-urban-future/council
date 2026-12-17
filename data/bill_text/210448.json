@@ -1,0 +1,28 @@
+{
+ "file_number": "210448",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Establishing parking regulations on both sides of Webster Street, between 20th Street and 21st Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4953487&GUID=247C896A-997E-41B5-9920-FE003AA96CDC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21044800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9537143&GUID=453F297F-7158-458E-B172-D5CB231F0E8D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations on both sides of Webster Street, between 20th Street and 21st Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nThe following parking regulation is hereby established:\n\nNO STOPPING ANYTIME\n\nTOW AWAY ZONE\n\nWebster Street, both sides, 20th Street to 21st Street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "454bc32abd08faf009cf8de4ae99433ac25a1af83371ce702059a6a2afd024c7"
+}

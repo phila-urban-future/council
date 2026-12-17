@@ -1,0 +1,28 @@
+{
+ "file_number": "020465",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Establishing a parking regulation on Rosewood street, east side, Snyder avenue to Jackson street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226481&GUID=47C5A123-68E0-4C96-8CDB-698FA2B2635A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02046500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198767&GUID=FBCE8771-9D8E-4B84-B6DA-3DC875BC24CE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Rosewood street, east side, Snyder avenue to Jackson street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nRosewood street, east side, Snyder avenue to Jackson street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "401c70269817f5bb943f23530e976426bfa24bcc9970503c874b9cf95771be9c"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "120873",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/6/2012",
+ "title": "Establishing a parking regulation on Natrona street, east side, Brandywine street to Haverford avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236861&GUID=704FDE5B-7406-4676-841E-6238E12A42FD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12087300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2523669&GUID=6A3BB58B-084A-471A-9B36-2B4D2EE99C22"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Natrona street, east side, Brandywine street to Haverford avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #3\n\r\n\n\r\n\n\r\n\nNatrona street, east side, Brandywine street to Haverford avenue.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d964b9ccb1a5ee822234736bc6860855a3bbfc13e96e9b86c0dde992e270b86e"
+}

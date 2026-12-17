@@ -1,0 +1,41 @@
+{
+ "file_number": "250123",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/8/2025",
+ "title": "Amending Section 6-503 of The Philadelphia Code, entitled \"Licenses and Permits,\" to provide for the suspension of licenses for businesses not in compliance with applicable state regulations and/or whose physical layout significantly differs from the originally approved floor plan, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7144948&GUID=3BF62783-2B41-4691-AFE8-9579333C6A95&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25012300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13783222&GUID=E48728A3-F9F9-4B75-A714-507206474ACD"
+  },
+  {
+   "name": "Bill No. 250123, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14120953&GUID=BCC4269C-8C5F-4A05-962C-62F019FB627B"
+  },
+  {
+   "name": "CertifiedCopy25012301",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14248954&GUID=F6169566-2117-4661-B16B-B8538D11BD4A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-503"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 6-503 of The Philadelphia Code, entitled \"Licenses and Permits,\" to provide for the suspension of licenses for businesses not in compliance with applicable state regulations and/or whose physical layout significantly differs from the originally approved floor plan, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 6-503 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 6-500. ADMINISTRATIVE PROVISIONS\n\n***\n\n§ 6-503. Licenses and Permits.\n\n***\n\n(2) Suspension of License or Permit\n\n(a) Whenever the Department finds any person holding any license or permit has violated any of its condition, and that such violation is willful or constitutes a menace to public health requiring immediate corrective action, it shall certify such violation to the Department of Licenses and Inspections which shall forthwith suspend such license or permit.\n\n{+1. Any business operating under a license or permit issued pursuant to this Chapter that is found to be non-compliant with applicable state regulations or licensing requirements shall be subject to revocation or non-renewal of its City-issued license or permit.+}\n\n{+2. Any holder of a restaurant license whose current floor plan or physical layout differs substantially from the layout approved at the time of licensing-without prior authorization or amendment approval by the Department-may have their license subject to revocation or non-renewal of its City-issued license or permit.+}\n\n(b) The Department of Licenses and Inspections may thereafter revoke such licenses or permit in accordance with the procedures set forth in subsection 6-503(3).\n\n(c) While an appeal from the suspension of any license or permit is pending, such suspension shall nevertheless become immediately effective.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "f6682d641f96156df24a36d5885f7059e2cee4f9597599fde81e3fa495fb0bc0"
+}

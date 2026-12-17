@@ -1,0 +1,37 @@
+{
+ "file_number": "190944-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by modifying the duration and/or amount of certain tax abatements, and by providing for periodic evaluation of the abatements authorized by Sections 19-1303(2), 19-1303(3) and 19-1303(4), all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4249523&GUID=AA2B662A-ACC3-4E92-89A5-8AE687F2B45E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 190944-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7952968&GUID=92667AF7-9124-4457-824B-14DF6AE2B3A1"
+  },
+  {
+   "name": "CertifiedCopy190944-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8006844&GUID=A104C5DE-E0BB-47CE-BBC5-5BC8481C4F17"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by modifying the duration and/or amount of certain tax abatements, and by providing for periodic evaluation of the abatements authorized by Sections 19-1303(2), 19-1303(3) and 19-1303(4), all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n* * *\n\n§ 19-1303(2). Authorization to Offer Exemption from Real Estate Taxes on Improvements to Residential Properties.\n\n* * *\n\nC. Definitions.\n\n(1) In this Section the following definitions shall apply:\n\n* * *\n\n(c) Improvements shall be any repairs, constructions, or reconstruction, including additions and alterations, which have the effect of rehabilitating a structure so that it becomes habitable or attains a higher degree of housing safety, health or amenity, or is brought into compliance with the laws, ordinances, or regulations of the City of Philadelphia. Ordinary upkeep and maintenance{+, or the building or erection of new dwelling units upon vacant land,+} shall not be deemed an improvement.\n\n* * *\n\n§ 19-1303(4). Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties.\n\n* * *\n\nD. Exemption Amount.\n\n(1) The exemption from real estate taxes shall be limited to that portion of the assessment valuation attributable to the cost of construction of the new eligible dwelling unit.\n\n(2) The exemption from real estate taxes shall be limited to that construction for which an exemption has been requested in the manner set forth below, and for which a separate assessment has been made by the Board of Revision of Taxes.\n\nE. Exemption Schedule.\n\n(1) {+With respect to applications for exemption initially applied for on or before December 31, 2020,+} [One] {+one+} hundred percent of the assessable amount of the construction costs shall be exempted from real estate taxes for a period of ten years immediately following the date on which settlement is made, and a required certificate of use and occupancy is issued on an eligible dwelling unit. After the tenth year, the exemption shall terminate.\n\n{+(2) With respect to applications for exemption initially applied for after December 31, 2020, the assessable amount of the construction costs shall be exempted from real estate taxes for a period of ten years immediately following the date on which settlement is made, and a required certificate of use and occupancy is issued on an eligible dwelling unit, as follows: one hundred percent (100%) of the assessable amount of the construction costs shall be exempted in the first year; ninety percent (90%) in the second year; eighty percent (80%) in the third year; seventy percent (70%) in the fourth year; sixty percent (60%) in the fifth year; fifty percent (50%) in the sixth year; forty percent (40%) in the seventh year; thirty percent (30%) in the eighth year; twenty percent (20%) in the ninth year; and ten percent (10%) in the tenth year. After the tenth year, the exemption shall terminate.+}\n\n* * *\n\n[I. Effective Date.\n\n(1) The provisions of this Section shall apply to applications for exemptions initially applied for on or after July 1, 1990.] {+Reserved.+}\n\n* * *\n\n{+K. Periodic Evaluation Requirement. At least once every three years, beginning with the year 2024, the Council shall, by separate ordinance, select an independent expert to evaluate the specific impact on the real estate market of the modification made by subsection 19-1303(4)(E)(2) to the exemption authorized by § 19-1303(4). The expert shall also comprehensively evaluate the overall impact of the exemptions for commercial and residential construction authorized by §§ 19-1303(2), 19-1303(3) and 19-1303(4), and shall submit recommendations for any modifications to those exemptions. The expert engaged for this purpose shall be selected pursuant to the procedure set forth in Chapter 17-1400 for the awarding of non-competitively bid contracts. Final copies of the report shall be provided to the Mayor, each member of Council, and to the Clerk of Council, who shall see to it that a copy is posted on the City’s official internet site.+}\n\n______________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "cf747c4d3e5c6d48c5608f1123c2958ab5be3fe979cd89bdcb93bfc9d3ca8e09"
+}

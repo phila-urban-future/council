@@ -1,0 +1,26 @@
+{
+ "file_number": "000003",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2000",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2001-2006 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224440&GUID=B81206BD-E15F-4071-8968-5D3B43DF5228&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo adopt a Capital Program for the six Fiscal Years 2001-2006 inclusive.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. A Capital Program for the six Fiscal Years 2001-2006, inclusive, totaling four billion one hundred two million two hundred two thousand (4,102,202,000) dollars in estimated cost, is hereby adopted as follows:\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d7359768dc3c00b44ca77180900092e7926aacb02c7452c1f8af2980ec6317e6"
+}

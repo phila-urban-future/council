@@ -1,0 +1,32 @@
+{
+ "file_number": "070272",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2007",
+ "title": "Amending Chapter 10-600 of The Philadelphia Code, entitled \"Public Places - Prohibited Conduct,\" by amending Section 10-612, entitled \"Gambling,\" by amending the penalty provisions for certain violations and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231328&GUID=96A2FBAB-F587-4F54-8639-F3F9A70D2CBE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07027200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196442&GUID=1384F517-006E-42EE-8434-645EE1D32413"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-612"
+ ],
+ "sections_cited": [
+  "10-1604"
+ ],
+ "n_additions": 8,
+ "n_deletions": 2,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-600 of The Philadelphia Code, entitled “Public Places – Prohibited Conduct,” by amending Section 10-612, entitled “Gambling,” by amending the penalty provisions for certain violations and making certain technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-600. PUBLIC PLACES-PROHIBITED CONDUCT.\n\n* * *\n\n§ 10-612. Gambling.\n\n* * *\n\n(3) Penalties.\n\n(a)The penalty for a violation of this Section shall be a fine not exceeding $300.00 {+except for violations regulated by subsection (b)+}.\n\n{+(b) Any person violating this Section in a playground owned or controlled by the City shall have committed a Class III offense and shall be subject to the fines set forth in subsection 1-109(3), or imprisonment for not more than ninety (90) days, or both.+}\n\n[(b)] {+(c)+} Repeat Offenders. Any person who commits, on more than one occasion, a violation of this Section shall be guilty of a separate offense of Repeat Violation, and for each such Repeat Violation, shall be subject to a fine of not more than three hundred (300) dollars, or imprisonment for not more than ninety (90) days, or both. {+Repeat offenders of subsection (b) shall be subject to the fines set forth in subsection 1-109(3)+}, {+or imprisonment for not more than ninety (90) days, or both.+} A person shall be guilty of a Repeat Violation regardless whether the second or subsequent violation occurs before or after a judicial finding of a first or previous violation. Each violation, after the first, shall constitute a separate Repeat Violation offense.\n\n[(c)] {+(d)+} Notwithstanding the foregoing, any person authorized to enforce ordinances may, at their discretion, seize any monies, in plain sight and identifiable as a profit of the gambling, at the time of the violation. Such monies, not exceeding $300.00, shall be forfeited{+, except that for violations of subsection (b), such monies, not exceeding the fines set forth under subsection 1-109(3), shall be forfeited+}. Any monies seized shall be processed and directed to the Director of Finance and the Bureau of Administrative Adjudication pursuant to § 10-1604.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "12fff506cd9a71ffb1986bd3e574c129079020f62907b31379d8bd269943fb78"
+}

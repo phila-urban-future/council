@@ -1,0 +1,28 @@
+{
+ "file_number": "030717",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no parking regulation on Grakyn Lane, Wissahickon Avenue to Clyde Lane, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227574&GUID=3E176605-783C-4AA5-9FB2-3A15907C2A31&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03071700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199510&GUID=CC151AFA-5BCA-4D43-8A58-F87C3B1D349A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on Grakyn Lane, Wissahickon Avenue to Clyde Lane, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no parking regulation is hereby established:\n\r\n\n\r\n\nNO PARKING FROM 9:30 PM TO 6:00 AM\n\r\n\n\r\n\nGrakyn Lane, Wissahickon Avenue to Clyde Lane, both sides.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6f3eabd8e37c79a43986fcdbfb0d0bee25f672b71843bfe963a7030a623b15d5"
+}

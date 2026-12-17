@@ -1,0 +1,34 @@
+{
+ "file_number": "050863-A",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 12-1117 of The Philadelphia Code, entitled \"Physically Handicapped and Disabled or Severely Disabled Veteran Parking,\" by amending the provision relating to metered parking for physically handicapped persons and severely-disabled veterans, and making such amendment contingent on the enactment of an ordinance relating to the establishment of parking for motor-driven cycles and similar motor vehicles, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229691&GUID=38053297-CDCB-417A-8AEB-2B37EE768CC8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 050863-A02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199569&GUID=4F156520-6E8C-43CB-950B-701E08250D74"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-1117"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-1117 of The Philadelphia Code, entitled “Physically Handicapped and Disabled or Severely Disabled Veteran Parking,” by amending the provision relating to metered parking for physically handicapped persons and severely-disabled veterans, and making such amendment contingent on the enactment of an ordinance relating to the establishment of parking for motor-driven cycles and similar motor vehicles, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-1117 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-1100. MISCELLANEOUS REGULATIONS AND PENALTIES.\n\n* * *\n\n§ 12-1117. Physically Handicapped and Disabled or Severely Disabled Veteran Parking.\n\n* * *\n\n(3) Reserved on-street parking for physically handicapped persons and severely-disabled veterans; reserved on-street accessible parking spaces.\n\n* * *\n\n(f) On each side of each {+even- numbered+} hundred block on which there is metered parking {+and on such other metered blocks as the Parking Authority+}, {+in conjunction with the Streets Department, deems necessary to provide persons with disabilities meaningful access to parking in the vicinity,+} one reserved accessible parking space shall be located as close as possible to an accessible curb ramp, marked by signs at both ends of the space showing the symbol of accessibility. Parking at each accessible space shall be regulated by an electronic meter which has no moving parts, handles or thumb slides, which is programmed to accept at least seven different coins or tokens, and which is painted blue. No vehicle may park at any such space except a motor vehicle bearing a handicapped plate, a handicapped parking placard, a severely-disabled veteran’s plate, or a severely-disabled veteran placard and which is being operated by or for the transportation of a physically handicapped person or a severely-disabled veteran. Drivers of such vehicles shall be entitled to park in an accessible space for a period of sixty (60) minutes in excess of the maximum time limit and without payment of any parking meter fees during that sixty (60) minute period. Such motor vehicles shall comply with all parking prohibitions, including, but not limited to, snow emergency, street cleaning or resident parking. {+In determining whether a parking space should be reserved as an accessible parking space, the Parking Authority and the Streets Department shall consider, among other factors, the proximity of the proposed space to other reserved accessible parking spaces, the utilization rate of any reserved accessible parking space currently located thereon, and the proximity of the proposed space to any educational institutions, government buildings, hospitals, medical centers, cultural institutions or recreational facilities.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect only upon the enactment of Bill No. 050864 relating to the establishment of parking for motor-driven cycles and similar motor vehicles.\n\n__________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1f2ab1ba60efe412f087431577d11aa893ba1a2e45ed88c307ca0854e7a9e33c"
+}

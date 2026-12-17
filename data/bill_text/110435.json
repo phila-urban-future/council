@@ -1,0 +1,30 @@
+{
+ "file_number": "110435",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Section 9-213 of the Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location on the sidewalk of the west side of Germantown Avenue between North 10th Street and North Alder Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235472&GUID=899C9D4E-075B-4115-A655-9D9DE5B3F391&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11043500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202143&GUID=FAE450FE-273E-4569-A009-280030E7343C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of the Philadelphia Code, entitled Farmers' Markets, by adding a permissible location on the sidewalk of the west side of Germantown Avenue between North 10th Street and North Alder Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nPermissible Locations:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) The sidewalk of the west side of Germantown Avenue between North 10th Street and North Alder Street+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4784f7f7ab4835c5ceb9dbfa8ae58ad9a489de51ceab7ab987162a1bb236a0ae"
+}

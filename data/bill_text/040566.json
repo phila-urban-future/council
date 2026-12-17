@@ -1,0 +1,34 @@
+{
+ "file_number": "040566",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2004",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, by generally prohibiting the keeping of certain farm animals, including certain poultry and livestock, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228292&GUID=45732508-3A7B-4F7B-B684-E2806760ECA5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04056601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195234&GUID=D6CB2064-C7E6-4445-A691-C18B369A20C7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-101",
+  "10-112"
+ ],
+ "sections_cited": [],
+ "n_additions": 21,
+ "n_deletions": 11,
+ "italic_runs": 69,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, by generally prohibiting the keeping of certain farm animals, including certain poultry and livestock, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSection 1. Title 10 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF\n\r\n\nINDIVIDUAL CONDUCT AND ACTIVITY\n\r\n\n\r\n\nCHAPTER 10-100. ANIMALS\n\r\n\n\r\n\n§10-101. Definitions.\n\r\n\n\r\n\nIn this Chapter the following definitions apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\n{+Farm Animal. Any chicken, goose, duck, turkey, goat, sheep, pig, cow, or other farm animal, provided such other farm animal presents a public nuisance due to smell and/or noise. Does not include a cat or dog.+}\n\r\n\n\r\n\n\r\n\n[(8)] {+(9) * * *+}\n\r\n\n\r\n\n[(9)] {+(10) * * *+}\n\r\n\n\r\n\n[(10)] {+(11) * * *+}\n\r\n\n\r\n\n[(11)] {+(12) * * *+}\n\r\n\n\r\n\n[(12)] {+(13) * * *+}\n\r\n\n\r\n\n[(13)] {+(14) * * *+}\n\r\n\n\r\n\n[(14)] {+(15) * * *+}\n\r\n\n\r\n\n[(15)] {+(16) * * *+}\n\r\n\n\r\n\n\r\n\n§10-112. Keeping [Pigs.] {+Farm Animals+}\n\r\n\n\r\n\n(1) No person shall keep [pigs] {+a farm animal+} anywhere except [a licensed slaughterhouse for a period not exceeding 5 days for the purpose of being killed for use as food]:\n\r\n\n\r\n\r\n\n{+at a licensed slaughterhouse or commercial retailer of live animals sold to be killed for use as food;+}\n\r\n\n\r\n\n\r\n\r\n\n{+if the animal was purchased to be killed for food and is kept for no more than 24 hours;+}\n\r\n\n\r\n\n\r\n\r\n\n{+at a zoological park+};\n\r\n\n\r\n\n\r\n\r\n\n{+at a veterinary hospital or clinic;+}\n\r\n\n\r\n\n\r\n\r\n\n{+at an animal shelter;+}\n\r\n\n\r\n\n\r\n\r\n\n{+at a circus or other licensed entertainment venue;+}\n\r\n\n\r\n\n\r\n\r\n\n{+at a facility used for educational or scientific purposes, such as schools and laboratories; or+}\n\r\n\n\r\n\n\r\n\r\n\n{+on a parcel of real property of 3 or more acres, provided this subsection (h) shall not apply with respect to pigs.+}\n\r\n\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "cf5a8f6d7d9f10e5c1f9850f79f214238ef143a521304921f65fa5f16d8d7f5c"
+}

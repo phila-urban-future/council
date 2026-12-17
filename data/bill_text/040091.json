@@ -1,0 +1,30 @@
+{
+ "file_number": "040091",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/3/2004",
+ "title": "Amending Section 1-112 of The Philadelphia Code (\"Notices of Violation\") by revising the amount generally required to be remitted in response to a notice of violation in order to waive appearance before a Municipal Court Judge.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227817&GUID=624E52E1-729E-4299-86C8-65FFE147A8F7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04009100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195035&GUID=14C05ABE-C2A7-4460-8C28-1B787F06766F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "1-112"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 1-112 of The Philadelphia Code (Notices of Violation) by revising the amount generally required to be remitted in response to a notice of violation in order to waive appearance before a Municipal Court Judge.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Section 1-112 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nTITLE 1. GENERAL PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 1-100. DEFINITIONS AND CONSTRUCTION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§1-112. Notices of Violation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Any person who receives a notice of violation may, within ten (10) days, remit the required amount, admit the violation, and waive appearance before a Municipal Court Judge. The amount required to be remitted in response to a notice of violation is [twenty-five dollars ($25)] {+seventy-five dollars ($75)+}, or the maximum amount of the fine for that violation, whichever is less. The notice of violation shall contain an appropriate statement for signature by the violator for the purpose of admitting the violation and waiving a hearing, and shall be returned by the violator with remittance of the required amount.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9094a2ee8a64096580447d234c5d10f0ee422002ca9e9fd58c77bdb6556b9bf7"
+}

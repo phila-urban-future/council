@@ -1,0 +1,30 @@
+{
+ "file_number": "090218",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by revising the real estate tax rate, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233404&GUID=179D3F61-1044-4AB7-A4EF-88909F4784B0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09021800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197822&GUID=3F1E270F-544E-4155-81E8-AEAE6C58A11D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 4,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by revising the real estate tax rate, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n§ 19-1301. Real Estate Taxes.\n\n(1) For each of the following years, a tax is hereby levied at the following respective rates on each one hundred (100) dollars of the assessed value of taxable real property returned by the Board of Revision of Taxes in the year immediately preceding the stated year:\n\nYear of Tax Tax Rate\n\n* * * * * *\n\n2008 [and each year thereafter]\n\n{+through 2009+} $3.305\n\n{+2010+} {+$4.905+}\n\n{+2011+} {+$4.505+}\n\n{+2012 and each year thereafter $3.305+}\n\n* * *\n\nSECTION 2. Chapter 19-1300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n§ 19-1301. Real Estate Taxes.\n\n(1) For each of the following years, a tax is hereby levied at the following respective rates on each one hundred (100) dollars of the assessed value of taxable real property returned by the Board of Revision of Taxes in the year immediately preceding the stated year:\n\nYear of Tax Tax Rate\n\n* * * * * *\n\n2008 through 2009 $3.305\n\n2010 [$4.905] {+$5.405+}\n\n2011 [$4.505] {+$5.005+}\n\n2012 and each year thereafter [$3.305] {+$3.805+}\n\n* * *\n\nSECTION 3. Effective dates.\n\n(1) Section 1 of this Ordinance shall be effective immediately.\n\n(2) Section 2 of this Ordinance shall be effective upon certification by the City Solicitor to the Chief Clerk of Council and to the Revenue Commissioner, no later than November 16, 2009, that either or both of the following State authorizations were not enacted by November 13, 2009:\n\n(a) State legislation authorizing the City to increase its sale and use tax from one percent (1%) to two percent (2%).\n\n(b) State legislation authorizing the City to amortize its unfunded pension liability over a forty-year period.\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c0cca8fbec8d21450de7668891169332dc728690a28411ea346ccc97aa54c551"
+}

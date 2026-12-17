@@ -1,0 +1,37 @@
+{
+ "file_number": "040788-AA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2004",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled \"Service Businesses,\" by adding a new Section regulating the hours of operation of commercial establishments located on residential blocks and providing for penalties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228514&GUID=0C71F5DE-289D-48E6-9E90-72A9C0614318&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "3",
+ "versions": [
+  "0",
+  "1",
+  "2",
+  "3"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy040788-AA03.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194977&GUID=8FF856B3-A7C9-4809-94EF-DB2E0985C230"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-626"
+ ],
+ "sections_cited": [
+  "19-1304"
+ ],
+ "n_additions": 14,
+ "n_deletions": 0,
+ "italic_runs": 25,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled “Service Businesses,” by adding a new Section regulating the hours of operation of commercial establishments located on residential blocks and providing for penalties, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-600. SERVICE BUSINESSES.\n\n* * *\n\n{+§ 9-626. Commercial Establishments on Residential Blockfaces.+}\n\n{+(1) Legislative Findings. The Council finds that:+}\n\n{+(a) There has been a growing problem in neighborhoods with nuisance retail shops, including but not limited to take out, convenience establishments. As nuisance stores, these shops have become a haven for drug activity and crime.+}\n\n{+(b) Many of these take out establishments, because of the clientele which they attract and the late night hours during which they operate, have a negative impact upon the safety of adjacent areas, particularly when such adjacent areas are residential in nature.+}\n\n{+(c)+} {+In order to prevent crime and to promote a feeling of safety in the City of Philadelphia’s communities and neighborhoods, restrictions in addition to those contained in existing zoning ordinances and regulations are necessary to reduce the nighttime hours during which take out, commercial establishments located on predominantly residential blockfaces operate.+}\n\n{+(2) Legislative Purpose. The purpose of this Section is to decrease criminal activity at late-night commercial establishments and promote a feeling of safety on predominately residential blockfaces in the City.+}\n\n{+(3) Definitions.+}\n\n{+(a) Commercial Establishment. An establishment involved in the buying and selling of goods where consumers primarily purchase goods intended for consumption or use off premises.+}\n\n{+(b) Dwelling. A building which is used or intended to be used exclusively for living or sleeping by human occupants.+}\n\n{+(c) Residential Blockface. One side of a segment of a street that does not extend beyond any intersection with another street, or a portion thereof, and where eighty percent (80%) or more of the buildings are dwellings. A blockface shall not be considered a residential blockface if, geographically, fifty percent (50%) or more of the block frontage is comprised of commercial establishments.+}\n\n{+(4) Prohibited Conduct. Notwithstanding any other provision of this Code, no commercial establishment located on a residential blockface shall be open to the public between 11 P.M. and 6 A.M. For purposes of this ordinance, the location of a commercial establishment shall be determined by the street address assigned by the Board of Revision of Taxes under Section 19-1304(2).+}\n\n{+(5) Penalties. The penalty for violation of this Section shall be a fine of three hundred (300) dollars.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b7c3dde33d085da03d3e5a76283cc1325cec7a412279da35549838c662b9a4b3"
+}

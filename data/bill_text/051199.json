@@ -1,0 +1,30 @@
+{
+ "file_number": "051199",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/1/2006",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location on the sidewalk bounded by Tasker street, Passyunk avenue and Eleventh street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230027&GUID=34A2CA7F-EBCE-473B-9207-15F4F61C73C7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05119900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194801&GUID=583F2172-51A8-4656-A064-7303F6CB6AAE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding a permissible location on the sidewalk bounded by Tasker street, Passyunk avenue and Eleventh street, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Permissible Locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(x) The sidewalk bounded by Tasker street, Passyunk avenue and Eleventh street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1ae883bca5a2b4fc902143b86536f1751de442b2f7c1257b1267456dc909aa34"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "110631",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2011",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by regulating the public availability of police accident reports, including, but not limited to, providing for the confidentiality of certain information contained in such reports, and providing fees for the issuance of such reports, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235668&GUID=E4C525DB-4529-4739-A13A-D504014AF978&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11063101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202393&GUID=52BED15B-B428-4140-82FB-EECA3F6FE601"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-2001",
+  "21-2002"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 21 of The Philadelphia Code, entitled Miscellaneous, by regulating the public availability of police accident reports, including, but not limited to, providing for the confidentiality of certain information contained in such reports, and providing fees for the issuance of such reports, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nTITLE 21. MISCELLANEOUS.\n\r\n\n* * *\n\r\n\n{+CHAPTER 21-2000. POLICE ACCIDENT REPORTS.+}\n\r\n\n{+§21-2001. Confidentiality.+}\n\r\n\n{+(1) Except as provided in paragraph (2), a written police report pertaining to a motor vehicle accident shall be confidential and shall not be made available to the public.+}\n\r\n\n\r\n\n{+(2) The provisions of §21-2001 shall not apply to any person who is required to be furnished a copy of a police accident report upon request, pursuant to 75 Pa.C.S. §3751(b).+}\n\r\n\n{+§21-2002. Fees.+}\n\r\n\r\n\n{+The fee for providing a copy of a police accident report, or for providing information from such report, shall be $25.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall take effect upon the adoption of implementing regulations by the Department of Records, but in no event later than 45 days from the date it is approved.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "6ccadbee53bb5b4e311428d383b0bb4809774cce1eed9b43198928a383b9607e"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "051229",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates to the extent business privilege and realty transfer tax receipts exceed the revenue projections in the City's approved five year plan for 2006-2010.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230057&GUID=5D70F3E0-93B5-4ED7-8DF8-F0D6C283972B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05122900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194354&GUID=1F1A5C90-170F-4A71-A321-F0486F6FBD35"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 24,
+ "n_deletions": 15,
+ "italic_runs": 25,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates to the extent business privilege and realty transfer tax receipts exceed the revenue projections in the City's approved five year plan for 2006-2010.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-2604 of The Philadelphia Code is amended to read as follows:\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation\n\n(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (“Receipts rate in mills”), and an annual tax on net income at the percentage rate shown in the third column (“Net income rate %”), except that a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column:\n\nTable 1: Receipts Tax and Net Income Tax Rate\n\nTax Year\n\nReceipts rate in mills\n\nNet Income Rate %\n\n* * *\n\n2006\n\n1.75 mills\n\n[6.500%] {+6.000%+}\n\n2007\n\n1.625 mills {+1.40 mills+}\n\n[6.500%] {+5.500%+}\n\n2008\n\n1.50 mills {+1.05 mills+}\n\n[6.500%] {+5.000%+}\n\n2009\n\n1.50 mills {+0.75 mills+}\n\n[6.500%] {+4.500%+}\n\n2010\n\n1.50 mills {+0.35 mills+}\n\n[6.500%] {+4.000%+}\n\n2011\n\n[1.50 mills] {+0 mills+}\n\n[6.500%] {+3.500%+}\n\n2012\n\n[1.50 mills] {+0 mills+}\n\n[6.500%] {+3.250%+}\n\n2013\n\n[1.50 mills] {+0 mills+}\n\n[6.500%] {+3.250%+}\n\n2014\n\n[1.50 mills] {+0 mills+}\n\n[6.500%] {+3.250%+}\n\n2015 and thereafter\n\n[1.50 mills] {+0 mills+}\n\n[6.500%] {+3.250%+}\n\n{+(a) The rates set forth in § 19-2604(1) for tax years 2007 and thereafter shall not take effect unless Council so provides, by separate ordinance. Until such time as such separate ordinance is adopted, the rates for tax years 2007 and thereafter shall be that set forth for tax year 2006.+}\n\n{+(b) Tax Reduction Stabilization Fund: The City of Philadelphia shall establish a separate Tax Reduction Stabilization Fund (“TRSF”). All Business Privilege Tax and Realty Transfer Tax revenues which exceed the amounts budgeted in the Five Year Plan for FY06-10 shall be deposited in the TRSF.+}\n\n{+(c) Withdrawal from TRSF: For any year in which the total combined collected taxes from the Business Privilege Tax and Realty Transfer Tax are less than the amounts budgeted in the Five Year Plan for FY06-FY10 such collection deficiency shall be transferred to the General Fund from the TRSF. In the event that the Department of Revenue determines that the amount in the TRSF is not sufficient to compensate for the prior or current year deficiency, the Net Income Tax rate may be raised by the amount that would eliminate such deficiency for those years, provided that such rate shall not exceed 6.5%.+}\n\n{+(d) TRSF Balance: To the extent that the TRSF fund balance exceeds $400M and the withdrawal to fund the prior years’ deficiency is less than $20M, then any fund balance exceeding $400M may be transferred to the general fund of the City of Philadelphia.+}\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "fd72c14069062aa4e0c606a7fb8a9372815980ce87e62c6d429b1033b0dda0e4"
+}

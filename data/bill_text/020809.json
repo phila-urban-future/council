@@ -1,0 +1,39 @@
+{
+ "file_number": "020809",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/1/2003",
+ "title": "Amending Title 9 of The Philadelphia Code, relating to \"Regulation of Businesses, Trades, and Professions,\" by amending Chapter 9-1300 entitled \"Home Inspection Business,\" by making certain changes to the license requirements, the license fee, the required conduct, and other provisions, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226825&GUID=4376EFA3-934A-43AA-98F9-4C38693E3285&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02080901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198889&GUID=F51D6F13-3E5E-489F-AB3A-E219F33165FC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-1301",
+  "9-1302",
+  "9-1303",
+  "9-1304",
+  "9-1305"
+ ],
+ "sections_cited": [
+  "9-105"
+ ],
+ "n_additions": 11,
+ "n_deletions": 14,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, relating to \"Regulation of Businesses, Trades, and Professions,\" by amending Chapter 9-1300 entitled \"Home Inspection Business,\" by making certain changes to the license requirements, the license fee, the required conduct, and other provisions, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-1300. HOME INSPECTION BUSINESS.\n\n* * *\n\n§9-1301. Definitions.\n\n(1) Home or residential inspection business. Any individual, partnership or corporation engaged in the business of [inspecting] {+providing non-invasive inspections of+} residential or mixed use residential properties for {+material+} defects [or to certify said properties as sound].\n\n[(2) Public Agency. Any governmental or quasi-governmental agency whose employees perform housing/residential inspections in the regular course of business.]\n\n§9-1302. License.\n\n(1) No person shall engage in the business of home or residential inspections unless that person has first secured a license from the Department of Licenses and Inspections.\n\n(2) In order to secure a license, an applicant must:\n\n(a) be at least eighteen (18) years of age,\n\n(b) be certified by a nationally recognized [or statewide] professional organization which qualifies or certifies inspectors and is recognized by the Department of Licenses and Inspections.\n\n[(.1) These professional organizations must be approved by the Department.]\n\n(c) [possess professional] {+maintain commercial general+} liability insurance which [co-insures] {+names+} the City of Philadelphia {+as a certificate holder,+} in an amount [determined by the City Solicitor] {+in accordance with the Home Inspection Law, 68 Pa. C.S.A. §7509, as it may be amended from time to time,+} and [Workmen's] {+Workers'+} Compensation insurance in the statutory amount.\n\n(d) pays [an annual] {+a tri-annual+} license fee of [one hundred fifty (150)] {+three hundred (300)+} dollars.\n\n(3) Professional Architect or Engineers, validly licensed to practice under the laws of the Commonwealth and inspectors of governmental agencies who perform inspections on behalf of their agencies are exempt from the provisions of this chapter.\n\n§9-1303. Required Conduct.\n\n(1) Inspections shall be made according to [regulations established by the Department in conjunction with appropriate National and Statewide Realty Trade Associations and National and Statewide Home Inspection Associations{+’+}] {+the standards of practice of the National Home Inspection Association by which the home inspector is certified.+}\n\n[(2) An inspector shall either complete the entire inspection and provide a written report of the results personally observed to the client who engages the inspector or provide to the client reports, if any, of specialty inspections subcontracted with specialty inspectors who have personally observed the house systems they have inspected.]\n\n[(3) An inspector shall notify the Department of Licenses and Inspections in writing of specific structural defects that pose a threat to personal health and safety observed during a home inspection. Those conditions shall initially, and in the case of any modifications, be defined by the Department of Licenses and Inspections in collaboration with local members of a state and national association representing duly licensed real estate brokers, members of state and national home inspection associations recognized by the Department of Licenses and Inspections.]\n\n§9-1304. Restrictions.\n\n(1) No person shall be licensed if that person has been convicted before a court of law of a crime of fraud, dishonesty, breach of trust or deceit.\n\n§9-1305. Penalties.\n\n(1) In addition to the penalties established in Section 9-105, a license may be revoked for failure to comply with the provisions of the Section.\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "040f8b5f4794a71c40ee454a0acfd92df3d243fa0f30ef5a9beee8faced09a94"
+}

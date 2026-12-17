@@ -1,0 +1,35 @@
+{
+ "file_number": "150273",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/7/2015",
+ "title": "Amending Bill No. 140145-A (approved June 19, 2014), entitled \"An Ordinance to adopt a Fiscal 2015 Capital Budget,\" as amended by Bill No. 140748 (approved November 12, 2014), by adding and revising certain projects, amounts and sources, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259783&GUID=FA7DA409-5C72-4540-9AED-1B7520841318&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "150273 - Exhibit, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3721647&GUID=C3420230-0B62-4E28-B0D1-76C4532A1710"
+  },
+  {
+   "name": "CertifiedCopy15027301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3764281&GUID=9F79D591-269A-4B85-8139-397A0269D7AD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 5,
+ "italic_runs": 2,
+ "strike_runs": 5,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Bill No. 140145-A (approved June 19, 2014), entitled An Ordinance to adopt a Fiscal 2015 Capital Budget, as amended by Bill No. 140748 (approved November 12, 2014), by adding and revising certain projects, amounts and sources, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 1 of Bill No. 140145-A (approved June 19, 2014), as amended by Bill No. 140748 (approved November 12, 2014), is hereby amended to read as follows (matter added by amendment is in bold; matter deleted by amendment is in [-strikeout-]):\n\r\n\n\r\n\nSECTION 1. A Capital Budget for the Fiscal Year 2015 totaling three billion forty-[-two-] eight million [-two-] one-hundred-thirty thousand ([-3,042,230,000-] 3,048,130,000) dollars, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\n\r\n\nSECTION 2. Exhibit A of Bill No. 140145-A, as amended, is amended to read as follows (matter added by amendment is in bold; matter deleted by amendment is in [-strikeout-]; matter not shown is not being amended):\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2baa767e5d7203f70ef9ecc9ac836c0eb3b4482306695bb6bd94baff604b3d11"
+}

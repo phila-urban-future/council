@@ -1,0 +1,33 @@
+{
+ "file_number": "150493",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend Section 14-802(3) of the Philadelphia Code, entitled \"Required Parking in Commercial Districts,\" by changing the parking requirements for lots designated CMX-3, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2321836&GUID=6D8A3720-CA5A-4E72-8D4A-2E88EB843E39&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 15049301, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3816551&GUID=DBDF3B01-A5B6-4DE9-A7BE-4E52A3BF80B2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-802"
+ ],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend Section 14-802(3) of the Philadelphia Code, entitled Required Parking in Commercial Districts, by changing the parking requirements for lots designated CMX-3, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-802(3) of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n(3) Required Parking in Commercial Districts.\n\r\n\nTable 14-802-2 lists the parking requirements for Commercial districts, except CMX-1, CA-1, and CA-2. The CMX-1 parking requirements are set forth in §14-802(7)(a) (CMX-1 Parking). The CA-1 and CA-2 parking requirements are set forth in §14-802(7)(b) (CA-1 and CA-2 Parking).\n\r\n\n(a) Notes for Table 14-802-2.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+[2] Notwithstanding the provisions of 14-801(2), for lots zoned CMX-3 located within the area bounded by Broad Street, Dauphin Street, Watts Street, and Susquehanna Avenue: a minimum of 18 parking spaces shall be required.+}\n\r\n\n\r\n\nSECTION 2. Amend Table 14-802-2 as follows:\n\r\n\n\r\n\nZONING AND PLANNING\n\r\n\n\r\n\nTable 14-802-2: Required Parking in Commercial Districts (Except CMX-1, CA-1, and CA-2)\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nMinimum Required Parking Spaces\n\n(spaces per unit/sq. ft. of gross floor area/beds/seats/room)\n\r\n\n\r\n\n\r\n\nCMX-2/2.5\n\r\n\nCMX-3 {+[2]+}\n\r\n\nCMX-4/5\n\r\n\n\r\n\n\r\n\nResidential Use Category (as noted below)\n\r\n\n\r\n\n\r\n\n\r\n\r\n\r\n\r\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nSECTION 3. This Ordinance shall become effective immediately.\n\r\n\n_________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6a689e67da195541ca9b11c6357a384583f6fbd992d2b67d869d219ba013f64c"
+}

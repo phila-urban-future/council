@@ -1,0 +1,32 @@
+{
+ "file_number": "010746",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "12/31/2003",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by providing for a credit against certain real estate taxes for owners of condominiums and cooperatives for a portion of such owners' costs of waste removal; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226002&GUID=FFE254C5-AE7B-4912-AF5B-5C8FBF25D363&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01074600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199271&GUID=79BF17FB-8F58-4DFC-9CB1-42EEE1978772"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1306"
+ ],
+ "sections_cited": [
+  "19-1304"
+ ],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by providing for a credit against certain real estate taxes for owners of condominiums and cooperatives for a portion of such owners' costs of waste removal; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n* * *\n\n{+§19-1306. Waste Removal Tax Credit For Condominiums and Cooperatives.+}\n\n{+(1) The term \"solid waste\" in this Section shall mean all litter, waste, garbage and recycling materials, as those terms are defined in Chapter 10-717 of the Code.+}\n\n{+(2) The term \"waste removal\" in this Section shall mean all contracts with private companies for the collection, hauling and disposal of solid waste.+}\n\n{+(3) Owners of condominium units, as those terms are defined in Section 19-1304, and owners of cooperatives, as that term is defined in 68 Pa. C.S. §4103, shall be entitled to an annual credit with respect to taxes owed under this Chapter in an amount equal to 50% of:+}\n\n{+(a) the owner's actual cost of solid waste removal during the tax year; or+}\n\n{+(b) the owner's proportionate share of a condominium association's actual cost of solid waste removal during the tax year, as determined by regulations of the Revenue Department.+}\n\n{+(4) In no event shall the total tax credits available under this Section exceed one million dollars ($1,000,000) per year. To the extent applications for such credits exceed, in any year, one million dollars ($1,000,000), the Department shall allocate such credits pro rata, pursuant to an equitable formula.+}\n\n{+(5) In no event shall the credit claimed by any taxpayer exceed that taxpayer's total tax liability under this Chapter in any given year. Credits shall not carry over to subsequent years.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cf088388ceb82bee7a9c1574e0a152eb672bf84b5146070143e99b3afe3a0761"
+}

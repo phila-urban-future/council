@@ -1,0 +1,28 @@
+{
+ "file_number": "020200",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/2/2002",
+ "title": "Regulating the direction of the movement of traffic on Griffith street, from Large street to Castor avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226216&GUID=208285EA-EC63-424F-A988-466476D39718&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02020000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198685&GUID=4AC8CC63-AD23-4111-BB02-E63F1FD28515"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of the movement of traffic on Griffith street, from Large street to Castor avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following one way regulation is hereby established:\n\r\n\n\r\n\nGriffith street, from Large street to Castor avenue, westbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "38e074219063447125c86ca13636c26c60b3becfd82c73deafdc6d8f9e945ac5"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "220379",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled “Refuse and Littering,” to further define short dumping and related violations and to revise penalties and remedies related to such offenses, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5641706&GUID=41D25E2A-855D-4876-A98E-94E0FD75266B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22037900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10879265&GUID=1F9B3A9D-DCAB-40E2-920A-4CC50B04DD6A"
+  },
+  {
+   "name": "CertifiedCopy22037900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11202916&GUID=00C2B9B9-C18C-42DE-BC07-B9899F4E327F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-710",
+  "10-719"
+ ],
+ "sections_cited": [],
+ "n_additions": 19,
+ "n_deletions": 9,
+ "italic_runs": 24,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled “Refuse and Littering,” to further define short dumping and related violations and to revise penalties and remedies related to such offenses, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\n* * *\n\nCHAPTER 10-700. REFUSE AND LITTERING\n\n* * *\n\n§ 10-710. Dumping of Debris and Short Dumping.\n\n(1) No person shall deposit, dump or cause to be placed any {+litter, trash, garbage,+} municipal waste, recyclable materials, or debris on {+or at:+}\n\n{+(a)+} any {+road, street, highway, alley, public park or plaza, other public place, railroad right-of-way or into the waters of the City, except in a clearly defined public trash receptacle;+}\n\n{+(b)+} [location] {+the private property of another person+} without the prior written consent of the owner of such location {+and all required licenses and permits;+}\n\n{+(c) the person’s own property without all required licenses and permits.+}\n\n{+(2)+} A violation of [this] subsection {+(1)+} that is also a violation of subsection [(2)] {+(3)+} may be prosecuted as a violation of subsection [(2)] {+(3)+}.\n\n[(2)] {+(3)+} No owner or operator [, or an agent of either,] of a trash, garbage or debris collection vehicle, including private automobiles and small trucks, or any other type of vehicles used to collect or transport trash, garbage or debris, {+or an agent of any such owner or operator,+} shall knowingly deposit or cause to be deposited the vehicle's load or any part thereof [on any road, street, highway, alley or railroad right-of-way, or on the land of another or into the waters of the City without both the permission of the owner and all necessary licenses and permits] {+in a manner that violates subsection (1) of this Section.+}\n\n{+(4) The depositing or dumping of any single large item of debris, such as a tire, auto part, mattress, appliance or bag of debris or trash with a capacity of more than 5 gallons shall be a separate offense under this Section.+}\n\n{+(5) A person, including any business or agent of a business, who engages, through a contract, employment or other manner, another person to remove waste who causes or permits a violation of this Section 10-710 shall be liable for such violations of this section and shall be subject to all penalties applicable to such violation.+}\n\n* * *\n\n§ 10-719. Penalties {+and Remedies+}.\n\n* * *\n\n(2) The penalty for violation of subsection 10-710(1) of this Chapter shall be:\n\n* * *\n\n(b) such equitable remedy as the court may deem proper, including, without limitation, an order to clean up the location at which the violator dumped trash, garbage or debris or to clean up other sites where short dumping has occurred [or to pay the costs of cleanup].\n\n(3) [Reserved.] {+In addition to the liability of a property owner for a cleanup of trash, debris and waste on the owner’s property, a violator of any provision of Section 10-710 (Dumping of Debris and Short Dumping) shall be jointly liable for all costs incurred by the City for cleanup where a violation has occurred. Legal interest shall accrue for any amount not paid within 30 days from the date a bill for costs incurred is provided to the violator.+}\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "299f88f93d2db9973dd6a9901419b0a3a69180b25102b0b9a002d3c9e9bad375"
+}

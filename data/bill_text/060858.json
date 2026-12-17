@@ -1,0 +1,35 @@
+{
+ "file_number": "060858",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/7/2006",
+ "title": "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development a deed for nominal consideration conveying fee simple title to four adjacent parcels, situate 1015-21 Mount Vernon Street in the City of Philadelphia, with the buildings and improvements thereon, for further conveyance at fair market value.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230931&GUID=AD0A67B8-6B79-49BE-B0E5-C38961292220&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 06085801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195763&GUID=1B37EDB1-A20E-45AB-B8A4-6E8403B04B67"
+  },
+  {
+   "name": "CertifiedCopy06085801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195825&GUID=7E6D9E70-767E-4FBE-AC2E-ECD562BA7DA4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development a deed for nominal consideration conveying fee simple title to four adjacent parcels, situate 1015-21 Mount Vernon Street in the City of Philadelphia, with the buildings and improvements thereon, for further conveyance at fair market value.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to the four adjacent parcels described in Exhibit \"A\" for further conveyance at fair market value.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interest of the City.\n\r\n\n\r\n\nSECTION 3. Net proceeds from the sale of this property shall be deposited in the City's General Fund.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b9ec1e7dca78cba141f028e78dc4903de04c708aade8a8f6f62e2c3fe9b56174"
+}

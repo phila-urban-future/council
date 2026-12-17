@@ -1,0 +1,28 @@
+{
+ "file_number": "020149",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/2/2002",
+ "title": "Establishing a no parking regulation on the 700 block of Champlost avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226165&GUID=F47272B3-1293-4CF3-948C-960A487960B2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02014900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198673&GUID=88470D81-513C-4D40-9230-F2F06636101C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on the 700 block of Champlost avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation in hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\n700 block of Champlost avenue\n\r\n\n\r\n\nSECTION 2. This Ordinance will take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4a2368b968b09b511d3387fe116287b2a675be96762e9a6298e4ce9554cb7df0"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "060181",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/4/2006",
+ "title": "Amending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" by adding a new subsection permitting City employees who are bargaining unit members of Fraternal Order of Police, Philadelphia Lodge 5, to authorize payroll deductions for contributions to COPPAC, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230254&GUID=B6DB6688-9704-4DD4-9010-31B676428799&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06018100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194685&GUID=3C1E1C8F-667E-46F9-B1E1-9BB0255C9212"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" by adding a new subsection permitting City employees who are bargaining unit members of Fraternal Order of Police, Philadelphia Lodge 5, to authorize payroll deductions for contributions to COPPAC, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-203 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-203. Payroll Deductions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(15) Payroll deductions may be authorized by City employees who are bargaining unit members of Fraternal Order of Police, Philadelphia Lodge 5 who elect to contribute to the Philadelphia Lodge 5 Political Action Committee, registered as COPPAC.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4fbb809927e2044717997b7cc19793738eb799728d225cc03ab499da15d5c3cd"
+}

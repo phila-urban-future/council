@@ -1,0 +1,28 @@
+{
+ "file_number": "010271",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2001",
+ "title": "Amending Section 4 of an Ordinance (Bill No. 990766) approved December 30, 1999, entitled \"An Ordinance authorizing Filbert Street Associates, L.P. 150 North Broad street, Philadelphia, PA 19102-1424, owner of the property bounded by Twelfth street, Thirteenth street, Filbert street and Cuthbert street, to construct, own and maintain a bridge over Cuthbert street between Twelfth street and Thirteenth street, under certain terms and conditions;\" by extending the time for compliance with the conditions stated therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225526&GUID=C7BEE179-5255-407C-A578-BE97543AC826&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01027100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198465&GUID=9BB9C5A3-C386-4692-8770-1E2CA2533A08"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 4 of an Ordinance (Bill No. 990766) approved December 30, 1999, entitled An Ordinance authorizing Filbert Street Associates, L.P. 150 North Broad street, Philadelphia, PA 19102-1424, owner of the property bounded by Twelfth street, Thirteenth street, Filbert street and Cuthbert street, to construct, own and maintain a bridge over Cuthbert street between Twelfth street and Thirteenth street, under certain terms and conditions; by extending the time for compliance with the conditions stated therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 4 of an Ordinance (Bill No. 990766) approved on December 30, 1999, is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 4. The permission granted to Filbert Street Associates, L.P. to construct, own and maintain the Bridge shall expire without any further action by the City of Philadelphia if Filbert Street Associates, L.P. has not entered into an Agreement and satisfied all requirements of the Agreement that are listed in Section 2 of this Ordinance [within one (1) year after this Ordinance becomes law] {+by December 31, 2001+}.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00) is paid into the City Treasury within sixty (60) days after this Ordinance becomes law.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d1ed4529294eb53d1281b92170033f4cbcca5cabdb132dbef2be5a7eaba1d2f5"
+}

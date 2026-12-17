@@ -1,0 +1,31 @@
+{
+ "file_number": "090293",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by providing tax relief for taxpayers whose businesses have been affected by public works projects, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233479&GUID=D69C3C47-B9DC-4269-8D51-73DAB57CFB22&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09029300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197882&GUID=1D979D48-8EC5-4C83-B7CF-AA6309BB9C4D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2601",
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by providing tax relief for taxpayers whose businesses have been affected by public works projects, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n§ 19-2601. Definitions.\n\r\n\nIn addition to the definitions provided in the Act of May 30, 1984, P.L. 345, No. 69, known as the First Class City Business Tax Reform Act, and Chapter 19-500 of this Title, the following definitions shall apply:\n\r\n\n* * *\n\r\n\n{+Distressed Business. A person who is eligible for the Business Interruption Tax Credit provided by §19-2604(9).+}\n\r\n\n* * *\n\r\n\nReceipts. * * * Receipts of any business shall exclude:\n\r\n\n* * *\n\r\n\n{+(13) Beginning with tax year 2009 and thereafter, receipts of a Distressed Business.+}\n\r\n\n* * *\n\r\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n* * *\n\r\n\n{+(9) Business Interruption Tax Credit.+}\n\r\n\n{+(a) Definitions.+}\n\r\n\n{+(i) Public Works Project. A public works project undertaken by or on behalf of the City, the Commonwealth of Pennsylvania, the federal government, or any agency or instrumentality of any of those governments.+}\n\r\n\n{+(b) Upon application, and beginning with tax year 2009 and thereafter, a tax credit shall be given to any person whose net income during the tax year is at least ten percent (10%) less than it would otherwise have been as the direct result of a Public Works Project. The tax credit shall be equal to the net income loss directly attributable to the Public Works Project, provided that the tax credit shall not exceed the amount of tax that would otherwise be due on net income.+}\n\r\n\n{+(c) The Revenue Commissioner shall promulgate regulations to implement this subsection (9), including provisions as to the documentation that must be submitted with an application for the tax credit, and a process to determine the amount of net income loss directly attributable to a Public Works Project.+}\n\r\n\n* * *\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "3137157f369ef7b57ba85a20ab9df9ec6ce9667af12661b5fc56dc3f9a9fef92"
+}

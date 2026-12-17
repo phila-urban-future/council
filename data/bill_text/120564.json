@@ -1,0 +1,28 @@
+{
+ "file_number": "120564",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Ellsworth street, north side, 2nd street to Front street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236541&GUID=511EABCA-DB7F-4246-BC6E-D38D9F8ED51A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12056400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202888&GUID=F45020C6-AA95-485D-A0D1-803C124B2E57"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Ellsworth street, north side, 2nd street to Front street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#7\n\r\n\n\r\n\n\r\n\nEllsworth street, north side, 2nd street to Front street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "20a09661721daf99f2ff67a0d750a98a4c2e39a3a64ee16ee81a5dc45216f961"
+}

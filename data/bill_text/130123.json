@@ -1,0 +1,30 @@
+{
+ "file_number": "130123",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2013",
+ "title": "Amending Section 2-305 of The Philadelphia Code, entitled \"Office of Property Assessment; Chief Assessment Officer; Powers and Duties,\" by providing for standards for tax exemptions and for documentation requirements, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1288370&GUID=9267C632-6D35-4AB6-BCFE-B94930D1FF50&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13012300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2553996&GUID=A8162CF1-22B7-4B75-8BD0-CA55ED1A9865"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "2-305"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2-305 of The Philadelphia Code, entitled Office of Property Assessment; Chief Assessment Officer; Powers and Duties, by providing for standards for tax exemptions and for documentation requirements, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSECTION 1. Section 2-305 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§ 2-305. Office of Property Assessment; Chief Assessment Officer; Powers and Duties.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Except as Council may ordain from time to time, the Chief Assessment Officer shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(k) Consider and determine applications for tax abatement and tax exemption.\n\r\n\n\r\n\n{+(.1) The Chief Assessment Officer shall only grant an exemption for a purely public charity or otherwise under Section 204 of the General County Assessment Law, Act of 1933, P.L. 853, as amended, 72 P.S. § 5020-204, with respect to real property:+}\n\r\n\n\r\n\n{+(A) In which the exempt entity has legal or equitable title;+}\n\r\n\n\r\n\n{+(B) From which the exempt entity derives no income other than from the recipients of the bounty of the exempt entity; and+}\n\r\n\n\r\n\n{+(C) That is occupied, and actually and regularly used, for the purpose or purposes which entitled the exempt entity to such exemption, and only with respect to such portion of the real property that is used for such purposes.+}\n\r\n\n\r\n\n{+(.2) To the extent inconsistent with the foregoing, the provisions of Section 204(a)(11), (13) of the General County Assessment Law, Act of 1933, P.L. 853, as amended, 72 P.S. § 5020-204 (relating to libraries and fire and rescue stations), shall control.+}\n\r\n\n\r\n\n{+(.3) An exempt entity shall annually file with the Office of Property Assessment a sworn statement, in form satisfactory to the Chief Assessment Officer and accompanied by such documentation as may be necessary, certifying:+}\n\r\n\n\r\n\n{+(A) Its continued status as a purely public charity.+}\n\r\n\n\r\n\n{+(B) With respect to all property for which exemption is claimed, the uses to which the property is put and how those uses further the purpose or purposes which entitle the entity to the exemption.+}\n\r\n\n\r\n\n{+(C) The portion of exempt property used for such purposes.+}\n\r\n\n\r\n\n{+(.4) Any claim of additional property or additional portion of property subject to exemption shall require an additional application to the Chief Assessment Officer.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "12a02eb4d500c6bcda03fe1ae60b62d180f3842d7620bd0a10a9238d41605abd"
+}

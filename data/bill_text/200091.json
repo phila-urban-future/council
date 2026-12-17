@@ -1,0 +1,28 @@
+{
+ "file_number": "200091",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/5/2020",
+ "title": "Establishing parking regulations in the vicinity of: S. 13th street and Kimball street; Juniper street and Catharine street; Carpenter street and S. 6th street; East Passyunk avenue and Kimball street; S. 12th street and Catharine street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4319994&GUID=E81DFCC7-612D-491F-BE31-49EB3015C3BC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20009100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8200964&GUID=737CBF9E-42BA-4D49-8E44-CFFE183B39C3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: S. 13th street and Kimball street; Juniper street and Catharine street; Carpenter street and S. 6th street; East Passyunk avenue and Kimball street; S. 12th street and Catharine street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#22/23\n\nS. 13th street, east side, Kimball street to Carpenter street\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Saturday\n\nExcept RPP#22\n\nJuniper street, east side, Catharine street to Fitzwater street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#22/7\n\nCarpenter street, both sides, S. 6th street to S. 7th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#22\n\nEast Passyunk avenue, both sides, Kimball street to League street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#22\n\nS. 12th street, both sides, Catharine street to Christian street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c9560c9a1a5ad07199524c31479686f2bee389c90db92f0ba40aff3aa670c3bf"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "200380",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 22-800, entitled “Purchase of Credited Service,” of Title 22 of The Philadelphia Code, entitled “Public Employees Retirement Code,” to allow certain employees to purchase credited service for prior military service without the payment of certain interest for a certain time period, and to make technical amendments; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4574798&GUID=22EF96D2-B16C-4E57-9AAF-ECB6C0A75166&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20038000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8629663&GUID=D9F879C8-2F9C-48B5-B96F-51793DE41876"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-802"
+ ],
+ "sections_cited": [
+  "22-806",
+  "22-807",
+  "22-808"
+ ],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 22-800, entitled “Purchase of Credited Service,” of Title 22 of The Philadelphia Code, entitled “Public Employees Retirement Code,” to allow certain employees to purchase credited service for prior military service without the payment of certain interest for a certain time period, and to make technical amendments; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 22 of The Philadelphia Code, entitled “Public Employees Retirement Code,” is hereby amended as follows:\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\n* * *\n\nCHAPTER 22-800. PURCHASE OF CREDITED SERVICE\n\n* * *\n\n§ 22-802. Purchase of Governmental Service.\n\n* * *\n\n{+(5) Notwithstanding the provisions of subsections (2) and (3) above and Section 22-807 concerning the payment of interest, no employee of the Philadelphia Fire Department who submits an application for the purchase of prior military service pursuant to Section 22-802(1)(a) above and meets the following requirements shall be responsible for the payment of interest on such purchase, other than pursuant to Section 22-806 (Installment Payments), if such application is submitted within one (1) year of the effective date of the ordinance adding this subsection (5):+}\n\n{+(a) The employee is an employee of the Philadelphia Fire Department and an active member of any plan of this Retirement System on both the effective date of the ordinance adding this subsection (5) and the date the employee submits the application pursuant to Section 22-802(1)(a);+}\n\n{+(b) The employee has not elected to enter the DROP at any point before the submission of the application pursuant to paragraph 22-802(1)(a); and+}\n\n{+(c) The purchase of service is otherwise permitted under this Section 22-802.+}\n\n[(5)] {+(6)+} Installment and transfer payments. Payment for the purchase of governmental service may be made in accordance with Section 22-806 (Installment Payments) or Section 22-808 (Transfer Payments) of this Title, or any combination thereof.\n\n* * *\n\nSECTION 2. This ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9894aec7ba52031613f9049fa0d1fa73cb4a2a86c4c751f6e179b2c5a5c5d741"
+}

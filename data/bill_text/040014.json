@@ -1,0 +1,32 @@
+{
+ "file_number": "040014",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by providing a minimum number of estimated tax payments in the last six months of the City's fiscal year and authorizing additional estimated payments in the first six months of the subsequent fiscal year.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227740&GUID=A9600A57-7B48-47C7-95A3-7032A77DF8CA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04001400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195001&GUID=141A32C9-C81E-4444-B3B4-0CF17AC36728"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2610"
+ ],
+ "sections_cited": [
+  "19-509"
+ ],
+ "n_additions": 7,
+ "n_deletions": 2,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #ff0000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Garamond;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by providing a minimum number of estimated tax payments in the last six months of the City's fiscal year and authorizing additional estimated payments in the first six months of the subsequent fiscal year.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of the Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n§19-2610. Estimated Tax Payments.\n\r\n\nThe Department shall promulgate regulations to provide for {+periodic+} estimated tax payments to be paid [concurrently with]{+, at a minimum, fifty percent (50%) by the due date, without extension, for+} the filing of any return {+and fifty percent (50%) on or before the fifteenth day of the sixth month of the applicable tax year+}, and for credits to be granted on any [overpayment of estimated] {+excess estimated+} tax payment. {+The Department is authorized to provide for additional estimated tax payments on or after the first day of the seventh month of the applicable tax year.+} The Department shall also promulgate regulations to provide for transition rules {+should periodic estimated payments in excess of the minimum be authorized by the Department+}. Failure to make an estimated payment pursuant to these regulations shall subject a taxpayer to interest, penalties and costs as provided in Section 19-509.\n\r\n\nSECTION 2. This ordinance shall take effect commencing with tax years beginning on or after January 1, 2005.\n\r\n\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fdf7f572c89e73b900bc40dea2ce1f270e837f98e06581d2dfe02557dc5f8b3e"
+}

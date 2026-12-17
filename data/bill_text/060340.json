@@ -1,0 +1,30 @@
+{
+ "file_number": "060340",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "8/6/2006",
+ "title": "Amending Subcode \"PM\" (Property Maintenance Code) of Title 4 (Building Construction and Occupancy Code) of The Philadelphia Code, by adding a new Section PM-307.1.2 entitled \"Construction Excavations,\" requiring certain measures to ensure that construction excavations be made safe where no work has been done within the past six months, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230413&GUID=FDBA6081-295A-44F9-A2A6-9F7279FE26FC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06034000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195281&GUID=23B5FAF8-F82B-4857-972E-2ADA3E377373"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "PM-307"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Subcode “PM” (Property Maintenance Code) of Title 4 (Building Construction and Occupancy Code) of The Philadelphia Code, by adding a new Section PM-307.1.2 entitled “Construction Excavations,” requiring certain measures to ensure that construction excavations be made safe where no work has been done within the past six months, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Subcode “PM” of Title 4 of The Philadelphia Code is hereby amended as follows:\n\nSUBCODE \"PM\" (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\n* * *\n\nCHAPTER 3 GENERAL PROPERTY AND STRUCTURAL MAINTENANCE\n\nSECTION PM-307.0 UNSAFE AND UNFIT STRUCTURES AND EQUIPMENT\n\n* * *\n\nPM-307.1 Unsafe Structures: All structures that are or hereafter shall become unsafe, unsanitary or deficient because of inadequate means of egress facilities, or which constitute a fire hazard, or are otherwise dangerous to human life or the public welfare, or which involve illegal or improper occupancy or inadequate maintenance, shall be deemed unsafe. All unsafe structures shall be taken down and removed or made safe and secure as the code official deems necessary and as provided for in this section. A vacant building that is not secured against entry shall be deemed unsafe. Likewise, a pier or other waterfront structure shall be deemed “unsafe” pursuant to this section where the owner has not complied with the most recent deadline for performing an inspection and submitting a structural assessment report to the Department pursuant to section PM-304.9.\n\n{+PM-307.1.2 Construction Excavations. A construction excavation where no work has been done within the past six months shall be deemed unsafe and shall be subject to the same requirements, penalties and procedures as applicable to unsafe structures under this Section, unless the developer or property owner:+}\n\n{+1. Submits a report to the Department from a professional engineer registered in the Commonwealth of Pennsylvania certifying that the excavation is safe;+}\n\n{+2. Provides a suitable barrier to prevent trespass;+}\n\n{+3. Maintains the site in a sanitary condition free from any trash or refuse; and+}\n\n{+4. Provides a plan that explains, to the satisfaction of the Department, how the excavation site will be kept safe and secure.+}\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1c40e6b11cf75c1ae0f46d1de25cbb63023a4b144d417cdf107fe3756c554227"
+}

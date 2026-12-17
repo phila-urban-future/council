@@ -1,0 +1,30 @@
+{
+ "file_number": "030720",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/4/2003",
+ "title": "Amending Section 12-2409 of The Philadelphia Code, entitled \"Towing Zone Locations and Hours,\" by providing for additional Towing Zone Locations, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227577&GUID=2304F8CB-8836-45A1-929C-C993E0F7801F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03072000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199102&GUID=7957C5AA-3E3B-4D85-8ADD-61AADEA6E187"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2409"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-2409 of The Philadelphia Code, entitled \"Towing Zone Locations and Hours,\" by providing for additional Towing Zone Locations, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-2409 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§12-2409. Towing Zone Locations and Hours.\n\r\n\n\r\n\n(1) Hours as posted:\n\r\n\n\r\n\nOn all streets from Spruce to Vine street and between the Schuylkill River and the Delaware River.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+On all streets within the area bounded by City avenue, Sixty-sixth street, Malvern avenue, Gainor road, and Bryn Mawr avenue.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "007f3e2698347d8696349d04fca2da6c5b35273962d803601240be128c3ac56b"
+}

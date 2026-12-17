@@ -1,0 +1,28 @@
+{
+ "file_number": "080833",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2008",
+ "title": "Authorizing the construction of stormwater sewers and appurtenant work in Delaware Avenue from Lewis Street to Orthodox Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233049&GUID=3925352B-7011-41A1-85A7-B85AE307DE4B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08083300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197668&GUID=ACA7EE77-D6F0-4091-B46A-24B4E51FFC5F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of stormwater sewers and appurtenant work in Delaware Avenue from Lewis Street to Orthodox Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 13and 13of The Philadelphia Code, is hereby authorized to enter into a contract for the construction of stormwater sewers and appurtenant work in Delaware Avenue from Lewis Street to Orthodox Street.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "a6116983852e1e89cbd26b874d3ac2de71c7d761cd1ca252fa796fe359e858b6"
+}

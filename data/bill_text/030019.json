@@ -1,0 +1,28 @@
+{
+ "file_number": "030019",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/3/2003",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Parkwood lane and Summit avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226876&GUID=77E69460-EF43-43DF-9630-3E4273A3C6BA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03001900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198915&GUID=3375DDEC-01CA-4C17-A360-EE81AB43486E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Parkwood lane and Summit avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Parkwood lane and Summit avenue.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e83956122d77154b968adb4dd84779926f0bfec29b6f070c2bb5db1023cc3bf9"
+}

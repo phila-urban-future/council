@@ -1,0 +1,32 @@
+{
+ "file_number": "110005",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/24/2011",
+ "title": "Amending Bill No. 100656, passed by Council on December 16, 2010, to include the executed Neighborhood Development Agreement.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235041&GUID=B6FAA381-5C48-4923-BADF-8FE39DAC2BE1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "110005 Recorded Neighborhood Agreement.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201699&GUID=A784DA06-61D4-4DDD-B3D7-64A1085DEF4C"
+  },
+  {
+   "name": "CertifiedCopy11000500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201861&GUID=224B4045-B00A-4172-A1AB-D689883FC557"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Bill No. 100656, passed by Council on December 16, 2010, to include the executed Neighborhood Development Agreement.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1: Bill No. 100656 is hereby amended to include the attached Neighborhood Development Agreement.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f70f9e2181b3f0f5ad08586575488860b095caab39c882de25aaddcbfa83c854"
+}

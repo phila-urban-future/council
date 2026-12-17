@@ -1,0 +1,35 @@
+{
+ "file_number": "240662",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/31/2024",
+ "title": "Amending Chapter 9-6300 (“Consumer Protection Ordinance”) of The Philadelphia Code to clarify the statute of limitations and provide for retroactivity, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6851290&GUID=B12BFA1C-98C9-4F69-BFC4-E27A5FE257E1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24066200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13331143&GUID=09CE438C-4E24-4B5D-8783-76199EE4C07B"
+  },
+  {
+   "name": "CertifiedCopy24066200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13548254&GUID=0F2C3628-53F6-4CBF-A25B-7A755806D21D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-6306",
+  "9-6307"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-6300 (“Consumer Protection Ordinance”) of The Philadelphia Code to clarify the statute of limitations and provide for retroactivity, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-6300. CONSUMER PROTECTION ORDINANCE.\n\n* * *\n\n{+§ 9-6306. Statute of limitations. A claim for a violation of this Chapter must be filed in court within six years of the date that an alleged violation occurred.+}\n\n{+§ 9-6307. Retroactivity. This Chapter shall apply retroactively to any conduct that occurred up to six years before the date of enactment of this Section, provided that at the time such conduct occurred it would also constitute a violation of the Pennsylvania Unfair Trade Practices and Consumer Protection Law, 73 P.S. § 201-1 et seq.+}\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n__________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "7996fc61a1108a51a3842035e757bced0daeefececa43bf438a7bb3e35438282"
+}

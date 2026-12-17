@@ -1,0 +1,35 @@
+{
+ "file_number": "130699-AA",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by revising parking requirements for driveways located in residential front yards, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1487113&GUID=76998221-1DA7-405F-9CD1-3D341A4B0B4E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "3",
+ "versions": [
+  "0",
+  "1",
+  "2",
+  "3"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 130699-AA03, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2949998&GUID=374B4C9F-3036-488C-8E2D-CFCD38C29616"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-803"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by revising parking requirements for driveways located in residential front yards, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nKey:\n\r\n\nWhere an illustration has a horizontal line striking through the center and is then followed by a new illustration, the horizontal line denotes deletion of the illustration and the immediately following illustration is a replacement therefor.\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-800. PARKING AND LOADING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-803. Motor Vehicle Parking Standards.\n\r\n\n(1) Accessory Parking Standards.\n\r\n\n* * *\n\r\n\n(b) Location of Accessory Parking.\n\r\n\n(.1) Residential and Commercial Districts.\n\r\n\n* * *\n\r\n\n(.a) General. Except as specified in § 14-803(1)(b)(.1)(.b) (Exceptions) below, accessory parking in Residential and Commercial Districts must comply with the requirements in this § 14-803(1)(b)(.1)(.a).\n\r\n\n* * *\n\r\n\n(.iii) Driveways [that provide vehicular access to accessory parking spaces] may be located in required front, side, or rear yards. {+Parking of personal automobiles is permitted in such driveways, notwithstanding any yard or setback requirements, provided the driveway leads to a space that: (a) complies with this Zoning Code; (b) was permitted via variance; or (c) was a legal non-conforming parking space as of January 1, 2014.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "294887b6bc04cdf55c5dc9611d25918637c7e0e67d219b42ccf449405d09c1d1"
+}

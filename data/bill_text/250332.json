@@ -1,0 +1,41 @@
+{
+ "file_number": "250332",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Chapter 19-3200 of The Philadelphia Code, entitled “Keystone Opportunity Zone, Economic Development District, and Strategic Development Area,” to provide for additional extensions of certain benefits, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7300051&GUID=18C7B286-64FC-4241-B61D-F6C87F3358F8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25033200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14042623&GUID=D0E57F53-BB5A-4E83-8AF4-0292640EF54F"
+  },
+  {
+   "name": "Bill No. 250332, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14280563&GUID=6CF96D1E-0D4E-4F73-85DA-EA15DB43250E"
+  },
+  {
+   "name": "CertifiedCopy25033201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14295327&GUID=37C8B6D3-F3C0-4C1F-9E6A-F2FE25D4B6AB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-3203"
+ ],
+ "sections_cited": [],
+ "n_additions": 34,
+ "n_deletions": 0,
+ "italic_runs": 35,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-3200 of The Philadelphia Code, entitled “Keystone Opportunity Zone, Economic Development District, and Strategic Development Area,” to provide for additional extensions of certain benefits, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-3200 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-3200. KEYSTONE OPPORTUNITY ZONE, ECONOMIC DEVELOPMENT, AND STRATEGIC DEVELOPMENT AREA\n\n* * *\n\n§ 19-3203. Authorization of Exemption, Abatement or Credits from Certain Taxes.\n\n* * *\n\n(5) The benefits provided for in subsection (1)(j) shall apply to:\n\nStreet Address OPA Account Number\n\n* * *\n\n{+(*)+}\n\n{+1050 Constitution Avenue+}\n\n{+78-8-043400+}\n\n{+(*)+}\n\n{+351 Rouse Boulevard+}\n\n{+78-8-043100+}\n\n{+(*)+}\n\n{+201 Rouse Boulevard+}\n\n{+88-3-813600+}\n\n{+(*)+}\n\n{+5 Crescent Drive+}\n\n{+88-3-812500+}\n\n{+(*)+}\n\n{+2500 League Island Boulevard+}\n\n{+88-4-000039+}\n\n{+(*)+}\n\n{+956 E. Erie Avenue+}\n\n{+88-4-108500+}\n\n{+(*)+}\n\n{+1801 E. Huntingdon Street+}\n\n{+88-2-020560+}\n\n{+(*)+}\n\n{+1807-27 E. Huntingdon Street+}\n\n{+88-4-715100+}\n\n{+(*)+}\n\n{+115 N. 38th Street+}\n\n{+88-5-631680+}\n\n{+(*)+}\n\n{+3701 Filbert Street+}\n\n{+88-5-634560+}\n\n{+(*)+}\n\n{+275 N. 38th Street+}\n\n{+88-5-632100+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective upon approval by the Commonwealth Department of Community and Economic Development of an application for the extension of benefits with respect to certain parcels, and only with respect to such parcels for which an extension is granted, and only for such period of time as the Commonwealth provides for exemptions, abatements or credits with respect to sales and use tax, personal income tax, corporate net income tax and capital stock franchise tax for businesses and residents on such parcels, all as set forth in Section 301.3(a)(1)(iii) of the Act of October 6, 1998 (P.L. 705, No. 92), known as the Keystone Opportunity Zone, Keystone Opportunity Expansion Zone and Keystone Opportunity Improvement Zone Act, and related legislation.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "6c639af2a04cd6a101ca4415f799ce90b1eb131a9d6d3e92f28bcbacb95a7b17"
+}

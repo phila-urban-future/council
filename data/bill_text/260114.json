@@ -1,0 +1,30 @@
+{
+ "file_number": "260114",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Authorizing and directing the changing of the name of NovaCare Way to Eagles Way.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7922846&GUID=D2923417-307A-4EA0-9E9D-83CC337D4175&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26011400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15269224&GUID=B0FEF135-D787-4593-92AD-DB87327A4C26"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing and directing the changing of the name of NovaCare Way to Eagles Way.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 11-304 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized and directed to rename a certain street as follows:\n\na) Changing of the name of NovaCare Way to Eagles Way.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a7f6b59935d320001cac5cfeaf1f1d28a313040c372ae08c3f86384ada21093d"
+}

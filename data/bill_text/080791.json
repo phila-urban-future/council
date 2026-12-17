@@ -1,0 +1,31 @@
+{
+ "file_number": "080791",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-3100 of The Philadelphia Code, entitled \"Attorney Fees In Collection Matters; Retention Of Private Attorneys,\" by providing for a schedule of contingency fees to be assessed, relating to collection expenses incurred in the collection of delinquent tax and other municipal claims; authorizing such expenses; and making certain related technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233007&GUID=C9FF541E-D270-4D96-B2B6-A84AFF16BFB5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08079100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197508&GUID=01DB19D6-D2C7-41BA-8577-922F8E7707DD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-3101",
+  "19-3102"
+ ],
+ "sections_cited": [],
+ "n_additions": 19,
+ "n_deletions": 7,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-3100 of The Philadelphia Code, entitled “Attorney Fees In Collection Matters; Retention Of Private Attorneys,” by providing for a schedule of contingency fees to be assessed, relating to collection expenses incurred in the collection of delinquent tax and other municipal claims; authorizing such expenses; and making certain related technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-3100 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 19-3100. ATTORNEY FEES {+AND COLLECTION COSTS+} IN COLLECTION MATTERS; RETENTION OF PRIVATE ATTORNEYS {+AND COLLECTION AGENCIES.+}\n\n§ 19-3101. Schedule of [Attorney] {+Charges, Expenses, Commissions and+} Fees.\n\n(1) Subject to revision from time to time pursuant to subsection 19-3101(2), the following schedule [of attorney fees] shall apply to the City’s imposition of attorney fees {+and other charges, expenses, commissions and fees+} under [Section] {+Sections 1 and+} 3(a) of the {+Act of May 16, 1923 (P.L. 207, No. 153), as amended, referred to as the+} Municipal Claims and Tax Liens Act (53 P.S. {+§§ 7101,+} 7106(a)), [as amended,] in connection with the collection of delinquent tax and other municipal claims:\n\n(a) In a matter handled by Law Department attorneys, attorney [fee] {+fees+} of {+up to+} six percent (6%) of the amount of the delinquent claim shall be imposed;\n\n(b) In a matter for which a private attorney has been retained by the Law Department on a contingency fee basis, attorney [fee] {+fees+} of {+up to+} eighteen percent (18%) of the amount of the delinquent claim shall be imposed; and\n\n(c) In a matter for which a private attorney has been retained by the Law Department on a non-contingency basis, attorney fees at a rate of {+up to+} seventy-five dollars ($75) per hour shall be imposed.\n\n{+(d) In a matter for which a private collection agency has been retained by the City on a contingency fee basis, collection fees of up to sixteen percent (16%) of the amount of the delinquent claim shall be imposed.+}\n\n(2) The City Solicitor may from time to time by regulation revise the schedule of attorney fees {+and other charges, expenses, commissions and fees+} set forth in subsection 19-3101(1) to ensure that the City is fully reimbursed for the reasonable cost of retaining attorneys {+and collection agencies+} to collect delinquent accounts pursuant to the Municipal Claims and Tax Liens Act. Such regulations may for such purposes classify collection matters differently than the classification set forth in subsections 19-3100(1)(a) through [(c)] {+(d)+}. The City Solicitor shall notify the Council of any such proposed regulations by providing a copy to the Chief Clerk of Council at the same time the proposed regulations are filed with the Department of Records in accordance with subsection 8-407(a) of the Philadelphia Home Rule Charter.\n\n§ 19-3102. Retention of Private Attorneys {+and Collection Agencies+} in Collection Matters.\n\n(1) When the Law Department retains private attorneys {+or collection agencies+} to handle to completion the collection of delinquent taxes and municipal claims, and for related matters, such contracts may be made on a contingent fee or hourly rate basis and shall be for such term and contain such conditions as the City Solicitor deems necessary or desirable in the interest of the City.\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cba3de1bcaccf331908cbc6dcf9c3a91bc2d72cf00f12c6a19280f920aad0469"
+}

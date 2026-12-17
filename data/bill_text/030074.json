@@ -1,0 +1,28 @@
+{
+ "file_number": "030074",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no motor home parking regulation on Napfle street, Loretto avenue to Summerdale avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226931&GUID=317F6986-D252-4797-A2E1-BEC9B3DC885D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03007400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199349&GUID=B3D517EA-1B2C-4C19-9046-0B6F33D8177D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no motor home parking regulation on Napfle street, Loretto avenue to Summerdale avenue, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no motor home parking regulation is hereby established:\n\r\n\n\r\n\nNO MOTOR HOME PARKING IN THIS STREET\n\r\n\n\r\n\nNapfle street, Loretto avenue to Summerdale avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d6409fec08aa05db6b2e55bc11053221993a9196517af6ab5e3b6898e271af89"
+}

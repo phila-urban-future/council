@@ -1,0 +1,35 @@
+{
+ "file_number": "100201",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2010",
+ "title": "Amending Chapter 17-1600 of The Philadelphia Code, entitled \"Economic Opportunity Plans,\" by establishing standards for approvals of certain transactions involving the Philadelphia Authority for Industrial Development, including commitments to Economic Opportunity Plans.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234343&GUID=1CDC01E7-C8E9-4E72-8164-31A6FE481DA0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10020101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201444&GUID=417DBF0F-A2CC-45C1-BBD1-943AD532951D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1602"
+ ],
+ "sections_cited": [
+  "17-1603"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 17-1600 of The Philadelphia Code, entitled Economic Opportunity Plans, by establishing standards for approvals of certain transactions involving the Philadelphia Authority for Industrial Development, including commitments to Economic Opportunity Plans.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 17-1600 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 17-1600. ECONOMIC OPPORTUNITY PLANS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 17-1602. Economic Opportunity Plan Required.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(1.1) No real estate transaction (other than transactions involving exclusively single family homes or exclusively for the development of single family homes) involving a property or properties that either are valued in excess of $250,000; are anticipated, after development, to be valued in excess of $250,000; or are anticipated to be included as part of a multi-parcel development to be valued in excess of $250,000, to which the Philadelphia Authority for Industrial Development (PAID) is a party shall be authorized or approved by City Council unless the ordinance:+}\n\r\n\n\r\n\n{+(a) Contains a map setting forth the location of the subject property.+}\n\r\n\n\r\n\n{+(b) Is subject to a commitment by PAID that it will not transfer the property to any third party unless that third party commits (i) to an Economic Opportunity Plan substantially in the form set forth in Section 17-1603; and (ii) to require any subsequent developer of the property to make comparable commitments for a period not to expire prior to five (5) years after the transfer by PAID.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8163985a20cae9a174a88ecf59cb1c8555858fa3132b1888027a0a720af59bb4"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "120479",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no tractor trailer parking regulation on the 800 Block of South 53rd Street, from Baltimore Avenue to Whitby Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236455&GUID=4B02FFF5-5FFE-4B11-92DA-F40FD82B57E5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12047900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202840&GUID=EBF8583C-8C0F-4731-82AF-6326BBD7DB28"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no tractor trailer parking regulation on the 800 Block of South 53rd Street, from Baltimore Avenue to Whitby Avenue, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRACTOR TRAILER PARKING\n\r\n\n\r\n\n800 Block of South 53rd Street, from Baltimore Avenue to Whitby Avenue, both sides.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "229923f0320663c7a9b3dcdb7dee4109d189600f1868ef64fb8aad3f28a2c9b3"
+}

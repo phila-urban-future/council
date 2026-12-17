@@ -1,0 +1,30 @@
+{
+ "file_number": "000219",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Amending Chapter 16-400 of The Philadelphia Code entitled \"Vacant and Surplus Properties\" by amending Section 16-404 entitled \"The Vacant Property Review Committee\" by adding subsection on The Philadelphia Commercial Development Corporation.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224656&GUID=BAD79F9A-A7D5-440D-8E3C-B0029A002592&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00021900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198237&GUID=3981C71D-1417-4228-B7A0-624B52AD130D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-404"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-400 of The Philadelphia Code entitled \"Vacant and Surplus Properties\" by amending Section 16-404 entitled \"The Vacant Property Review Committee\" by adding subsection on The Philadelphia Commercial Development Corporation.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 16-400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 16-400. VACANT AND SURPLUS PROPERTIES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§16-404. The Vacant Property Review Committee.\n\r\n\n\r\n\n(1) A Vacant Property Review Committee is hereby created to be composed of the executive heads or their designees of the following:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(k) The Philadelphia Commercial Development Corporation.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9988e86b203cf4a003f87290c9d617d851f48355aa082beca59f590901a9c4f2"
+}

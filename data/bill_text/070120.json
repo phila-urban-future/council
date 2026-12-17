@@ -1,0 +1,30 @@
+{
+ "file_number": "070120",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Front Street, Oregon Avenue, the Delaware River and a Railroad ROW, also known as the Northern boundary of the Philadelphia Naval Base.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231176&GUID=86DFCE49-C1AE-4D1F-BF0D-B5CC6F528D0A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07012000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195983&GUID=D06A64A3-A8D8-42A6-AADB-F5C93A970C07"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Front Street, Oregon Avenue, the Delaware River and a Railroad ROW, also known as the Northern boundary of the Philadelphia Naval Base.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Front Street, Oregon Avenue, the Delaware River and a Railroad ROW, also known as the Northern boundary of the Philadelphia Naval Base, from the existing zoning designations indicated on Map \"A\" set forth below to the zoning designations indicated on Map \"B\" set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c0989d54452fd4dcac49dca5ac8044859f9da3ab7e4b5888a377405144ecc275"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "190559",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/3/2019",
+ "title": "Amending Section 16-104 of The Philadelphia Code, entitled “Gender-Neutral Bathrooms,” to impose additional requirements regarding installation of gender-neutral bathrooms in City buildings; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3983725&GUID=018A8A3C-28FB-4F7A-9FCE-5C9770DF2C05&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy19055900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7815078&GUID=5D2E420C-1616-4136-9698-89D922B781AF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-104"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 16-104 of The Philadelphia Code, entitled “Gender-Neutral Bathrooms,” to impose additional requirements regarding installation of gender-neutral bathrooms in City buildings; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 16-104 of The Philadelphia Code shall be amended to read as follows:\n\n§ 16-104. Gender-Neutral Bathrooms.\n\n* * *\n\n(2) Gender-Neutral Bathrooms.\n\n(a) Any new building constructed by the City shall include Gender-Neutral Bathrooms in number and location appropriate to the building's use.\n\n(b) Whenever the City renovates a building that it owns or occupies, or any portion of a building that it owns or occupies, and such renovation [includes] {+could practicably include the+} renovation of bathrooms, Gender-Neutral Bathrooms in number and location appropriate to the use of the building or portion thereof so renovated shall be established.\n\n{+(c) City Hall shall include at least one Gender-Neutral Bathroom per floor+}.\n\n{+(d) The Department of Public Property shall annually file a report with the Chief Clerk of Council, no later than January 31st of each year, listing all new construction or renovation projects undertaken in the previous year, and the number and location of any Gender-Neutral Bathrooms installed pursuant to this Section. The first such report shall include a list of all Gender-Neutral Bathrooms installed since 2013.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective 180 days after it is signed into law.\n\n__________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2ed910be990066b7c53488a1b0ade823fa5ac30209f2e170bf54fd7122d60431"
+}

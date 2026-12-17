@@ -1,0 +1,38 @@
+{
+ "file_number": "180729-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2019",
+ "title": "Amending Section 10-710, entitled \"Dumping of Debris and Short Dumping,\" by adding new provisions and amending Section 10-719, entitled “Penalties,” by further amending the maximum penalty to be assessed; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678658&GUID=00C91E84-B97A-4F99-8A68-49D5DF984D42&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 180729-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7814794&GUID=A6278CD1-C92F-4CB2-8D64-53039DD4F5EB"
+  },
+  {
+   "name": "CertifiedCopy180729-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7872480&GUID=881550EF-CB96-40D3-8A75-F90E9D778A28"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-710",
+  "10-719"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 10-710, entitled \"Dumping of Debris and Short Dumping,\" by adding new provisions and amending Section 10-719, entitled “Penalties,” by further amending the maximum penalty to be assessed; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code is amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\n* * *\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\n* * *\n\n§ 10-710. Dumping of Debris and Short Dumping.\n\n(1) No person shall deposit, dump or cause to be placed any {+municipal waste, recyclable materials, or+} debris on any location without the prior written consent of the owner of such location. A violation of this subsection that is also a violation of subsection (2) may be prosecuted as a violation of subsection (2).\n\n(2) No owner or operator, or an agent of either, of a trash, garbage or debris collection vehicle, including private automobiles and small trucks, or any other type of vehicles used to collect or transport trash, garbage or debris, shall knowingly deposit or cause to be deposited the vehicle's load or any part thereof on any road, street, highway, alley or railroad right-of-way, or on the land of another {+or into the waters of the City+} without both the permission of the owner and all necessary licenses and permits [or into the waters of the City].\n\n* * *\n\n§ 10-719. Penalties.\n\n* * *\n\n[(2) The penalty for violation of § 10-710(1) of this Chapter shall be:\n\n(a) a fine of one thousand (1,000) dollars for the first violation;\n\n(b) a fine of one thousand five hundred (1,500) dollars for the second violation;\n\n(c) a fine of two thousand (2,000) dollars for all subsequent offenses; and\n\n(d) such equitable remedy as the court may deem proper, including, without limitation, an order to clean up the location at which the violator dumped trash, garbage or debris or to clean up other sites where short dumping has occurred or to pay the costs of cleanup.]\n\n{+(2) The penalty for violation of § 10-710(1) of this Chapter shall be:+}\n\n{+(a) a minimum fine of two thousand (2,000) dollars per offense and, if authorized by the General Assembly, a maximum fine of twenty-five thousand (25,000) dollars per offense.+}\n\n{+(b) such equitable remedy as the court may deem proper, including, without limitation, an order to clean up the location at which the violator dumped trash, garbage or debris or to clean up other sites where short dumping has occurred or to pay the costs of cleanup.+}\n\n* * *\n\nSECTION 2. Effective date. This Ordinance shall take effect 60 days after its enactment.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "d5311d2d2adede913f81ebc9fa3305e116af4e391a3d14fa6aece675244bff38"
+}

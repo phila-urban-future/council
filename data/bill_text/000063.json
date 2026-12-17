@@ -1,0 +1,30 @@
+{
+ "file_number": "000063",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/15/2001",
+ "title": "Amending Chapter 6-400 of The Philadelphia Code, relating to miscellaneous standards and requirements of the Health Code, by prohibiting tattooing, body piercing and body art establishments from providing services to minors without parental consent, and by requiring such establishments to operate in accordance with regulations promulgated by the Board of Health for the purpose of preventing injury and the spread of communicable disease, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224499&GUID=00592416-ABB3-46F5-854B-ACD71BC3358E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00006300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198193&GUID=34E95756-A850-43EC-9733-CB2988694CA9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-402"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 6-400 of The Philadelphia Code, relating to miscellaneous standards and requirements of the Health Code, by prohibiting tattooing, body piercing and body art establishments from providing services to minors without parental consent, and by requiring such establishments to operate in accordance with regulations promulgated by the Board of Health for the purpose of preventing injury and the spread of communicable disease, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 6-400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 6-400. MISCELLANEOUS STANDARDS AND REQUIREMENTS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§6-402. Business, Professional and Community Controls.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(11) Tattooing, Body Piercing and Body Art establishments.+}\n\r\n\n\r\n\n{+(a) No tattooing, body piercing or body art establishment shall provide services to a minor without parental consent.+}\n\r\n\n\r\n\n{+(b) The construction, operation, and use of equipment, supplies and facilities in tattooing, body piercing and body art establishments shall be in accordance with such regulations as the Board may prescribe for the purpose of preventing injury and the spread of communicable disease. Such regulations may address, without limitation, the qualifications, health, cleanliness and personal hygiene of operators; prohibitions against the provision of services to medically compromised individuals; and the maintenance of records.+}\n\r\n\n\r\n\n\r\n\n\r\n\n____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "df03e47c9e6b5824f3edcf0d8a705e7788864d3c01038babe4a061d845a9936e"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "220577",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2022",
+ "title": "Amending Chapter 10-300, entitled “Minors,” to revise the evening curfew hours, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5688749&GUID=C90B006F-E7A2-4487-A8E2-5D11CC9EBF0C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22057700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10972086&GUID=C3D19A1E-4DBD-495E-9C97-5727803C067C"
+  },
+  {
+   "name": "CertifiedCopy22057700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11052331&GUID=3DD1F72A-1929-4D6A-AAD3-215D4787849F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-303"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-300, entitled “Minors,” to revise the evening curfew hours, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code is amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\n* * *\n\nCHAPTER 10-300. MINORS\n\n* * *\n\n10-303. Unlawful Conduct of Minors\n\n(1) No minor shall remain in or upon any public place or any establishment from the Evening Curfew Time indicated in the following chart until 6 a.m. the following day, unless said minor is accompanied by a parent, is doing an errand or other legitimate business as directed by the minor’s parents, or is engaged in gainful lawful employment during the curfew hours or is on active duty in the Armed Service of the United States.\n\nEvening Curfew Time\n\nMinors 16 and older\n\n[Midnight] {+10:00 pm+}\n\nMinors aged 14 - 15\n\n10:00 pm\n\nMinors 13 and under\n\n9:30 pm\n\n* * *\n\nSECTION 2. Sunset Provision.\n\n(1) The changes to The Philadelphia Code as authorized by this Ordinance, shall lapse on September 29, 2022.\n\n___________________________\n\nExplanation:\n\n[brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ccef821ec77288f0f36c665d4ed3d7b95810e093d124087c84af7757e5d118f6"
+}

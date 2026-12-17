@@ -1,0 +1,30 @@
+{
+ "file_number": "110371",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes, and Collections,\" by authorizing City depositories to hold City funds without posting equivalent collateral, to the extent such City funds do not exceed the insurance provided by the Federal Deposit Insurance Corporation or Federal Savings and Loan Insurance Corporation.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235407&GUID=0FFB76EE-5368-494D-A42A-4D1636505185&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11037100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202117&GUID=69B350F2-48FA-4F9C-A5CD-9FCC56F655C6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 19 of The Philadelphia Code, entitled Finance, Taxes, and Collections, by authorizing City depositories to hold City funds without posting equivalent collateral, to the extent such City funds do not exceed the insurance provided by the Federal Deposit Insurance Corporation or Federal Savings and Loan Insurance Corporation.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 19-201. City Depositories.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Security for Deposits.\n\r\n\n\r\n\n(a) Banks or institutions designated by the Council as depositories of City funds shall deposit with the Philadelphia Federal Reserve Bank, or another commercial bank, bonds or notes of the United States government, or United States Treasury obligations, or United States Agency obligations, or bonds of the Commonwealth of Pennsylvania or its instrumentalities, authorities, counties, cities, boroughs, incorporated towns, townships or school districts, or notes issued by the City of Philadelphia, or general obligation bonds of other States rated A or better by Moody's Investors Service or Standard and Poor's Corporation, equal to the deposits to be secured. The market value of the securities so pledged shall equal the deposit. The market value is to be determined by such bank or institution holding City deposits as of the close of business on the last day of the previous month or as of the opening of business on the first day of the present month. The determination of market value by the bank or institution holding the City deposits is to be signed by the bank auditor and is subject to approval by the City Treasurer. {+To the extent that the amount of City deposits or accounts held by a City depository are fully insured by the Federal Deposit Insurance Corporation or the Federal Savings and Loan Insurance Corporation, they need not be secured as otherwise required in this subsection 19-201(4)(a).+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6b7167c0b4c6530b72ae7c83bae04e9d412dbd1116293fd68c2e8f41d454336c"
+}

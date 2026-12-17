@@ -1,0 +1,28 @@
+{
+ "file_number": "160147",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/7/2016",
+ "title": "Establishing parking regulations in the vicinity of: Pine street and 45th street; Melville street and Locust street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2577764&GUID=B4C02CA2-99D5-48E3-88C7-BE4C445C7037&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16014700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4404756&GUID=C2A58B01-1C95-4326-BA6C-673A623DFD17"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Pine street and 45th street; Melville street and Locust street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nPine street, both sides, 45th street to 46th street\n\nTwo-Hour Parking\n\n7:00 AM – Midnight\n\nMonday – Saturday\n\nExcept RPP#2\n\nSECTION 2. The following parking regulation is hereby established:\n\nMelville street, east side, Locust street to Walnut street.\n\nTwo-Hour Parking\n\n8:00 AM – 12:30 AM\n\nMonday – Friday\n\nExcept RPP #2\n\nEnd",
+ "certified_version": "",
+ "sha256": "4d3c5f1243294d31ed3f8a4b2e30e9eae8a3c9fc3fc1da4978fa1f1d7d5f9ece"
+}

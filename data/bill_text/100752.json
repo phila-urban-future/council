@@ -1,0 +1,30 @@
+{
+ "file_number": "100752",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/9/2010",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by increasing the path of snow to be cleared on sidewalks, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234895&GUID=E02F5793-C142-4EDA-BFBF-AF4F38D55E7D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10075200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201687&GUID=6DC04A0B-C4F6-48C4-9691-7D14E311B5C6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-720"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled Refuse and Littering, by increasing the path of snow to be cleared on sidewalks, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§10-720. Snow Removal from Sidewalks.\n\r\n\n\r\n\n(1) The owner, agent and tenants of any building or premises shall clear a path of not less than [30]{+36+} inches in width on all sidewalks abutting the building or premises within 6 hours after the snow has ceased to fall. The path shall be thoroughly cleared of snow and ice. Where the width of any pavement measured from the property line to the curb is less than 3 feet, the path cleared may be only 12 inches in width. When the building in question is a multifamily dwelling the owner or his agent shall be responsible for compliance with the requirements of this Section.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "01d7f27127b3db6c2df158de62c8fb5b40594a8149e08fb5ca5938bb08d52ebc"
+}

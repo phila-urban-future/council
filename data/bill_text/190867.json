@@ -1,0 +1,34 @@
+{
+ "file_number": "190867",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Regulating the direction of movement of traffic on certain portions of Elkhart Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4211522&GUID=94027CF7-994E-4AC3-8173-725AED2FE450&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19086700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7851376&GUID=CAE69642-7EFC-49F1-A70B-50FD9503394E"
+  },
+  {
+   "name": "CertifiedCopy19086700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8005384&GUID=BF8EB586-F7FB-43E9-8A5E-DEFB18BAEA42"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on certain portions of Elkhart Street, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation is hereby established:\n\nEast Elkhart Street, between Helen Street and Emerald Street, eastbound.\n\nSECTION 2. This Ordinance shall take effect thirty days after it becomes law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "95c7f3489d923951e38150297ece5c7b515d08973edbf86f17c27ca7f3603329"
+}

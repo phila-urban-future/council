@@ -1,0 +1,30 @@
+{
+ "file_number": "220299",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Subcode “F” of Title 4 of The Philadelphia Code, entitled “The Philadelphia Fire Code,” to require the installation of automatic fire sprinkler systems in additional high-rise buildings, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5541359&GUID=37E00A29-B958-4DD1-BD65-93728DA99F18&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22029900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10695623&GUID=2FE71BF0-C896-401D-896A-F03DE7A7E36B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "F-1103"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 2,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Subcode “F” of Title 4 of The Philadelphia Code, entitled “The Philadelphia Fire Code,” to require the installation of automatic fire sprinkler systems in additional high-rise buildings, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 4 of The Philadelphia Code is amended as follows:\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE\n\n⃰ ⃰ ⃰\n\nSUBCODE “F” (THE PHILADELPHIA FIRE CODE)\n\n⃰ ⃰ ⃰\n\nCHAPTER 11.\n\nCONSTRUCTION REQUIREMENTS FOR EXISTING BUILDINGS\n\n⃰ ⃰ ⃰\n\nSECTION 1103 FIRE SAFETY REQUIREMENTS FOR EXISTING BUILDINGS\n\n* * *\n\nAdd Sections F-1103.5.5 through F-1103.5.8.2 as follows:\n\n* * *\n\nF-1103.5.6 High-rise buildings. An automatic sprinkler system shall be installed throughout existing high-rise buildings.\n\n[Exception: Portions of high-rise buildings occupied by Group R-2 occupancies without a change in occupancy since December 18, 1991.]\n\n[F-1103.5.6.1 High-rise Group R-2 occupancies. An automatic sprinkler system shall be installed in the following areas of existing Group R-2 occupancies in the portions of the high-rise building to which the requirements of Section F-1103.5.6 do not apply:\n\n1. Basements in accordance with Section F-1103.5.7.\n\n2. Rooms used for storage where the floor area exceeds 120 square feet (11 m2).\n\n3. Trash an incinerator chutes and rooms in accordance with F-1103.4.9.]\n\n⃰ ⃰ ⃰\n\nF-1103.5.8.2 Retrofit schedule. Proof of compliance with the automatic sprinkler system installation requirements of this Section shall be submitted to the Department of Licenses and Inspections in the form of a certification pursuant to Section 901. The required certification shall be submitted prior to January 1, 2022{+, provided that for portions of high-rise buildings containing Group R-2 occupancies, with respect to which an exemption under Section F-1103.5.6 applied on March 1, 2022, but which exception has been rescinded, the installation of automatic sprinkler systems shall be completed by ___________________, and the required certification shall be submitted prior to ___________________.+}\n\n⃰ ⃰ ⃰\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "49f5d599e42e0ea0a20eeb94f47f767d9be1d5f51b162b8327bbc1db5f459775"
+}

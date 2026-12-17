@@ -1,0 +1,30 @@
+{
+ "file_number": "220295",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-300 of The Philadelphia Code (“Compensation and Benefits”) to provide for a program to incentivize the recruitment of certain City employees and to make other technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5541355&GUID=3F8B49D8-53A8-41E1-8BBA-0378DA39592B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22029500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10695619&GUID=C17D0D71-77BB-4B19-A65C-B7958E0606D6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 20-300 of The Philadelphia Code (“Compensation and Benefits”) to provide for a program to incentivize the recruitment of certain City employees and to make other technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 20 of the Philadelphia Code is hereby amended to read as follows:\n\nTITLE 20. OFFICERS AND EMPLOYEES\n\n* * *\n\nCHAPTER 20-300. COMPENSATION AND BENEFITS\n\n* * *\n\n{+§ 20-310. Police Cadet Recruitment Bonuses.+}\n\n{+(1) A Police Cadet is a person who is offered and accepts an appointment with the Philadelphia Police Department and who possesses all of the required certifications and qualifications for each step at which a partial bonus is paid.+}\n\n{+(2) Whenever the number of police officer vacancies is higher than five (5) percent of budgeted officer positions, a maximum incentive of up to $10,000 may be offered, payable to a Police Cadet as follows:+}\n\n{+(i) $3,000 upon graduation from the police academy;+}\n\n{+(ii) $3,000 at successful completion of On-the-Job training (OJT); and+}\n\n{+(iii) $4,000 at the successful completion of the one-year probationary period.+}\n\n{+A lower incentive amount may be offered, and may be paid on a pro-rated basis according to the above schedule. No incentive may be offered to any person who was employed by the City of Philadelphia as a sworn officer at any time in the prior eight (8) years.+}\n\n{+(3) Any city employee, except sworn officers with the rank of Chief of above, may award a bonus of $1,000.00 for formally referring an individual for employment to the position of Police Officer. The referred individual must successfully complete the application process and report for duty at the training academy when requested for the referring member to receive compensation. Subsequent successful referrals may be eligible for a bonus of five hundred dollars ($500.00) for each appointee.+}\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "7743425528e061d45ce44331a23449dc82a4350b8c1db17e0097d6999fb75827"
+}

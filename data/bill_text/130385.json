@@ -1,0 +1,32 @@
+{
+ "file_number": "130385",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "Amending Chapter 11-600 of The Philadelphia Code, entitled \"Construction, Encroachments and Projections Over, On and Under Streets,\" to prohibit wheelchair elevators and related decks from being constructed any closer than three (3) feet to the curb line; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1426265&GUID=9556CADF-49CB-45FB-91E1-7036A23CBCB3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13038500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2506790&GUID=476DB3D7-3D35-4306-924B-61BDCD1BBA72"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "11-604"
+ ],
+ "sections_cited": [
+  "11-601"
+ ],
+ "n_additions": 7,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 11-600 of The Philadelphia Code, entitled Construction, Encroachments and Projections Over, On and Under Streets, to prohibit wheelchair elevators and related decks from being constructed any closer than three (3) feet to the curb line; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\n{+The council of the city of philadelphia hereby ordains:+}\n\r\n\n\r\n\nSECTION 1. Chapter 11-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 11-600. Construction, Encroachments and Projections Over, On and Under Streets\n\r\n\n§ 11-604. Encroachments Upon and Obstructions of the Streets.\n\r\n\n* * *\n\r\n\n(4) {+Cellar Doors and Steps. Other than wheelchair elevators as defined in Section 11-601(9), no+} [No] cellar door or steps shall extend closer than one foot to the curb line nor more than 4 feet 6 inches onto the sidewalk of a street 50 feet or more wide, or a proportionately smaller distance onto the sidewalk of a street less than 50 feet wide; provided that if this portion of the sidewalk is, in the opinion of the Department of Streets, necessary for pedestrian or vehicular traffic, such cellar door or steps shall be removed at the expense of the owner of the premises.\n\r\n\n* * *\n\r\n\n(9) {+Wheelchair Elevators.+}\n\r\n\n(a) {+Permits.+}\n\r\n\n(.1) No person may install any device as defined in Section 11-601{+(10)+}[(9)] in or upon any sidewalk within the City of Philadelphia unless a permit has been obtained from the Department of Licenses and Inspections with the approval of the Department of Streets for such a period of time as they may deem necessary and reasonable.\n\r\n\n{+(a.) No wheelchair elevators and related decks shall be constructed which project closer than three (3) feet to the curb line.+}\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n_________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f6d2682cd18886dd15c0440442bdde07faf5fd0b1980512f76e55933ff86d1a5"
+}

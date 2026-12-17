@@ -1,0 +1,33 @@
+{
+ "file_number": "110143",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by adding a new Chapter, entitled \"Outsourcing,\" to require a cost-benefit analysis before any City contract may be awarded or renewed, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235179&GUID=BDD5FC6E-FFAD-46BD-A549-1BDA70B0B520&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11014300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201786&GUID=43247A75-3468-4EC1-91B7-571F9C16DFE2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-1901",
+  "17-1902",
+  "17-1903",
+  "17-1904"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 17 of The Philadelphia Code, entitled Contracts and Procurement, by adding a new Chapter, entitled Outsourcing, to require a cost-benefit analysis before any City contract may be awarded or renewed, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 17. CONTRACTS AND PROCUREMENT.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 17-1900. OUTSOURCING.+}\n\r\n\n\r\n\n{+§17-1901. Pre-requisite to Contract Outsourcing.+}\n\r\n\n\r\n\n{+Any City department, board, commission or other agency of the City of Philadelphia that is requesting to outsource work, whether through a competitive bid process or a non-competitively bid contract shall file a report setting forth a cost-benefit analysis as to why such work cannot be performed by City workers. The results of this analysis shall be filed with the Procurement Commissioner for competitively bid contracts and with the Finance Director for non-competitively bid contracts and shall be made available for public inspection in their respective offices during regular business hours and on the City's official website.+}\n\r\n\n\r\n\n{+§17-1902. Automatic Renewals.+}\n\r\n\n\r\n\n{+In cases where a contract outsourcing City services automatically renews three or more times, a new cost-benefit analysis shall be completed, indicating the ongoing financial rationale for the continuation of the contract, and shall be filed with the same official as the original analysis.+}\n\r\n\n\r\n\n{+§17-1903. Post-contract reports.+}\n\r\n\n\r\n\n{+Upon completion of any outsourced contract, a report quantifying the actual savings to the City shall be filed with the officials named in Section 17-1901. Such report shall be made available to the public during regular business hours and on the City's official website.+}\n\r\n\n\r\n\n{+§17-1904. Waiver. The Director of Finance, the Managing Director or, with respect to competitively bid contracts, the Procurement Commissioner, may waive or modify the provisions of this Chapter whenever compliance with this Chapter would make it impracticable for a City department, board or commission to perform a necessary function or service.+}\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicates new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "de08d573949f605c706b2cf132d828f5af6b8bb9902eae1fd2733543dd181541"
+}

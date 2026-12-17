@@ -1,0 +1,28 @@
+{
+ "file_number": "120390",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/7/2012",
+ "title": "Establishing a no parking regulation on Roberts Avenue, north side.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236365&GUID=B566696C-339C-4669-8726-FBB1CB154DF2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12043900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202984&GUID=819B6751-6F58-418A-96A8-F63150198129"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Tms Rmn;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on Roberts Avenue, north side.\n\r\n\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSECTION 1. The following no parking regulation is hereby established:\n\r\n\n\r\n\nNO PARKING ANYTIME\n\r\n\nRoberts Avenue, between Fox Street and a point 850 feet west thereof, north side.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect September 1, 2012\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "eb8befa90809952b0247b8c0c8a0257de4e32aa6157156b33167a8056c91adbc"
+}

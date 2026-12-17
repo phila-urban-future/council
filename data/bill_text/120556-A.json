@@ -1,0 +1,31 @@
+{
+ "file_number": "120556-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/28/2012",
+ "title": "Authorizing transfers in appropriations for Fiscal Year 2013 within the General Fund from the City Council to the Director of Finance-Contribution to School District.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236533&GUID=E7BD6CD3-ACE7-4EC6-9FCF-88A8F4412C84&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy120556-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202975&GUID=6F65E03C-712D-41CB-A0D4-520F42D5EB0B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing transfers in appropriations for Fiscal Year 2013 within the General Fund from the City Council to the Director of Finance-Contribution to School District.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Director of Finance is hereby authorized to make the following transfers in appropriations for Fiscal Year 2013 within the General Fund:\n\r\n\n\r\n\nFROM:\n\r\n\n\r\n\n2.1 THE COUNCIL\n\r\n\n\r\n\nContribution, Indemnities and Taxes $ 20,000,000\n\r\n\n\r\n\nTotal $ 20,000,000\n\r\n\n\r\n\n\r\n\nTotal FROM Section $ 20,000,000\n\r\n\n\r\n\n\r\n\n\r\n\nTO:\n\r\n\n\r\n\n2.43 THE DIRECTOR OF FINANCE-CONTRIBUTION TO SCHOOL DISTRICT\n\r\n\n\r\n\nContribution, Indemnities and Taxes $ 20,000,000\n\r\n\n\r\n\nTotal $ 20,000,000\n\r\n\n\r\n\n\r\n\nTotal TO Section $ 20,000,000\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2d83c5e4ad93ad5d9b8cb6e2ff9650285244fb13d30b2077b6b931658b29a470"
+}

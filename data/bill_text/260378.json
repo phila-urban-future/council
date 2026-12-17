@@ -1,0 +1,32 @@
+{
+ "file_number": "260378",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Establishing parking regulations in the vicinity of: Lawrence street between Tabor road and Olney avenue; Sparks street between Front street and Mascher street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7992155&GUID=916680CB-192A-469E-82FD-37C85FB1EFEF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26037800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15419567&GUID=22BBD204-0B3C-4832-BC63-545BBDBCD2D0"
+  },
+  {
+   "name": "CertifiedCopy26037800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651501&GUID=87623841-E913-411A-A570-DE1C32560ECB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Lawrence street between Tabor road and Olney avenue; Sparks street between Front street and Mascher street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 10:00 PM\n\nMonday - Friday\n\nExcept RPP# 18\n\nLawrence street, west side, Tabor street to Olney avenue.\n\nSection 2. The following parking regulation is hereby established.\n\nThree Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Sunday\n\nExcept RPP#18\n\nSparks street, north side, Front street to Mascher street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "f5399225439af2dfb6de1acd13db72f827f81ded0181ea2ae8fd5f29e5e8802c"
+}

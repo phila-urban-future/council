@@ -1,0 +1,32 @@
+{
+ "file_number": "110130",
+ "type": "Bill",
+ "status": "POCKET VETOED",
+ "final_action": "12/8/2011",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" to provide a credit against the tax for owners of condominiums and cooperatives and planned community units who do not receive regular City refuse, recycling and bulk item collection services; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235166&GUID=22535AB1-8965-4CEC-B9B0-B4BAFBFF2B63&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11013000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201779&GUID=6E1E7A95-76A4-4E5E-B16E-4F6D2B4C163C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1310"
+ ],
+ "sections_cited": [
+  "19-1301"
+ ],
+ "n_additions": 11,
+ "n_deletions": 0,
+ "italic_runs": 24,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled Real Estate Taxes, to provide a credit against the tax for owners of condominiums and cooperatives and planned community units who do not receive regular City refuse, recycling and bulk item collection services; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\r\n\n* * *\n\r\n\n{+§19-1310. Tax Credit for Condominium and Cooperative and Planned Community Unit Owners.+}\n\r\n\n\r\n\n{+(1) Definitions.+}\n\r\n\n\r\n\n{+(a) Tax Year. The calendar year in which the real estate tax imposed by §19-1301 is due.+}\n\r\n\n\r\n\n{+(b) Base Year. The calendar year prior to the Tax Year.+}\n\r\n\n\r\n\n{+(2) An owner of a residential condominium (as defined in 68 Pa. C.S.A. §3103) or the owner of a residential cooperative (as defined in 68 Pa. C.S.A. §4103) or the owner of a residential planned community unit (as defined in 68 Pa. C.S.A. §5103) who did not receive regular City refuse, recycling and bulk item collection at no cost at such condominium or cooperative or planned community unit during all or part of a Base Year shall be entitled to a credit against the tax imposed by §19-1301, as follows:+}\n\r\n\n\r\n\n{+(a) For a given Tax Year, the amount of the credit shall equal the amount the owner paid for refuse, recycling and bulk item collection services that were rendered to the condominium or cooperative or planned community during any portion of the Base Year when the City did not provide City regular refuse, recycling and bulk item collection at no cost at such condominium or cooperative or planned community; provided that the credit shall not exceed $200 for any Tax Year for each owner of a condominium and for each unit of a cooperative and for each owner of a planned community unit.+}\n\r\n\n\r\n\n{+(b) The tax credit provided by this Section shall be effective for Tax Year 2012 and thereafter.+}\n\r\n\n\r\n\n{+(c) Any tax credit provided under this Section may be taken only against the taxes due for the Tax Year, and no unused portion of such tax credit may be carried forward or backward to any other Tax Year.+}\n\r\n\n\r\n\n{+(d) To receive the tax credit provided by this Section, a taxpayer must make application on a form to be provided by the Revenue Department, which shall by regulation provide for the type of documentary proof required to establish eligibility for the tax credit.+}\n\r\n\n\r\n\n{+(3) No tax credit granted under this Section shall count toward reducing the total amount of a parcel's financial assessment due and owing to a neighborhood improvement district created pursuant to the Community and Economic Improvement Act, 53 P.S. § 18101 et. seq. or the Neighborhood Improvement District Act, 73 P.S. § 831 et. seq. or to a special services district created pursuant to the Municipal Authorities Act, 53 Pa. C.S. § 5601 et. seq.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "b5e3830a4cf92e99dee62d4b0aa684bfbf08e22e7913ea81a2ebd0f7db7578b5"
+}

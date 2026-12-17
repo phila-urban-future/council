@@ -1,0 +1,30 @@
+{
+ "file_number": "080798",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing the form of fiscal impact statements regarding City Council legislation required pursuant to the Philadelphia Home Rule Charter.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233014&GUID=2539C2A8-764E-4B57-ADDC-B3E6208D8162&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08079800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197513&GUID=6FFE8005-AB7C-4E1E-B22F-F12B606E9A1E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "2-310"
+ ],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 27,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing the form of fiscal impact statements regarding City Council legislation required pursuant to the Philadelphia Home Rule Charter.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The form of fiscal impact statements regarding City Council legislation required pursuant to Section 2-310 of the Philadelphia Home Rule Charter shall be as set forth in the attached Exhibit A.\n\r\n\n\r\n\nSection 2. This Ordinance shall be effective upon approval by the voters of an amendment to the Home Rule Charter establishing requirements pertaining to the preparation of fiscal impact statements regarding Council legislation.\n\r\n\n\r\n\nExhibit A\n\r\n\n\r\n\n\r\n\nPhiladelphia Fiscal Impact Statement\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nDate:\n\r\n\n\r\n\n\r\n\nBill No.:\n\r\n\n\r\n\n\r\n\nBill Title:\n\r\n\n\r\n\n\r\n\nPrepared by:\n\r\n\n\r\n\n\r\n\n\r\n\nSection 1\n\r\n\n{+Cumulative affects over the next five fiscal years+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nIncrease\n\r\n\nDecrease\n\r\n\nNeutral\n\r\n\n\r\n\n\r\n\nOperating Cost\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nRevenue\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nImpact to Legally Mandated Financial Plan of the City\n\r\n\nY\n\r\n\nN\n\r\n\n\r\n\n\r\n\nFiscal Impact Cannot be Determined\n\r\n\n\r\n\n\r\n\n\r\n\r\n\r\n\r\n\r\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nSection 2\n\r\n\n{+Fill in the changes to annual revenue and/or annual operating costs over the next five fiscal years+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nCurrent FY\n\r\n\nFY+1\n\r\n\nFY+2\n\r\n\nFY+3\n\r\n\nFY+4\n\r\n\n\r\n\n\r\n\nAnnual Cost\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nAnnual Revenue\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nSection 3\n\r\n\n\r\n\n\r\n\n\r\n\n{+Describe how the estimates were derived:+}\n\n\r\n\n\r\n\n\r\n\n{+Describe any assumptions used in deriving the estimates:+}\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nSection 4\n\r\n\n\r\n\n\r\n\n\r\n\n{+Does the legislation affect a legally mandated financial plan of the City? If so, briefly explain:+}\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nSection 5\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nFunding exists to implement the legislation.\n\n{+Please explain:+}\n\n\r\n\n\r\n\n\r\n\n\r\n\nFunding has not been provided for the legislation.\n\n{+Please explain:+}\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nSection 6\n\r\n\n\r\n\n\r\n\n\r\n\n{+Additional Comments:+}\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a982ee738ac0bce30e82a4c0f8f31208f558aa6869b3a1dffd34efbc5094b2f4"
+}

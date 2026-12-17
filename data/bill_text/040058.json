@@ -1,0 +1,28 @@
+{
+ "file_number": "040058",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/26/2004",
+ "title": "Establishing a no truck parking regulation on the 2800 block of East Allegheny Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227784&GUID=A77DB52A-6B40-4420-80E3-EE4D8E33F01E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04005800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195021&GUID=64E5760F-F055-4EFB-98F9-A8986D6B4B1B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on the 2800 block of East Allegheny Avenue, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING 6:00 P.M TO 6:00 A.M.\n\r\n\n\r\n\n2800 block of East Allegheny Avenue, both sides.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "202d89bc4f4191431a8dcf3811a701682745158c60cb8d1febd40e5350055d30"
+}

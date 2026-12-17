@@ -1,0 +1,31 @@
+{
+ "file_number": "030563",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 13 of The Philadelphia Code, entitled \"Water and Sewer,\" by revising and adding certain requirements regarding maintenance of water and sewer lateral connections, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227420&GUID=61356CFF-C1B4-426E-B6FA-F15BCB855024&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03056300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198170&GUID=8B36CA3C-4CFC-44D0-A93A-10D9F8D6689B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "13-407",
+  "13-502"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 6,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 13 of The Philadelphia Code, entitled \"Water and Sewer,\" by revising and adding certain requirements regarding maintenance of water and sewer lateral connections, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 13 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 13. WATER AND SEWER.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 13-400. SEWERS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§13-407. Pipes Connecting Properties To City Sewers.+}\n\r\n\n\r\n\n{+(1) A property owner shall maintain in good repair at his or her own expense the pipe(s) connecting his or her property to the City's sewer(s) from the owner's building to the curb line or to, but not including, the trap, whichever is nearer to the building, but is not required to maintain the section of the pipe(s) from the trap or curb line (whichever is nearer to the building) to the sewer, which shall be the responsibility of the City.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 13-500. PROVISIONS GOVERNING USE OF WATER.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§13-502. Service Pipe, Valves, and Stop-Cocks.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Every person having a connection to the City's water supply system [of 2 inches or less] shall maintain in good repair at his own expense [a] {+the+} service pipe from [the City's main] {+the curb line+} into the premises, {+but shall not be required to maintain the service pipe from the City's main to the curb line, which shall be the responsibility of the City.+}\n\r\n\n\r\n\n[(3) Any person having a connection to the City's water supply system in excess of 2 inches shall not be required to maintain the service pipe from the City's main to the curb line.]\n\r\n\n\r\n\n[(4)] {+(3)+} The provisions of §13-502(2) [and (3)] do not apply to existing connections made pursuant to ordinances which provide for maintenance and repair by the City.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7cfd2b3637d716c8b4c88662dc494aed281816f94e1df461cb1f8c817605482a"
+}

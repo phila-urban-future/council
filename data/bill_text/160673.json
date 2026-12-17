@@ -1,0 +1,30 @@
+{
+ "file_number": "160673",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/20/2016",
+ "title": "Amending Section 9-204 of The Philadelphia Code, entitled \"Sidewalk Vendors in Center City,\" by eliminating previously designated vendor locations in Center City; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2762893&GUID=93D3B73F-683D-4963-9775-2E66AE220F7E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16067300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4766243&GUID=99830AD9-1930-49FC-9A31-262539996905"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 5,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-204 of The Philadelphia Code, entitled “Sidewalk Vendors in Center City,” by eliminating previously designated vendor locations in Center City; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-204 of The Philadelphia Code is hereby amended to read as follows:\n\n§9-204. Sidewalk Vendors in Center City.\n\n* * *\n\n(8) Vending Locations.\n\n(a) Vending is not permitted except in specifically designated locations. The following vendor locations are hereby designated as locations from which vending shall be permitted, provided Council shall not ever designate more than 300 such locations in all of Center City:\n\nSTREET\n\nFROM:\n\nTO:\n\nSIDE:\n\nNUMBER OF LOCATIONS\n\n***\n\n***\n\n***\n\n***\n\n***\n\n[20th]\n\n[LUDLOW]\n\n[RANSTEAD]\n\n[EAST]\n\n[1]\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_______________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\nEnd",
+ "certified_version": "",
+ "sha256": "feb884ec48a09eca2077e62975f1ef84eae2ca615db3e3323dd62d44b765ed75"
+}

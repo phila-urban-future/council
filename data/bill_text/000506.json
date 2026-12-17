@@ -1,0 +1,30 @@
+{
+ "file_number": "000506",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/2/2000",
+ "title": "Authorizing and directing the revision of lines and grades on a portion of City Plan Nos. 157, 158 and 226 by relocating the southerly curb line of Erie avenue between Second street and Sedgley avenue, relocating a portion of the southerly curb line of Erie avenue at the southeast corner of Second street and Erie avenue, and relocating a portion of the northerly curb line of Erie avenue at the northeast corner of Second street and Erie avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224944&GUID=B33CBA42-BB18-4196-89E7-DDFF95536B0D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00050600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198314&GUID=D2E23149-9BE8-41B8-818F-547F47BD2F04"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-404"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing and directing the revision of lines and grades on a portion of City Plan Nos. 157, 158 and 226 by relocating the southerly curb line of Erie avenue between Second street and Sedgley avenue, relocating a portion of the southerly curb line of Erie avenue at the southeast corner of Second street and Erie avenue, and relocating a portion of the northerly curb line of Erie avenue at the northeast corner of Second street and Erie avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-404 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is authorized to revise the lines and grades on portions of City Plan Nos. 157, 158 and 226 by:\n\r\n\n\r\n\r\n\nRelocating the southerly curb line of Erie avenue twenty-one (21) feet northward from Second street to Sedgley avenue and making alignment changes associated with this relocation at the intersection of Erie avenue and Sedgley avenue;\n\r\n\n\r\n\nRelocating the southerly curb line of Erie avenue approximately six (6) feet northward from Second street to a point approximately twenty-four (24) feet eastwardly therefrom; and\n\r\n\n\r\n\nRelocating the northerly curb line of Erie avenue six (6) feet and a variable distance southwardly from Second street to a point approximately one hundred forty-two (142) feet eastwardly therefrom.",
+ "certified_version": "",
+ "sha256": "d670dd687ec07add8f346f1cf8100d9d1756e200003b601a8e7b41ba1a074057"
+}

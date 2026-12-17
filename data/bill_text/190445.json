@@ -1,0 +1,36 @@
+{
+ "file_number": "190445",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on Germantown Avenue, from North 2nd Street to Master Street; and making associated changes to parking regulations and establishing one-way traffic regulations within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3955897&GUID=6107DE70-DA8F-4227-BF02-927E436026B9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19044500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7267381&GUID=47AEFB47-BF4C-4DD3-BB3A-3EB56F59FCAE"
+  },
+  {
+   "name": "CertifiedCopy19044500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7519518&GUID=B856ECCC-BFF0-4487-B8F9-A27361CBB29B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on Germantown Avenue, from North 2nd Street to Master Street; and making associated changes to parking regulations and establishing one-way traffic regulations within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Germantown Avenue, from North 2nd Street to Master Street: One bicycle lane in each direction, the removal of a parking lane on Germantown Avenue, from North 2nd Street to Girard Avenue, and the removal of a travel lane on Germantown Avenue, from 2nd Street to Thompson Street.+}\n\nSECTION 2. All existing parking regulations on the following streets are hereby terminated:\n\nGermantown Avenue, from North 2nd Street to Girard Avenue, East side.\n\nSECTION 3. The following parking regulations are hereby established:\n\nNo Stopping Any Time\n\nGermantown Avenue, from North 2nd Street to Girard Avenue, East side.\n\nSECTION 4. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulations are hereby established:\n\nGermantown Avenue: from Girard Avenue to Thompson Street, westbound; and from Girard Avenue to North 2nd Street, eastbound\n\nSECTION 5. This Ordinance shall take effect as follows:\n\n(a) Section 1: Immediately.\n\n(b) Sections 2, 3 and 4: Upon certification by the Street Commissioner that the parking and traffic direction signs, respectively, have been placed after the completion of the repaving of Germantown Avenue.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "85cef1e2dc549741ec76d89a0fae63fd6590854d46bfd7a8336528fa1e9ed0c4"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "160683",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/20/2016",
+ "title": "Establishing a no parking regulation on Spruce Street, between Delaware Avenue and the 38th Parallel, both sides, and rescinding a prior parking regulation.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2762903&GUID=BB02356B-FC4C-4046-B9B9-5233D200DDF4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16068300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4766244&GUID=A848C9B6-059D-4283-8878-EF316F7CBEC2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no parking regulation on Spruce Street, between Delaware Avenue and the 38th Parallel, both sides, and rescinding a prior parking regulation.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby rescinded:\n\nThree-Hour Parking\n\n8 AM - 10 PM\n\nMonday thru Sunday\n\nSpruce Street between Delaware Avenue and the 38th Parallel, both sides.\n\nSECTION 2. The following no parking regulation is hereby established:\n\nNO PARKING ANYTIME\n\nSpruce Street between Delaware Avenue and the 38th Parallel, both sides.\n\nSECTION 3. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0900b2036f23fcc5435b0977d96535028baf53277b2e37b14d5462eefb83c279"
+}

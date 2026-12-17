@@ -1,0 +1,30 @@
+{
+ "file_number": "090388",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding as a permissible location Canal View Park, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233574&GUID=062F0BC6-75F0-4DDC-A9F5-0FC64033D860&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09038800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198097&GUID=031B959B-ADF6-4CA7-9F18-F01CAB51C2BF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding as a permissible location Canal View Park, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n(7) Permissible Locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(z) Canal View Park, the area of land located at 4418-24 Main Street.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "baa54abbadec6d336540e24695155e30a1da00d4db0ffdf3c64fc81c021ff08b"
+}

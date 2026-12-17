@@ -1,0 +1,38 @@
+{
+ "file_number": "190787",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2019",
+ "title": "Amending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” to provide for regulations and for special provisions for certain small-dollar contracts, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4162768&GUID=C98B2082-FAEE-4AA2-971A-4C7C6BFDF1A7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19078700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7806893&GUID=9BF628D2-CF77-4174-87C9-F301CB395762"
+  },
+  {
+   "name": "CertifiedCopy19078700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7991558&GUID=29312781-4DF7-4FD7-95F1-0E65ACB3CA3F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1402",
+  "17-1406"
+ ],
+ "sections_cited": [
+  "17-109",
+  "8-200"
+ ],
+ "n_additions": 10,
+ "n_deletions": 2,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” to provide for regulations and for special provisions for certain small-dollar contracts, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-1400 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 17-1400. NON-COMPETITIVELY BID CONTRACTS; FINANCIAL ASSISTANCE\n\n* * *\n\n§ 17-1402. Open and Public Process Required For Non-Competitively Bid Contracts.\n\n(1) {+The Procurement Commissioner shall develop procedures to ensure that Non-Competitively Bid Contracts are advertised, awarded and approved in a timely, efficient and coordinated manner in the best interest of the City; in a manner that maximizes accessibility by vendors and maximizes transparency to the public; and in compliance with all applicable provisions of this Chapter.+} A Non-Competitively Bid Contract shall be awarded in compliance with the following:\n\n(a) A City Agency that seeks to enter into a Non-Competitively Bid Contract shall so notify the Procurement Department, and shall coordinate with the Procurement Department in carrying out the requirements of this Chapter. [The Procurement Commissioner shall develop procedures to ensure that such contracts are advertised and approved in a timely, efficient and coordinated manner in the best interest of the City.] The Procurement Commissioner shall develop applications, disclosure forms, and procedures and guidelines to assist Applicants, Contractors and Disadvantaged Business Enterprises in complying with the provisions of this Chapter. The City Agency that seeks to enter into a Non-Competitively Bid Contract shall publish on the City's official website and file with the Procurement Commissioner, the Finance Director and the Commerce Director a notice of the availability of such contracting opportunity, and shall award such contract only to a party that completes an application form supplied by such City Agency, which application form shall contain all disclosure forms required by subsection (1)(b) and shall include a summary of the provisions and requirements of this Chapter. The required notices shall appear on the City's official website for at least fourteen days before the time by which application forms must be filed. The Procurement Commissioner, the Finance Director and the Commerce Director shall each keep a printed copy of all required notices in a registry organized by the date application forms must be filed, and make such registry available for public inspection during regular business hours. The required notices must be available for public inspection in such registries at least fourteen days before the time by which application forms must be filed. The required notices shall set forth:\n\n* * *\n\n§ 17-1406. Sole Source Contracts, Emergencies, and Other Exceptions.\n\n* * *\n\n(5) The provisions of § 17-1402(1)(a) and (1)(c) shall not apply [to] {+to:+}\n\n{+(a)+} Non-Competitively Bid Contracts in an amount less than that set forth in Section 8-200(2) of the Home Rule Charter, as such amount is adjusted from time to time, provided that such contracts are awarded only after the contracting agency conducts a competitive process {+established by the Procurement Commissioner and+} designed to maximize competition without imposing an administrative burden more costly than appropriate given the size of the contract.\n\n{+(b) Non-Competitively Bid Contracts in an amount less than the amount set forth in Section 8-200(2.1)(a) of the Charter (relating to local business contracts), as such amount is adjusted from time to time, provided that:+}\n\n{+(.1) The contract is awarded to a Local Business Entity (as that term is used in § 17-109).+}\n\n{+(.2) All applicants are required to submit, with their applications, all of the material required by Code § 17-109(5)(a) (“Award of City Contracts”), including, but not limited to, certification that the majority of the work will be performed, and inventory will be maintained, in the City.+}\n\n{+(.3) Such contracts are awarded only after the contracting agency conducts a competitive process established by the Procurement Commissioner and designed to maximize competition without imposing an administrative burden more costly than appropriate given the size of the contract.+}\n\n{+(5.1) The provisions of § 17-1402(1)(h) (relating to amendments) also shall not apply to contracts excepted under subsection (5), above (relating to small dollar value contracts), provided that no amendment shall increase the total amount owing under the contract to an amount that would have made the contract ineligible for the exception that was used pursuant to subsection (5).+} All other provisions of this Chapter shall apply to such contracts, except that the disclosures required by § 17-1402(1)(b) need not be filed until fourteen days after a contract is executed.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "8f6c93b470d95731677989cdd2d303e94d22b67ce1bffa2cbc2ef270805691eb"
+}

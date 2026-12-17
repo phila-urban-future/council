@@ -1,0 +1,33 @@
+{
+ "file_number": "150503",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by amending and further clarifying the definitions section.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2322502&GUID=17511380-D3F0-4F21-B0B3-DA964E52381F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15050301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3849691&GUID=45B63338-B749-485B-B6A9-436A1AFA11AD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 5,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by amending and further clarifying the definitions section.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-213. Farmers’ Markets.\n\n(1) Definitions\n\n* * *\n\n(b) Farmers’ Market. An area where on designated days and times, growers and producers of horticultural and agricultural products sell those products directly to the public.\n\n* * *\n\n(d) Farmers’ Market Vendor. A[ny] person {+or entity+} who exhibits, displays, offers for sale or sells [any] {+exclusively+} horticultural or agricultural product{+s+}, baked good{+s, prepared foods,+} or handmade product{+s+} from any stand while at a Farmer’s Market.\n\n* * *\n\n{+(h) Farmers’ Market Sponsor. A person or entity designated by the Farmers Market Entity as a supporter of the Farmers’ Market because it provides financial or other tangible support to the Farmers’ Market.+}\n\n* * *\n\n(10) Other Prohibited Conduct. No Farmers' Market [e]{+E+}ntity or Farmers' Market [v]{+V+}endor shall:\n\n{+(a)+} conduct itself or its business in such a way as would restrict or interfere with the ingress or egress of the abutting owner or tenant, or in such a way as would create or become a nuisance or hazard to public health, safety or welfare, or increase traffic congestion or delay, or constitute an obstruction to adequate access to fire, police, or sanitation vehicles;\n\n(b) leave any stand unattended on a sidewalk at any time; [or]\n\n(c) conduct Farmers' Market operations between eleven (11) p.m. and six (6) a.m.{+; or+}\n\n{+(d) permit any person or entity that is not either a Farmers’ Market Vendor or a Farmers’ Market Sponsor to exhibit, sell or dispense products or otherwise conduct business at a Farmers’ Market. Farmers’ Market Sponsors may sell goods and services other than those goods permitted to be sold by Farmers’ Market Vendors pursuant to subsection (1)(d), but such activity may not occupy more than ten percent of the exhibit space (as measured in feet of stand frontage) at any Farmers’ Market.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "aad5a44f232404a630dc16b6a192a11ff4b03873be308bd7e40f2ced4035c01a"
+}

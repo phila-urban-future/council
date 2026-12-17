@@ -1,0 +1,32 @@
+{
+ "file_number": "200090",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/5/2020",
+ "title": "Amending Chapter 9-3400 of The Philadelphia Code, entitled “Energy Conservation,” by amending Section 9-3403, entitled “Solar Panel Incentives,” amending certain definitions, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4319993&GUID=392E1924-C24F-4726-AA3E-B85E22D85613&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20009000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8200963&GUID=179BBC11-67E6-4132-B1C1-43949B40E5F0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3403"
+ ],
+ "sections_cited": [
+  "14-601"
+ ],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-3400 of The Philadelphia Code, entitled “Energy Conservation,” by amending Section 9-3403, entitled “Solar Panel Incentives,” amending certain definitions, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-3403 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-3403. Solar Panel Incentives.\n\n* * *\n\n(2) Definitions. As used in this Section, the following words shall be defined as follows:\n\n(a) {+Commercial Property.+} [Any building designed for office use, retail sales use, or commercial services use, as those terms are used in the Zoning Code, § 14-601(5), (6), (7).] {+Any property that is not a residential property.+}\n\n(b) {+Residential Property.+} [Any building designed for residential use, as that term is used in the Zoning Code, § 14-601(2).] {+Any building that is legally used as a single-family residence or a multi-family residential structure of no more than three units.+}\n\n{+* * *+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c2e903a2cb5a2c44daa19db2eadba81bae2a81bbc1d3106ed6c3f6c0f4c817d4"
+}

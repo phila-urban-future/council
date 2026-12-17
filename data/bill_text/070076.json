@@ -1,0 +1,30 @@
+{
+ "file_number": "070076",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 12-2705 of The Philadelphia Code, entitled \"Permit Parking Districts,\" by providing at no cost to the applicant a resident parking permit, amending certain provisions all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231132&GUID=8D7EEFBF-C7EC-4EBB-9B85-B7D3C52879E4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07007600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195939&GUID=95783560-D097-42AE-8B5E-A94BBDD91C1E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-2705"
+ ],
+ "n_additions": 8,
+ "n_deletions": 1,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-2705 of The Philadelphia Code, entitled Permit Parking Districts, by providing at no cost to the applicant a resident parking permit, amending certain provisions all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-2705 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\r\n\nIssuance of Resident Parking Permits.\n\r\n\n\r\n\n\r\n\n\r\n\r\n\nSubject to the provisions of subsections (b)({+c)(d) and (e) of this section,+} the Department of Licenses and Inspections shall issue [to an applicant who has submitted a permit fee of thirty-five ($35.00) dollars], {+at no cost,+} to an applicant who has submitted a completed permit application one (1) resident parking permit for the vehicle described in application.\n\r\n\n\r\n\n\r\n\n(b) {+* * *+}\n\r\n\n\r\n\n(c) {+* * *+}\n\r\n\n\r\n\n(d) {+* * *+}\n\r\n\n\r\n\n(e) {+* * *+}\n\r\n\n\r\n\n(f) {+* * *+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicates matter deleted.\n\r\n\n{+Italics+} indicates new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5d51b6b2ac3c7140775448e232d9424c73f92485aaadd89b67f9c4f8760673d1"
+}

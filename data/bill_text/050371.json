@@ -1,0 +1,30 @@
+{
+ "file_number": "050371",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/2/2006",
+ "title": "Amending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" by adding a new subsection permitting City employees, who are bargaining unit members of Firefighters' Local 22, to authorize payroll deductions for contributions to FIREPAC, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229199&GUID=6B415B1C-B583-4B16-8859-00DDB26B9C6C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05037100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194609&GUID=EB93487C-220E-4A47-9307-9B6C3D444342"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" by adding a new subsection permitting City employees, who are bargaining unit members of Firefighters' Local 22, to authorize payroll deductions for contributions to FIREPAC, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-203 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 19-203. Payroll Deductions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(14) Payroll deductions may be authorized by City employees, who are bargaining unit members of City Firefighters' Local 22, AFL-CIO, who elect to contribute to the Local 22 Fire Political Action Committee, registered as FIREPAC.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4cb267dd36e327469a935449966d44a2dbb6bdfb2458702ceae3dfda0677d42e"
+}

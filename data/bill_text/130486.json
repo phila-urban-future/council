@@ -1,0 +1,31 @@
+{
+ "file_number": "130486",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2014",
+ "title": "Amending the Ordinance approved July 12, 1968, as last amended December 21, 2011, relating to pension benefits for employees working on behalf of Philadelphia Gas Works by revising the Philadelphia Gas Works Pension Plan to incorporate amendments thereto, clarify the operation thereof, and add certain provisions as required by the Internal Revenue Code of 1986, as amended.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1441854&GUID=31508D18-A351-4EE6-8636-56D5883EFDC1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13048601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3143167&GUID=8A510052-33DF-40AD-9994-25B8C431F1B6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\u0002\u0000.;\u0001;\u0002\u0001.;\u0001;\u0002\u0002.;\u0001;\u0002\u0003.;\u0001;\u0002\u0004.;\u0001;\u0002\u0005.;\u0001;\u0002\u0006.;\u0001;\u0002\u0007.;\u0001;\u0002\b.;\u0001;;\u0002\u0000.;\u0001;\u0002\u0001.;\u0001;\u0002\u0002.;\u0001;\u0002\u0003.;\u0001;\u0002\u0004.;\u0001;\u0002\u0005.;\u0001;\u0002\u0006.;\u0001;\u0002\u0007.;\u0001;\u0002\b.;\u0001;;\u0002\u0000.;\u0001;\u0002\u0001.;\u0001;\u0002\u0002.;\u0001;\u0002\u0003.;\u0001;\u0002\u0004.;\u0001;\u0002\u0005.;\u0001;\u0002\u0006.;\u0001;\u0002\u0007.;\u0001;\u0002\b.;\u0001;;\u0001?;\u0001?;\u0001?;\u0001?;\u0001o;\u0001?;\u0001?;\u0001o;\u0001?;;\u0001?;\u0001o;\u0001?;\u0001?;\u0001o;\u0001?;\u0001?;\u0001o;\u0001?;;\u0003(\u0000);\u0002;\u0002\u0001.;\u0001;\u0002\u0002.;\u0001;\u0002\u0003.;\u0001;\u0002\u0004.;\u0001;\u0002\u0005.;\u0001;\u0002\u0006.;\u0001;\u0002\u0007.;\u0001;\u0002\b.;\u0001;;\u0001?;;",
+ "certified_version": "",
+ "sha256": "f17da97d2af1c946d85d54692d22b868870f9cb6882d373cac0c24ca5ddf4925"
+}

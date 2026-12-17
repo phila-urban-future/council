@@ -1,0 +1,28 @@
+{
+ "file_number": "150723",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on Delmar Street, between Mansion Street and a point 230 feet east thereof, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2475490&GUID=6B817B6F-048F-4813-81F6-B14E064CC03A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15072300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4056428&GUID=8F4A055D-065C-4D1A-8BC2-B129F32A73DD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on Delmar Street, between Mansion Street and a point 230 feet east thereof, both sides.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO PARKING ANYTIME\n\nDelmar Street, Mansion Street to a point 230 feet east thereof, both sides.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "081e5071be79a988bfd9e6fc3080fb8627dcc242c0fbd229c03ab17aced554e7"
+}

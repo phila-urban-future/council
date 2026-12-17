@@ -1,0 +1,28 @@
+{
+ "file_number": "120900",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2012",
+ "title": "Establishing a parking regulation on Marvine street, both sides, Chew avenue to Olney avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1239889&GUID=B3B6FC56-F43B-4289-858F-D71B5770C9B0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12090000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2306874&GUID=14F58C25-C15C-4ACB-B033-EEA536FF34FE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Marvine street, both sides, Chew avenue to Olney avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #11\n\r\n\n\r\n\nMarvine street, both sides, Chew avenue to Olney avenue.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "49f2d589de6ada7b91e9f9cebd51f935c8871c700620e304c5a28d5b9a4f83c4"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "140481",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2014",
+ "title": "Authorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a parcel of land generally situate at 669 Hutchinson Street, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1801800&GUID=8438237E-12FE-44FB-B12D-3ED1279DE022&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140481 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3101053&GUID=CE69BFB6-3FFE-4266-9B65-6C0DC065D3C0"
+  },
+  {
+   "name": "CertifiedCopy14048100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3159580&GUID=DF709D8F-8496-4847-8286-830063576C8D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a parcel of land generally situate at 669 Hutchinson Street, for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID), a parcel of land generally situate at 669 Hutchinson Street (depicted on Exhibit A attached hereto), with buildings and improvements located thereon, if any, for further conveyance under certain terms and conditions.\n\r\n\n\r\n\nSECTION 2. Conveyance of this parcel of land to PAID shall be conditioned upon agreement by PAID to remit to the City, for deposit in the General Fund, the net proceeds from the sale of the parcel of land by PAID.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to impose such terms and conditions on the transaction authorized by this Ordinance as the City Solicitor deems necessary and proper to protect the interests of the City, and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "757927b4c436042614a10a5431475c4d0d7d830e0092e4fe4a8cbd4c85c950e6"
+}

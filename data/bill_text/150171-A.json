@@ -1,0 +1,34 @@
+{
+ "file_number": "150171-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/23/2015",
+ "title": "Amending Section 9-201 of The Philadelphia Code, entitled \"Curb Markets,\" by adding and clarifying the special provisions for the South 9th Street Curb Markets.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2237848&GUID=52B04EB4-E906-4755-BA6F-91041B04D08C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy150171-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3741871&GUID=2F7608F1-4E0E-4FF3-BC7B-6F231C86CFB8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-201"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-201 of The Philadelphia Code, entitled “Curb Markets,” by adding and clarifying the special provisions for the South 9th Street Curb Markets.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-201 of The Philadelphia Code (“Curb Markets”) is amended to read as follows:\n\n§ 9-201. Curb Markets.\n\n(1) Definitions. In this Section, the following definitions apply:\n\n* * *\n\n(10) Special Provisions for South 9th Street Curb Market.\n\n* * *\n\n(a) Beginning January 1, 2014, the Department is authorized to issue a single curb market license governing multiple curb market spaces as defined in this Section in the area defined in subsection 9-201(2)(c). Eligibility for such license shall be limited to business associations associated with that vending area and shall be awarded based on ability to manage the allocation of vending spaces. {+Licensees that have individual licenses to spaces not included within a license governing multiple curb market spaces shall be permitted to retain their separate individual licenses provided they continue to comply with licensing requirements.+}\n\n(b) Such association shall be responsible for allocating the spaces designated in the license among vendors who seek to use such spaces. Preference shall be given to persons holding licenses before January 1, 2014, and who have regularly occupied or vended at the licensed location. Remaining spaces shall be distributed in an equitable manner, such as first-come first-serve, a lottery or other equitable system. {+An association that has received a license governing multiple curb spaces shall, by June 1, 2015, submit a list of all individuals of whom the association is aware who had licenses under this section before January 1, 2014.+}\n\n* * *\n\n{+(f) Notwithstanding the provisions of subsection 9-201(3), the holder of any individual license who was also a licensee before January 1, 2014 may be issued licenses for more than two stands.+}\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6e4721bd80d4385ad056411e710a6493985a604143f409284f21aedc593e4c36"
+}

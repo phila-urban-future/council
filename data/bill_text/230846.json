@@ -1,0 +1,33 @@
+{
+ "file_number": "230846",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Adding a new Chapter 6-1600 to The Philadelphia Code, entitled “City Reports on Opioid Antidote Use,” to require certain reports from the Office of the Managing Director to Council concerning the City’s use of opioid antidote, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6420198&GUID=A5F65FC0-E5E3-45E8-9B67-084EF78A607B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23084600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12469184&GUID=E6A72FEB-D736-4B9A-ACA3-4D5F07963DD9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-1601",
+  "6-1602"
+ ],
+ "sections_cited": [
+  "9-637"
+ ],
+ "n_additions": 16,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "Title\n\nAdding a new Chapter 6-1600 to The Philadelphia Code, entitled “City Reports on Opioid Antidote Use,” to require certain reports from the Office of the Managing Director to Council concerning the City’s use of opioid antidote, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE\n\n* * *\n\n{+CHAPTER 6-1600. CITY REPORTS ON OPIOID ANTIDOTE USE+}\n\n{+§ 6-1601. Definitions.+}\n\n{+(1) Opioid antidote. Defined in accordance with Code § 9-637.+}\n\n{+(2) First Responders. City Employees working for the Fire Department, Emergency Medical Services, and the Office of Homeless Services.+}\n\n{+(3) Repeat opioid antidote recipient. An individual who receives opioid antidote from a First Responder on at least two separate occasions that occur within at most thirty (30) days of each other.+}\n\n{+(4) Reporting term. The period beginning January 1, 2024, and ending January 31, 2026.+}\n\n{+§ 6-1602. Reporting requirements.+}\n\n{+(1) During the reporting term, the Office of the Managing Director shall provide written reports to the Chief Clerk of Council that comply with the following requirements:+}\n\n{+(a) Contents. Reports must include, at a minimum, the following information for the three (3) month period preceding the original report deadline:+}\n\n{+(.1) The total number of individuals to whom First Responders administered opioid antidote, listed by department;+}\n\n{+(.2) The total number of opioid antidote treatments administered by each department;+}\n\n{+(.3) The number of repeat opioid antidote recipients to whom each department administered opioid antidote, provided that at least one such administration which took place within thirty (30) days of another administration must have occurred during the three (3) month period covered by the report;+}\n\n{+(.4) The number of opioid antidote treatments that each department administered to each repeat opioid antidote recipient, along with a description of the amount of time that passed between each such administration of opioid antidote; and+}\n\n{+(.5) The locations, identified by the nearest cross-street(s), where the department provided opioid antidote to any repeat opioid antidote recipients.+}\n\n{+(b) Privacy protection. The information in the report must be anonymized and must not contain any identifying information about individuals discussed in the report.+}\n\n{+(c) Timing. Reports shall be provided on a quarterly basis and shall be due no later than the final business day of the months April, July, October, and January, unless an extension has been granted by the Council President.+}\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "13b71c610f8fc067edd8894ced1375a66d3c56812aded298b2e2147814dcc172"
+}

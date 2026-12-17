@@ -1,0 +1,30 @@
+{
+ "file_number": "060091",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/8/2006",
+ "title": "Amending Chapter 10-400 of The Philadelphia Code, entitled \"Noise and Excessive Vibration,\" by adding and making changes to certain definitions; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230164&GUID=EC5229FD-D5F0-457C-BBE4-7946DE7230A4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06009100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195278&GUID=2FDD7528-2BDE-4A0C-81DF-517BED78BF1C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-402"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-400 of The Philadelphia Code, entitled Noise and Excessive Vibration, by adding and making changes to certain definitions; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-400 of The Philadelphia Code is amended as follows:\n\r\n\n\r\n\nCHAPTER 10-400. NOISE AND EXCESSIVE VIBRATION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§10-402. Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(3.1) Concert venue. A facility used for musical or similar performances with a seating capacity of more than 1,000.+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n(13) Residential property. [The units in any] {+Any portion of any+} property [in] {+at+} which people reside on a permanent basis{+, including exterior portions of the property and the common areas of a multi-unit residential property+}.\n\r\n\n\r\n\n* * *\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "05b0e4ca4d1fd695c5f7bcfa1d1d46e40019d7e2bf522f8949d0f8d04cc1d4f1"
+}

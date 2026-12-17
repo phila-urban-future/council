@@ -1,0 +1,30 @@
+{
+ "file_number": "160333",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Amending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by amending Section 10-820, entitled \"Cutting Weapons in Public Places,\" by excluding certain emergency personnel from the prohibition on the use and possession of cutting tools.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2700358&GUID=EB21B1CA-11F0-4B3C-AAA9-3BE87C1A7624&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16033300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4545466&GUID=C436109D-4526-4AA3-AA5F-D0B95DF04F0F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-820"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-800 of The Philadelphia Code, entitled “Safety,” by amending Section 10-820, entitled “Cutting Weapons in Public Places,” by excluding certain emergency personnel from the prohibition on the use and possession of cutting tools.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-800 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-800. SAFETY\n\n* * *\n\n§ 10-820. Cutting Weapons in Public Places.\n\n(1) Definition.\n\nCutting Weapon. Any knife or other cutting instrument which can be used as a weapon that has a cutting edge similar to that of a knife. No tool or instrument commonly or ordinarily used in a trade, profession or calling shall be considered a cutting weapon while actually being used in the active exercise of that trade, profession or calling.\n\n(2) Prohibited Conduct. No person shall use or possess any cutting weapon upon the public streets or upon any public property at any time.\n\n{+(a) Exception: This restriction shall not apply to the use and possession of cutting tools by emergency personnel of the Philadelphia Fire Department, whether on or off duty.+}\n\n(3) Penalty. The penalty for violation of this Section shall be a fine of not less than three hundred (300) dollars and imprisonment of not less than ninety days.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "46930bd6477878534923bbe93b24d1ccd7e0584e4bca4c84ba883718ec118723"
+}

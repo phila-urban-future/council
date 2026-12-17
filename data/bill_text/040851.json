@@ -1,0 +1,28 @@
+{
+ "file_number": "040851",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Permitting three traffic lanes on Walnut Street, between 40th Street and Cobbs Creek Parkway, and requiring that the lane markers on Walnut Street be changed to reflect this change.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228577&GUID=3744C972-B328-4883-B4D4-A6DC25D796EE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04085100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194975&GUID=5B7DE08D-342C-4FA3-BE74-10A9CB2A3A13"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nPermitting three traffic lanes on Walnut Street, between 40th Street and Cobbs Creek Parkway, and requiring that the lane markers on Walnut Street be changed to reflect this change.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. In addition to two parking lanes on either side of Walnut Street between 40th Streets and Cobbs Creek Parkway, traffic shall be permitted in three lanes.\n\r\n\n\r\n\nSection 2. The lane markers on that stretch of Walnut Street shall be changed to reflect this change in traffic pattern.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b2029bdf8ea9ace7d31a5d4f15b88462467ad46d4b8981a1f84111aa211d82ab"
+}

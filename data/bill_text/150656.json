@@ -1,0 +1,33 @@
+{
+ "file_number": "150656",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Amending Section 9-211 of The Philadelphia Code, entitled \"Boxes for the Distribution of News and Printed Material,\" by prohibiting publishers' boxes at the intersection of 20th and Spruce Streets and making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456369&GUID=4FC2C7C1-D536-4D00-B8B0-85FE99CEAF07&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15065601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4186229&GUID=3E14A384-EC2A-4F30-8D74-E76A34A5A641"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-211"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-211 of The Philadelphia Code, entitled “Boxes for the Distribution of News and Printed Material,” by prohibiting publishers’ boxes at the intersection of 20th and Spruce Streets and making technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-211 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§ 9-211. Boxes for the Distribution of News and Printed Material.\n\n(1) Program Area. The provisions of this Section shall only apply to the public sidewalks: (a) within the area bounded by and including the south side of Bainbridge street, the east side of Columbus boulevard, the north side of Vine street and the west side of the Schuylkill River; (b) on the entire length of the Benjamin Franklin parkway; (c) on the 1700 block of Cottman avenue; (d) on Frankford avenue from the 5900 block to the 7600 block, inclusive; (e) on Torresdale avenue from the 5000 block to the 7600 block, inclusive; and (f) within the Manayunk Area, defined as the area bounded by and including the Schuylkill River, the Wissahickon Creek between the Schuylkill River and the SEPTA Norristown Railroad line, the SEPTA Norristown Railroad line between the Wissahickon Creek and Cresson street, Cresson street, Baker street and Leverington avenue extended to the Schuylkill River.\n\n* * *\n\n(4) Rules Regarding South Street, Benjamin Franklin Parkway, Logan Square, Rittenhouse Square, Franklin Square, Independence Mall, Washington [Square and] {+Square,+} Manayunk {+and 20th and Spruce Streets+} vicinities.\n\n* * *\n\n{+(g) No publishers’ boxes shall be placed on any sidewalk at the intersection of 20th and Spruce Streets.+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8e567e1d931e6a17eba498a1610952483c99f9cb09bf21f8aa9b7e1c2b8f275a"
+}

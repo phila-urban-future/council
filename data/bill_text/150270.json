@@ -1,0 +1,28 @@
+{
+ "file_number": "150270",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Establishing parking regulations in the vicinity of: 18th street and Bainbridge street; Bainbridge street and 17th street; Carlisle street and Porter street; and Carpenter street and 20th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259780&GUID=12B0EF5A-3597-4A9F-BCFD-7A6B96DF1A96&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15027000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4185622&GUID=068FFE37-DE3E-469B-B8E9-B87EE7FCECDE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of: 18th street and Bainbridge street; Bainbridge street and 17th street; Carlisle street and Porter street; and Carpenter street and 20th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nBainbridge street, north side, 18th street to 17th street\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Saturday\n\r\n\nExcept #1\n\r\n\n\r\n\nSECTION 2 The following parking regulation is hereby established:\n\r\n\n\r\n\n18th street, both sides, Bainbridge street to Fitzwater street\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\nMonday - Saturday\n\r\n\nExcept #1\n\r\n\n\r\n\nSECTION 3. The following parking regulation is hereby established:\n\r\n\n\r\n\nCarlisle street, west side, Porter street to Shunk street\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP #27\n\r\n\n\r\n\nSECTION 4. The following parking regulation is hereby established:\n\r\n\n\r\n\nCarpenter street, both sides, 20th street to 19th street\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nMonday - Saturday\n\r\n\nExcept RPP #1\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ba2d2f11c4db9abfc04b908eac03009380db73fd8310e16b185d9b794b0c7f48"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "240329",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/23/2024",
+ "title": "Establishing a no parking regulation on the west side of North 34th Street between Indiana Avenue and Clearfield Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6647937&GUID=2878321F-8C2C-42DA-9FFD-C3472600FE8C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24032900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12887776&GUID=3CBE5228-BF76-4B92-B15C-8363A0DFA15B"
+  },
+  {
+   "name": "CertifiedCopy24032900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13023620&GUID=CBDC3E67-042E-48EA-9380-B0C30FF80BAC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no parking regulation on the west side of North 34th Street between Indiana Avenue and Clearfield Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: The following no parking regulation in hereby established:\n\nNO PARKING ANYTIME\n\nOn the west side of North 34th Street between Indiana Avenue and Clearfield Street.\n\nSECTION 2: This Ordinance will take effect upon postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "899e8704bfe0d3e1e1b3ce757b430ed34b5aa68260b4e14635a0bff6e93baaea"
+}

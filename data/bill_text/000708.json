@@ -1,0 +1,31 @@
+{
+ "file_number": "000708",
+ "type": "Bill",
+ "status": "VETOED",
+ "final_action": "6/14/2001",
+ "title": "Authorizing transfers in appropriations for Fiscal Year 2001 from the Grants Revenue Fund, the Director of Finance - Provision for Other Grants to the General Fund, certain or all City offices, departments, boards and commissions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225146&GUID=890720B2-1F0B-4BE2-A5AA-82EB1B312D7E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 00070801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199196&GUID=37324DB8-EFB8-4D61-9133-6601DC541301"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing transfers in appropriations for Fiscal Year 2001 from the Grants Revenue Fund, the Director of Finance - Provision for Other Grants to the General Fund, certain or all City offices, departments, boards and commissions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Director of Finance is hereby authorized to make the following transfers in appropriations for Fiscal Year 2001 from the Grants Revenue Fund to the General Fund.\n\r\n\n\r\n\nFROM: GRANTS REVENUE FUND\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n9.20\n\r\n\nDIRECTOR OF FINANCE - PROVISION FOR OTHER GRANTS\n\r\n\n\r\n\n\r\n\nAdvances and Other Miscellaneous Payments $25,000,000\n\r\n\n\r\n\n\r\n\nTotal $25,000,000\n\r\n\n\r\n\n\r\n\n\r\n\nTotal FROM\" Section $25,000,000\n\r\n\n\r\n\nTO: GENERAL FUND\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n2.46\n\r\n\nDIRECTOR OF FINANCE-CONTRIBUTION TO SCHOOL DISTRICT\n\r\n\n\r\n\n\r\n\nContributions, Indemnities and Taxes $25,000,000\n\r\n\n\r\n\n\r\n\nTotal $25,000,000\n\r\n\n\r\n\n\r\n\n\r\n\nTotal TO Section $25,000,000\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4be2fdd27b61e058ac71433977431ce75cc7fd1abbb8528ed18052a6e059f9bc"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "040189",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 14-300 entitled \"Commercial Districts\" by amending Section 14-305 entitled \"C-4\" Commercial and \"C-5\" Commercial Districts to require that, prior to the issuance any permits under this section, a Zoning Board of Adjustment Certificate be acquired.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227915&GUID=AA4B2417-0294-4F1F-B9C1-8874EFD44752&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04018900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195072&GUID=D65D0BFA-9190-45AF-B6FF-83C6A60EA2C9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-305"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 14-300 entitled “Commercial Districts” by amending Section 14-305 entitled “C-4” Commercial and “C–5” Commercial Districts to require that, prior to the issuance any permits under this section, a Zoning Board of Adjustment Certificate be acquired.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\n§14-305. \"C-4\" Commercial and \"C-5\" Commercial Districts.\n\n* * *\n\n2) Use Regulations - {+With Certificate. The following uses will be permitted in this district only if a Zoning Board of Adjustment Certificate, as hereinafter provided, is obtained, with the exception of paragraph (a)+} [It is the intention of this section of the Code to allow for types of uses that are commonly found in and compatible with, a high-density business core. The uses permitted in these districts are those which minimize negative impact upon and which are compatible with the use and enjoyment of the public sidewalks and public space by large numbers of people and which enliven and enhance the public use, experience and enjoyment of these spaces. Therefore, the specific uses permitted in these districts shall be the erection, construction, alteration or use of buildings and/or land for]:\n\n(a) Parking garages, whether above or below ground level when the lot on which it is located has frontage on any of the following streets:\n\n(.1) Vine street or Callowhill street between Eighteenth street and Front street;\n\n(.2) Delaware avenue or Interstate 95 between Spring Garden street and Chestnut street; and,\n\n(.3) Interstate 76 between Spring Garden street and Chestnut street.\n\n(b) The uses permitted in \"C-3\" Commercial Districts subject to all the use qualifications set forth therein except:\n\n(.1) All limitations on multiple buildings on a lot, whether stated or implied, shall not apply, provided that permanent and/or portable vendor stands, vendor carts and or retail kiosks shall be permitted only when ancillary to the main use of the property or as part of the required retail space. This provision is intended to prohibit the placement of vending machines, vendor stands and/or retail kiosks as the principal use of a lot or as a use accessory to a parking lot;\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a0e2fe762d149057d650edc3e55869b0db9ac1961f81f21fba05dba9dd5b308b"
+}

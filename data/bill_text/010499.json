@@ -1,0 +1,31 @@
+{
+ "file_number": "010499",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no through bus regulation on Dauphin street from Fifty-second street to Dakota street, on Dakota street from Dauphin street to Fifty-first street, and on Nevada street from Dauphin street to Fifty-first street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225754&GUID=F469AE64-D717-48EF-AC62-A804BB1BC13B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 01049901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199242&GUID=75D2C184-2CDA-42A8-AF07-C2002FCE63EF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no through bus regulation on Dauphin street from Fifty-second street to Dakota street, on Dakota street from Dauphin street to Fifty-first street, and on Nevada street from Dauphin street to Fifty-first street.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSECTION 1. The following traffic regulation is hereby established:\n\r\n\n\r\n\nNO THROUGH BUSES\n\r\n\n\r\n\nDauphin street from Fifty-second street to Dakota street, Dakota street from Dauphin street to Fifty-first street, and Nevada street from Dauphin street to Fifty-first street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "488e7787000b37558af07306a8fcbf4b36e20f3829f608a11971dafe3a1bb6aa"
+}

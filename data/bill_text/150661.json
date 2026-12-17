@@ -1,0 +1,30 @@
+{
+ "file_number": "150661",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Amending Section 9-203 of The Philadelphia Code, entitled \"Street Vendors\" to permit mobile food vending and mobile food vehicles on the west side of the 5000 block of Wissahickon Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456374&GUID=6F6DDA7A-1777-4D5A-9BCD-7DBB6FBF9B16&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15066100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4186240&GUID=A894094D-664D-4029-A1FD-924F84B48C7B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-203 of The Philadelphia Code, entitled “Street Vendors” to permit mobile food vending and mobile food vehicles on the west side of the 5000 block of Wissahickon Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-203 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§ 9-203. Street Vendors.\n\n(9) Street Vending on Designated Streets.\n\n(a) Street vending shall be permitted on the following streets only from Monday through Saturday, and only between the hours of 10:00 AM and 4:00 PM, with the additional limitations set forth below:\n\n* * *\n\n{+(.7) The west side of the 5000 block of Wissahickon Avenue.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0292caccfeb5dbe37a43d2f92355c2837a13a651d13650c012be7cd79c4d5651"
+}

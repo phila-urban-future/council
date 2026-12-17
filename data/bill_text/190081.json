@@ -1,0 +1,34 @@
+{
+ "file_number": "190081",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/28/2019",
+ "title": "Establishing a one-way regulation on Cecil B. Moore Avenue, from Front Street to Sixth Street, westbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3856085&GUID=E5FA0C33-991A-45CA-8D1F-8F0181630302&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19008100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7034547&GUID=B727C292-44E3-4E21-AF8F-9EB5669E2EB4"
+  },
+  {
+   "name": "CertifiedCopy19008100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7180234&GUID=585E874E-83B0-4C06-9B4B-A9C99524761F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a one-way regulation on Cecil B. Moore Avenue, from Front Street to Sixth Street, westbound.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation is hereby established:\n\nCecil B. Moore Avenue, from Front Street to Sixth Street, westbound.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "4aa0862caded35a459294eb80d617c59a465d846b1d4ed73e4d9765fa2f77a72"
+}

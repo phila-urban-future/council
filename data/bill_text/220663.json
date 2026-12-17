@@ -1,0 +1,32 @@
+{
+ "file_number": "220663",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2022",
+ "title": "Establishing no truck parking restrictions near various locations, including: recreation centers, libraries, parks, and schools in the 4th Council District; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5843385&GUID=F4E39D5F-589D-426B-BD7B-420F4602C5E9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22066300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11250787&GUID=524A260D-54E1-4E2E-81ED-916F4624D752"
+  },
+  {
+   "name": "CertifiedCopy22066300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11497510&GUID=AC32B9D3-E6B7-49E4-8C39-65E1A620786B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing no truck parking restrictions near various locations, including: recreation centers, libraries, parks, and schools in the 4th Council District; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The City of Philadelphia Streets Department shall promulgate regulations to establish no truck parking restrictions near various locations, including: recreation centers, libraries, parks, and schools in the 4th Council District consistent with protection of public safety and appropriate use of the right-of-way.\n\nSECTION 2. Such regulations shall take effect upon placement of parking signage consistent with such regulations.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "3bc12e6a1ed7363085f31ba0c2029092fe76dc3843587b49886988085f5a54f9"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "150540",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Chapter 14-700, entitled \"Development Standards\", by adding an additional level of LEED certification for Floor Area and Height Bonuses, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2339070&GUID=C4988420-C65E-44D2-B0BA-91C31770B23A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15054000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3813576&GUID=1F368AF8-6F75-4B9F-B52D-EB7D0995D1EE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-702"
+ ],
+ "sections_cited": [
+  "14-306"
+ ],
+ "n_additions": 10,
+ "n_deletions": 3,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by amending Chapter 14-700, entitled Development Standards, by adding an additional level of LEED certification for Floor Area and Height Bonuses, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 14-700 of The Philadelphia Code shall be amended to read as follows:\n\r\n\n\r\n\nCHAPTER 14-700. DEVELOPMENT STANDARDS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-702. Floor Area and Height Bonuses.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(10) Green Building or Site.\n\r\n\n\r\n\n(a) Criteria.\n\r\n\n\r\n\n(.1) The applicant has submitted documentation sealed by a LEED-AP professional confirming that the building or site has been designed for certification at the LEED Platinum{+,+} [or] Gold{+, or Silver+} levels, or certification by an equivalent green building or neighborhood development rating system as approved by the Commission, and that preliminary review of project design and elements confirm that it will earn enough points to be certified at that level by an appropriate certifying agency.\n\r\n\n\r\n\n(.2) The applicant has signed an agreement with the City confirming that the building or site will complete the LEED certification and commissioning process at the Platinum{+,+} [or] Gold{+, or Silver+} level, and that if the building or site fails to be commissioned at the level for which the bonus has been awarded, the applicant will either:\n\r\n\n\r\n\n(.a) Make improvements to the design, equipment, or operation until commissioned at that level, or\n\r\n\n\r\n\n(.b) Be in violation of this Zoning Code and subject to those penalties provided in § 14-306 (Enforcement).\n\r\n\n\r\n\n(b) Bonus Floor Area or Building Height.\n\r\n\n\r\n\nThe additional gross floor area or building height earned for a certified green building is:\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nLevel of LEED Certification\n\r\n\nAdditional Gross Floor Area,\n\nas Percentage of Lot Area\n\r\n\nAdditional Building Height\n\r\n\n\r\n\n\r\n\nCMX-3 within a /TOD District\n\r\n\nCMX-4\n\r\n\nCMX-5\n\r\n\n/CDO\n\r\n\n\r\n\n\r\n\n{+Silver+}\n\r\n\n{+25%+}\n\r\n\n{+50%+}\n\r\n\n{+100%+}\n\r\n\n{+12 ft.+}\n\r\n\n\r\n\n\r\n\nGold\n\r\n\n50%\n\r\n\n100%\n\r\n\n200%\n\r\n\n24 ft.\n\r\n\n\r\n\n\r\n\nPlatinum\n\r\n\n100%\n\r\n\n200%\n\r\n\n400%\n\r\n\n36 ft.\n\r\n\n\r\n\n\r\n\r\n\r\n\r\n\r\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Effective Date. This ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n________________________\n\r\n\nExplanation:\n\r\n\nMatter added shown in {+italics+};\n\r\n\nMatter deleted shown in [brackets].\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "126a25898dc68549b0a94c04dbc3ddf0b4185fb300b9e7dfbc5318e0be7458cf"
+}

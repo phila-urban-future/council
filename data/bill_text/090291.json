@@ -1,0 +1,28 @@
+{
+ "file_number": "090291",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Establishing a no parking regulation on the 5200 block of Marshall street, from Fisher avenue to Duncannon avenue, on the eastern side.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233477&GUID=1E5E5D91-9E6F-4402-A456-30BBE945AFA2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09029100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198130&GUID=3FE0CD2E-2F97-49DB-A26A-8F2FB0F2915F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on the 5200 block of Marshall street, from Fisher avenue to Duncannon avenue, on the eastern side.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no parking regulation is hereby established:\n\r\n\n\r\n\n{+NO PARKING+}\n\r\n\n\r\n\n{+The 5200 block of Marshall street, from Fisher avenue to Duncannon avenue, eastern side.+}\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "48c2b109aced698f2af39061dba873cb2bafc1be98f6863d1d3dc8a713148313"
+}

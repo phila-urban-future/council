@@ -1,0 +1,28 @@
+{
+ "file_number": "090031",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "1/22/2009",
+ "title": "Amending Resolution No. 080001, which provides Rules for the Government of the Council of the City of Philadelphia, by revising the procedure for the first reading of bills on the same day they are reported from committee.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233217&GUID=B21860C7-0EBE-42D5-A56E-0E39D80DDB08&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 09003100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197681&GUID=31DAF9D9-109D-49DE-BCAC-314301CECD71"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Resolution No. 080001, which provides Rules for the Government of the Council of the City of Philadelphia, by revising the procedure for the first reading of bills on the same day they are reported from committee.\n\r\n\nBody\n\r\n\n{+RESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA,+}\n\r\n\n\r\n\nTHAT Paragraph IV of Resolution No. 080001, which provides Rules for the Government of the Council of the City of Philadelphia, be amended as follows:\n\r\n\n\r\n\nNote:\n\r\n\n{+Bold italics+} indicates matter added by this amendment.\n\r\n\n\r\n\nVII. Consideration of Bills\n\r\n\n\r\n\n1. Every bill shall be read on two (2) separate days in open Council meetings. A bill reported from committee to Council shall not be given a first reading on the same day it is reported from committee, but shall be placed on the first reading calendar for the next meeting of Council{+; however, if a motion is carried to suspend this rule so as to permit the first reading of a bill on the same day it is reported from committee, and if the bill has been read as part of the committee report, then the reading of the committee report shall be deemed to be the first reading of the bill, and the bill shall be placed on the second reading calendar for the next meeting of Council+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "502ac702ea02ad9afae449ba2e1abd9d9f7cf4677eb96a6f605e69f1c854a509"
+}

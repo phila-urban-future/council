@@ -1,0 +1,38 @@
+{
+ "file_number": "220221-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Amending Title 4 of The Philadelphia Code (“The Philadelphia Building Construction and Occupancy Code”) by revising Section PM-202 of Subcode PM (“The Philadelphia Property Maintenance Code”), entitled “General Definitions”, to revise definitions related to drinking fountains and water dispensers; and revising Section PM-502.6 of Subcode PM, entitled “Schools”, to add provisions related to drinking facilities in schools and requiring filtration systems; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5521749&GUID=9D91F31C-7792-49A7-A3FB-0515F7A4AFE3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 220221-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10981132&GUID=A5659384-E8CF-4D24-8A67-FD52208317D3"
+  },
+  {
+   "name": "CertifiedCopy220221-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11266808&GUID=6DE84803-5F20-4417-9E32-0971A9CF4DB6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "PM-202",
+  "PM-502"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 4 of The Philadelphia Code (“The Philadelphia Building Construction and Occupancy Code”) by revising Section PM-202 of Subcode PM (“The Philadelphia Property Maintenance Code”), entitled “General Definitions”, to revise definitions related to drinking fountains and water dispensers; and revising Section PM-502.6 of Subcode PM, entitled “Schools”, to add provisions related to drinking facilities in schools and requiring filtration systems; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Sections PM-202 and PM-502.6 of Title 4 of The Philadelphia Code are hereby amended to read as follows:\n\nTITLE 4. THE PHILADELPHIA BUILDING\n\nCONSTRUCTION AND OCCUPANCY CODE\n\n* * *\n\n{+SUBCODE \"PM\" (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)+}\n\n* * *\n\nCHAPTER 2\n\nDEFINITIONS\n\n* * *\n\nSECTION PM-202 GENERAL DEFINITIONS\n\n* * *\n\nDRINKING FOUNTAIN. A functioning plumbing fixture that is connected to the potable water distribution system and the drainage system. The fixture allows the user to obtain a drink directly from a stream of flowing water without the use of any accessories. {+Drinking fountains include hybrid fixtures with both bottle filling and direct drinking capabilities.+}\n\n* * *\n\nCHAPTER 5\n\nPLUMBING FACILITIES AND FIXTURE REQUIREMENTS\n\n* * *\n\nSECTION PM-502 REQUIRED FACILITIES\n\n* * *\n\nPM-502.6 Schools. Structures or portions of structures used for Educational Group E occupancy, as defined in Subcode \"B\" of Title 4 (The Philadelphia Building Code), shall be equipped with one drinking fountain for every 100 students or fraction thereof, {+based on the facility’s actual student enrollment+}. At least one fountain shall be on each {+occupied+} floor of the building, without regard to the number of students. Water dispensers may be substituted for not more than fifty percent (50%) of the required number of drinking fountains. {+Following June 1, 2025, the above applicable requirements for drinking fountains shall only be satisfied by drinking fountains or water dispensers made of lead-free materials, where commercially available, that include the following elements:+}\n\n{+1. A highly effective, filter certified to meet or exceed NSF/ANSI 53 and 42 requirements;+}\n\n{+2. A filter change indicator, known as an integral performance indication device as specified NSF/ANSI 53; and+}\n\n{+3, A bottle filling station controlled by the user for the purpose of dispensing drinking water into a receptacle such as a cup or bottle.+}\n\n* * *\n\nEnd",
+ "certified_version": "1",
+ "sha256": "82d35cd3d2c6e39dcee2948fc34fe3a4c55a7e8cfdefc5cd3ba6a2910ebf09ee"
+}

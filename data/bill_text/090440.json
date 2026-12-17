@@ -1,0 +1,32 @@
+{
+ "file_number": "090440",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2009",
+ "title": "Authorizing the Commissioner of Public Property on behalf of the City to enter into an agreement to lease to the Boys and Girls Club of Philadelphia a certain parcel of land and improvements located at 328 W. Coulter Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233626&GUID=F26D1081-6EB1-4815-9160-2CB58EDBA3EE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "090440 Exhibit 1.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197994&GUID=257F1F9F-3DE5-4BEB-8CE3-BD058CF1BCB1"
+  },
+  {
+   "name": "CertifiedCopy09044000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198163&GUID=2B527029-514A-4E4C-AFC0-10D868219F75"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman Bold;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property on behalf of the City to enter into an agreement to lease to the Boys and Girls Club of Philadelphia a certain parcel of land and improvements located at 328 W. Coulter Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to enter into an agreement on behalf of the City of Philadelphia to lease to the Boys and Girls Club of Philadelphia a certain parcel of land and improvements located at 328 W. Coulter Street, which agreement shall be substantially in the form set forth in Exhibit 1 attached hereto, with such changes as the City Solicitor deems necessary or appropriate to protect the interests of the City.\n\r\n\n\r\n\n\r\n\nEXHIBIT 1\n\r\n\nMaster Lease\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e1eb53603eb1f065fdb57632122b85d62d1a1dd3b55d76ee25453845d19447c9"
+}

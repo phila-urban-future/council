@@ -1,0 +1,31 @@
+{
+ "file_number": "180815-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/1/2018",
+ "title": "Establishing parking regulations in the vicinity of: 20th street and Brown street; Bouvier street and Montgomery avenue; 28th street and Cecil B. Moore avenue; 23rd street and Parrish street; Mt. Vernon street and 11th street; Harper street and 29th street; Brown street and 23rd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3682210&GUID=C4047F26-3943-4242-B1B6-ECEFA240B2C4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy180815-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6788126&GUID=389E8A95-1275-4EEF-9BE5-8D06AA35F7C7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: 20th street and Brown street; Bouvier street and Montgomery avenue; 28th street and Cecil B. Moore avenue; 23rd street and Parrish street; Mt. Vernon street and 11th street; Harper street and 29th street; Brown street and 23rd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nBrown street, south side, 23rd street to 22nd street.\n\nTwo-Hour Parking\n\n8:00 A.M. - 8:00 P.M.\n\nExcept Sunday\n\nExcept RPP #17\n\nSECTION 2. The following parking regulation is hereby established:\n\n28th street, west side, Cecil B. Moore avenue to Oxford street.\n\nTwo-Hour Parking\n\n8:00 A.M. - 6:30 P.M.\n\nExcept Saturday and Sunday\n\nExcept RPP #17\n\nSECTION 3. The following parking regulation is hereby established:\n\n23rd street, west side, Parrish street to Brown street.\n\nTwo-Hour Parking\n\n8:00 A.M. - 8:00 P.M.\n\nMonday - Saturday\n\nExcept RPP #17\n\nSECTION 4. The following parking regulation is hereby established:\n\nMt. Vernon street, both sides, 11th street to 12th street.\n\nTwo-Hour Parking\n\n8:00 A.M. - 6:30 P.M.\n\nExcept Saturday and Sunday\n\nExcept RPP #10\n\nSECTION 5. The following parking regulation is hereby established:\n\nHarper street, north side, 29th street to 30th street.\n\nTwo-Hour Parking\n\n8:00 A.M. - 8:00 P.M.\n\nMonday - Sunday\n\nExcept RPP #17\n\nEnd",
+ "certified_version": "",
+ "sha256": "55e2a92dab2b63846668e9ef6ca94af7edb4b48b8de568040bbaa9feae56c57f"
+}

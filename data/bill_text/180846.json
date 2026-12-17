@@ -1,0 +1,38 @@
+{
+ "file_number": "180846",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/6/2018",
+ "title": "Amending Section 17-1305 of The Philadelphia Code, entitled \"Compensation Required to be Paid to Employees,\" to revise the compensation required to be provided in connection with application of the Philadelphia 21st Century Minimum Wage Standard; and amending Section 19-2604 of the Code, entitled \"Tax Rates, Credits, and Alternative Tax Computation,\" to make the wage rates related to the tax credit for new job creation consistent with Section 17-1305; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3691051&GUID=D493B977-E95A-4F94-BFDF-9B37F091E211&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 18084601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6795336&GUID=A624B2BD-F88E-4417-A2D8-CC20289F152F"
+  },
+  {
+   "name": "CertifiedCopy18084601",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6950004&GUID=3CD2F73C-86F0-4237-8825-ACBCC65C4B56"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1305",
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 2,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Section 17-1305 of The Philadelphia Code, entitled \"Compensation Required to be Paid to Employees,\" to revise the compensation required to be provided in connection with application of the Philadelphia 21st Century Minimum Wage Standard; and amending Section 19-2604 of the Code, entitled \"Tax Rates, Credits, and Alternative Tax Computation,\" to make the wage rates related to the tax credit for new job creation consistent with Section 17-1305; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 17-1305 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 17-1305. Compensation Required to be Paid to Employees.\n\nExcept as otherwise provided in this Chapter, an Employer subject to this Chapter shall provide its covered Employees the following minimum compensation:\n\n(1) Minimum Wage Standard. The Employer shall pay each Employee an hourly wage, excluding benefits, equal to: [at least the higher of:\n\n(a) 150% of the federal minimum wage or\n\n(b) $12.00 multiplied by the CPI Multiplier, provided that the minimum wage shall not be less than the previous year's minimum wage. The CPI Multiplier shall be calculated annually by the Director of Finance, for wages to be provided on and after January 1 of each year by dividing the most recently published Consumer Price Index for all Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, by the most recently published CPI-U as of January 1, 2015.]\n\n(a) Between January 1, 2019 and June 30, 2019, $12.40;\n\n(b) Between July 1, 2019, and June 30, 2020, $13.25;\n\n(c) Between July 1, 2020, and June 30, 2021, $13.75;\n\n(d) Between July 1, 2021, and June 30, 2022, $14.25;\n\n(e) Between July 1, 2022 and June 30, 2023, $15.00; and\n\n(f) Starting July 1, 2023, and thereafter, $15.00 multiplied by the CPI Multiplier, provided that the minimum wage shall not be less than the previous year's minimum wage. The CPI Multiplier shall be calculated annually by the Director of Finance, for wages to be provided on and after July 1 of each year, by dividing the most recently published Consumer Price Index for all Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, by the most recently published CPI-U as of July 1, 2022.\n\n* * *\n\nSECTION 2. Section 19-2604 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n* * *\n\n(7) Credit for New Job Creation.\n\n(a) Definitions. For purposes of this subsection, the following definitions shall apply.\n\n* * *\n\n(3) New Job. A full-time job, created within the City and County of Philadelphia by a company within five (5) years from the start date, the average hourly rate, excluding benefits, for which must be equal to [at least the higher of:\n\n(i) 150% of the federal minimum wage or\n\n(ii) $12.00 multiplied by the CPI Multiplier. The CPI Multiplier shall be calculated annually by the Director of Finance, for wages to be provided on and after January 1 of each year by dividing the most recently published Consumer Price Index for all Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, by the most recently published CPI-U as of January 1, 2015.] the minimum wage rate then applicable as set forth in Section 17-1305 of this Code (entitled \"Compensation Required to be Paid to Employees\").\n\n* * *\n\nSECTION 3. This Ordinance shall be effective 120 days after it becomes law, and shall apply to all contracts, contract amendments and contract renewals entered into, and financial aid provided, thereafter, regardless whether a request for proposals or invitation to bid was issued before or after the effective date. The escalating wage requirements set forth in this Ordinance, including adjustments based on a CPI multiplier, shall apply to any such contract, contract amendment or contract renewal on the respective dates provided for in this Ordinance during the course of the contract only with respect to contracts of longer than one year. During the course of a contract, amendment or renewal with a term of a year or less, the wage rate at the time the contract, amendment or renewal is effective shall remain the wage rate for the duration of such contract, amendment or renewal with a term of one year or less; any escalation of the wage rate shall apply if such term is extended by a contract amendment or renewal, but shall apply only to work performed during such extended period. For purposes of this Section 3, the term \"contract\" includes any contract, lease, license, concession agreement, franchise agreement or agreement for financial aid.\n\n___________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "ce23ab342b675d3ae1eb67549e26c81842b8a23ed37c4502f32baa43006f0b4a"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "120872",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/6/2012",
+ "title": "Establishing a parking regulation on Haverford avenue, both sides, 33rd street to 34th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236860&GUID=B2CBCF95-157E-4944-A20E-5A0F65A4336E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12087200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2523668&GUID=D7E76387-8A4B-4BEA-9B99-AF42F1BD30A7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Haverford avenue, both sides, 33rd street to 34th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #3\n\r\n\n\r\n\n\r\n\nHaverford avenue, both sides, 33rd street to 34th street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0b3649f7137acf89669cf1e777cc12b526d8bd8d0c530f0ff06fc381604534e5"
+}

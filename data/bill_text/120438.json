@@ -1,0 +1,28 @@
+{
+ "file_number": "120438",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/7/2012",
+ "title": "Establishing a parking regulation on Sartain street, east side, McKean street to Mifflin street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236414&GUID=C296C07E-2799-4749-9A2F-F46C85DC537C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12043800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202982&GUID=CF26D8BC-A123-46F8-A660-BB97516B6AC4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Shruti;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Sartain street, east side, McKean street to Mifflin street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nExcept Saturday - Sunday\n\r\n\nExcept #24\n\r\n\n\r\n\nSartain street, east side, McKean street to Mifflin street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "510d45e074caf8cc2d08dfd71388891311cea7e99c348452df5e88439581ee20"
+}

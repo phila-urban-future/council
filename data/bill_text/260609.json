@@ -1,0 +1,34 @@
+{
+ "file_number": "260609",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2026",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane and removal of parking on Roberts Avenue from Henry Avenue to King Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8058839&GUID=CDED395C-6A05-4E3B-A37E-9A558AF21C64&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26060900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15563120&GUID=7D9F512F-B387-4845-AE31-2DD84DAF60F6"
+  },
+  {
+   "name": "CertifiedCopy26060900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16121089&GUID=957C8497-A639-4AC6-B094-3FC9A3665143"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane and removal of parking on Roberts Avenue from Henry Avenue to King Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-700. BICYCLE LANES\n\n* * *\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) Roberts Avenue, from Henry Avenue to King Street, and removal of parking lanes within the same limits.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "dae00a3230d81e5297b33b604378d7707b63370974fb883c17b59257efe9b9bd"
+}

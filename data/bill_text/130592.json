@@ -1,0 +1,33 @@
+{
+ "file_number": "130592",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/17/2013",
+ "title": "Amending Section 19-1806 of The Philadelphia Code, entitled \"Authorization of Realty Use and Occupancy Tax,\" by tolling interest, penalties and costs when the assessed value of taxable property is under appeal; limiting what the Department can bill for tax years under appeal; and requiring for the tax year under appeal payment of an amount at least equal to the prior year's tax; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1469969&GUID=E1833E14-1D67-4A5A-A634-D837625D8F8B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13059201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2667782&GUID=5C27C1F6-5E7C-46A7-8799-5C82F0D1D1F2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1806"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 18pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1806 of The Philadelphia Code, entitled Authorization of Realty Use and Occupancy Tax, by tolling interest, penalties and costs when the assessed value of taxable property is under appeal; limiting what the Department can bill for tax years under appeal; and requiring for the tax year under appeal payment of an amount at least equal to the prior year's tax; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1806 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 19-1806. Authorization of Realty Use and Occupancy Tax.\n\r\n\n* * *\n\r\n\n(4) {+Rate and Computation of Tax.+}\n\r\n\n* * *\n\r\n\n(c) {+Computation for Tax Years beginning on or after July 1, 2013.+} The tax to be paid by the user or occupier, for the tax year beginning July 1, 2013, and for all tax years thereafter, shall be computed as follows:\n\r\n\n* * *\n\r\n\n(.4) For purposes of this subsection (c):\n\r\n\n* * *\n\r\n\n{+(D) Notwithstanding the provisions of+} §{+19-509 (related to interest, penalties and costs) for the tax year beginning July 1, 2013, no interest, penalties or cost shall accrue while an appeal of the assessed value of the taxable property is pending, provided:+}\n\r\n\n\r\n\n{+(.a) the Taxpayer has timely filed an appeal of the assessed value with the Board of Revision of Taxes or court of competent jurisdiction; and+}\n\r\n\n\r\n\n{+(.b) the Taxpayer has, in accordance with+} §{+19-1806(5), paid when due an amount equal to the Realty Use and Occupancy Tax due for the same period in the tax year beginning July 1, 2012;+}\n\r\n\n\r\n\n{+(.c) Where the Taxpayer has timely filed an appeal of the assessed value with the Board of Revision of Taxes or court of competent jurisdiction, the Department shall, while the appeal is pending, bill the taxpayer for the tax year beginning July 1, 2013, no more than the amount of Realty Use and Occupancy Tax due for the same period in the tax year beginning July 1, 2012;+}\n\r\n\n\r\n\n{+(.d) Where a taxpayer has complied with the provisions of subsections (D) (.a) and (.b), any overpayment for the tax year beginning July 1, 2013 resulting from a final determination of the assessment appeal of the taxable property shall be credited against amounts due in future periods until exhausted;+}\n\r\n\n\r\n\n{+(.e) Where a taxpayer has complied with the provisions of subsections (D) (.a) and (.b), any outstanding balance for the tax year beginning July 1, 2013 which remains due after a final determination of the assessment appeal of the taxable property shall be deemed to have been paid when due if payment in full is received by the Department within thirty (30) days of the date of the final determination. Thereafter, amounts remaining due and unpaid shall accrue interest, penalties and costs in accordance with the provisions of+} §{+19-509 (related to interest, penalties and costs).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon final enactment.\n\r\n\n\r\n\n\r\n\n\r\n\n__________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicates matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "54b592a5f7cfbe8aeaf5b1f64cee8b07f66ff7af6b9ec6d346d7f3bd08f1194f"
+}

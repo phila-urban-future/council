@@ -1,0 +1,32 @@
+{
+ "file_number": "250949",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning” to establish Seventh District Overlay District and restrict certain residential uses, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7720186&GUID=3C7D948B-5FDF-4E35-BEAC-EC1A1E2A5188&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25094900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14912890&GUID=578C0901-CEDD-426A-9A34-D3D1CC125929"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-545"
+ ],
+ "sections_cited": [
+  "20-501"
+ ],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning” to establish Seventh District Overlay District and restrict certain residential uses, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n{+§ 14-545. /SEV, Seventh District Overlay District.+}\n\n{+(1) Applicability.+}\n\n{+(a) Seventh District Area.+}\n\n{+All lots located within District No. 7, as defined in Section 20-501 (Boundaries of Districts).+}\n\n{+(2) Use Regulations.+}\n\n{+(a) Group Living uses are prohibited in RSD-1, RSD-2, RSD-3, RSA-1, RSA-2, RSA-3, RSA-4, RSA-5, RSA-6, AND RTA-1 districts.+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "dbf62065d7967ece8343f7ca77b4798d0b17d3b0fa3cdd3812bc723d8ce78d19"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "230152",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/25/2023",
+ "title": "Amending Section 9-1132 of The Philadelphia Code, entitled “Cashless Retail Prohibition,” by providing an exemption for gym membership transactions, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048734&GUID=BC3305C0-B457-4DB3-B2D4-6BF80FC7CCE6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23015200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11698902&GUID=EF875579-2716-462D-A1B2-B37DFB639B3A"
+  },
+  {
+   "name": "CertifiedCopy23015200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12088379&GUID=50175E1E-FDEE-4ABB-BBB9-0451566AF16D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-1132"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-1132 of The Philadelphia Code, entitled “Cashless Retail Prohibition,” by providing an exemption for gym membership transactions, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-1132 of The Philadelphia Code is amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-1100. FAIR PRACTICES ORDINANCE: PROTECTIONS AGAINST UNLAWFUL DISCRIMINATION.\n\n* * *\n\n§ 9-1132. Cashless Retail Prohibition.\n\n* * *\n\n(2) For purposes of this Section 9-1132, \"at retail\" shall include any retail transaction conducted in person and shall exclude:\n\n* * *\n\n(f) consumer goods or services provided exclusively to employees and others authorized to be on the employer's [premises.] {+premises; and+}\n\n{+(g) member transactions at fitness centers, including payment of membership fees.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b39a22fea315fffaa4721fe006313cd516e6cdfe2b67d0e6a97f2e8889d654fe"
+}

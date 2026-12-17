@@ -1,0 +1,28 @@
+{
+ "file_number": "020489",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2002",
+ "title": "Establishing a parking regulation on Millick street, west side, Market street to Arch street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226505&GUID=B741B351-9676-40E4-9281-3638C703A5FC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02048900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198786&GUID=CBDB95F4-A022-41F3-8BA7-B940A9898018"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Millick street, west side, Market street to Arch street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nMillick street, west side, Market street to Arch street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4ddda399fec585113c4c2daf81892a817a15a7cbe21ec24504b0661a67047830"
+}

@@ -1,0 +1,40 @@
+{
+ "file_number": "220504-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2022",
+ "title": "Amending Section 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by amending the boundaries for certain permit parking districts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663690&GUID=831E1EBD-FE7D-4282-8461-CE766F69BD70&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 220504-A02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11001408&GUID=EE2BFBB7-5655-4CB6-BC70-E8A3D248B4DF"
+  },
+  {
+   "name": "CertifiedCopy220504-A02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11266807&GUID=D788E71C-1301-4142-A4A0-A993B7FD4B5C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2703"
+ ],
+ "sections_cited": [
+  "12-2700"
+ ],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by amending the boundaries for certain permit parking districts, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-2700 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICS\n\n* * *\n\n§ 12-2703. Designation of Permit Parking Districts.\n\n* * *\n\n<javascript:void(0)>(2) Permit parking districts enumerated.\n\n* * *\n\n(z) District 25 - [The area bounded by the north side of E. Girard avenue to its intersection with the Delaware Expressway, the Delaware Expressway to its intersection with Kensington avenue, along the east side of Kensington avenue to its intersection with York street, along the south side of York street to its intersection with Sixth street and along the east side of Sixth street to its intersection with Girard avenue.] {+The area bounded by the east side of 6th street to the south side of Master street to the east side of American street to the south side of Oxford street to the east side of Frankford avenue to the south side of Palmer street to the east side of Memphis street to the north side of Norris street to the east side of Trenton avenue to the north side of Susquehanna avenue to the east side of Martha street to the north side of Dauphin street to the east side of Amber street to the north side of Boston street to the east side of Emerald street to the north side of Hagert street to the east side of Kensington avenue to the south side of Allegheny avenue to the Delaware Expressway to its intersection with the north side of Girard avenue.+}\n\n* * *\n\n(ee) District 30 - [The area bounded by the east side of Broad street on the west; the SEPTA Regional High Speed Line on the north, the north side of Girard avenue on the south, and the west side of Front street on the east.] {+The area bounded by the east side of Broad street on the west, the south side of Glenwood avenue on the north, the west side of 6th street on the east, and the north side of Girard avenue on the south.+}\n\n* * *\n\n(mm) District 38 - [The Streets Department, by regulation, shall determine the boundaries for permit parking District 38, which shall exist within portions of permit parking District 25 and permit parking District 30. The Streets Department, by regulation, shall alter the boundaries of permit parking District 25 and permit parking District 30 to create permit parking District 38.] {+The area bounded by the east side of 6th street to the south side of Glenwood avenue to the west side of Front street to the west side of Kensington avenue to the south side of Hagert street to the west side of Emerald street to the south side of Boston street to the west side of Amber street to the south side of Dauphin street to the west side of Martha street to the south side of Susquehanna avenue to the west side of Trenton avenue to the south side of Norris street to the west side of Memphis street to the north side of Palmer street to the west side of Frankford avenue to the north side of Oxford street to the west side of American street to the north side of Master street.+}\n\n* * *\n\nSECTION 2. Effective date. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "5c36866bd2e4a2a75839357e48c04c1318a88a274333b0a5d68a82fb3b72b621"
+}

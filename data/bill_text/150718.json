@@ -1,0 +1,28 @@
+{
+ "file_number": "150718",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Theodore Street and the 2500 block of South Millick Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2475423&GUID=E213F0CA-DA3B-4114-BD09-DC72CC6A78F3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15071800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4056396&GUID=7DE35D7D-9538-47F8-8AC6-3693F2C91DAA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAuthorizing the installation of all-way stop signs at the intersection of Theodore Street and the 2500 block of South Millick Street.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations.\n\n(a) Theodore Street and the 2500 block of South Millick Street.\n\nSECTION 2. This Ordinance shall become effective 30 days after it becomes law.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3565085dae177042bc29eb5b289e8a077ff33f9a9af9c442d34b255a4461f3ba"
+}

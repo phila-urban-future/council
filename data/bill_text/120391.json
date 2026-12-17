@@ -1,0 +1,28 @@
+{
+ "file_number": "120391",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/7/2012",
+ "title": "Establishing a no parking regulation on Fox Street, east side.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236366&GUID=680CBEFC-3D1B-42F9-946B-B7C9D1DD67E2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12039100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202985&GUID=91F6D3D9-8513-46C7-97F7-96B58F2D5605"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Tms Rmn;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on Fox Street, east side.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no parking regulation is hereby established:\n\r\n\nNO PARKING ANYTIME\n\r\n\nFox Street, between Hunting Park Avenue and Roberts Avenue, east side.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect September 1, 2012.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "469df97c4abed25c9ba88e75a9716b23f41ffa2fb4269dc3c9985cad853faead"
+}

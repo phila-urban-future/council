@@ -1,0 +1,28 @@
+{
+ "file_number": "090026",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/2/2009",
+ "title": "Establishing a parking regulation on Darrah street, both sides, Brill street to Bridge street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233212&GUID=41C3F38E-F349-4F46-B5BC-C5F883B45C94&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09002600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197897&GUID=7131E684-FD20-46D8-AD45-87CA62930AB9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Darrah street, both sides, Brill street to Bridge street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nDarrah street, both sides, Brill street to Bridge street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "95d505dc7fa8e1ef2978add948ee3ea83796996309f1a9f436434fad895d70de"
+}

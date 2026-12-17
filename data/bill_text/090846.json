@@ -1,0 +1,28 @@
+{
+ "file_number": "090846",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a police parking only regulation on Race Street, between North 7th Street and North 9th Street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234034&GUID=20A92D68-2CFD-4327-99D7-4ECA80B5C2B4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09084600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200847&GUID=DDE8B771-0F9A-4D49-BF8D-5787883ED9C4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a police parking only regulation on Race Street, between North 7th Street and North 9th Street, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nPOLICE PARKING ONLY\n\r\n\n\r\n\nRace Street, between North 7th Street and North 9th Street, both sides.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "300b1e9f3e56c241a7948243b8ebb062ef51bafcc8a43c6a08826481d8f829e9"
+}

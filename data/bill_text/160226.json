@@ -1,0 +1,30 @@
+{
+ "file_number": "160226",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 12-2405.1 of The Philadelphia Code, entitled \"Removal of Vehicles Blocking Driveways,\" by authorizing the Department of Streets or other department designated by the Mayor to create and maintain an inventory and database of certain driveways and parking spaces and to publish such information on the City's official website, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2626408&GUID=090C3C73-3D4C-4509-B995-82D04C15AAE9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16022600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4312386&GUID=006C6C35-DC34-4307-ACBA-449DAB459137"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-2405"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-2405.1 of The Philadelphia Code, entitled “Removal of Vehicles Blocking Driveways,” by authorizing the Department of Streets or other department designated by the Mayor to create and maintain an inventory and database of certain driveways and parking spaces and to publish such information on the City’s official website, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-2400 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-2400. TOWING AND IMMOBILIZING OF PARKED\n\nOR ABANDONED VEHICLES\n\n* * *\n\n§ 12-2405.1. Removal of Vehicles Blocking Driveways.\n\n(1) The owner or other person in charge or possession of any driveway, or in charge or possession of any private parking space, access to which is only available by means of a driveway, may remove or have removed any vehicle from the street or the driveway which is parked or left unattended in a manner so as to block access to such driveway. Removal shall be at the expense of the owner of the vehicle.\n\n{+(2) The Department of Streets or other department designated by the Mayor is authorized to: (i) create and maintain an inventory and database of all driveways and private parking spaces, from which an owner or possessor is authorized to remove any unattended vehicle blocking access thereto; and (ii) make the database available to the public by publishing it in an electronic and searchable format on the City’s official website.+}\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2df3e5563c62ca8e3164a012aff911cecb0342051fb0e1a26d78ea0c85d45ebb"
+}

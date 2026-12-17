@@ -1,0 +1,32 @@
+{
+ "file_number": "190105",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/16/2019",
+ "title": "Establishing parking regulations in the vicinity of: Ritner street and S. 12th street; Camac street and Moore street; S. 11th street and Tasker street; S. 12th street and Tasker street; Morris street and S. 9th street; Morris street and S. 6th street; Morris street and S. 11th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3862124&GUID=BB3C7AAC-FA62-4A24-819C-8DA79CDAAE9C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19010500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7043073&GUID=F1F48ACB-A615-4A06-A52E-E54C2EC18F25"
+  },
+  {
+   "name": "CertifiedCopy19010500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7305721&GUID=6A51E642-C432-4A40-B8D6-D0D6E6DF6BEA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Ritner street and S. 12th street; Camac street and Moore street; S. 11th street and Tasker street; S. 12th street and Tasker street; Morris street and S. 9th street; Morris street and S. 6th street; Morris street and S. 11th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP#24\n\nRitner street, both sides, S. 12th street to S. 13th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n10:00 AM - Midnight\n\nMonday - Saturday\n\nExcept RPP# 24\n\nCamac street, west side, Moore street to Mifflin street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - Midnight\n\nMonday - Sunday\n\nExcept RPP# 23/24\n\nS. 11th street, both sides, Tasker street to Morris street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - Midnight\n\nMonday - Sunday\n\nExcept RPP# 23/24\n\nS. 12th street, both sides, Tasker street to Morris street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - Midnight\n\nMonday - Sunday\n\nExcept RPP# 23/24\n\nMorris street, both sides, S. 9th street to S. 10th street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept RPP #23/24/34\n\nMorris street, both sides, S. 6th street to S. 7th street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #23/24\n\nMorris street, both sides, S. 11th street to S. 12th street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "40b9904629ccc8ce4c6044a2d51d70174b6659a6b9f0c2075de2567f87b774f6"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "060243",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 21-501 of The Philadelphia Code entitled \"Special Rights, Privileges and Franchises,\" by increasing the fee related to special ordinances and requiring that such fee be paid prior to introduction of such ordinance, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230316&GUID=26968BC1-392C-47C9-8136-F2CA02929FF4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06024300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194543&GUID=FA418D6C-BDF7-42E5-9B5D-08194796B5A3"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-501"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 21-501 of The Philadelphia Code entitled Special Rights, Privileges and Franchises, by increasing the fee related to special ordinances and requiring that such fee be paid prior to introduction of such ordinance, all under certain terms and conditions.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\r\n\nSECTION 1. Section 21-501 of The Philadelphia Code, entitled Special Rights, Privileges and Franchises, is hereby amended to read as follows:\n\r\n\n\r\n\n§ 21-501. Special Rights, Privileges and Franchises\n\r\n\n\r\n\n(1) [Whenever the Council grants to any person any right, privilege or franchise, or otherwise enacts special ordinance at the request of any person, the right, privilege or franchise granted shall not be exercised until that person has paid 200 dollars to the City Treasurer for the costs of the special ordinance and has complied with all the requirements or conditions of the special ordinance.] {+The fee for preparation, at the request of any private person, of an ordinance granting a special right, privilege or franchise, shall be three hundred dollars ($300). No right, privilege or franchise granted to any person shall be exercised until the person has complied with all the requirements or conditions of the special ordinance.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ad00ccff4d97eb8bcc7e829151a880ef4e6bf7f4519b184057ea6557a3de2155"
+}

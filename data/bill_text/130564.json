@@ -1,0 +1,35 @@
+{
+ "file_number": "130564",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2013",
+ "title": "Amending Chapter 12-2700 of The Philadelphia Code, entitled \"Permit Parking Districts,\" by changing district boundaries and adjusting the fee for the issuance and renewal of resident parking permits.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1448362&GUID=34660F6A-7875-4834-8DA5-0513D2E9B796&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13056401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2665409&GUID=D5D7201C-1602-4E47-82D8-467C84632AD0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2703",
+  "12-2705",
+  "12-2706"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 4,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Candara;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Candara;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-2700 of The Philadelphia Code, entitled Permit Parking Districts, by changing district boundaries and adjusting the fee for the issuance and renewal of resident parking permits.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-2700 of The Philadelphia Code, entitled Permit Parking Districts, is hereby amended to add subsections as follows:\n\r\n\n\r\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-2703. Designation of Permit Parking Districts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Permit Parking Districts Enumerated.\n\r\n\n\r\n\r\n\nDistrict 12 - The area bounded by west side of Oxford avenue to [Wakeling street] {+Cheltenham avenue+}, south side of[Wakeling Street] {+Cheltenham avenue+} to the Regional High Speed Line, west side of Regional High Speed Line to the Frankford Creek, Frankford Creek to Castor avenue, ease side of Castor avenue to Oxford avenue.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n§ 12-2705. Issuance of Resident Parking Permits.\n\r\n\r\n\nSubject to the provisions of subsections (b), (c), (d), and (e) of this Section, the Department of Licenses and Inspections shall issue {+one (1) resident parking permit for the vehicle described in the application+} to an applicant who has submitted a {+completed permit application and an annual+} permit fee of thirty-five ($35.00) dollars [and completed permit application one (1) resident parking permit for the vehicle described in the application] {+for the first vehicle in a household; fifty ($50.00) dollars for the second vehicle in a household; seventy-five ($75.00) dollars for the third vehicle in a household; and one hundred ($100.00) dollars for the fourth or more vehicles in a household+}.\n\r\n\n\r\n\n* * *\n\r\n\n[§ 12-2706. Renewal of Resident Parking Permits.\n\r\n\n(a) Upon submission by the holder of a resident parking permit of a renewal fee of twenty (20) dollars and a completed renewal application on or before the expiration date of the holder's resident parking permit, the Department of Licenses and Inspections shall issue a new resident parking permit to the applicant.\n\r\n\n(b) The expiration date of resident parking permits shall be one (1) year from the date of issuance.]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective 60 days after it becomes law.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "106a75b15e3f84cb31e6180093207140c7733f56ae29451ac14d38a3a8f9ed9c"
+}

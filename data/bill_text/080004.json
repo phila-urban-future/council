@@ -1,0 +1,33 @@
+{
+ "file_number": "080004",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2008",
+ "title": "Amending Section 9-605 of The Philadelphia Code, entitled \"Towing,\" by requiring every person licensed to engage in the business of towing vehicles to accept credit cards and debit cards in payment of towing and other charges, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232217&GUID=A13F7EE4-67E7-48E2-B261-423C5C4602A8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08000401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197326&GUID=6DC4D1DE-038F-4013-A5D1-C2F007837982"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-605"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-605 of The Philadelphia Code, entitled Towing, by requiring every person licensed to engage in the business of towing vehicles to accept credit cards and debit cards in payment of towing and other charges, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-605 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-605. Towing.\n\r\n\n* * *\n\r\n\n(3) Licenses.\n\r\n\n* * *\n\r\n\n(d) Every person licensed to engage in the business of towing vehicles shall, as a condition to the retention of his license:\n\r\n\n* * *\n\r\n\n{+(.8) Accept credit cards and debit cards in full payment of all fees listed in the fee schedule filed in accordance with Section 9-605(3)(b)(.1), and not impose any additional fee or charge for such use of a credit card or debit card, except that a towing company that is chosen by the owner or driver of the vehicle to be towed is not required to accept credit cards or debit cards in payment of fees .+}\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f343ec2de4685e9ac8355a4c42ff1f80ac91b4d8550e059a397ee47baa8f12fe"
+}

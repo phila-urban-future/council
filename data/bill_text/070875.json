@@ -1,0 +1,30 @@
+{
+ "file_number": "070875",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-1802 of The Philadelphia Code, entitled \"Use of Electronic Scanners,\" by requiring, as a condition of licensure, that retail establishments program their electronic scanners to reject any sale of tobacco products or malt or brewed beverages unless a birth date is entered into the register based on a visual inspection of a photo identification, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231930&GUID=AD376823-ECD3-43D9-85D8-66778163CFA8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07087500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196593&GUID=0636F0D4-3ADB-4E4B-BB59-664B33D036BF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-1802"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-1802 of The Philadelphia Code, entitled Use of Electronic Scanners, by requiring, as a condition of licensure, that retail establishments program their electronic scanners to reject any sale of tobacco products or malt or brewed beverages unless a birth date is entered into the register based on a visual inspection of a photo identification, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-1802 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§ 9-1802. Use of Electronic Scanners.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(2.1) As a condition of holding the license required by subsection 9-1802(1), a retail mercantile establishment, including any retail food establishment, shall comply with the following:+}\n\r\n\n\r\n\n{+(a) If the establishment sells any of the items identified below, every electronic scanner used by such establishment shall be programmed to reject the sale of such items unless a birth date is entered into a cash register or computer; and the establishment shall not enter any such birth date other than based on a visual inspection of a photo identification of the purchaser:+}\n\r\n\n\r\n\n{+(.1) Cigarettes or other tobacco products.+}\n\r\n\n\r\n\n{+(.2) Malt or brewed alcoholic beverages.+}\n\r\n\n\r\n\n{+(b) The Department shall waive compliance with the requirements of subsection (a) upon proof by a retail mercantile establishment, to the satisfaction of the Department, that the establishment has in place an alternative electronic verification system sufficient to ensure that a purchaser has appropriate identification to verify that he or she is of lawful age.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance, and any provision of this Ordinance, shall be effective upon authorization by the General Assembly.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3b09069528071a7d04ce408d8c3af87c27374770cb04ebfa98ac9b321563e3a5"
+}

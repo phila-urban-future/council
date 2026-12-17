@@ -1,0 +1,28 @@
+{
+ "file_number": "120112",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/29/2012",
+ "title": "Authorizing the Procurement Commissioner to enter into a contract for the construction of stormwater and sanitary sewers and appurtenant work in Kelvin Avenue and Trevose Road from Southampton Road to County Line Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236087&GUID=C714CED6-3BD7-4B90-B160-5E1259B61E2F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12011200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202725&GUID=45C76CEF-950B-46BA-BBD3-7996480C4DA6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Procurement Commissioner to enter into a contract for the construction of stormwater and sanitary sewers and appurtenant work in Kelvin Avenue and Trevose Road from Southampton Road to County Line Road.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of public sewers and appurtenant work, required in order to alleviate unsanitary conditions, in accordance with Chapter 13-400 of The Philadelphia Code, in the following locations:\n\r\n\n\r\n\nKelvin Avenue from Southampton Road to County Line Road;\n\r\n\n\r\n\nTrevose Road from Southampton Road to County Line Road.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5fe302c4f317a0802faf3303255b370de75f5b23f68e359818d210b87345f224"
+}

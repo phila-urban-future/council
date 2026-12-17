@@ -1,0 +1,30 @@
+{
+ "file_number": "180564",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by limiting the exemption of certain real estate taxes for improvements to, or construction of, certain real properties; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3514179&GUID=E3411BF9-A37B-4EF7-8F01-B340D84B30E1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18056400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6273506&GUID=F2DB88AE-3F11-43B2-B083-1E43A34FE1B2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by limiting the exemption of certain real estate taxes for improvements to, or construction of, certain real properties; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n* * *\n\n§19-1303(2). Authorization to Offer Exemption from Real Estate Taxes on Improvements to Residential Properties.\n\n* * *\n\nD. Exemption Amount.\n\n(1) The exemption from real estate taxes shall be limited to that portion of the additional assessment attributable to the actual cost of improvements to eligible property.\n\n(a) The exemption from real estate taxes shall be limited [so] {+to+} that improvement for which an exemption has been requested in the manner set forth below, and for which a separate assessment has been made by the Board of Revision of Taxes.\n\n{+(2) The exemption from real estate taxes shall apply both to City and School District of Philadelphia taxes, provided that, with respect to applications for exemption filed on or after July 1, 2018, the exemption shall apply solely to City taxes.+}\n\n* * *\n\n§19-1303(4). Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties.\n\n* * *\n\nD. Exemption Amount.\n\n(1) The exemption from real estate taxes shall be limited to that portion of the assessment valuation attributable to the cost of construction of the new eligible dwelling unit.\n\n(2) The exemption from real estate taxes shall be limited to that construction for which an exemption has been requested in the manner set forth below, and for which a separate assessment has been made by the Board of Revision of Taxes.\n\n{+(3) The exemption from real estate taxes shall apply both to City and School District of Philadelphia taxes, provided that, with respect to applications for exemption filed on or after July 1, 2018, the exemption shall apply solely to City taxes.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4c88af466befe01ddbb655def73cbd74495e8b05c3a59961ff1ce9c924a31c9f"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "230805",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "12/14/2023",
+ "title": "Reappointing Jack Sokoloff to the Board of Directors of the Center City District.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6401194&GUID=303A4532-8413-42B6-A532-C3C3B5D4EE19&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Resolution No. 23080501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12524674&GUID=2F48485F-30E2-4515-B7FC-1A73B4A811CD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nReappointing Jack Sokoloff to the Board of Directors of the Center City District.\n\nBody\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That Jack Soloff is hereby reappointed as a member of the Board of Directors of the Center City District, to serve in the term ending December 31, 2028.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a12bebb32616491fef4db43ca73b4556f0047b36ca7c93a5415281c972f2ad99"
+}

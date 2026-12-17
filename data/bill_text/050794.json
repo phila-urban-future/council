@@ -1,0 +1,30 @@
+{
+ "file_number": "050794",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1402 of The Philadelphia Code, entitled \"Parking in Residential Districts,\" by restricting the installation, construction or erection of garages in residential districts, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229622&GUID=D40D77AC-D778-49D8-8290-C2BAB2A2AFA6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05079400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193958&GUID=EBB73B05-7F2E-4F73-BBF1-63580C3180A7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1402"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-1402 of The Philadelphia Code, entitled \"Parking in Residential Districts,\" by restricting the installation, construction or erection of garages in residential districts, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-1402 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§14-1402. Parking in Residential Districts.\n\r\n\n\r\n\n(1) Provision for Parking:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(c) No garage shall be constructed, installed or erected on any covered blockface without a Zoning Board of Adjustment Certificate. A covered blockface is any blockface in a Residential District on which eighty percent (80%) or more of the lots on which dwellings sit do not have a lawfully permitted garage.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "82ecb259c832e6e018e5f75dd8c36ff0cb16f12d142501125d4f21a1d99ecec8"
+}

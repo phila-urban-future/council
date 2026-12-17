@@ -1,0 +1,28 @@
+{
+ "file_number": "040341",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/3/2004",
+ "title": "Authorizing the construction of sewers and appurtenant work in portions of Opal Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228067&GUID=255DFAC7-8BB3-4AC7-BF1E-1242677DAEF5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04034100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195110&GUID=3614FE24-54FC-4C14-9859-7C42E2EF2BCF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of sewers and appurtenant work in portions of Opal Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sewers, in the following location:\n\r\n\n\r\n\nOpal Street from Dauphin Street to York Street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "dc4b0d714fc850541d15088245962c449af2f222d95e39504a1a92181d17529b"
+}

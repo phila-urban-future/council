@@ -1,0 +1,28 @@
+{
+ "file_number": "020492",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/17/2002",
+ "title": "Repealing an Ordinance (Bill No. 010339), authorizing the vacating of Byberry and Bensalem road from Southampton-Byberry road to the Philadelphia and Bucks County Line and the vacating of Burling avenue from the Roosevelt boulevard to a dead end approximately three thousand nine hundred (3,900) feet southeast of the Roosevelt boulevard, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226508&GUID=24C2B8A0-9984-4198-8C2B-16839CCC22C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02049200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198787&GUID=3A65F98F-22BA-4C12-9854-3EE964CEFB22"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRepealing an Ordinance (Bill No. 010339), authorizing the vacating of Byberry and Bensalem road from Southampton-Byberry road to the Philadelphia and Bucks County Line and the vacating of Burling avenue from the Roosevelt boulevard to a dead end approximately three thousand nine hundred (3,900) feet southeast of the Roosevelt boulevard, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Bill number 010339 signed by the Mayor on August 31, 2001, is hereby repealed in its entirety.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "306d5a051bc9fcb49b0a4a384598a49147fa09cff99c17912091a23a8533d502"
+}

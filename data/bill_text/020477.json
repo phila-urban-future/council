@@ -1,0 +1,28 @@
+{
+ "file_number": "020477",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/13/2003",
+ "title": "Establishing a \"No Truck Parking\" regulation on Summerdale avenue from Kendrick street to Hoffnagle street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226493&GUID=23CC5E40-F5E8-4B1A-97F5-34D7187197AC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02047700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198777&GUID=D367C482-AE6B-42D2-BA29-921A4D086AE8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a No Truck Parking regulation on Summerdale avenue from Kendrick street to Hoffnagle street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following No Truck Parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nSummerdale avenue between Kendrick street and Hoffnagle street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1759bff9db3ae6fbb480be96057d239da5b982c0f1d112438c539d73250161a9"
+}

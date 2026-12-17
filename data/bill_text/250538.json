@@ -1,0 +1,39 @@
+{
+ "file_number": "250538",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire fee simple title or a lesser real estate interest in and to all or a portion of the properties known as 1911, 1913, 1915, 1917, 1919, 1921, 1923, 1925 and 1927 Cayuga Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7402037&GUID=835F9671-D456-4753-88A1-C2526F3B049F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25053800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14223386&GUID=6D2CD294-803B-44FA-918F-4DB613C61808"
+  },
+  {
+   "name": "Bill No. 250538, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14255836&GUID=AB31738F-69C6-41C5-9434-F8475E028185"
+  },
+  {
+   "name": "CertifiedCopy25053801",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14331943&GUID=DA5864EC-E1DE-4E2B-BF48-74489FA81452"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire fee simple title or a lesser real estate interest in and to all or a portion of the properties known as 1911, 1913, 1915, 1917, 1919, 1921, 1923, 1925 and 1927 Cayuga Street, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to acquire fee simple title or lesser real estate interest, by purchase, condemnation, deed in lieu, donation, dedication, or otherwise in and to all or a portion of the properties known at 1911, 1913, 1915, 1917, 1919, 1921, 1923, 1925 and 1927 Cayuga Street and owned by the Philadelphia Redevelopment Authority, the Philadelphia Land Bank, or the Philadelphia Housing and Development Corporation. The Philadelphia Redevelopment Authority is authorized to transfer such properties to the Philadelphia Land Bank for transfer to the City.\n\nSECTION 2. The Commissioner of Public Property is hereby authorized to execute any and all instruments and documents necessary or appropriate for the purpose of accepting fee simple title or a lesser real estate interest to all or a portion of the above-described properties.\n\nSECTION 3. The City Solicitor is hereby authorized to review, negotiate, and approve all instruments and documents necessary to effectuate the acquisition authorized by this Ordinance, which instruments and documents shall contain such terms and conditions deemed by the City Solicitor to be necessary, desirable, and proper to protect the interests of the City of Philadelphia.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "306aab3989973fb19412c0a0816f4ecab667c2be70b1e7d23a2e86c9f4d6cfa1"
+}

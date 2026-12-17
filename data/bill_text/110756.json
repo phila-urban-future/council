@@ -1,0 +1,38 @@
+{
+ "file_number": "110756",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by adding a new Chapter, entitled \"Agents and Sheriff's Sales,\" specifying conditions under which any person may assist or act on behalf of another person in connection with the recovery of surplus funds due the owner upon completion of a Sheriff's sale of such owner's property; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235793&GUID=8DDDB82A-84F0-4BD6-B14E-EE1FFE777392&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11075601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202460&GUID=744B5B18-E5B9-410B-AA61-6A356432BAE1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3601",
+  "9-3602",
+  "9-3603",
+  "9-3604"
+ ],
+ "sections_cited": [
+  "1-109"
+ ],
+ "n_additions": 20,
+ "n_deletions": 0,
+ "italic_runs": 41,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, by adding a new Chapter, entitled Agents and Sheriff's Sales, specifying conditions under which any person may assist or act on behalf of another person in connection with the recovery of surplus funds due the owner upon completion of a Sheriff's sale of such owner's property; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 9-3600. AGENTS AND SHERIFF'S SALES+}\n\r\n\n\r\n\n{+§ 9-3601. Definitions.+}\n\r\n\n\r\n\n{+(1) Agent. Any person employed or compensated to assist the owner of property subject to Sheriff's sale in recovering surplus funds. The term does not include City or other public officials or employees providing assistance in the course of or incident to their official duties.+}\n\r\n\n\r\n\n{+(2) Surplus funds. The amount of funds to which the owner of property subject to Sheriff's sale is entitled upon completion of a Sheriff's sale of that property, and which are in the custody and control of the Sheriff.+}\n\r\n\n\r\n\n{+§ 9-3602. Agreements.+}\n\r\n\n\r\n\n{+(1) Any agreement entered into by an agent and the owner of property subject to Sheriff's sale, under which the agent is engaged to assist the owner in recovering surplus funds, is prohibited unless all of the following requirements are met:+}\n\r\n\n\r\n\n{+(a) The agreement is in writing and duly signed and acknowledged by the owner;+}\n\r\n\n\r\n\n{+(b) A copy of the agreement is filed with the Sheriff and the Law Department before any surplus funds are paid to the owner; and+}\n\r\n\n\r\n\n{+(c) The agreement clearly states the fee or compensation to be paid, which shall not exceed 15 percent of the value of the surplus funds.+}\n\r\n\n\r\n\n{+§ 9-3603. Enforcement; Private Right of Action.+}\n\r\n\n\r\n\n{+(1) Violation of this Chapter shall be a Class III offense, subject to the fines set forth in Section 1-109.+}\n\r\n\n\r\n\n{+(2) Any person aggrieved by an agent's violation of subsection 9-3602(1)(c) shall have a right of action against such agent, and may recover for each such violation:+}\n\r\n\n\r\n\n{+(a) Actual damages;+}\n\r\n\n\r\n\n{+(b) Exemplary damages of $2,000;+}\n\r\n\n\r\n\n{+(c) Reasonable attorney's fees and court costs;+}\n\r\n\n\r\n\n{+(d) Such other relief, including injunctive relief, as the court may deem appropriate.+}\n\r\n\n\r\n\n{+(3) Nothing in this Section shall limit the right of an aggrieved person to recover damages under any other applicable law or legal theory, nor shall it limit the right of the City to seek fines or other remedies for violations of this Chapter, except that any fine imposed by the City for a violation of this Chapter shall be reduced by the amount of exemplary damages, if any, finally awarded pursuant to subsection 9-3603(2) for the same violation.+}\n\r\n\n\r\n\n{+§ 9-3604. Notice.+}\n\r\n\n\r\n\n{+(1) The Law Department is authorized to prepare and provide to the Sheriff a plain English explanation of the provisions of this Chapter, suitable for distribution to all agents and owners of property subject to Sheriff's sale and for posting on the Sheriff's website.+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6338b25aed7da4415a7c3cabdfdd132dfba0bfeaee7f4db371a6f5fde3a55190"
+}

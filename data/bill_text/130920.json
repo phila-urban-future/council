@@ -1,0 +1,30 @@
+{
+ "file_number": "130920",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by revising use regulations relating to medical, dental and health practitioners in certain areas of the City, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1530105&GUID=32C24784-D21F-4528-B864-A72C1BB05F4B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13092000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2747784&GUID=A00AA135-BD9D-46A2-AD40-512A50F7255C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-516"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\r\nAmending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by revising use regulations relating to medical, dental and health practitioners in certain areas of the City, under certain terms and conditions.\r\n\r\nBody\r\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\r\n\r\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\r\n\r\nTITLE 14. ZONING AND PLANNING\r\n\r\n* * *\r\n\r\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\r\n\r\n* * *\r\n\r\n§ 14-516. /First Council Overlay District\r\n\r\n(1) Boundaries. The First Council Overlay District applies to lots located within:\r\n\r\n(a) All divisions of the 1st Ward; divisions 1-8; 10-18; 23-27 of the 2nd Ward; divisions 1-14; 16; 18-19; 21-22; 24-29 of the 5th Ward; division 5 of the 18th Ward; All divisions of the 25th Ward; divisions 1; 3-8; and 10-19 of the 31st Ward; divisions 1-13; 15-35; 37-40; 42-46 of the 39th Ward; and divisions 7-11; 13-14; 16-19; 21-22; 24 of the 45th Ward, as shown for illustrative purposes only on the following map; \r\n\r\n(2) Regulations. Medical Dental and Health Practitioner (Solo Practitioner and Group Practitioner) uses are prohibited in CMX-1, CMX-2, CMX-2.5, CMX-3, CMX-4,,CMX-5, CA-1, CA-2, IRMX, ICMX, I-1, and I-2 districts. \r\n\r\n\r\n\r\n\r\nSECTION 2. This Ordinance shall take effect immediately.\r\n\r\n___________________________________\r\nExplanation:\r\n\r\nItalics indicate matter added.\r\n\r\nEnd",
+ "certified_version": "",
+ "sha256": "89c2534342f8ac8db7028dcedc21445ec5d7e734242a0c18afd0aab28e80ca01"
+}

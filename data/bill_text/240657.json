@@ -1,0 +1,44 @@
+{
+ "file_number": "240657",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2024",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to prohibit stopping, standing, or parking a vehicle in a bicycle lane and to increase monetary penalties for illegally stopping, standing, or parking a vehicle in a bicycle lane, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6851748&GUID=AEB7E0FE-70C6-4750-B9CE-03BA35C94551&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24065700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13292828&GUID=1D36B58E-F7D4-42FA-9A5C-C30E73593BDC"
+  },
+  {
+   "name": "Bill No. 240657, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13387762&GUID=165486D6-18F6-4F01-A42D-D6F00D253338"
+  },
+  {
+   "name": "CertifiedCopy24065701",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13548333&GUID=15548933-A5EC-45E6-93EE-0793E1B20E86"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809",
+  "12-913"
+ ],
+ "sections_cited": [
+  "12-807"
+ ],
+ "n_additions": 5,
+ "n_deletions": 3,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to prohibit stopping, standing, or parking a vehicle in a bicycle lane and to increase monetary penalties for illegally stopping, standing, or parking a vehicle in a bicycle lane, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSection 1. Chapter 12-900 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 12-913. Prohibitions in Specified Places.\n\n(1) Except when necessary to avoid conflict with other traffic or to protect the safety of any person or vehicle or in compliance with law or the directions of a police officer or official traffic-control device, no person shall:\n\n(a) Stop, stand or park a vehicle:\n\n(.1) On the roadway side of any vehicle stopped or parked at the edge or curb of a street.\n\n(.2) On a sidewalk except that a bicycle may be parked as provided in Section 12-807.\n\n(.3) Within an intersection.\n\n(.4) On a crosswalk.\n\n(.5) Between a safety zone and the adjacent curb within thirty (30) feet of points on the curb immediately opposite the ends of a safety zone, unless a different length is indicated by official traffic-control devices.\n\n(.6) Alongside or opposite any street excavation or obstruction when stopping, standing or parking would obstruct traffic.\n\n(.7) On any railroad tracks.\n\n(.8) In the area between roadways of a divided highway, including crossovers.\n\n(.9) At any place where official signs prohibit stopping.\n\n(.10) Where any part of the vehicle would block any part of a curb cut or handicapped ramp.\n\n{+(.11) Within a designated bicycle lane.+}\n\n(b) Stand or park a vehicle: ***\n\n(c) Park a vehicle:\n\n(.1) Within fifty (50) feet of the nearest rail of a railroad crossing.\n\n(.2) For more than 20 minutes at any place where official signs prohibit parking.\n\n[(.3) Within a designated bicycle lane.]\n\n* * *\n\nSection 2. Chapter 12-2800 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 12-2809. Civil Penalties and Costs.\n\n* * *\n\n(2) Basic Penalties.\n\n(a) Any person violating the following provisions of Title 12 shall, upon a final finding of liability pursuant to this Chapter 12-2800, be liable for payment of the civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\nCode Provision Violation Description Penalty\n\n* * *\n\n12-913(1)(a) Stopping, Standing, Parking - Prohib Place\n\n* * *\n\n{+(.11) Within a designated bicycle lane. $75+}\n\n* * *\n\n12-913(1)(c) Parking - Prohib Place\n\n(.1) Near Railroad Crossing $30\n\n(.2) Disobey Signs - Prohib Parking $40\n\n[(.3) Block Bicycle Lane $50]\n\n* * *\n\n(b) Any person violating the following provisions of Title 12 in the Center City area, bounded by Spring Garden street, Bainbridge street, the Schuylkill River and the Delaware River, or in the University City area, bounded by the Schuylkill River on the east, University avenue/Woodland avenue on the south, Fortieth street on the west, and by a line along Filbert street, between Fortieth street and Thirty-fourth street, along Thirty-fourth street to Arch street, along Arch street, between Thirty-fourth street and the Schuylkill River, on the north, shall, upon a final finding of liability pursuant to this Chapter 12-2800, be liable for the payment of the civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\nCode Provision Violation Description Penalty\n\n* * *\n\n12-913(1)(a) Stopping, Standing, Parking - Prohib Place\n\n* * *\n\n{+(.11) Within a designated bicycle lane. $125+}\n\n* * *\n\n12-913(1)(c) Parking - Prohib Place\n\n(.1) Near Railroad Crossing $30\n\n(.2) Disobey Signs - Prohib Parking $40\n\n[(.3) Block Bicycle Lane $75]\n\n* * *\n\nSection 3. This Ordinance shall become effective immediately.\n\n______________________________\n\nExplanation:\n\n[Brackets] indicate matter to be deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "db68dceaf49ba6934a498ffc7ff03e077881c9e3031e874ef613abacf38cd671"
+}

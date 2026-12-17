@@ -1,0 +1,33 @@
+{
+ "file_number": "060939",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/8/2007",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by requiring any City Depository authorized to accept City deposits under Section 19-201 of The Philadelphia Code to notify the City of proposed branch closings.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231012&GUID=ED8F1329-5019-48CF-BE95-91E6A3D37278&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06093901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196112&GUID=374AE411-4BAF-4BE6-9493-D441ABDC4F63"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by requiring any City Depository authorized to accept City deposits under Section 19-201 of The Philadelphia Code to notify the City of proposed branch closings.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-200. CITY FUNDS-DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\r\n\n\r\n\n§19-201. City Depositories.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Each depository shall:\n\r\n\n\r\n\n{+(g) provide the City with notice, if the depository proposes to close any branch, no later than 90 days prior to the date of the proposed branch closing. The notice to the City shall be sent to each member of City Council, the City Treasurer, the Commerce Director, and the Mayor's Office of Consumer Affairs. The contents of notice to the City shall include:+}\n\r\n\n\r\n\n{+(.1) identification and/or address of the branch to be closed;+}\n\r\n\n\r\n\n{+(.2) the proposed date of the closing;+}\n\r\n\n\r\n\n{+(.3) a detailed statement of the reasons for the decision to close the branch; and+}\n\r\n\n\r\n\n{+(.4) statistical or other information in support of such reasons.+}\n\r\n\n\r\n\n* * *\n\r\n\n_______________\n\r\n\nExplanation:\n\r\n\n\r\n\nItalics indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7f59bbe226799312a751d0932cf049062cf49d220d536fc7377a6e690c85cf5d"
+}

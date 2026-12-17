@@ -1,0 +1,28 @@
+{
+ "file_number": "120521",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Establishing a parking regulation on Tasker street, both sides, 12th street to 13th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236497&GUID=66C2448F-BCA8-4DF5-9327-9AA7EADCD06D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12052100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203039&GUID=8A745431-1C90-45BA-82CC-A5D674FB4C3F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Berylium;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Tasker street, both sides, 12th street to 13th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #23\n\r\n\n\r\n\nTasker street, both sides, 12th street to 13th street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "51db7217e873de8a1d8f231bcd5322996616e42a0f3ed9ec98467d6975fc41c6"
+}

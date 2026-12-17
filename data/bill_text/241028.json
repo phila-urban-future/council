@@ -1,0 +1,34 @@
+{
+ "file_number": "241028",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/5/2024",
+ "title": "Amending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by changing certain boundaries and establishing new permit parking districts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7005046&GUID=39C7148F-9312-4534-860A-E5E65F89723A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24102800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13528248&GUID=F7BF6EDF-E026-44EE-A82B-188E622CBDAE"
+  },
+  {
+   "name": "CertifiedCopy24102800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13657466&GUID=FDC29ED7-364A-420A-8E0D-45605AAD07B6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2703"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by changing certain boundaries and establishing new permit parking districts, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-2700 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICTS\n\n* * *\n\n{+§12-2703. Designation of Permit Parking Districts.+}\n\n* * *\n\n(2) Permit parking districts enumerated.\n\n* * *\n\n(c) District 3 - West Philadelphia: The area bounded by the {+west side of North 48th Street and the north side of Haverford Avenue on the southeast; the west side of North 44th Street and Belmont Avenue on the east;+} [SEPTA Regional Highspeed Line tracks on the east and on the north;]City Line avenue on the {+north+} and west; the Cobbs Creek on the southwest; and the north side of Market street on the south.\n\n* * *\n\n{+(pp) District 41 - West Philadelphia: The area bounded by the SEPTA Regional Highspeed Line tracks on the east and northeast; City Line Avenue on the north; the east side of Belmont Avenue and North 44th Street on the west; the south side of Haverford Avenue and east side of North 48th Street on the southwest; and the north side of Market Street on the south.+}\n\nSECTION 2. Effective date. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "dbcb4ac55d3352cf3e0e2375b4a4e05b0f5c25ad05265fc69e08e857def91002"
+}

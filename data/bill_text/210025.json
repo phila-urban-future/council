@@ -1,0 +1,34 @@
+{
+ "file_number": "210025",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "2/4/2021",
+ "title": "Authorizing the Philadelphia Land Bank to dispose of 2249 Waterloo Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4770019&GUID=80894692-47F8-405F-8111-63CC5DCCAF89&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 21002500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9102222&GUID=267139F9-3362-483C-9ED1-17FECF43FE40"
+  },
+  {
+   "name": "Signature21002500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9173048&GUID=784C98BA-D9FA-425B-9AC4-8240A7D57013"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "16-706"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Philadelphia Land Bank to dispose of 2249 Waterloo Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code.\n\nBody\n\nWHEREAS, Section 16-706 of The Philadelphia Code authorizes the Philadelphia Land Bank (“Land Bank”) to convey, exchange, sell, transfer, lease, grant or mortgage interests in real property of the Land Bank in accordance with the requirements of 16-400 of the Philadelphia Code; now, therefore, be it\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, AS FOLLOWS\n\nSECTION 1. The Philadelphia Land Bank is hereby authorized to transfer title to 2249 Waterloo Street pursuant to Chapter 16-700 of The Philadelphia Code and Act 153 of 2012, 68 Pa. C.S.A. § 2101, {+et seq+}.\n\nEnd",
+ "certified_version": "",
+ "sha256": "79aeedaf426d309e2fa0605a8b99738dffc31a7a28073bd822292e555962885d"
+}

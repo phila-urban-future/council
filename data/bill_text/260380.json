@@ -1,0 +1,34 @@
+{
+ "file_number": "260380",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Section 10-710 of The Philadelphia Code, entitled “Dumping of Debris and Short Dumping,” to change the standard for determining violations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7992167&GUID=68E85753-3C7C-4FD8-81FB-2118A4F8FCDF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26038000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15419569&GUID=30F12BAD-689F-43E3-9195-A29C2C24BAB7"
+  },
+  {
+   "name": "CertifiedCopy26038000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651555&GUID=5A19F0C9-6EDA-4427-AF4E-A300C7013314"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-710"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 10-710 of The Philadelphia Code, entitled “Dumping of Debris and Short Dumping,” to change the standard for determining violations, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-700. REFUSE AND LITTERING\n\n* * *\n\n§ 10-710. Dumping of Debris and Short Dumping.\n\n(1) No person shall deposit, dump or cause to be placed any litter, trash, garbage, municipal waste, recyclable materials, or debris on or at:\n\n(a) any road, street, highway, alley, public park or plaza, other public place, railroad right-of-way or into the waters of the City, except in a clearly defined public trash receptacle;\n\n(b) the private property of another person without the prior written consent of the owner of such location and all required licenses and permits;\n\n(c) the person's own property without all required licenses and permits.\n\n(2) A violation of subsection (1) that is also a violation of subsection (3) may be prosecuted as a violation of subsection (3).\n\n(3) No owner or operator of a trash, garbage or debris collection vehicle, including private automobiles and small trucks, or any other type of vehicles used to collect or transport trash, garbage or debris, or an agent of any such owner or operator, shall [knowingly] deposit or cause to be deposited the vehicle's load or any part thereof in a manner that violates subsection (1) of this Section.\n\n* * *\n\nSECTION 2. This ordinance shall be effective immediately.\n\n_________________________\n\nExplanation: \n\n[Brackets] indicate matter deleted.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d0b76998b43c4a5e5af54f33a91a00aa5d412df52c7ee6080f4d68b7bfc6ef1d"
+}

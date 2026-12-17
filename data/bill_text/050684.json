@@ -1,0 +1,28 @@
+{
+ "file_number": "050684",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2005",
+ "title": "Establishing a parking regulation on Catharine street, south side, 9th street to Delhi street, Catharine street, north side, Percy street to Delhi street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229512&GUID=B253A5D9-FBE1-48B1-AD74-A6528307ECFB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05068400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194174&GUID=FBA9C099-16CB-47E7-A0EA-431BF0D9F7A0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Catharine street, south side, 9th street to Delhi street, Catharine street, north side, Percy street to Delhi street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\n(Monday through Wednesday)\n\r\n\n8:00 A.M. to Midnight\n\r\n\n(Thursday through Saturday)\n\r\n\n\r\n\nCatharine street, south side, 9th street to Delhi street,\n\r\n\nCatharine street, north side, Percy street to Delhi street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "11b8e721deebd3b3d984a33d5021afd4f8513ce2f050cc7bbc5374ca25af4809"
+}

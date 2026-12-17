@@ -1,0 +1,32 @@
+{
+ "file_number": "230131",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Establishing parking regulations in the vicinity of: Mifflin street, and S. 20th street; S. 17th street, between Wolf street and Jackson street; S. 18th street and Snyder avenue; Mole street, between Moore street and McKean street; Carlisle street and Jackson street; Rosewood street and Tasker street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6040605&GUID=8F3E5F0A-65B3-43C3-8F8A-487883AEA8D1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23013100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11681290&GUID=EBC8C5A7-E9E0-4179-8775-F9CD97276CA8"
+  },
+  {
+   "name": "CertifiedCopy23013100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11900223&GUID=4E3537BF-7D81-41AA-87E1-DD7343D0A509"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Mifflin street, and S. 20th street; S. 17th street, between Wolf street and Jackson street; S. 18th street and Snyder avenue; Mole street, between Moore street and McKean street; Carlisle street and Jackson street; Rosewood street and Tasker street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Saturday\n\nExcept RPP#27\n\nMifflin street, both sides, S. 20th street to S. 19th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 10:00 PM\n\nMonday - Friday\n\nExcept RPP#27\n\nS. 17th street, both sides, Wolf street to Ritner street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 10:00 PM\n\nMonday - Sunday\n\nExcept RPP#27\n\nS. 17th street, both sides, Jackson street to Wolf street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP#27\n\nS. 18th street, both sides, Snyder avenue to McKean street\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#27\n\nMole street, west side, Moore street to Mifflin street\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#27\n\nMole street, west side, McKean street to Mifflin street\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 10:00 PM\n\nMonday - Saturday\n\nExcept RPP#27\n\nCarlisle street, west side, Jackson street to Snyder avenue\n\nSECTION 8. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 6:30 PM\n\nMonday - Friday\n\nExcept RPP#27\n\nRosewood street, east side, Tasker street to Morris street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "f61e99d5bf789a18c89abaa15cb005f943b6abf93e1e105cef8949a120d806c5"
+}

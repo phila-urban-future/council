@@ -1,0 +1,32 @@
+{
+ "file_number": "090688",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2009",
+ "title": "Amending Bill No. 090213 (approved May 27, 2009), entitled \"An Ordinance to adopt a Fiscal 2010 Capital Budget,\" by revising and adding certain projects, amounts and sources.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233875&GUID=5E99F6F5-D720-41F2-8BE4-D5260B8B1DC8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "FY10CapBudAmend090213forCouncil (090688).pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200404&GUID=AD6E2D19-5867-4BA7-B3E4-93EEAA59A77B"
+  },
+  {
+   "name": "CertifiedCopy09068800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200965&GUID=F771B2D4-4933-40FC-BF5D-F299A860ED2C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 1,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #ff0000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: NENKF P+ Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Bill No. 090213 (approved May 27, 2009), entitled \"An Ordinance to adopt a Fiscal 2010 Capital Budget,\" by revising and adding certain projects, amounts and sources.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 1 of Bill No. 090213 (approved May 27, 2009) is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 1. A Capital Budget for the Fiscal Year 2010, totaling [-two billion five-hundred-forty-two million two-hundred-twenty-nine thousand (2,542,229,000)-] two billion five-hundred-fifty-two million six-hundred-twenty-nine thousand dollars (2,552,629,000), is hereby adopted as set forth in the attached Exhibit A.\n\r\n\n\r\n\n\r\n\n\r\n\nSECTION 2. Exhibit A to Bill No. 090213 (approved May 27, 2009) is hereby amended as follows:\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3b81ceda387b934a40ff7af85cd2595df9aed68d90e711ff8fd0908a0731c276"
+}

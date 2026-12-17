@@ -1,0 +1,32 @@
+{
+ "file_number": "040372",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2004",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire from the Redevelopment Authority, for nominal consideration, properties located at 901-47 North Marshall Street and 910-48 North Sixth Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228097&GUID=2DC083AF-7650-4830-A085-0DB7E0D76219&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04037200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195120&GUID=2452C79F-0B39-4353-98C5-E0D4638EE4E3"
+  },
+  {
+   "name": "CertifiedCopy04037200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195121&GUID=60BF70ED-55E9-4311-BBE5-4D84CB55481A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire from the Redevelopment Authority, for nominal consideration, properties located at 901-47 North Marshall Street and 910-48 North Sixth Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to acquire from the Redevelopment Authority for nominal consideration the properties located at 910-47 North Marshall Street and 910-948 North Sixth Street.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "421144831f06d2710d2702c3bd1f3b0996652cca1fb3a272624e734179836d34"
+}

@@ -1,0 +1,37 @@
+{
+ "file_number": "210862-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/9/2021",
+ "title": "Amending Section 17-111, entitled “Energy Efficiency and Environmental Design in Construction of Buildings,” to update requirements and make technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5198737&GUID=A4BE836D-B3BC-47D1-AAD4-6CF9211252F4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 210862-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10328333&GUID=43DEDB5F-9416-49A3-97C3-982F6F8F8ECF"
+  },
+  {
+   "name": "CertifiedCopy210862-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10430425&GUID=35F2C8CF-9C42-46B8-B319-C08696C1A4B1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-111"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 7,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 17-111, entitled “Energy Efficiency and Environmental Design in Construction of Buildings,” to update requirements and make technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 17 of The Philadelphia Code is amended to read as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT\n\n* * *\n\nCHAPTER 17-100. PROCUREMENT CONTRACTS\n\n* * *\n\n§17-111. Energy Efficiency and Environmental Design in Construction of Buildings.\n\n* * *\n\n(2) Definitions. The following definitions shall apply to this Section:\n\n* * *\n\n(g) [Silver-level LEED Rating. A Silver-level rating based on the LEED Rating System for New Construction and Major Renovation in effect on the date that a City project is registered with the Green Building Certification Institute, with at least 5 points earned in the category of Energy and Atmosphere.] {+Gold-level LEED Rating. A Gold-level rating based on the LEED Rating System for New Construction and Major Renovation in effect on the date that a City project is registered with the Green Building Certification Institute, with at least 5 points earned in the category of Energy and Atmosphere.+}\n\n* * *\n\n(3) Contract Requirements.\n\n(a) Every City contract for the design or construction of a large City public works project that, based on the characteristics of the project, is capable of meeting the minimum program requirements for the LEED Rating System for New Construction and Major Renovation, and that involves the expenditure of primarily City capital dollars, shall include requirements [intended to ensure] that the {+developer+} will {+take all necessary and appropriate steps to+} [achieve] {+obtain certification of the project+} as a [silver-level] {+gold-level+} LEED rating.\n\n* * *\n\n(4) {+Regulations.+} The [City Planning Commission] {+Office of Sustainability+}, subject to the approval of the Director of Finance, is authorized to promulgate such regulations as are necessary and appropriate for the implementation of this Section, {+which may include but are not limited to:+} [(i) regulations allowing contract requirements pursuant to subsection (3)(a) to be based on attainment of alternative standards for integrated design and high performance that are similar to LEED standards; (ii) exceptions where strict compliance with the terms of this Ordinance would prohibit the use of federal or state funding in connection with a particular project; and (iii) exceptions for specific projects where strict conformance with the terms of this Ordinance will conflict with other City priorities, such as historic preservation goals, or where attainment of LEED certification will cause overall life-cycle project costs to exceed by more than ten percent (10%) the expected life-cycle costs of a similar project for which certification is not sought.] {+(i) regulations allowing contract requirements pursuant to subsection (3)(a) to be based on attainment of alternative standards for integrated design and high performance that are similar to LEED standards; and (ii) exceptions where strict compliance with the terms of this Ordinance would prohibit the use of federal or state funding in connection with a particular project.+}\n\n(5) The [Philadelphia City Planning Commission] {+Office of Sustainability+} shall prepare and provide to Council an annual summary of the status of City projects that are subject to the terms of this Ordinance.\n\nSECTION 2. This Ordinance shall take effect once the necessary implementing regulations are in place.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ab1a718c795a0e19502bf8042e6877594efe269ff742d3f6df9609db62b658d0"
+}

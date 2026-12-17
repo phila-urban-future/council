@@ -1,0 +1,32 @@
+{
+ "file_number": "150199",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Subcode PM of Title 4 of The Philadelphia Code, entitled \"The Philadelphia Property Maintenance Code,\" by amending Section PM-308, entitled \"Rubbish and Garbage,\" to add requirements for provision of separate containers for recycling materials, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2241797&GUID=ABC44FEE-FF8B-4AFD-B6C3-71CFD82515EA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15019900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3662143&GUID=C5EC4E70-03D5-4399-AB22-4063181BFA9E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "PM-308"
+ ],
+ "sections_cited": [
+  "10-717"
+ ],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subcode PM of Title 4 of The Philadelphia Code, entitled The Philadelphia Property Maintenance Code, by amending Section PM-308, entitled Rubbish and Garbage, to add requirements for provision of separate containers for recycling materials, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Subcode PM of Title 4 of The Philadelphia Code, as it takes effect July 1, 2015 pursuant to Bill No. 120647 (approved January 20, 2014), and Bill No. 140856 (approved December 19, 2014), is hereby amended to read as follows:\n\r\n\n\r\n\nSUBCODE PM (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION PM-308\n\r\n\nRUBBISH AND GARBAGE\n\r\n\n\r\n\nPM-308.1 Accumulation of rubbish or garbage. All exterior property and premises, and the interior of every structure, shall be free from any accumulation of rubbish or garbage.\n\r\n\n\r\n\nPM-308.2 Disposal of rubbish. Every occupant of a structure shall dispose of all rubbish in a clean and sanitary manner by placing such rubbish in approved containers[.]{+, and shall also dispose of all recyclable materials (material listed in § 10-717(2)(a)) by placing such materials in an approved container required by Section PM-308.2.1.+}\n\r\n\n\r\n\nPM-308.2.1 Rubbish storage facilities. The owner of every occupied premises shall supply approved covered containers for rubbish, {+and a separate, approved container for recyclable materials.+} [and the] {+The owner of any premises containing six or more dwelling units shall provide rubbish and recycling containers in a common area of the premises, or in a secure outside area adjacent to the premises and not in a public right-of-way. The+} owner of the premises shall be responsible for the removal of rubbish{+, and for providing for proper removal of recyclable materials+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nPM-308.3 Disposal of garbage. Every occupant of a structure shall dispose of garbage in a clean and sanitary manner by placing such garbage in an approved garbage disposal facility or approved garbage containers.\n\r\n\n\r\n\nPM-308.3.1 Garbage facilities. The owner of every dwelling shall supply one of the following: an approved mechanical food waste grinder in each dwelling unit; an approved incinerator unit in the structure available to the occupants in each dwelling unit; or an approved leak proof, covered, outside garbage container {+in a secure location adjacent to the premises and not in a public right-of-way+}.\n\r\n\n\r\n\n* * *\n\r\n\nSECTION 2. Effective Date. This Ordinance shall take effect on July 1st, 2015.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "917d937835f4f63a459a9a68467cb89e871635de4cce68ea6a418cb5dadb639d"
+}

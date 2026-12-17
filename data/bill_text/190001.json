@@ -1,0 +1,38 @@
+{
+ "file_number": "190001",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/7/2019",
+ "title": "To amend the Master Plan for Drexel University and to approve the proposed addition to 101 N. 34th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3847142&GUID=B53DD3C3-F70C-4A9A-BAD9-C65D7914F37D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "190001 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7006428&GUID=AC76567E-5A21-4D51-8CBE-CB1D95937D66"
+  },
+  {
+   "name": "Bill No. 19000100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7007005&GUID=3519561D-0211-433E-84C9-9999E56DDDA4"
+  },
+  {
+   "name": "CertifiedCopy19000100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7119460&GUID=1562D2A0-6C79-4B9B-892D-C9C906AE9547"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Master Plan for Drexel University and to approve the proposed addition to 101 N. 34th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, Amendments to Master Plans, the SP-INS, Institutional (Special Purpose) District for Drexel University is hereby amended and the proposed addition to 101 N. 34th Street, identified as Building 20 on the attached Exhibit “A”, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference, is hereby approved.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b5fcf8dbafde735f81c8cd2609f2ad34146c60e198b12cecc9e878954c992a98"
+}

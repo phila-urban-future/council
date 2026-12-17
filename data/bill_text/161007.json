@@ -1,0 +1,31 @@
+{
+ "file_number": "161007",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2016",
+ "title": "Amending Section 3(b) of an ordinance approved March 1, 1963, as amended, relating to agreements to administer employee retirement benefits for certain quasi-public agencies, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2892208&GUID=E70D0B9D-7528-4243-AA20-82D110F6F45A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16100701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4884134&GUID=6640B302-BC7D-4482-ADFA-70DFECE4D60E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 2,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Section 3(b) of an ordinance approved March 1, 1963, as amended, relating to agreements to administer employee retirement benefits for certain quasi-public agencies, under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nWHEREAS, The Council of the City of Philadelphia intends to clarify the provisions of existing agreements between the Board of Pensions and Retirement and quasi-public agencies, including the Philadelphia Housing Development Corporation and the Philadelphia Parking Authority, to reflect the actual operations of the provisions of such plans and the intent of the quasi-public agencies; now therefore:\n\nSECTION 1. The Ordinance of March 1, 1963, entitled \"An Ordinance authorizing the Board of Pensions and Retirement to enter into an agreement or agreements to administer employee retirement benefits for the Philadelphia Industrial Development Corporation, Passenger Services Improvement Corporation, Food Distribution Center, and the Philadelphia Parking Authority, under certain terms and conditions,\" as amended, is hereby amended to read as follows (new matter is indicated by italics; deleted mater is indicated by brackets):\n\n* * *\n\nSECTION 3. The agreements to be entered into by the Board of Pensions and Retirement and the quasi-public agencies shall provide, in substance, as follows:\n\n* * *\n\n(a) The retirement benefits to which employees of the quasi-public agencies are entitled shall be in form and substance identical with the retirement benefits granted to [exempt] any comparable classification of municipal employees of the City of [Philadelphia;] Philadelphia pursuant to the provisions of the retirement system of the City, as set forth in an ordinance approved December 5, 1956, known as the \"Retirement System Ordinance\" as it now is and as it may be amended from time to time, and as has been subsequently codified into Title 22 of The Philadelphia Code, as has been specified in this agreement. Provided, that such employees shall not be entitled to participate in the benefits provided by Article IV in the said ordinance. Subject to the foregoing, this agreement may specify the retirement benefits applicable to the employees of the quasi-public agency by reference to the pension benefits specified in one or more collective bargaining agreements entered into between the quasi-public agencies and applicable unions, as such agreements are amended from time to time.\n\n* * *\n\nSECTION 2. Section 1 of this Ordinance shall be effective with respect to any agreements or amendments to agreements with any quasi-public agency, as that term is used in the Ordinance of March 1, 1963, that is currently in force and shall be retroactive.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3f5e75d9572e8079a422065eda426212a63cbaa06e451fc41b41a9f0a681372f"
+}

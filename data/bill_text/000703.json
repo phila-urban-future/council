@@ -1,0 +1,30 @@
+{
+ "file_number": "000703",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2000",
+ "title": "Amending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" by authorizing payroll deductions for certain benefits, including deductions payable to American Family Life Assurance Company (AFLAC) and The John Hancock Life Insurance Company.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225141&GUID=E8E3B387-EE6E-4002-B2B1-DFBEEFFFD386&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00070300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198368&GUID=0508640B-65EF-41F8-AC8B-A0F839227AF5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" by authorizing payroll deductions for certain benefits, including deductions payable to American Family Life Assurance Company (AFLAC) and The John Hancock Life Insurance Company.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-203 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§19-203. Payroll Deductions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(10) Payroll deductions may be authorized by City Employees of AFSCME District Council 33, as well as any other City employee who elects to purchase voluntary insurance benefits through AFLAC, John Hancock Life, or both.+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ad587526237a97b689a2f8aed72d047bb898afe0f03957cd15310775cdd4c0d6"
+}

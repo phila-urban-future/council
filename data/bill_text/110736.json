@@ -1,0 +1,28 @@
+{
+ "file_number": "110736",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Jessup street, west side, Mifflin street to McKean street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235773&GUID=26836A3A-DAC3-4D34-A774-947571809836&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11073600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202479&GUID=1E59142B-BB1B-46C4-BE86-0135933D7D95"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Jessup street, west side, Mifflin street to McKean street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n7:00 A.M. to Midnight\n\r\n\nMonday through Sunday\n\r\n\nExcept #24\n\r\n\n\r\n\nJessup street, west side, Mifflin street to McKean street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5e00969a405596f731ad3e0b6797e9de608b593ce2c754b49b7abe835955e5dd"
+}

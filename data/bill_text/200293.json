@@ -1,0 +1,36 @@
+{
+ "file_number": "200293",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/25/2020",
+ "title": "Amending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” by making revisions, including but not limited to, the exception for emergency contracting; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4432671&GUID=85DAFDEA-B2B5-4552-8479-178CD5278A04&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20029300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8330620&GUID=4B7488DF-4EE4-4FEB-8F6F-2970C99A2170"
+  },
+  {
+   "name": "CertifiedCopy20029300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8665985&GUID=965DD43C-1904-486C-A376-DAE905C950C7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1406"
+ ],
+ "sections_cited": [
+  "17-1402"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” by making revisions, including but not limited to, the exception for emergency contracting; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-1400 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 17-1400. NON-COMPETITIVELY BID CONTRACTS; FINANCIAL ASSISTANCE\n\n* * *\n\n§ 17-1406. Sole Source Contracts, Emergencies, and Other Exceptions.\n\n* * *\n\n(3) The provisions of § 17-1402(1)(a) and (1)(c) shall not apply to a Non-Competitively Bid Contract if the Finance Director{+, or the Council President for contracts entered into by Council,+} certifies in writing that delay in the award of such contract would cause a material threat to public health or safety. All other provisions of this Chapter shall apply to such contracts, except that the disclosures required by § 17-1402(1)(b) need not be filed until fourteen days after a contract is executed.\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a5e60e8c74848568190c5bc76c89c4e0e72cf840e02bc9e1fc20219293dd3e9a"
+}

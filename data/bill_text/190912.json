@@ -1,0 +1,32 @@
+{
+ "file_number": "190912",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Authorizing the City Solicitor, on behalf of the City, to enter into a multi-year contract with a provider of codification, editing, and marketing services to produce printed and electronic versions of The Philadelphia Code and related services and material all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4231695&GUID=B778D71A-A635-4C47-9DC1-0003FB458921&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19091200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7906151&GUID=760C8C9F-50E0-45D6-95A1-AE8ACDAFA4F2"
+  },
+  {
+   "name": "CertifiedCopy19091200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8006823&GUID=FE9A1CAF-C028-44E6-A9A9-171FC86EB42E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the City Solicitor, on behalf of the City, to enter into a multi-year contract with a provider of codification, editing, and marketing services to produce printed and electronic versions of The Philadelphia Code and related services and material all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The City Solicitor is hereby authorized to enter into a contract with a provider of codification, editing, and marketing services to produce printed and electronic versions of the The Philadelphia Code and related services and material. Such contract may be for a term in excess of one year, but not for a term in excess of four years. The City Solicitor shall include in such contract such other terms and conditions as the Solicitor deems necessary or appropriate in the interests of the City.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b143ba5e1492dfa3c3c236bae2e9dc33f7bda67d94037f110b4054a6b32259da"
+}

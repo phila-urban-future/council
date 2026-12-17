@@ -1,0 +1,32 @@
+{
+ "file_number": "260758",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2026",
+ "title": "Regulating the placement of a truck loading zone on S. 23rd Street between South Street and Naudain Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8237645&GUID=10E0333D-A508-432A-BB3E-9B5EC07A06C4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26075800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15954192&GUID=0E03EEAC-51AF-451B-97FE-59AABCBEC772"
+  },
+  {
+   "name": "CertifiedCopy26075800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16121090&GUID=09728BC7-5C97-445B-AD8D-2A884E5D42F8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the placement of a truck loading zone on S. 23rd Street between South Street and Naudain Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established for a distance of approximately 110 feet on the east side of S. 23rd Street between South Street and Naudain Street{+,+} adjacent to the property at 2221-25 South Street:\n\nOne Hour Truck Loading Zone\n\nAll Day\n\nMonday-Sunday\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d6712a427b9b62bf6164d15d23f3ff033f24088970a0c572ac8d9141938806d7"
+}

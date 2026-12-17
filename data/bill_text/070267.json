@@ -1,0 +1,37 @@
+{
+ "file_number": "070267",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2007",
+ "title": "Amending Section 12-918 of The Philadelphia Code, entitled \"Parking for Car Sharing Organizations,\" by adding locations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231323&GUID=9AE49865-C86C-4160-A33F-78CE1ED4C7E3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 07026701, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196280&GUID=C7A20DD7-8E60-44DA-A394-35CCBE98D3B1"
+  },
+  {
+   "name": "CertifiedCopy07026701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196439&GUID=09D424AE-6E47-43AF-A867-1B48E64B448F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-918"
+ ],
+ "sections_cited": [],
+ "n_additions": 11,
+ "n_deletions": 0,
+ "italic_runs": 41,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-918 of The Philadelphia Code, entitled Parking for Car Sharing Organizations, by adding locations, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 12-918 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\n§12-918. Parking for Car Sharing Organizations.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) One {+or more+} parking space{+s+} may be reserved for vehicles owned by car sharing organizations on each of following blockfaces, at specific locations to be designated by the Philadelphia Parking Authority:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\n{+East Cumberland Street between Almond and Gaul Streets, north side.+}\n\r\n\n\r\n\n\r\n\r\n\n{+Frankford Avenue between East Norris Street and East Susquehanna Avenue, east side.+}\n\r\n\n\r\n\n\r\n\r\n\n{+East Passyunk Avenue between Tasker and Cross Streets, west side.+}\n\r\n\n\r\n\n\r\n\r\n\n{+Wharton Street between Sixth and Seventh streets, north side.+}\n\r\n\n\r\n\n\r\n\r\n\n{+Wharton Street between Passyunk Avenue and 10th Street, north side.+}\n\r\n\n\r\n\n\r\n\r\n\n{+Sixth Street between Reed and Gerritt Streets, west side.+}\n\r\n\n\r\n\n\r\n\r\n\n{+Third Street between Wildey and Poplar Streets, east side.+}\n\r\n\n\r\n\n\r\n\r\n\n{+Second Street between Wildey and George Streets, east side.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "83dc340ffc77e76606e672f7c359ff77012bdcb96444257b711904111294781a"
+}

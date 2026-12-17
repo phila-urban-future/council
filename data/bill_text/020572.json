@@ -1,0 +1,28 @@
+{
+ "file_number": "020572",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Establishing a parking regulation on McKean street, both sides, Thirteenth street to Juniper street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226588&GUID=855DAEBE-DC05-4DED-B41D-C641477834A1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02057200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198827&GUID=A8B2B41E-545F-45B9-9E3E-1DFCA5594462"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on McKean street, both sides, Thirteenth street to Juniper street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nMcKean street, both sides, Thirteenth street to Juniper street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "704a2eea5207c67eb2e81d8602ba292997c823f9595ecfd46cba55179b9531d6"
+}

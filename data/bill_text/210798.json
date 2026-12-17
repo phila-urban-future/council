@@ -1,0 +1,35 @@
+{
+ "file_number": "210798",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/2/2021",
+ "title": "Amending Bill No. 200351, entitled “An Ordinance authorizing the operation of sidewalk cafes during the COVID-19 emergency until December 31, 2020 in areas of the City where such activity currently must be otherwise authorized by special ordinance, and allowing expanded activity by currently licensed sidewalk café operations,” as amended by Bill No. 200497, to further extend the date Bill No. 200351 will remain in effect, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5161929&GUID=E39F5EDF-96E4-4F12-B7A0-A059708C2C7E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 21079801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9951140&GUID=8F6C75A2-9DC9-4A00-8167-45B557465971"
+  },
+  {
+   "name": "CertifiedCopy21079801",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10352618&GUID=134B685A-F9D0-4D68-BFA8-89F4494D28E4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Bill No. 200351, entitled “An Ordinance authorizing the operation of sidewalk cafes during the COVID-19 emergency until December 31, 2020 in areas of the City where such activity currently must be otherwise authorized by special ordinance, and allowing expanded activity by currently licensed sidewalk café operations,” as amended by Bill No. 200497, to further extend the date Bill No. 200351 will remain in effect, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 6 of Bill No. 200351 (adopted August 24, 2020) is hereby amended to extend the date Bill No. 200351 will remain in effect from December 31, 2021 to December 31, 2022.\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "21e5517a68a38b9b74703b365919ef164edf36275949e8abbbe0e767a055dbae"
+}

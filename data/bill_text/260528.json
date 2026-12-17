@@ -1,0 +1,32 @@
+{
+ "file_number": "260528",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Authorizing the Philadelphia Authority for Industrial Development to convey fee simple title to all or a portion of property known as 5501 Tacony Street, for less than fair market value, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8029008&GUID=CC77636D-0F15-48EF-8613-EA550167B65C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26052800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15520146&GUID=2E9607E1-CA84-47D1-B19F-BF44633E9F28"
+  },
+  {
+   "name": "CertifiedCopy26052800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651953&GUID=AF8CC6FF-1A4F-4D76-8217-57133C656BAB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Philadelphia Authority for Industrial Development to convey fee simple title to all or a portion of property known as 5501 Tacony Street, for less than fair market value, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Philadelphia Authority for Industrial Development (PAID) is hereby authorized to convey fee simple title to the property known as proposed Lot 1 of 5501 Tacony Street, which is more particularly described in Exbibit A (“Property”).\n\nSECTION 2. Due to the historic challenges of the Frankford Arsenal site, the need for parking, and the limited use potential of the Property, and notwithstanding any contrary requirements of the Philadelphia Industrial and Commercial Development Agreement between the City, PAID, and the Philadelphia Industrial Development Corporation, PAID may convey the Property for less than fair market value.\n\nSECTION 3. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interest of the City and to carry out the purposes of the Philadelphia Industrial and Commercial Development Agreement and this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "3d7d03b8d27afc6139032a108775ef3e6d35c0dd4da92f2b6ce98b6b0dc67735"
+}

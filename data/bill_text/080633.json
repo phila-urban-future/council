@@ -1,0 +1,30 @@
+{
+ "file_number": "080633",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/6/2008",
+ "title": "Authorizing the paving of Ontario Street from the northwesterly side of the right-of-way of the Philadelphia Beltline Railroad to Delaware Avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232849&GUID=265845B2-18CE-4F65-BDB7-BC91A0BC27A7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08063300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197605&GUID=AB7C783E-8570-4BA9-A2DD-036088973412"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Ontario Street from the northwesterly side of the right-of-way of the Philadelphia Beltline Railroad to Delaware Avenue, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Ontario Street from the northwesterly side of the right-of-way of the Philadelphia Beltline Railroad to Delaware Avenue.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the City Solicitor and in an amount determined by the Department of Streets, to cover the cost of the work required to completely pave Ontario Street from the northwesterly side of the right-of-way of the Philadelphia Beltline Railroad to Delaware Avenue at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "6c91dbd501c82f4bb7ae556907e9b87f70f807906d4e2bdce14f129c09a42be2"
+}

@@ -1,0 +1,39 @@
+{
+ "file_number": "200253-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/2/2023",
+ "title": "Amending Section 20-303 of The Philadelphia Code, entitled “Salaries of Specified Officers,” to establish salaries based on an Annual Compensation Plan, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4393796&GUID=922BFDC8-351E-4287-AD0B-C2102C932C9F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 200253-A02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12403274&GUID=E633044D-CCD8-40E4-BD81-9336F11A29C6"
+  },
+  {
+   "name": "CertifiedCopy200253-A02",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12465098&GUID=8ABC910B-484C-48DC-9F1C-63853A8C4026"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-303",
+  "20-308"
+ ],
+ "sections_cited": [],
+ "n_additions": 32,
+ "n_deletions": 1,
+ "italic_runs": 64,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 20-303 of The Philadelphia Code, entitled “Salaries of Specified Officers,” to establish salaries based on an Annual Compensation Plan, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 20-303 of The Philadelphia Code is hereby repealed and replaced with a new Section 20-303, to read as follows:\n\n{+§ 20-303. Salaries of Specified Officers.+}\n\n{+(1) Except as provided in subsection (2) below, the Mayor shall determine the annual salary of the following officers, not to exceed the maximum annual salary provided for by the Annual Specified Officers Compensation Plan established by the Personnel Director pursuant to subsection (3) below:+}\n\n{+(a) City Representative;+}\n\n{+(b) City Solicitor;+}\n\n{+(c) City Treasurer;+}\n\n{+(d) Commissioner of Licenses and Inspections;+}\n\n{+(e) Commissioner of Public Property;+}\n\n{+(f) Commissioner of Records;+}\n\n{+(g) Director of Commerce;+}\n\n{+(h) Director of Finance;+}\n\n{+(i) Director of Planning and Development;+}\n\n{+(j) Fire Commissioner;+}\n\n{+(k) Health Commissioner;+}\n\n{+(l) Human Services Commissioner;+}\n\n{+(m) Managing Director;+}\n\n{+(n) Parks and Recreation Commissioner;+}\n\n{+(o) Police Commissioner;+}\n\n{+(p) Prisons Commissioner;+}\n\n{+(q) Procurement Commissioner;+}\n\n{+(r) Revenue Commissioner;+}\n\n{+(s) Street Commissioner;+}\n\n{+(t) Water Commissioner;+}\n\n{+(u) Director of Labor;+}\n\n{+(v) Commissioner of Fleet Services;+}\n\n{+(w) Director of Aviation;+}\n\n{+(x) Chief Public Safety Director.+}\n\n{+(2) Exceptions:+}\n\n{+(a) Upon a determination by the Mayor that the Annual Specified Officers Compensation Plan does not provide for a competitive salary based on current market conditions, the Mayor may revise the salary maximum as appropriate for any position listed in subsection (1), and shall provide written notification and justification to Council.+}\n\n{+(b) The annual salary of the Personnel Director shall be determined by the Civil Service Commission.+}\n\n{+(3) The Personnel Director shall develop and issue by no later than 90 days after the ordinance adding this subsection to the Code takes effect, and by September 30 of each year thereafter, an Annual Specified Officers Compensation Plan, setting forth a salary for each position listed in subsection (1), to be adjusted annually to maintain market competitiveness and to attract talent. The Plan shall show how the salary levels were established, including by benchmarking and analyzing salaries for market competitiveness for each specific job, taking into account additional forms of compensation, such as benefits, leave time, or bonuses. The Plan shall be effective, each year, immediately upon issuance.+}\n\nSECTION 2. Section 20-308(2) of The Philadelphia Code is hereby amended as follows:\n\n§ 20-308. Cost of Living Adjustments.\n\n* * *\n\n(2) {+If provided in the Compensation Plan or otherwise directed by the Mayor, the+} [The] minimum and maximum salaries set forth in Section 20-303 shall be adjusted on the Date of Adjustment by multiplying each then existing minimum and maximum salary (as those minimums and maximums may have been adjusted pursuant to this Section from time to time) by the lesser of the Tax Revenue Multiplier and the CPI Multiplier.\n\n* * *\n\nSECTION 2. Until such time as the Mayor sets salaries for positions pursuant to this section, salaries for the positions addressed in this Bill shall be governed by the law in effect immediately prior to this Bill taking effect. This Bill shall sunset three years following the date this Bill takes effect.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "2",
+ "sha256": "560758679f7e3b5da5dd247cb2a22ce63c091d32ea44e3c1380476a2c9848a9c"
+}

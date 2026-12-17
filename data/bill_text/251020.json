@@ -1,0 +1,34 @@
+{
+ "file_number": "251020",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Section 19-1604 of The Philadelphia Code, entitled “Charges Where Water Meter Has Become Defective,” by authorizing the reduction of customer water bills due to defective or inaccurate water meters, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7759062&GUID=C10F585B-DE1C-439B-8559-659056AA97C6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25102000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14990297&GUID=7BEFC0E2-EF8B-410C-89DB-FE4CE7B6E373"
+  },
+  {
+   "name": "CertifiedCopy25102000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15880745&GUID=B5A96984-366A-4B14-BAE4-3D2F9E556706"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1604"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1604 of The Philadelphia Code, entitled “Charges Where Water Meter Has Become Defective,” by authorizing the reduction of customer water bills due to defective or inaccurate water meters, under certain terms and conditions.\n\nBody\n\nWHEREAS, The City of Philadelphia requires all service connections to the City’s water system to be metered and furnishes water meters for this purpose;\n\nWHEREAS, The City’s water meters require regular replacement in accordance with industry standards and developments in metering technology;\n\nWHEREAS, When the City’s water meters become defective, and fail to register or transmit the amount of water supplied, customers are not billed accurately until meter repairs or replacements can occur;\n\nWHEREAS, A customer who is not billed accurately for an extended period of time due to a defective meter can face significant, unexpected water costs when the meter is repaired or replaced;\n\nWHEREAS, It was reported in 2013 that the City adopted a “shared responsibility policy” to reduce the amounts billed to customers when the City does not obtain meter readings for an extended period of time;\n\nWHEREAS, the City has not maintained the “shared responsibility policy,” leaving customers with defective meters forced to seek individualized relief from high bills associated with meter replacement;\n\nWHEREAS, City Council desires for the City to establish a consistent approach to addressing the financial burdens that may be associated with the repair and replacement of defective meters; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1604 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-1600. WATER AND SEWER RENTS.\n\n* * *\n\n§ 19-1604. Charges Where Water Meter Has Become Defective.\n\n(1) When a water meter {+or associated transmitter+} has become [defective and] {+defective,+} has failed to register correctly the amount of water supplied to the premises wherein said meter is located, {+or has failed to timely and accurately transmit such amount,+} the Department may compute the amount of water used according to such method of computation as the Water Department may by regulation prescribe. {+The Department is authorized to adopt regulations setting forth the methodology by which it will reduce the customer’s obligation to pay for water supplied due to a water meter or associated transmitter that has remained defective, failed to register correctly the amount of water supplied to the premises wherein said meter is located, or failed to timely and accurately transmit such amount for a period in excess of 12 months.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ec62ec8bab6208b55296c1af6fe38180e210f7f5a96a9431dd429a092af55c46"
+}

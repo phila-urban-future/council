@@ -1,0 +1,31 @@
+{
+ "file_number": "030556",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/9/2003",
+ "title": "Naming and designating the Passyunk Branch of the Free Library of Philadelphia located at 20th and Shunk Streets as the \"Thomas F. Donatucci, Senior Branch of the Free Library of Philadelphia.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227413&GUID=0AA6754F-86C5-4038-A6B6-0D72559AA1B3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03055601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199053&GUID=44DE29E7-447D-4AB2-BFB5-87655A2DDCD7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nNaming and designating the Passyunk Branch of the Free Library of Philadelphia located at 20th and Shunk Streets as the \"Thomas F. Donatucci, Senior Branch of the Free Library of Philadelphia.\"\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Passyunk Branch of the Free Library of Philadelphia located at 20th and Shunk Streets is hereby named and designated the \"Thomas F. Donatucci, Senior Branch of the Free Library of Philadelphia.\"\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "536795abd9c5b8cfd7992811f3850f16e0692de1e711d0b532fa21edc601bb6d"
+}

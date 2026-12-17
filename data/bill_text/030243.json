@@ -1,0 +1,42 @@
+{
+ "file_number": "030243",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Enacting a new Section 10-1611 of Chapter 10-1600 of The Philadelphia Code, entitled \"Discontinuance of Proceedings,\" to provide for the discontinuance of proceedings before the Bureau of Administrative Adjudication under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227100&GUID=1E706C73-3DCB-4D06-843D-BE0F000F3815&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03024300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199367&GUID=0EB8EAB4-2780-4E7A-9AF2-F641C6876149"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-1611"
+ ],
+ "sections_cited": [
+  "10-105",
+  "10-1202",
+  "10-1203",
+  "10-702",
+  "10-704",
+  "10-710",
+  "10-713",
+  "10-714",
+  "10-715",
+  "10-801",
+  "14-231"
+ ],
+ "n_additions": 33,
+ "n_deletions": 0,
+ "italic_runs": 68,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEnacting a new Section 10-1611 of Chapter 10-1600 of The Philadelphia Code, entitled Discontinuance of Proceedings, to provide for the discontinuance of proceedings before the Bureau of Administrative Adjudication under certain terms and conditions.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\r\n\n\r\n\nSECTION 1. A new Section 10-1611 of Chapter 10-1600 of The Philadelphia Code entitled Discontinuance of Proceedings, is hereby enacted, to read as follows:\n\r\n\n\r\n\n{+§10-1611. Discontinuance of Proceedings.+}\n\r\n\n\r\n\n{+(a) This Section shall apply to tickets issued for violations of the following sections of The Philadelphia Code:+}\n\r\n\n\r\n\n{+(1) A-301.1.1+}\n\r\n\n\r\n\n{+(2) PM-302.2+}\n\r\n\n\r\n\n{+(3) PM-302.3+}\n\r\n\n\r\n\n{+(4) PM-302.5+}\n\r\n\n\r\n\n{+(5) PM-302.6+}\n\r\n\n\r\n\n{+(6) PM-302.7+}\n\r\n\n\r\n\n{+(7) PM-303.2+}\n\r\n\n\r\n\n{+(8) PM-303.3+}\n\r\n\n\r\n\n{+(9) PM-303.4+}\n\r\n\n\r\n\n{+(10) PM-303.5+}\n\r\n\n\r\n\n{+(11) PM-303.5.1+}\n\r\n\n\r\n\n{+(12) PM-303.5.2+}\n\r\n\n\r\n\n{+(13) PM-304.1+}\n\r\n\n\r\n\n{+(14) PM-304.2+}\n\r\n\n\r\n\n{+(15) PM-304.3+}\n\r\n\n\r\n\n{+(16) PM-307.2+}\n\r\n\n\r\n\n{+(17) PM-603.1+}\n\r\n\n\r\n\n{+(18) §10-105+}\n\r\n\n\r\n\n{+(19) §10-702+}\n\r\n\n\r\n\n{+(20) §10-704+}\n\r\n\n\r\n\n{+(21) §10-710+}\n\r\n\n\r\n\n{+(22) §10-713+}\n\r\n\n\r\n\n{+(23) §10-714+}\n\r\n\n\r\n\n{+(24) §10-715+}\n\r\n\n\r\n\n{+(25) §10-801+}\n\r\n\n\r\n\n{+(26) §10-1202+}\n\r\n\n\r\n\n{+(27) §10-1203+}\n\r\n\n\r\n\n{+(28) §14-231+}\n\r\n\n\r\n\n\r\n\n{+(b) The proceedings under this Chapter may be discontinued for violation tickets issued under the sections set forth in Section 10-1611(a) at any time prior to the commencement of a hearing before the Code Violation Hearing Examiner whenever the Office of the Managing Director notifies the Bureau of Administrative Adjudication in writing that the ticket was issued in error or that upon further review, it has been determined that the issuance of the ticket was not warranted. In that event, the Bureau of Administrative Adjudication shall immediately dismiss the charges and cancel any hearing scheduled in the matter.+}\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately upon enactment.\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1e7bd7e6a86892807491297c2a534759adfba607f165fc1d9d5086db2d2356fe"
+}

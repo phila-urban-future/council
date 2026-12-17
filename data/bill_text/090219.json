@@ -1,0 +1,30 @@
+{
+ "file_number": "090219",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2700 of The Philadelphia Code, entitled \"Sales and Use Tax and Hotel Occupancy Tax,\" by revising the rate of tax, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233405&GUID=F3577D41-79BA-4040-8BDE-8A814492450F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09021900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197823&GUID=6F2B34FE-AABA-49A9-BE0D-F25BA7E361B6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2701"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2700 of The Philadelphia Code, entitled Sales and Use Tax and Hotel Occupancy Tax, by revising the rate of tax, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2700 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2700. SALES AND USE TAX AND HOTEL OCCUPANCY TAX.\n\r\n\n\r\n\n§ 19-2701. Imposition and Rate of Tax.\n\r\n\n\r\n\n(1) Sales Tax. In accordance with the provisions of The Pennsylvania Intergovernmental Cooperation Authority Act for Cities of the First Class there is hereby imposed on the sale at retail of tangible personal property or services a tax at the rate of one percent (1%) on the purchase price{+; provided that, for the period commencing August 1, 2009, and ending June 30, 2012, the tax is imposed at the rate of two percent (2%) on the purchase price+}. The tax shall be collected by the vendor from the purchaser and shall be paid over to the Commonwealth as provided by the Act.\n\r\n\n\r\n\n(2) Use Tax. In accordance with the provisions of The Pennsylvania Intergovernmental Cooperation Authority Act for Cities of the First Class there is hereby imposed upon the use within the City of tangible personal property purchased at retail and on services purchased at retail a tax at the rate of one percent (1%) on the purchase price{+; provided that, for the period commencing August 1, 2009, and ending June 30, 2012, the tax is imposed at the rate of two percent (2%) on the purchase price+}. The tax shall be paid to the Commonwealth by the person who makes such use as provided by the Act. The use tax shall not be paid by any person who has paid the City tax imposed under this Section equal to or greater than the tax imposed pursuant to either subsection (1) or this subsection.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. Effective date. This Ordinance shall be effective upon authorization of the General Assembly.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ac1b939bf05d60b990b8f766f8fb4f663481cc3db56bed6843d4ae46b6121777"
+}

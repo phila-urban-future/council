@@ -1,0 +1,31 @@
+{
+ "file_number": "170429",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled \"Health Code,\" by authorizing the Board of Health of the City of Philadelphia to regulate the operation and maintenance of food establishments, under certain terms and conditions, and by providing that applicants for certain licenses and permits must submit an attestation of compliance to the Department of Licenses & Inspections, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3041286&GUID=20B9381E-12A3-41B7-B04B-79D87E868487&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17042900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5151518&GUID=7CF10B6B-DCAE-4694-A60B-DAC7B6F12BFA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-301",
+  "6-503"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 6,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 6 of The Philadelphia Code, entitled \"Health Code,\" by authorizing the Board of Health of the City of Philadelphia to regulate the operation and maintenance of food establishments, under certain terms and conditions, and by providing that applicants for certain licenses and permits must submit an attestation of compliance to the Department of Licenses & Inspections, all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows.\n\nTITLE 6. HEALTH CODE.\n\n* * *\n\nCHAPTER 6-300. FOOD.\n\n* * *\n\n§ 6-301. Food Establishments.\n\n* * *\n\n(6) Every food establishment shall be conducted, operated, and maintained in accordance with such additional requirements as the Board may by regulation prescribe to protect the health of the ultimate consumers of food handled in such establishment. Such regulations may include, but shall not be limited to, reasonable requirements as to:\n\n(a) The building structure, maintenance, sanitation, lighting, ventilation and cleanliness of food establishments.\n\n(b) The regular, customary, and reputable preparation, composition, service, display, storage, refrigeration, sale, and packaging of food therein.\n\n(c) The adequate supply of food within sufficient facilities for its preparation, composition, service, display, storage, refrigeration, packaging, and sale.\n\n(d) The use, occupancy, size, arrangement, and seating capacity of the serving area.\n\n([c]e) The personal hygiene and food service practices of persons handling food therein.\n\n([d]f) The construction, cleaning, cleanliness, bactericidal treatment and storage of equipment and utensils.\n\n([e]g) The disposal of liquid and solid waste.\n\n([f]h) The handling, storage and protection of food in transit to and from food establishments within the City.\n\n([g]i) The water supply.\n\n([h]j) The control of arthropods and rodents.\n\n(k) The sale and purchase of liquor, wine, and malt or brewed beverages.\n\n(l) The provision and maintenance of public bathrooms and any facilities required by the Americans with Disabilities Act of 1990.\n\n* * *\n\nCHAPTER 6-500. ADMINISTRATIVE PROVISIONS.\n\n* * *\n\n§ 6-503. Licenses and Permits.\n\n(1) Issuance and Conditions.\n\n(a) All applications for any license required by this Title shall be made to the Department of Licenses and Inspections.\n\n(a.1) All applications for any license required by this Title shall include a provision requiring the applicant to attest that he or she has complied with all applicable permits, licenses, laws, and regulations.\n\n* * *\n\n(c) The Department of Licenses and Inspections shall not issue any license unless:\n\n* * *\n\n(.4) the person applying therefore and the establishment or food for which such license is sought complies in every respect with all applicable permits, licenses, laws, and regulations, including but not limited to this Title and the requirements and standards required by the Board, as certified by the Department; and\n\n* * *\n\n(d) All licenses shall:\n\n* * *\n\n(.4) be conditioned upon continued compliance with all applicable permits, licenses, laws, and regulations, including but not limited to this Title and the Regulations of the Board issued under it.\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n____________________________\nExplanation:\n[Brackets] indicate matter deleted.\nItalics indicates new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c48150c71a0a8111d884c6bffc37ce0026f89e4dd8c682a237c93ee08416e505"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "181004",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by amending Chapter 9-200, entitled \"Commercial Activities on Streets,\" by revising certain provisions related to street vendors and sidewalk sales to prohibit the sale of fireworks by such vendors; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3756192&GUID=F50A144B-6404-4CCB-AE18-ACF793D7AC64&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18100400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6792251&GUID=898F2B73-E238-46EE-A268-C5E5228E3404"
+  },
+  {
+   "name": "CertifiedCopy18100400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7514565&GUID=A4ACBFC9-99E0-4522-A79B-3739AC118652"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203",
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by amending Chapter 9-200, entitled “Commercial Activities on Streets,” by revising certain provisions related to street vendors and sidewalk sales to prohibit the sale of fireworks by such vendors; all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Title 9 of The Philadelphia Code is amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-203. Street Vendors.\n\n* * *\n\n(7) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n{+(q) Sell any fireworks.+}\n\n* * *\n\n§ 9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(r) exhibit, display, offer for sale, sell or hold for sale any goods, wares or merchandise that have applied to the goods themselves and/or their labels, signs, prints, packages, wrappers, receptacles or associated advertisements any reproduction, counterfeit, copy or associated advertisement any reproduction, counterfeit, copy or colorable imitation of any name or mark, whether registered or unregistered, in a manner likely to cause confusion or mistake or to deceive as to the source or origin of such goods, wares or merchandise, within the meaning of the Pennsylvania Trademark Act, 54 Pa. C.S. § 1123, or any successor statutes or that consist of non-conforming recorded devices within the meaning of 18 Pa. C.S. § 4116 or any successor statutes. Any goods, wares or merchandise held in violation of this subsection shall be subject to immediate seizure by the Department, if a uniformed police officer is present, for the purpose of holding such goods, wares or merchandise as evidence for prosecution under 18 Pa. C.S. § 4116 or § 4119 or any related or successor statute. Such items shall be held by the Department pending a hearing, to be held within forty-eight (48) hours of any request by the owner of such items, to determine if said items were held in violation of this [subsection]. s{+ubsection;+}\n\n{+(s) sell any fireworks.+}\n\nSECTION 2. The provisions of this Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\nMatter added shown in {+italics;+}\n\nMatter deleted shown in [brackets].\n\nEnd",
+ "certified_version": "0",
+ "sha256": "247f8ccbe421c87565821a45da7fb74fd205d944576ede951ab93341da06454b"
+}

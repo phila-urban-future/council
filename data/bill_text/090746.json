@@ -1,0 +1,32 @@
+{
+ "file_number": "090746",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Section 9-208 of The Philadelphia Code, entitled \"Sidewalk Cafes,\" by providing that sidewalk cafes on Ninth Street, between Christian Street and Federal Street, may occupy spaces in which curb market carts may be located, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233934&GUID=01224539-0FBB-43EB-ABBA-62A3C4070489&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09074600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202114&GUID=F37E6723-4D5A-4920-BE63-E6F33A414E7F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-208"
+ ],
+ "sections_cited": [
+  "9-201"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-208 of The Philadelphia Code, entitled Sidewalk Cafes, by providing that sidewalk cafes on Ninth Street, between Christian Street and Federal Street, may occupy spaces in which curb market carts may be located, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 9-208 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§9-208. Sidewalk Cafes.\n\r\n\n* * *\n\r\n\n{+(11) Special Provisions Within the Italian Market.+}\n\r\n\n{+(a) A sidewalk cafe on Ninth Street, between Christian Street and Federal Street, may be located entirely or partially within an available space in which a curb market cart may be located under §9-201. Subsection 9-208(6)(h), which requires a sidewalk cafe to be at the same elevation as the sidewalk, shall not apply to such sidewalk cafes, but all other provisions of this Section shall apply.+}\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n3",
+ "certified_version": "",
+ "sha256": "e0616ece439c6e20661c06bedf204600afd4db30e0c0eebf8bea3556afac46d5"
+}

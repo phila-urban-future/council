@@ -1,0 +1,34 @@
+{
+ "file_number": "210867",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2021",
+ "title": "Amending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by amending the boundaries for Permit Parking District 19, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5198742&GUID=D1A2403A-A3C2-4D0C-BB52-3FB408D33E03&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21086700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9927548&GUID=F89A251C-D040-4EAE-A63E-993A268C2433"
+  },
+  {
+   "name": "CertifiedCopy21086700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10429716&GUID=85F49CD6-20D7-48A4-96C3-974506DF33FE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2703"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by amending the boundaries for Permit Parking District 19, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-2700 of The Philadelphia Code is amended to read as follows.\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICTS.\n\n* * *\n\n§12-2703. Designation of Permit Parking Districts.\n\n* * *\n\n(2) Permit parking districts enumerated.\n\n* * *\n\n(t) District 19 - {+The area bounded by the northside of Allegheny avenue on the south, the east side of Kensington avenue on the west, the southside of Frankford creek on the north, and Delaware avenue on the east.+} [The area bounded by Allegheny avenue on the south, Castor avenue on the north, Frankford avenue on the west, and the Delaware Expressway on the east.]\n\n* * *\n\nSECTION 2. Effective date. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "3fc055095d4d9ca835f689033647e434d872999f314888e9141da81167cfabc9"
+}

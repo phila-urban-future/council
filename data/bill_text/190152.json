@@ -1,0 +1,35 @@
+{
+ "file_number": "190152",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2020-2025 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3879561&GUID=6FD63197-C420-4528-B43F-69FE9C7DBAFE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "190152 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7288320&GUID=C2740A5F-E2A7-4136-96B3-5B827FF813EB"
+  },
+  {
+   "name": "CertifiedCopy19015201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7323776&GUID=6C8C6C4D-4782-4448-9AD2-02E10979D68B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo adopt a Capital Program for the six Fiscal Years 2020-2025 inclusive.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. A Capital Program for the six Fiscal Years 2020 to 2025, inclusive, totaling ten billion, eight hundred and fifty one million, three hundred and fifty eight thousand dollars ($10,851,358,000) in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ea5df2723fcc108995d7636595a4c2f64b7919ddf9ebefd6113eb0f6ba114a8d"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "180554",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/11/2018",
+ "title": "Amending Title 13 of The Philadelphia Code, entitled \"Water and Sewer,\" by amending Section 13-306, entitled \"Water Pipe Laid by Property Owners,\" and by amending Section 13-406, entitled \"Sewers Constructed by Property Owners,\" by revising certain provisions to allow for private water and sewer services to be constructed to serve units in planned communities and condominiums; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3514169&GUID=344F3085-620E-447E-AFF1-69A0D18C688F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18055401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6692491&GUID=018EC2A9-BD3A-4C6F-AE35-B0436ABD7BD5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "13-306",
+  "13-406"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 13 of The Philadelphia Code, entitled “Water and Sewer,” by amending Section 13-306, entitled “Water Pipe Laid by Property Owners,” and by amending Section 13-406, entitled “Sewers Constructed by Property Owners,” by revising certain provisions to allow for private water and sewer services to be constructed to serve units in planned communities and condominiums; all under certain terms and conditions.\n\nBody\n\nThe amended version of this legislative item will be available shortly.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4ffcb076f799747ebae6d39ce450ab0b1710eebc86ec5ec90161c53384d17010"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "170334",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/4/2017",
+ "title": "Amending Chapter 9-1100 of The Philadelphia Code, entitled \"Fair Practices Ordinance: Protections Against Unlawful Discrimination,\" by adding a provision authorizing the Commission on Human Relations to order a respondent to cease operations as a remedial measure, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3015924&GUID=041C7BF6-88E9-4266-B76E-9C2F25247A37&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17033400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5180514&GUID=CB8AF18A-A185-458C-99B1-8C3D46EB97DB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-1118"
+ ],
+ "sections_cited": [
+  "9-1105"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-1100 of The Philadelphia Code, entitled “Fair Practices Ordinance: Protections Against Unlawful Discrimination,” by adding a provision authorizing the Commission on Human Relations to order a respondent to cease operations as a remedial measure, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-1100 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-1100. FAIR PRACTICES ORDINANCE: PROTECTIONS AGAINST UNLAWFUL DISCRIMINATION.\n\n* * *\n\n§ 9-1118. Decision and Order.\n\n* * *\n\n{+(3) In addition to the remedies authorized in Sections 9-1105, 9-1107 and 9-1110 of this Chapter, and remedies for other violations of this Chapter, the Commission may, upon a finding that a respondent has engaged in severe or repeated violations without effective efforts to remediate the violations, order that the respondent cease its business operations in the City for a specified period of time.+}\n\n{+* * *+}\n\nSECTION 2. This ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8aa860887f899ac4c9cbeba7611dcd86c56e7e6115c5c04d30dae866add55da4"
+}

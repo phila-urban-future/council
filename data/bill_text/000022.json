@@ -1,0 +1,28 @@
+{
+ "file_number": "000022",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Naming the Tot Lot located at 177-185 West Price Street, The Rosalyn Freeman and Myrtle Scott Tot Lot.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224459&GUID=3477504E-E2B4-4CE1-915C-DF2897313FC2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00002200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199146&GUID=6E19CE05-5CC9-4FF8-B085-F8525C95815E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nNaming the Tot Lot located at 177-185 West Price Street, The Rosalyn Freeman and Myrtle Scott Tot Lot.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Tot Lot located at 177-185 West Price Street is hereby named The Rosalyn Freeman and Myrtle Scott Tot Lot.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "74afd3e0b54d425c2d2b7c2dccab6c633ff89a15f9e31fde6aa74e0fb78e3a94"
+}

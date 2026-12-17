@@ -1,0 +1,32 @@
+{
+ "file_number": "220383",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2022",
+ "title": "Establishing parking regulations in the vicinity of: S. 17th street and Carpenter street; S. 24th street and Christian street; League street and S. 23rd street; Carpenter street to S. 18th street; Naudain street to S. 21st street; Kimball street to S. 24th street; Webster street to S. 16th street; Montrose street to S. 18th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5641720&GUID=1A420D7E-E857-4BFB-913A-28592103FE14&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22038300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10879271&GUID=4240680F-BEDE-40C2-982C-C07E6576D061"
+  },
+  {
+   "name": "CertifiedCopy22038300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11497283&GUID=BC31AF01-AA36-4EBF-AAA5-47A18A621519"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: S. 17th street and Carpenter street; S. 24th street and Christian street; League street and S. 23rd street; Carpenter street to S. 18th street; Naudain street to S. 21st street; Kimball street to S. 24th street; Webster street to S. 16th street; Montrose street to S. 18th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday - Friday\n\nExcept RPP #1\n\nS. 17th street, both sides, Carpenter street to Washington avenue.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Saturday\n\nExcept RPP #1\n\nS. 24th street, both sides, Christian street to Carpenter street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #1\n\nLeague street, north side, S. 23rd street to S. 22nd street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #1\n\nCarpenter street, both sides, S. 18th street to S. 17th street\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 8:30 PM\n\nMonday - Sunday\n\nExcept RPP #1\n\nNaudain street, south side, S. 21st street to S. 22nd street\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00 AM- 12:30 AM\n\nMonday - Sunday\n\nExcept RPP #1\n\nKimball street, north side, S. 24th street to S. 25th street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 6:30 PM\n\nMonday - Friday\n\nExcept RPP #1\n\nWebster street, north side, S. 16th street, westbound, to dead end.\n\nSECTION 8. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #1\n\nMontrose street, north side, S. 18th street to S. 19th street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "32f85332a95de3e46b1d199b5fa4b03a2d76c738b94c86a79c4f9b872de530ff"
+}

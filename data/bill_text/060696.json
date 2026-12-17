@@ -1,0 +1,30 @@
+{
+ "file_number": "060696",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2006",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Section 22-1303, entitled \"Exemption from Attachment,\" to add AFSCME District Council 47 to the list of designated payees to whom a member may direct deductions from benefits payments, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230769&GUID=950F215E-A269-4E14-A3FE-7DAFAE47A4F9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06069600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196413&GUID=4C448F43-150E-47E8-87EF-376E1C1562B0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 22 of The Philadelphia Code, entitled \"Public Employees Retirement Code,\" by amending Section 22-1303, entitled \"Exemption from Attachment,\" to add AFSCME District Council 47 to the list of designated payees to whom a member may direct deductions from benefits payments, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 22 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 22. PUBLIC EMPLOYEES RETIREMENT CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 22-1300. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§22-1303. Exemption From Attachment.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nDesignated payees. The Director of Finance is authorized, when directed in writing by any member, survivor or beneficiary, to pay from that person's benefits, such sum or sums as that person may authorize to any designated payee or representative thereof among the following organizations:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(V) AFSCME District Council 47+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0df215164922741fe19ced1b5ac7284caae291b59d0529f8953f65f7753a4db5"
+}

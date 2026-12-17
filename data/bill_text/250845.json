@@ -1,0 +1,31 @@
+{
+ "file_number": "250845",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts,” by amending Section 14-530, entitled “Eighth District Overlay District,” and making related changes all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7697602&GUID=A1428A69-84A6-4C9C-8879-464411DA6F35&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25084500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14862291&GUID=5E4BDDDD-074C-4378-93D5-FBF11584842B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-500",
+  "14-530"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts,” by amending Section 14-530, entitled “Eighth District Overlay District,” and making related changes all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n14-530. /EDO, Eighth District Overlay District.\n\n* * *\n\n{+(4) Personal Care Home and Group Living uses are prohibited in RSD-1, RSD-2, RSD-3, RSA-1, RSA-2, RSA-3, RSA-4, RSA-5, RSA-6, AND RTA-1 districts.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a6effee50c081f3f19d2e89744ece44b685ea4966051765ba7075334d6759c25"
+}

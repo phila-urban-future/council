@@ -1,0 +1,36 @@
+{
+ "file_number": "070405-A",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "6/7/2007",
+ "title": "Approving the annual Program State and Budget for the expenditure of the Neighborhood Transformation Initiative (NTI) Bond Proceeds for Fiscal Year 2008.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231461&GUID=3F2FB179-EECF-42E1-A94D-B652FB873840&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Resolution No. 070405-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196276&GUID=E70F308B-EE6B-42A8-AB38-2A99BE84108C"
+  },
+  {
+   "name": "Signature070405-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196292&GUID=5C216857-38C3-4097-8D69-62328BFD24E0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 2,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\n[Title text goes here]\n\r\n\n\r\n\nBody\n\r\n\n[Body text goes here]",
+ "certified_version": "",
+ "sha256": "6e638227694c2713abeecce1fb01da14041a344d93c0c5a0cf793072353a5df6"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "070995",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2007",
+ "title": "Amending an Ordinance (Bill No. 060935) approved February 22, 2007, entitled \"Granting permission to Aruna Patel, owner and operator of the newsstand located on the northeast corner of Ninth and Chestnut Streets, to construct, use and maintain conduits for fiber optic facilities in, under and across the northeast corner of Ninth and Chestnut Streets, for the purpose of supplying telephone service to said newsstand,\" by deleting Section 5 it in its entirety.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232050&GUID=710AD13E-846D-4C0B-AE50-48F2CED4238D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07099500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199142&GUID=771CD2E8-90E3-4A75-A99A-7F2E81C8F762"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending an Ordinance (Bill No. 060935) approved February 22, 2007, entitled Granting permission to Aruna Patel, owner and operator of the newsstand located on the northeast corner of Ninth and Chestnut Streets, to construct, use and maintain conduits for fiber optic facilities in, under and across the northeast corner of Ninth and Chestnut Streets, for the purpose of supplying telephone service to said newsstand, by deleting Section 5 it in its entirety.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSECTION 1. Section 5 of an Ordinance (Bill No. 060935) approved February 22, 2007 is hereby deleted in its entirety.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a23d5463b5049cb391b662e72dc882bc5112e22e92734f75fb390214b497e9e8"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "140855",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/20/2014",
+ "title": "Amending Title 12, entitled \"Parking Regulations and Penalties,\" of The Philadelphia Code, by adding new rules and penalties for persons who offer for sale or sell, lease, reserve or facilitate the reserving of any parking space located on a street, roadway, cartway, or portion thereof, owned or controlled by the City of Philadelphia, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1988447&GUID=CFD74F74-B851-4325-8934-7A2798924E1C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14085501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3400615&GUID=2835FCBA-FCB0-4679-BA69-25401CD99646"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-1401",
+  "12-3101"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12, entitled Parking Regulations and Penalties, of The Philadelphia Code, by adding new rules and penalties for persons who offer for sale or sell, lease, reserve or facilitate the reserving of any parking space located on a street, roadway, cartway, or portion thereof, owned or controlled by the City of Philadelphia, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 is hereby amended as follows:\n\r\n\n\r\n\n§ 12-1401. Traffic Violation Notices; Parking Violation Notices.\n\r\n\n\r\n\n(1) A notice of violation of any provision of this Title (other than any provision relating to parking) may be issued by any police officer by handing such notice to the offender or affixing the notice securely in a prominent place on the vehicle. Notices of violation shall be serially numbered, and shall include the license number and type of vehicle, the date, time, place and nature of the violation, and a space which can be filled out by the driver of such vehicle in the event he waives hearing of and acknowledges commission of the violation charged.\n\r\n\n\r\n\n(2) The original and first copy of such notice of violation shall be transmitted to the Traffic Court, the second copy shall be retained by the Police Department, and the third copy shall be handed or mailed to the offender or affixed securely in a prominent place on the vehicle.\n\r\n\n\r\n\n(3) Such traffic violation notice forms shall be in the form prescribed and approved by the Chief Magistrate.\n\r\n\n\r\n\n(4) Parking violation notices {+and violation notices issued pursuant to § 12-3101+} shall be prepared, issued and transmitted in accordance with the provisions of Chapter 12-2800 of this Title.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 12-3100. SELLING, LEASING, OR RESERVING OF PARKING SPACES ON PUBLIC STREETS PROHIBITED.+}\n\r\n\n\r\n\n{+§ 12-3101. Prohibiting the Selling, Leasing, or Reserving of Public Parking Spaces.+}\n\r\n\n\r\n\n{+(1) No person or other entity, other than the City and its designees, shall sell, lease, or reserve any space located in any street, roadway or cartway, or portion thereof, under the control of the City.+}\n\r\n\n\r\n\n{+(2) No person or other entity, other than the City and its designees, shall assist or conspire with any person or entity to sell, lease or reserve of any space located in any street, roadway or cartway, or portion thereof, under the control of the City.+}\n\r\n\n\r\n\r\n\n{+Any violation of this Section is punishable by a $250.00 fine for each violation. Each sale, lease or reservation of any space, or offer to perform such, shall constitute a separate violation.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect in 60 days.\n\r\n\n\r\n\n______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e822d1e21c2b8aed59d72d8453cc37be1100980281381a213443eae0186b50be"
+}

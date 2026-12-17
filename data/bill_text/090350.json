@@ -1,0 +1,35 @@
+{
+ "file_number": "090350",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/21/2009",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-201, entitled \"City Depositories,\" by authorizing the City Treasurer to deposit funds in City National Bank, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233536&GUID=3BA986E7-A2A6-4235-B7D0-526BD817339C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09035001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198023&GUID=E50A3EF0-61D3-4096-894F-E82D4F6A0111"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by amending Section 19-201, entitled City Depositories, by authorizing the City Treasurer to deposit funds in City National Bank, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-201. City Depositories.\n\r\n\n\r\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(i)(.1) City National Bank (New Jersey)+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics indicate new matter added.+}\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4e5b3b22f7c769bd96171e394d5b14eb8feda0f4b69ec1f562b22c92f1258ff2"
+}

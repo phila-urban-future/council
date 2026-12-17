@@ -1,0 +1,34 @@
+{
+ "file_number": "260687",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/12/2026",
+ "title": "Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 65th Avenue, 3rd Street, Chelten Avenue, and 5th Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8216630&GUID=CB233CDD-2BC1-4F63-AC98-2C4F4829706E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26068700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15929982&GUID=19C4FFE9-9702-4B81-8B69-D3174AA96236"
+  },
+  {
+   "name": "CertifiedCopy26068700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16199231&GUID=559CDF32-E940-4DC9-8037-7960859D1DEB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 65th Avenue, 3rd Street, Chelten Avenue, and 5th Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by 65th Avenue, 3rd Street, Chelten Avenue, and 5th Street from the existing zoning designations indicated on Map “A,” set forth below, to the zoning designations indicated on Map “B,” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ebc0860a9708fa04af6215582fff84d48acda1bf7bcf3280c3b600017b087b94"
+}

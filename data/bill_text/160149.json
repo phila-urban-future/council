@@ -1,0 +1,34 @@
+{
+ "file_number": "160149",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Buttonwood Street, Broad Street, Callowhill Street, and 15th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2577789&GUID=597FD88C-C80E-4F7A-8B12-FCB625FC891C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "160149 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4279630&GUID=71E2251A-7E63-4C40-AC5F-72657CC7C646"
+  },
+  {
+   "name": "Bill No. 16014900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4279911&GUID=E4E78E00-F064-4C50-9386-00A193E94FC1"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Buttonwood Street, Broad Street, Callowhill Street, and 15th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Buttonwood Street, Broad Street, Callowhill Street, and 15th Street, from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0d12c943014c504beaabc6461e5b8f2d940030f4ee45b0c921722dcb070f047d"
+}

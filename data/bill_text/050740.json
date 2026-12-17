@@ -1,0 +1,35 @@
+{
+ "file_number": "050740",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2005",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by providing for a tax credit against real estate taxes for a member of the National Guard or a reserve component of the Armed Forces of the United States who is called to active duty outside the Commonwealth of Pennsylvania; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229568&GUID=C23BEE07-F0BC-4ADE-8053-C735576409EC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05074001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199561&GUID=8A370D32-06F2-4A5F-A726-57CCBBFB23B4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1309"
+ ],
+ "sections_cited": [
+  "19-1301"
+ ],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by providing for a tax credit against real estate taxes for a member of the National Guard or a reserve component of the Armed Forces of the United States who is called to active duty outside the Commonwealth of Pennsylvania; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n* * *\n\n{+§19-1309. Tax Credit for Reserve and National Guard Members Called to Active Duty.+}\n\n{+(1) Definitions.+}\n\n{+(a) Tax Year. The calendar year in which the real estate tax imposed by §19-1301 is due.+}\n\n{+(b) Base Year. The calendar year prior to the Tax Year.+}\n\n{+(2) A member of the National Guard or a member of a reserve component of the armed forces of the United States who is called to active duty outside the Commonwealth of Pennsylvania shall be entitled to a credit against the tax imposed by §19-1301, as follows:+}\n\n{+(a) The credit shall apply only with respect to property that is the principal residence of the person called to active duty;+}\n\n{+(b) For a given Tax Year, the credit shall equal the amount of tax due on the property, multiplied by a fraction equal to the number of days the person served on active duty outside the Commonwealth of Pennsylvania during the Base Year, divided by the number of days in the Base Year. If the person called to active duty owns the property as a tenant in common, the credit amount shall be reduced by multiplying such amount by the person’s fractional share of ownership of the property (there shall be no reduction of the credit amount if the person called to active duty owns the property as a joint tenant or as a tenant by the entireties).+}\n\n{+(c) The tax credit provided by this Section shall be effective for Tax Year 2007 and thereafter.+}\n\n{+(d) To receive the tax credit provided by this Section, a taxpayer must make application on a form to be provided by the Revenue Department, which shall by regulation provide for the type of documentary proof required to establish eligibility for the tax credit.+}\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "aace56e5777177060689caf3bc6e58cbb5e028d58f440116c8031eb22346c30c"
+}

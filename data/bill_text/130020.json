@@ -1,0 +1,28 @@
+{
+ "file_number": "130020",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/14/2013",
+ "title": "Establishing a parking regulation on Moore street, north side, 11th street to 12th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1279914&GUID=2C5B9AB0-660C-4D91-B545-F5A9EE843F06&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13002000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2406239&GUID=8C125C27-C5B6-4B36-8702-E3A396C6FDAF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Moore street, north side, 11th street to 12th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nExcept Sunday\n\r\n\nExcept RPP#24\n\r\n\n\r\n\nMoore street, north side, 11th street to 12th street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e68a0a65e59868d53384d6faae7de84cb1d6ce70cf31d9d7fad01c0386fb0027"
+}

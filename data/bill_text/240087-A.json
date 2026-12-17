@@ -1,0 +1,41 @@
+{
+ "file_number": "240087-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/16/2024",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses”, by adding a new section regulating the operation of establishments providing tax preparation services and providing for remedies, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6509936&GUID=3822F50D-46C1-4842-87F3-BAE19C88F651&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24008700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12660155&GUID=466CAA1F-146D-483D-BD4C-29194FFCC752"
+  },
+  {
+   "name": "Bill No. 24008701, As Amended on the Floor",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12952275&GUID=7F9B103F-9A2A-4789-8129-090A6899A511"
+  },
+  {
+   "name": "CertifiedCopy240087-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13022261&GUID=0955619E-07CC-4538-A89B-906E46C2E631"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-630"
+ ],
+ "sections_cited": [],
+ "n_additions": 16,
+ "n_deletions": 1,
+ "italic_runs": 30,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses”, by adding a new section regulating the operation of establishments providing tax preparation services and providing for remedies, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n§ 9-630. [Reserved] {+Tax Preparation Services.+}\n\n{+(1) Definitions.+}\n\n{+(a) Tax Preparation Services Provider. An individual or business involved in providing a service to consumers involving preparation of, federal, state, or City tax returns or related filings.+}\n\n{+(b) Consumer. An individual or couple filing taxes jointly or a business consisting of a self-employed person, but not including a business with one or more employees other than the business owner.+}\n\n{+(2) Authorization.+}\n\n{+(a) The Department of Revenue shall provide information on its publicly-available webpage, in a prominent location, concerning the availability of no cost tax preparation services provided by the City, Commonwealth, Federal Government, registered non-profit organizations and legal aid services.+}\n\n{+(3) Prohibited Conduct.+}\n\n{+(a) No Tax Preparation Services Provider shall provide service to a consumer unless:+}\n\n{+(.1) The Tax Preparation Service Provider has provided a listing of the cost of the services offered to the consumer and any additional fees that may be charged; and+}\n\n{+(.2) Such consumer has acknowledged receipt of such information by providing evidence of receipt, such as signing a copy of such document, or digitally certifying awareness of the cost of services; and+}\n\n{+(4) Remedies.+}\n\n{+a. The penalty for a violation of this Section shall be a fine of $500 for each offense.+}\n\n{+b. Any person aggrieved by a Tax Preparation Services Provider's violation of this Section 9-630 shall have a right of action against such Provider and may recover for each such violation:+}\n\n{+(.1) Actual damages;+}\n\n{+(.2) Reasonable attorney's fees and court costs;+}\n\n{+(.3) Such other relief, including injunctive relief, as the court may deem appropriate.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect November 1, 2024.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "dd30d244ccac9379e229bc2b7b1c80210b0e157695f31bc87886f4fd2cba3136"
+}

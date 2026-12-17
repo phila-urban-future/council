@@ -1,0 +1,28 @@
+{
+ "file_number": "150345",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Christian street, both sides, Broad street to 15th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2264581&GUID=8B638D0C-E602-4AC6-A0CD-AFEB00AA9A5E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15034500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3711841&GUID=F22FFEF8-08B7-4DDB-91FE-DDA0A35B3E35"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Christian street, both sides, Broad street to 15th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n7:00 A.M. to 10:00 P.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept #1\n\r\n\n\r\n\nChristian street, both sides, Broad street to 15th street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "05637305cc1f11c4168a215a3b1d8332645d09c16f803b00aa8375c4dffb40fa"
+}

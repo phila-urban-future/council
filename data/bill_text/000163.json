@@ -1,0 +1,32 @@
+{
+ "file_number": "000163",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 16 of the Philadelphia Code, entitled \"Public Property\" providing for prohibited naming of public property.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224600&GUID=1B5815B9-BE44-4CDB-AEF5-281FF352E908&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00016300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199160&GUID=BDE558E4-B835-480A-B5B4-C75AC136E187"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-601",
+  "16-602",
+  "16-603"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 24,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 16 of the Philadelphia Code, entitled Public Property providing for prohibited naming of public property.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 16 of the Philadelphia Code entitled Public Property is amended to read as follows:\n\r\n\n\r\n\nTITLE 16. PUBLIC PROPERTY\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 16-600 PROHIBITED USES+}\n\r\n\n\r\n\n{+§16-601. Legislative Findings+}\n\r\n\n\r\n\r\n\n{+It is in the interests of the citizens of Philadelphia, that the city maintains own and leases property for public use.+}\n\r\n\n{+It is against the public policy of the city that any building, street, or leased property be named after a person convicted of murder.+}\n\r\n\n\r\n\n\r\n\n{+§16-602. Definitions.+}\n\r\n\n\r\n\n{+As used in this Ordinance the following meanings shall apply:+}\n\r\n\n\r\n\r\n\n{+Convicted. Includes conviction by a plea of guilty or no contest, conviction after trial, and a finding of not guilty due to insanity or of guilty but mentally ill.+}\n\r\n\n\r\n\n\r\n\n{+§16-603. Prohibited Naming of Public Property+}\n\r\n\n\r\n\n{+(1) No publicly owned or operated property including, city streets, highways, buildings, recreational facilities or facilities leased by the city may be named after a person convicted of murder.+}\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "012f84dee649b8f844cb0509b2bae8f1e088942b0688d24be56b8e51615d143e"
+}

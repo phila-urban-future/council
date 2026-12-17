@@ -1,0 +1,28 @@
+{
+ "file_number": "170925",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Terminating a no parking regulation on Ivy Hill Road between Mansfield Avenue and Hazelwood Drive (northeast entrance), south side.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3197434&GUID=B53CC9C7-0A85-459B-8F9E-A8904A38BB6A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17092500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6225898&GUID=825F8497-B9D2-4955-AFD2-492678BA839A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTerminating a no parking regulation on Ivy Hill Road between Mansfield Avenue and Hazelwood Drive (northeast entrance), south side.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. The following parking regulations, currently in effect are hereby\n\nterminated:\n\nNO PARKING ANY TIME\n\nIvy Hill Road, between Mansfield Avenue and Hazelwood Drive (northeast entrance), south side.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "23df329ce92e6b52b8700922a39853e1c71c3f96bfc52cdccbf183fb5a665860"
+}

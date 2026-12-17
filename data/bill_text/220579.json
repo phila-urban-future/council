@@ -1,0 +1,32 @@
+{
+ "file_number": "220579",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2022",
+ "title": "Establishing a no truck parking regulation on both sides of Woodbine Avenue between 76th Street and 77th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5688757&GUID=ABB142C7-FA8E-475F-8F4E-947F77E0772B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22057900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10977293&GUID=FC93D9B1-486A-4D6C-9727-EF76C988D624"
+  },
+  {
+   "name": "CertifiedCopy22057900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11497424&GUID=757842FE-2486-49E0-84D7-D182CF5E4671"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Woodbine Avenue between 76th Street and 77th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: The following no truck parking regulation in hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of Woodbine Avenue between 76th Street and 77th Street.\n\nSECTION 2: This Ordinance will take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0e3449cfd723c113f0eeeeac087b9cdb9d13e29e9aa9be18fd08c28d2e17d514"
+}

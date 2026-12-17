@@ -1,0 +1,30 @@
+{
+ "file_number": "260388",
+ "type": "Bill",
+ "status": "IN COUNCIL",
+ "final_action": "",
+ "title": "Amending Chapter 19-2900 of The Philadelphia Code, entitled “Senior Citizen Low Income Special Tax Provisions,” to extend the tax provision to trusts that own property for the benefit of a natural person, all under certain conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7992201&GUID=F0DC3D81-B554-4D8A-8EBB-DD868BD83268&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26038800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15419579&GUID=9CCA9C22-964F-4B77-9975-77661BFDEBBF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2902"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 23,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2900 of The Philadelphia Code, entitled “Senior Citizen Low Income Special Tax Provisions,” to extend the tax provision to trusts that own property for the benefit of a natural person, all under certain conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2900 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2900. SENIOR CITIZEN LOW INCOME SPECIAL TAX PROVISIONS\n\n{+* * *+}\n\n§ 19-2902. Definitions.\n\nAs used in this Chapter:\n\n{+* * *+}\n\n(4) {+Senior Citizen.+} A taxpayer who is sixty-five years of age or over, or whose spouse, if a member of the household, is sixty-five years of age or over, during a calendar year in which real property taxes are due and payable; or is both (a) the surviving unmarried spouse of someone who was sixty-five years of age or over and (b) fifty years of age or over during a calendar year in which real estate taxes were due and payable.\n\n{+(a) In addition to the definition of subsection (4), a senior citizen also includes a trust that owns property for the benefit of a natural person, if it can be demonstrated that:+}\n\n{+(i) An immediate prior owner who is a natural person received the benefit in connection with the property.+}\n\n{+(ii) The property was directly transferred from the immediate prior owner to a trust existing for the benefit of that same natural person.+}\n\n{+(iii) The trust must be: (1) a valid trust under Pennsylvania law; (2) the beneficiary of the trust must be identifiable from the trust instrument; and (3) a copy of the trust instrument must be presented to the Department with the application for the benefit.+}\n\n{+(iv) The Department, at its discretion, may require any additional documentation needed in evaluating a benefit application under this section.+}\n\n{+* * *+}\n\nSECTION 2. Effective Date. This Ordinance shall take effect July 1, 2026.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ff462fbf0aa85aeaf07d372a62c8816fe34958de107a8d533fa138f38baa56af"
+}

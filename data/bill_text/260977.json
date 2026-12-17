@@ -1,0 +1,30 @@
+{
+ "file_number": "260977",
+ "type": "Bill",
+ "status": "IN COUNCIL",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to authorize additional parking violations subject to enforcement through a camera-based system, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8319067&GUID=49A563D0-3431-4C58-97B6-87C2519EC37D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26097700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16149231&GUID=A51C36AA-E449-408B-A47D-1767D7BB9F59"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-924"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to authorize additional parking violations subject to enforcement through a camera-based system, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\n§ 12-924. Camera-Based Parking Enforcement System.\n\n(1) The following violations of this Title 12 relating to prohibitions on stopping, standing, and parking vehicles, shall be enforceable through violation notices based on recorded images produced by a fixed or mobile camera-based parking enforcement system:\n\n(a) Subsection 12-913(1)(a)(.1) relating to double parking.\n\n* * *\n\n{+(h) Subsection 12-903(6) relating to designated street cleaning zones.+}\n\n{+(i) Subsection 12-913(1)(a)(.11) relating to designated bicycle lanes.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b5d05d024fb8d981d65a9664e9fb0863bb0b3ac6f5116cfd71c7fb93d7a98a04"
+}

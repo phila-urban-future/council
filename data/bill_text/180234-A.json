@@ -1,0 +1,38 @@
+{
+ "file_number": "180234-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2018",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by creating a new Chapter 21-2600, entitled \"Environmental Impact Statements,\" to provide for the preparation of such statements in connection with Council legislation; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3378545&GUID=211F6BE4-5DA6-4488-8DF3-B9BBFBAA9C8D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 180234-A02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6317902&GUID=66C76A17-E9FE-4490-AB46-ACE413C26CB6"
+  },
+  {
+   "name": "CertifiedCopy180234-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6625559&GUID=02985826-D198-4F12-9EA4-FEF74DBB3F2D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-2601"
+ ],
+ "sections_cited": [],
+ "n_additions": 15,
+ "n_deletions": 0,
+ "italic_runs": 25,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 21 of The Philadelphia Code, entitled “Miscellaneous,” by creating a new Chapter 21-2600, entitled “Environmental Impact Statements,” to provide for the preparation of such statements in connection with Council legislation; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 21. MISCELLANEOUS.\n\n* * *\n\n{+CHAPTER 21-2600. ADMINISTRATIVE ENVIRONMENTAL ASSESSMENTS.+}\n\n{+§ 21-2601. Requests for and Preparation of Administrative Environmental Assessments.+}\n\n{+(1) An Administrative Environmental Assessment shall be prepared for any pending ordinance upon the request of any member of City Council. Such a request shall be made to the Chief Clerk, who shall forward the bill to the Director of Sustainability.+}\n\n{+(2) The Director of Sustainability shall, with the assistance of other City officials such as the Director of Commerce and private industry as may be necessary, prepare and submit to the Clerk of Council an Administrative Environmental Assessment regarding the bill by the later of thirty (30) days from receipt of a bill forwarded pursuant to Section 21-2601(1) or the first committee hearing on the bill. The form of an Administrative Environmental Assessment shall be as set forth in the attached Exhibit \"A.\" The Director of Sustainability shall ensure that the Administrative Environmental Assessment is completed in a comprehensive manner unless the Director concludes that the legislation will have a negligible impact on the environment.+}\n\n{+(3) After the adoption of any amendment to such a bill, the Chief Clerk shall forward the amended bill to the Director of Sustainability, who shall provide an assessment in the same manner as she would with respect to the original bill.+}\n\n{+(4) Upon receipt of the Assessment, the Chief Clerk shall distribute it to all members of City Council and make it publicly available.+}\n\n{+(5) The lack of preparation of an Administrative Environmental Assessment requested pursuant to this section shall not preclude the final adoption of a bill.+}\n\n{+Exhibit “A”+}\n\n{+Philadelphia Administrative Environmental Assessment+}\n\n{+Date:+}\n\n{+Bill No.:+}\n\n{+Title:+}\n\n{+Prepared by:+}\n\n{+Section 1: Provide an analysis of the relationship of the proposed legislation to the long-term goals set forth in the Greenworks Philadelphia Plan, including, but not limited to, clean and efficient energy usage; quality natural resources; air and water quality; waste generation, including waste by volume and waste by weight; and Green House Gas emissions.+}\n\n{+Section 2: Provide a “No Action Alternative” analysis to identify the expected environmental impact if existing conditions were left as is with no action taken.+}\n\nEnd",
+ "certified_version": "",
+ "sha256": "89ab757c9494dc57fca8b7ef289b07f642fc68801c551338416d80e9bb4ba379"
+}

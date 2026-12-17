@@ -1,0 +1,33 @@
+{
+ "file_number": "000264",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 10-1200 of The Philadelphia Code, entitled \"Posting of Temporary Signs\" by adding a new section prohibiting the placement of any temporary sign that will cause damage upon removal or application and all stickers to any street light erected after January 1, 1995 on Broad street between Lombard street and Glenwood avenue, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224701&GUID=2B600EBB-D24F-4086-86A6-E967FB7AF77A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00026400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199168&GUID=A7F1A7E6-2CA9-4BAA-B4A0-001CB4047C39"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-1202"
+ ],
+ "sections_cited": [
+  "10-1200",
+  "10-501"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-1200 of The Philadelphia Code, entitled \"Posting of Temporary Signs\" by adding a new section prohibiting the placement of any temporary sign that will cause damage upon removal or application and all stickers to any street light erected after January 1, 1995 on Broad street between Lombard street and Glenwood avenue, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 10-1200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 10-1200. POSTING OF TEMPORARY SIGNS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§10-1202. Prohibited Conduct.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(5) The provisions of Section 10-501 of The Philadelphia Code notwithstanding, temporary signs may be erected on public property, excluding buildings and parks, provided that:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(f) No sticker may be placed on any street light installed after January 1, 1995.+}\n\r\n\n\r\n\n{+(g) No temporary sign may be placed on any street light installed after January 1, 1995 that will when removed or applied caused damage to said street light.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance will take effect immediately.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2544054dd14dbb36a50f779e3ae7982ebe959a7d9095647843018285572fb4a7"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "220736",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/2/2023",
+ "title": "Amending Section 21-1203 of The Philadelphia Code, entitled “Appointments to Citizens Police Oversight Commission,” by revising prohibited activities for Commissioners, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5848941&GUID=7032E5DD-543C-4507-9DDB-E049E56C61D1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22073600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11274319&GUID=AA0E81D8-4880-4947-9D35-444672CF7C90"
+  },
+  {
+   "name": "CertifiedCopy22073600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11776081&GUID=B45EB369-E184-4D3A-BD3B-D5AAC62201E0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1203"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 21-1203 of The Philadelphia Code, entitled “Appointments to Citizens Police Oversight Commission,” by revising prohibited activities for Commissioners, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 21-1203 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 21. MISCELLANEOUS\n\n* * *\n\nCHAPTER 21-1200. CITIZENS POLICE OVERSIGHT COMMISSION\n\n* * *\n\n§21-1203. Appointments to Citizens Police Oversight Commission.\n\n* * *\n\n(10) Prohibited Activities. Members of the Commission may not seek or hold a position as an appointed or elected public official within the Commonwealth. In addition to all other applicable ethics provisions of the Home Rule Charter and the Philadelphia Code, no member of the Commission shall make any financial contribution to any candidate for, or incumbent of, a political office of the [City or Commonwealth.] {+City.+}\n\n* * *\n\nEnd",
+ "certified_version": "0",
+ "sha256": "8797d04f1d6627651779ca7c04ebb880f05a3adacf5dfea5ab53fedaf504807c"
+}

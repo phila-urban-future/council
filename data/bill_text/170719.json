@@ -1,0 +1,35 @@
+{
+ "file_number": "170719",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2017",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by changing the rules for requesting the preparation of Fiscal Impact Statements and final adoption of bills; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3154743&GUID=7FA8B386-4BE7-4209-BF10-9F20EE3A3318&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17071901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5734324&GUID=AB041DA5-E87F-4E48-9199-884F518DA9CE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-2301"
+ ],
+ "sections_cited": [
+  "21-2303"
+ ],
+ "n_additions": 6,
+ "n_deletions": 2,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 21 of The Philadelphia Code, entitled “Miscellaneous,” by changing the rules for requesting the preparation of Fiscal Impact Statements and final adoption of bills; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 21. MISCELLANEOUS.\n\n* * *\n\nCHAPTER 21-2300. FISCAL IMPACT STATEMENTS.\n\n§ 21-2301. Availability of Fiscal Impact Statements.\n\n(1) A Fiscal Impact Statement shall be prepared for any pending ordinance, other than bills making an appropriation or amending such bills, upon the request of [the main sponsor of the bill or of no fewer than three (3) other City Council members] {+any member of City Council+}. Such a request shall be made to the Chief Clerk who, based upon the direction of the requester(s) of such Fiscal Impact Statement, shall forward the particular bill to the Director of Finance or the Controller for preparation of the Fiscal Impact Statement. {+The Fiscal Impact Statement shall be revised by the designated entity after the adoption of any amendment to the bill.+} Upon receipt of [the] {+a+} Fiscal Impact Statement, the Chief Clerk shall distribute it to all members of City Council and make it publicly available.\n\n(2) The lack of preparation of a Fiscal Impact Statement shall not preclude the {+final+} adoption of a bill.\n\n{+(3) The Chief Clerk shall send timely notices to the designated entity of the dates on which the bill will be considered by City Council. The designated entity shall deliver the Fiscal Impact Statement to the Chief Clerk and the requester pursuant to Section 21-2303. If the designated entity is unable to deliver a completed Fiscal Impact Statement in accordance with Section 21-2303, the designated entity shall deliver a full explanation of the reasons for the inability to comply with this section to the Chief Clerk and the requester prior to the due date of the Fiscal Impact Statement.+}\n\n____________________________\n\nExplanation:\n\n[Brackets] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d9921567a45470ab862a81e9b955b3f59a5db43e5e25507258c0ba104927ae7d"
+}

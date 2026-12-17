@@ -1,0 +1,37 @@
+{
+ "file_number": "220360",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/9/2022",
+ "title": "Amending Chapter 20-600 of The Philadelphia Code (“Standards of Conduct and Ethics”) by revising and extending the prohibition on retaliation and adding protections against interference with Board of Ethics proceedings, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5570928&GUID=6F1FA34C-9B39-4E22-B3BD-921474C9513A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 22036001, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10914600&GUID=9282C887-DC00-4B69-A2A0-BB502D81E774"
+  },
+  {
+   "name": "CertifiedCopy22036001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11017515&GUID=25ABE16A-D594-4D7C-9366-CF0C41CE653C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-606"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 7,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 20-600 of The Philadelphia Code (“Standards of Conduct and Ethics”) by revising and extending the prohibition on retaliation and adding protections against interference with Board of Ethics proceedings, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 20-600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 20-600. STANDARDS OF CONDUCT AND ETHICS\n\n* * *\n\n§ 20-606. Board of Ethics.\n\n(1) Powers and Duties.\n\n* * *\n\n(j) Retaliation {+and Interference+} Prohibited. No [officer or employee] {+person+} shall discharge, [or] change the official rank, grade or compensation, [or] deny a [promotion] {+promotion,+} or threaten [to do so of an officer or employee] {+any of these actions, or in any other manner discriminate or retaliate against another person+} for filing a complaint [with] {+with, requesting advice from,+} or providing information to the Board, or for [testifying] {+otherwise participating+} in any Board proceeding. {+No person shall interfere with or obstruct any Board inquiry, investigation, hearing, or other proceeding, nor shall any person interfere with or obstruct any other person from participating in any Board inquiry, investigation, hearing, or other proceeding.+}\n\n* * *\n\nEnd",
+ "certified_version": "1",
+ "sha256": "ae5e5427c05af4834349e5ad934c042b77410472f13bb9a4bfe50710de794ae8"
+}

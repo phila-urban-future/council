@@ -1,0 +1,35 @@
+{
+ "file_number": "110081",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/26/2011",
+ "title": "Amending Chapter 9-200 of The Philadelphia Code, entitled \"Commercial Activities on Streets,\" by amending Section 9-203, entitled \"Street Vendors,\" and Section 9-205, entitled \"Sidewalk Sales,\" by prohibiting street vending and sidewalk sales within the area bounded by and including both sides of E. Tioga Street, Kensington Avenue, E. Ontario Street, Potter Street, \"I\" Street, E. Westmoreland Street, \"F\" Street, Kensington Avenue, E. Monmouth Street, and Emerald Street, providing for certain exceptions and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235117&GUID=BC0A20D0-4622-4D18-B410-D96CF5295EA0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11008101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202058&GUID=F6E107E8-817C-448D-B8EF-65149BB47C35"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [
+  "9-203"
+ ],
+ "n_additions": 2,
+ "n_deletions": 7,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Helv;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-200 of The Philadelphia Code, entitled Commercial Activities on Streets,\" by amending Section 9-203, entitled Street Vendors, and Section 9-205, entitled Sidewalk Sales, by prohibiting street vending and sidewalk sales within the area bounded by and including both sides of E. Tioga Street, Kensington Avenue, E. Ontario Street, Potter Street, \"I\" Street, E. Westmoreland Street, \"F\" Street, Kensington Avenue, E. Monmouth Street, and Emerald Street, providing for certain exceptions and making certain technical changes, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.20) [ East side of Kensington avenue, between Allegheny avenue and Hilton street;] {+Within the area bounded by and including both sides of E. Tioga street, Kensington avenue, E. Ontario street, Potter street, \"I\" street, E. Westmoreland street, \"F\" street, Kensington avenue, E. Monmouth street, and Emerald street, except that sidewalk sales shall be permitted, by the owner or tenant of a building, on the sidewalk immediately adjacent to such building, up to a distance of three (3) feet from the building line, provided such sales are accessory to the business conducted by the owner or tenant in the abutting building and a free and clear distance of at least six (6) feet is maintained for pedestrian travel. Such building owners or their tenants shall comply with all provisions of Section 9-205, including but not limited to, the license requirements of subsection (3);+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(.27) East and west sides of Kensington avenue, between Orleans street and the south side of Allegheny avenue;]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(.49) Allegheny avenue, both sides between Jasper street and \"G\" street except that sidewalk sales shall be permitted on the north side of Allegheny avenue from a point between Kensington avenue and a point fifty feet east of the east curb of Kensington avenue;]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(54) East and west sides of the 3200 and 3300 block of Kensington avenue;]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(.80) The east side of Kensington avenue between Orleans street and Clearfield street;\n\r\n\n\r\n\n(.81) The south side of Clearfield street between Kensington avenue and Ruth street;]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(.197) North side of Clearfield street between Kensington avenue and Ruth street;]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(.290) 800 block and 1800 block of East Allegheny avenue;\n\r\n\n\r\n\n(.291) 3200 block of \"H\" street;]\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. The provisions of Section 9-205 shall be renumbered to reflect the deletions of certain subsections.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "384cc5fe61715b093fb5507af7286e683e2e1b31fccfb6c6bd0bf987440753f6"
+}

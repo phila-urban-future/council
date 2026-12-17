@@ -1,0 +1,28 @@
+{
+ "file_number": "130006",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Christian street, both sides, 18th street to 19th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1275114&GUID=4147DC7D-B8B1-4B89-987F-A93AD2EF6B10&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13000600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2344719&GUID=6D168586-955E-4F14-B3F2-AAF9781C1FD9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Christian street, both sides, 18th street to 19th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\nExcept Sunday\n\r\n\nExcept #1\n\r\n\n\r\n\nChristian street, both sides, 18th street to 19th street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cfb75becab7c3efc9ad24b8b2646549a64b6b243f6a0b36298328b58813cf8f2"
+}

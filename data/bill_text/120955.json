@@ -1,0 +1,31 @@
+{
+ "file_number": "120955",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2012",
+ "title": "Amending Chapter 19-2400 of The Philadelphia Code, entitled \"Hotel Room Rental Tax,\" by increasing the rate at which the Hospitality Promotion Tax is imposed and providing for terms for the deposit and distribution of the revenues from such additional tax, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1242643&GUID=CA41ECCD-E813-47DE-AB46-F67D3637AFBF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12095500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2306919&GUID=341AA25B-685B-4F84-AC06-F5035BEB45BD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2402",
+  "19-2403"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 1,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2400 of The Philadelphia Code, entitled Hotel Room Rental Tax, by increasing the rate at which the Hospitality Promotion Tax is imposed and providing for terms for the deposit and distribution of the revenues from such additional tax, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Chapter 19-2400 of The Philadelphia Code is amended to read as follows:\n\r\n\nCHAPTER 19-2400. HOTEL ROOM RENTAL TAX.\n\r\n\n* * *\n\r\n\n§19-2402.2. Imposition and Rate of Hospitality Promotion Tax.\n\r\n\n(1) There is hereby imposed, in addition to the tax imposed by the preceding Sections 19-2402 and 19-2402.1 and notwithstanding any maximum rate of tax set forth therein, an excise tax of one and two-tenths percent (1.2%) on the consideration received by each operator of a hotel within the City from each transaction of renting a room or rooms to accommodate transients. [The tax shall be collected by the operator from the patron of the room and paid over to the City pursuant to Sections 19-2403 and 19-2405 and shall be known as the Philadelphia Hospitality Promotion Tax.]\n\r\n\n{+(2) There is hereby imposed, in addition to the tax imposed by the preceding Sections 19-2402 and 19-2402.1 and subsection (1) hereof and notwithstanding any maximum rate of tax set forth therein, an excise tax of three-tenths percent (0.3%) on the consideration received by each operator of a hotel within the City from each transaction of renting a room or rooms to accommodate transients.+}\n\r\n\n{+(3) The taxes imposed pursuant to this Section shall be collected by the operator from the patron of the room and paid over to the City pursuant to Sections 19-2403 and 19-2405 and shall collectively be known as the Philadelphia Hospitality Promotion Tax.+}\n\r\n\n§ 19-2403. Deposit and Distribution of Tax Revenues.\n\r\n\n* * *\n\r\n\n(4) With respect to the revenues received pursuant to Section 19-2402.2{+(1)+}, relating to Imposition and Rate of Hospitality Promotion Tax:\n\r\n\n* * *\n\r\n\n{+(5) With respect to the revenues received pursuant to Section 19-2402.2(2), relating to Imposition and Rate of Hospitality Promotion Tax:+}\n\r\n\n{+(a) There shall be deposited in a special fund, established pursuant to subsection (1), for the use of the Marketing and Tourism Agencies (as defined in subsection (3)), one hundred percent (100%) of all revenues receied from taxes imposed pursuant to this Section.+}\n\r\n\n{+(b) All amounts deposited for the use of the Marketing and Tourism Agencies shall be divided equally between the Regional attractions marketing agency and the Tourist promotion agency.+}\n\r\n\n* * *\n\r\n\nSECTION 2. This Ordinance shall take effect July 1, 2013.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2\n\r\n\nPHILADELPHIA\\6818505\\2",
+ "certified_version": "",
+ "sha256": "bb029603bd189b91c5a7fd41e241fac9a60ad09acc5ce08da6ef3e097c1b2363"
+}

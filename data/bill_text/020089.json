@@ -1,0 +1,30 @@
+{
+ "file_number": "020089",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 22 of The Philadelphia Code, entitled \"City of Philadelphia Public Employees Retirement Code,\" by amending Chapter 22-1300 entitled \"Miscellaneous,\" by providing that upon authorization of a member, the Director of Finance may pay sums from that member's benefits to long term health care organizations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226105&GUID=33DCDD17-6DF9-4F38-B2BF-83678EDF88DC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02008900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199280&GUID=3E57A433-4942-4A9F-9D4E-98D1BECBC715"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 22 of The Philadelphia Code, entitled “City of Philadelphia Public Employees Retirement Code,” by amending Chapter 22-1300 entitled “Miscellaneous,” by providing that upon authorization of a member, the Director of Finance may pay sums from that member’s benefits to long term health care organizations, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 22 of The Philadelphia Code, entitled “City of Philadelphia Public Employees Retirement Code,” is amended to read as follows:\n\nTITLE 22. CITY OF PHILADELPHIA PUBLIC EMPLOYEES RETIREMENT CODE\n\n* * *\n\nCHAPTER 22-1300. MISCELLANEOUS\n\n* * *\n\n§22-1303. Exemption From Attachment.\n\n* * *\n\n(2) Designated payees. The Director of Finance is authorized, when directed in writing by any member, survivor or beneficiary, to pay from that person’s benefits, such sum or sums as that person may authorize to any designated payee or representative thereof among the following organizations:\n\n(a) Associated Hospital Service of Philadelphia (Blue Cross and Blue Shield)\n\n(b) Internal Revenue Service\n\n(c) Municipal Workers’ Union - District Council 33\n\n(d) Philadelphia City Employees’ Federal Credit Union\n\n(e) Philadelphia Lodge No. 5, Fraternal Order of Police\n\n(f) Police Beneficiary Association of Philadelphia\n\n(g) Policemen, Firemen and Park Guard Federal Credit Union\n\n(h) Police and Firemen’s Medical Association\n\n(i) City Fire Fighters Association\n\n(j) Philadelphia Fire Department Relief Association\n\n(k) Philadelphia Police Widow’s Pension Fund\n\n(l) The Guardian Civic League, Inc.\n\n(m) District Council 33 Health and Welfare Fund\n\n(n) Health Maintenance Organizations\n\n(o) The Golden Age Club\n\n(p) APTA 47 Health and Welfare\n\n(q) Custodes Pacis Lodge No. 2085\n\n(r) Philadelphia Emerald Society\n\n(s) Law Enforcement Health Benefits\n\n(t) Retired Fire Fighters’ Association of Philadelphia\n\n(u) German American Police Association\n\n{+(v) Long Term Health Care Organizations+}\n\n* * *\n\nSECTION 2. This Section shall take place immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2ee38813b60f5bdb185eeba1d2baedcb6ecdd23e3fd527f86463528ee1e19819"
+}

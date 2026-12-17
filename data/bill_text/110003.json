@@ -1,0 +1,35 @@
+{
+ "file_number": "110003",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 22-310 of The Philadelphia Code, entitled \"Deferred Retirement Option Plan (DROP),\" by permitting employees who enroll in DROP to withdraw from DROP if they have not yet separated from active service with the City, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235039&GUID=F0E8ED44-8660-4020-B7A0-438D8131963A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11000300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201704&GUID=1B3CE528-F57C-4464-9DB9-7F01D66E86FC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [
+  "22-204",
+  "22-803",
+  "22-806",
+  "22-807"
+ ],
+ "n_additions": 8,
+ "n_deletions": 2,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 22-310 of The Philadelphia Code, entitled Deferred Retirement Option Plan (DROP), by permitting employees who enroll in DROP to withdraw from DROP if they have not yet separated from active service with the City, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 22-310 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§22-310. Deferred Retirement Option Plan (DROP).\n\r\n\n* * *\n\r\n\n(5) Benefit Requirements and Calculation.\n\r\n\n* * *\n\r\n\n(g) Re-hire. [There] {+Except as provided in subsection (6), there+} is no return to regular employment from a DROP. Once entering the DROP, the employee is in the DROP until separation from City service {+(except as provided in subsection (6))+}, at which point the member is retired. A retiree may be re-hired by the City, subject to the provisions of this Title (see Section 22-204), but no former DROP participant who is rehired by the City may be eligible to again participate in the DROP. A rehired retiree who had not been a former DROP participant may be eligible to enter the DROP if the employee otherwise meets the eligibility requirements of subsection 22-310(4). In such a case, the retirement benefit for purposes of credits to the DROP account shall be determined by reference to Section 22-204 of this Title.\n\r\n\n{+(6) Withdrawal from DROP.+}\n\r\n\n{+(a) A DROP participant who has not yet separated from active service may withdraw from DROP and return to regular service by executing a DROP withdrawal agreement in such form as the Board requires, under the following terms and conditions:+}\n\r\n\n{+(i) An employee who withdraws from DROP shall not be entitled to any amount, including interest, that has been credited to such employee's DROP account.+}\n\r\n\n{+(ii) The pension rights, benefits and obligations of an employee who withdraws from DROP shall be determined as if the employee had never enrolled in DROP.+}\n\r\n\n{+(iii) An employee who withdraws from DROP must pay to the Board an amount calculated as if the employee were purchasing the amount of time the employee participated in DROP under the provisions of §22-803, including interest calculated under §22-807. The employee may choose to pay such amount under the installment payment provisions of §22-806.+}\n\r\n\n[(6)] {+(7)+} Regulations. The Board shall, by regulation, provide for additional details of implementation and interpretation of this Section.\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "c4c8067ff941aad1c90dfe1c91efb58d75460bfdf5a94d6a4f52166421b2b3c7"
+}

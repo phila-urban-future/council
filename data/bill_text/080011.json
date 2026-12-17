@@ -1,0 +1,30 @@
+{
+ "file_number": "080011",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Subcode \"PM\" of Title 4 of The Philadelphia Code, entitled \"The Philadelphia Property Maintenance Code,\" by amending Section PM-303.0, entitled \"General Property and Structural Maintenance,\" to require the posting in occupied premises of certain information regarding the person or business responsible for the maintenance and management of the building, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232224&GUID=D7759F12-9403-4111-850B-823D8053749E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08001100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196916&GUID=BCFB53EF-55AC-47FA-B3CA-475AA95AB79D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "PM-303"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subcode PM of Title 4 of The Philadelphia Code, entitled The Philadelphia Property Maintenance Code, by amending Section PM-303.0, entitled General Property and Structural Maintenance, to require the posting in occupied premises of certain information regarding the person or business responsible for the maintenance and management of the building, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Section PM-303.0 of Subcode PM of Title 4 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING\n\r\n\nCONSTRUCTION AND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE \"PM\"\n\r\n\n(THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 3\n\r\n\nGENERAL PROPERTY AND STRUCTURAL MAINTENANCE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION PM-303.0 INTERIOR AREAS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+PM-303.6 Posting of Information Regarding Responsibility for Property Maintenance. The owner of every occupied premises shall maintain in a conspicuous place in either the main public area of the premises or other prominent location a posting at least six by eight (6 x 8) inches in size, setting forth:+}\n\r\n\n\r\n\r\n\n{+The name, address and telephone number of the person(s) or business+}\n\r\n\n\r\n\n{+responsible for the maintenance and management of the building;+}\n\r\n\n\r\n\n{+2. The name, address and telephone number of any resident superintendent of the building.+}\n\r\n\n\r\n\n{+Exception: If the building is a one- or two-family dwelling, such notice need not be posted if the owner has furnished any tenants in the building with the information otherwise required to be posted.+}\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9e2e53c54d9d15d1a9058098e67de0d9489d1470b72899309f6571eac1ed9f68"
+}

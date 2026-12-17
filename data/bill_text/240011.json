@@ -1,0 +1,32 @@
+{
+ "file_number": "240011",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2024",
+ "title": "Establishing parking regulations in the vicinity of: Pechin street and Green lane and Markle street; Umbria street and Lemonte street; Manayunk avenue to Hermit street; Seville street and Terrace street; Salaignac street and Pechin street; Rector street and Pechin street; Fountain street and Smick street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6496726&GUID=6CD2BAE4-33A2-42CF-8941-7C564A97BEF1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24001100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12628139&GUID=92B98F6A-346C-437E-A6CD-210D4E53B28C"
+  },
+  {
+   "name": "CertifiedCopy24001100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12877177&GUID=A1342CA9-DCE2-4812-8546-F7EEDBB6651F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Pechin street and Green lane and Markle street; Umbria street and Lemonte street; Manayunk avenue to Hermit street; Seville street and Terrace street; Salaignac street and Pechin street; Rector street and Pechin street; Fountain street and Smick street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n6:00 PM - 6:00 AM\n\nMonday - Sunday\n\nExcept RPP #15\n\nPechin street, west side, Green lane to Lyceum avenue\n\nSection 2. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #15\n\nPechin street, both sides, Markle street to Seville street\n\nSection 3. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n6:00 PM - 6:00 AM\n\nMonday - Sunday\n\nExcept RPP #15\n\nUmbria street, west side, Lemonte street to Fountain street\n\nSection 4. The following parking regulation is hereby established.\n\nOne-Hour Parking\n\n4:00 PM - 9:00 AM\n\nMonday - Sunday\n\nExcept RPP #15\n\nManayunk avenue, east side, Hermit street to Seville street\n\nSection 5. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n4:00 PM - 9:00 AM\n\nMonday - Sunday\n\nExcept RPP #15\n\nSeville street, both sides, Terrace street to Cresson street\n\nSection 6. The following parking regulation is hereby established.\n\nThree-Hour Parking\n\n4:00 PM - 8:00 AM\n\nMonday - Sunday\n\nExcept RPP #15\n\nSalaignac street, both sides, Pechin street to Manayunk avenue\n\nSection 7. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n4:00 PM - 8:00 AM\n\nMonday - Sunday\n\nExcept RPP #15\n\nRector street, both sides, Pechin street to Manayunk avenue\n\nSection 8. The following parking regulation is hereby established.\n\nTwo-Hour Parking\n\n6:00 PM - 8:00 AM\n\nMonday - Sunday\n\nExcept RPP #15\n\nFountain street, west side, Smick street to Umbria street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b6d67e7dec55844854a544ac1350489d510dd45360ffc4708b70b41977fb43ae"
+}

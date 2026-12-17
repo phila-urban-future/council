@@ -1,0 +1,36 @@
+{
+ "file_number": "110392",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" to provide for abatement of all or a portion of fees for certain licenses and permits for new small business enterprises, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235428&GUID=B510670F-2897-4217-BD46-DDAC4A5D5122&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11039200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201993&GUID=A26B6E21-95FE-4780-A9FC-BF5DF38BF633"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-102"
+ ],
+ "sections_cited": [
+  "10-722",
+  "17-1501",
+  "19-2602",
+  "6-301",
+  "9-602"
+ ],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, to provide for abatement of all or a portion of fees for certain licenses and permits for new small business enterprises, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\nCHAPTER 9-100. GENERAL PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-102. Licenses and Permits.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(10) Notwithstanding any provision of this Code to the contrary, the annual fee for the following licenses and permits shall be reduced by _________ percent for the first three years that a Small Business Enterprise as defined under Section 17-1501(9) conducts operations from a physical location in the City:+}\n\r\n\n\r\n\n{+(a) Business privilege license. See § 19-2602(2)(b).+}\n\r\n\n\r\n\n{+(b) Outdoor advertising license. See § 9-602(4)(c).+}\n\r\n\n\r\n\n{+(c) Dumpster license. See § 10-722(3)(d).+}\n\r\n\n\r\n\n{+(d) Food establishment license. See § 6-301(4).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect January 1, 2012.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0d2b52fbb5a5e56e0b1a72eb7173d105c19b568a2e5f38806875af005e7d3523"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "060624",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Parkside Avenue, 48th Street, Jefferson Street, and 49th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230697&GUID=1321D0B0-5204-49A9-AD17-CD11EA854AD4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06062400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195495&GUID=294FB998-422E-44E6-9FEE-3B23C0012AD4"
+  },
+  {
+   "name": "Bill No. 06062400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195496&GUID=C81EC063-2046-4DF8-8863-92E0914B86D4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: New Century Schoolbook;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Parkside Avenue, 48th Street, Jefferson Street, and 49th Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Parkside Avenue, 48th Street, Jefferson Street, and 49th Street from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6d9822af9f3d23e22be44e361ed845015ffc7a9c67a549396c79ad29070daba7"
+}

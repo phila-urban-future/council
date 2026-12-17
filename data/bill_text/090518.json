@@ -1,0 +1,28 @@
+{
+ "file_number": "090518",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/29/2009",
+ "title": "Authorizing the construction of a water main and appurtenant work required to provide public water service, in a portion of Millman Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233704&GUID=DD5B7097-4D67-437A-BA73-399D3FEF2A3A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09051800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200678&GUID=75FDE935-9D4F-451D-AEF8-53D47DC07E6D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nCity of Philadelphia\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+BILL NO. 020579 continued+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nTitle\n\r\n\nAuthorizing the construction of a water main and appurtenant work required to provide public water service, in a portion of Millman Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of a water main and appurtenant work, in accordance with Chapter 13-300 of The Philadelphia Code, required to provide public water service, in the following location:\n\r\n\n\r\n\n8220 Millman Street.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+City of Philadelphia+}\n\r\n\n- 2 -",
+ "certified_version": "",
+ "sha256": "b6d6f0ba47f21f6f1ca93f6a5892482c79eba6b69bcacda2624b6fd1c44d140d"
+}

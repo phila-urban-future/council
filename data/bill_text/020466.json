@@ -1,0 +1,28 @@
+{
+ "file_number": "020466",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Establishing a parking regulation on Rosewood street, east side, Porter street to Shunk street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226482&GUID=6E6328D6-EA28-4B01-AC0D-3D18C93DC5DA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02046600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198768&GUID=0EB0D12C-9E67-4776-B2F6-B884E783657C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Rosewood street, east side, Porter street to Shunk street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nRosewood street, east side, Porter street to Shunk street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0ccc25dcb509e17ff77d353afda5a6a0ce1b6c64836098da4cd6cec8c773cf50"
+}

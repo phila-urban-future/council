@@ -1,0 +1,43 @@
+{
+ "file_number": "250707",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/20/2025",
+ "title": "Amending Chapter 19-4400 of The Philadelphia Code, entitled “Development Impact Tax,” to clarify the exemption for rental housing projects, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7658531&GUID=C710DA1B-F496-4C6A-84B3-69744FAF6011&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25070700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14863739&GUID=8AC207B8-B1F6-4230-9C17-99A573534D1D"
+  },
+  {
+   "name": "Bill No. 25070701, As Amended in Committee",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14959754&GUID=FD162069-C293-4CB7-9ED8-C540D094EE1D"
+  },
+  {
+   "name": "CertifiedCopy25070701",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15009593&GUID=AC59B155-7237-40AE-ADC6-E91280265C24"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-4401"
+ ],
+ "sections_cited": [
+  "14-702"
+ ],
+ "n_additions": 5,
+ "n_deletions": 3,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-4400 of The Philadelphia Code, entitled “Development Impact Tax,” to clarify the exemption for rental housing projects, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-4400. DEVELOPMENT IMPACT TAX\n\n§ 19-4401. Imposition of Tax.\n\n* * *\n\n(3) Exemptions. No tax required by this Chapter shall be imposed upon the following improvements:\n\n* * *\n\n(d) Improvements that the Department of Planning has certified are either:\n\n(.1) made in connection with a rental-housing project funded in whole or part by a loan or grant from the City, which project will be bound by either a restrictive covenant or a regulatory or other agreement with the City that {+provides+} [requires that] that all units must [satisfy] {+meet+} the [standards for] {+definition of+} Moderate Income rental housing set forth in Section 14-702(7){+(a)(.1)(.a)+} of the Code; or\n\n* * *\n\nSECTION 2. Section 1 of this Ordinance shall be retroactive to July 1, 2025.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "44ae06feddb881927bbbfa1c0fdff3c6c01c073def2b027a7b0ec57edb5775c8"
+}

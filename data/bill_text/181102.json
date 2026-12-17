@@ -1,0 +1,32 @@
+{
+ "file_number": "181102",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/28/2019",
+ "title": "Establishing a no motor home parking regulation on the 5300 block of Woodbine Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3780764&GUID=64EEA78D-198B-4211-9CD4-F22AA2032191&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18110200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6904554&GUID=5B0FAC1F-1684-40AD-AE93-A229D0945419"
+  },
+  {
+   "name": "CertifiedCopy18110200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7179505&GUID=1FFF0418-9803-4E47-960C-89F4DE2E135A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no motor home parking regulation on the 5300 block of Woodbine Avenue, both sides.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no motor home parking regulation is hereby established:\n\nNO MOTOR HOME PARKING IN THIS STREET\n\n5300 block of Woodbine Avenue, both sides.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "e8706e16696c811caab046cdef8fdace0212a848d712c71364c94b129332eef7"
+}

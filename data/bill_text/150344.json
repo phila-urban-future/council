@@ -1,0 +1,28 @@
+{
+ "file_number": "150344",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Catharine street, north side, 20th street to 21st street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2264580&GUID=43B520B9-349A-40C0-BF23-C132275DEB3F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15034400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3711834&GUID=420CFA30-8E5C-4EAA-B401-E8EB7CC37FF7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Catharine street, north side, 20th street to 21st street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\n\r\n\nCatharine street, north side, 20th street to 21st street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4076df45e4c6b540a0b2aadae417b76450e77f33f25c3dbdc582c833df666fe7"
+}

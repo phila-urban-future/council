@@ -1,0 +1,30 @@
+{
+ "file_number": "130462",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/20/2013",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by amending the permissible locations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1433020&GUID=AF69CDD1-4FFA-40DC-8763-F35B15DAEBE2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13046200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2566117&GUID=7105063B-CA2B-46D9-910B-E40D2D332C30"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by amending the permissible locations, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Permissible Locations. Farmers' Markets at the following locations shall be permitted:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(n) The sidewalk and adjoining curb lane of the east side of South Broad Street between South Street and [Rodman] {+Kater+} Street.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(z) The sidewalk of the median of the 400 block of South 2nd Street, also known as Headhouse Square[.]{+, and the north bound travel lane of South 2nd Street between Lombard Street and Pine Street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(ww) The sidewalk and adjoining curb lane of the east side of North Third Street from Poplar Street to Wildey Street.+}\n\r\n\n\r\n\n__________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "2baf50342fbed35c49226218411b86dce96769bf6666d2a51384b0ff1fea7a94"
+}

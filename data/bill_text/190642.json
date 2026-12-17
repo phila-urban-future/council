@@ -1,0 +1,32 @@
+{
+ "file_number": "190642",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2019",
+ "title": "Establishing parking regulations in the vicinity of: Cedar avenue and S. 46th street; S. 44th street between Walnut street and Baltimore avenue; Osage avenue between S. 42nd street and S. 53nd Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133855&GUID=EC75131F-8AB6-4B66-8C4F-53F37859B062&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19064200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712146&GUID=1532D66C-3AC9-4F85-ABC0-77AE88FCBD93"
+  },
+  {
+   "name": "CertifiedCopy19064200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7827804&GUID=8E0C666F-0D06-41BB-82BF-2038D89C6117"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Cedar avenue and S. 46th street; S. 44th street between Walnut street and Baltimore avenue; Osage avenue between S. 42nd street and S. 53nd Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Friday\n\nExcept RPP# 2\n\nCedar avenue, both sides, S. 46th street to S. 47th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 12:00 AM\n\nMonday - Friday\n\nExcept RPP #2\n\nS. 44th street, both sides, Walnut street to Locust street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP#2\n\nS. 44th street, both sides, Larchwood street to Baltimore avenue\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 10:00 PM\n\nMonday - Saturday\n\nExcept RPP #2\n\nOsage avenue, both sides, S. 46th street to S. 47th street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 12:00 AM\n\nMonday - Friday\n\n8:00 AM - 6:30 PM\n\nSaturday\n\nExcept RPP #2\n\nOsage avenue, south side, S. 42nd street to S. 43rd street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 4:30 AM\n\nMonday - Friday\n\nExcept RPP #2\n\nOsage avenue, south side, S. 52nd street to S. 53rd street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "fb8ac07b8e4eb5e75b366cd61605da01546e72d193e55b986d58845ddac00b0a"
+}

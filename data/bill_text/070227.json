@@ -1,0 +1,33 @@
+{
+ "file_number": "070227",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/3/2007",
+ "title": "Amending Section 9-204 of The Philadelphia Code, entitled \"Sidewalk Vendors in Center City,\" by prohibiting vendors from within 15 feet of any emergency egress, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231283&GUID=1BC6FC63-CBCC-42E7-ADB5-325FA947E6FA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07022701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196236&GUID=758013EB-1336-4021-9C29-511266103333"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-204 of The Philadelphia Code, entitled Sidewalk Vendors in Center City, by prohibiting vendors from within 15 feet of any emergency egress, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-204 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§9-204. Sidewalk Vendors in Center City.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nProhibited locations.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(i) [Reserved] {+within fifteen (15) feet of any means of egress from a building+};\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d1e109e7228c94157f96b623d56df09f1d30e1611f433de557d7c914e242d160"
+}

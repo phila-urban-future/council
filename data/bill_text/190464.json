@@ -1,0 +1,34 @@
+{
+ "file_number": "190464",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Amending Section 11-203(3) of The Philadelphia Code, entitled “Sewer and Water Pipe and Other Underground Service,” to authorize revision of the length of time during which a permit to maintain a plumber’s ditch remains valid.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3955916&GUID=062844F1-9F48-4133-AE55-8CBECDA8E90E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19046400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7273402&GUID=DA0B3B8B-C29E-49EB-8EB9-3DC0F674921A"
+  },
+  {
+   "name": "CertifiedCopy19046400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7514578&GUID=C1E901A1-037A-4E75-AD49-F4A32D03EC69"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 11-203(3) of The Philadelphia Code, entitled “Sewer and Water Pipe and Other Underground Service,” to authorize revision of the length of time during which a permit to maintain a plumber’s ditch remains valid.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 11-203(3) of the Philadelphia Code is amended as follows:\n\n* * *\n\nTITLE 11. STREETS\n\nCHAPTER 11-200. OPENINGS AND EXCAVATIONS IN THE STREETS\n\n* * *\n\n§ 11-203 Sewer and Water Pipe and Other Underground Service\n\n* * *\n\n(3) No permit issued under this Section shall be operative after a period of thirty (30) days from its effective date or, if no effective date is specified, from the date it is issued{+, or after such other period of time that the Department may establish by regulation.+} Permittees shall procure permits for emergency openings within five (5) working days.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "e633174d27be7cb5e3f40fd13554b647854377d26e36d2609340340f7b15f0e4"
+}

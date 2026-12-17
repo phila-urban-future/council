@@ -1,0 +1,28 @@
+{
+ "file_number": "000584",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/2/2000",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 990368) approved July 1, 1999, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 266 by striking from the City Plan and vacating Jefferson street from Fiftieth street to a dead end turnaround northwestwardly therefrom and striking from the City Plan and abandoning a certain right-of-way for drainage purposes, under certain terms and conditions,\" by extending the period for compliance with the authorization conditions therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225022&GUID=A42DFEBF-1C7E-440C-BA2B-45BD9D421C7B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00058400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198339&GUID=853EA9C7-3A5E-4A86-84DB-0A96E38623CD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 990368) approved July 1, 1999, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 266 by striking from the City Plan and vacating Jefferson street from Fiftieth street to a dead end turnaround northwestwardly therefrom and striking from the City Plan and abandoning a certain right-of-way for drainage purposes, under certain terms and conditions,\" by extending the period for compliance with the authorization conditions therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 990368) approved July 1, 1999 is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements [within one (1) year from the date this Ordinance becomes law] {+by July 1, 2001+}.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7eed1609aab9da0f011a7348c1bd50d17b9f98819ca3d7f4cbaac5ba1a3385cb"
+}

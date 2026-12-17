@@ -1,0 +1,30 @@
+{
+ "file_number": "051143",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 10-112 of The Philadelphia Code, entitled \"Keeping Farm Animals,\" by deleting the provision permitting the keeping of farm animals on parcels of 3 acres or more.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229971&GUID=124A16F5-4B81-471C-86F4-F9B78945E9EF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05114300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194222&GUID=F459A3FE-217B-4C14-9E51-EBE04EC960DA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-112"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-112 of The Philadelphia Code, entitled \"Keeping Farm Animals,\" by deleting the provision permitting the keeping of farm animals on parcels of 3 acres or more.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSection 1. Title 10 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF\n\r\n\nINDIVIDUAL CONDUCT AND ACTIVITY\n\r\n\n\r\n\nCHAPTER 10-100. ANIMALS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§10-112. Keeping Farm Animals.\n\r\n\n\r\n\n(1) No person shall keep a farm animal anywhere except:\n\r\n\n\r\n\n* * *\n\r\n\n[ (h) on a parcel of real property of 3 or more acres, provided this subsection (h) shall not apply with respect to pigs. ]\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1def623bc94f08c68247648d05fce906fc433f0c5e89c51cf65b551148833c86"
+}

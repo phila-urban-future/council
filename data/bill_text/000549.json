@@ -1,0 +1,35 @@
+{
+ "file_number": "000549",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 16 of The Philadelphia Code, relating to the \"Public Property\" by adding a new section 16-600 entitled \"Development Districts\" to grant the Redevelopment Authority of the City of Philadelphia the authority to create development districts that will waive the certain procedural challenges to condemnation within a development district, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224987&GUID=C4EB118B-CB73-4B61-803E-98A6DB76A79F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00054900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199188&GUID=DCA9AF64-A17C-47E2-B321-CB880990D89D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-601",
+  "16-602",
+  "16-603",
+  "16-604"
+ ],
+ "sections_cited": [
+  "1-408"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 16 of The Philadelphia Code, relating to the \"Public Property\" by adding a new section 16-600 entitled \"Development Districts\" to grant the Redevelopment Authority of the City of Philadelphia the authority to create development districts that will waive the certain procedural challenges to condemnation within a development district, all under certain terms and conditions.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 16-600 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 16. PUBLIC PROPERTY\n\n* * *\n\nCHAPTER 16-600. DEVELOPMENT DISTRICTS.\n\n* * *\n\n§16-601. Legislative Findings.\n\nThe Council of the City of Philadelphia hereby finds that:\n\n(1) In many of Philadelphia's neighborhoods, there are large numbers of vacant properties that blight neighborhoods and commercial corridors;\n\n(2) These properties are frequently in private ownership and the owners cannot be determined or contacted;\n\n(3) As a result, many of these properties remain magnets for criminal activity and bring down the quality of life in the neighborhoods that they exist;\n\n(4) Current state law makes it difficult for a local agency to acquire and dispose of privately owned, vacant property.\n\n(5) The current state mandated process of acquiring vacant property entails series of preemptory challenges that can delay the acquisition and disposition of vacant property in Philadelphia;\n\n(6) A process that streamlines the acquisition and disposition process in certain areas that have large numbers of contiguous blight would allow for vacant properties to be redeveloped into a more productive use.\n\n§16-602. Definitions.\n\n(1) Condemn. To take, injure or destroy private property by authority of law for a public purpose.\n\n(2) Condemnee. The owner of a property interest taken, injured or destroyed, but does not include a mortgagee, judgment creditor or other lienholder.\n\n(3) Condemnor. The acquiring agency, including the Commonwealth of Pennsylvania, taking, injuring or destroying private property under authority of law for a public purpose.\n\n(4) Court. The Court of Common Pleas.\n\n(5) Development District. A geographically definable area whose boundaries are to be established by City Council ordinance.\n\n(6) Redevelopment Authority. The Redevelopment Authority of the City of Philadelphia.\n\n§16-603. Creation of a Development Districts.\n\n(1) The Redevelopment Authority is authorized to create a Development District after City Council passes an ordinance signed by the Mayor in which two public hearings take place, at least one of which should be in the district.\n\n(2) Criteria for Designation. A geographic area may be designated as a Development District if:\n\n(a) The Development District's proposed boundaries conforms to a feasibly general plan for the development of the area as a whole.\n\n(b) The Development District gives consideration to the provision of adequate park and recreational areas and facilities, as may be desirable for neighborhood improvements, with special consideration for the health, safety, and welfare of children residing in the Development District.\n\n(c) The Development District does not discriminate with regard to race, color, creed, national origin or sexual orientation of the residents in the District.\n\n§16-604. Notice of Hearings.\n\n(1) Notice of any hearings held in City Hall will be in the same manner that City Council hearings are normally advertised.\n\n(2) At least thirty (30) days before holding a public hearing to consider the proposed Development District, the Redevelopment Authority shall send written notice of the proposed designation to the owners of each building, structure, site or object within the proposed development district. Notice of any hearings held within the proposed district shall indicated the date, time and place of the public meeting at which City Council will consider the proposed designation of the Development District. The Redevelopment Authority shall post notice of the proposed designation at locations within the proposed district at least thirty (30) days before the public hearing to consider the proposed designation.\n\n(3) Within the boundaries of a Development District, the following notices and procedures shall apply:\n\n(4) Within ten days after the filing of the declaration of taking, the condemnor shall give written notice of the filing to the condemnee.\n\n(5) Any condemnee who does not present testimony at any of the City Council hearings on the creation of the Development District will be considered to waive the right to raise any preliminary objections to any condemnation as defined in 26 P.S. § 1-408.\n\nSECTION 2. This Ordinance shall take effect immediately.\n___________________________________\nExplanation:\n\nItalics indicate new matter added.",
+ "certified_version": "",
+ "sha256": "f7ed6f9dad653d2e5bf13cf73fbe92298e2e180a6005aaf03edea0ddad83acf2"
+}

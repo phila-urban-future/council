@@ -1,0 +1,28 @@
+{
+ "file_number": "120343",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2012",
+ "title": "Renaming and designating the Criminal Justice Center located at 13th and Filbert Streets as the \"Justice Juanita Kidd Stout Center for Criminal Justice\".",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236319&GUID=BB94D94F-F189-4614-819F-6A6997A1D4CC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12034300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202882&GUID=BF5AA3E9-6C6C-4E9F-BD60-E6F539979090"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating the Criminal Justice Center located at 13th and Filbert Streets as the Justice Juanita Kidd Stout Center for Criminal Justice.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Criminal Justice Center located at 13th and Filbert Streets is herby renamed and designated as the Justice Juanita Kidd Stout Center for Criminal Justice.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "381f8f88be7344038e776c90ef49539aec8976acc1e450fe13a0a9c4d41949f4"
+}

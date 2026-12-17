@@ -1,0 +1,28 @@
+{
+ "file_number": "130008",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2013",
+ "title": "Naming and designating the Department of Parks and Recreation owned playground on the 2300 block of N. 5th Street as the \"Rainbow De Colores Playground.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1306765&GUID=2AD92366-98E2-4EEB-9F91-CC0EFFF3F230&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13000800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2856552&GUID=D896A413-4F8A-4676-97CB-379CCFF6B77F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nNaming and designating the Department of Parks and Recreation owned playground on the 2300 block of N. 5th Street as the Rainbow De Colores Playground.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, The residents of 2300 N. 5th Street have committed themselves to making this playground a clean and safe place for the children of this community to recreate; and\n\r\n\n\r\n\nWHEREAS, The residents have chosen the name Rainbow De Colores as an expression of the diverse and unified nature of this community; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Playground located on the 2300 block of N. 5th Street is designated and shall be named Rainbow De Colores Playground.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a49a0fba089965725e886fddc37e311924640927251993925af2ef0f38949596"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "200541",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2020",
+ "title": "Amending Chapter 21-1500 of The Philadelphia Code, entitled “Boards and Commissions - Public Deliberations,” to require recording or transcription of certain meetings and provision to the public of access to such recordings and transcriptions; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4662514&GUID=481E399E-B813-416C-ADA0-742D567FEB9B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20054101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9079278&GUID=5005659D-C9A0-4971-BB2D-D4646DE34954"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1503"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 21-1500 of The Philadelphia Code, entitled “Boards and Commissions - Public Deliberations,” to require recording or transcription of certain meetings and provision to the public of access to such recordings and transcriptions; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 21. MISCELLANEOUS\n\n* * *\n\nCHAPTER 21-1500. BOARDS AND COMMISSIONS - PUBLIC DELIBERATIONS\n\n* * *\n\n{+§ 21-1503. Recording and Distribution.+}\n\n{+(1) All Boards and Commissions shall make an electronic recording or prepare a transcript of any meeting that is otherwise open to the public pursuant to the Sunshine Act, 65 P.S. §§ 701, et seq.+}\n\n{+(2) Electronic recordings and transcripts of Board or Commission meetings shall promptly be made available to the public within 10 days, without charge, on a City website associated with the Board or Commission, as well as via other means in accordance with the provisions of the Pennsylvania Right-to-Know Law, 65 P.S. § 67.101, et seq.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective on February 1, 2021.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a3ba200e36bfff10ab5a3e565dfc3cbfa82ca8c7c666adda39c317f06059fa44"
+}

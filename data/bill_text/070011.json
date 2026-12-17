@@ -1,0 +1,32 @@
+{
+ "file_number": "070011",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1600 of The Philadelphia Code, entitled \"Miscellaneous,\" by adding a new Section entitled, \"Prohibition on licensed gaming facilities,\" prohibiting the erection, construction, alteration, or use of licensed gaming facilities and providing that no variance may be granted from such prohibition, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231067&GUID=B639DE3B-735F-45F8-A486-FB6D40E455F4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07001100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195889&GUID=75987F85-44B8-4DE0-A9CA-3E334B322F57"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1632"
+ ],
+ "sections_cited": [
+  "14-1600"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitlet\n\r\n\nAmending Section 14-1600 of The Philadelphia Code, entitled Miscellaneous, by adding a new Ssection entitled, Prohibition on licensed gaming facilities, prohibiting the erection, construction, alteration, or use of licensed gaming facilities and providing that no variance may be granted from such prohibition, all under certain terms and conditions.\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 14-1600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n{+§ 14-1632. Prohibition on licensed gaming facilities.+}\n\r\n\n\r\n\r\n\n{+The erection, construction, alteration, or use of any licensed gaming facility as authorized by the Commonwealth of Pennsylvania, pursuant to 4 Pa. C.S., Part II, the Pennsylvania Race Horse Development and Gaming Act, is prohibited within all zoning classifications.+}\n\r\n\n\r\n\n\r\n\n{+(2) The Zoning Board of Adjustment shall not grant variances from the provisions of § 14-1632(1) except where the denial of a variance would effect an unconstitutional taking.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. Effective Date. This Oordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "03698545c499fd0457795435986b317eb06376662ef8090f76ed1321b2cb961a"
+}

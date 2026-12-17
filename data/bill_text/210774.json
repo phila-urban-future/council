@@ -1,0 +1,32 @@
+{
+ "file_number": "210774",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/2/2021",
+ "title": "Authorizing the Procurement Commissioner to enter into a contract for the construction of a water main and appurtenant work, required to provide public water service, in the 4000 block of Wells Street and the 6600 block of Charles Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5153257&GUID=947DC8D9-15B0-4D3B-B261-02AC58830CF4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21077400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9865869&GUID=4221EC66-F1D3-4128-A523-9433B1C89EF3"
+  },
+  {
+   "name": "CertifiedCopy21077400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10364311&GUID=EA19B354-E5D4-4B85-B61E-F431A5AE558C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Procurement Commissioner to enter into a contract for the construction of a water main and appurtenant work, required to provide public water service, in the 4000 block of Wells Street and the 6600 block of Charles Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a\n\ncontract for the construction of a public water main and appurtenant work, in accordance with\n\nChapter 13-300 of The Philadelphia Code, required to provide public water service, in the following locations:\n\nThe 4000 block of Wells Street\n\nThe 6600 block of Charles Street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b5e02a09a9f178a5b8fa3683219cbe11ec68e5919ca99f7d84d762f82308b6de"
+}

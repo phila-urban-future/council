@@ -1,0 +1,28 @@
+{
+ "file_number": "230157",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing parking regulations in the vicinity of: Lawrence Street and Rockland; Lindley Avenue and N. 2nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048739&GUID=80B69ACD-427E-41D7-BE43-72DA9BEE0788&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23015700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11698907&GUID=3AA1FD0A-9294-4DD4-A4E1-5F9F1EB47CD8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Lawrence Street and Rockland; Lindley Avenue and N. 2nd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nThree Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Friday\n\nExcept RPP#18\n\nLawrence street, west side, Rockland to Roosevelt boulevard.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 9:00 PM\n\nMonday - Friday\n\nExcept RPP#18\n\nLindley avenue, both sides, N. 2nd street and N. 3rd street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e23fed01f9ec3f9261e81bdf822eb32c411b24abc9d7f147c80ae215c805ebe8"
+}

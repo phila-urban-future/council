@@ -1,0 +1,28 @@
+{
+ "file_number": "130916",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/6/2014",
+ "title": "Establishing a parking regulation on 9th street, west side, Wharton street to Passyunk avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1530100&GUID=EEE40088-2330-4197-8B0D-3A7FB527B05F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13091600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2922900&GUID=E7ABEB0E-D8AE-496F-B14F-A9C339AEAA1D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 9th street, west side, Wharton street to Passyunk avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nHalf Hour Parking\n\r\n\nAt All Times\n\r\n\nMonday - Sunday\n\r\n\n\r\n\n9th street, west side, Wharton street to Passyunk avenue.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "761dc8d382c0d9dcfb51e60b1d92aadec1bd063213b923980db57291c5c0aea6"
+}

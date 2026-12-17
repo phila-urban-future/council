@@ -1,0 +1,33 @@
+{
+ "file_number": "170015",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/11/2017",
+ "title": "Amending Section 19-1703 of The Philadelphia Code, entitled \"Refunds,\" regarding credits and due dates, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2947968&GUID=E2D401BE-51A8-40C5-AE4E-06E6272C7F3F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17001501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5180524&GUID=7A77F3BA-3CC5-4006-BE2E-67A89DD862EF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1703"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1703 of The Philadelphia Code, entitled “Refunds,” regarding credits and due dates, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-1700. REVIEW, REFUNDS AND COMPROMISES.\n\n* * *\n\n§19-1703. Refunds {+and Credits+}.\n\n(1)\n\n* * *\n\n(d) Every petition for refund of moneys collected by the Department on or after January 1, 1980, for or on behalf of the City or the School District of Philadelphia, {+and, where authorized by ordinance, every request for credit on account of moneys collected by the Department for or on behalf of the City or the School District,+} including but not limited to any tax, water or sewer rent, license fee or other charge, and interest and penalties thereon, shall be filed with the Department within 3 years from the date of payment to the City or the School District of Philadelphia or the {+payment+} due date, whichever is later.\n\nSECTION 2. This Ordinance shall apply to all petitions for refunds and requests for credits filed on or after this Ordinance becomes effective. With respect to moneys paid to the City or the School District prior to enactment of this Ordinance, this Ordinance shall be effective six months after enactment; otherwise, this Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "054fb7f4a21c33e3afa8e40fd1d501289474b9259f505a02c431feb32511dc05"
+}

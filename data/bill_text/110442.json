@@ -1,0 +1,30 @@
+{
+ "file_number": "110442",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2011",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by changing the reporting requirement related to the Sustainable Business Tax Credit; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235479&GUID=A0A33A41-871F-43A1-92E9-1344CB95AFC2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11044200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202306&GUID=6277E15E-929A-44E5-BBCE-1B5586E30F5E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 15,
+ "strike_runs": 1,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by changing the reporting requirement related to the Sustainable Business Tax Credit; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n(10) Sustainable Business Tax Credit.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n(d) Reporting.\n\r\n\n\r\n\n(i) The [Department of Revenue] {+Office of Sustainability+} shall by December 31 of each year submit a written report to the Mayor, with a copy to the President and Chief Clerk of Council, summarizing the City's experience during the prior tax year with the Sustainable Business Tax Credit. The first such report shall be submitted by December 31, 2013.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "f414ee40743e765ca1ad03b5e8e9159a9bc76a4a3c0b8abe3eb55f400f884bf4"
+}

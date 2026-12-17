@@ -1,0 +1,34 @@
+{
+ "file_number": "210481",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/17/2021",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” to modify the requirements to operate a self-service laundry; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4959835&GUID=4E2107FE-E9E4-4937-92AE-EFF397DC3B61&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21048100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9432100&GUID=95565C4D-526E-4EB8-8DB0-088A80E12FBE"
+  },
+  {
+   "name": "CertifiedCopy21048100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9673573&GUID=741B128F-4CF9-4C4D-A1BB-E3673A049187"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-609"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 2,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” to modify the requirements to operate a self-service laundry; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 of the Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n§ 9-609. Self-Service Laundries.\n\n(1) There shall be prominently posted at all self-service laundries the name, address and telephone number of the owner or operator of the laundry, and there shall be a public telephone on the premises in a conspicuous location.\n\n(2) Any dryer located on the premises for use in connection with such laundries shall be so constructed that it may be opened from the inside as well as from the outside.\n\n(3) No person shall:\n\n(a) operate a self-service laundry during the hours of 1:00 a.m. and 6:00 a.m.;\n\n(b) permit lights outside of the laundry premises to remain lighted after 12:00 o'clock midnight[;]{+.+}\n\n[(c) use more than 2,500 square feet of gross floor area of any particular premises for the operation of a self-service laundry.]\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "981bc08f0e67c4daa2fdb94d9b53ca9dc92132b414ed8233f6d2d808acd61653"
+}

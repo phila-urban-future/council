@@ -1,0 +1,28 @@
+{
+ "file_number": "050672",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2005",
+ "title": "Establishing a parking regulation on Wolf street, both sides, 12th street to 13th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229500&GUID=FBE1ABB7-A2D9-4FDF-BFFC-A31C00D6063B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05067200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194181&GUID=CA342149-17C6-408B-BA1F-CB1EED93A984"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Wolf street, both sides, 12th street to 13th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n7:00 A.M. to 10:00 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nWolf street, both sides, 12th street to 13th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "726b1dc602e9349e34069c7009bc1e61221cfe9768f73996bc2d40fce2953bf9"
+}

@@ -1,0 +1,48 @@
+{
+ "file_number": "260710",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/12/2026",
+ "title": "Amending Chapter 9-645 of the Philadelphia Code, entitled, Eighth District Commercial Business Hour Restriction, to provide a limited exception to the curfew for a specific area in the Eighth Councilmanic District, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8216712&GUID=80C0FAE9-D898-415E-9DB7-DBFA7F9D22AE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 26071000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15930029&GUID=65BC8F0C-FE86-4F6E-8746-91F08AC3295D"
+  },
+  {
+   "name": "Bill No. 260710, Proposed Amendment, 10-27-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16096854&GUID=7EB190B0-F177-4C88-B9F4-69FFB02C2D09"
+  },
+  {
+   "name": "Bill No. 260710, As Amended in Committee, 10-27-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16096855&GUID=B7019F17-2B23-4423-80A4-5E0E61A71835"
+  },
+  {
+   "name": "CertifiedCopy26071001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16199430&GUID=D1D68160-F4C1-4143-872F-13608B5D311C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-645"
+ ],
+ "sections_cited": [
+  "6-102",
+  "9-630"
+ ],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-645 of the Philadelphia Code, entitled, Eighth District Commercial Business Hour Restriction, to provide a limited exception to the curfew for a specific area in the Eighth Councilmanic District, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: Title 9 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n§ 9-645. Eighth District Commercial Business Hour Restriction.\n\n(1) Definitions.\n\n(a) Commercial Establishment. [As defined in Section 9-630.] {+An establishment involved in the buying and selling of goods where consumers primarily purchase goods intended for consumption or use off premises, including a Food Establishment as defined in Code Section 6-102, provided however that this Section shall not apply to any: Food Establishment with a Restaurant Liquor License; Food Establishment that serves customers exclusively from a drive-through window; vehicle fueling station; or premises where a permit to conduct a pharmacy has been issued under Section 4 of the Pharmacy Act, 63 P.S. § 390-4 (or any subsequent provision), by the State Board of Pharmacy.+}\n\n(2) Prohibited Conduct. Notwithstanding any other provision of this Code, no Commercial Establishment shall be open to the public between 11 p.m. and 6 a.m. within the Eighth Councilmanic District.\n\n{+(a) Exceptions.+}\n\n{+(.1) The west side of Broad Street between W. Allegheny Avenue and W. Westmoreland Street+}\n\n(3) Penalties. The penalty for a violation of this Section shall be a fine of one thousand dollars ($1,000) for each offense for each day the violation continues.\n\n(4) Sunset Provision. The provisions of this Section 9-645 shall expire December 31, 2030.\n\nSECTION 2: This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "28d3b4b5d8a9d6cee11b9d9f45c9383e262ae0a9d429bcda6664495041e9efb9"
+}

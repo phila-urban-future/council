@@ -1,0 +1,33 @@
+{
+ "file_number": "150614",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/8/2015",
+ "title": "Amending Chapter 17-1600 of The Philadelphia Code, entitled \"Economic Opportunity Plans,\" to provide for the preparation and filing of an annual report by the Finance Director that analyzes the extent of workforce diversity on projects and contracts requiring Economic Opportunity Plans and identifies appropriate workforce diversity goals for future projects and contracts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2360995&GUID=774E89FF-1DB3-4124-BB8D-6AEC9A255D94&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15061401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4097542&GUID=80D62D5E-E454-4C5A-9994-C08268596F60"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1608"
+ ],
+ "sections_cited": [],
+ "n_additions": 15,
+ "n_deletions": 0,
+ "italic_runs": 21,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1600 of The Philadelphia Code, entitled “Economic Opportunity Plans,” to provide for the preparation and filing of an annual report by the Finance Director that analyzes the extent of workforce diversity on projects and contracts requiring Economic Opportunity Plans and identifies appropriate workforce diversity goals for future projects and contracts, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-1600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 17-1600. ECONOMIC OPPORTUNITY PLANS.\n\n* * *\n\n{+§ 17-1608. Annual Disparity Assessment of Workforce Diversity.+}\n\n{+(1) For purposes of this Section, workforce diversity means a workforce that includes African Americans, Hispanic Americans, Asian Americans, Native Americans, women and disabled persons (“Diverse Workforce”).+}\n\n{+(2) Beginning June 30, 2016, and at least thirty (30) days before the start of each fiscal year, the Finance Director shall file with the Mayor, a written report that includes:+}\n\n{+(a) An up-to-date analysis of workforce diversity in Covered Projects and Contracts (“Annual Disparity Assessment of Workforce Diversity”). The Annual Disparity Assessment of Workforce Diversity shall be performed by the Office of the Director of Finance itself, or by contract.+}\n\n{+(b) Workforce diversity goals for the upcoming fiscal year. In devising such goals, the Finance Director shall consider:+}\n\n{+(i) the present availability of a Diverse Workforce;+}\n\n{+(ii) the participation of a Diverse Workforce on past Covered Projects and Contracts;+}\n\n{+(iii) a forecast of Covered Projects and Contracts for the next fiscal year; and+}\n\n{+(iv) the latest Annual Disparity Assessment of Workforce Diversity.+}\n\n{+(3) In conducting the Assessment, the Finance Director shall separately consider the number of hours worked on Covered Projects and Contracts by workers from each group included in the Diverse Workforce.+}\n\n{+(4) In calculating workforce diversity, the Finance Director shall incorporate the following formula in the analysis: the total number of hours worked by the Diverse Workforce on all Covered Projects and Contracts (the numerator) divided by the total number of hours worked on all Covered Projects and Contracts (the denominator).+}\n\n{+(5) Nothing in this Section shall preclude the Finance Director from including in the Annual Disparity Assessment of Workforce Diversity additional calculations or measures intended to provide further guidance concerning actual rates of workforce diversity, disparity ratios, diversity goals, or related measures.+}\n\n{+(6) At the same time that the report is filed with the Mayor, the Finance Director shall file a copy with the Department of Records and with the President and Chief Clerk of Council, and shall arrange for publication of the report on the City's official website.+}\n\n{+(7) The Office of Economic Opportunity, or any successor agency, shall modify workforce diversity goals in accordance with the goals set forth in the Annual Disparity Assessment of Workforce Diversity, and shall revise the Economic Opportunity Plan prototype accordingly.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "34313b34ce2586c69d476659474a9adc8c0474c563526d2e05809af9c6df74a8"
+}

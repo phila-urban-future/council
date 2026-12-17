@@ -1,0 +1,34 @@
+{
+ "file_number": "230571",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Amending Chapter 9-3500 of The Philadelphia Code, entitled “Fair Criminal Record Screening Standards,” to add provisions regarding the consideration of convictions that result in exoneration and make related technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6351747&GUID=7E75CA34-E1C7-4ECE-BA4E-2BFF00815D69&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy23057101",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12541446&GUID=7347F6CC-7A77-4A1A-8AAB-3A717CF0AD5C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3502",
+  "9-3504"
+ ],
+ "sections_cited": [],
+ "n_additions": 11,
+ "n_deletions": 5,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-3500 of The Philadelphia Code, entitled “Fair Criminal Record Screening Standards,” to add provisions regarding the consideration of convictions that result in exoneration and make related technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-3500 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-3500. FAIR CRIMINAL RECORD SCREENING STANDARDS\n\n* * *\n\n§ 9-3502. Definitions.\n\nAs used in this Chapter the following terms have the following meanings:\n\n* * *\n\n(3) Conditional offer of employment means an offer by an employer to hire an applicant, which may be withdrawn only if the employer subsequently determines that the applicant (i) has a conviction [record] {+that did not result in exoneration and+} which, based on an individualized assessment as required by [subsection 9-3504(2),] {+subsection 9-3504(3),+} would reasonably lead an employer to conclude that the applicant would pose an unacceptable risk in the position applied for; or (ii) does not meet other legal or physical requirements of the job.\n\n(4) Conviction shall mean any sentence arising from a verdict or plea of guilty or nolo contendere, including a sentence of incarceration, a suspended sentence, a sentence of probation or a sentence of unconditional discharge.\n\n* * *\n\n{+(5.2) Exoneration means the reversal or vacation of a conviction by pardon, acquittal, dismissal or other post-conviction re-examination of the case by a court or other authorized government official.+}\n\n* * *\n\n§ 9-3504. Prohibition Against Unfair Discrimination Against Persons Previously Convicted of One or More Criminal Offenses.\n\n* * *\n\n(2) {+It shall be an unlawful discriminatory practice for a City agency or private employer to reject an Applicant or Employee based on a conviction that resulted in exoneration.+}\n\n{+(3)+} No employer shall maintain a policy of automatically excluding any Applicant or Employee with a criminal conviction from a job or class of jobs. A prospective employer shall not reject an Applicant or Employee based on his or her criminal record, [unless] {+unless:+} such record includes conviction for an offense that {+did not later result in exoneration; the conviction+} bears such relationship to the Employment sought that the employer may reasonably conclude that the Applicant or Employee would present an unacceptable risk to the operation of the business or to co-workers or [customers,] {+customers;+} and that exclusion of the Applicant or Employee is compelled by business necessity. An employer shall make a determination regarding such risk only after reviewing the Applicant's or Employee's specific record and the particular job being sought, and conducting an individualized assessment of the risk presented. Such assessment shall include:\n\n* * *\n\n[(3)] {+(4)+} A City agency or private employer may consider, for employment purposes, an Applicant's or Employee's conviction record only to the extent that the conviction {+did not result in exoneration and+} occurred fewer than seven (7) years from the date of the inquiry. Any period of incarceration shall not be included in the calculation of the seven (7) year period.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "9071f8505922c3ba80a5500d951d88b64a8ab5b122740716f71c217bad9cf75e"
+}

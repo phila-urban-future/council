@@ -1,0 +1,38 @@
+{
+ "file_number": "070451",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2007",
+ "title": "Amending Section 9-604 of The Philadelphia Code, entitled \"Refuse Collection,\" by requiring that dumpster lids remain closed at all times and prohibiting refuse collection during certain time periods, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231507&GUID=CF096314-EF98-4B96-9937-65BA1171D9DE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 07045101, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196286&GUID=9F843A6F-1404-4F4E-A64C-C277488961F3"
+  },
+  {
+   "name": "CertifiedCopy07045101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196462&GUID=E30D11D4-E0DB-4311-8209-1D12703CAEE8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-722",
+  "9-604"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 2,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Section 9-604 of The Philadelphia Code, entitled \"Refuse Collection,\" by requiring that dumpster lids remain closed at all times and prohibiting refuse collection during certain time periods, all under certain terms and conditions.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-604 of The Philadelphia Code is amended to read as follows:\n\n§ 9-604. Refuse Collection.\n\n* * *\n\n(10) Dumpsters.\n\n(a) Every person licensed pursuant to this Section who owns, rents or controls dumpsters used for the storage of refuse shall:\n\n(i) Only use dumpster units that are constructed of fire resistive metal, the lids of which are securely attached to the body of the dumpster and when closed, form a secure seal. The lid(s) must be securely closed immediately after the unit is emptied. There shall be no holes in the bottom of the dumpster except for a drainage hole, which must be kept plugged when dumpster is not being cleaned.\n\n* * *\n\n(viii) No licensee shall collect refuse from any unit between the hours of 9:00 PM and 7:00 AM.\n\n* * *\n\nSECTION 2. Section 10-722 of The Philadelphia Code is amended to read as follows:\n\n§ 10-722. Use of Dumpsters.\n\n(1) Persons making use of a dumpster shall:\n\n* * *\n\n(b) Not lease or purchase a dumpster in the City of Philadelphia until they obtain or hold a valid license issued by the Department of Licenses and Inspections pursuant to [Title 4, Article 6, Section 626, 141 Storage of Refuse] this section.\n\n* * *\n\n(c) Enclose any dumpster located outside, on private property according to regulations issued pursuant to Title 4, [Article 6, Section 626.0] Subcode B, Section B-421 of the Code.\n\n* * *\n\n(k) Not permit refuse collection from any unit, or service of any dumpster unit, between the hours of 9:00 PM and 7:00 AM.\n\n____________________________________\nExplanation:\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\nEnd",
+ "certified_version": "",
+ "sha256": "df5202c3ae3add833607be1001b65e6c25ebf14f5fce54f47546d730c0abc0bd"
+}

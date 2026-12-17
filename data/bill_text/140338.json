@@ -1,0 +1,37 @@
+{
+ "file_number": "140338",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2014",
+ "title": "To amend the Institutional Development District Master Plan of the University of Pennsylvania, 3801-3803 Locust Walk for the construction of the Perry World House Building.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1737617&GUID=3FB4ECB6-F9FC-4140-8DA1-AF5F2F5B912E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "140338 - Exhibit Set, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3112712&GUID=FF1FB05C-AF12-4EEF-8AE4-7558965F1F72"
+  },
+  {
+   "name": "CertifiedCopy14033801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3160612&GUID=ED64E092-027E-4FC4-90D5-6656A56A9777"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of the University of Pennsylvania, 3801-3803 Locust Walk for the construction of the Perry World House Building.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, The Institutional Development District Master Plan of the University of Pennsylvania is hereby amended by allowing for the construction of a new building consisting of lecture space, a class room, flex space, a café, a conference room and 14 offices. The building will be comprised of approximately 17,393 gross square feet of floor area, as set forth in attached Exhibit C, which is on file with the Chief Clerk's Office and a copy of which is attached hereto for reference.\n\r\n\n\r\n\nSECTION 2. In accordance with Title 17, Section 1600 of the City of Philadelphia Code, a statement of Diversity Practices and an Economic Opportunity Plan for the project are attached as Exhibits A and B, respectively, and are on file with the Chief Clerk's Office.\n\r\n\n\r\n\n\r\n\nSECTION 3. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "13a3979c02ce96ab564c404b00c00662178a22b3e3d236aeaca22d78c0321af7"
+}

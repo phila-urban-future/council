@@ -1,0 +1,28 @@
+{
+ "file_number": "110652",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation on Carpenter street, both sides, 20th street to 21st street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235689&GUID=7EE89D71-A10C-466D-B506-C3ED5313997E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11065200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202357&GUID=2D50577E-E632-464B-B67E-796090D0268D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Carpenter street, both sides, 20th street to 21st street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\nCarpenter street, both sides, 20th street to 21st street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "690ccca5242e9c0b2d7c20e4493b2bd81d9db9874e6d7ffe0e8637e8c55ef72e"
+}

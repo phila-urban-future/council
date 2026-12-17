@@ -1,0 +1,30 @@
+{
+ "file_number": "060955",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1805 of The Philadelphia Code, entitled \"Authorization of Liquor Sales Tax,\" by authorizing the School District of Philadelphia to impose the \"liquor by the drink\" tax on \"free\" drinks provided to patrons of licensed gaming facilities and other establishments; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231028&GUID=B117A807-5E23-419E-9D9C-9AEBEDCBC21D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06095500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195841&GUID=B6C70E81-5969-43FA-8BE6-312F5AB93C30"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1805"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1805 of The Philadelphia Code, entitled “Authorization of Liquor Sales Tax,” by authorizing the School District of Philadelphia to impose the “liquor by the drink” tax on “free” drinks provided to patrons of licensed gaming facilities and other establishments; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1805 of The Philadelphia Code is hereby amended to read as follows:\n\n§19-1805. Authorization of Liquor Sales Tax.\n\n(1) Definitions. In this Section the following definitions shall apply:\n\n* * *\n\n(d) Sale. Any transfer at retail for consideration in any manner or by any means whatsoever of liquor and malt and brewed beverages, but the term shall not include any transaction which is subject to tax by the Commonwealth of Pennsylvania under the Tax Reform Code of 1971.\n\n{+(i) For purposes of this Section, “sale” and “sale at retail” shall include the furnishing of drinks without charge to a person who patronizes a licensed gaming facility or other establishment, in consideration of such person’s patronage.+}\n\n* * *\n\n(2) Imposition of the Tax. The Board of Education of the School District of Philadelphia is authorized to impose a tax for general public school purposes upon sales at retail in the District of liquor and malt and brewed beverages which are sold or dispensed during Tax Year 1994, or any part thereof, and for each tax year thereafter, by any hotel, restaurant, or club, or other person licensed by the Commonwealth of Pennsylvania to sell or dispense liquor or malt or brewed beverages. The rate of the tax to be fixed by the Board of Education for Tax Year 1993, and for each tax year thereafter, shall be levied at the rate of ten percent (10%) of the sale price. {+The Commissioner shall by regulation establish procedures to determine the sale price of drinks furnished without charge that meet the definition of “sale” and “sale at retail” set forth in §19-1805(1)(d)(i).+}\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ab8f4d9c97a061a51e81b5c5f27cfdd21dd4a45a4c87a2981a2de2a5fd864583"
+}

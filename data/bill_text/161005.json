@@ -1,0 +1,35 @@
+{
+ "file_number": "161005",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2016",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City, to convey a parcel of land commonly known as 3550 East Allen Street to the Philadelphia Authority for Industrial Development, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2892206&GUID=C852B5EC-D651-48F7-A870-FC911EE86686&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "161005 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4811687&GUID=F99FDE5C-300C-4F18-A001-8D0945DC20FE"
+  },
+  {
+   "name": "CertifiedCopy16100501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4877917&GUID=9D96D475-632A-413D-BF6D-EA3BB63CF9B0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City, to convey a parcel of land commonly known as 3550 East Allen Street to the Philadelphia Authority for Industrial Development, for further conveyance, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to convey a parcel of land commonley known as 3550 East Allen Street to the Philadelphia Authority for Industrial Development (the “Authority”) for further conveyance.\n\nSECTION 2. Conveyance of the property to the Authority shall be conditioned upon a commitment by the Authority to require an Economic Opportunity Plan, to the extent required by Chapter 17-1600 of The Philadelphia Code, as amended.\n\nSECTION 3. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\nSECTION 4. A map depicting the location of 3550 East Allen Street is attached hereto as Exhibit “A,” and the authority to convey property set forth in this ordinance pertains to all or a portion of such property.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cbdd11bc097e047e4747a82429729e7090fdb212c443e17f4277d978a4a6220b"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "080659",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-600 of The Philadelphia Code, entitled \"Standards of Conduct and Ethics,\" to prohibit political committees from soliciting or receiving political contributions on behalf of elected City officials, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232875&GUID=45B67439-A6A0-4363-9D19-AB43F6D143F0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08065900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197421&GUID=F7816DC4-981B-4008-BDE5-4215B8FFD45E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-616"
+ ],
+ "sections_cited": [
+  "20-1001"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 20-600 of The Philadelphia Code, entitled Standards of Conduct and Ethics, to prohibit political committees from soliciting or receiving political contributions on behalf of elected City officials, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Chapter 20-600 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 20-600. STANDARDS OF CONDUCT AND ETHICS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 20-616. Solicitation of Political Contributions By City Elected Officials.+}\n\r\n\n\r\n\n{+(1) No political committee controlled by, or organized on behalf of, a holder of City elective office, as defined in Section 20-1001 of the Code, shall solicit or receive contributions, unless: (a) such official is a declared candidate for an elective office of any governmental body; or (b) the treasurer of the political committee certifies to the Board of Ethics that the political committee is in debt as a result of the official's election to City office and that such contributions will be used to retire that debt. Any such declaration must provide documented evidence of the amount of the debt, and further certify that the solicitation of contributions will cease once the amount of the declared debt is reached.+}\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d98b15ba0718205a1717050724beb3a04ea6e1d7261c10cbc18e45892b61302e"
+}

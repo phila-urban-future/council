@@ -1,0 +1,38 @@
+{
+ "file_number": "220923-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2022",
+ "title": "Amending Titles 9 and 10 of The Philadelphia Code to establish procedures and requirements to prevent the theft of motor vehicles and parts, including catalytic converters and other precious-metal car parts and to impose penalties for non-compliance, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5942249&GUID=6362E152-A131-4895-88EA-929A69310BCD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 220923-A01, As Amened on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11519223&GUID=D630DAF1-27C9-406E-B4ED-8C5E78541EA9"
+  },
+  {
+   "name": "CertifiedCopy220923-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11600232&GUID=81A5DB3B-860D-4241-9B03-0366C92F5239"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-503",
+  "9-6100"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Titles 9 and 10 of The Philadelphia Code to establish procedures and requirements to prevent the theft of motor vehicles and parts, including catalytic converters and other precious-metal car parts and to impose penalties for non-compliance, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9- Regulation of Businesses Trades and Professions is hereby amended to as follows:\n\n* * *\n\n{+§ 9-6100 Persons Engaged in the Business of Salvaging, Dismantling, Recycling, or Repairing Motor Vehicles or Motor Vehicle Parts+}\n\n{+(1) REQUIRED DOCUMENTATION-A person engaged in the business of salvaging, dismantling, recycling, or repairing motor vehicles or motor vehicle parts, shall obtain the following documentation related to the vehicle and/or parts and the provider of such vehicles and/or parts:+}\n\n{+(a) the providers name, address, thumbprint, telephone number, and a photocopy of a government-issued identification of the provider; and+}\n\n{+(b) a copy of the Title to the vehicle and other documentation indicating the make, model, vehicle identification number, date of purchase, description of the motor vehicle and/or motor vehicle part, including a description of the motor vehicle from which the part was obtained.+}\n\n{+(2) DURATION OF RETENTION.- Persons Engaged in the Business of Salvaging, Dismantling, Recycling, or Repairing Motor Vehicles or Motor Vehicle Parts shall retain the Required Documentation for a period of not less than two years.+}\n\n{+(3) Prohibition On Sale Of Partial Catalytic Converters.-It shall be unlawful to sell or purchase any catalytic converter or catalytic converter parts without the Required Documentation.+}\n\nSECTION 2. Title 10-Regulation of Individual Conduct and Activity, is hereby amended to as follows:\n\n* * *\n\n{+§ 10-503 Unlawfully Trading in the Business of Salvaging, Dismantling, Recycling, or Repairing Motor Vehicles or Motor Vehicle Parts+}\n\n{+( ) Theft Of Catalytic Converters+}\n\n{+“Whoever steals or knowingly and unlawfully takes, carries away, or conceals a catalytic converter from another person’s motor vehicle, or knowingly purchases such a catalytic converter, with the intent to distribute, sell, or dispose of such catalytic converter or any precious metal removed therefrom in interstate or foreign commerce shall be fined two thousand dollars ($2,000) for each violation under this title or imprisoned not more than 90 days, or both.+}\n\n{+( ) Trafficking In Motor Vehicle Parts Containing Precious Metals.-Whoever buys, receives, possesses, or obtains control of, with intent to sell or otherwise dispose of, a catalytic converter, including a de-canned catalytic converter, shall be fined two thousand dollars ($2,000) for each violation under this title or imprisoned not more than 90 days, or both.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "fbcdc8feff0ac51858997c6a9c8acb958d915604ba944cdc0232408b1ecd1976"
+}

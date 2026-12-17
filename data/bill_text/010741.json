@@ -1,0 +1,28 @@
+{
+ "file_number": "010741",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/4/2002",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 990834) approved December 30, 1999, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 246 by striking from the City Plan and vacating the legally open portions of Forty-fifth street, Saybrook street and Melville street, under certain terms and conditions,\" by extending the period for compliance with the authorization conditions therein.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225997&GUID=222D16A9-0F89-48F7-BE61-27455F61F03D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01074100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198626&GUID=4CDC4BDC-F851-4101-926C-BA9C1679B0BD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 990834) approved December 30, 1999, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 246 by striking from the City Plan and vacating the legally open portions of Forty-fifth street, Saybrook street and Melville street, under certain terms and conditions, by extending the period for compliance with the authorization conditions therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 990834) approved December 30, 1999 is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements [within one (1) year from the date this Ordinance becomes law] {+by December 31, 2002.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the costs thereof, is paid into the City Treasury within sixty (60) days after this Ordinance becomes law.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "eb9623d16083dec8880d8c4b5dbdc5e0393520e85a19bdad793ea9ff115fec88"
+}

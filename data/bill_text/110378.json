@@ -1,0 +1,30 @@
+{
+ "file_number": "110378",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location on the sidewalk of the west side of Broad Street from West Olney Avenue for 85 feet south.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235414&GUID=FD40E3AB-1C62-45A3-BCA7-C324ABC60A0B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11037800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202139&GUID=B9DF14B3-A7F9-4AB4-AA85-7BC1C0BEB194"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding a permissible location on the sidewalk of the west side of Broad Street from West Olney Avenue for 85 feet south.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nPermissible Locations:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) The sidewalk of the west side of Broad Street from West Olney Avenue for 85 feet south.+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3193b0dbb99ed339fd680239e7eecbde399b2f7b9f7c436d2510f44a475cbe68"
+}

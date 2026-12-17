@@ -1,0 +1,32 @@
+{
+ "file_number": "260506",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Regulating the direction of the movement of traffic on the 6500 block of Pine Ridge Road between Cheltenham Avenue and Fariston Drive, and removing the “No Parking Anytime” restriction on the 6500 block of Pine Ridge Road, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8028782&GUID=361183FC-CD16-40F6-9755-20CC2F7A436F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26050600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15493811&GUID=5E1B68B5-D7E1-4B5B-9001-3C1054455879"
+  },
+  {
+   "name": "CertifiedCopy26050600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651787&GUID=5599BFB3-F330-47E0-8200-6E28B28D28EA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of the movement of traffic on the 6500 block of Pine Ridge Road between Cheltenham Avenue and Fariston Drive, and removing the “No Parking Anytime” restriction on the 6500 block of Pine Ridge Road, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following one-way regulation is hereby established:\n\nPine Ridge Road between Cheltenham Avenue and Fariston Drive one way southbound.\n\nSECTION 2. The following regulation is hereby removed:\n\nNO PARKING ANYTIME restriction on the 6500 block of Pine Ridge Road.\n\nSECTION 3. This Ordinance shall take effect upon the successful one-month trial of the one way posting.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "05176cf016bd84d5772535cab3429e25d4a5a6603e61026b1ad76dddd1efd262"
+}

@@ -1,0 +1,43 @@
+{
+ "file_number": "250042",
+ "type": "Bill",
+ "status": "IN MAYOR'S OFFICE",
+ "final_action": "12/10/2026",
+ "title": "Amending Section 14-604 of The Philadelphia Code (“Accessory Uses and Structures”) to modify certain restrictions with respect to accessory dwelling units, and making conforming technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7114074&GUID=7F77F4AC-EAE7-4EE9-9EFD-F7CC7C2DB05F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25004200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13769020&GUID=CBC6E189-F994-4D6D-8EF6-8166D02343D9"
+  },
+  {
+   "name": "Proposed Amendment 250042 , 12-2-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16191080&GUID=8CEC3CB7-EEC0-4380-A578-A57DE80AA0DB"
+  },
+  {
+   "name": "Bill No. 25004201, As Amended in Committee, 12-2-2026",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16191459&GUID=FCC72335-4509-4D8D-8BAA-2D4E32EAF62C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-604"
+ ],
+ "sections_cited": [
+  "20-501"
+ ],
+ "n_additions": 9,
+ "n_deletions": 4,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-604 of The Philadelphia Code (“Accessory Uses and Structures”) to modify certain restrictions with respect to accessory dwelling units, and making conforming technical changes, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Section 14-604 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-600. USE REGULATIONS\n\n* * *\n\n§ 14-604. Accessory Uses and Structures.\n\n* * *\n\n(11) Accessory Dwelling Units.\n\n* * *\n\n(b) General.\n\nAccessory dwelling units are {+not+} subject to [all] applicable regulations of the zoning district in which they are located, {+except when a permit for new development of an accessory dwelling unit increases the gross floor area of buildings on the property by more than 10%+} [except as otherwise expressly stated in this section].\n\n(c) Where Allowed.\n\nAccessory dwelling units are allowed only on lots occupied by a single-family use [contained in a detached or semi-detached building in the permitted areas described in § 14-604(11)(d) (Permitted Areas), except within historic structures (as described in subsection (d)(.1) below), where accessory dwelling units are also permitted on lots occupied by a single-family use contained in an attached building.] Accessory dwelling units must be located within the interior of the principal building or within the interior of a detached accessory building, such as detached garages, that are in existence as of the effective date of this Zoning Code{+, including Historic structures+}.\n\n(d) [Permitted Areas.] {+Accessory Dwelling Units Where Generally Prohibited in Overlays.+}\n\n(.1) Historic Structures.\n\n{+In overlay districts in which reference is made to allowance of Accessory Dwelling Units only in buildings or structures that meet the conditions of this § 14-604(11)(d)(.1),+} Accessory Dwelling Units are permitted {+only when+} within any building or structure that, pursuant to Chapter 14-1000, has been designated as historic; or that is located in a district that has been designated as historic and that contributes, in the Historical Commission's opinion, to the character of such district.\n\n(.2) Large Lots in the RSA-5 and CMX-1 Districts.\n\nIn the RSA-5 and CMX-1 districts, an accessory dwelling unit is permitted, provided that:\n\n(.a) The area of the lot is a minimum of 1,600 sq. ft.; and\n\n(.b) No more than one dwelling unit is otherwise permitted.]\n\n{+(.3) Accessory Dwelling Units are permitted within the interior of the principal building on all single-family properties located within Councilmanic District No. 3, as defined in Section 20-501 (Boundaries of Districts), regardless of property zoning, lot size, historic status, or unit size.+}\n\n* * *\n\n(i) Size.\n\nThe floor area of an accessory dwelling unit may not exceed 800 sq. ft., except in historic structures (as described in subsection (d)(.1) above).\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e014d235a191a97aaee5a0482541fd613c745497380e25e4e7fcd935520b93e4"
+}

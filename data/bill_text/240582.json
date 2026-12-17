@@ -1,0 +1,30 @@
+{
+ "file_number": "240582",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 9-4400 of The Philadelphia Code, entitled “Responsible Business Operations,” by amending the definition of critical nuisance businesses and further clarifying an obstruction of an investigation, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6717425&GUID=D7DAEC8D-D8F9-43FF-A6B2-BFF1E04FA26B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24058200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13339580&GUID=12A97537-7E84-4526-A049-D39F65BAB482"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-4401"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-4400 of The Philadelphia Code, entitled “Responsible Business Operations,” by amending the definition of critical nuisance businesses and further clarifying an obstruction of an investigation, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-4400. RESPONSIBLE BUSINESS OPERATIONS\n\n* * *\n\n§ 9-4401. Definitions.\n\n* * *\n\n(5) Critical Nuisance Business. A business with respect to which a business owner has been issued a notice concerning serious violent behavior or obstruction of an investigation of serious violent behavior {+under this Chapter on more than one occasion during any twelve (12) month period.+}\n\n(6) Serious Violent Behavior. Conduct that would constitute any of the following offenses as defined in the Pennsylvania Crimes Code (18 Pa. C.S. §§ 101 et seq.): homicide; murder; aggravated assault; rape; or sexual assault.\n\n(7) Nuisance Business. Any business that is determined to be a chronic nuisance business or critical nuisance business.\n\n(8) Obstruction of an Investigation. Any {+intentional+} obstruction of, interference with or other impediment of the investigation of nuisance behavior or serious violent behavior by a business owner or an employee or agent of the business.\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "221659fc4c6ea33c069e71f5939d63dc9b98b4774536c955d63b59009df766eb"
+}

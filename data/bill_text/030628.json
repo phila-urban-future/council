@@ -1,0 +1,33 @@
+{
+ "file_number": "030628",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by adding a new Section 14-1628, entitled \"Third Councilmanic District Special Controls,\" prohibiting certain uses in the Third Councilmanic Disrict, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227485&GUID=703CE7F0-7687-4BCE-BA89-30BD795F2B46&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 03062800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199498&GUID=F5C5904E-63B6-4C1A-9246-4639CADC00D9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1628"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by adding a new Section 14-1628, entitled \"Third Councilmanic District Special Controls,\" prohibiting certain uses in the Third Councilmanic Disrict, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§14-1628. Third and First Councilmanic Districts Special Controls.+}\n\r\n\n\r\n\n{+(1) Uses prohibited. The sale by a restaurant of malt or brewed beverages for consumption off the premises shall be prohibited in the Third and First Councilmanic Districts, notwithstanding any other provision of this Code to the contrary.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3540d5b502648aa82afbb45d8916a3d72336b1e20c36378dfcc15a71e5f6a925"
+}

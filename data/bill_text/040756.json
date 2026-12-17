@@ -1,0 +1,31 @@
+{
+ "file_number": "040756",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity,\" by prohibiting the attendance of children under the age of six at certain movies shown at movie theatre establishments after 7:00 P.M., and amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades, and Professions,\" by conditioning licenses for the exhibition of motion pictures on compliance with that prohibition, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228482&GUID=DE62A2CF-BE0A-4AC5-A4FB-4E6785F13284&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04075600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195205&GUID=AEEB444B-BD69-4C50-BCCB-3A8199A9A229"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-308",
+  "9-704"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 10 of The Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” by prohibiting the attendance of children under the age of six at certain movies shown at movie theatre establishments after 7:00 P.M., and amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades, and Professions,” by conditioning licenses for the exhibition of motion pictures on compliance with that prohibition, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of the Philadelphia Code, entitled “Regulation of Businesses, Trades, and Professions,” is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES, AND PROFESSIONS\n\n* * *\n\nChapter 9-700. Amusement Businesses.\n\n* * *\n\n§9-704. Motion Pictures.\n\n* * *\n\n(3) License.\n\n* * *\n\n(b) All licenses shall be conditioned on continued compliance with Title 5 {+and §10-308+}.\n\n* * *\n\nSECTION 2. Title 10 of The Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” is hereby amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\n* * *\n\nChapter 10-300. Minors.\n\n{+* * *+}\n\n{+§10-308. Prohibition on Attendance of Children at Movies Shown After 7:00 P.M.+}\n\n{+(1) No adult shall bring a child under the age of six into a movie theatre to attend a movie after 7:00 P.M., unless that movie is rated “G” for general audiences.+}\n\n{+(2) No movie theatre establishment shall permit a child under the age of six to attend a movie after 7:00 P.M., unless that movie is rated “G” for general audiences.+}\n\n{+(3) Any adult found in violation of this Section shall be subject to a fine not to exceed fifty dollars ($50.00).+}\n\n{+(4) Any movie theatre establishment found in violation of this Section shall be subject to a fine not to exceed three hundred dollars ($300.00).+}\n\n* * *\n\n_________________________\n\nExplanation:\n\n{+Italics+} indicates new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "628b1766e302bb29a407a80264508fae54732a3a0b0e08ead1397b5d71a47bd3"
+}

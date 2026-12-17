@@ -1,0 +1,33 @@
+{
+ "file_number": "180348",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2018",
+ "title": "Amending Title 4 of The Philadelphia Code (The Philadelphia Building Construction and Occupancy Code), Subcode PM (The Philadelphia Property Maintenance Code), by adding requirements regarding the use of dumpsters on private property; and amending Section 10-722 of the Code, entitled \"Use of Dumpsters,\" to make conforming changes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3476271&GUID=CCF533E9-48C9-4D51-8785-A2440F6C1459&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18034800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6392847&GUID=5CB3B2FF-B5E6-4B70-A015-0860009983CE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-722",
+  "PM-308"
+ ],
+ "sections_cited": [
+  "9-604"
+ ],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 4 of The Philadelphia Code (The Philadelphia Building Construction and Occupancy Code), Subcode PM (The Philadelphia Property Maintenance Code), by adding requirements regarding the use of dumpsters on private property; and amending Section 10-722 of the Code, entitled “Use of Dumpsters,” to make conforming changes; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 4 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 4. THE PHILADELPHIA BUILDING\n\nCONSTRUCTION AND OCCUPANCY CODE.\n\n* * *\n\nCHAPTER 4-200.0 TEXT OF SUBCODES.\n\n* * *\n\nSUBCODE “PM” (THE PHILADELPHIA\n\nPROPERTY MAINTENANCE CODE)\n\n* * *\n\nCHAPTER 3\n\nGENERAL REQUIREMENTS\n\n* * *\n\nSECTION PM-308 RUBBISH AND GARBAGE\n\n* * *\n\n{+PM-308.4 Dumpster Enclosures. A dumpster, as defined in Section 10-722 of this Code (“Use of Dumpsters”), that is stored out-of-doors, but not in the public right-of-way, shall be maintained within an enclosure to conceal the dumpster from view from the right-of-way. A dumpster enclosure may be an opaque fence, a shrubbery fence, or an enclosed structure. Any structure built after the effective date of this provision for use as an enclosure for a dumpster shall comply with the requirements of Subcode B of Title 4, The Philadelphia Building Code, and Title 14, The Zoning Code.+}\n\n* * *\n\nSECTION 2. Section 10-722 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\n* * *\n\n§ 10-722. Use of Dumpsters.\n\n* * *\n\n(4) Duties of Licensees.\n\n* * *\n\n(c) Dumpster Maintenance.\n\n(1) Any dumpster on private property that is located outdoors shall be enclosed [according to regulations issued pursuant to Title 4, Subcode B, Section B-424 of this Code.] {+in accordance with the requirements of Section PM-308 of Title 4 of this Code (“Rubbish and Garbage”).+}\n\n* * *\n\nSECTION 3. The Regulations of the Department of Licenses and Inspections relating to Sections 9-604 and 10-722 of The Philaelphia Code, filed with the Department of Records on March 1, 1990, are hereby abrogated.\n\nSECTION 4. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ca97326b2d61e07a7dd5b8aec5f884ad97d6bd94fcb2f8f5b95fe5adf51f8404"
+}

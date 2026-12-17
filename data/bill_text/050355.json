@@ -1,0 +1,30 @@
+{
+ "file_number": "050355",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to the Philadelphia Home Rule Charter regarding City Council approval of rates and charges fixed by the Water Department for supplying water and sewage disposal services, and providing for the submission of the amendments to the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229183&GUID=06248FC8-34B0-480E-AF59-60FC45704931&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 05035500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193783&GUID=D2F1DE75-86E4-4D68-848C-617119FC07A2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "5-801"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nProposing an amendment to the Philadelphia Home Rule Charter regarding City Council approval of rates and charges fixed by the Water Department for supplying water and sewage disposal services, and providing for the submission of the amendments to the electors of Philadelphia.\n\r\n\nBody\n\r\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to the Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now, therefore,\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA,\n\r\n\nThat the following amendment to Article V of the Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\r\n\n\r\n\nARTICLE V\n\r\n\nEXECUTIVE AND ADMINISTRATIVE BRANCH POWERS AND DUTIES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 8 WATER DEPARTMENT\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§5-801. Rates and Charges.\n\r\n\n\r\n\nIn accordance with such standards as the Council may from time to time ordain, the Water Department shall fix and regulate rates and charges for supplying water, including charges to be made in connection with water meters, and for supplying sewage disposal services. No change in such rate shall be effective unless approved by Council. The standards pursuant to which rates and charges shall be fixed by the Department shall be such as to yield to the City at least an amount equal to operating expenses and interest and sinking fund charges on any debt incurred or about to be incurred for water supply, sewage and sewage disposal purposes. In computing operating expenses, there shall be included proportionate charges for all services performed for the Department by all officers, departments, boards or commissions of the City.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "1ad8074215b1f6af4046cf8ab2b5dcd48b71389a14483dd6efadbb41313ce4ed"
+}

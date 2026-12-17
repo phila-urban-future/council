@@ -1,0 +1,32 @@
+{
+ "file_number": "080023",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/13/2008",
+ "title": "Amending Chapter 17-1500 of The Philadelphia Code, entitled \"Annual Disparity Study and Participation Goals,\" by requiring certain additional information to be included in the Finance Director's required annual report, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232236&GUID=40787F3D-710E-4CF4-8B38-7EA25481E9B1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08002300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197090&GUID=956C09B3-A068-4804-8EA1-67E5B744EEA5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1503"
+ ],
+ "sections_cited": [
+  "6-109"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 17-1500 of The Philadelphia Code, entitled Annual Disparity Study and Participation Goals, by requiring certain additional information to be included in the Finance Director's required annual report, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 17-1500 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 17-1500. ANNUAL DISPARITY STUDY AND PARTICIPATION GOALS.\n\r\n\n* * *\n\r\n\n§ 17-1503. Other Matters That Must Be Included in Annual Report.\n\r\n\n(1) The Finance Director's annual report required by Section 6-109 of the Philadelphia Home Rule Charter shall, in addition to the Annual Disparity Study and the Annual Participation Goals, include the following related matters:\n\r\n\n* * *\n\r\n\n{+(c) A ranking of City departments and agencies by percentage levels of DBE utilization.+}\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "062c8a2d1162e489fb657fa60aa99b5e527610e97d60adab0690d3864f8e957d"
+}

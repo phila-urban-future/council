@@ -1,0 +1,28 @@
+{
+ "file_number": "130158",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/20/2013",
+ "title": "Regulating the direction of movement of traffic on 7th Street between Lehigh Avenue and Somerset Street",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1322870&GUID=88896676-BE14-47DF-ADBF-35314497A785&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13015800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2566112&GUID=E8E7CE76-EC85-409F-A99D-08B31496D206"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on 7th Street between Lehigh Avenue and Somerset Street\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following two-way regulation is hereby established:\n\r\n\n\r\n\n7th Street between Lehigh Avenue and Somerset Street two-way.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8d0b83a171767182dda3e91bd5f786c7bfd9ea44e2444e0bec9295442c7c356f"
+}

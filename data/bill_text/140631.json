@@ -1,0 +1,30 @@
+{
+ "file_number": "140631",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by extending the deadline for filing applications for the homestead exclusion; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1906020&GUID=CDF25005-B8D6-42E9-BE2F-74356B39621D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14063100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3257283&GUID=23DD9CAB-4EAB-4476-906D-80905E175D62"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled Real Estate Taxes, by extending the deadline for filing applications for the homestead exclusion; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-1301.1. Homestead Exclusion.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Administration and procedure.\n\r\n\n\r\n\n(a) Except as otherwise provided in this subsection{+,+} no later than [September 13] {+October 31+} of the year prior to the year in which the tax is due, the owner or owners of real property may apply to the OPA for designation of property as homestead property. Such application shall be in such form as the OPA shall prescribe, consistent with any form mandated by the Department of Community and Economic Development.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "da7a4082b7531bbf7568a27f51684c1b1c1502fd4ea3bc6a3dd9be8896ad1324"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "200257",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2020",
+ "title": "Regulating the direction of movement of traffic on certain portions of Manton Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4393800&GUID=0535BF73-6771-4FC3-BD42-3E99DEA6BC11&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20025700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9078935&GUID=4F851551-C8F7-43B4-8F0C-EA59C391AA4B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on certain portions of Manton Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation is hereby established:\n\nManton Street, between 24th Street and 25th Street, westbound.\n\nSECTION 2. This Ordinance shall take effect thirty days after it becomes law.",
+ "certified_version": "",
+ "sha256": "67b3ee06cbb7fefc8fe1e7665c693c081d8aa0037fffbd19e92fa7de00dee8be"
+}

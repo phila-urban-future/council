@@ -1,0 +1,30 @@
+{
+ "file_number": "010555",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/25/2001",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions\" by amending the provisions of Section 9-618 relating to the \"Sale of Spray Paint Containers and Indelible Markers\" to include the sale of Etching Acid and to make certain technical changes.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225810&GUID=15EB854B-8142-4505-803C-97950D28A483&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01055500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198575&GUID=9D00DED3-1ABC-4B01-A8A4-8404ABD64F15"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-618"
+ ],
+ "sections_cited": [],
+ "n_additions": 21,
+ "n_deletions": 12,
+ "italic_runs": 24,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions” by amending the provisions of Section 9-618 relating to the “Sale of Spray Paint Containers and Indelible Markers” to include the sale of Etching Acid and to make certain technical changes.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nTitle 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-600. SERVICE BUSINESSES\n\n* * *\n\n§9-618. Sale of Spray Paint Containers{+,+} [and] Indelible Markers {+and Etching Acid.+}\n\n(1) Definitions:\n\n* * *\n\n{+(b) Etching Acid. Any liquid, cream, paste or similar substance that can be used to etch, carve, engrave, or otherwise impair the physical integrity of glass or metal.+}\n\n[(b)]{+(c)+} Minor. Any person under the age of eighteen (18) years.\n\n[(c)] {+(d)+} Person. Any retail establishment.\n\n(2) License.\n\n(a) No person shall sell or offer for sale, transfer or offer for transfer any spray paint container{+,+} [or] indelible marker {+or etching acid+} unless that person has obtained a license from the Department of Licenses and Inspections.\n\n* * *\n\n(3) Prohibited Conduct:\n\n(a) No person shall sell or offer for sale, transfer or offer to transfer any spray paint container{+,+} [or] indelible marker {+or etching acid+} unless such spray paint container{+,+} [or] indelible marker {+or etching acid+} is held for sale or transfer in an enclosed device which is constructed to prevent removal of the merchandise except by authorized attendants or is stored, out of sight, in such a way as to prevent free access to the merchandise by the public.\n\n(b) No person shall sell or otherwise transfer any spray paint container{+,+} [or]indelible marker {+or etching acid+} to a minor, unless said minor is accompanied by parent or legal guardian at time of purchase or transfer.\n\n(c) No minor shall, at the time of purchase of items specified in Section 9-618[(2)]{+(3)+}(b), knowingly furnish fraudulent evidence of majority including, but not limited to, a motor vehicle operator’s license, a registration certificate issued under the Federal Selective Service Act, an identification card issued to a member of the Armed Forces, or any document issued by a federal, state, county or municipal government.\n\n* * *\n\n(5) Penalties.\n\n* * *\n\nIn addition, the Department may confiscate the entire inventory of spray paint containers{+,+} [and] indelible markers {+and etching acid+} from a business for a second or repeated violation of this section or for failure to obtain the license required in Section 9-618(2). The business proprietor may reclaim the spray paint containers{+,+} [and] indelible markers {+and etching acid+} upon payment of a [two] {+three+} hundred [(200)] {+(300)+} dollar confiscation fee.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "75b454af682ddb9d668a6e0c31bf98606b976b6a61222169632f701debdb73e9"
+}

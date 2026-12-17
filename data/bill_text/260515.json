@@ -1,0 +1,41 @@
+{
+ "file_number": "260515",
+ "type": "Bill",
+ "status": "IN MAYOR'S OFFICE",
+ "final_action": "12/10/2026",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wyalusing Avenue, Lancaster Avenue, May Street, Westminster Avenue, and 47th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8028956&GUID=A68EE8AA-E4C6-4038-B6BB-3F7EBB4092DD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 26051500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15493820&GUID=C3524D4D-EFD3-4E8D-8BCF-06743663C243"
+  },
+  {
+   "name": "Proposed Amendment, Bill 260515, As Amended in Committee, 12-2-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16191171&GUID=2809A1EA-3374-4352-814C-3FA0A3B1EF45"
+  },
+  {
+   "name": "Bill No. 26051501, As Amended in Committee, 12-2-26",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16191172&GUID=502F2D9F-4E75-44EC-858A-A811312814B5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wyalusing Avenue, Lancaster Avenue, May Street, Westminster Avenue, and 47th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Wyalusing Avenue, Lancaster Avenue, May Street, Westminster Avenue, and 47th Street from the existing zoning designations indicated on Map “A,” set forth below, to the zoning designations indicated on Map “B,” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nSECTION 3. The provisions of this Ordinance shall expire two years after it becomes law, and the zoning maps shall revert to the position they were in as if this Ordinance had not been enacted.\n\nEnd",
+ "certified_version": "",
+ "sha256": "17cbd6a6f00afc00301431fccf23fa57bf097b35fa344954d9e90056ef8a57d6"
+}

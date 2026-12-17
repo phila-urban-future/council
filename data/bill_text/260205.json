@@ -1,0 +1,34 @@
+{
+ "file_number": "260205",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Section 19-1806 of The Philadelphia Code, entitled “Authorization of Realty Use and Occupancy Tax,” to clarify the imposition of the tax on the use or occupancy of real estate with respect to cell towers; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7948821&GUID=56AF501C-1DD1-4E95-9795-AD47616AEA21&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26020500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15318814&GUID=B9C57C27-11CD-4562-B4E9-40D25D2B1E06"
+  },
+  {
+   "name": "CertifiedCopy26020500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15587348&GUID=1C743E4F-0430-495C-9BD1-7B8C2EDCD105"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1806"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 1,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1806 of The Philadelphia Code, entitled “Authorization of Realty Use and Occupancy Tax,” to clarify the imposition of the tax on the use or occupancy of real estate with respect to cell towers; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1800 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n* * *\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION.\n\n* * *\n\n§ 19-1806. Authorization of Realty Use and Occupancy Tax.\n\n(1) Definitions. In this Section the following definitions shall apply:\n\n* * *\n\n{+(h) Cell Tower. Any transmitting device, whether free-standing or affixed to another structure, having one or more antennae and transmitting and receiving signals for a cellular telephone network.+}\n\n* * *\n\n(4) Rate and Computation of Tax.\n\n{+* * *+}\n\n(c) Computation for Tax Years beginning on or after July 1, 2013. The tax to be paid by the user or occupier, for the tax year beginning July 1, 2013, and for all tax years thereafter, shall be computed as follows:\n\n(.1) First, calculate the [following product:] {+value of the real estate subject to use and occupancy tax:+}\n\n{+(.a) For all business use and occupancy other than cell towers, the value of the real estate subject to use and occupancy tax equals the following product:+}\n\nSquare feet occupied or used Total sq. ft. available for use or occupancy on the real estate\n\nx\n\nAssessed value\n\n{+(.b) For cell tower business use, the value of the real estate subject to use and occupancy tax equals the total assessed value of the individual cell tower itself, as most recently returned by the Office of Property Assessment prior to the start of the tax year.+}\n\n{+(.c) Where a property features both square footage that is available for business use and occupancy in addition to a cell tower, the value of the real estate subject to use and occupancy tax for each such use shall be calculated separately and the values combined.+}\n\n{+(i) For the purposes of this calculation only, 100 sq. ft. shall be used to represent each individual cell tower. The value of the square footage subject to use and occupancy tax equals the following product:+}\n\n{+Square feet occupied or used (less 100 sq. ft. per cell tower) Total sq. ft. available for use or occupancy of the real estate (less 100 sq. ft. per cell tower)+}\n\n{+x+}\n\n{+(Assessed value - Assessed Value of any Cell Tower)+}\n\n{+(ii) For the purpose of this calculation, the value of any cell tower business use shall be calculated as provided in (.b) above.+}\n\n* * *\n\nSECTION 2: Effective Date. This bill shall be effective January 1, 2027.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "58aa6feacf40cccdcf44ff3407b59bea33177a003f0d8e40552e1e6abee8a4e4"
+}

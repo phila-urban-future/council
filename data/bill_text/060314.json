@@ -1,0 +1,32 @@
+{
+ "file_number": "060314",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2006",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into an agreement to sublease from the Philadelphia Municipal Authority the 1st and 2nd floors of a building located at 5201 Old York Road, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230387&GUID=AF66B2CE-75C4-4BAF-897B-1022EF05D830&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06031400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194625&GUID=7CDC9785-250E-494B-A8FC-2E41EBCBF461"
+  },
+  {
+   "name": "CertifiedCopy06031400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195510&GUID=B572986B-FB81-45FF-ACD2-7F0EE396C88D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into an agreement to sublease from the Philadelphia Municipal Authority the 1st and 2nd floors of a building located at 5201 Old York Road, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to enter into an agreement, under terms and conditions substantially set forth in Exhibit \"A\" attached hereto, to sublease from the Philadelphia Municipal Authority the 1st and 2nd floors of a building located at 5201 Old York Road.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and carry out the purpose of this Ordinance.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "be9b0fa65d7989eb60de4de02ef0454814559db09fa318aa66f9659c61922cbc"
+}

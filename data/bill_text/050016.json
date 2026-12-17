@@ -1,0 +1,32 @@
+{
+ "file_number": "050016",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2005",
+ "title": "Amending Chapter 19-1400 of The Philadelphia Code, entitled \"Realty Transfer Tax,\" by excluding from the tax certain sub-subleases of property by the Fairmount Park Historic Preservation Trust, Inc. (\"Trust\") pursuant to a Master Sublease Agreement between the Philadelphia Authority for Industrial Development (\"PAID\") and the Trust, and pursuant to a Master Lease Agreement between the City and PAID, all as authorized by Bill No. 505 (approved June 8, 1993), under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228844&GUID=C0F32F22-04FB-498F-87E6-5CD862A7CC8B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05001600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193641&GUID=CFCD4454-B3F4-418F-B12E-64C919B9E0E0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1405"
+ ],
+ "sections_cited": [
+  "19-1403"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1400 of The Philadelphia Code, entitled Realty Transfer Tax, by excluding from the tax certain sub-subleases of property by the Fairmount Park Historic Preservation Trust, Inc. (Trust) pursuant to a Master Sublease Agreement between the Philadelphia Authority for Industrial Development (PAID) and the Trust, and pursuant to a Master Lease Agreement between the City and PAID, all as authorized by Bill No. 505 (approved June 8, 1993), under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 19-1400. REALTY TRANSFER TAX.\n\r\n\n* * *\n\r\n\n§19-1405. Excluded Transactions.\n\r\n\nThe tax imposed by Section 19-1403 shall not be imposed upon:\n\r\n\n* * *\n\r\n\n{+(27) A sub-sublease by the Fairmount Park Historic Preservation Trust, Inc. (Trust) of a property that has been leased by the City to the Philadelphia Authority for Industrial Development (PAID) under a Master Lease Agreement and sub-leased by PAID to the Trust under a Master Sublease Agreement, all as authorized by and subject to the provisions of Bill No. 505 (approved June 8, 1993).+}\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "226b25e71c083f66729e64d27114c6c9c84a2f1604a8bbbff04ce59c121eec17"
+}

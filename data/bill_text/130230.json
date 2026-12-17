@@ -1,0 +1,28 @@
+{
+ "file_number": "130230",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/25/2013",
+ "title": "Naming and designating the property located at 12601 Townsend Road as \"The Rosemary Montagno Senior Center.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1323543&GUID=8A9F6FD7-C1BD-49BF-94A8-13174F6C40E7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13023000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2507051&GUID=4E558F9F-977A-4CD8-8CCD-44A386CD42DD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nNaming and designating the property located at 12601 Townsend Road as The Rosemary Montagno Senior Center.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The property located at 12601 Townsend Road is hereby named and designated as The Rosemary Montagno Senior Center.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b872aa44402890a4a33a691a82bb1d61f22052ee7e188b4165d796c25723c4a8"
+}

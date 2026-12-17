@@ -1,0 +1,30 @@
+{
+ "file_number": "050795",
+ "type": "Bill",
+ "status": "VETOED",
+ "final_action": "5/25/2006",
+ "title": "Amending Title 20 of The Philadelphia Code, entitled \"Officers and Employees,\" by creating a new Chapter 20-1100, entitled \"Employee Benefits,\" to provide for certain benefits for City employees on military leave of absence, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229623&GUID=2C7E391F-B181-43EE-8A0A-F33E6D635FDC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05079500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193959&GUID=3A208005-0334-45FB-9340-332CBB06F947"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-1101"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 20 of The Philadelphia Code, entitled Officers and Employees, by creating a new Chapter 20-1100, entitled Employee Benefits, to provide for certain benefits for City employees on military leave of absence, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 20 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 20. OFFICERS AND EMPLOYEES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 20-1100. EMPLOYEE BENEFITS+}\n\r\n\n\r\n\n{+§ 20-1101. Military Leave.+}\n\r\n\n{+(1) Any City employee who, because of an order of any branch of the United States military reserves, the Civilian Public Health Service Reserve Corps or the National Guard, in which he or she is a member, to participate in training or perform active service, requests a leave of absence from City service, shall be granted a leave of absence without loss of pay or health benefits, for a period not to exceed thirty (30) days of such training or active service in any calendar year.+}\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "",
+ "sha256": "d84c7138715e412ef221bdeaf0a9a338675f6b600584aa131659a7b7a6a1035f"
+}

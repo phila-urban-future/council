@@ -1,0 +1,30 @@
+{
+ "file_number": "060016",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Subcode PM (The Philadelphia Property Maintenance Code) of The Philadelphia Code, by amending Section PM-306.0 entitled \"Vacant Premises,\" by requiring owners to maintain property insurance on vacant premises, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230089&GUID=ED64E8B3-21F6-458F-B90E-73E053736482&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06001600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194356&GUID=44DDE198-FFAF-476A-B861-51CB3FA0C8DB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "PM-306"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subcode PM (The Philadelphia Property Maintenance Code) of The Philadelphia Code, by amending Section PM-306.0 entitled Vacant Premises, by requiring owners to maintain property insurance on vacant premises, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section PM-306.0 of Subcode PM (The Philadelphia Property Maintenance Code) of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nSUBCODE \"PM\" (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION PM-306.0 VACANT PREMISES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+PM-306.7 Insurance: The owner of any vacant premises shall maintain property insurance to cover any damage caused by negligence on the vacant premises, including but not limited to injuries or damages that occur on adjacent properties. Subsections PM-306.3, PM-306.4 and PM-306.5 regarding notice, compliance and penalties shall not apply to violations of this subsection. Any owner who violates this subsection shall be subject to a fine as set forth in subsection A-601.1 of the Administrative Code. Each day that a violation continues shall be deemed a separate offense.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4bcf850010d49730582ea35940883e2358f862816fc6df802a23d211f575e907"
+}

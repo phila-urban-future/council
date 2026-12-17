@@ -1,0 +1,30 @@
+{
+ "file_number": "090814",
+ "type": "Bill",
+ "status": "PLACED ON FILE",
+ "final_action": "",
+ "title": "Amending Section 17-109 of The Philadelphia Code, entitled \"Local Bidding Preferences,\" by increasing the local business preference percentage, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234002&GUID=638E41CD-FEF3-4C1D-8D47-E0F7E7E26B27&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09081400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200706&GUID=CECF4F86-3084-4057-A4E0-D41EE61B1162"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-109"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Tms Rmn;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 17-109 of The Philadelphia Code, entitled Local Bidding Preferences, by increasing the local business preference percentage, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 17-109 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§ 17-109. Local Bidding Preferences.\n\r\n\n\r\n\n* * *\n\r\n\n(5) Award of City Contracts.\n\r\n\n\r\n\n(a) On any contract for which the City secures competitive bids pursuant to Section 8- 200(1) of the Home Rule Charter, the Commissioner shall award a [five percent] {+ten percent (10%)+} bid preference to any Local Business Entity that submits with\n\r\n\nits bid:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) In determining the lowest responsible bidder on any such contract, the Commissioner shall subtract [five percent] {+ten percent (10%)+} from the bid of any Local Business Entity awarded such a preference, or shall implement the bid preference otherwise pursuant to regulations promulgated by the Commissioner.\n\r\n\n\r\n\n\r\n\n\r\n\nThe local preference must be applied to all price quotations at the time of price submittals.\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n{+Bold Italics+} indicate new matter added.\n\r\n\n[brackets] indicates matter deleted\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0453ce82c35253f7cc33c39e49f38262afc5e10c6adc539fd5dc25f67572a9ee"
+}

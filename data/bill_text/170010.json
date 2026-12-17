@@ -1,0 +1,31 @@
+{
+ "file_number": "170010",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2017",
+ "title": "Establishing parking regulations in the vicinity of: Henry avenue to Ainslie street; 52nd street to Woodbine avenue; Midvale avenue to East Falls station; Midvale avenue to Stokley street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2947963&GUID=6DA30E36-4485-41DC-B7FC-A0BEB3CD5224&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17001001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5132730&GUID=4F53B94C-BE50-413E-BCC5-BADAC8464DEA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Henry avenue to Ainslie street; 52nd street to Woodbine avenue; Midvale avenue to East Falls station; Midvale avenue to Stokley street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 6:00 PM\n\nMonday – Friday\n\nExcept RPP# 8\n\nHenry avenue, east side, Ainslie street to Tilden street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00 AM – 8:00 PM\n\nMonday – Friday\n\nExcept RPP# 3\n\n52nd street, both sides, Woodbine avenue to Drexel road.\n\nSECTION 3. The following parking regulation is hereby established:\n\nOne Hour Parking\n\n8:00 AM – 12:00 AM\n\nMonday – Saturday\n\nExcept RPP# 8\n\nMidvale avenue, north side, East Falls Station drive to Fredrick street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:30 AM – 6:30 PM\n\nMonday – Friday\n\nExcept RPP# 8\n\nMidvale avenue, both sides, Stokley street to Fox street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9994bb0865dd125c2936c15ad318167e93fd7ac6f54ef7a7bbefcbe839b5c394"
+}

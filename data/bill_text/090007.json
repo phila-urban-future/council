@@ -1,0 +1,30 @@
+{
+ "file_number": "090007",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/19/2009",
+ "title": "Amending Section 19-203 of The Philadelphia Code, entitled \"Payroll Deductions,\" to add the Friends of the Free Library Philadelphia to the list of designated payees to whom an employee may direct payroll deductions; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233193&GUID=5AA2CD0D-177D-4BA9-8F0C-32C0F6F15DB3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09000700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198011&GUID=CEEEA3A3-58D8-4CAB-AE83-7620BB7C980D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-203 of The Philadelphia Code, entitled Payroll Deductions, to add the Friends of the Free Library Philadelphia to the list of designated payees to whom an employee may direct payroll deductions; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 19-200. CITY FUNDS--DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-203. Payroll Deductions.\n\r\n\n\r\n\n(1) The Director of Finance shall, as authorized or directed from time to time by the Code, deduct and withhold from the salary or wages of any employee of the City, such sum as the employee may authorize, or as may be directed by the Code and shall pay over such deductions to the designated payee.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Payroll deductions may be authorized by City employees for:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) Friends of the Free Library Philadelphia.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e059ffd3f7eb4cc63842660341757f0bd6e0cbb2ac32dab4dc5cd75f85d64ba6"
+}

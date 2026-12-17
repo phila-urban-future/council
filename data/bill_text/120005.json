@@ -1,0 +1,28 @@
+{
+ "file_number": "120005",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on Front Street, from 65th Avenue to Godfrey Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235977&GUID=31C9D306-0725-4846-8918-36B23E097042&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12000500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202536&GUID=4EB41E46-4D8A-4D74-80A2-DE76D8470D38"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Front Street, from 65th Avenue to Godfrey Avenue, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\nNO TRUCK PARKING\n\r\n\nFront street, from 65th Avenue to Godfrey Avenue, both sides.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "6df484473f1638263bc1805d63ee4d2a309e7450897a99bb112551edb15585f2"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "180949",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2900 of The Philadelphia Code, entitled \"Senior Citizen Low Income Special Tax Provisions,\" by increasing the maximum income that will qualify claimants for the tax freeze authorized by this Chapter, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3710592&GUID=2A035676-A324-4A05-BD9E-325F056C0D55&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18094900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6703567&GUID=6A600F39-C74F-4FF0-99FE-EC05921F1B8D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2902"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2900 of The Philadelphia Code, entitled “Senior Citizen Low Income Special Tax Provisions,” by increasing the maximum income that will qualify claimants for the tax freeze authorized by this Chapter, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2900 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2900. SENIOR CITIZEN LOW INCOME SPECIAL TAX PROVISIONS\n\n* * *\n\n§ 19-2902. Definitions.\n\nAs used in this Chapter:\n\n* * *\n\n(2) Low income taxpayer.\n\n* * *\n\n(b) For tax year 2009 and thereafter, a taxpayer whose income does not exceed the maximum annual income allowable for an eligible claimant to participate in either the Pharmaceutical Assistance Contract for the Elderly (PACE) program or the Pharmaceutical Assistance Contract for the Elderly Needs Enhancement Tier (PACENET) established under Chapter 5 of the State Lottery Law, 72 P.S. §§ 3761-501 et seq.\n\n{+(c) For tax year 2019 and thereafter, a taxpayer whose income does not exceed $27,500 in the case of single persons and $35,500 in the case of the combined annual income of persons married to each other, or such other maximum annual income limitation set by the General Assembly for eligible claimants to participate in the PACE or PACENET programs.+}\n\n[(c)]{+(d)+} For purposes of this Section, \"income\" shall be defined as it is in Chapter 5 of the State Lottery Law.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cd5b5fd8a7caf76735a0f950bb5cf612184d8cbb0ad9a502f8013d29f662e136"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "220081",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 14-1000 of The Philadelphia Code, entitled “Historic Preservation,” by adding a new section prohibiting the demolition of buildings or other structures located within the Eighth Councilmanic District, and providing that such prohibition shall expire after a specified period of time, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5437774&GUID=B8D52DAD-ED76-4E78-B16D-09A07F998F11&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22008100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10507578&GUID=C56C7955-73DA-459C-9B8A-66E14E19DC82"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1010"
+ ],
+ "sections_cited": [
+  "14-1005"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 14-1000 of The Philadelphia Code, entitled “Historic Preservation,” by adding a new section prohibiting the demolition of buildings or other structures located within the Eighth Councilmanic District, and providing that such prohibition shall expire after a specified period of time, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 14-1000 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nCHAPTER 14-1000. HISTORIC PRESERVATION.\n\n* * *\n\n§ 14-1010. Eighth Councilmanic District Development Moratorium.\n\n(1) {+Definitions.+}\n\n{+(a) “Total demolition” means removal or partial removal of structural elements for the purpose of removal of an entire structure.+}\n\n(2) {+No total demolition of any building or other structure among the designated properties in the Eighth Councilmanic District area shall be permitted, unless either: (a) such demolition is necessary to abate an imminently dangerous condition as determined by the Department of Licenses and Inspections; or (b) a permit for such demolition is obtained in accordance with the provisions of § 14-1005 (“Regulation”), applying those provisions as if the designated properties in the Eighth Councilmanic District area constituted, collectively, a designated historic district.+}\n\n(3) {+The provisions of this Section shall not apply to demolition for projects valued at $150,000 or under.+}\n\n(4) {+Sunset. The provisions of this Section shall expire six months after it became law.+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b7a205a17c0140b45594f72140f588fe2c5d7920abd6ea343849168e511a18a4"
+}

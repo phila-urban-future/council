@@ -1,0 +1,28 @@
+{
+ "file_number": "090438",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Establishing a no truck parking regulation on Vernon Road, from Cheltenham avenue to Michener avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233624&GUID=133A8E81-A5B2-4115-8DF0-69D71CDEABB5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09043800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198150&GUID=D5D52396-0D75-4F09-8973-A40067566CE2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Vernon Road, from Cheltenham avenue to Michener avenue, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n{+NO TRUCK PARKING+}\n\r\n\n{+Vernon Road, from Cheltenham Avenue to Michener Avenue, both sides.+}\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "5527c8978f7877fda125e60ef51d52e07512056f4e02573fff29442dc8cb2dea"
+}

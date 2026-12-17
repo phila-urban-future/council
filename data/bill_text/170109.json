@@ -1,0 +1,28 @@
+{
+ "file_number": "170109",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/16/2017",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Philadelphia Authority for Industrial Development, all or part of a parcel of land located in the area bounded by Ridge Avenue, Leverington Avenue, Mitchell Street, and Krams Avenue, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2957509&GUID=9BD69998-51C4-4621-9F46-8C2622466B00&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17010900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5082486&GUID=5681CC60-AEB2-49D0-B484-6AC466375476"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Philadelphia Authority for Industrial Development, all or part of a parcel of land located in the area bounded by Ridge Avenue, Leverington Avenue, Mitchell Street, and Krams Avenue, for further conveyance, under certain terms and conditions.\n\nBody",
+ "certified_version": "",
+ "sha256": "27f41c83568d2bc7215ee6f5a88d61f2a1c684353139c78f5b74234cc6ea80c7"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "180727",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Establishing a parking regulation on 33rd street, both sides, Haverford avenue - Wallace street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678656&GUID=EA375D14-8690-456B-B618-8F8C5C9B801A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18072700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6723166&GUID=083296A2-1C17-4B6F-A85E-35DA0B9B14EC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on 33rd street, both sides, Haverford avenue – Wallace street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour parking\n\n8:00 A.M. to 6:30 P.M.\n\nExcept Sunday\n\nExcept #3\n\n33rd street, both sides, Haverford avenue – Wallace street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2c2ee87901a2aefca28f1b18fb8902cc67d104dfe7ceb6937fad1d66d4a72d03"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "020574",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Revising parking regulations on Tenth street, both sides, from Catharine street to Christian street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226590&GUID=865AB69D-FA54-403C-924A-1F9313849B05&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02057400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198829&GUID=05E37C9B-4083-435C-8AB5-17F2CCF25EC7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising parking regulations on Tenth street, both sides, from Catharine street to Christian street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby terminated:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nTenth street, both sides, Catharine street to Christian street.\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 10:00PM\n\r\n\n(Monday through Wednesday)\n\r\n\n8:00AM to Midnight\n\r\n\n(Thursday through Saturday)\n\r\n\n\r\n\nTenth street, both sides, Catharine street to Christian street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "da69b66de46997299976d6d0ff50cfd2127d88b6eeb5a01dd2e6a54dd8c889d0"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "080792",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-205 of The Philadelphia Code, relating to Sidewalk Sales by prohibiting sidewalk sales within twenty-five feet of 2510 Cheltenham Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233008&GUID=CD9538BD-7AFC-442D-8E8C-C224B4AF12CB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08079200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197509&GUID=BA6EC487-AD47-457B-977B-5EC2B7923282"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, relating to Sidewalk Sales by prohibiting sidewalk sales within twenty-five feet of 2510 Cheltenham Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code, relating to Sidewalk Sales and vending, is amended to read as follows:\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nProhibited conduct. No person or vendor shall:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(.b) Within twenty-five feet of 2510 Cheltenham avenue three vendors may occupy blockface according to seniority.]\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "47f9abe68a97d64e3dc021cb6119d0d403ba0db56e48c36cd416a5bfa583dc63"
+}

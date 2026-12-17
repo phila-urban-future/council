@@ -1,0 +1,28 @@
+{
+ "file_number": "010318",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2001",
+ "title": "Revising parking regulations on Fairmount avenue, both sides, from Front street to Second street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225573&GUID=AC5A2FD1-DC60-437C-A6BD-6B71C68D5183&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01031800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198494&GUID=B937BD16-76E4-447F-9CB1-903CF31AF7E9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising parking regulations on Fairmount avenue, both sides, from Front street to Second street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby terminated:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00 AM to 6:30 PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nFairmount avenue, both sides, Front street to Second street.\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00 AM to 2:00 AM\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nFairmount avenue, both sides, Front street to Second street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cfb1ebfbd46ed6e173037c208d309c415510df89aa9d5e9497703914f1e10fbc"
+}

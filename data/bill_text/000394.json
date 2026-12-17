@@ -1,0 +1,30 @@
+{
+ "file_number": "000394",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/14/2000",
+ "title": "Authorizing the revision of lines and grades on a portion of City Plan No. 18-S by striking from the City Plan and vacating Thirty-sixth street from Wharton street to Grays Ferry avenue and placing on the City Plan a certain right-of-way within the bed of Thirty-sixth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224832&GUID=F1291388-7E3F-455F-99CF-DEEE10369822&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00039400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198295&GUID=835E6223-962A-4A5C-ACFE-F4F45A229B85"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-405"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the revision of lines and grades on a portion of City Plan No. 18-S by striking from the City Plan and vacating Thirty-sixth street from Wharton street to Grays Ferry avenue and placing on the City Plan a certain right-of-way within the bed of Thirty-sixth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-405 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is authorized to revise the lines and grades on a portion of City Plan No. 18-S by:\n\r\n\n\r\n\n(a) Striking from the City Plan and vacating Thirty-sixth street from Wharton street to Grays Ferry avenue.\n\r\n\n\r\n\n(b) Placing on the City Plan a right-of-way for drainage purposes, water main purposes and gas main purposes, fifty (50) feet wide, within the lines of Thirty-sixth street, being stricken and vacated under authority of this Ordinance.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6ba7ac2e8df32241e684148caa5d6bac81463608c73e12581f5d94e7c048bf1a"
+}

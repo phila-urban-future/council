@@ -1,0 +1,31 @@
+{
+ "file_number": "090297",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Subcode \"P\" (The Philadelphia Plumbing Code) of Title 4 of The Philadelphia Code (\"The Philadelphia Building Construction And Occupancy Code\") by providing for the underground use of ABS plastic pipe and PVC plastic pipe, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233483&GUID=1D0FEE49-98D2-4B02-A9FC-23948C3DFA7D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09029700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197883&GUID=CEC4CBB8-173A-49A6-95D9-928730787E3F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "P-201",
+  "P-202"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subcode P (The Philadelphia Plumbing Code) of Title 4 of The Philadelphia Code (The Philadelphia Building Construction And Occupancy Code) by providing for the underground use of ABS plastic pipe and PVC plastic pipe, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Subcode P of Title 4 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING\n\r\n\nCONSTRUCTION AND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 4-200.0. TEXT OF SUBCODES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE P\n\r\n\n(THE PHILADELPHIA PLUMBING CODE)\n\r\n\n\r\n\n* * *\n\r\n\n{+CHAPTER 2+}\n\r\n\n{+RULES AND DEFINITIONS+}\n\r\n\n\r\n\n{+SECTION P-201.0 USE OF ABS AND PVC PLASTIC PIPING+}\n\r\n\n\r\n\n{+P-201.1 Use Of ABS and PVC Plastic Piping. Notwithstanding any provision of this Code or the regulations adopted thereunder to the contrary, ABS and PVC plastic may be used for the following to the full extent permitted by the International Code Council International Plumbing Code:+}\n\r\n\n\r\n\n{+1. Underground and exterior waste piping.+}\n\r\n\n\r\n\n{+P-201.2 Installation Of ABS and PVC Plastic Piping. Notwithstanding any provision of this Code or the regulations adopted thereunder to the contrary, rules applicable specifically to the underground installation of ABS and/or PVC plastic piping shall not apply, except to the extent such rules are required by the International Code Council International Plumbing Code.+}\n\r\n\n\r\n\n\r\n\nSECTION P-202.0 GENERAL DEFINITIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "3d108c0d1d51fbf54793e1c72c0b244d8e76efed0e37a062cc4b0c4228155223"
+}

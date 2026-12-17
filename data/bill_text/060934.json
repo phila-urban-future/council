@@ -1,0 +1,32 @@
+{
+ "file_number": "060934",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/1/2007",
+ "title": "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate 1716-32 Frankford Avenue, for further conveyance at fair market value.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231007&GUID=3A97B2AE-677D-44BD-9819-02DC7C2E744A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06093400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195800&GUID=996F5AD3-381E-4BDD-81FF-AC00CB7EE278"
+  },
+  {
+   "name": "CertifiedCopy06093400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196042&GUID=D45292A0-79B2-4137-AC93-6A94BD342663"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to a certain tract of City-owned land with buildings and improvements thereon, situate 1716-32 Frankford Avenue, for further conveyance at fair market value.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development for nominal consideration, a deed conveying fee simple title to a certain tract of City-owned land, with the buildings and improvements thereon, situate 1716-32 Frankford Avenue, for further conveyance at fair market value.\n\r\n\n\r\n\nSECTION 2. Net proceeds from the sale of this property shall be deposited in the City's General Fund.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "947ed7330e7cf9b36ac13252345fb5dedbe49fa22f804a8d5c43d294c0dfec57"
+}

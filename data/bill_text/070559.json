@@ -1,0 +1,33 @@
+{
+ "file_number": "070559",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2007",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" by providing for the removal or immobilization of vehicles illegally parked in reserved spaces for the physically handicapped and severely-disabled veterans and of vehicles blocking any part of a curb cut or handicapped ramp.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231615&GUID=FB5F49E3-7014-435A-B8B9-5CA501A13B17&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07055900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196710&GUID=DC47D364-112E-4FDB-8929-54D50E080364"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2405"
+ ],
+ "sections_cited": [
+  "12-1117",
+  "12-913"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, entitled Traffic Code, by providing for the removal or immobilization of vehicles illegally parked in reserved spaces for the physically handicapped and severely-disabled veterans and of vehicles blocking any part of a curb cut or handicapped ramp.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\r\n\nSECTION 1. Section 12-2405 of The Philadelphia Code, entitled Removal or Immobilization of Parked Vehicles; Notice, is hereby amended as follows:\n\r\n\n\r\n\n§ 12-2405. Removal or Immobilization of Parked Vehicles; Notice.\n\r\n\n\r\n\n(1) Any vehicle may be removed, by means of towing to the nearest Official Towing Station or immobilized for up to seventy-two (72) hours by means of applying a boot and then towed to the nearest Official Towing Station if not reclaimed, by or under the direction of a member of the Department, or its designated agent whenever any vehicle is:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(j) parked in violation of Section 12-913(1)(a)(x), which prohibits the parking of a vehicle where any part of the vehicle would block any part of a curb cut or handicapped ramp;+}\n\r\n\n\r\n\n{+(k) parked in violation of Section 12-1117(4)(b), which prohibits the parking of a vehicle in parking spaces reserved for physically handicapped persons and severely-disabled veterans;+}\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately upon final approval.\n\r\n\n\r\n\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "698b65db36e94fe166d074ce3161fc9275263f25cf2d27f52288dc11f3739541"
+}

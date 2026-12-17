@@ -1,0 +1,28 @@
+{
+ "file_number": "050664",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Establishing a parking regulation on Griscom street, both sides, Oxford avenue to Arrott street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229492&GUID=A1F79CCE-7C33-4DE2-9F25-C5A1F0962BDB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05066400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194320&GUID=2FAF832B-88AC-4540-8798-81F94DFB95BF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Griscom street, both sides, Oxford avenue to Arrott street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\n(Except Saturday & Sunday)\n\r\n\n\r\n\nGriscom street, both sides, Oxford avenue to Arrott street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8f08ef0d27007a1ad3b7e8d6a5dcd61d3797b16fe5721158b5f815a3140333e7"
+}

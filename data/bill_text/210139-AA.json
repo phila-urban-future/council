@@ -1,0 +1,46 @@
+{
+ "file_number": "210139-AA",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/6/2021",
+ "title": "Amending Chapter 19-500 of The Philadelphia Code, entitled “Taxes and Rents - General,” by adding required conditions and information for reporting adjustments to taxable income, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4801711&GUID=24923277-4070-4322-9DA1-2407C39794BD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 21013900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9199830&GUID=8B3A92F3-764B-43BC-A1C8-ACABA3100E51"
+  },
+  {
+   "name": "Bill No. 210139-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9325587&GUID=75D02B74-196B-4758-9B90-5D822B2B9A97"
+  },
+  {
+   "name": "Bill No. 210139-AA02, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9369518&GUID=8B23F096-9586-4FE4-8D09-2AD1CCCCBBA3"
+  },
+  {
+   "name": "CertifiedCopy210139-AA02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9417426&GUID=64464521-BC4A-4DB7-98A7-4658E88F32E5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-515"
+ ],
+ "sections_cited": [],
+ "n_additions": 18,
+ "n_deletions": 0,
+ "italic_runs": 35,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-500 of The Philadelphia Code, entitled “Taxes and Rents - General,” by adding required conditions and information for reporting adjustments to taxable income, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-500 of The Philadelphia Code is amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-500. TAXES AND RENTS - GENERAL\n\n* * *\n\n{+§ 19-515. Changes Made by Federal Government+}\n\n{+(1) Definitions. The following definitions shall apply to this Section:+}\n\n{+(a) Final Determination means an adjustment to a taxpayer’s federal taxable income from an initial filing that has been resolved through any of the following circumstances:+}\n\n{+(.1) The taxpayer has final income tax liability resulting from a federal audit including any requisite review by the U.S. Department of Justice or congressional Joint Committee on Taxation and has not timely filed a petition for redetermination or claim for refund for any portion of the audit.+}\n\n{+(.2) The taxpayer has signed all Internal Revenue Service (IRS) Forms 870, closing agreement(s), or other IRS forms(s) for the tax period, consenting to the deficiency or consenting to any over-assessment that is final for all issues and no longer subject to appeal.+}\n\n{+(.3) A decision of the United States Tax Court, a United States District Court or Court of Appeals, the United States Court of Claims or the United States Supreme Court has become final.+}\n\n{+(b) Report of Change means such form or other documentation as may be established by the Department by regulation used by a taxpayer in order to report additional Philadelphia tax due, request a claim for refund or credit of Philadelphia tax paid, or make other adjustments to Philadelphia tax reports as a result of a Final Determination.+}\n\n{+(2) Whenever a Final Determination is made of a taxpayer’s federal taxable income for any tax year, the taxpayer shall timely file a Report of Change with the Department.+}\n\n{+(3) Required Filing. The Department may require by regulation the submission of such documentation as is reasonably necessary to inform the Department of adjustments to the taxpayer’s federal taxable income resulting from a Final Determination and the impact of such adjustments on the taxpayer’s Philadelphia tax liability.+}\n\n{+(4) Filing Deadline. A Report of Change shall be filed with the Department within 180 days following a Final Determination. Failure to timely file a Report of Change shall result in such additions as may be established by regulation.+}\n\n{+(5) Upon receipt of a Report of Change, the Department shall determine whether the Final Determination: (a) requires an assessment of additional Philadelphia tax, interest, and penalties owed; (b) qualifies the taxpayer for a refund or credit of excess Philadelphia taxes paid; or (c) results in other changes to the taxpayer’s Philadelphia tax liability.+}\n\n{+(6) The Department shall issue any assessment of additional Philadelphia tax, interest, and penalties arising directly from adjustments to a taxpayer’s federal taxable income within the later of:+}\n\n{+(a) The expiration of the limitations period specified for the relevant tax in section 19-510.1;+}\n\n{+(b) The expiration of the one (1) year period following the date of filing of the Report of Change; or+}\n\n{+(c) If the taxpayer fails to timely file a Report of Change, the expiration of the one (1) year period following the date on which the Internal Revenue Service, Pennsylvania, another state, or an organization representing and/or conducting audits for the states’ tax agencies, notifies the Department, in writing, that a Final Determination has been made with respect to the taxpayer’s federal taxable income for a specified tax year.+}\n\n{+(7) If a Report of Change is filed for a tax year for which the applicable statute of limitations has expired, any adjustments to the taxpayer’s Philadelphia tax liability shall be limited to changes arising directly from the federal adjustments in the Report of Change. Any further adjustments to the taxpayer’s Philadelphia tax liability require written agreement of the taxpayer and the Department.+}\n\n{+(8) Should a timely filed Report of Change result in overpayment of tax, the taxpayer may apply for a refund or use the overpayment as a credit against its future tax liabilities.+}\n\n{+(9) If a Report of Change is timely filed, pursuant to paragraph (4) hereof, for a tax year for which the applicable refund or credit statute of limitations has expired, any adjustments reducing the taxpayer’s Philadelphia tax liability shall be limited to changes arising directly from a Final Determination reported in the Report of Change, and, at the taxpayer’s request, shall either be refunded to the taxpayer or be credited against the taxpayer’s future tax liability.+}\n\nSECTION 2. Effective date. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4a48ffc42459f17b54ef648306773673e1789731ed59668d180ee7245e4afd4e"
+}

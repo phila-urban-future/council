@@ -1,0 +1,33 @@
+{
+ "file_number": "120212",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/24/2012",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by adding a permissible location the sidewalk and west curb lane of the west side of the 1400 block of Ridge Avenue, from Fairmount Avenue to North 15th Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236187&GUID=14531803-0221-41BA-A71D-8D544E387D19&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12021201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202877&GUID=739A29C6-7D05-4BBA-8076-6593F2FD2111"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by adding a permissible location the sidewalk and west curb lane of the west side of the 1400 block of Ridge Avenue, from Fairmount Avenue to North 15th Street, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nPermissible Locations:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) The sidewalk and west curb lane of the west side of the 1400 block of Ridge Avenue, from Fairmount Avenue to North 15th Street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "87fe5eb03546031025f8c5c09b6dd88fd3d041f96ef4da5aef89ef6eb407c0f0"
+}

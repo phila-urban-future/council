@@ -1,0 +1,47 @@
+{
+ "file_number": "250198",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "To adopt a Capital Program for the six Fiscal Years 2026-2031 inclusive.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7261014&GUID=5B14AAF8-D36A-49BE-8033-80669B40EB8A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25019800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13938851&GUID=180A0B7B-04AF-4B8C-A6C1-D9DD850CE4CD"
+  },
+  {
+   "name": "L250198 (Exhibit) FY26-31 Capital Program Ordinance exhibit",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13938913&GUID=830B190E-BD57-4D28-A663-1E656B976DC2"
+  },
+  {
+   "name": "Bill No. 25019801, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14284168&GUID=537C4769-3838-4591-81D8-1ACE09444F77"
+  },
+  {
+   "name": "L250198, Exhibit, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14284167&GUID=0588E892-2660-4610-BCBC-1090763BD848"
+  },
+  {
+   "name": "CertifiedCopy25019801",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14295175&GUID=3405750C-0932-412A-BE29-6578797475AA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo adopt a Capital Program for the six Fiscal Years 2026-2031 inclusive.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. A Capital Program for the six Fiscal Years 2026 to 2031, inclusive, totaling seventeen billion, nine hundred twenty-five million, one hundred twenty-two thousand dollars ($17,925,122,000 in estimated costs, is hereby adopted as set forth in the attached Exhibit “A.”\n\nEnd",
+ "certified_version": "1",
+ "sha256": "6928a65d77104f5c601129206e14bf9597dd8de79d0ae8f8cdd7887e5c8245c7"
+}

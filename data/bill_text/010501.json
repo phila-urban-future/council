@@ -1,0 +1,30 @@
+{
+ "file_number": "010501",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1301 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by rescinding the current single rate tax on land and improvements, and by imposing a tax on land or a split rate tax on land and improvements; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225756&GUID=6981F0A8-49A1-471F-A3B1-BF559328F66F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01050100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199243&GUID=8076CF6B-D8A4-4BB9-9A7A-6D5405D06D41"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAmending Section 19-1301 of The Philadelphia Code, entitled Real Estate Taxes, by rescinding the current single rate tax on land and improvements, and by imposing a tax on land or a split rate tax on land and improvements; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1301 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§19-1301. Real Estate Taxes.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) A tax is hereby levied on each one hundred ($100) dollars of the assessed value of taxable real property returned by the Board of Revision of Taxes in the preceding year at the rate of three dollars and fifty-six and one-half cents ($3.56 1/2) for the year 2002 [and thereafter].\n\r\n\n\r\n\n{+(9) A tax is hereby levied on each one hundred ($100) dollars of the assessed value of taxable land returned by the Board of Revision of Taxes in the preceding year at such rate as the Council shall determine for the year 2003 and thereafter.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall not become effective until the Council enacts an Ordinance providing for a rate of taxation on land based upon a comprehensive reassessment of all land and improvements in the City performed by the Board of Revision of Taxes. Such rate shall be set so as to achieve as closely as possible revenue neutrality with respect to the current single rate tax on land and improvements.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "19a1ccfa63f0ce85458846bf63fe5fdcb29610a19595c9308aa73e5f69289ae0"
+}

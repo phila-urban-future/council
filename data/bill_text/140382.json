@@ -1,0 +1,30 @@
+{
+ "file_number": "140382",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2014",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled \"Farmers' Markets,\" by amending the permissible locations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1744593&GUID=EE3B625A-6CC3-40E5-A76D-49E9FEE7B08F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14038200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3176204&GUID=49090839-BA63-44EA-A13A-0FF5BA7D129E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-213 of The Philadelphia Code, entitled Farmers' Markets, by amending the permissible locations, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 9-213. Farmers' Markets.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Permissible Locations. Farmers' Markets at the following locations shall be permitted:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(__) The sidewalk and curb lane of the south side of Christian Street from 18th Street for 220 feet east.+}\n\r\n\n\r\n\n{+(__) The sidewalk and curb lane of the south side of Woodland Avenue from 71st Street to 72nd Street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6195b77d14fe1afc66d71018f240b01484547d820e5f33d8498dcd03cabaae8e"
+}

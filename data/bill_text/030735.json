@@ -1,0 +1,28 @@
+{
+ "file_number": "030735",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/18/2003",
+ "title": "Establishing a \"No Truck Parking\" regulation on Friendship Street between Dorcas Street and Algon Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227592&GUID=377DA3F9-4836-4DDB-845A-A6888FFED69D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03073500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199108&GUID=A6CDFD7F-A613-46EF-89A4-F490182DE36E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a \"No Truck Parking\" regulation on Friendship Street between Dorcas Street and Algon Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following \"No Truck Parking\" regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nFriendship Street between Dorcas Street and Algon Avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f37a055353e58eae797bca2b4e085b57b39252f59ceab3091d7c0552d9357746"
+}

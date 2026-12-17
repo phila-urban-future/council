@@ -1,0 +1,28 @@
+{
+ "file_number": "130018",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/14/2013",
+ "title": "Establishing a parking regulation on Fitzwater street, south side, Juniper street to Broad street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1274797&GUID=B4B717E7-5E46-4C43-9831-BC2ECC67FEDB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13001800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2406220&GUID=99A2E92B-0495-4F0D-8A2C-DE403D599F7B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Fitzwater street, south side, Juniper street to Broad street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nExcept Sunday\n\r\n\nExcept #22\n\r\n\n\r\n\nFitzwater street, south side, Juniper street to Broad street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9239abc7ba967c88dc4c4083a6302ec971862cad04c58f510424dcf9d7e3e811"
+}

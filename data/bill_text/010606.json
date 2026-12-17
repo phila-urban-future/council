@@ -1,0 +1,28 @@
+{
+ "file_number": "010606",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/20/2001",
+ "title": "Establishing a no truck parking and tow-away zone regulation on Vine street, from Fifty-fourth street to Sixty-third street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225861&GUID=A6633E8F-4E8F-4F91-89EE-2CD8150ECD05&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01060600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198587&GUID=EAC643FF-26AE-4A15-AFC6-37201A045F3C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking and tow-away zone regulation on Vine street, from Fifty-fourth street to Sixty-third street, both sides.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSECTION 1. The following no truck parking and tow-away zone regulation is hereby established:\n\r\n\n\r\n\n\r\n\nNO SEMI-TRAILOR AND/OR TRUCK TRACTOR PARKING ANY TIME\n\r\n\n\r\n\nTOW-AWAY ZONE\n\r\n\n\r\n\nVine street, from Fifty-fourth street to Sixty-third street, both sides.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c3a6424c57f92ac19c17ce882ee110d44f0c2e0ce3442427580dadd4d9c097bc"
+}

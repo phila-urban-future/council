@@ -1,0 +1,28 @@
+{
+ "file_number": "190641",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a four-way stop on the intersection of 49th and Walton Streets.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133854&GUID=394EC2E5-F405-493C-8761-05A445DF7D0F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19064100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712145&GUID=4B131C0A-AC24-4617-853A-F785CA0A59C1"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a four-way stop on the intersection of 49th and Walton Streets.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Four-way stop signs on the following streets shall be installed:\n\nThe intersection of 49th and Walton Streets.\n\nSECTION 2. This Ordinance shall take effect upon enactment.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9059b6ec70255913d53e62e2ba1644440c6fb702d26ad18b02cf4eca004c4886"
+}

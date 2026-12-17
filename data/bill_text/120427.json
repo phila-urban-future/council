@@ -1,0 +1,37 @@
+{
+ "file_number": "120427",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Authorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, certain parcels of land situate at 3300 North Front Street and 130 West Westmoreland Street, with any improvements thereon, for further conveyance, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236403&GUID=72B66DE4-F33C-40E7-9828-C06104E7EA81&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "120427 - Exhibits, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202897&GUID=901E775A-2106-4DF3-A0AC-C3957A883C8C"
+  },
+  {
+   "name": "CertifiedCopy12042701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203045&GUID=27DC27BD-9CFD-41B6-ACAA-35C418A816A8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, certain parcels of land situate at 3300 North Front Street and 130 West Westmoreland Street, with any improvements thereon, for further conveyance, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to convey, to the Philadelphia Authority for Industrial Development (PAID), parcels of land situate at 3300 North Front Street (as shown on Exhibit \"A,\" attached hereto) and 130 West Westmoreland Street (as shown on Exhibit \"B,\" attached hereto), with any improvements thereon, for further conveyance.\n\r\n\n\r\n\nSECTION 2. Conveyance of the property to PAID shall be conditioned upon a commitment by PAID to require an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code, as amended.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor may deem necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "649f8d2d13b171ed13581347097879c37aef975823402738c43661edaecb9475"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "160004",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/17/2016",
+ "title": "Amending Subsection 19-2604(8) of The Philadelphia Code, entitled \"'Green Roofs' Tax Credit,\" to amend definitions and make other technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2554754&GUID=03030719-9FB2-44A9-BF4B-A690392682EC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16000400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4367114&GUID=BD63B111-07D5-4072-A677-03155CD0B685"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 4,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Subsection 19-2604(8) of The Philadelphia Code, entitled \"'Green Roofs' Tax Credit,\" to amend definitions and make other technical changes, all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES.\n\n* * *\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n* * *\n(8) \"Green Roofs\" Tax Credit.\n\n(a) Definitions. For purposes of this subsection, the following definitions shall apply:\n(1) Green roof. [An addition] A treatment to a roof that supports living vegetation and includes a synthetic, high quality waterproof membrane, drainage layer, [soil layer and light weight medium plants.] root barrier, soil layer, and vegetation layer.\n[(2) Eligible roof top space. The total space available to support a green roof, as certified by a structural engineer.]\n* * *\n\n(c) Commitment Letter. The Revenue Department shall approve the application if it contains all the required information. After approval of the application, the applicant must execute a commitment letter with the Revenue Department setting forth the following:\n(1) The plans for the green roof, as approved by the Department of Licenses and Inspections, which plans must provide for a green roof covering at least [fifty percent (50%) of the building's rooftop or seventy-five percent (75%) of eligible roof top space] sixty percent (60%) of the rooftop.\n* * *\n\nSECTION 2. This Ordinance shall become effective 90 days after it is enacted.\n\n__________________________\nExplanation:\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2eef7481d3317c03bfcd2079f6088ecf033f7fa99161683e2ac461cc9b480349"
+}

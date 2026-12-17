@@ -1,0 +1,37 @@
+{
+ "file_number": "070541",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/1/2007",
+ "title": "Amending Chapter 19-1400 of The Philadelphia Code, entitled \"Realty Transfer Tax,\" by exempting transactions between certain financially interdependent persons, including, but not limited to, domestic partners, whether of the same or opposite sex; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231597&GUID=4CA4CB7C-904C-4EF5-BC6E-98FF7B81BBE5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07054101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196641&GUID=B9304A06-CA11-47E5-A2DA-05D8C7932188"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1402",
+  "19-1405"
+ ],
+ "sections_cited": [
+  "19-1403",
+  "9-1106"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1400 of The Philadelphia Code, entitled Realty Transfer Tax, by exempting transactions between certain financially interdependent persons, including, but not limited to, domestic partners, whether of the same or opposite sex; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-1400. REALTY TRANSFER TAX.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-1402. Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(7.1) Financially interdependent persons. Persons who live together as a single household and who, for at least six months, have agreed to share the common necessities of life and to be responsible for each other's common welfare.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-1405. Excluded Transactions.\n\r\n\n\r\n\nThe tax imposed by Section 19-1403 shall not be imposed upon:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(28) A transfer between financially interdependent persons, except that a subsequent transfer by the grantee within one year shall be subject to tax as if the grantor were making such transfer, and provided such persons first file a sworn affidavit with the Revenue Department certifying their status as financially interdependent persons. The Revenue Department shall by regulation specify any additional evidence such persons must submit to establish their eligibility for this exemption except where individuals are registered as Life Partners pursuant to §9-1106, in which case such registration shall be deemed adequate evidence of eligibility.+}\n\r\n\n\r\n\n* * *\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "200d06cf08342107dcd3d13846ab0ffb577705c06f09a0d60784f81c90ee1736"
+}

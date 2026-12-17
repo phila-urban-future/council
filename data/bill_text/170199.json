@@ -1,0 +1,30 @@
+{
+ "file_number": "170199",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/8/2017",
+ "title": "Amending Section 19-1801 of The Philadelphia Code, entitled \"Authorization of Tax,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2978199&GUID=17522974-920D-422C-B280-EEE357C016EE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17019900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5252214&GUID=FA6327B1-D53F-4E45-A1F9-A622F316EDC1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1801 of The Philadelphia Code, entitled \"Authorization of Tax,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1801 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\n§ 19-1801. Authorization of Tax.\n\n(1) The Board of Education of The School District of Philadelphia is authorized to impose an annual tax for school district purposes on real estate within the City of Philadelphia for the years 1964 through [2017] {+2018+} and thereafter.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5e5e61ab5d3dddb60d0553eb02435e55c05ad159e4bd4184a18880be64a6492c"
+}

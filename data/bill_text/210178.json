@@ -1,0 +1,28 @@
+{
+ "file_number": "210178",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/8/2021",
+ "title": "Establishing a no truck parking regulation on both sides of Frontenac Street from Levick Street to Devereaux Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4815807&GUID=A35AFC78-248F-4F42-B46A-227D984AE88B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21017800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9319243&GUID=B9600411-DE3F-4EDE-8EC4-C08BD937374C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Frontenac Street from Levick Street to Devereaux Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Frontenac Street from Levick Street to Devereaux Avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "40bed559acdd3acff33cac8ac56b218c0dcd88cfc85f4e01cf53fb151f76ed69"
+}

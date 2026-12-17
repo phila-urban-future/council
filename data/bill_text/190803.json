@@ -1,0 +1,32 @@
+{
+ "file_number": "190803",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/14/2019",
+ "title": "Establishing parking regulations in the vicinity of: Salford street and Chestnut street; Ludlow street and S. 51st street; Chestnut street and S. 61st street; Sansom street and S. 51st street; Irving street and S. 52nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4197245&GUID=8A9FEBA5-1598-4F24-B667-8F8765539CB3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19080300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7814338&GUID=C1588AED-3812-4333-B232-62C3882B5B75"
+  },
+  {
+   "name": "CertifiedCopy19080300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7968423&GUID=988DE684-EBAE-419E-90AF-7266CFF40A57"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Salford street and Chestnut street; Ludlow street and S. 51st street; Chestnut street and S. 61st street; Sansom street and S. 51st street; Irving street and S. 52nd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday - Saturday\n\nExcept RPP# 2\n\nSalford street, north side, Chestnut street to Sansom street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 6:30 PM\n\nMonday - Saturday\n\nExcept RPP #2\n\nLudlow street, north side, S. 51st street to S. 52nd street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP#2\n\nChestnut street, both sides, S. 61st street to S. 62nd street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nOne Hour parking\n\n6:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #2\n\nSansom street, south side, S. 50th street to S. 51st street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 11:00 PM\n\nMonday - Saturday\n\nExcept RPP #2\n\nIrving street, north side, S. 52nd street to S. 53rd street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "bcf83142beccf566d1f3b5f04763bd3bfa068116f043639676b2dea3ac13a5e4"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "230190",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” to provide for a discount for early payment of real estate taxes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6055988&GUID=6EC8EF9D-99BD-4AC1-A46E-AEF422E23C5C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23019000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12048607&GUID=257BBAFA-F0E0-43FC-8B58-D16E25273B60"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1302",
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” to provide for a discount for early payment of real estate taxes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n* * *\n\n§19-1302. Installment Payments.\n\n(1) The Department may accept payment of real estate taxes in four equal installments, subject to the {+discounts and+} additions and penalties prescribed in § 19-1303.\n\n§19-1303. {+Discounts and+} Additions to Tax.\n\nUnless otherwise provided by special ordinance:\n\n{+(1) Upon all real estate taxes paid up to and including the last day of February of the year in which such taxes shall be assessed and payable, or within twenty (20) days of the date of mailing of the tax bill, a discount of one percent (1%) shall be allowed.+} [Reserved.]\n\n[(2) Real estate taxes shall be due and paid by March 31 of the year in which such taxes shall be assessed and payable.]\n\n{+(2) Upon all real estate taxes paid during the month of March of the year in which such taxes shall be assessed and payable, no discounts shall be allowed.+}\n\n(3) Upon all real estate taxes paid thereafter, additions shall be imposed as follows:\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f14bc866a1cfcb0ec5bcb17fabe6face157d742144b375666473386712167e22"
+}

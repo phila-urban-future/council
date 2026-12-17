@@ -1,0 +1,31 @@
+{
+ "file_number": "050292",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to the Philadelphia Home Rule Charter relating to Council's power to adopt by ordinance standards for the organization of the Fire Department and the manner by which the Fire Department carries out its powers and duties, including the deployment of Fire personnel, and the duty of the Fire Commissioner, Managing Director and Mayor to abide by any such standards in managing and supervising the work of the Fire Department, and providing for the submission of the amendment of the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229120&GUID=650316D4-887C-4553-BC02-3BC936E9315F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 05029200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193812&GUID=74CB245B-5033-4B3A-9FAC-69D67189B61E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "5-400",
+  "5-401"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nProposing an amendment to the Philadelphia Home Rule Charter relating to Council’s power to adopt by ordinance standards for the organization of the Fire Department and the manner by which the Fire Department carries out its powers and duties, including the deployment of Fire personnel, and the duty of the Fire Commissioner, Managing Director and Mayor to abide by any such standards in managing and supervising the work of the Fire Department, and providing for the submission of the amendment of the electors of Philadelphia.\n\nBody\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to the Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now therefore\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to the Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\nARTICLE V\n\nEXECUTIVE AND ADMINISTRATIVE BRANCH POWERS AND DUTIES\n\nManaging Director and Departments, Boards and Commissions under his Supervision\n\n* * *\n\nCHAPTER 4\n\nFIRE DEPARTMENT\n\n§5-400. Functions.\n\nThe Fire Department shall have the power and its duty shall be to perform the following functions:\n\n* * *\n\n{+(f) The Department shall carry out its powers and duties, and the Fire Commissioner, Managing Director and the Mayor shall manage and supervise the Department, in accordance with any standards adopted by Council by ordinance under Section 5-401.+}\n\n§5-401. Fire Code.\n\nWithin one year after the effective date of this charter, the Fire Department shall prepare, with the aid of the Law Department, and submit to the Council for its consideration a comprehensive Fire Code which shall embrace all matters to which the powers and duties of the Fire Department extend and which shall have as its purpose the prevention of fires and explosions and the protection of the people of the City and their property from the danger thereof. {+Council shall also have the power to adopt by ordinance standards for the organization of the Fire Department and the manner by which the Fire Department carries out its powers and duties, including the deployment of Fire Department personnel in fire suppression operations, emergency medical operations, and special operations.+}\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "5aa01b55d62ee52f2ba314c4d96a89b830427df3d8c2622fa2fc0a533782150c"
+}

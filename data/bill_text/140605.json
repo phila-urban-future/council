@@ -1,0 +1,28 @@
+{
+ "file_number": "140605",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 5 of an Ordinance (Bill No. 130079), approved May 8, 2013, entitled \"An Ordinance authorizing 39th and Sansom Streets Corporation t/a Cavanaugh's Leprechaun to construct, own and maintain an open-air sidewalk café at 119 S. 39th Street, Philadelphia, PA, under certain terms and conditions,\" to extend the time for compliance with certain terms of the ordinance.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1821245&GUID=207D1141-251F-477C-A70C-5D20B0F4D4E4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14060500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3135639&GUID=81B0C5BA-5126-47F7-8F84-8705409E2BE0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 2,
+ "italic_runs": 2,
+ "strike_runs": 2,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 5 of an Ordinance (Bill No. 130079), approved May 8, 2013, entitled An Ordinance authorizing 39th and Sansom Streets Corporation t/a Cavanaugh's Leprechaun to construct, own and maintain an open-air sidewalk café at 119 S. 39th Street, Philadelphia, PA, under certain terms and conditions, to extend the time for compliance with certain terms of the ordinance.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 5 of Bill No. 130079, approved May 8, 2013, is amended as follows (additions in Bold; deletions in [-Strikethrough-]):\n\r\n\n\r\n\nSECTION 5. The permission granted to Owner to construct, own and maintain the Encroachments shall expire without any further action by the City of Philadelphia if Owner has not entered into an Agreement and satisfied all requirements of the Agreement that are listed in Section 3 of this Ordinance within [-one (1) year-] two years after this Ordinance becomes law.\n\r\n\n\r\n\nSECTION 2. This Ordinance, and Bill No. 130079 (approved May 8, 2013, shall become effective upon the payment of the sum of two hundred dollars ($200.00), toward the costs thereof, into the City Treasury within sixty (60) days after this Ordinance becomes law.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b1718b704765c88d5f4618046c9848e709f7d4e21de56c16f0ee3ed07e57ebc3"
+}

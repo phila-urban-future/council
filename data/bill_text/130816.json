@@ -1,0 +1,28 @@
+{
+ "file_number": "130816",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2013",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Bleigh Avenue and Claridge Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1502911&GUID=CC22427D-EC6A-4691-830B-A7A9B5F226BC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13081600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2893354&GUID=EB79F660-6E15-4BC2-B3D7-6A47C4E567FE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Bleigh Avenue and Claridge Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\r\n\nBleigh Avenue and Claridge Street.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bd61ac86590e7af951ec8b090035aee49cf9ee2b4812e1b487b180e68ebbc299"
+}

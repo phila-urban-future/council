@@ -1,0 +1,35 @@
+{
+ "file_number": "190314",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2019",
+ "title": "Authorizing transfers in appropriations for Fiscal Year 2019 from the General Fund, certain or all City offices, departments, boards and commissions, the Grants Revenue Fund, certain or all City offices, departments, boards and commissions to the General Fund, certain or all City offices, departments, boards and commissions, and the Special Gasoline Tax Fund, certain or all City offices, departments, boards and commissions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3929761&GUID=CF042432-7935-47F3-91D4-B571CBD34A2D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 19031401, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7234149&GUID=66292711-6A86-4216-96E9-DB7A6B80958D"
+  },
+  {
+   "name": "CertifiedCopy19031401",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7302140&GUID=2FCB9D31-FD1A-48A5-8374-88FCC3325F33"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing transfers in appropriations for Fiscal Year 2019 from the General Fund, certain or all City offices, departments, boards and commissions, the Grants Revenue Fund, certain or all City offices, departments, boards and commissions to the General Fund, certain or all City offices, departments, boards and commissions, and the Special Gasoline Tax Fund, certain or all City offices, departments, boards and commissions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Director of Finance is hereby authorized to make the following transfers in appropriations for Fiscal Year 2019 within the General Fund, and from the Grants Revenue Fund to the General Fund, and the Special Gasoline Tax Fund.\n\nFROM: GENERAL FUND\n\n2.1 THE COUNCIL\n\nPersonal Services $ 325,000\n\nTotal $ 325,000\n\n2.15 THE MANAGING DIRECTOR\n\nPurchase of Services $ 49,091\n\nMaterials, Supplies and Equipment 107,800\n\nTotal $ 156,891\n\nTotal “FROM” General Fund $ 481,891\n\nFROM: GRANTS REVENUE FUND\n\n9.16 THE DIRECTOR OF FINANCE - PROVISION FOR OTHER GRANTS\n\nAdvances and Other Miscellaneous Payments $ 16,201,050\n\nTotal $ 16,201,050\n\nTotal “FROM” Grants Revenue Fund $ 16,201,050\n\nTotal “FROM” Section $ 16,682,941\n\nTO: GENERAL FUND\n\n2.1 THE COUNCIL\n\nPurchase of Services $ 250,000\n\nMaterials, Supplies and Equipment 75,000\n\nTotal $ 325,000\n\n2.15 THE MANAGING DIRECTOR\n\nPersonal Services $ 156,891\n\nTotal $ 156,891\n\n2.16 THE MANAGING DIRECTOR - LEGAL SERVICES\n\nPurchase of Services $ 498,550\n\nTotal $ 498,550\n\n2.17 THE MANAGING DIRECTOR - OFFICE OF FLEET MANAGEMENT\n\nPurchase of Services $ 601,500\n\nTotal $ 601,500\n\n2.36 THE DIRECTOR OF FINANCE\n\nPayment to Other Funds $ 300,000\n\nTotal $ 300,000\n\n2.43 THE DIRECTOR OF FINANCE - CONTRIBUTION TO SCHOOL DISTRICT\n\nContributions, Indemnities and Taxes $ 4,900,000\n\nTotal $ 4,900,000\n\n2.66 THE CITY COMMISSIONERS\n\nPurchase of Services $ 765,000\n\nMaterials, Supplies and Equipment 4,736,000\n\nTotal $ 5,501,000\n\nTotal “TO” General Fund $ 12,282,941\n\nTO: SPECIAL GASOLINE TAX FUND\n\n6.1 THE DEPARTMENT OF STREETS\n\nMaterials, Supplies and Equipment $ 4,400,000\n\nTotal $ 4,400,000\n\nTotal “TO” Special Gasoline Tax Fund $ 4,400,000\n\nTotal “TO” Section $ 16,682,941\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "19118df93afcbf8667ace0d7e64195877314449e40e8c201baf32364448e4f67"
+}

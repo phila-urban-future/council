@@ -1,0 +1,30 @@
+{
+ "file_number": "100095",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/18/2010",
+ "title": "Amending Section 22-310 of The Philadelphia Code, entitled \"Deferred Retirement Option Plan (DROP),\" by conforming the City's DROP program to the requirements of Pennsylvania Act No. 44 of 2009 (H.B. 1828), which restricts the DROP eligibility of elected officials.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234237&GUID=C7BA03E2-DA6C-4807-B82C-1B6886ABFFF0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10009500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201127&GUID=6AFC48E3-7FB7-4157-A018-CB59DA99B5DB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 22-310 of The Philadelphia Code, entitled Deferred Retirement Option Plan (DROP), by conforming the City's DROP program to the requirements of Pennsylvania Act No. 44 of 2009 (H.B. 1828), which restricts the DROP eligibility of elected officials.\n\r\n\nBody\n\r\n\nWHEREAS, Pennsylvania Act No. 44 of 2009 (H.B. 1828) provides that a deferred retirement option plan established prior to September 18, 2009 shall be available to an official elected prior to [September 18, 2009] who runs for reelection, and requires the City to amend its deferred retirement option plan to conform to that requirement; and\n\r\n\n\r\n\nWHEREAS, It is the intent of this Ordinance to conform the City's deferred retirement option program to the requirements of H.B. 1828; now, therefore,\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 22-310 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§22-310. Deferred Retirement Option Plan (DROP).\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Eligibility. * * *\n\r\n\n\r\n\n{+(a) Eligibility of Elected Officials. No elected official shall be eligible to participate in the DROP, except: (i) this provision shall not affect the DROP eligibility of an elected official who entered the DROP before this subsection became law; and (ii) an official elected to office before September 18, 2009 shall remain eligible to participate in the DROP during such term in office and during any successive term or terms of office to which such official is reelected.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "486030edfa379ef12089199a7a0cbd52b9ceb390e8383deefbbd4927384b98ac"
+}

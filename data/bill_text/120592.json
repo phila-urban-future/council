@@ -1,0 +1,28 @@
+{
+ "file_number": "120592",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2013",
+ "title": "Establishing a parking regulation on Copley street, both sides, Manheim street to Clapier street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236569&GUID=992DB0BC-85A6-4791-8B0F-DA4DD2571095&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12059200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2549793&GUID=5BA59E11-C128-40B5-A886-C9DF888752A0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Copley street, both sides, Manheim street to Clapier street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n6:00 A.M. to 6:00 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #14\n\r\n\n\r\n\n\r\n\nCopley street, both sides, Manheim street to Clapier street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "93a6f8a96cf465ad32d141feaec06daedbfda7c6e078f20bc7916d8fb4b293d6"
+}

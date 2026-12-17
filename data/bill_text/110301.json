@@ -1,0 +1,28 @@
+{
+ "file_number": "110301",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on the 700 block of Harrison Street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235337&GUID=B91A54BF-33D9-42E6-B495-70138C14338A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11030100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202135&GUID=56D8AD63-A97D-44BE-8A4A-CEF52D6D4EC9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on the 700 block of Harrison Street, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING\n\r\n\nThe 700 block of Harrison Street, both sides.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "29dd4c00896a7ff4199f99f1123f5e0f9673b82cafc0c1a63c01efde97cc798b"
+}

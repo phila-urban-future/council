@@ -1,0 +1,31 @@
+{
+ "file_number": "251032",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts,” by amending Section 14-530, entitled “Eighth District Overlay District” to add a section on Supplemental Use Regulations and making related changes all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7759230&GUID=9FDC73F0-F3F0-4B53-A344-DD5DEBE1AEF2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25103200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14990287&GUID=49299C6A-996B-448F-AD07-F622D6FD8BB9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-500",
+  "14-530"
+ ],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts,” by amending Section 14-530, entitled “Eighth District Overlay District” to add a section on Supplemental Use Regulations and making related changes all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n14-530. /EDO, Eighth District Overlay District.\n\n* * *\n\n(4) Reserved\n\n{+(5) Supplemental Use Regulations.+}\n\n{+(a) Commercial Review Areas.+}\n\n{+The following standards apply to the Commercial Review Areas, as defined in subsection (1) (Applicability) above:+}\n\n{+(.1) Principal uses are allowed within Commercial Review Areas in accordance with the use regulations of the underlying zoning district, provided that the following uses shall require a Special Exception, except where they are otherwise prohibited:+}\n\n{+(.a) Sundries, Pharmaceuticals, and Convenience Sales; and+}\n\n{+(.b) Drug Paraphernalia Sales.+}\n\n{+SECTION 2. This Ordinance shall become effective immediately.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "557431bf35b69514eb390ad1977fe609868150d6c138e72e7a9dee1654cfe115"
+}

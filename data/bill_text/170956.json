@@ -1,0 +1,30 @@
+{
+ "file_number": "170956",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/26/2018",
+ "title": "Amending Chapter 17-1300 of The Philadelphia Code, entitled \"Philadelphia 21st Century Minimum Wage and Benefits Standard,\" by revising provisions regarding waivers of minimum wage requirements, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3202256&GUID=FE457E58-7388-4FBD-ABD3-8593F719DD6F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17095600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6240328&GUID=D5B1ED86-2AAC-451D-9406-8530CDF7AC4C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1304"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1300 of The Philadelphia Code, entitled “Philadelphia 21st Century Minimum Wage and Benefits Standard,” by revising provisions regarding waivers of minimum wage requirements, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-1300 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 17-1300. PHILADELPHIA 21ST CENTURY MINIMUM WAGE AND BENEFITS STANDARD.\n\n* * *\n\n§ 17-1304. Waivers.\n\nThe Office of Labor Standards may grant a partial or total waiver of these requirements, pursuant to the following:\n\n* * *\n\n(10) All of the provisions of this Chapter, or any part hereof, may be waived by a bona fide collective bargaining agreement{+, except an agreement governed by the Railway Labor Act.+}afs24\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "976d5fc80133bd0e940eeb6f0c9303da5c784b3439a45b147929ea55dd105e4d"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "240424",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2024",
+ "title": "Amending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by adding a permissible location at the 4th District Container Village located at 4862-70 Parkside Avenue, Philadelphia, Pennsylvania 19131.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6663182&GUID=58FBB826-C748-4052-A68D-CCA4A0CBF33A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24042400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12956887&GUID=4A4F3008-AACE-49CC-B371-A1D93FA9EB3F"
+  },
+  {
+   "name": "CertifiedCopy24042400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13286500&GUID=C4168B27-4389-40AE-8F21-168FB8E70ABD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-213"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-213 of The Philadelphia Code, entitled “Farmers’ Markets,” by adding a permissible location at the 4th District Container Village located at 4862-70 Parkside Avenue, Philadelphia, Pennsylvania 19131.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-213 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-213. Farmers’ Markets.\n\n* * *\n\n(7) Permissible Locations. Farmers’ Markets at the following locations shall be permitted:\n\n* * *\n\n{+(rrr) The 4th District Container Village located at 4862-70 Parkside Avenue.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "902e060fd67ee3a173a8bdc0d431c2f51cfd5338a5577de61894285e1430d180"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "090265",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 14-900 of The Philadelphia Code, entitled \"Neighborhood Conservation Districts,\" by amending the procedures for making revisions to neighborhood conservation districts and by making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233451&GUID=2F1B418D-2430-4C6D-A3B2-A88418B5861B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09026500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197857&GUID=CEC1208E-EE3E-4207-914C-E4D04B4F129C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-903"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 14-900 of The Philadelphia Code, entitled Neighborhood Conservation Districts, by amending the procedures for making revisions to neighborhood conservation districts and by making certain technical changes, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 14-900 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 14-900. NEIGHBORHOOD CONSERVATION DISTRICTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-903. Creation of an NCD; Amendment.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(12) {+Any amendments to an NCD shall be by ordinance, provided that any expansion of+} [The] {+the+} boundaries or {+revision of+} design guidelines of an NCD may be [amended] {+made+} under the same procedures governing the creation of an NCD.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0a3d1598144c2ffe386b01ed756bdad507f6b565cb7c5863920a637b87a1e743"
+}

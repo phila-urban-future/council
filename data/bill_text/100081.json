@@ -1,0 +1,34 @@
+{
+ "file_number": "100081",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2010",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity,\" by adding provisions prohibiting the intimidation of witnesses and victims of crimes, providing fines for violations, and requiring that all such fines be paid into a special fund to be used for witness relocation assistance, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234223&GUID=FCC73611-9906-478B-8C40-8BA2C787F0DC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10008100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201395&GUID=C4F86CFA-17B3-4099-ADBB-C7204A8A11F5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-1901",
+  "10-1902",
+  "10-1903"
+ ],
+ "sections_cited": [
+  "1-109"
+ ],
+ "n_additions": 16,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, by adding provisions prohibiting the intimidation of witnesses and victims of crimes, providing fines for violations, and requiring that all such fines be paid into a special fund to be used for witness relocation assistance, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\r\n\n* * *\n\r\n\n{+CHAPTER 10-1900. WITNESS INTIMIDATION.+}\n\r\n\n{+§10-1901. Definitions.+}\n\r\n\n{+(1) Victim. Any person against whom any crime as defined under the laws of this State or of any other state or of the United States is being or has been perpetrated or attempted.+}\n\r\n\n{+(2) Witness. Any person having knowledge of the existence or nonexistence of facts or information relating to any crime, including but not limited to those who have reported facts or information to any law enforcement officer, prosecuting official, attorney representing a criminal defendant or judge, those who have been served with a subpoena issued under the authority of this State or any other state or of the United States, and those who have given written or oral testimony in any criminal matter; or who would be believed by any reasonable person to be an individual described in this definition.+}\n\r\n\n\r\n\n{+§10-1902. Intimidation of witnesses or victims prohibited.+}\n\r\n\n{+(1) No person shall, with the intent to or with the knowledge that his conduct will obstruct, impede, impair, prevent or interfere with the administration of criminal justice, intimidate or attempt to intimidate any witness or victim to:+}\n\r\n\n{+(a) Refrain from informing or reporting to any law enforcement officer, prosecuting official or judge concerning any information, document or thing relating to the commission of a crime;+}\n\r\n\n{+(b) Give any false or misleading information or testimony relating to the commission of any crime to any law enforcement officer, prosecuting official or judge;+}\n\r\n\n{+(c) Withhold any testimony, information, document or thing relating to the commission of a crime from any law enforcement officer, prosecuting official or judge;+}\n\r\n\n{+(d) Give any false or misleading information or testimony or refrain from giving any testimony, information, document or thing, relating to the commission of a crime, to an attorney representing a criminal defendant;+}\n\r\n\n{+(e) Elude, evade or ignore any request to appear or legal process summoning him to appear to testify or supply evidence; or+}\n\r\n\n{+(f) Absent himself from any proceeding or investigation to which he has been legally summoned.+}\n\r\n\n{+§10-1903. Penalties.+}\n\r\n\n{+(1) Each violation of this Chapter shall be a Class III offense and subject to a fine as set forth in §1-109.+}\n\r\n\n{+(2) All fines imposed under this Chapter shall be deposited into a special account that may be used only to pay for witness relocation assistance provided through the Office of the District Attorney.+}\n\r\n\nSECTION 2. Effective Date; Implementation. This Ordinance shall take effect immediately, except that the provisions of §10-1903(2) of The Philadelphia Code, as added by Section 1, shall take effect upon approval of an amendment to The Philadelphia Home Rule Charter authorizing Council's creation of the special account established therein.\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "18cb1283fab1a76e184c26c0adb03e5380db7b6f7ad4964de05dcc5b2c9a0b03"
+}

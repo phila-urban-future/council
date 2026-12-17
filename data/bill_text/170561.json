@@ -1,0 +1,30 @@
+{
+ "file_number": "170561",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2017",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled \"Designation of Bicycle Lanes,\" by authorizing the Department of Streets to designate a bicycle lane, in the southbound direction, on 15th Street between Carpenter Street and Washington Avenue; and also regulating the direction of the movement of traffic on 15th Street between Carpenter Street and Washington Avenue, and establishing no-parking regulations on both sides of 15th Street from Carpenter Street to Washington Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3059144&GUID=93BBFD92-C05B-46FA-B732-86F10FEDE74C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17056100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5318466&GUID=D7C4DCE9-64CA-4F59-A916-12EFF7B86553"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” by authorizing the Department of Streets to designate a bicycle lane, in the southbound direction, on 15th Street between Carpenter Street and Washington Avenue; and also regulating the direction of the movement of traffic on 15th Street between Carpenter Street and Washington Avenue, and establishing no-parking regulations on both sides of 15th Street from Carpenter Street to Washington Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(d) Fifteenth Street, southbound, from Carpenter Street to Washington Avenue, a five (5)-foot wide bicycle lane, and the removal of a parking lane and partial travel lane in the same portion of Fifteenth Street.+}\n\n{+* * *+}\n\nSECTION 2. The following two-way regulation is hereby established:\n\n15th Street, from Carpenter Street to Washington Avenue, with the northbound lane being ten (10) feet wide, the southbound lane being eleven (11) feet wide, and a five (5)-foot wide bicycle lane in the southbound direction as authorized in Section 1 hereof.\n\nSECTION 3. The following no-parking regulation is hereby established:\n\nNO PARKING ANYTIME\n\nBoth sides of 15th Street from Carpenter Street to Washington Avenue.\n\nSECTION 4. This Ordinance shall take effect immediately.\n\nExplanation:\n\nMatter added to the Code shown in {+italics.+}\n\nEnd",
+ "certified_version": "",
+ "sha256": "38da7620da7f687a0f08a81251d8105f2c6da40bfdea198bc573cdb9910b2cfb"
+}

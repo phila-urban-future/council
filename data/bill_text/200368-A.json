@@ -1,0 +1,43 @@
+{
+ "file_number": "200368-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/17/2020",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” by adding a new Chapter 10-2500, entitled “Prohibited Physical Contact by Peace Officers,” to prevent unnecessary death or injury via asphyxiation by prohibiting certain physical contact by peace officers, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4568647&GUID=C2750C51-4603-41A9-9F6F-E6478C82D585&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 20036801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8631868&GUID=C3F73C8C-06EB-4BC0-B40C-EAB26A466528"
+  },
+  {
+   "name": "Bill No. 200368-A02, As Amended on Floor",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8787273&GUID=8CDACC6E-E678-460C-9D4E-C88B9A36B288"
+  },
+  {
+   "name": "CertifiedCopy200368-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8818765&GUID=F8FB7C83-7A1E-4142-B42C-2AC3495D5C49"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-2501",
+  "10-2502"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 10 of The Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” by adding a new Chapter 10-2500, entitled “Prohibited Physical Contact by Peace Officers,” to prevent unnecessary death or injury via asphyxiation by prohibiting certain physical contact by peace officers, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\n* * *\n\n{+CHAPTER 10-2500. PROHIBITED PHYSICAL CONTACT BY PEACE OFFICERS.+}\n\n{+§ 10-2501. Definitions.+}\n\n{+The following definitions apply to this Chapter:+}\n\n{+Peace officer. Any person who by virtue of their office or public employment is vested by law with a duty to maintain public order or to make arrests for offenses, whether that duty extends to all offenses or is limited to specific offenses.+}\n\n{+Serious bodily injury. Bodily injury which creates a substantial risk of death or which causes serious, permanent disfigurement, or protracted loss or impairment of the function of any bodily member or organ.+}\n\n{+§ 10-2502. Prohibited Physical Contact.+}\n\n{+The use of restraints or other physical contact that present a substantial risk of asphyxiation may not be used by a peace officer to detain a person. Prohibited restraints include chokeholds, hogtying, and sitting, kneeling, or standing on the head, face, or neck, as well as sitting, kneeling, or standing on the chest or back except as necessary to prevent serious bodily injury to an officer or member of the public.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0fb2d0e440fc791006a772f01c680d0f432bd2e4fdd4a07b1480e177018b240d"
+}

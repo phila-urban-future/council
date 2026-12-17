@@ -1,0 +1,34 @@
+{
+ "file_number": "070914",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2007",
+ "title": "Amending Chapter 10-200 of The Philadelphia Code, entitled \"Ethnic Intimidation And Institutional Vandalism,\" by adding a section prohibiting the display of symbols of racial animus, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231969&GUID=49368375-6729-447F-BA84-FC52F912ED00&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07091401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196894&GUID=E4C80DC4-402C-4AE3-B37D-4B500B5F79A0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-202",
+  "10-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-200 of The Philadelphia Code, entitled Ethnic Intimidation And Institutional Vandalism, by adding a section prohibiting the display of symbols of racial animus, under certain terms and conditions.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\r\n\nSECTION 1. Chapter 10-200 of The Philadelphia Code is hereby amended as follows:\n\r\n\nCHAPTER 10-200. ETHNIC INTIMIDATION AND INSTITUTIONAL VANDALISM.\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-202. Prohibited Conduct.\n\r\n\n\r\n\n{+(1)+} No person shall commit the offense of ethnic intimidation and no person shall commit the offense of institutional vandalism.\n\r\n\n\r\n\n{+(2) No person shall display, with the intent to intimidate another person or to incite violence, in a place of employment, in a public accommodation, in a public facility, on public property or in the public right-of-way, the following symbols of virulent animus: a noose; a burning cross; or a swastika.+}\n\r\n\n\r\n\n§ 10-203. Penalties.\n\r\n\n\r\n\n(1) The penalty for violation of any provision of this Chapter is a fine of three hundred (300) dollars{+, except that a violation of subsection 10-202(2) is subject to the monetary fines established for a Class III offense and imprisonment of up to ninety (90) days+}.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "23efbba9f052c487249461312b58c360882c1a6de727d2ff80d690f568b5302c"
+}

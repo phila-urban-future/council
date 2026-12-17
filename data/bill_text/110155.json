@@ -1,0 +1,28 @@
+{
+ "file_number": "110155",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/31/2011",
+ "title": "Establishing a parking regulation on Porter street, north side, 13th street to 12th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235191&GUID=44482937-BC81-41F2-A6C8-9DCF2D0044C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11015500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201909&GUID=425F64C7-3A45-4B39-8243-EAD850C3CB93"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Porter street, north side, 13th street to 12th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\n(Monday thru Sunday)\n\r\n\n\r\n\n\r\n\n\r\n\nPorter street, north side, 13th street to 12th street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6d28ff4721e9bbe4a6e6a27df8a350eda7555a262826e41913c38c8b1b7b3fac"
+}

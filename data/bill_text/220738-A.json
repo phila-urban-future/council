@@ -1,0 +1,35 @@
+{
+ "file_number": "220738-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/1/2022",
+ "title": "Establishing parking regulations in the vicinity of: Fitzwater street and S. 18th street; Kater street and S. 19th street; Taney street and South street; S. 17th street and Fitzwater street; Cleveland street and Carpenter street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5848943&GUID=18DD120F-97B1-4ECA-8FCD-9844A88C9707&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 220738-A01. As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11469039&GUID=2903BFA2-B566-4329-B8C6-43533D5C157C"
+  },
+  {
+   "name": "CertifiedCopy220738-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11539898&GUID=5BC6839C-CE05-4256-98D6-7FA1024D65E4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Fitzwater street and S. 18th street; Kater street and S. 19th street; Taney street and South street; S. 17th street and Fitzwater street; Cleveland street and Carpenter street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP#1\n\nFitzwater street, both sides, S. 18th street to S. 19th street.\n\nSection 2. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 10:00 PM\n\nMonday - Sunday\n\nExcept RPP#1\n\nKater street, north side, S. 19th street to S. 20th street.\n\nSection 3. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#1\n\nTaney street, west side, South street to Bainbridge street\n\nSection 4. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 6:30 PM\n\nMonday - Friday\n\nExcept RPP#1\n\nS. 17th street, east side, Fitzwater street to Catharine street.\n\nSection 5. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM- 6:30 PM\n\nMonday - Friday\n\nExcept RPP#1\n\nCleveland street, west side, Carpenter street to Washington avenue.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "c8db5ca02f08d75fcded2ae83ca5a90f5b6f004bd8553656c029b0737318e8ac"
+}

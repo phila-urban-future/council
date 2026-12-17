@@ -1,0 +1,31 @@
+{
+ "file_number": "120230",
+ "type": "Bill",
+ "status": "WITHDRAWN FROM CALENDAR",
+ "final_action": "",
+ "title": "Authorizing real estate taxes for the City of Philadelphia and the School District of Philadelphia for Fiscal Year 2013 and thereafter, by amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" to provide for a tax and tax rate on real property; and by amending Chapter 19-1800 of The Philadelphia Code, entitled \"School Tax Authorization,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia, and providing for a tax rate; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236205&GUID=AB8F8665-C288-4989-8A38-BE50516447D6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12023000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202674&GUID=80B71A92-9D46-41E4-A809-5CED3D791588"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301",
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 4,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing real estate taxes for the City of Philadelphia and the School District of Philadelphia for Fiscal Year 2013 and thereafter, by amending Chapter 19-1300 of The Philadelphia Code, entitled Real Estate Taxes, to provide for a tax and tax rate on real property; and by amending Chapter 19-1800 of The Philadelphia Code, entitled School Tax Authorization, to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia, and providing for a tax rate; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\r\n\n\r\n\n§ 19-1301. Real Estate Taxes.\n\r\n\n\r\n\n(1) For each of the following years, a tax is hereby levied at the following respective rates on each one hundred (100) dollars of the assessed value of taxable real property returned by the Board of Revision of Taxes in the year immediately preceding the stated year:\n\r\n\n\r\n\nYear of Tax Tax Rate\n\r\n\n\r\n\n* * * * * *\n\r\n\n\r\n\n2011 through [2012] {+2013+} $4.123\n\r\n\n\r\n\n[2013] {+2014+} and each year thereafter $3.305\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Chapter 19-1800 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION\n\r\n\n\r\n\n§ 19-1801. Authorization of Tax.\n\r\n\n\r\n\n(1) The Board of Education of The School District of Philadelphia is authorized to impose an annual tax for school district purposes on real estate within the City of Philadelphia for the years 1964 through [2012] {+2013+} and thereafter.\n\r\n\n\r\n\n(2) For each of the following years, the tax imposed by the Board of Education of the School District of Philadelphia shall be at the following respective rates on each one hundred dollars ($100) of assessed value of taxable real property as returned by the Board of Revisions of Taxes as the assessment made in the year immediately preceding the stated year:\n\r\n\n\r\n\nYear of Tax Tax Rate\n\r\n\n\r\n\n* * * * * *\n\r\n\n\r\n\n2012 {+and 2013+} $3.634\n\r\n\n\r\n\n[2013] {+2014+} and each year thereafter $3.284\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7457cd159e4f82543096c0647ff419951b2c0d568f93647f9de16e4a0453ad66"
+}

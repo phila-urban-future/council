@@ -1,0 +1,33 @@
+{
+ "file_number": "000629",
+ "type": "Bill",
+ "status": "VETOED",
+ "final_action": "10/4/2001",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Chapter 14-1800 entitled \"Zoning Board of Adjustment\" by amending Section 14-1807 entitled \"Appeals to the Court,\" by amending language regarding appeals, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225067&GUID=8A2CD87A-72EC-4394-9B3F-108B5D02B6B9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 00062901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199190&GUID=F26EBA51-7075-4CAC-B58D-A7A5D1589075"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1807"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Chapter 14-1800 entitled \"Zoning Board of Adjustment\" by amending Section 14-1807 entitled \"Appeals to the Court, by amending language regarding appeals, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-1807 of The Philadelphia Code, entitled \"Appeals to the Court\" is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1800. ZONING BOARD OF ADJUSTMENT.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§14-1807. Appeals to the Court.\n\r\n\n\r\n\n(1) Any person or persons jointly or severally aggrieved by any decision of the Board, [or any taxpayer,] {+or any aggrieved taxpayer, or as a matter of right a community or neighborhood group or organization as defined in subsection (7)(c)+} or any officer, department, board or bureau of the City, may appeal by presenting to the Court of Common Pleas a Notice of Appeal setting forth the date of the decision by the Board, the calendar number of the case before the Board, and the address of the property involved, and attaching a copy of the decision from which the appeal is being taken. The Notice of Appeal shall be in such form as required by local rules of Court and shall be filed within 30 days after the date of the mailing of the notice of decision, which date shall be separately and clearly designated on such notice. The Notice of Appeal shall also contain the following statement: \"Please take notice that all parties that entered an appearance in the proceedings before the Zoning Board of Adjustment may intervene as of right in this appeal by filing with the Prothonotary a Praecipe to Intervene within 30 days of the date of service of this notice.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "646ed38bbbd1e800352acb5315a19c651ce2c212802595097174d460fe77cfa0"
+}

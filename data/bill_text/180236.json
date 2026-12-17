@@ -1,0 +1,30 @@
+{
+ "file_number": "180236",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2018",
+ "title": "Authorizing the revision of lines and grades on a portion of City Plan No. 307 by placing on the City Plan an irregularly-shaped area extending along the northerly side of John F. Kennedy Boulevard, from Twenty-Second Street to Twenty-Third Street, in order to conform with the lines established by the Commonwealth of Pennsylvania.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3378553&GUID=8B8F601C-274D-43CA-A709-A40D8B46C5BC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18023600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6392845&GUID=D4DC687A-18F0-43C4-BF28-43013F680D58"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-402"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the revision of lines and grades on a portion of City Plan No. 307 by placing on the City Plan an irregularly_shaped area extending along the northerly side of John F. Kennedy Boulevard, from Twenty_Second Street to Twenty_Third Street, in order to conform with the lines established by the Commonwealth of Pennsylvania.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 11-402 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized to revise the lines and grades on a portion of City Plan No. 307 by placing on the City Plan an irregularly_shaped area extending along the northerly side of John F. Kennedy Boulevard, from Twenty_Second Street to Twenty_Third Street, as an addition to the right-of-way of said John F. Kennedy Boulevard, in order to conform with the lines established by the Commonwealth of Pennsylvania Department of Transportation.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8d187104c9793355ee52378e78d8d56f8a4475a36ca3e203adba7530a0213786"
+}

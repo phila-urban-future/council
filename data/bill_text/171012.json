@@ -1,0 +1,32 @@
+{
+ "file_number": "171012",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2017",
+ "title": "Amending Chapter 9-300 of The Philadelphia Code, entitled \"Communication,\" to provide authorization for and to establish requirements and fees associated with placement of communication antennas associated with mobile wireless services on poles and other structures in the public right-of-way; and to revise existing requirements; and amending Chapter 16-200 of the Code, entitled \"Sales, Leases and Other Grants of City-owned Property and Facilities,\" to remove related provisions; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3214045&GUID=FBE8539B-D234-4799-A638-6735EFE0D2CD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17101200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5707695&GUID=178DEC8D-6ADB-4974-8CC6-D110EEA89B74"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-206",
+  "9-301",
+  "9-306"
+ ],
+ "sections_cited": [],
+ "n_additions": 17,
+ "n_deletions": 2,
+ "italic_runs": 28,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-300 of The Philadelphia Code, entitled “Communication,” to provide authorization for and to establish requirements and fees associated with placement of communication antennas associated with mobile wireless services on poles and other structures in the public right-of-way; and to revise existing requirements; and amending Chapter 16-200 of the Code, entitled “Sales, Leases and Other Grants of City-owned Property and Facilities,” to remove related provisions; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-300 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 9-300. COMMUNICATION.\n\n§ 9-301. Poles.\n\n* * *\n\n[(5) Attachment. All persons, firms, or corporations now using or who may hereafter use or attach any telegraph or telephone wires or elecrical conductors or fixtures to poles belonging in whole or in part to the City of Philadelphia shall pay to the City Treasurer the sum of one (1) dollar annually for each and every attachment made to each and every pole.]\n\n* * *\n\n{+§ 9-306. Communication Antenna Facilities.+}\n\n{+(1) As used in this Section, “Communication Antenna Facilities” means small cell nodes, distributed antenna systems (DAS) and similar equipment deployed, along with associated infrastructure, for “personal wireless services,” as that term is defined in 47 U.S.C. § 322(c)(7)(C), and “commercial mobile services,” as that term is defined in 47 U.S.C. § 332(d).+}\n\n{+(2) No person shall attach communication antenna facilities to a pole or any portion of a structure that is located in the public right-of-way or maintain an existing antenna on such a pole or portion of a structure, except pursuant to a permit issued by the Department of Licenses and Inspections.+}\n\n{+(3) A permit to attach communication antenna facilities to a pole shall be issued by the Department upon:+}\n\n{+(a) Completion of such application as required by the Department, in consultation with the Department of Streets, including the size and type of antenna and facilities to be attached, the location of the pole or portion of the structure, and such other information as may be required by the Department;+}\n\n{+(b) Determination by the Department, in consultation with the Department of Streets, that the applicant’s proposal meets any standards for placement of communication antenna facilities on poles or structures as may be established by the Department of Streets by regulation, which regulations may include requirements:+}\n\n{+(i) regarding weight bearing loads, clearance requirements, aesthetic requirements and such other requirements as may be necessary for effective management of the right-of-way;+}\n\n{+(ii) to remove or promptly repair an antenna determined by the Department to present a risk to health or safety;+}\n\n{+(iii) to label the antenna in a clearly visible manner with identifying information;+}\n\n{+(iv) to enter into an agreement with the Department with respect to maintenance, inspection and removal of communication antenna facilities;+}\n\n{+(v) to provide information, on a regular basis, regarding all communication antenna facilities owned by the applicant located in the right-of-way; and+}\n\n{+(vi) such other requirements as may be determined by the Department of Streets to be necessary for management of the permitting program.+}\n\n{+(c) If communication antenna facilities are to be attached to a City-owned pole or structure, demonstration that the applicant has written authorization from the City for use of the pole or structure are issue.+}\n\n{+(d) Payment of such application or permitting fee as may be established by the Department of Streets by regulation to recover the costs of Administration of the permitting program. Payment of such fee shall not be exclusive of any additional rent, fee or other amount the City may charge in connection with the use of its property for such purposes.+}\n\n{+(4) In the event of any conflict between the provisions of this Section and the provisions of Chapter 11-700 of the Code (“Right-of-Way Management”), the provisions of this Section shall control.+}\n\nSECTION 2. Chapter 16-200 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 16-200. SALES, LEASES AND OTHER GRANTS OF CITY-OWNED PROPERTY AND FACILITIES.\n\n* * *\n\n§ 16-206. {+Reserved.+} [Poles.\n\n(1) The Department of Public Property, or any other agency which controls any pole for communication or other electrical transmission purposes, may grant permission to any person having authority under special ordinance to string or maintain any communication or electrical transmission wires, and to attach wires or fixtures to any such pole.\n\n(2) The annual charge for each attachment is $1. ]\n\n* * *\n\nSECTION 3. Effective date: This Ordinance shall be effective upon adoption of implementing regulations by the Department of Streets.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f218a07b8b86f6590282e66f71f98d1c23737ffbff358d6c11bc170934646284"
+}

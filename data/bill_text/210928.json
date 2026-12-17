@@ -1,0 +1,37 @@
+{
+ "file_number": "210928",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2022",
+ "title": "Amending Chapter 12-2900 of The Philadelphia Code (“Contractor Parking”) to revise the requirements and limitations related to contractor parking permits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5219266&GUID=C1FE4547-62E6-4413-82DE-71606C7A3361&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 21092801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11370957&GUID=547F510E-3411-450E-800B-35C7B2ED30E0"
+  },
+  {
+   "name": "CertifiedCopy21092801",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11497282&GUID=D23AC365-00C0-469D-98C9-755CD053E405"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2902"
+ ],
+ "sections_cited": [],
+ "n_additions": 15,
+ "n_deletions": 5,
+ "italic_runs": 30,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-2900 of The Philadelphia Code (“Contractor Parking”) to revise the requirements and limitations related to contractor parking permits, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 12. THE PHILADELPHIA TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-2900 CONTRACTOR PARKING\n\n* * *\n\n§ 12-2902. Contractor Parking Permit.\n\n(1) When a vehicle displaying a current and valid [contractor parking permit] Contractor Parking Permit is being used [for contractor service] {+in connection with contracting work+}, the driver may park without limitation as to time and without payment of any parking meter fees [on streets] {+at locations+} where parking {+otherwise+} is [limited as to time but] not prohibited, {+subject to the limitations and requirements of subsection (2) below.+} The Department may {+by regulation+} limit the locations where Contractor Parking Permits will be honored.\n\n(2) {+Limitations. Upon the effective date of the ordinance authorizing this section:+}\n\n{+(a) Parking under a Contractor Parking Permit shall be limited to a maximum of nine hundred (900) hours for each six (6) month period the permit is valid, and subject to the registered owner of the vehicle maintaining registration under a system established by the Department or the Authority to record hours parked, which system must be utilized while parking in any location where special contractor parking is authorized. The Department may revise the maximum number of hours for which a Contractor Parking Permit is valid by regulation, but not before both July 1, 2025 and before conducting a study of the total usage of Contractor Parking Permits; and+}\n\n{+(b) Parking for periods of time beyond such total maximum amount of hours pursuant to a Contractor Parking Permit shall be subject to an additional charge of One Dollar ($1) for every hour exceeded beyond the maximum amount.+}\n\n{+(c)+} Each Contractor Parking Permit shall be issued or renewed for one particular vehicle, shall be valid for six (6) months, and may not be transferred {+to another vehicle+}.\n\n(3) Contractor Parking Permits shall be issued and renewed by the Authority. A person requesting issuance or renewal of a Contractor Parking Permit shall make written application to the Authority upon forms supplied by the Authority. The Authority shall approve the application if it determines that the Contractor Parking Permit is being requested for a contractor vehicle which is used for contractor service, and if it finds that there are not three (3) or more unpaid parking violation fines imposed for the vehicle, or any unpaid taxes or fees due the City of Philadelphia, unless the applicant has entered into a payment agreement with the Authority and/or the City for such unpaid fines, taxes or fees. [Upon approval of the application and payment of a fee of one hundred fifty ($150) dollars, the Authority shall issue or renew the Contractor Parking Permit.]\n\n* * *\n\n{+(6) Fees for Contractor Parking Permits are as follows:+}\n\n{+(a) Between the Effective Date of the ordinance authorizing this section and January 1, 2024: One Hundred Fifty Dollars ($150).+}\n\n{+(b) Effective January 1, 2024, Three Hundred Dollars ($300).+}\n\n{+(c) After July 1, 2024, the Department may revise the fee by regulation, provided that the fee shall not exceed Three Hundred Dollars ($300), multiplied by the CPI Multiplier. The CPI Multiplier shall be equal to the most recently published Consumer Price Index for all Urban Consumers (CPI-U) All Items Index, Philadelphia, Pennsylvania, as of the effective date of the proposed fee increase, divided by the most recently published CPI-U as of July 1, 2023.+}\n\n{+(7) Temporary Restriction on Certain Regulations. Notwithstanding the provisions of this Section 12-2902, the Department shall make no regulation before July 1, 2027 increasing the number of parking spaces designated as \"Contractor Placard Not Valid This Block.”+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective the later of 180 days after it becomes law or 30 days after the effective date of regulations implementing a system to record hours parked under a Contractor Parking Permit.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "ae729a591ddbe522b89eb3ef4b2447c84fd882e71d022809a388cd08f7bd6299"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "260796",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/12/2026",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lancaster Avenue, 62nd Street, Lebanon Avenue, 63rd Street and Malvern Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8258438&GUID=B4B231C0-B8EB-4656-ADA3-E144E457897B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26079600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16046251&GUID=8B70173C-C19B-4A10-8342-14CCDBC2027F"
+  },
+  {
+   "name": "CertifiedCopy26079600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16200023&GUID=E2DA36A4-0100-44F2-8C19-EA07805C8D87"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lancaster Avenue, 62nd Street, Lebanon Avenue, 63rd Street and Malvern Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Lancaster Avenue, 62nd Street, Lebanon Avenue, 63rd Street and Malvern Avenue from the existing zoning designations indicated on Map “A,” set forth below, to the zoning designations indicated on Map “B,” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ee544df71d04eba5163d7affd30ba56470248471801e338f801e4daf5d3e7dfe"
+}

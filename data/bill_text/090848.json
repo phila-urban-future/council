@@ -1,0 +1,28 @@
+{
+ "file_number": "090848",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/17/2009",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Lawndale Street and Bleigh Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234036&GUID=58D48199-CD5D-4E09-B062-AAA76A95ACD6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09084800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201004&GUID=C0B0578B-3FF3-4DB1-B0B6-B8F15B2B9642"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Lawndale Street and Bleigh Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Lawndale Street and Bleigh Avenue.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "737ff410db12b7e9ae5101b08e57b3c6bf95c04339a7ed0be2f86ec96926d392"
+}

@@ -1,0 +1,32 @@
+{
+ "file_number": "240062",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Section 21-1600 of The Philadelphia Code, entitled “Housing Trust Fund,” all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6503234&GUID=D3309502-FCEA-4688-8058-CA45B7C7BC58&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24006200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12647896&GUID=7DBC4285-C7C5-4D88-9462-6682DDA923FC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-1605"
+ ],
+ "sections_cited": [
+  "21-1600"
+ ],
+ "n_additions": 1,
+ "n_deletions": 2,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 21-1600 of The Philadelphia Code, entitled “Housing Trust Fund,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 21-1600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 14-700. HOUSING TRUST FUND\n\n* * *\n\n§ 21-1605. Trust Fund Assets Held in the Non-Recording Fee Sub-Fund\n\n* * *\n\n(2) Funds appropriated from the Non-Recording Fee Sub-Fund shall be used to fund programs and projects that support Equitable Neighborhood Development for the benefit of households whose annual income, adjusted for size, is less than one hundred [twenty] percent [(120%)] {+(100%)+} of the median income of the Philadelphia Metropolitan Statistical Area, as defined by The United States Department of Housing and Urban Development, that:\n\n(a) Increase production and preservation of affordable housing for sale or rental;\n\n(b) Increase access to homeownership through the provision of down payment and closing cost assistance; and\n\n(c) Stabilize and maintain high levels of homeownership in middle neighborhoods.\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "aaaaebb367faa07a3db06351eb295277a6230def462f3fbd1eb93e1c7acfb633"
+}

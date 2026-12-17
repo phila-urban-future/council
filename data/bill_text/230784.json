@@ -1,0 +1,30 @@
+{
+ "file_number": "230784",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Amending Chapter 11-708 of The Philadelphia Code, entitled “Traffic Calming Measures for Schools,” by authorizing the Department of Streets to additionally install traffic calming measures in the vicinity of senior housing; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6401173&GUID=5345B81A-806B-4FEA-B9B1-1FCB864DF216&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy23078400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12552392&GUID=7E6623E9-2DBB-4691-B2BA-CFFCF636FB1C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-708"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 11-708 of The Philadelphia Code, entitled “Traffic Calming Measures for Schools,” by authorizing the Department of Streets to additionally install traffic calming measures in the vicinity of senior housing; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 11-700 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nCHAPTER 11-700. RIGHT-OF-WAY MANAGEMENT.\n\n* * *\n\n11-708. Traffic Calming Measures for Schools {+and Senior Housing+}\n\n(1) Legislative Intent. It is the purpose of this legislation to prevent [school-aged] {+those more vulnerable to traffic accidents, such as individuals attending school or those with reduced mobility and/or slower reaction times in senior housing,+} from being struck by vehicles [while walking to schools] in the City of Philadelphia.\n\n(2) Required Traffic Calming Measures. The Department, in consultation with the School District {+and Senior Housing facilities+}, is authorized to install traffic calming measures on streets in the vicinity of {+Senior Housing facilities and+} School District schools, including Charter Schools, and private schools as designated by the Department. Such traffic calming measures shall include, but not be limited to, speed cushions, speed tables, soft rumble strips, and other measures the Department deems to be necessary.\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "06e47a37becd98f4e8f48c777b865ca78dadeb0d5fc9793b7d6db48ed9b7f484"
+}

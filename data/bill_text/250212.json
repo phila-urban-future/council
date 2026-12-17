@@ -1,0 +1,43 @@
+{
+ "file_number": "250212",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "To amend Chapter 19-4400 of The Philadelphia Code, entitled “Development Impact Tax,” to end imposition of the tax, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7261139&GUID=491186C8-16E3-4CBF-9496-5678466470EA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25021200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13938865&GUID=1065A731-1903-455E-A21B-9C9E8B273571"
+  },
+  {
+   "name": "Bill No. 25021201, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14281132&GUID=7CC3C13E-CD38-4E04-9FAC-301328AABB13"
+  },
+  {
+   "name": "CertifiedCopy25021201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14295302&GUID=378674C1-24FA-4FF9-B897-EF91B79A810F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-4401"
+ ],
+ "sections_cited": [
+  "14-702"
+ ],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend Chapter 19-4400 of The Philadelphia Code, entitled “Development Impact Tax,” to end imposition of the tax, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-4400 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-4400. DEVELOPMENT IMPACT TAX\n\n§ 19-4401. Imposition of Tax.\n\n(1) There is hereby imposed a tax on the privilege of constructing any structure for human occupancy for residential purposes, or making any improvements to any such structure, for which a building permit is required pursuant to Section A-301.1.1.\n\n* * *\n\n(3{+) Exemptions. No tax required by this Chapter shall be imposed upon the following improvements.+}\n\n{+* * *+}\n\n{+(d) Improvements that the Department of Planning has certified are either:+}\n\n{+(.1) made in connection with a rental-housing project funded in whole or part by a loan or grant from the City, which project will be bound by either a restrictive covenant or a regulatory agreement with the City that requires that that all units must satisfy the standards for Moderate Income rental housing set forth in Section 14-702(7) of the Code; or+}\n\n{+(.2) made in connection with a project for owner-occupied housing that involves improvements on land that has been provided by the City at a below market price and that will be bound by either a restrictive covenant or a regulatory agreement with the City which provides that each owner-occupied unit be sold to one or more members of a household with household earnings up to one hundred percent (100%) of the Area Median Income, adjusted for household size, as reported by HUD for the Philadelphia Metropolitan Statistical Area at the time of sale.+}\n\n{+(.3)For purposes of this Subsection 19-4401(3)(d), the term City shall include the City and any City or Commonwealth land-holding or housing-financing agency.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "1f3591eef497847579c1412b90da86104b25af6a9e70155d01d7b723d8040fe8"
+}

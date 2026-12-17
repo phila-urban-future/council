@@ -1,0 +1,32 @@
+{
+ "file_number": "080576",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by prohibiting the sale of foie gras in the City of Philadelphia and providing penalties for violations, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232791&GUID=36021A0E-0E31-41BA-911C-CD9EBB978F02&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08057600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197321&GUID=A15D3528-BB80-4AE2-9CF7-28CCA826C361"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-629"
+ ],
+ "sections_cited": [
+  "1-109"
+ ],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, by prohibiting the sale of foie gras in the City of Philadelphia and providing penalties for violations, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§9-629. Sale of Foie Gras Prohibited.+}\n\r\n\n\r\n\n{+(1) No person shall sell foie gras within the City of Philadelphia.+}\n\r\n\n\r\n\n{+(2) For purposes of this section:+}\n\r\n\n\r\n\n{+(a) Foie gras means any food containing the liver of a bird, which has been enlarged beyond normal size through forced feeding.+}\n\r\n\n\r\n\n{+(b) A bird means any member of the avian family, including but not limited to a duck or goose.+}\n\r\n\n\r\n\n{+(c) Forced feeding means causing a bird to ingest an excessive quantity of food, or more food than a typical bird of the same species would consume voluntarily while foraging. Force feeding methods include, but are not limited to, delivering feed through a tube or other device inserted into the bird's esophagus.+}\n\r\n\n\r\n\n{+(3) Violations of this section are Class II offenses subject to the penalties provided in §1-109.+}\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect ninety (90) days after it becomes law.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b2eadf46d4d485b56e3f6581cbcecc7a2ce696cab4869e06b35ef7dac4a7b013"
+}

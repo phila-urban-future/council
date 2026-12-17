@@ -1,0 +1,31 @@
+{
+ "file_number": "171005",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-400 of The Philadelphia Code, entitled \"Noise and Excessive Vibration,\" by providing for a prohibition against the use of drums and cymbals and devices and objects used as drums and cymbals outdoors in certain areas of the City audible at a certain distance from the activity, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3214038&GUID=7989BCCB-ABBE-4B38-83EF-17C683F71D3D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17100500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5564392&GUID=DC6AF492-6C31-447F-8DBF-1B92801BA2D7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-401",
+  "10-403"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-400 of The Philadelphia Code, entitled “Noise and Excessive Vibration,” by providing for a prohibition against the use of drums and cymbals and devices and objects used as drums and cymbals outdoors in certain areas of the City audible at a certain distance from the activity, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-400 of The Philadelphia Code is amended as follows:\n\nCHAPTER 10-400. NOISE AND EXCESSIVE VIBRATION.\n\n§ 10-401. Legislative Findings.\n\n(1) The City Council of the City of Philadelphia finds:\n\n* * *\n\n{+(d) Certain neighborhoods have a density of commercial and residential uses that require specific controls to reduce noise.+}\n\n* * *\n\n§ 10-403. Prohibited Conduct.\n\n* * *\n\n{+(12) Use of Drums and Similar Devices. No person shall produce percussive sound using hands, sticks, or other devices in combination with any type of drum or cymbal, or with a device or object utilized in the manner of a drum or cymbal, such as a news box, bucket, can, or metal plate, outside of a structure in the area bounded by the Delaware River, the Schuylkill River, Washington Avenue and Spring Garden Street, which sound is audible at a distance greater than one hundred (100) feet from the location of such drum, cymbal, device or object, unless such drum, cymbal, device or object is being used in connection with a permitted or licensed activity or event.+}\n\n{+(13)+} Exemptions. {+* * *+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd\n\nACTIVE\\51630391.v1-10/30/17",
+ "certified_version": "",
+ "sha256": "726cefa966fb03198450adef9d9f8ff8512df2628c2de678614c224d40d15511"
+}

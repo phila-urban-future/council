@@ -1,0 +1,33 @@
+{
+ "file_number": "100284",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/20/2010",
+ "title": "Amending Section 19-1301 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by revising the real estate tax rate, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234426&GUID=8348CAD9-F56B-4D55-A6FA-825B84C32A97&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10028401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201268&GUID=C86262DB-D34C-4C6F-A02A-93C05FD1DC10"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1301 of The Philadelphia Code, entitled Real Estate Taxes, by revising the real estate tax rate, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1301 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 19-1301. Real Estate Taxes.\n\r\n\n\r\n\n(1) For each of the following years, a tax is hereby levied at the following respective rates on each one hundred (100) dollars of the assessed value of taxable real property returned by the Board of Revision of Taxes in the year immediately preceding the stated year:\n\r\n\n\r\n\nYear of Tax Tax Rate\n\r\n\n\r\n\n* * * * * *\n\r\n\n\r\n\n2008 [and each year thereafter] $3.305\n\r\n\n{+through 2010+}\n\r\n\n\r\n\n{+2011 through 2012 $4.123+}\n\r\n\n\r\n\n{+2013 and each year thereafter $3.305+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "7cfcd3d8f99b4121aa629157a8ee3745744012629a5383e2026e5e9b98efe8a0"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "190100",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-200 of The Philadelphia Code, entitled “Commercial Activities on Streets,” by restricting sidewalk sales on certain portions of Woodland Avenue, all under certain terms and conditions",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3862033&GUID=FF9B0997-5FC6-46FA-A8C4-95DE8E409C0B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19010000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7042666&GUID=1D9EB996-C4FA-424B-8CBB-CC5DFA7A7245"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-200 of The Philadelphia Code, entitled “Commercial Activities on Streets,” by restricting sidewalk sales on certain portions of Woodland Avenue, all under certain terms and conditions\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nChapter 9-200 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS\n\n* * *\n\n§ 9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n(.43) Both sides of Woodland avenue, between [Sixtieth street and Sixty-seventh] {+Fifty-eighth+} street {+and Island avenue+}[, except that sidewalk sales shall be permitted by business owners on the sidewalk abutting their business properties];\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "63482b3c3c2948815c64d81ca8853d604dcd3f0fd55f1da4d737009c00323811"
+}

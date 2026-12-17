@@ -1,0 +1,28 @@
+{
+ "file_number": "160714",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/20/2016",
+ "title": "Establishing parking regulations in the vicinity of: Brown street and Front street; 12th street and Tasker street; Annin street and 11th street; 12th street and Wolf street; 11th street and McKean street; Jackson street and 10th street; Gaul street and Dauphin street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2831224&GUID=2ED5FDAF-59BE-4E96-A7E0-F1E2B5E6BFA4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16071400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4767696&GUID=67381726-00F7-49AC-A03D-B3BCDD4865A7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Brown street and Front street; 12th street and Tasker street; Annin street and 11th street; 12th street and Wolf street; 11th street and McKean street; Jackson street and 10th street; Gaul street and Dauphin street.\n\nBody\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM – Midnight\n\nMonday – Friday\n\nExcept RPP# 10\n\nBrown street, both sides, Front street to 2nd street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM – Midnight\n\nMonday – Sunday\n\nExcept RPP# 23\n\n12th street, both sides, Tasker street to Dickinson street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nOne Hour Parking\n\n8:00AM – 10:00PM\n\nMonday – Saturday\n\nExcept RPP# 23\n\nAnnin street, south side, 11th street to 10th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM – 8:00PM\n\nMonday – Friday\n\nExcept RPP# 24\n\n12th street, both sides, Wolf street to Ritner street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM – Midnight\n\nMonday – Friday\n\nExcept RPP# 24\n\n11th street, both sides, McKean street to Mifflin street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n6:00AM – 10:00PM\n\nMONDAY – FRIDAY\n\nExcept RPP# 24\n\nJackson street, both sides, 10th street to 11th street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00AM– 2:00AM\n\nMonday – Sunday\n\nExcept RPP# 25\n\nGaul street, both sides, Dauphin street to Norris street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cad60dad42bfdefa7e4d46b91f1289e6581daab4c900a76b8d0b7381db630581"
+}

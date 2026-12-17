@@ -1,0 +1,31 @@
+{
+ "file_number": "080025",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2009",
+ "title": "Amending Chapter 17-100 of The Philadelphia Code, entitled \"Procurement Contracts,\" by adding a new Section, providing that any contract for the construction, extension or major renovation of certain buildings, paid for with public funds, contain a provision requiring the contractor to certify that a certain level in energy and design efficiency will be achieved, in accordance with the Leadership in Energy and Environmental Design (LEED) Rating System, or that equivalent standards will be met, requiring LEED certified professionals, and by providing for penalties, all under certain terms an",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232238&GUID=E92EB57B-7EC5-4385-AC07-BD2A74E8EAD1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08002501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200953&GUID=3C70DEB1-96A9-4D00-BD4D-5AECD528C210"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\u0003(\u0000);\u0002;\u0002\u0001.;\u0001;\u0002\u0002.;\u0001;\u0002\u0003.;\u0001;\u0002\u0004.;\u0001;\u0002\u0005.;\u0001;\u0002\u0006.;\u0001;\u0002\u0007.;\u0001;\u0002\b.;\u0001;;\u0003(\u0000);\u0002;\u0002\u0001.;\u0001;\u0002\u0002.;\u0001;\u0002\u0003.;\u0001;\u0002\u0004.;\u0001;\u0002\u0005.;\u0001;\u0002\u0006.;\u0001;\u0002\u0007.;\u0001;\u0002\b.;\u0001;;\u0003(\u0000);\u0002;\u0002\u0001.;\u0001;\u0002\u0002.;\u0001;\u0002\u0003.;\u0001;\u0002\u0004.;\u0001;\u0002\u0005.;\u0001;\u0002\u0006.;\u0001;\u0002\u0007.;\u0001;\u0002\b.;\u0001;;\u0003(\u0000);\u0002;\u0002\u0001.;\u0001;\u0002\u0002.;\u0001;\u0002\u0003.;\u0001;\u0002\u0004.;\u0001;\u0002\u0005.;\u0001;\u0002\u0006.;\u0001;\u0002\u0007.;\u0001;\u0002\b.;\u0001;;",
+ "certified_version": "",
+ "sha256": "fbc80510bd8607035002e6029f6439c1f0d0a0c9abd9bfda1514ef193fa4420b"
+}

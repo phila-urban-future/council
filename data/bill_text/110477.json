@@ -1,0 +1,33 @@
+{
+ "file_number": "110477",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/23/2011",
+ "title": "Amending Section 19-1801 of The Philadelphia Code, entitled \"Authorization of Tax,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia, and providing for a tax rate; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235514&GUID=E121DAE7-FFA7-4C7E-9A38-B406EF84763A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11047701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202105&GUID=0C4DBD92-9F6B-4FC7-B23E-3D3F7EEE4CA1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1801 of The Philadelphia Code, entitled \"Authorization of Tax,\" to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia, and providing for a tax rate; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1801 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\n§ 19-1801. Authorization of Tax.\n\r\n\n\r\n\n(1) The Board of Education of The School District of Philadelphia is authorized to impose an annual tax for school district purposes on real estate within the City of Philadelphia for the years 1964 through [2011] {+2012+} and thereafter.\n\r\n\n\r\n\n(2) For each of the following years, the tax imposed by the Board of Education of the School District of Philadelphia shall be at the following respective rates on each one hundred dollars ($100) of assessed value of taxable real property as returned by the Board of Revisions of Taxes as the assessment made in the year immediately preceding the stated year:\n\r\n\n\r\n\nYear of Tax Tax Rate\n\r\n\n\r\n\n* * * * * *\n\r\n\n\r\n\n2008 [and each year thereafter]\n\r\n\n{+through 2011+} $3.284\n\r\n\n\r\n\n{+2012 $3.634+}\n\r\n\n\r\n\n{+2013 and each year thereafter $3.284+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "80c59ec39f23d094449e5deb8d561c019a4cee5e3a297db5c1a97f1793b500c7"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "070934",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Walnut Street, 43rd Street, Sansom Street and 42nd Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231989&GUID=67CA1AAF-DF8F-44A0-9B41-507429FB29C6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07093400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196628&GUID=590DE6FD-9EC7-4D87-AB28-CD13BC11A1F2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\r\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Walnut Street, 43rd Street, Sansom Street and 42nd Street.\r\nBody\r\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\r\n\r\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, The Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Walnut Street, 43rd Street, Sansom Street and 42nd Street from the existing zoning designations indicated on Map \"A\" set forth below to the zoning designations indicated on Map \"B\" set forth below.\r\n\r\nSECTION 2. This Ordinance shall become effective immediately.\r\n\r\n\r\n\r\n\r\n\r\nEnd",
+ "certified_version": "",
+ "sha256": "12e08d2e2eb69861a598e5f8442b68ef5b65372ec3506f619be6655189d3a3c3"
+}

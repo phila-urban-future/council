@@ -1,0 +1,28 @@
+{
+ "file_number": "020570",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Establishing a parking regulation on Camac street, west side, Mifflin street to McKean street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226586&GUID=059647E5-C0F0-4C7F-B60D-3ADD219C9F5D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02057000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198825&GUID=594BFB2C-7709-4CCF-A88C-64C5AB56023D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Camac street, west side, Mifflin street to McKean street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n7:00AM to 10:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nCamac street, west side, Mifflin street to McKean street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b616fd7d91351d0b7fdee4d221e5c37b630ac7dc535ddc2d59e87b09c875319c"
+}

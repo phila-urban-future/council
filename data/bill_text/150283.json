@@ -1,0 +1,28 @@
+{
+ "file_number": "150283",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/14/2015",
+ "title": "Establishing a parking regulation on 6th street, both sides, Christian street to Carpenter street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259796&GUID=20718066-2660-4F60-90C6-62E092AC1E0F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15028300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3814119&GUID=F67F4693-B4F4-46E9-B39D-604363E35087"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 6th street, both sides, Christian street to Carpenter street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. - Midnight\n\r\n\nMonday Sunday\n\r\n\nExcept RPP#22/7\n\r\n\n\r\n\n6th street, both sides, Christian street to Carpenter street.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d188f0abead2db0fd2e62f49c6935deb8e253b51928d7bf05ea06d3083222828"
+}

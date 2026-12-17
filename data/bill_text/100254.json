@@ -1,0 +1,35 @@
+{
+ "file_number": "100254",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/20/2010",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by adding a new Chapter entitled \"Tobacco and Tobacco-Related Products Tax,\" under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234396&GUID=982D389C-AF7D-4CC9-8899-AA448531D4ED&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10025401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201267&GUID=FF5300E3-47F6-4CD0-826A-6BBC99521667"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-3601",
+  "19-3602",
+  "19-3603"
+ ],
+ "sections_cited": [],
+ "n_additions": 16,
+ "n_deletions": 0,
+ "italic_runs": 36,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 19 of The Philadelphia Code, entitled Finance, Taxes and Collections, by adding a new Chapter entitled Tobacco and Tobacco-Related Products Tax, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 19-3600. TOBACCO AND TOBACCO-RELATED PRODUCTS TAX.+}\n\r\n\n\r\n\n{+§ 19-3601. Definitions.+}\n\r\n\n\r\n\n{+(1) Cigarette. Any roll for smoking made wholly or in part of tobacco, the wrapper or cover of which is made of any substance or material other than tobacco regardless of the size or shape of the roll and regardless of whether or not the tobacco is flavored, adulterated or mixed with any other ingredient. The term cigarette shall not include cigars, little cigars or cigarillos.+}\n\r\n\n\r\n\n{+(2) Little cigar. Any roll for smoking that weighs not more than four pounds per thousand, where the wrapper or cover is made of natural leaf tobacco or of any substance containing tobacco.+}\n\r\n\n\r\n\n{+(3) Smokeless tobacco. A product containing finely cut, ground, powdered, blended or leaf tobacco made primarily for individual consumption which is intended to be placed in the oral or nasal cavity and not intended to be smoked. The term includes chewing tobacco, dipping tobacco and snuff.+}\n\r\n\n\r\n\n{+(3) Tobacco and tobacco-related product. A product containing tobacco for smoking or other consumption, including any cigar, smokeless tobacco, pipe tobacco or other loose tobacco, but not including a cigarette or a little cigar; and rolling papers.+}\n\r\n\n\r\n\n{+(4) Rolling Papers. Any product consisting of sheets, rolls, or leaves of paper or tobacco which are sold for use as the wrapper or cover for any roll for smoking.+}\n\r\n\n\r\n\n{+§ 19-3602. Imposition and Rate of the Tobacco and Tobacco-Related Products Tax.+}\n\r\n\n\r\n\n{+(1) There is hereby imposed a tax on the privilege of selling at retail any tobacco and tobacco-related product, except as excluded under subsection (2), including, but not limited to, sales from vending machines, at the following rates:+}\n\r\n\n\r\n\n{+(a) For any tobacco and tobacco-related product that consists of individual items rolled for smoking, including, but not limited to, cigars, three and six-tenths cents ($0.036) per item;+}\n\r\n\n\r\n\n{+(b) For all other tobacco and tobacco-related products, thirty-six cents ($0.36) per ounce.+}\n\r\n\n\r\n\n{+(c) For rolling papers, thirty-six cents ($0.36) per pack.+}\n\r\n\n\r\n\n{+(2) Exclusion. The tax imposed under this Section shall not be imposed on the privilege of making any retail sale involving the bona fide delivery of tobacco or tobacco-related products to a location regularly maintained by the other party to the transaction outside the limits of Philadelphia, and not for the purpose of evading or avoiding payment of the tax or any portion thereof.+}\n\r\n\n\r\n\n{+§ 19-3603. Payment of Tax.+}\n\r\n\n\r\n\n{+(1) Every retail seller of tobacco products shall submit annually, or on such other schedule as the Department shall determine by regulation, a return and payment of the tax imposed under this Chapter, in such form as the Department shall provide.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective July 1, 2010, and shall apply in addition to any other applicable tax, including any tax under Chapter 19-2600 of The Philadelphia Code.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "9a6eaed7bc9657ebd034bedafb61f68278ee8bc99d1c8138d258912dae6a1f4e"
+}

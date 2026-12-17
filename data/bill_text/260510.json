@@ -1,0 +1,38 @@
+{
+ "file_number": "260510",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Authorizing the City Treasurer, on behalf of the City, to enter into a provider agreement with Citizens Bank National Association for provision of payroll banking services to the City, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8028813&GUID=F3D26B2D-32FD-429F-8B7D-F14865043FF3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26051000, As Introduced",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15512920&GUID=6700DD71-E2DA-46D8-ACE6-D953171A34FD"
+  },
+  {
+   "name": "L260510 - Exhibits as Introduced",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15512843&GUID=E4794178-DBCC-4BC5-94BB-7447EF9E5E7F"
+  },
+  {
+   "name": "CertifiedCopy26051000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651887&GUID=12CE4497-573A-4F08-A076-F929BCC2B932"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "19-201"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the City Treasurer, on behalf of the City, to enter into a provider agreement with Citizens Bank National Association for provision of payroll banking services to the City, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Office of the City Treasurer, on behalf of the City, is hereby authorized to enter into a provider agreement (the “Provider Agreement”) with Citizens Bank National Association (“Citizens Bank”), substantially in the form set forth in Exhibit I, pursuant to which Citizens Bank shall to provide payroll banking services to the City, under certain terms and conditions.\n\nSECTION 2. The City Solicitor shall include in said Provider Agreement such terms and conditions as she may deem necessary to protect the interests of the City.\n\nSECTION 3. In accordance with Section 19-201(8)(c)(.2) of the Philadelphia Code, Citizen Bank’s updated fair lending plan is attached to this Ordinance as Exhibit II",
+ "certified_version": "0",
+ "sha256": "8845c77a860c668f43b72b3bbf0e8d133a446bd38e50a17b39e8286ac4fcafb6"
+}

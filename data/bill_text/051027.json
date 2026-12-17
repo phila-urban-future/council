@@ -1,0 +1,30 @@
+{
+ "file_number": "051027",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2005",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 050203) approved June 2, 2005, entitled \"An Ordinance amending Title 9 of The Philadelphia Code, entitled 'Regulation of Businesses, Trades and Professions,' by amending Section 9-102, entitled 'Licenses and Permits,' by providing that no license or permit shall be issued or renewed if the applicant is delinquent in the payment of any City or School District taxes, charges, fees, rents or claims, or is delinquent in the payment of certain penalties or fines, and by increasing the fee for dishonored checks,\" by providing a different effective date th",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229855&GUID=D2016A02-5B28-4B65-9CDE-6E6908093EFC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05102700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194375&GUID=36005132-E926-4D9C-B6D3-27553C168D84"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "9-102"
+ ],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 050203) approved June 2, 2005, entitled \"An Ordinance amending Title 9 of The Philadelphia Code, entitled 'Regulation of Businesses, Trades and Professions,' by amending Section 9-102, entitled 'Licenses and Permits,' by providing that no license or permit shall be issued or renewed if the applicant is delinquent in the payment of any City or School District taxes, charges, fees, rents or claims, or is delinquent in the payment of certain penalties or fines, and by increasing the fee for dishonored checks,\" by providing a different effective date than stated therein.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of Bill No. 050203 (approved June 2, 2005) is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect [December 31, 2005] {+June 30, 2006.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5d7879657e17f2a810d48ebe7a4d762623d611fa9621a35f2725d28e59fe23ae"
+}

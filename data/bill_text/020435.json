@@ -1,0 +1,31 @@
+{
+ "file_number": "020435",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" by adding provisions governing the disposition of vehicles impounded under the \"Live Stop\" program authorized by the Pennsylvania Vehicle Code, 75 Pa. C.S. §6309.2, and, in particular, authorizing the auction of such vehicles that remain unredeemed after provision of notice to owners, lienholders, and secured parties; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226451&GUID=DA5FB80B-2C71-437B-8B10-8EAABABC7836&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02043500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199307&GUID=4A4344B5-2F28-48AC-A681-7A3A0C7B5936"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-1701",
+  "12-1702"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by adding provisions governing the disposition of vehicles impounded under the “Live Stop” program authorized by the Pennsylvania Vehicle Code, 75 Pa. C.S. §6309.2, and, in particular, authorizing the auction of such vehicles that remain unredeemed after provision of notice to owners, lienholders, and secured parties; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\n{+CHAPTER 12-1700. DISPOSAL OF VEHICLES SEIZED IN “LIVE STOP” PROGRAM+}\n\n{+§12-1701. Definitions.+}\n\n{+(1) Impounded vehicle. A vehicle which has been towed and stored pursuant to the provisions of 75 Pa. C.S. §6309.2.+}\n\n{+§12-1702. Disposition of Impounded Vehicles.+}\n\n{+(1) In accordance with the provisions of 75 Pa. C.S. §6309.2(d), the owner of an impounded vehicle may obtain possession of the vehicle by: (i) furnishing to Philadelphia Traffic Court proof of valid registration and financial responsibility; and (ii) paying all fines and costs associated with the towing and storage of the vehicle or making arrangements with the Philadelphia Traffic Court to make payments of all fines and costs by installments as provided by the Pennsylvania Rules of Criminal Procedure.+}\n\n{+(2) In case any impounded vehicle is unredeemed for a period of fifteen days after notice of impoundment is given, it shall be sold at a public sale upon order of the Court of Common Pleas and after ten days’ notice of sale to the owners, lienholders or secured parties of the vehicle.+}\n\n{+(3) The proceeds of sale shall first be applied to the payment of fines and costs and, secondly, to the payment of any encumbrances. The balance shall be remitted to the owner, upon written request and proof of ownership.+}\n\n* * *\n\n____________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "26b5876d3b347599c9891ad71d89cb257b2a9ab5daeed992e2c51ae312ecd731"
+}

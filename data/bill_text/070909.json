@@ -1,0 +1,33 @@
+{
+ "file_number": "070909",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/6/2007",
+ "title": "Amending Chapter 12-300 of The Philadelphia Code, entitled \"Special Restrictions Upon Use of Vehicles Around Wheelchair Lift Equipped Vehicles,\" by adding a new subsection requiring that vehicles equipped with wheelchair lifts prominently display a notice on the rear and on the sides of said vehicle of such wheelchair lift, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231964&GUID=D41F3594-2709-4531-9D9F-063AE79A9ECA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07090901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196859&GUID=B26079DF-ED90-4271-ADA4-A7AF0207F704"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-301"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-300 of The Philadelphia Code, entitled Special Restrictions Upon Use of Vehicles Around Wheelchair Lift Equipped Vehicles, by adding a new subsection requiring that vehicles equipped with wheelchair lifts prominently display a notice on the rear and on the sides of said vehicle of such wheelchair lift, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-300 of The Philadelphia Code is hereby amended by renumbering an existing subsection and adding a new subsection to Section 12-301, to read as follows:\n\r\n\n\r\n\nCHAPTER 12-300. SPECIAL RESTRICTIONS UPON USE OF VEHICLES AROUND WHEELCHAIR LIFT EQUIPPED VEHICLES.\n\r\n\n\r\n\n§12-301. Meeting or overtaking wheelchair lift equipped vehicle while utilizing wheelchair lift.\n\r\n\n\r\n\n{+(a )+}Except as provided . . .\n\r\n\n* * *\n\r\n\n\r\n\n{+(b) The owner of a wheelchair lift equipped vehicle shall prominently display on the rear and on the sides of said vehicle a notice that is clear and conspicuous that said vehicle is equipped with and uses a wheelchair lift device.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon enactment.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "565a8e562c5cda7c2631456e7bc66bdb3ce99a64432f9350eeb0cfea98c3ee3d"
+}

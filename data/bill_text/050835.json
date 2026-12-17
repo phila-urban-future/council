@@ -1,0 +1,30 @@
+{
+ "file_number": "050835",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Regulating the direction of the movement of traffic on Ruth Way from Ashton Road to Meyer Place, and Meyer Place from Ruth Way to Ashton Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229663&GUID=60AADAEC-F7DA-4A4B-8EDF-15452200E0CC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05083500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194289&GUID=9246DAF7-DAA2-4146-A444-EA023CA5D314"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of the movement of traffic on Ruth Way from Ashton Road to Meyer Place, and Meyer Place from Ruth Way to Ashton Road.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203(5) of The Philadelphia Code, the following one way regulations are hereby established.\n\r\n\n\r\n\n(1) Ruth Way from Ashton Road to Meyer Place, westwardly bound.\n\r\n\n(2) Meyer Place from Ruth Way to Ashton Road, southwardly and eastwardly bound.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f771b506e05c9af6005bbc16a7413c64daedd0a1b4292faa5589598cfd1867d7"
+}

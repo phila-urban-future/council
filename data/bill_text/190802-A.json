@@ -1,0 +1,39 @@
+{
+ "file_number": "190802-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/21/2019",
+ "title": "Establishing parking regulations in the vicinity of: Mount Vernon street and N. 32nd street; N. 42nd street and Baring street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4197244&GUID=1D2762C0-0990-4E0A-A13C-955D58B375DD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 19080200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8019971&GUID=94DD5D06-9B52-4777-A288-5F514AF2D093"
+  },
+  {
+   "name": "Bill No. 190802-A01, As Amended on Floor",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7912063&GUID=6DC70299-A437-4B66-AC52-8C998596CAA3"
+  },
+  {
+   "name": "CertifiedCopy190802-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7954656&GUID=67735EB9-3F64-4F8E-B1D8-ADA0B4D084FE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Mount Vernon street and N. 32nd street; N. 42nd street and Baring street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#3\n\nMount Vernon street, south side, N. 32nd street to N. 33rd street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour parking\n\n8:00 AM - 8:00 PM\n\nMonday - Saturday\n\nExcept RPP #3\n\nN. 42nd street, both sides, Baring street to Spring Garden street.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "982973b11d5ef5054211e378948f7c97582f84ec9894c599b9567fbf56803bd2"
+}

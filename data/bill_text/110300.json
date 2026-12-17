@@ -1,0 +1,28 @@
+{
+ "file_number": "110300",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on the 5700 to 6800 blocks of Bingham Street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235336&GUID=3325B7F0-D65C-4EBA-9F85-7F109A6391F4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11030000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202134&GUID=41A0088C-69DC-425B-ADC8-BD8BBAAD3573"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on the 5700 to 6800 blocks of Bingham Street, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING\n\r\n\nThe 5700 to 6800 blocks of Bingham Street, both sides.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "1cde315a5ddb8b0cedd4e16b3fe4ecd3e44282700ab05b68b54a0a68679a1bb2"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "110675",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation on Catharine street, both sides, Broad street to 13th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235712&GUID=EB50EAF0-F652-473E-930E-237739697DF2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11067500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202366&GUID=265B54A2-F096-4D88-88A8-5B538A00A96C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Catharine street, both sides, Broad street to 13th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nMonday - Wednesday\n\r\n\n\r\n\n8:00A.M. - Midnight\n\r\n\nThursday - Sunday\n\r\n\nExcept RPP#22\n\r\n\n\r\n\nCatharine street, both sides, Broad street to 13th street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0a5ddf188f49e6960dd2130d0fd359e63989301a117e6a6102b533faa74d1974"
+}

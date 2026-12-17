@@ -1,0 +1,30 @@
+{
+ "file_number": "200180",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-1100 of The Philadelphia Code, entitled “Civil Service Preferences,” to provide for a civil service preference for the children and grandchildren of members of the armed forces of the United States who were killed or who died in the line of duty, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4345734&GUID=2C283F49-F93F-4346-9D2C-5CF3957B6849&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20018000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8156257&GUID=ED1C7459-82C7-4852-90F3-3D16BA21D755"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-1103"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 20-1100 of The Philadelphia Code, entitled “Civil Service Preferences,” to provide for a civil service preference for the children and grandchildren of members of the armed forces of the United States who were killed or who died in the line of duty, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 20-1100 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 20-1100. CIVIL SERVICE PREFERENCES\n\n* * *\n\n{+§ 20-1103. Preference for children and grandchildren of members of the United States armed forces.+}\n\n{+(1) The child or grandchild of a member of the United States armed forces who was killed or who died in the line of duty shall be accorded a preference in all civil service entrance examinations to the same extent such preference is granted to veterans.+}\n\n{+(2) The Civil Service Commission shall implement this Section by regulation, provided that such regulations shall define child or grandchild of a member of the United States armed forces to include natural and adopted children, stepchildren, and children to whom the servicemember stood in loco parentis.+}\n\nSECTION 2. This ordinance shall take effect upon approval of an amendment to The Philadelphia Home Rule Charter authorizing the creation of this preference.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "dbc28a36c76c1c4a77bc5df6eedfaf615a790c4cd539f696f028692b6656d779"
+}

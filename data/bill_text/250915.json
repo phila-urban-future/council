@@ -1,0 +1,31 @@
+{
+ "file_number": "250915",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” to establish a partial exemption for certain child care service businesses, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7712819&GUID=6AC81C70-6F00-4FCC-98AC-D40A975B26D0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25091500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14889455&GUID=A09B6771-29F2-451F-B2AE-1BD1FEDA11A0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2601",
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” to establish a partial exemption for certain child care service businesses, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\n§ 19-2601. Definitions.\n\nIn addition to the definitions provided in the Act of May 30, 1984, P.L. 345, No. 69, known as the First Class City Business Tax Reform Act, and Chapter 19-500 of this Title, the following definitions shall apply:\n\n* * *\n\n{+Early Childhood Education Provider. A business categorized under the North American Industry Classification System (\"NAICS\") as Child Care Services (NAICS 624410).+}\n\n* * *\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (\"Receipts rate in mills\"), and an annual tax on net income at the percentage rate shown in the third column (\"Net income rate %\"), except that [a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column]:\n\n{+(a). A regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column.+}\n\n{+(b). Early Childhood Education Providers shall only pay an annual tax on each dollar of annual receipts at half (50%) the millage rate shown in the second column and an annual tax on net income at half (50%) the net income shown in the third column.+}\n\n* * *\n\nSection 2. This Ordinance shall become effective immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e8bd6d103058f1571f6a5d41edb4c42b1b2651fa7ab7b33dfd1f0976ab5cfee4"
+}

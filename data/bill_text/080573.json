@@ -1,0 +1,30 @@
+{
+ "file_number": "080573",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/6/2008",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" by expanding the program under which a credit against business privilege taxes is given to certain businesses that contribute monies to community development corporations undertaking economic development activities within the City of Philadelphia; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232788&GUID=DFC8A395-7BDB-40B9-AFB8-C657FDA5F1B4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08057300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197569&GUID=3F9FE56B-2E6E-4A47-81D5-C871C09706D8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, by expanding the program under which a credit against business privilege taxes is given to certain businesses that contribute monies to community development corporations undertaking economic development activities within the City of Philadelphia; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(6) Credit for Contributions to Community Development Corporations.\n\r\n\n\r\n\n(c) The tax credit under this subsection (6) shall be available to up to [twenty-five (25)] {+thirty (30)+} businesses that enter into a contribution agreement with the City under which the business agrees to contribute $100,000 in cash per year for ten consecutive years to a Qualifying CDC designated by the business. No tax credit shall be given for any contributions made by a business to a Qualifying CDC other than pursuant to a contribution agreement with the City executed under the terms and conditions of this subsection (6).\n\r\n\n\r\n\n(d) The Revenue Department shall provide application forms for businesses that wish to apply for tax credits under this Section, and it shall enter into contribution agreements under this Section with up to [twenty-five (25)] {+thirty (30)+} applicants on a first come-first served basis. The Revenue Department shall when necessary randomly choose among applicants that apply on the same date.\n\r\n\n\r\n\nSECTION 2. The provisions of Section 1 increasing the number of contribution agreements authorized under Section 19-2604(6) of the Code from twenty-five to thirty shall take effect beginning with Tax Year 2009.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "ff5765461857b63b4f0edba11c05762b4395e4345c58203dc011fcf044417fbb"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "220578",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapters 19-1300 and 19-1800 of The Philadelphia Code, entitled, respectively, “Real Estate Taxes” and “School Tax Authorization,” by establishing a tax rate for City real estate tax and authorizing and establishing a tax rate for School District real estate tax; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5688750&GUID=CE0C6D25-FA94-4CDD-91DD-5B5CCF392B04&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22057800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10977292&GUID=1242CC09-C3F2-4459-9F44-76CFBFCD54C7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1301",
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 3,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapters 19-1300 and 19-1800 of The Philadelphia Code, entitled, respectively, “Real Estate Taxes” and “School Tax Authorization,” by establishing a tax rate for City real estate tax and authorizing and establishing a tax rate for School District real estate tax; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n§ 19-1301. Real Estate Taxes.\n\n* * *\n\n(2) For tax year 2014 and thereafter:\n\n* * *\n\n(a.2) For tax [year 2016 and thereafter,] {+years 2016 through 2022,+} the Tax Rate shall be 0.6317%, or sixty-three and seventeen one hundredths cents ($0.6317) per hundred dollars ($100).\n\n{+(a.3) For tax year 2023 and thereafter, the Tax Rate shall be 0.5719%, or fifty-seven and nineteen one hundredths cents ($0.5719) per hundred dollars ($100).+}\n\n(b) A tax is hereby levied on all real property in the City in an amount equal to the product formed by multiplying the Tax Rate by the Net Taxable Value of the property. Net Taxable Value shall be calculated by subtracting the amount of Homestead Exclusion, if any, provided for in § 19-1301.1, from the assessed value of the property returned by the OPA in the year immediately preceding the tax year, but in no event may Net Taxable Value be less than zero.\n\n(.1) OPA stands for the Office of Property Assessment.\n\n* * *\n\nSECTION 2. Chapter 19-1800 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION.\n\n§ 19-1801. Authorization of Tax.\n\n(1) The Board of Education of The School District of Philadelphia is authorized to impose an annual tax for school district purposes on real estate within the City of Philadelphia for the years 1964 through [2018] {+2019+} and thereafter.\n\n* * *\n\n(3) For tax year 2014 and thereafter:\n\n* * *\n\n(a.2) For tax year 2016 [and thereafter,] {+through tax year 2022,+} the Tax Rate shall be 0.7681%, or seventy-six and eighty-one hundredths cents per one hundred dollars ($100) of Net Taxable Value.\n\n{+(a.3) For tax year 2023 and thereafter, the Tax Rate shall be 0.8279%, or eighty-two and seventy-nine one hundredths cents per one hundred dollars ($100) of Net Taxable Value.+}\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "e0ba24789b8bbffb041edae580d7a9595ce6609efbc77760795764a5ace6eca8"
+}

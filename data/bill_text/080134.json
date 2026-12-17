@@ -1,0 +1,30 @@
+{
+ "file_number": "080134",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1303(3) of The Philadelphia Code, entitled \"Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties,\" by revising the boundaries of the area in which properties are eligible for exemptions, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232347&GUID=83B448C5-EA13-4B98-B610-1D80DF766E49&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08013400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196997&GUID=FD48C37C-A9CB-42C1-9538-360AB9C78377"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1303(3) of The Philadelphia Code, entitled “Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties,” by revising the boundaries of the area in which properties are eligible for exemptions, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-1303(3) of The Philadelphia Code is amended to read as follows:\n\n§19-1303(3). Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties.\n\nA. Legislative Findings.\n\n(1) The Council finds that:\n\n(a) Act 76 of 1977 passed by the General Assembly authorizes local taxing authorities to exempt certain deteriorating industrial, commercial and other business property improvements from taxation under certain terms and conditions.\n\n(b) There are deteriorated industrial, commercial and other business buildings in all wards of the City{+, subject to the following: Certain areas of the City have experienced either substantial economic revitalization or are experiencing substantial economic activity or interest such that their prior designation by this Council as deteriorated areas requires revisiting and no longer is applicable or appropriate+}.\n\n(c) A public hearing, as required by Act 76, has been held regarding the boundaries of the areas containing deteriorated industrial, commercial and other business properties.\n\nB. Eligible Areas.\n\n(1) The Council determines that all the wards of the City contain “deteriorated areas” as defined in Act 76 of 1977 and are eligible for tax exemption under the Act{+, with the exception of the following areas:+}\n\n{+(a) The area bounded by Delaware Avenue, Shackamaxon Street (Extended), the Delaware River, and Ellen Street (Extended);+}\n\n{+(b) The area bounded by Christopher Columbus Boulevard, (former) Reed Street, the Delaware River, and Tasker Street (Extended).+}\n\n(2) Therefore, persons making improvements to eligible industrial, commercial or other business properties within the definition contained in this ordinance and in any of the foregoing eligible areas, may apply for, and the Board of Revision of Taxes may grant, a real estate tax exemption upon such improvements in the amount and in the manner hereinafter provided.\n\n* * *\n\nThis ordinance shall become effective on February 7, 2008.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9b4b69b302a9975a564a61fcd7c7d411349316cc192acba341f1722b17efe65b"
+}

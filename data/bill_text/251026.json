@@ -1,0 +1,30 @@
+{
+ "file_number": "251026",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code (“Business Income and Receipts Taxes”) to exempt sole proprietorships and single-member limited liability companies from some or all of the Business Income and Receipts Tax, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7759068&GUID=63C14417-861D-4A07-A2E9-4E5DAEA72689&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25102600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14990292&GUID=9488C4D6-8296-4A96-A086-420B9C10BAA0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2601"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code (“Business Income and Receipts Taxes”) to exempt sole proprietorships and single-member limited liability companies from some or all of the Business Income and Receipts Tax, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES\n\n§ 19-2601. Definitions.\n\nIn addition to the definitions provided in the Act of May 30, 1984, P.L. 345, No. 69, known as the First Class City Business Tax Reform Act, and Chapter 19-500 of this Title, the following definitions shall apply:\n\n* * *\n\nBusiness. Carrying on or exercising for gain or profit within a city of the first class, any trade, business, including financial business as hereinafter defined, profession, vocation or commercial activity, including the partial or complete liquidation or sale of business assets, or making sales to persons within such city of the first class. “Business” shall not include the following:\n\n* * *\n\n{+(8) For tax year 2026 and thereafter, any business conducted by an entity owned and operated as a sole proprietorship by an individual or by a single-member limited liability company whose sole member is an individual.+}\n\n* * *\n\n{+Individual. A natural person.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective July 1, 2026.\n\nExplanation: [Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5fb3aadf8a9dcc7a05e47529b70b8c1e00327458d54e75276e3e61c4f2226966"
+}

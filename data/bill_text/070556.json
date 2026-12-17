@@ -1,0 +1,30 @@
+{
+ "file_number": "070556",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2007",
+ "title": "Amending Bill No. 040595 (approved June 15, 2005), entitled \"An Ordinance amending Title 9 of The Philadelphia Code (\"Regulation of Businesses, Trades and Professions\") by amending Section 9-605 (\"Towing\") to prohibit certain towing upon the establishment of a rotational towing system; to define the parameters of the rotational system; and to make certain technical changes; all under certain terms and conditions,\" to repeal the effective date provision of that ordinance; and amending Section 9-605 to revise the terms pursuant to which a rotational towing system may be established and towers ma",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231612&GUID=D16FA440-F66C-4E36-90B1-8CA4FE3B4EBF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07055600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196898&GUID=72A7BAD2-34FE-4A65-A41C-5FC9EDB45359"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-605"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 3,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Bill No. 040595 (approved June 15, 2005), entitled An Ordinance amending Title 9 of The Philadelphia Code (Regulation of Businesses, Trades and Professions\") by amending Section 9-605 (\"Towing\") to prohibit certain towing upon the establishment of a rotational towing system; to define the parameters of the rotational system; and to make certain technical changes; all under certain terms and conditions, to repeal the effective date provision of that ordinance; and amending Section 9-605 to revise the terms pursuant to which a rotational towing system may be established and towers may operate and provisions regarding the fees that towers may charge; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of Bill No. 040595 (approved June 15, 2005) is hereby repealed.\n\r\n\n\r\n\nSECTION 2. Section 9-605 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-605. Towing.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Rotation method of tow truck selection.\n\r\n\n\r\n\n(a) Upon the City's establishment [by competitive process] of a rotational towing system, no person shall engage in towing from the scene of an accident or with respect to a disabled vehicle that is either impeding traffic or on the shoulder of a limited access highway unless that person has {+either+} been selected through operation of such rotational system {+or has been selected or permitted to perform such tow from a state highway by the State Police.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) The City may charge a fee in connection with the towing of vehicles pursuant to a rotational system. City and tower fees [established] in connection with a rotational system {+or non-consensual tows directed by the State Police+} shall be [set] {+established or limited+} by regulation.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "21dc8a5b55c1dc9497a91f0bac19a97e8f1022d4f60c1ed17d13ceff1ee69d6a"
+}

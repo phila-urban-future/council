@@ -1,0 +1,33 @@
+{
+ "file_number": "071001",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/6/2007",
+ "title": "Amending Chapter 16-300 of The Philadelphia Code, entitled \"Public Property Maintenance and Supervision,\" by creating a new Section 16-305 under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232056&GUID=88C66670-51B7-4513-8699-87D943FBE54B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07100101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196868&GUID=058C67BA-24D6-406A-86D9-D4EDD3CEB3E2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-305"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-300 of The Philadelphia Code, entitled Public Property Maintenance and Supervision, by creating a new Section 16-305 under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. TITLE 16 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 16. PUBLIC PROPERTY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 16-300. MAINTENANCE AND SUPERVISION.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 16-305. Wheelchair Accessibility In City Buildings And Facilities.+}\n\r\n\n\r\n\r\n\n{+No funds appropriated in the capital budget ordinance for any fiscal year for a project involving renovation or repairs to a building may be expended unless the building has at least one entrance that is wheelchair accessible or the renovation or repairs include creation of a wheelchair accessible entrance pursuant to the standards and requirements of the Americans With Disabilities Act.+}\n\r\n\n\r\n\n\r\n\n{+(2) This requirement shall apply to the current and all future annual capital budget ordinances, unless in any particular fiscal year the ordinance contains specific contrary language, and shall apply in addition to any other restrictions placed on the expenditure of capital dollars contained in such an ordinance.+}\n\r\n\n\r\n\n{+(3) This requirement shall not apply to emergency repairs.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective 30 days after it becomes law, and shall apply with respect to projects for which a contract for design had not been executed upon the effective date of this ordinance.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e07422aa04fb1602a00de8282ffab8a15d0ea9660df5b2e4cac386c386123335"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "000364",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Authorizing the installation of stop signs on Venango street at the intersection of Janney street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224801&GUID=2E5D4439-F31E-4AF7-9896-0C5319ED8FE2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00036400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198285&GUID=FB73BE18-5FD0-45C2-B484-9995620D4E0B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of stop signs on Venango street at the intersection of Janney street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Stop signs shall be placed and maintained at the following location in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\r\n\non Venango street at the intersection of Janney street.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "da717d0ad24a0570591b9457ecd3e3ac89f17268f9300278dd5dca66124e9f75"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "020556",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Establishing a parking regulation on Watts street, east side, Mifflin street to Moore street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226572&GUID=216C1092-C0B7-4F64-897E-9CE0F8376D02&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02055600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198812&GUID=B1774CD9-3D94-417F-88D9-F3926490DF16"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Watts street, east side, Mifflin street to Moore street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n7:00AM to 10:00PM\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nWatts street, east side, Mifflin street to Moore street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "cbcb740169abf5314f32f9440e8443e2edc0d0b9985f9c8cb927bec15547c7c3"
+}

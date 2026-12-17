@@ -1,0 +1,28 @@
+{
+ "file_number": "030021",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/3/2003",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Acorn street and Henry avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226878&GUID=685215BB-8DB4-44C8-B3C7-67169884A417&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03002100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198917&GUID=C54C6580-A08D-453D-8E62-81EF7BB01DDE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of Acorn street and Henry avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Acorn street and Henry avenue.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "50d3815ccecc59e1df821b4be063b4bdb764585d9f6bddc1b9f3fff28002e9ed"
+}

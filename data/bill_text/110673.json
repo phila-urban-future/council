@@ -1,0 +1,28 @@
+{
+ "file_number": "110673",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Establishing a parking regulation on Poplar street, north side, 2nd street to New Market street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235710&GUID=E8AD9DF0-6885-4158-A569-EC2A040B48DF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11067300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202364&GUID=76AF431D-3BFC-4DC3-B21E-5F3A863D9A47"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Poplar street, north side, 2nd street to New Market street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established.\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 2:00 A.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP#10\n\r\n\n\r\n\nPoplar street, north side, 2nd street to New Market street.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "971d949f0c88f2ffa03aed57e55dc44b6ed757bf0a6715893ff8c8566019043e"
+}

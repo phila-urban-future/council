@@ -1,0 +1,28 @@
+{
+ "file_number": "060315",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/1/2006",
+ "title": "Establishing a no motor home parking regulation on Livezey Street, Ridge Avenue to Valley Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230388&GUID=E133E4B6-AE9D-4471-A3E8-66156AED0A20&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06031500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196403&GUID=748B4EAB-A0EE-4578-883D-4619FD2E0AC2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no motor home parking regulation on Livezey Street, Ridge Avenue to Valley Avenue, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. The following no motor home parking regulation is hereby established:\n\r\n\n\r\n\nNO MOTOR HOME PARKING IN THIS STREET\n\r\n\n\r\n\nLivezey Street, Ridge Avenue to Valley Avenue, both sides.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6e964a2e5f2c64e9651bfda705457a7f9493516e87987ce56f13ced80bc0a59e"
+}

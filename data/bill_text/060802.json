@@ -1,0 +1,35 @@
+{
+ "file_number": "060802",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/7/2006",
+ "title": "Amending Chapter 12-3000 of The Philadelphia Code, entitled \"Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations,\" by authorizing the installation of red light enforcement systems at the intersection of Southampton Road at Roosevelt Boulevard, and by reducing to sixty days the phase-in period during which only warnings are issued, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230875&GUID=68C196EC-5272-4749-B205-F811E6F6D57A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06080200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195667&GUID=760CB92A-B414-4353-8E84-4833145C35B1"
+  },
+  {
+   "name": "CertifiedCopy06080200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195899&GUID=26797CCB-52FA-42D7-8C61-9CCB298AF375"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3005",
+  "12-3006"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-3000 of The Philadelphia Code, entitled Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations, by authorizing the installation of red light enforcement systems at the intersection of Southampton Road at Roosevelt Boulevard, and by reducing to sixty days the phase-in period during which only warnings are issued, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-3000 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-3000. USE OF AN AUTOMATED RED LIGHT ENFORCEMENT SYSTEM TO PREVENT RED LIGHT VIOLATIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-3005. Intersections At Which This Chapter Applies.\n\r\n\n\r\n\n(1) Automated red light enforcement systems that are approved by the Pennsylvania Department of Transportation may be used to enforce this Chapter only at the following intersections, and as this list may be amended from time to time by ordinance, subject to the designation of such intersections by agreement of the System Administrator and the Pennsylvania Secretary of Transportation:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\n{+Southampton Road at Roosevelt Boulevard+}\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-3006. Penalty.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) No penalties are authorized during the first [120] {+sixty (60)+} days of operation of the automated system at each particular intersection. During such phase-in period, a warning may be sent to the violator.\n\r\n\n\r\n\n_________________\n\r\n\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "52259009a0e9b302d756270f917cacb8041a4f771c5a20d4a5bbc5e385371775"
+}

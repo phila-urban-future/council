@@ -1,0 +1,37 @@
+{
+ "file_number": "220220",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/26/2022",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” by adding a new Chapter 19-4500, entitled “Annual Reporting Relating to Unclaimed Property,” all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5521748&GUID=1A0EA5BB-4E91-4FCC-BDBA-BEBED13F6361&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 22022001, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10902954&GUID=D31387A8-8921-48FF-81C9-4CAD06086EF2"
+  },
+  {
+   "name": "CertifiedCopy22022001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10960044&GUID=3A8441D5-1425-46C0-96CE-15D690375F88"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-4501"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 17,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” by adding a new Chapter 19-4500, entitled “Annual Reporting Relating to Unclaimed Property,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\n{+* * *+}\n\n{+CHAPTER 19-4500. ANNUAL REPORTING RELATING TO UNCLAIMED PROPERTY.+}\n\n{+§ 19-4501. Annual Reports Relating to Unclaimed Property.+}\n\n{+(1) No later than 60 days after the effective date, and every August 1 thereafter, the Director of Finance shall produce a report of all unclaimed property owed to the City by the Commonwealth of Pennsylvania, whether recorded in the official records of the Commonwealth as collectible by the City or County of Philadelphia, and file the report with the Office of the Controller and with the Chief Clerk of Council.+}\n\n{+(2) Each report filed pursuant to this Section shall contain the following information:+}\n\n{+(a) A list of all unclaimed property owed to the City by the Commonwealth;+}\n\n{+(b) A record of each claim made by the City to the Commonwealth to access the unclaimed property;+}\n\n{+(c) A record of each transaction of property returned to the City;+}\n\n{+(d) A record of all outstanding claims owed to the City; and+}\n\n{+(e) A total amount of unclaimed property funds returned to the City for each fiscal year.+}\n\n{+(3) All reports filed pursuant to this Section shall be kept available by the Chief Clerk of Council for inspection and copying during regular office hours.+}\n\nSECTION 2. Effective Date. The ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "d446bdb45047278177b1d30b88ea1d4636f3d125b1f4b36b58c4fa882a14a615"
+}

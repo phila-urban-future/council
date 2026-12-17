@@ -1,0 +1,38 @@
+{
+ "file_number": "230487",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2023",
+ "title": "Amending Chapters 12-900 (“Parking Regulations and Penalties”) and 12-2800 (“Administrative Adjudication of Parking Violations”) of The Philadelphia Code to revise requirements, limitations, and fines with respect to angle parking, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6254957&GUID=A8EE1F57-B697-4134-A31B-092ED5227294&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 23048701, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12388873&GUID=0F595BB9-447C-4972-8E8D-6D3ACABEE386"
+  },
+  {
+   "name": "CertifiedCopy23048701",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12465288&GUID=6932DF06-29A7-4AE0-BEDB-5106AD6F19A2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809",
+  "12-910"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapters 12-900 (“Parking Regulations and Penalties”) and 12-2800 (“Administrative Adjudication of Parking Violations”) of The Philadelphia Code to revise requirements, limitations, and fines with respect to angle parking, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\n* * *\n\n§ 12-910. Angle Parking.\n\n(1) The Department may permit angle parking upon designated streets.\n\n(2) Angle parking shall not be permitted at any place where passing traffic would thereby be compelled to drive upon the left side of the street or upon any tracks in use.\n\n{+(3) Where a street or portion of a street is designated by the Department for angle parking, the Department shall post notice that the parking is back-in only. No person shall park a vehicle in an angled parking spot in an orientation contrary to that designated by applicable signs.+}\n\n* * *\n\nCHAPTER 12-2800. ADMINISTRATIVE ADJUDICATION OF PARKING VIOLATIONS\n\n* * *\n\n§ 12-2809. Civil Penalties and Costs.\n\n* * *\n\n(2) Basic Penalties.\n\n(a) Any person violating the following provisions of Title 12, shall, upon a final finding of liability pursuant to this Chapter 12-2800, and except as set forth in subsection 12-2809(2)(b), be liable for payment of the civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\nCode Provision\n\nViolation Description\n\nPenalty\n\n* * * 12-909(1) {+12-910(3)+}\n\n* * * Park Taxi Stand {+Disobey Signs - Angle Parking+}\n\n* * * $30 {+$30+}\n\n* * *\n\nSECTION 2. This Ordinance shall become effective 30 days after it becomes law.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "8bf1e4ed43c7c9a5ea95bcd048e2e12224358991d6195501305c20e65de63730"
+}

@@ -1,0 +1,39 @@
+{
+ "file_number": "220969",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/27/2023",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to accept a historically-designated building from 2000 Arch Associates LP, which will move and reinstall the building on City property, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5962017&GUID=17F80E5D-7614-49B8-8986-A4CE3A5EF888&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L220969 - Exhibit, As Introduced",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11510597&GUID=FD62A27D-514B-4EC4-8A6D-E17C2806ABB9"
+  },
+  {
+   "name": "Bill No. 22096900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11802783&GUID=2731D30A-89A3-4A4F-A3E6-44721A8A2999"
+  },
+  {
+   "name": "CertifiedCopy22096900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11943702&GUID=6735238D-9AFD-4A1A-93AA-2BA7F3E7411D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1005",
+  "15-101"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to accept a historically-designated building from 2000 Arch Associates LP, which will move and reinstall the building on City property, under certain terms and conditions.\n\nBody\n\nWHEREAS, 2000 Arch Associates LP (the “Owner”) owns property, located at 2000 Arch Street, Philadelphia Pennsylvania (“2000 Arch Street”), on which a Gulf gas station building is situated along the west side of 20th Street, south of Arch Street (the “Station”);\n\nWHEREAS, the Station was built in 1930 and designated historic by the Philadelphia Historical Commission (the “Commission”) in 1981;\n\nWHEREAS, on May 14, 2021, the Commission approved, pursuant to Section 14-1005(6)(d) of The Philadelphia Code, that the Station has no feasible reuse in its location at 2000 Arch Street and that relocation of the Station is necessary in the public interest for the preservation and adaptive reuse of the historic resource;\n\nWHEREAS, in accordance with the Commission’s May 14, 2021, determination, the Owner desires to convey the Station to the City and relocate and reinstall the Station and other necessary improvements to City property, at Owner’s sole cost and expense, for the Station’s historical preservation and beneficial accessory use by the City (the “Station Relocation”); and\n\nWHEREAS, the Department of Parks and Recreation (the “Department”) finds that the Station Relocation is in the public interest and will be an accessory benefit to the Fairmount Park system and park’s users; now, therefore,\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to enter into any necessary agreements with the Owner, its successor or assigns, for the Station Relocation pursuant to the terms and conditions substantially set forth in the document attached to this ordinance as Exhibit A.\n\nSECTION 2. This transaction is exempt from the requirements of Philadelphia Code Section 15-101 et. seq., commonly called the “Open Lands Protection Ordinance.” This Ordinance does not create a regular exemption to the Open Lands Protection Ordinance, and the exemption granted by this Ordinance applies solely to the transaction authorized by this Ordinance.\n\nSECTION 3. The Public Property Commissioner is authorized and directed to include in the City’s agreement with the Owner the Economic Opportunity Plan, dated June 11, 2019, and attached as Exhibit B, as well as a requirement for the owner to complete all work authorized by this Ordinance in compliance with that plan.\n\nSECTION 4. The City Solicitor is authorized to impose such terms and conditions on any agreements authorized by this Ordinance as the City Solicitor deems necessary and proper to protect the interest of the City of Philadelphia and to carry out the purposes of this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "22d809d09ad1f51175c2da02d2c53ed0335fc84169288bdb2e355eb53be0f20b"
+}

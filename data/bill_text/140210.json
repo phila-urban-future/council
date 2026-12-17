@@ -1,0 +1,31 @@
+{
+ "file_number": "140210",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/24/2014",
+ "title": "Establishing a parking regulation on 16th street, east side, Olney avenue to Chew avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1685716&GUID=6E1450D9-0F0C-4834-9364-CDF17825B563&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 14021001, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2961426&GUID=9CDBCA18-9D4A-469E-ABBA-EF994345AE53"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 16th street, east side, Olney avenue to Chew avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:00 P.M.\n\r\n\nMonday through Friday\n\r\n\nExcept RPP #14\n\r\n\n\r\n\n\r\n\n16th street, east side, Olney avenue to Chew avenue.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8d5c1e6bd2bb7c79934fb987ff7b31c4c149167fbc77d891de9d4032591ad326"
+}

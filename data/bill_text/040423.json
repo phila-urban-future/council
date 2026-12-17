@@ -1,0 +1,30 @@
+{
+ "file_number": "040423",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2004",
+ "title": "Amending Section 11-203 of the Philadelphia Code, entitled \"Sewer and Water Pipe and Other Underground Service,\" by increasing permit fee charges for breaking and excavating of any paved or macadamized street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228149&GUID=1BA52A1F-C43B-4504-B6A8-C3B3530DDB5B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04042300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195130&GUID=34F525C0-1E01-4FAE-80A7-5CF8A375F6C9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nCity of Philadelphia\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+BILL NO. 030384 continued+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nTitle\n\r\n\nAmending Section 11-203 of the Philadelphia Code, entitled \"Sewer and Water Pipe and Other Underground Service,\" by increasing permit fee charges for breaking and excavating of any paved or macadamized street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 11 of the Philadelphia Code is amended as follows:\n\r\n\n\r\n\nTITLE 11. STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 11-200. OPENINGS AND EXCAVATIONS IN THE STREETS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§11-203. Sewer and Water Pipe and Other Underground Service.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nExcept as otherwise provided in this Section, or where the applicant is responsible for the complete and satisfactory replacement of the permanent paving and does so to the satisfaction of the Department of Streets, each applicant shall pay for permits provided for in this Section the following sums:\n\r\n\n\r\n\n\r\n\r\n\nFor breaking any paved or macadamized street and making an opening of two (2) square yards or less, [$300.00] {+four hundred dollars ($400.00)+}; for each additional square yard [$75.00.] {+one hundred dollars ($100.00)+};\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect thirty (30) days after it becomes law.\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n{+City of Philadelphia+}\n\r\n\n- 2 -",
+ "certified_version": "",
+ "sha256": "58c6eadd27cd39b10b2f2b611c2376da73770b00119bc879c09976f5b466d240"
+}

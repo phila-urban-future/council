@@ -1,0 +1,30 @@
+{
+ "file_number": "200413",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2020",
+ "title": "Amending Section 9-1130 of The Philadelphia Code, entitled “Unlawful Credit Screening Practices in Employment,” by revising restrictions, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4638766&GUID=F05D6AD3-91FB-484E-AE44-86CFAFD950BB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20041300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9079274&GUID=AA06CF2A-6B2A-42A3-B9D5-66B0D04BBF73"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-1130"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-1130 of The Philadelphia Code, entitled “Unlawful Credit Screening Practices in Employment,” by revising restrictions, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-1100 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 9-1100. FAIR PRACTICES ORDINANCE: PROTECTIONS AGAINST UNLAWFUL DISCRIMINATION\n\n* * *\n\n§ 9-1130. Unlawful Credit Screening Practices in Employment.\n\n* * *\n\n(2) Subsection (1) shall not apply:\n\n(a) [to any law enforcement agency or financial institution] {+Reserved+};\n\n* * *\n\nSECTION 2. Effective date. This Ordinance shall take effect upon XXX.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "fa18cbacf814f71bd7cffd2bb378bbd378223c6a517d8b998f9d751ec37ff505"
+}

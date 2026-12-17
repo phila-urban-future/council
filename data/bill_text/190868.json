@@ -1,0 +1,32 @@
+{
+ "file_number": "190868",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Establishing parking regulations in the vicinity of Jasper Street and E. Clearfield Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4211523&GUID=E5A66A42-6163-4C56-B332-D31580110485&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19086800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7851377&GUID=0ED94317-07D3-4658-ABE0-576A59F6EF09"
+  },
+  {
+   "name": "CertifiedCopy19086800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8005385&GUID=0E2ED1C9-9849-4823-9B1E-C007A8E3D3D5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of Jasper Street and E. Clearfield Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nNO STOPPING ANY TIME\n\nTOW AWAY ZONE\n\nJasper Street, from E. Clearfield Street south to the terminus of Jasper Street, east side.\n\nSECTION 2. All prior street specific parking regulations for the portion of Jasper Street regulated in Section 1 are hereby rescinded.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "e9966973135c222f01f75667403abd8edcd8fc810ccf515257d0eff162f8d55f"
+}

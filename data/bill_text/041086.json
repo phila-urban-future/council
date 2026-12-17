@@ -1,0 +1,30 @@
+{
+ "file_number": "041086",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 17 of The Philadelphia Code entitled \"Contracts and Procurement,\" by adding a Section 17-204 entitled \"Disposition of Surplus Computer Equipment to Certain Non-Profit Organizations,\" requiring that a percentage of the City's surplus computer equipment be donated to certain non-profit organizations who provide services to the community, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228812&GUID=D551AD09-8AE6-41E8-93A9-F9A741A68187&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04108600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194899&GUID=0584F11E-BDD6-4048-8A36-256F6A69C995"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 17 of The Philadelphia Code entitled Contracts and Procurement, by adding a Section 17-204 entitled Disposition of Surplus Computer Equipment to Certain Non-Profit Organizations, requiring that a percentage of the City's surplus computer equipment be donated to certain non-profit organizations who provide services to the community, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n§17-204. Disposition of Surplus Computer Equipment to Non-Profit Organizations.\n\r\n\n\r\n\na) The Council of the City of Philadelphia hereby finds that:\n\r\n\n\r\n\nWHEREAS, The Procurement Department of City of Philadelphia regularly disposes of city agency surplus computer inventory resulting from technology upgrades and/or the phasing out of outdated computer equipment; and\n\r\n\n\r\n\nWHEREAS, Currently the City has a policy of having city agencies either donate certain surplus computer equipment to the School District and/or sell certain surplus computer equipment for revenue purposes; and\n\r\n\n\r\n\nWHEREAS, Throughout the City of Philadelphia there are a number of non-profit organizations that provide valuable services to the citizens of Philadelphia, whose services could be enhanced by the use of certain surplus computer equipment; and\n\r\n\n\r\n\nWHEREAS, It would be in the best interest of the citizens of Philadelphia and the City of Philadelphia that certain surplus computer equipment to be used by certain non-profit organizations that provide services to the community under certain terms and conditions.\n\r\n\n\r\n\nb) The City of Philadelphia through its Procurement Department shall donate fifty (50%) percent of all surplus computer equipment to certain non-profit organizations that provide services to the citizens of the City of Philadelphia, under certain terms and conditions.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "48b0c938fe4b313c18acbf9c9366cacab49cae4b969bb92055cd4767536a6b35"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "140450",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2014",
+ "title": "Authorizing the Commissioner of Parks and Recreation and the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into an agreement to lease to Temple University an interior portion of the East Park Canoe House, located on Kelly Drive, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1798404&GUID=384795D7-018F-498E-A7F9-A82655FD67EA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "140450 - Exhibit A, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3117566&GUID=BBB3DA02-F8DD-4895-B322-AC9059C28135"
+  },
+  {
+   "name": "CertifiedCopy14045001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3637644&GUID=3D01AD00-D169-4B46-94EC-C0BD6EE9762A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Parks and Recreation and the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into an agreement to lease to Temple University an interior portion of the East Park Canoe House, located on Kelly Drive, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Parks and Recreation and the Commissioner of Public Property, on behalf of the City of Philadelphia, are hereby authorized to enter into agreements under which Temple University would lease or sublease an interior portion of the East Park Canoe House, located on Kelly Drive, pursuant to the terms set forth in the Term Sheet attached as Exhibit A hereto.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this Ordinance, and to include in those instruments and documents terms and provisions the City Solicitor deem necessary or appropriate to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4785988aeb82c94577cfd6d458aca3b6595350b2a0965f4ab0d594ec1fb3aa5b"
+}

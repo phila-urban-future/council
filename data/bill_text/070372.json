@@ -1,0 +1,37 @@
+{
+ "file_number": "070372",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2007",
+ "title": "To amend the Institutional Development District Master Plan of Temple University by allowing for the construction of a new building to be used for the Tyler School of Art.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231428&GUID=54DBD327-4FD1-441E-A9B9-958F8C8369F4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 07037201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196278&GUID=91E0299F-97FE-4939-830D-1405426FF013"
+  },
+  {
+   "name": "CertifiedCopy07037201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196366&GUID=7811768B-B060-4C40-A3C6-FCB7303E88A3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1107"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Institutional Development District Master Plan of Temple University by allowing for the construction of a new building to be used for the Tyler School of Art.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-1107(c) of The Philadelphia Code, The Institutional Development District Master Plan of Temple University is hereby amended by allowing for the construction of a 3-story 255,000 square foot structure to be used as the new Tyler School of Art as set forth in attached Exhibit A.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5c002430045ba792e1fcef4c2e623687511a4f07e59fd83e38a0e8d6440eceff"
+}

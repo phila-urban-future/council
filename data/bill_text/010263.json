@@ -1,0 +1,28 @@
+{
+ "file_number": "010263",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/31/2001",
+ "title": "Establishing a \"No Truck Parking\" regulation on Whitaker avenue between Macalester street and East Wingohocking street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225518&GUID=12888619-EA0E-4C82-9A34-A23FEFAB1202&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01026300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198457&GUID=8F34F699-DF7E-42B3-8376-AB7666F25026"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a \"No Truck Parking\" regulation on Whitaker avenue between Macalester street and East Wingohocking street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following \"No Truck Parking\" regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANY TIME\n\r\n\n\r\n\nWhitaker avenue between Macalester street and East Wingohocking street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4f558f37edf0a244bf39cebf3d17a2c51525fd4a05235f73f115ee3ea87a4a84"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "240180",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/6/2024",
+ "title": "Amending Chapter 19-1800 of The Philadelphia Code, entitled “School Tax Authorization,” to provide for an increase in the tax that the Board of Education of the School District of Philadelphia is authorized to impose on real estate; and amending Chapter 19-1300, entitled “Real Estate Taxes,” to establish an equivalent reduction in the tax rate for the City real estate tax; and making technical changes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6575467&GUID=49DA1D57-61D6-4F31-85A1-741C03649A03&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24018000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13000362&GUID=8D0A2B78-5F51-479E-9C0A-73811527E039"
+  },
+  {
+   "name": "CertifiedCopy24018000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13037981&GUID=0D44B962-6EEE-47FD-9D28-81B0DE21195D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1301",
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 6,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1800 of The Philadelphia Code, entitled “School Tax Authorization,” to provide for an increase in the tax that the Board of Education of the School District of Philadelphia is authorized to impose on real estate; and amending Chapter 19-1300, entitled “Real Estate Taxes,” to establish an equivalent reduction in the tax rate for the City real estate tax; and making technical changes; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1800 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION\n\n§ 19-1801. Authorization of Tax.\n\n* * *\n\n(3) For tax year 2014 and thereafter:\n\n(a.1) For tax years 2014 and 2015, the Tax Rate shall be 0.7382%, or seventy-three and eighty-two hundredths cents ($0.7382) per one hundred dollars ($100).\n\n(a.2) For tax year 2016 [and thereafter,] {+through tax year 2024,+} the Tax Rate shall be 0.7681%, or seventy-six and eighty-one hundredths cents ($0.7681) per one hundred dollars ($100) of Net Taxable Value.\n\n{+(a.3) For tax year 2025 and thereafter, the Tax Rate shall be 0.7839%, or seventy-eight and thirty-nine hundredths cents ($0.7839), per one hundred dollars ($100) of Net Taxable Value.+}\n\n(b) The tax imposed by the Board of Education shall be calculated, for all taxable real estate, by multiplying the Tax Rate by the Net Taxable Value of the property. Net Taxable Value shall be calculated by subtracting the amount of Homestead Exclusion, if any, provided for in Section 19-1301.2, from the assessed value of the property returned by the [OPA] {+Office of Property Assessment+} in the year immediately preceding the tax year, but in no event may Net Taxable Value be less than zero.\n\n[(.1) OPA stands for the Office of Property Assessment.]\n\n* * *\n\nSECTION 2. Chapter 19-1300 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n§ 19-1301. Real Estate Taxes.\n\n* * *\n\n(2) For tax year 2014 and thereafter:\n\n(a) (.1) For tax years 2014 and 2015, the Tax Rate shall be 0.6018%, or sixty and eighteen hundredths cents ($0.6018) per one hundred dollars ($100).\n\n(.2) For tax year 2016 [and thereafter,] {+through tax year 2024,+} the Tax Rate shall be 0.6317%, or sixty-three and seventeen hundredths cents ($0.6317) per one hundred dollars ($100).\n\n{+(.3) For tax year 2025 and thereafter, the Tax Rate shall be 0.6159%, or sixty-one and fifty-nine hundredths cents ($0.6159), per one hundred dollars ($100) of Net Taxable Value.+}\n\n(b) A tax is hereby levied on all real property in the City in an amount equal to the product formed by multiplying the Tax Rate by the Net Taxable Value of the property. Net Taxable Value shall be calculated by subtracting the amount of Homestead Exclusion, if any, provided for in Section 19-1301.2, from the assessed value of the property returned by the [OPA] {+Office of Property Assessment+} in the year immediately preceding the tax year, but in no event may Net Taxable Value be less than zero.\n\n[(.1) OPA stands for the Office of Property Assessment.]\n\n* * *\n\nEnd",
+ "certified_version": "0",
+ "sha256": "acee81e19c71c965eaed532d8aaae8b30c70c0137390b8029aa2e398722fc407"
+}

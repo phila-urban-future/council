@@ -1,0 +1,34 @@
+{
+ "file_number": "140946",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2014",
+ "title": "Authorizing the Commissioner of Public Property to convey to the Philadelphia Authority for Industrial Development all or part of a parcel of land bounded by W. Wildey Street, Leopard Street, Richmond Street, and North Front Street, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2071836&GUID=9A42780F-53D1-450A-A0D5-AB9F0B724BCD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140946 Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3382464&GUID=057F2A44-228F-4620-9772-BBF908F9BC3C"
+  },
+  {
+   "name": "CertifiedCopy14094600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3423536&GUID=16893616-C4FA-4D14-84AD-E2A47F28EC09"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey to the Philadelphia Authority for Industrial Development all or part of a parcel of land bounded by W. Wildey Street, Leopard Street, Richmond Street, and North Front Street, for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to convey to the Philadelphia Authority for Industrial Development (PAID) all or part of a parcel of land, with any improvements thereon, bounded by W. Wildey Street, Leopard Street, Richmond Street, and North Front Street, as more particularly identified on the map attached hereto as Exhibit \"A\", for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nSECTION 2. Conveyance of the property to PAID shall be conditioned upon a commitment by PAID to require an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code, as amended.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to impose such terms and conditions on the transaction authorized by this Ordinance as the City Solicitor deems necessary and proper to protect the interests of the City, and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e55c829325895e3a1e2e0e84452de8a18f346d7e5e4f5fe158bdea5e295dd9e2"
+}

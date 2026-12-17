@@ -1,0 +1,33 @@
+{
+ "file_number": "050866",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by adding a new Chapter regulating the transportation of hazardous and other substances through the City of Philadelphia, and the temporary storage of such substances within the City incident to such transportation; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229694&GUID=33C22F8B-E59F-4BE0-BE1E-EC3F484B7738&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05086600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193978&GUID=99A6E21F-BCF9-494F-951E-2DD2A5516B78"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-2901",
+  "9-2902",
+  "9-2903",
+  "9-2904"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Chapter regulating the transportation of hazardous and other substances through the City of Philadelphia, and the temporary storage of such substances within the City incident to such transportation; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-2900. TRANSPORTATION OF HAZARDOUS\n\nAND OTHER SUBSTANCES.\n\n§9-2901. Definitions.\n\n(1) “Emergency.” An unanticipated, temporary situation that threatens the immediate safety of individuals or property, as determined by the Managing Director.\n\n(2) “Exclusion Zone.” Any of the following areas:\n\n(a) [to be inserted]\n\n(3) “Practical alternative route.” A route which lies entirely outside the Exclusion Zone and the use of which would not make shipment of the materials in question cost-prohibitive.\n\n(4) “Through-shipment.” Any shipment which passes through the Exclusion Zone unless that shipment’s point of origin or ultimate destination lie within the Exclusion Zone.\n\n§9-2902. Except in cases of emergency, no person shall make through-shipments of the following without a permit:\n\n(1) Explosives of Class 1, Division 1.1, or Class 1, Division 1.2, as designated in 49 C.F.R. Section 173.2, in a quantity greater than 500 kg.,\n\n(2) Flammable gasses of Class 2, Division 2.1, as designated in 49 C.F.R. Section 173.2, in a quantity greater than 1000 liters,\n\n(3) Poisonous gasses of Class 2, Division 2.3, as designated in 49 C.F.R. Section 173.2, in a quantity greater than 1000 liters, and belonging to Hazard Zones A or B as defined in 49 C.F.R. 173.116, and\n\n(4) Poisonous materials, other than gasses, of Class 6, Division 6.1, in a quantity greater than 1000 kg., and belonging to Hazard Zones A or B as defined in 49 C.F.R. 173.133.\n\n§9-2903. Permits.\n\n(1) A permit authorizing one or more through-shipment of materials listed in §9-2902 may be obtained from the Managing Director upon a demonstration that there is no practical alternative route. Any such permit may require adoption of safety measures, including but not limited to time-of-day restrictions.\n\n§9-2904. Regulations.\n\n(1) The Managing Director, after consultation with the Philadelphia Local Emergency Planning Committee, shall promulgate regulations to implement the provisions of this Chapter, including a schedule of permit fees to reimburse the City for the cost of implementing and enforcing this Chapter.\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "35d59b5175b7032fccebb0361dffabac400847ca069e72b58d7b5b9d6efcfdff"
+}

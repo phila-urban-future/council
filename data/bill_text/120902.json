@@ -1,0 +1,30 @@
+{
+ "file_number": "120902",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2012",
+ "title": "Authorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a parcel of land located in the vicinity of the Southwest corner of the intersection of 2nd Street and Lippincott Street, for further conveyance, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1239891&GUID=7705CEF3-78C5-45F6-BEF1-660452D562D2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12090200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2306875&GUID=F2795BE4-6FF8-4BF5-948A-7EED2A50352D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "17-1602"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 16pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to convey, to the Philadelphia Authority for Industrial Development, a parcel of land located in the vicinity of the Southwest corner of the intersection of 2nd Street and Lippincott Street, for further conveyance, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to convey, to the Philadelphia Authority for Industrial Development (PAID), a parcel of land located in the vicinity of the Southwest corner of the intersection of 2nd Street and Lippincott Street (commonly referred to as 3130 North 2nd Street, and also known as 220-250 West Lippincott Street), as shown on the map attached hereto as Exhibit A, for further conveyance.\n\r\n\n\r\n\nSECTION 2. Conveyance of the property to PAID shall be conditioned upon a commitment by PAID to require an Economic Opportunity Plan in accordance with Section 17-1602 of The Philadelphia Code, as amended.\n\r\n\n\r\n\nSECTION 3. Conveyance of this Property to PAID shall be further conditioned upon agreement by PAID to remit to the City, for deposit in the General Fund, the net proceeds from the sale of the Property by PAID.\n\r\n\n\r\n\nSECTION 4. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\n\r\n\nExhibit A\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n*3130 North 2nd Street, also known as 220-250 West Lippincott Street\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3030d92871bad207c3083fb5556585aa14e755f733ab149202b9cb3ec0040d5d"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "050138",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-204 of The Philadelphia Code by providing that all permitted vendor locations on both sides of Eighth Street and Ninth Street between Arch Street and Market Street shall be assigned only to vendors licensed to sell prepared food, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228966&GUID=715D9613-7536-478D-BFF8-B828F70B38C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 05013801, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193562&GUID=B89A83D5-7E7E-4209-9E55-C3AE8F6C3AF6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-204 of The Philadelphia Code by providing that all permitted vendor locations on both sides of Eighth Street and Ninth Street between Arch Street and Market Street shall be assigned only to vendors licensed to sell prepared food, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-204 of The Philadelphia Code, relating to Sidewalk Vendors in Center City is amended to read as follows:\n\n§9-204. Sidewalk Vendors in Center City.\n\n* * *\n\n(8) Vending Locations.\n\n(a) The following vendor locations are hereby designated as locations from which vending shall be permitted, provided Council shall not ever designate more than 300 such locations in all of Center City:\n\n* * *\n\n8th\n\nArch\n\nFilbert\n\nEast\n\n1{+, provided that such location shall be assigned only to a vendor licensed to sell prepared food+}\n\n8th\n\nFilbert\n\nMarket\n\nEast\n\n2{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n* * *\n\n8th\n\nFilbert\n\nMarket\n\nWest\n\n3{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n* * *\n\n9th\n\nFilbert\n\nMarket\n\nWest\n\n2{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately. If any vending location listed in Section 1 is currently assigned to a vendor who is licensed to sell a category of goods other than prepared food, the Department of Licenses and Inspections (“Department”) shall provide written notice to such vendor that the vendor must cease operations at that location within ten days after such notice is issued. The Department shall reassign such location to a vendor who is licensed to sell prepared food in accordance with the provisions of Section 9-204(8)(d) of The Philadelphia Code.\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b6a214caf4db0f36c86ba78ee88fc332ccec0461432a40b19178a491385fdd08"
+}

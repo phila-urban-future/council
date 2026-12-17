@@ -1,0 +1,36 @@
+{
+ "file_number": "150649",
+ "type": "Bill",
+ "status": "POCKET VETOED",
+ "final_action": "12/10/2015",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by adding a new subsection, entitled \"Rittenhouse Square Residential Area,\" and making related changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456362&GUID=E5AAFBBF-54EE-4A98-A48C-D4D902E42A2D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 15064901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4161550&GUID=DB02C39C-262E-4BB6-B923-F5791BE0213C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-203",
+  "14-502"
+ ],
+ "sections_cited": [
+  "14-506"
+ ],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by adding a new subsection, entitled “Rittenhouse Square Residential Area,” and making related changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-200. DEFINITIONS\n\n* * *\n\n§ 14-203. Definitions.\n\nFor purposes of this Zoning Code, the following definitions shall apply; words, phrases, and terms not defined herein, but defined in Title 4 (The Philadelphia Building Construction and Occupancy Code), shall be construed as defined in Title 4.\n\n* * *\n\n(325) Student.\n\nAs used in § 14-506 (/NCP, North Central Philadelphia Overlay District) {+and in § 14-502(5)(c) (Prohibited uses in the Rittenhouse Square Residential Area)+}, the term “Student” shall have the meaning as defined under Chapter 10-1800 (Vicarious Liability for Student Conduct) of The Philadelphia Code.\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS.\n\n* * *\n\n§14-502. /CTR, Center City Overlay.\n\n* * *\n\n(2) Applicability.\n\n(a) District Boundaries.\n\nThe /CTR Overlay district, beginning at its northwest boundary and proceeding east, is the area bounded by Poplar Street, 6th Street, West Girard Avenue, Frankford Avenue, North Delaware Avenue, Beach Street, East Columbia Avenue, the Delaware River, Reed Street, Front Street, Washington Avenue, Grays Ferry Avenue, Ellsworth Street, and the Schuylkill River, as shown on the /CTR Overlay district map for illustrative purposes only.\n\n(b) Area Boundaries.\n\nThe standards and regulations of this section apply to the areas within the /CTR Overlay district set forth as follows:\n\n* * *\n\n{+(.29) Rittenhouse Square Residential Area.+}\n\n{+The Rittenhouse Square Residential Area includes all properties on both sides of Rittenhouse Square between 20th street and 21st street.+}\n\n* * *\n\n(5) Supplemental Use Controls.\n\nFor the purposes of this § 14-502(5) (Supplemental Use Controls), the following supplemental use controls apply to the areas listed in Table 14-502-2 and Table 14-502-3 {+and in the Rittenhouse Square Residential Area+}.\n\n* * *\n\n{+(c) Prohibited uses in the Rittenhouse Square Residential Area.+}\n\n{+The following uses shall not be permitted in the Rittenhouse Square Residential Area:+}\n\n{+(.1) Group living; provided that this prohibition shall not apply to Personal Care Homes, which use shall be controlled by the underlying zoning of a property.+}\n\n{+(.2) Housing, not owner-occupied, rented only to students (as defined by § 14-203(325) (Student)) or the marketing of which include the phrases student housing, student living, student apartments, or other such terms suggesting rentals are available only to students or is directed primarily to students;+}\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately upon becoming law.\n\n_________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "dd164700fb2a91bca57eb1910830f039a6f3d67e4627d31f56870e47cf3c565d"
+}

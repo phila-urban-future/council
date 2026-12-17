@@ -1,0 +1,30 @@
+{
+ "file_number": "210550",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-4116 of The Philadelphia Code, entitled “Public Health Emergency Leave,” to expire upon termination of the federal Proclamation 9994 of National Emergency Concerning the Coronavirus Disease 2019 (COVID-19) Pandemic.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4983220&GUID=D3855DCC-1E36-4E8E-A1BE-2069145691E2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21055000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9480860&GUID=4CBCD8D9-AAFB-4D42-A42C-5132BAB3ECB0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-4116"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-4116 of The Philadelphia Code, entitled “Public Health Emergency Leave,” to expire upon termination of the federal Proclamation 9994 of National Emergency Concerning the Coronavirus Disease 2019 (COVID-19) Pandemic.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-4116 of The Philadelphia Code, entitled “Public Health Emergency Leave” is hereby amended as follows:\n\n§ 9-4116. Public Health Emergency Leave\n\n* * *\n\n(17) Sunset Provision. The provisions of this Chapter shall expire upon the {+termination of the federal Proclamation 9994 of National Emergency Concerning the Coronavirus Disease 2019 (COVID-19) Pandemic+} [expiration of the Proclamation of Disaster Emergency of the Governor of Pennsylvania related to the COVID-19 pandemic].\n\nSECTION 2. Section 1 of this Ordinance shall be effective immediately.\n\n_________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "172618cde8a2cdb108f61f2c7fea1f803142e14f83b489b78c21a6a4a2bafe31"
+}

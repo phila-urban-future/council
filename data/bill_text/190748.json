@@ -1,0 +1,30 @@
+{
+ "file_number": "190748",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to require separation between marijuana dispensaries, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4147917&GUID=7D5BF1EF-2082-4320-8220-80655FDC2CB8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19074800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7742113&GUID=14569F2E-5145-4633-BEFC-CA9E2557C541"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-603"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to require separation between marijuana dispensaries, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-600. USE REGULATIONS\n\n* * *\n\n§ 14-603. Use-Specific Standards.\n\n* * *\n\n(20) Medical Marijuana Dispensary.\n\n(a) Regulations and Standards.\n\n(.1) Separation Requirements.\n\nNo medical marijuana dispensary use may be located:\n\n* * *\n\n(.i) Within 500 ft. of any child care; [or]\n\n{+(.j) Within 500 ft. of another medical marijuana dispensary; or+}\n\n[(.j)] {+(.k)+} Within the following designated areas:\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "df12dae2f38d51eb6d9ff13b77adab330e0f810b64de97b67a416c7521a7c839"
+}

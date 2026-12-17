@@ -1,0 +1,37 @@
+{
+ "file_number": "080945",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/12/2009",
+ "title": "Amending Chapter 12-2400 of The Philadelphia Code, entitled \"Towing And Immobilizing Of Parked Or Abandoned Vehicles,\" by changing the fees for Damage to Vehicle Booting Devices, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233161&GUID=25E05020-BE84-4E93-89DB-B8CFC013E243&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 08094501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197689&GUID=E717035F-81A1-425D-8ED9-7479B78DBEE5"
+  },
+  {
+   "name": "CertifiedCopy08094501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197746&GUID=6BD5CBE0-87E6-41B5-AB29-0127A4947402"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2406"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-2400 of The Philadelphia Code, entitled Towing And Immobilizing Of Parked Or Abandoned Vehicles, by changing the fees for Damage to Vehicle Booting Devices, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-2400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-2400. TOWING AND IMMOBILIZING OF PARKED OR ABANDONED VEHICLES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-2406.2. Damage to Vehicle Booting Devices.\n\r\n\n\r\n\r\n\nIt shall be unlawful for any person to remove, attempt to remove, deface, damage, tamper with, open or willfully break, destroy or impair the usefulness of any vehicle booting device attached to a vehicle pursuant to the provisions of this Chapter, except by the means described in Section 12-2406.\n\r\n\n\r\n\n\r\n\n(2) Notwithstanding any other provision of this Title, any person violating subsection 12-2406.2(1) shall be subject to a fine or penalty of {+one thousand ($1,000.00)+} [three hundred ($300.00)] dollars, or to imprisonment not exceeding ninety (90) days for each offense.\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n_________________\n\r\n\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3d80e737de374513dd1136ef692750de0e2db01aed2fd91cbca4083ca4a7f03c"
+}

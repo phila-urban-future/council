@@ -1,0 +1,34 @@
+{
+ "file_number": "230713",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Roosevelt Boulevard, Adams Avenue, Ramona Street, Wyoming Avenue and Whitaker Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6388339&GUID=634EE15D-86ED-41CA-BFE1-DECA1A1C4F29&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L230713 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12383169&GUID=8A55CA41-446F-4376-BE3B-E250FBDFBC57"
+  },
+  {
+   "name": "Bill No. 23071300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12391367&GUID=234603D6-9E6E-446E-9D92-4B3658B67532"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Roosevelt Boulevard, Adams Avenue, Ramona Street, Wyoming Avenue and Whitaker Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Roosevelt Boulevard, Adams Avenue, Ramona Street, Wyoming Avenue and Whitaker Avenue, from the existing zoning designations indicated on Map “A,” set forth below, to the zoning designations indicated on Map “B,” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9736fe0b8deff6d032398d7da69c7732ec6e8b2f727a8c36ee2255e72ff7b0f3"
+}

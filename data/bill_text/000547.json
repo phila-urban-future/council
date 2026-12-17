@@ -1,0 +1,30 @@
+{
+ "file_number": "000547",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/9/2002",
+ "title": "Regulating the movement of traffic on Chestnut street; in particular, authorizing right turns to be made from Chestnut street at certain intersections in Center City Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224985&GUID=4537F4DA-97DE-4D2E-94D8-80CD468F0033&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00054700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198334&GUID=81760113-2AA3-4273-A790-56A61D3BD4EE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the movement of traffic on Chestnut street; in particular, authorizing right turns to be made from Chestnut street at certain intersections in Center City Philadelphia.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Vehicles travelling on Chestnut street between Broad street and Eighth street may at all hours make right turns at any intersection at which southbound traffic is permitted.\n\r\n\n\r\n\nSECTION 2. The Streets Department shall ensure that all traffic signs erected on Chestnut street conform to this Ordinance.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall take effect immediately, and shall supersede Section 12-502 of The Philadelphia Code to the extent of any inconsistency.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0e29eba9dbbd0188959cc097fa6862cf7bdc5d094c685e2a0629d2d036e56767"
+}

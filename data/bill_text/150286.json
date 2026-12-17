@@ -1,0 +1,34 @@
+{
+ "file_number": "150286",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Mifflin Street, 8th Street, Dudley Street, and 9th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2259799&GUID=66DC5D60-60FD-4BB2-8983-3C7661129C7C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "150286 Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3700441&GUID=EA67FB86-343E-46B6-BF05-66B566816537"
+  },
+  {
+   "name": "Bill No. 15028600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3702005&GUID=9A430A18-D7FF-437B-BA43-F44D57700388"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Mifflin Street, 8th Street, Dudley Street, and 9th Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Mifflin Street, 8th Street, Dudley Street, and 9th Street from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d8db85a0d40bfc56b302a65746b638b5cb7410a93d4c7240af2b301b6d9e1510"
+}

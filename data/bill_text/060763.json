@@ -1,0 +1,38 @@
+{
+ "file_number": "060763",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/7/2006",
+ "title": "Authorizing the paving of Croskey Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230836&GUID=604DC853-8FBC-4C0A-979A-2C74E4C449A3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06076300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195639&GUID=3484CA15-3937-4CB3-9F5C-5A2AD29DD916"
+  },
+  {
+   "name": "Bill No. 06076300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195640&GUID=2CCDB521-21AA-413D-B99E-76BE4A10A74F"
+  },
+  {
+   "name": "CertifiedCopy06076300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195882&GUID=35DA32DC-6D7D-4FCB-9F50-52EDA6C49D09"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Croskey Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Croskey Street from Cherry Street northwardly to a dead end 149'-6\" north of the north side of Cherry Street.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Cherry Street at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred twenty (120) days after this Ordinance becomes law.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "174f3a880fb55dc31995bbfe355b63238167fb5dec91f98fefcafb8c3636a26d"
+}

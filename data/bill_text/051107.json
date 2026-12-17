@@ -1,0 +1,30 @@
+{
+ "file_number": "051107",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/9/2006",
+ "title": "Amending Chapter 12-3000 of The Philadelphia Code, entitled \"Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations,\" by amending limitations on the use of information collected under the red light enforcement system, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229935&GUID=67BDF143-CECF-4A2E-96F7-DEC629486F76&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05110700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194503&GUID=2F25B7BC-EF48-4D9D-93D9-45384E5C56BD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3012"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-3000 of The Philadelphia Code, entitled “Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations,” by amending limitations on the use of information collected under the red light enforcement system, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-3000 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-3000. USE OF AN AUTOMATED\n\nRED LIGHT ENFORCEMENT SYSTEM\n\nTO PREVENT RED LIGHT VIOLATIONS\n\n* * *\n\n§12-3012. Limitations.\n\n* * *\n\n(3) Notwithstanding any other provision of law, information prepared under this Chapter and information relating to violations under this Chapter which is kept by the City or its authorized employees or agents, including photographs, written records, reports or facsimiles, names, addresses and the number of violations under this Chapter, shall be for the exclusive use of the City, its employees, its authorized agents and law enforcement officials for the purpose of discharging their duties under this Chapter. The information shall not be deemed a public record under the act of June 21, 1957 (P.L. 390, No. 212), as amended, known as the Right-to-Know Law. The information shall not be discoverable by court order or otherwise, nor shall it be offered in evidence in any action or proceeding which is not directly related to a violation of this Chapter. The restrictions set forth in this paragraph shall not be deemed to preclude a court of competent jurisdiction from issuing an order directing that the information be provided to law enforcement officials if the information is reasonably described and is requested solely in connection with a criminal law enforcement action. {+The restrictions set forth in this paragraph are intended to protect the privacy of individuals and refer to information relating to specific drivers and vehicles. Nothing in this paragraph shall prevent the City or its authorized agents from providing the public with statistical information regarding the number of violations and fines imposed, a compilation of fines paid and outstanding and the amount of money paid to a vendor or manufacturer under this section, provided that no individual driver or vehicle is identified.+}\n\n{+* * *+}\n\n_____________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f7309f30f878c1b7ef999125dadcff68714cda0ce61452b59ef0ece3b52c0515"
+}

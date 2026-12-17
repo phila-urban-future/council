@@ -1,0 +1,28 @@
+{
+ "file_number": "140228",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing parking regulations in the vicinity of: Carpenter street and 15th street; Rosewood street and Tasker street; Catharine street and 23rd street; Christian street and 15th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1689366&GUID=A1760FF0-75FF-4500-89BD-D79F0ACDAECF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14022800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2953483&GUID=36C6A5B8-C8E9-49D5-8003-367490F54C41"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of: Carpenter street and 15th street; Rosewood street and Tasker street; Catharine street and 23rd street; Christian street and 15th street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nCarpenter street, both sides, 15th street to 16th street.\n\r\n\n\r\n\nTwoParking\n\r\n\n7:00 A.M. to 10:00 P.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP#1\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nRosewood street, west side, Tasker street to Morris street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP#26\n\r\n\n\r\n\nSECTION 3. The following parking regulation is hereby established:\n\r\n\n\r\n\nCatharine street, both sides, 23rd street to 24th street.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to MIDNIGHT\n\r\n\nMonday - Sunday\n\r\n\nExcept #1\n\r\n\n\r\n\nSECTION 4. The following parking regulation is hereby established:\n\r\n\n\r\n\nChristian street, both sides, 15th street to 16th street.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept #1\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3ceb64e79e6fab36eac6ba5f507bdb864e5e6a2b42c8363baa418de3e351547c"
+}

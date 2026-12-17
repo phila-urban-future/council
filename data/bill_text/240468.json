@@ -1,0 +1,43 @@
+{
+ "file_number": "240468",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2024",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” by adding a new section regulating the hours of operation of certain establishments and providing for penalties within an area bounded by Ogontz Avenue, between Haines Street and 66th Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6696313&GUID=93F70789-2B75-4770-8CF8-47FDCEC83EF0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24046800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12968893&GUID=BCD9B5A4-8DA3-441E-A831-0213A33618CE"
+  },
+  {
+   "name": "Bill No. 24046801, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13065949&GUID=38B42B5A-E476-4E66-A2C6-30E8EDD4CB3C"
+  },
+  {
+   "name": "CertifiedCopy24046801",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13229619&GUID=A9C2BB6B-9D0A-498D-B3BE-057F534514B6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-640"
+ ],
+ "sections_cited": [
+  "6-102"
+ ],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” by adding a new section regulating the hours of operation of certain establishments and providing for penalties within an area bounded by Ogontz Avenue, between Haines Street and 66th Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n{+§ 9-640. Ninth District Commercial Business Hour Restriction.+}\n\n{+(1) Definitions.+}\n\n{+(a) Commercial Establishment. An establishment involved in the buying and selling of goods where consumers primarily purchase goods intended for consumption or use off premises, including a Food Establishment as defined in Code Section 6-102, provided however that any Food Establishment with a Restaurant Liquor License shall not be covered by this section, and further provided that this section shall not apply to a Food Establishment that serves customers exclusively from a drive-through window or any vehicle fueling station.+}\n\n{+(2) Prohibited Conduct. Notwithstanding any other provision of this Code, no commercial+}\n\n{+establishment shall be open to the public between 12 midnight and 6 a.m. at the following streets or any other location which Council shall from time to time ordain:+}\n\n{+(a) The area bounded by Ogontz Avenue, between Haines Street and 66th Avenue on both sides.+}\n\n{+(3) Penalties. The penalty for a violation of this Section shall be a fine of $500 for each offense+}\n\n{+for each day the violation continues.+}\n\n{+(4) Sunset Provision. The provisions of § 9-640 shall expire December 31, 2026.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "4f170586dd2890f791fc3132711b308fcc4def06b99036e5b79685820a61c60b"
+}

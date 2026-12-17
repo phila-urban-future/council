@@ -1,0 +1,31 @@
+{
+ "file_number": "080149",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/6/2008",
+ "title": "Amending Section 12-1117 of The Philadelphia Code, entitled \"Physically Handicapped and Disabled or Severely Disabled Veteran Parking,\" and Section 12-2809, entitled \"Civil Penalties and Costs,\" by expressly prohibiting certain improper uses of Disabled Parking Permits and providing for penalties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232362&GUID=B3A8445C-E14A-405F-8781-8B2C7259466E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08014900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197596&GUID=7D6494B1-CA06-40CA-AC11-6C990B36BBE6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-1117",
+  "12-2809"
+ ],
+ "sections_cited": [],
+ "n_additions": 11,
+ "n_deletions": 1,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-1117 of The Philadelphia Code, entitled Physically Handicapped and Disabled or Severely Disabled Veteran Parking, and Section 12-2809, entitled Civil Penalties and Costs, by expressly prohibiting certain improper uses of Disabled Parking Permits and providing for penalties, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-1117 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\n§ 12-1117. Physically Handicapped and Disabled or Severely Disabled Veteran Parking.\n\r\n\n\r\n\n(1) Definitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(i) Disabled Parking Permit. A Handicapped Plate, Handicapped Parking Placard, Severely-Disabled Veteran Plate or Severely-Disabled Veteran Placard.+}\n\r\n\n\r\n\n{+(j) Disabled Person. A Physically Handicapped Person or Severely-Disabled Veteran.+}\n\r\n\n\r\n\n{+(k) Handicapped Parking Space. A parking space reserved for physically handicapped persons and severely-disabled veterans, including any parking space in a public garage or public parking lot that is identified as an accessible parking space.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Eligibility requirements for special parking privileges.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) [Except for persons parking vehicles lawfully bearing registration plates or parking placards issued to physically handicapped persons or severely-disabled veterans, no person shall park a vehicle in parking spaces reserved for physically handicapped persons and severely-disabled veterans, including any parking space in a public garage or public parking lot that is identified as an accessible parking space.] {+No person shall park a vehicle in a Handicapped Parking Space unless that vehicle lawfully bears a Disabled Parking Permit and is being driven by or being used to transport a Disabled Person.+}\n\r\n\n\r\n\n{+(.1) A person who parks a vehicle in a Handicapped Parking Space shall be subject to the penalties set forth in Section 12-2809 if the vehicle does not bear a Disabled Parking Permit.+}\n\r\n\n\r\n\n{+(.2) A person who parks a vehicle in a Handicapped Parking Space shall be subject to the enhanced penalties set forth in Section 12-2809 for fraudulently parking in a Handicapped Parking Space if the vehicle bears a Disabled Parking Permit but is not being driven by or used to transport a Disabled Person.+}\n\r\n\n\r\n\n{+(c) No person shall drive or park a vehicle that displays a replica or counterfeit copy of a Disabled Parking Permit, or any document, plate or placard that bears a sufficient likeness to a Disabled Parking Permit as to be capable of or with the intent of deceiving a member of the public or an enforcement officer.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Section 12-2809 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§ 12-2809. Civil Penalties and Costs.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Any person violating the following provisions of Title 12 shall, upon a final finding of liability pursuant to this Chapter 12-2800, be liable for payment of the civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\r\n\n\r\n\nCode Provision Violation Description Penalty\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n12-1117(4)(b){+(.1)+} Park Handicapped Space $300.00\n\r\n\n{+12-1117(4)(b)(.2) Fraudulently Park Handicapped Space $1,000.00+}\n\r\n\n{+12-1117(4)(c) Counterfeit Handicapped Parking Permit $1,000.00+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bf602981d66a638941312a755dc94a9456b648fe22238264cf99bbae1fa7d88c"
+}

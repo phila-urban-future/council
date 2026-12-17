@@ -1,0 +1,39 @@
+{
+ "file_number": "150791",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Businesses, Trades and Professions,\" to add a Chapter requiring individuals with responsibility for determination or evaluation of means and methods used during construction or demolition to provide notification to the City upon becoming aware of a violation of law or a substandard practice that presents a substantial threat of serious bodily injury or damage to property; and making technical changes; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2501892&GUID=FA81A8B4-0FA7-47B0-B3A9-4D541EB58FF3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15079100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4101807&GUID=D0B9FAB0-43C2-40AE-9502-DAC8D090F38D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-105",
+  "9-4301",
+  "9-4302",
+  "9-4303"
+ ],
+ "sections_cited": [
+  "1-109",
+  "1-112",
+  "11-707",
+  "9-103",
+  "9-604"
+ ],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 9 of The Philadelphia Code, entitled \"Businesses, Trades and Professions,\" to add a Chapter requiring individuals with responsibility for determination or evaluation of means and methods used during construction or demolition to provide notification to the City upon becoming aware of a violation of law or a substandard practice that presents a substantial threat of serious bodily injury or damage to property; and making technical changes; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-4300 REPORTING REQUIREMENT REGARDING\nSUBSTANTIAL THREATS FROM CONSTRUCTION AND DEMOLITION PRACTICES.\n\n§ 9-4301. Definitions.\n\n(1) Responsible Person. A person with significant responsibility in connection with the determination or evaluation of means and methods used during a construction or demolition project. Such person may include a general contractor, contractor, subcontractor, construction supervisor or foreperson, site safety manager, expediter, architect, engineer, owner's representative, property owner, developer or other similarly situated individual.\n\n§ 9-4302. Reporting Requirement.\n\n(1) A responsible person who knows, or should know, of a violation of law or substandard practice concerning the means and methods used in connection with a construction or demolition project, which violation or practice presents a substantial threat of death or serious bodily injury, shall promptly notify the City using the 911 emergency response system.\n\n§ 9-4303. Penalties and Enforcement.\n\n(1) A violation of Section 9-4302 is a Class III offense subject to the penalties set forth in § 1-109. The provisions of § 1-112 do not apply to this Chapter.\n\n(2) In addition to any penalties imposed under this Chapter, a licensing agency may suspend or revoke any license issued by the City to a violator, or refuse to reissue such a license, for a period of time commensurate with the severity of the violation, pursuant to the procedures of § 9-103.\n\n(3) A violator shall be liable for a claim for compensatory and other damages as may otherwise be provided for by law.\n\n(4) The Managing Director or his designee shall where appropriate refer a violator of this Chapter to relevant criminal law enforcement or regulatory or licensing agencies.\n\nSECTION 2. Section 9-105 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 9-100. GENERAL PROVISIONS.\n\n* * *\n§ 9-105. Penalties.\n\n(1) Except as otherwise provided in [Chapters 9-600, 9-702, 9-800, 9-900, 9-1000, 9-1100, 9-1200 9-1600, 9-4000 and 9-4200, Sections 9-604, 9-622 and 9-623 of] this Title, and Section 11-707(1) of Title 11, any person who violates any provision of this Title or any regulation adopted hereunder shall, in addition to any other penalty indicated in this Title, pay a fine of no less than one hundred fifty (150) dollars nor more than three hundred (300) dollars.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9af7f6d11964537150923b4ef713816d4120264d6819ae9be12f1f6efe09ce65"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "230205",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing parking regulations on both sides of Conshohocken Avenue between Monument Road and Falls Road, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6068324&GUID=31C98DE4-DC8F-4473-8EFD-0CC6D81ED1E7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 23020501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12058556&GUID=D9FB8B41-898A-4871-950D-E2B72ABD03B3"
+  },
+  {
+   "name": "CertifiedCopy23020501",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12178487&GUID=84AC7239-CB74-40F3-94DA-CFB0E0DF0F32"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations on both sides of Conshohocken Avenue between Monument Road and Falls Road, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation in hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of Conshohocken Avenue between Monument Road and Falls Road.\n\nSECTION 2. This Ordinance will take effect upon postage of signage consistent with this regulation.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "62476ca9d6eed2769271619bcb9926ba1b85f67a6cb946d864d6695c3d190670"
+}

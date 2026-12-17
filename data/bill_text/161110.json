@@ -1,0 +1,30 @@
+{
+ "file_number": "161110",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Subcode \"A\" (\"The Philadelphia Administrative Code\") of Title 4 of The Philadelphia Code (\"The Philadelphia Building Construction and Occupancy Code\"), to add a provision prohibiting the issuance of permits to a project developer, or an entity related to such developer, upon a determination that the developer filed a lawsuit intended to censor or intimidate a critic (sometimes known as a strategic lawsuit against public participation) in bad faith, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2905060&GUID=A2AD7CE8-A888-4774-B5F8-3EED3454A545&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16111000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4840849&GUID=566EBB53-DC8B-4DA2-8411-C389643B877A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "A-302"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Subcode “A” (“The Philadelphia Administrative Code”) of Title 4 of The Philadelphia Code (“The Philadelphia Building Construction and Occupancy Code”), to add a provision prohibiting the issuance of permits to a project developer, or an entity related to such developer, upon a determination that the developer filed a lawsuit intended to censor or intimidate a critic (sometimes known as a strategic lawsuit against public participation) in bad faith, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Philadelphia Administrative Code is amended to read as follows:\n\nSUBCODE \"A\" (THE PHILADELPHIA ADMINISTRATIVE CODE)\n\n* * *\n\nCHAPTER 3\n\nPERMITS\n\n* * *\n\nSECTION A-302 PERMITS\n\n* * *\n\n{+A-302.12 Consequences of Determination of Bad-Faith SLAPP Case.+}\n\n{+A-302.12.1 Definitions:+}\n\n{+“Bad-faith SLAPP Case.” A lawsuit designed to discourage public comment, criticism or participation in administrative or legal proceedings regarding any construction or development project without a good faith basis for belief in the merits of every one of the claims set forth in such lawsuit.+}\n\n{+“Related entity.” A parent or subsidiary of a company, or any other entity in which a significant legal interest is held by a person who holds a significant ownership interest in the primary entity.+}\n\n{+A-302.12.2 A person or entity, and any related entity, that initiates or maintains a Bad-faith SLAPP Case, as determined by either (1) the Department, as advised by the Law Department; or (2) a court, shall be ineligible for any permit under this Chapter, whether sought for the project that was at issue in the Bad-faith SLAPP Case or for any other project or development, for a period of up to five years, as determined by the Department, based on the severity of the bad-faith nature of the claim or claims. In addition, any permit relating to the project or development at issue in the Bad-faith SLAPP Case received after the date of filing of the Bad-Faith SLAPP case shall be deemed null and void.+}\n\n{+A-302.12.3 The Department shall determine by regulation such mechanisms for determining whether permit applicants are disqualified pursuant to this Section as it deems necessary, which shall include, at a minimum, self-certification on permit applications as to: (1) the absence of any such determinations against the entity or a related entity; and (2) whether any proceeding is pending in which it is claimed that it has filed a Bad-faith SLAPP Case.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4f982107c80f5c1baabc876b928a8759eee927852a88aa81e9771d9a48acdfe8"
+}

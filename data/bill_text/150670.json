@@ -1,0 +1,34 @@
+{
+ "file_number": "150670",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" by adding a new Chapter 12-3200, entitled \"Fee for Local Use,\" to impose a fee on each nonexempt vehicle registered to an address located in the City, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456383&GUID=232AF3A3-5FC5-45AD-8094-432859F6F3CF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15067001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4187608&GUID=2125A6AC-15C1-4433-9A31-207899B758E3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3201",
+  "12-3202"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by adding a new Chapter 12-3200, entitled “Fee for Local Use,” to impose a fee on each nonexempt vehicle registered to an address located in the City, all under certain terms and conditions.\n\nBody\n\nWHEREAS, under Act 89 of 2013, the Pennsylvania General Assembly authorized municipalities to raise new revenues in connection with vehicle registrations for maintenance, repair, and enhancement of safety in the right of way; and\n\nWHEREAS, City Council finds that further funding for these purposes is essential to improving the condition of our streets for vehicles, pedestrians, cyclists, and all other users; and\n\nWHEREAS, City Council further finds that accidents and fatalities in the right of way can be further reduced or prevented altogether by application of sound analysis of data and smart policies; and\n\nWHEREAS, funding such as that authorized by Act 89 will contribute to realizing the vision of better and safer rights of way; NOW, THEREFORE,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE.\n\n* * *\n\n{+CHAPTER 12-3200. FEE FOR LOCAL USE.+}\n\n{+§12-3201. Fee Imposed for Local Use. Pursuant to 75 Pa. C.S. §1935, a fee of five dollars ($5) shall be imposed on each nonexempt vehicle registered to an address in the City to be collected by the Commonwealth’s Department of Transportation. The fee shall be imposed at the time a vehicle is registered or at the time a vehicle’s registration is renewed.+}\n\n{+§ 12-3202. Use of the Fee revenue. Pursuant to Pa. Const. Art. 8, § 11, funds received on account of the fee imposed pursuant to this Chapter shall be used solely for construction, reconstruction, maintenance and repair of and safety on public highways and bridges and costs and expenses incident thereto, and for the payment of obligations incurred for such purposes.+}\n\nSECTION 2. To fulfill the requirements of 75 Pa.C.S. § 1935, the Chief Clerk shall send a signed and attested copy of this Ordinance to Commonwealth of Pennsylvania, Department of Transportation, Deputy Secretary for Planning, 400 North Street, Keystone Building, 8th Floor, Harrisburg, PA 17120-0041.\n\nSECTION 3. This Ordinance shall take effect ninety (90) days after the notification in Section 2 has been given.\n\nEnd",
+ "certified_version": "",
+ "sha256": "92a6fe05232b1432459701e58fcbf85572f13a7ad90bb8dcda921ada1d257379"
+}

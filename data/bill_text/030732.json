@@ -1,0 +1,30 @@
+{
+ "file_number": "030732",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/18/2003",
+ "title": "Authorizing the paving of Reserve Boulevard, Tuscany Drive and Capri Drive, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227589&GUID=FC1F5142-8568-49FB-BBF9-C61BB2B0CF70&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03073200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199105&GUID=62EA2628-4D7A-43B4-A164-F63A74F60CB9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Reserve Boulevard, Tuscany Drive and Capri Drive, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of:\n\r\n\n\r\n\n1. Reserve Boulevard from Twentieth Street westwardly to a right angle thence southwardly to Pattison Avenue.\n\r\n\n\r\n\n2. Tuscany Drive from Pattison Avenue to Reserve Boulevard.\n\r\n\n\r\n\n3. Capri Drive from Reserve Boulevard to the northerly side of Hartranft Street.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Reserve Boulevard, Tuscany Drive and Capri Drive at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred twenty (120) days after this Ordinance becomes law, and the Board of Surveyors confirms the placing on City Plan No. 46-S of Reserve Boulevard, Tuscany Drive and Capri Drive.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b1eccf5af635ee3e92f6dbdd059428c6059327fa6144f61544387b4421c7af9f"
+}

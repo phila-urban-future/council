@@ -1,0 +1,33 @@
+{
+ "file_number": "250376",
+ "type": "Bill",
+ "status": "IN COUNCIL",
+ "final_action": "",
+ "title": "Adding Chapter 21-3500 of The Philadelphia Code, entitled “Transit Access Fund,” to establish the purposes for which appropriations to the Transit Access Fund may be used, and to establish public reporting requirements related to the Fund.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7354295&GUID=B3C4B1EB-100F-42B8-912E-A531A2472337&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25037600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14124095&GUID=7696E65C-B2C1-40E5-ADC7-73261B16717F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-3501",
+  "21-3502"
+ ],
+ "sections_cited": [
+  "2-300"
+ ],
+ "n_additions": 11,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "Title\n\nAdding Chapter 21-3500 of The Philadelphia Code, entitled “Transit Access Fund,” to establish the purposes for which appropriations to the Transit Access Fund may be used, and to establish public reporting requirements related to the Fund.\n\nBoby\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Legislative Findings. Council finds that:\n\n(1) There is a critical lack of support for low-income Philadelphians who rely on public transit to commute to work, to access healthcare, to care for family members, to purchase essentials, and to generally move around the city.\n\n(2) The Zero Fare Pilot program was established in August 2023 to provide free public transportation for 25,000 low-income Philadelphians and determine the economic impact that transit access creates.\n\n(3) The Zero Fare Pilot program became a national model and is in the process of being expanded to serve 35,000 low-income Philadelphians. Preliminary results have shown significant impacts on economic mobility, improving quality of life, and helping all residents and their neighborhoods thrive and grow.\n\n(4) This national model program demonstrates that when low-income residents have unrestricted access to public transit, the entire city benefits.\n\n(5) SEPTA relies on both funding and consistent ridership to maintain frequent service and system safety. The Zero Fare Pilot program is a critical tool because it provides direct funding to SEPTA, while also significantly increasing ridership across the system.\n\n(6) Research shows that low-income Americans spend an estimated 30% of their after-tax income on transportation, nearly double the average of 16% across all income brackets. Moreover, 87% of public transit trips connect riders to their jobs and local businesses, making systems such as SEPTA the backbone of not only the local economy, but opportunities for economic mobility.\n\n(7) Additionally, investments in public transit such as fare-free programming create a four dollar return for every dollar spent.\n\n(8) Studies of fare-free transit programs in other cities illustrate that launch of these programs has coincided with increased ridership and decreases in safety incidents.\n\n(9) Therefore, creating a Philadelphia Transit Access Fund is sound public policy that will provide necessary resources to support low-income Philadelphians, SEPTA, and Philadelphian working families’ economic prosperity.\n\nSECTION 2 Title 21 of The Philadelphia Code is amended by adding a new Chapter 21-3500 as follows:\n\nTITLE 21. MISCELLANEOUS.\n\n* * *\n\n{+CHAPTER 21-3500. TRANSIT ACCESS FUND.+}\n\n{+§21-3501. Creation, Distribution and Use of the Transit Access Fund’s Assets.+}\n\n{+(1) Funds appropriated for use from the Transit Access Fund established pursuant to Section 2-300(4) of the Home Rule Charter shall be used to fund programs and projects for the benefit of households with incomes at or below 150% of the Federal Poverty Level and shall be used to:+}\n\n{+(a) Provide free or reduced-cost SEPTA transit passes to eligible riders;+}\n\n{+(b) Otherwise increase public transit access for eligible riders;+}\n\n{+(2) As much as 15% of such appropriations may be used to pay for the City’s administrative costs associated with funding and administering such programs and projects.+}\n\n{+§21-3502. Reporting Requirements.+}\n\n{+(1) The Managing Director’s Office, or such other agency as designated by the Mayor, shall prepare a publicly available annual report that includes the following:+}\n\n{+(a) a Transit Access Plan, which details the City’s five (5) year plan for improving transit access for households with incomes at or below 150% of the Federal Poverty Level;+}\n\n{+(b) a listing and description of all programs funded by The Transit Access Fund; and+}\n\n{+(c) an assessment, including such data and supporting documentation as is meaningful and available, regarding the impact of all programs funded by The Transit Access Fund.+}\n\n* * *\n\nEnd",
+ "certified_version": "",
+ "sha256": "66aa55731d04d21156a464084be5eed170a957804495ba4d1d9416e7c3bc9f23"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "130720",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/21/2013",
+ "title": "Authorizing and directing the changing of the name of Shelborne Street, from Lardner Street to Cottman Avenue, to Shelbourne Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1490399&GUID=D35B02D6-6AC6-4009-B090-AAB9E1D8462E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13072000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2747486&GUID=2F327A7D-2647-4259-9AB7-5D0BD6FB7C4F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing and directing the changing of the name of Shelborne Street, from Lardner Street to Cottman Avenue, to Shelbourne Street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-304 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized and directed to rename a certain street as follows:\n\r\n\n\r\n\na) Changing the name of Shelborne Street, from Lardner Street to Cottman Avenue, to Shelbourne Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "18b2e6ff66d5e670326a1d028b3cc1804ada0b66cf75f98aa5024fdbaf957a12"
+}

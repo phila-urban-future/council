@@ -1,0 +1,28 @@
+{
+ "file_number": "160785",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on both sides of Aramingo Avenue, from Ann Street to Clearfield Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2838461&GUID=BF04CC7F-041A-41E1-8165-A14CF7CD9BA3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16078500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4684751&GUID=1A1A9F87-8CF8-4DA9-8632-71A401CE86EB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Aramingo Avenue, from Ann Street to Clearfield Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Aramingo Avenue from Ann Street to Clearfield Street.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "41e82cb323fdbab340fc4700dd767fea1b3c1322449eb7493bcb3d98dc1dd7b6"
+}

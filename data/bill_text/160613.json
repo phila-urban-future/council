@@ -1,0 +1,31 @@
+{
+ "file_number": "160613",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/20/2016",
+ "title": "Prohibiting thru truck traffic on the 2800 block of Orthodox Street and the 2800 block of Hedley Street from Richmond Street to Bath Street, and establishing a truck route on Lewis Street between Richmond Street and Delaware Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2748219&GUID=3096DC23-4922-46BA-9895-24B7D728F640&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16061301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4766240&GUID=E41C5ECA-7B11-4923-A2A8-ED8D59D4C052"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nProhibiting thru truck traffic on the 2800 block of Orthodox Street and the 2800 block of Hedley Street from Richmond Street to Bath Street, and establishing a truck route on Lewis Street between Richmond Street and Delaware Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following truck regulation is hereby established:\n\nNO THRU TRUCKS\n\nThe 2800 block of Orthodox Street from Richmond Street to Bath Street, and\n\nthe 2800 block of Hedley Street from Richmond Street to Bath Street,\n\nSECTION 2. The following truck route is hereby established:\n\nTRUCK ROUTE\n\nLewis Street between Richmond Street and Delaware Avenue.\n\nSECTION 3. This Ordinance will expire upon the determination by the Department of Streets that construction has been completed on Delaware Avenue between Allegheny Avenue and Buckius Street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4c609f371fe86fb52c33a1b966a1805568906cd18d4d4656bab997f8239846e4"
+}

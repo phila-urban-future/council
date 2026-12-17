@@ -1,0 +1,34 @@
+{
+ "file_number": "130386",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by the Frankford Creek, Aramingo Avenue, Wheatsheaf Lane, Sepviva Street, Butler Street, Frankford Avenue, Valetta Street, Coral Street, Vici Street and Frankford Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1426266&GUID=75842974-4A02-484B-B745-D6CCE2F9C565&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130386 Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2538171&GUID=17601C29-9269-4110-B32B-08AF2145B74D"
+  },
+  {
+   "name": "Bill No. 13038600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2538174&GUID=C0DA0AE1-C6C0-4A02-993C-A6959BF6C1EE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by the Frankford Creek, Aramingo Avenue, Wheatsheaf Lane, Sepviva Street, Butler Street, Frankford Avenue, Valetta Street, Coral Street, Vici Street and Frankford Avenue.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Frankford Creek, Aramingo Avenue, Wheatsheaf Lane, Sepviva Street, Butler Street, Frankford Avenue, Valetta Street, Coral Street, Vici Street and Frankford Avenue, from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "03e83b51114b3fcfe795c5ba40d11d437428083b6d682ff62a5b96b7599bad8c"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "100034",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to the Philadelphia Home Rule Charter relating to the election of members of the Council; and providing for the submission of the amendment of the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234176&GUID=72541372-B359-4594-A252-D2E975D8A410&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 10003400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201020&GUID=36D4F262-5E6B-4FAC-BAE5-1BFD896D06BF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "2-100"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 1,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nProposing an amendment to the Philadelphia Home Rule Charter relating to the election of members of the Council; and providing for the submission of the amendment of the electors of Philadelphia.\n\r\n\nBody\n\r\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to the Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now therefore\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to the Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\r\n\n\r\n\n[-Strikethrough-] indicates matter deleted by these amendments.\n\r\n\n{+Bold italics+} indicates matter added by these amendments.\n\r\n\n\r\n\nARTICLE II LEGISLATIVE BRANCH\n\r\n\n\r\n\nCHAPTER 1 THE COUNCIL\n\r\n\n\r\n\n§2-100. Number, Term and Salaries of Councilmen.\n\r\n\n\r\n\n{+(1)+} The Council shall consist of seventeen members, of whom ten shall be elected from districts and seven from the City at large. The terms of councilmen shall be four years from the first Monday of January following the year in which they were elected except that a councilman elected to fill a vacancy shall serve only for the balance of the unexpired term.\n\r\n\n\r\n\n{+(2) Except as Council may otherwise ordain from time to time, a councilman shall not be eligible for election for more than three successive terms, provided that a councilman who was elected to a four-year term in 2011 shall not be eligible for more than one succeeding four-year term.+}\n\r\n\n\r\n\n{+(3)+} Each councilman shall receive a salary at the rate of $9,000 per annum, or such other sum as the Council shall from time to time ordain, and the President of Council shall receive in addition a salary at the rate of $1,000 per annum, or such other sum as the Council shall from time to time ordain.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "8e2e3f1f2241b9f77987fd427a99b671281938d65ed8af0c59751becd7584e20"
+}

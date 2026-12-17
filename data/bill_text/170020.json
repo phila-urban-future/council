@@ -1,0 +1,31 @@
+{
+ "file_number": "170020",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2017",
+ "title": "Revising parking restrictions on Bethlehem Pike, east side, between Chestnut Hill Ave and Newton Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2947973&GUID=20DD4B27-FC12-4D31-9BF2-59917622B3A8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17002001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5132732&GUID=C3F6B03A-9FFD-4F23-850B-60371C6845A4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRevising parking restrictions on Bethlehem Pike, east side, between Chestnut Hill Ave and Newton Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulations, currently in effect are hereby terminated:\n\nTWO HOUR PARKING\n\n(EXCLUDING SUNDAY)\n\n8:00 A.M. – 6:00 P.M.\n\nBethlehem Pike, Chestnut Hill Ave to Newton Street, east side\n\nSECTION 2. The following parking regulations are hereby established:\n\nNO PARKING ANY TIME\n\nBethlehem Pike, Chestnut Hill Ave to Newton Street, east side\n\nSECTION 3. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4e0543bdef2c028db8273672a551870ae7c0c62b48b9ba5b44bfbeeb7a0f9a4f"
+}

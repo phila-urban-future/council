@@ -1,0 +1,35 @@
+{
+ "file_number": "120056",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Amending Title 16 of The Philadelphia Code, entitled \"Public Property,\" to provide for estimated annual energy cost disclosures upon the sale of certain City-owned residential properties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236028&GUID=37ECC273-A710-4A66-989D-92A9766808FE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12005601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203029&GUID=7F35055C-4603-40DB-B178-B2092169BF40"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-208"
+ ],
+ "sections_cited": [
+  "16-405"
+ ],
+ "n_additions": 15,
+ "n_deletions": 0,
+ "italic_runs": 32,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 16 of The Philadelphia Code, entitled Public Property, to provide for estimated annual energy cost disclosures upon the sale of certain City-owned residential properties, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 16-200 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nCHAPTER 16-200. SALES, LEASES AND OTHER GRANTS OF CITY-OWNED BUILDINGS AND FACILITIES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 16-208. Residential Energy Cost Disclosure.+}\n\r\n\n\r\n\n{+(1) No transfer of a parcel of land that contains a structure with one or two dwelling units shall be approved by City Council, or authorized pursuant to Section 16-405, unless such transfer is subject to the following requirements, as applicable:+}\n\r\n\n\r\n\n{+(a) If the transferee will reside in any dwelling on the parcel, the transferee shall be provided with a good faith estimate of energy costs.+}\n\r\n\n\r\n\n{+(b) If the transferee will not reside in any dwelling on the parcel, the transfer shall be subject to an agreement with the transferee to do all of the following, as applicable:+}\n\r\n\n\r\n\n{+(i) If the transferee transfers the parcel to a person who will reside in any dwelling thereon, to provide such person with a good faith estimate of energy costs.+}\n\r\n\n\r\n\n{+(ii) If the transferee transfers the parcel to a person who will not live in any dwelling thereon, to require as a condition of such transfer that all subsequent transfers of the parcel shall, until such time as all dwellings thereon are (A) occupied, or (B) demolished or permanently devoted to non-residential purposes, be made on the condition that:+}\n\r\n\n\r\n\n{+(.1) Any purchaser of the parcel who will reside in it shall be provided with a good faith estimate of energy costs prior to entering into an agreement of sale.+}\n\r\n\n\r\n\n{+(.2) Any purchaser of the parcel who will lease the property to tenants shall provide a good faith estimate of energy costs to any prospective tenant prior to entering into a lease agreement with such tenant.+}\n\r\n\n\r\n\n{+(2) The good faith estimate of energy costs required pursuant to subsection (1) shall express the anticipated annual cost of energy supplied to each dwelling unit, based upon ordinary demand. Such estimate shall be derived in any of the following ways:+}\n\r\n\n\r\n\n{+(a) Estimation based upon the size of the property and the average per square foot energy cost for properties of that building type in the region. The most current version of the Residential Energy Consumption Survey of the United States Energy Information Administration, pursuant to 42 U.S.C. § 7135(k), shall be used as the basis for the average per square foot energy cost under this method.+}\n\r\n\n\r\n\n{+(b) Energy analysis using the Home Energy Score, or any successor thereto, developed by the United States Department of Energy.+}\n\r\n\n\r\n\n{+(c) Estimation based upon recent energy bills.+}\n\r\n\n\r\n\n{+(d) Any other method that yields an estimate reasonably expected to reflect actual annual energy costs, based upon ordinary demand.+}\n\r\n\n\r\n\n{+(3) This Section shall not apply to any transaction to the extent any dwelling unit on the subject parcel will be demolished or used for non-residential purposes.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective one year after it becomes law.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7ba81f24ba13a370e33add3d933ad045bc641f061238f99e309b091231541cf9"
+}

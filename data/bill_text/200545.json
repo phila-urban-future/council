@@ -1,0 +1,32 @@
+{
+ "file_number": "200545",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled “City Funds - Deposits, Investments, Disbursements,” by revising the list of City depositories; under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4662612&GUID=93209052-4488-4E0D-A0FF-8DD4CD944E27&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20054500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8846463&GUID=F1634C9D-0F2F-478A-A020-EFAD3C85EAAB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 10,
+ "n_deletions": 10,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled “City Funds - Deposits, Investments, Disbursements,” by revising the list of City depositories; under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\n§19-201. City Depositories.\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\n[(a) Wells Fargo Bank, N.A.;]\n\n[(b)] {+(a)+} PNC Bank, N.A.;\n\n[(c)] {+(b)+} United Bank of Philadelphia;\n\n[(d)] {+(c)+} TD Bank, National Association;\n\n[(e)] {+(d)+} Citizens Bank;\n\n[(f)] {+(e)+} Bank of America;\n\n[(g)] {+(f)+} Republic First Bank;\n\n[(h)] {+(g)+} Citibank, N.A.;\n\n[(i)] {+(h)+} Bank of New York Mellon;\n\n[(j)] {+(i)+} U.S. Bank.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2c1e884dcb9ea09e8e6169a6186430d7cb25c18fc671efacb19a410de51695ff"
+}

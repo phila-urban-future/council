@@ -1,0 +1,31 @@
+{
+ "file_number": "110073",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/14/2011",
+ "title": "Amending Chapter 20-1000 of The Philadelphia Code, entitled \"Political Contributions and Expenditures,\" by clarifying that no person shall make excess contributions to candidates through another political committee and by revising the form of notice that the Board of Ethics shall provide of the contribution limits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235109&GUID=9DA211E4-6B7C-40EF-9016-46D6FFCDDA21&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11007300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201912&GUID=79E9E8DA-FFAB-4B73-B552-614D6FD2A2BE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "20-1002",
+  "20-1007"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 20-1000 of The Philadelphia Code, entitled Political Contributions and Expenditures, by clarifying that no person shall make excess contributions to candidates through another political committee and by revising the form of notice that the Board of Ethics shall provide of the contribution limits, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 20-1000 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 20-1000. POLITICAL CONTRIBUTIONS AND EXPENDITURES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 20-1002. Contribution Limitations.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(1) Except as provided in subsection (6), no individual shall make total contributions per calendar year, including contributions made to or through one or more political committees, of more than two thousand five hundred dollars ($2,500) to a candidate for City elective office.\n\r\n\n\r\n\n(2) Except as provided in subsection (6), no person, other than individuals who are covered under § 20-1002(1), and no political committee shall make total contributions per calendar year{+, including contributions made to or through one or more political committees,+} of more than ten thousand dollars ($10,000) to a candidate for City elective office.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 20-1007. Required Notice of Contribution Limits.\n\r\n\n\r\n\n(1) [The Board of Ethics shall, at least every six months, arrange for the publication in the three newspapers with the largest circulation in the City and in such other newspapers as the Board shall determine, of a notice setting forth the contribution limits set forth in this Chapter, together with a plain English explanation of the provisions of this Chapter and the penalties and remedies for violations. Such notice shall also appear at all times on the City's official website.]\n\r\n\n\r\n\n{+The Board of Ethics shall display on its website a notice setting forth the contribution limits set forth in this Chapter, together with a plain English explanation of the provisions of this Chapter and the penalties and remedies for violations.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d5dfb04e8320d5f0e67eb08f68964222d5c6c80a4473e28159c338bf5dc8d63e"
+}

@@ -1,0 +1,35 @@
+{
+ "file_number": "000088-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/21/2000",
+ "title": "Amending Title 17 of The Philadelphia Code, relating to the \"Contracts and Procurement,\" by amending Chapter 17-500, entitled \"Goals For The Participation Of Minority, Female And Disabled Owned Business in City Contracts\" to extend the life of the Minority Business Enterprise Council (\"MBEC\"), grant authority to MBEC to monitor participation of minority, female, disabled owned business and socially and economically disadvantaged individuals in all City contracts, City Agencies and City Quasi-Public Agencies, and to require regular reporting to City Council, all under certain terms and conditio",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224525&GUID=7178F3A5-F621-4E5D-BCE1-BEE343180646&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy000088-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198200&GUID=5C483074-21FB-49CF-A52E-118FBB88D344"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-501",
+  "17-504"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 17 of The Philadelphia Code, relating to the \"Contracts and Procurement,\" by amending Chapter 17-500, entitled \"Goals For The Participation Of Minority, Female And Disabled Owned Business in City Contracts\" to extend the life of the Minority Business Enterprise Council (\"MBEC\"), grant authority to MBEC to monitor participation of minority, female, disabled owned business and socially and economically disadvantaged individuals in all City contracts, City Agencies and City Quasi-Public Agencies, and to require regular reporting to City Council, all under certain terms and conditions.\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 17. CONTRACTS AND PROCUREMENT\n\n* * *\n\nCHAPTER 17-500. GOALS FOR THE PARTICIPATION OF MINORITY,\nFEMALE AND DISABLED OWNED BUSINESSES IN CITY CONTRACTS\n\n* * *\n§17-501. Definitions.\n\n* * *\n\n(14) Quasi Public Agency shall mean any board or commission to which the Mayor or the Council is entitled to an appointment; and any authority or quasi-public corporation that either:\n\n(a) Receives appropriations from the City; or\n\n(b) Has entered into a continuing contractual relationships with the City; or\n\n(c) Operates under legal authority granted to it by City ordinance.\n\n* * *\n\n§17-504. Minority Business Enterprise Council.\n\n* * *\n\n(2) MBEC's authority and responsibility shall be to:\n\n* * *\n\n(n) Issue a report to City Council every six months that outlines the participation of Minority, Female, and Disabled Owned Businesses and Socially and Economically Disadvantaged Individuals in contracts of the City of Philadelphia, its Agencies and all Quasi-Public Agencies. This requirement shall continue to apply notwithstanding the expiration of the effective date of this Chapter, or any judicial determinations concerning the legality of any of the substantive requirements of this Chapter.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n_______________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\nEnd",
+ "certified_version": "",
+ "sha256": "a08876d54781bf698f058652067f274445ccd5578b91897f598a637d06a50aa4"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "040935",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2004",
+ "title": "Amending Section 10-1001 of The Philadelphia Code relating to Fees of Commissioner of Records, to increase the fees for recording documents, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228661&GUID=01FD8125-C244-4D64-B11D-59FE4A83C6E6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04093500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194949&GUID=30E53D28-FE97-48A8-B790-338FF6DA9B1B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-1001"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-1001 of The Philadelphia Code relating to Fees of Commissioner of Records, to increase the fees for recording documents, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 10-1001 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§10-1001. Fees of Commissioner of Records.\n\r\n\n\r\n\n(1) Unless otherwise specified by law, the fees to be charged and collected by the Commissioner of Records shall be as follows:\n\r\n\n\r\n\n(a) for recording deeds, [$62.00] {+$72.00+};\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "aaaaaafe67eec01f6489d754ef21a44019e6b44401792b332eacbecf8468b973"
+}

@@ -1,0 +1,36 @@
+{
+ "file_number": "240673",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2024",
+ "title": "Establishing parking regulations, one-way regulations and the designation of a bicycle lane in the vicinity of Maplewood Avenue from Greene Street to Wayne Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6851301&GUID=CC73C8E5-63A1-4AA2-AEF4-71BE00329BEE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24067300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13310228&GUID=D05418E9-1BEE-4436-9E3F-AFA176C553CC"
+  },
+  {
+   "name": "CertifiedCopy24067300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13391765&GUID=3C4AB137-4F30-4BCB-9CFC-AE4FFAA30E2B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [
+  "12-602"
+ ],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations, one-way regulations and the designation of a bicycle lane in the vicinity of Maplewood Avenue from Greene Street to Wayne Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. Pursuant to Section 12-602 of The Philadelphia Code, the following one-way regulation is hereby established:\n\nThe 100 block of Maplewood Avenue, from Greene Street to Wayne Avenue, Westbound.\n\nSection 2. The following parking regulation is hereby established:\n\nEstablishing public parking on the north side of Maplewood Avenue, from Greene Street to Wayne Avenue.\n\nSection 3. The following parking regulation is hereby established:\n\nNO STOPPING ANYTIME TOW AWAY ZONE\n\nThe 100 block of Maplewood Avenue, from Greene Street to Wayne Avenue, South Side.\n\nSection 4. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§12-701. Designation of Bicycle Lanes\n\n* * *\n\n(2) The department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations.\n\n* * *\n\n{+(jj) One buffered bike lane on the south side of Maplewood Avenue from Greene Street to Wayne Avenue, traveling westbound.+}\n\nSection 5. This Ordinance will take effect upon the completion of construction by the Streets Department.\n\n________________________\n\nExplanation:\n\n[\n\nBrackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added\n\nEnd",
+ "certified_version": "0",
+ "sha256": "86b43f2cae19f69950ac328a94b446464977cdfb17332fa692411e73a790de12"
+}

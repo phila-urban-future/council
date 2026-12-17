@@ -1,0 +1,37 @@
+{
+ "file_number": "190465",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2019",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on North 2nd Street, from Wood Street to Race Street; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3955917&GUID=AF73D089-5860-4F31-ACF0-0D9C109FA982&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 19046501, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7289239&GUID=183AB318-DA76-4D46-B6DD-27E2F08AEBE6"
+  },
+  {
+   "name": "CertifiedCopy19046501",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7554040&GUID=8CE60E8B-9E4E-4456-A9E8-53BBBB37BC84"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on North 2nd Street, from Wood Street to Race Street; and making associated changes to parking regulations within the same limits; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is amended to read as follows:\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) North 2nd Street, from Wood Street to Race Street, and the removal of a travel lane on the same portion of North 2nd Street.+}\n\nSECTION 2. This Ordinance shall take effect Immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "aa9aa3e2604b8717a5bcb46de5cb6d413ecf0d986ce8521a1147ad070c7152c4"
+}

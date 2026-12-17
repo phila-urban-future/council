@@ -1,0 +1,30 @@
+{
+ "file_number": "040063",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending the Ordinance approved January 3, 1992 (Bill No. 1205-AA), which, pursuant to subsection 9-204(8)(a) of The Philadelphia Code, designates the locations in Center City at which vending is permitted, by providing that all permitted vendor locations on both sides of Twelfth Street between Arch Street and Chestnut Street shall be assigned only to vendors licensed to sell prepared food, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227789&GUID=000FFBF1-832F-48D8-9880-BD8DEC4C6E35&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04006300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195027&GUID=14CCB7DD-4D7E-477B-A855-66839F2E63A2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "9-204"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending the Ordinance approved January 3, 1992 (Bill No. 1205-AA), which, pursuant to subsection 9-204(8)(a) of The Philadelphia Code, designates the locations in Center City at which vending is permitted, by providing that all permitted vendor locations on both sides of Twelfth Street between Arch Street and Chestnut Street shall be assigned only to vendors licensed to sell prepared food, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of the Ordinance approved January 3, 1992 (Bill No. 1205-AA) is hereby further amended to read as follows:\n\nSection 1. Pursuant to subsection 9-204(8)(a) of The Philadelphia Code, City Council hereby adopts the following vendor locations as those from which vending shall be permitted:\n\nStreet\n\nFrom:\n\nTo:\n\nSide\n\nNumber of Locations\n\n* * *\n\n12th\n\nMarket\n\nChestnut\n\nEast\n\n3{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n* * *\n\n12th\n\nMarket\n\nClover\n\nWest\n\n3{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n12th\n\nClover\n\nPoint 100’S of Clover\n\nWest\n\n1{+, provided that such location shall be assigned only to a vendor licensed to sell prepared food+}\n\n* * *\n\nSECTION 2. This ordinance shall be effective immediately. If any vending location listed in Section 1 is currently assigned to a vendor who is licensed to sell a category of goods other than prepared food, the Department of Licenses and Inspections (“Department”) shall provide written notice to such vendor that the vendor must cease operations at that location within ten days after such notice is issued. The Department shall reassign such location to a vendor who is licensed to sell prepared food in accordance with the provisions of Section 9-204(8)(d) of The Philadelphia Code.\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "d897314e6ea9e00a3d6fa2baa90e2dff9d49e9adbe4123a767480441cf0c8d7c"
+}

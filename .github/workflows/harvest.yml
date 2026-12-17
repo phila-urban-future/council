@@ -186,19 +186,20 @@ jobs:
       - name: Stage 6 — build the store and publish CSVs
         run: python pipeline/build_db.py
 
-      - name: Stage 7 — enacted bill text (append-only cache, new bills only)
-        # data/bill_text/ is committed: enacted text does not change, so this
-        # stateless runner only fetches bills with no file yet (a few per week
-        # in session). Reads data/processed/legislation.csv from Stage 6.
-        # Limited to the code titles the zoning/building JSON refresh uses until
-        # the other ~1,480 enacted bills are backfilled in a reviewed PR; drop
-        # --titles then. Bill text is an add-on: a Legistar hiccup here must not
+      - name: Stage 7 — text of every bill and resolution (new and still-live items)
+        # data/bill_text/ is committed and holds every Bill, Resolution and
+        # Privileged Resolution (backfilled 2026-12). A finished item's text
+        # does not change, so this stateless runner fetches only items with no
+        # file yet plus the few hundred still live (pending or in committee),
+        # whose text can still be amended; a file is rewritten only when its
+        # text or versions changed. Reads data/processed/legislation.csv from
+        # Stage 6. Bill text is an add-on: a Legistar hiccup here must not
         # block the commit of the roll-call, sponsor and status data, so the step
         # may fail (it still shows red) and the commit step runs regardless.
         # Scoped test runs never commit, so they skip it.
         if: env.SCOPED_RUN != '1'
         continue-on-error: true
-        run: python collect/harvest_text.py --titles 14 4 15
+        run: python collect/harvest_text.py
 
       - name: Verify no genuine history regressed (fails the run, blocks the commit)
         env:

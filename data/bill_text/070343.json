@@ -1,0 +1,30 @@
+{
+ "file_number": "070343",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by adding a new Section entitled \"Failure to Report Lost or Stolen Firearm,\" by requiring prompt notification of lost or stolen firearms and imposing penalties.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231399&GUID=E221F7FB-99C8-4257-88C0-3831B7EB6A10&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07034300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196189&GUID=F109816B-4327-459D-AA03-5EB6B977EA78"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-834"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" by adding a new Section entitled \"Failure to Report Lost or Stolen Firearm,\" by requiring prompt notification of lost or stolen firearms and imposing penalties.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Chapter 10-800 of The Philadelphia Code, entitled \"Safety,\" is amended to add a new Section 10-834 to read as follows:\n\r\n\n\r\n\n§10-834. Failure to Report Lost or Stolen Firearm.\n\r\n\n\r\n\n(1) Prohibited Conduct. No person who is the owner of a firearm that is lost or stolen shall fail to report the loss or theft to an appropriate local law enforcement official within 24 hours after the loss or theft is discovered.\n\r\n\n\r\n\n(2) Penalties. Any person who violates the provisions of this Section shall be subjected to a fine of not less than three hundred dollars ($300) and not more than seven hundred dollars ($700) for each violation committed during calendar year 2005; eleven hundred dollars ($1,100) for each violation committed during calendar year 2006; fifteen hundred dollars ($1,500) for each violation committed during calendar year 2007; nineteen hundred dollars ($1,900) for each violation committed during calendar year 2008; and two thousand dollars ($2,000) for each violation committed thereafter.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d0414bcee0ef1573562426111909a574cca3ac61e1040cfb05255703f73ac468"
+}

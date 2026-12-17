@@ -1,0 +1,32 @@
+{
+ "file_number": "100139",
+ "type": "Resolution",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Proposing an amendment to The Philadelphia Home Rule Charter relating to restrictions on the political activities of City officers and employees, and providing for the submission of the amendment to the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234281&GUID=8410D480-4CBA-4091-8DD2-1E480DA5582D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 10013900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201084&GUID=CB9EFEDE-95CC-468A-9F6E-22FEF954A3CA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-107"
+ ],
+ "sections_cited": [
+  "10-109"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\n\r\n\n\r\n\nTitle\n\r\n\nProposing an amendment to The Philadelphia Home Rule Charter relating to restrictions on the political activities of City officers and employees, and providing for the submission of the amendment to the electors of Philadelphia.\n\r\n\nBody\n\r\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to the Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now therefore\n\r\n\n\r\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to The Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance.\n\r\n\n\r\n\nNote:\n\r\n\n{+Italics+} indicates matter added by this amendment.\n\r\n\n\r\n\n\r\n\nARTICLE X. PROHIBITED ACTIVITIES OF COUNCILMEN, CITY OFFICERS, EMPLOYEES AND OTHERS, AND PENALTIES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 10-107. Political Activities.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(7) Notwithstanding anything to the contrary in subsections (3), (4) and (5) of this Section 10-107 or in Section 10-109, Council may, from time to time, ordain standards of conduct with respect to the political activities of City officers and employees, and provide penalties for violations. Any such legislation enacted by Council shall supersede any contrary provisions of subsections (3), (4) and (5), and of Section 10-109.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b5afcaeae2a979e6d555e225f276a4c4d597c1da3fc813ce6dd869b418503351"
+}

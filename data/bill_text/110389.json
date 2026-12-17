@@ -1,0 +1,33 @@
+{
+ "file_number": "110389",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1806 of The Philadelphia Code, entitled \"Authorization of Realty Use and Occupancy Taxes,\" and Chapter 19-2600 of The Philadelphia Code, entitled \"Business Privilege Taxes,\" to provide for credit of certain taxes for new Small Business Enterprises, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235425&GUID=33E50CC1-DD20-489E-8F1E-57DD4C4BBC7A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11038900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201989&GUID=5AA7CF70-131C-42D7-AA2D-BDB1744C417C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1806",
+  "19-2604"
+ ],
+ "sections_cited": [
+  "17-1501"
+ ],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1806 of The Philadelphia Code, entitled Authorization of Realty Use and Occupancy Taxes, and Chapter 19-2600 of The Philadelphia Code, entitled Business Privilege Taxes, to provide for credit of certain taxes for new Small Business Enterprises, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1806 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§ 19-1806. Authorization of Realty Use and Occupancy Tax.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(6) New Small Business Enterprise Tax Credit. A taxpayer that is a Small Business Enterprise as defined under Section 17-1501(9) shall be entitled, for the first three (3) years it is liable for payment of tax under this Section, to a non-refundable credit against its taxes under this Section equal to _______ per cent of its taxes otherwise owing under this Section.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. Chapter 19-2600 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(12) New Small Business Enterprise Tax Credit. A taxpayer that is a Small Business Enterprise as defined under Section 17-1501(9) with business operations physically located in the City shall be entitled, for the first three (3) years such operations are physically located in the City, to a non-refundable credit against its taxes under this Chapter equal to _______ per cent of its taxes otherwise owing under this Chapter on any income or receipts arising directly out of such operations in the City. The Department shall promulgate regulations to establish appropriate methods of allocation of income and receipts to determine the amount of income or receipts arising directly out of Philadelphia operations.+}\n\r\n\n\r\n\nSECTION 3. This Ordinance shall take effect January 1, 2012.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9c10eac5c4fa8ee4cb675099912e5c280f611909d7ff5e1e052060170d846c33"
+}

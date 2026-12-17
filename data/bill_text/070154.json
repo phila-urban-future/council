@@ -1,0 +1,30 @@
+{
+ "file_number": "070154",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/1/2007",
+ "title": "Amending Chapter 9-1100 of The Philadelphia Code, entitled \"Fair Practices ,\" by providing that private entities providing taxi service shall not discriminate against individuals with disabilities by actions including, but not limited to, refusing to provide service to individuals with disabilities who can use taxi vehicles, refusing to accommodate such individuals in the use of a guide or support animal due to blindness, deafness or refusing to assist with the stowing of mobility devices, and any other assistive instrument and charging higher fares or fees for carrying individuals with disabi",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231210&GUID=812815DF-83F5-4BAB-AF8E-2558FD93015B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07015400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196640&GUID=A71ABFF8-0E15-4CE8-921E-C91FF148CF33"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-1105"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-1100 of The Philadelphia Code, entitled \"Fair Practices ,\" by providing that private entities providing taxi service shall not discriminate against individuals with disabilities by actions including, but not limited to, refusing to provide service to individuals with disabilities who can use taxi vehicles, refusing to accommodate such individuals in the use of a guide or support animal due to blindness, deafness or refusing to assist with the stowing of mobility devices, and any other assistive instrument and charging higher fares or fees for carrying individuals with disabilities and their equipment than are charged to other persons.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-1100 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-1100. FAIR PRACTICES.\n\r\n\n\r\n\n***\n\r\n\n\r\n\n§9-1105 Unlawful Public Accommodations Practice.\n\r\n\n\r\n\n***\n\r\n\n\r\n\n{+(2) Private entities providing taxi service shall not discriminate against individuals with disabilities by actions including, but not limited to, refusing to provide service to individuals with disabilities who can use taxi vehicles, refusing to accommodate such individuals in the use of a guide or support animal due to blindness, deafness or refusing to assist with the stowing of mobility devices, and any other assistive instrument and charging higher fares or fees for carrying individuals with disabilities and their equipment than are charged to other persons.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n____________________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicates new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "869d2f369ef7e73cb83d658cb034f26b089f2ed842fca81bb79af5d013270199"
+}

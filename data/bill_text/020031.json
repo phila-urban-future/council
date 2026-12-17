@@ -1,0 +1,32 @@
+{
+ "file_number": "020031",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/18/2002",
+ "title": "Amending Section 19-1301 of The Philadelphia Code, entitled \"Real Estate Taxes,\" to decrease the rate of tax on real estate within the City of Philadelphia, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226047&GUID=4EACCE54-1E6B-4BC4-A53F-4325C296749A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02003100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198632&GUID=349DC174-E7C4-4B54-86A6-FA9644BEA24E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [
+  "19-1801"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1301 of The Philadelphia Code, entitled Real Estate Taxes, to decrease the rate of tax on real estate within the City of Philadelphia, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1301 of The Philadelphia Code, entitled Real Estate Taxes, is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\n§19-1301. Real Estate Taxes.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(8) A tax is hereby levied on each one hundred dollars ($100) of the assessed value of taxable real property returned by the Board of Revision of Taxes in the preceding year at the rate of three (3) dollars and forty-seven and four-tenths (47.4) cents for the year 2003 and thereafter.+}\n\r\n\n\r\n\nSECTION 2. Section 1 of this Ordinance shall be effective only if and when the tax authorized by Section 19-1801 of The Philadelphia Code is imposed by the School District of Philadelphia at a rate of three dollars and eleven and one-half cents ($3.115) on each one hundred dollars ($100) of assessed value of taxable real property, and only if the School District imposes said tax at said rate on or before June 30, 2002.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7bdf310c1253b48811834730a48f0f06a012c2c8ed7ad216aa8aaa2d249f88f4"
+}

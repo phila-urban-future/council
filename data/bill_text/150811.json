@@ -1,0 +1,34 @@
+{
+ "file_number": "150811",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Cottman Avenue, Oxford Avenue, Tyson Avenue, Rising Sun Avenue, Glenview Street, Bingham Street, Kerper Street, Rising Sun Avenue, Unruh Avenue, Martins Mill Road, City Boundary, and Hasbrook Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2506570&GUID=CD561012-16AF-475F-B526-1C6B64579EAF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "150811 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4112838&GUID=8E2CD5B7-12EA-4914-A151-4CE2ABE381AF"
+  },
+  {
+   "name": "Bill No. 15081100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4115180&GUID=35327DC6-A5A9-4F7F-84CB-652FCA1A2008"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Cottman Avenue, Oxford Avenue, Tyson Avenue, Rising Sun Avenue, Glenview Street, Bingham Street, Kerper Street, Rising Sun Avenue, Unruh Avenue, Martins Mill Road, City Boundary, and Hasbrook Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Cottman Avenue, Oxford Avenue, Tyson Avenue, Rising Sun Avenue, Glenview Street, Bingham Street, Kerper Street, Rising Sun Avenue, Unruh Avenue, Martins Mill Road, City Boundary, and Hasbrook Avenue from the existing zoning designations indicated on Maps “A1,” “A2,” “A3,” “A4,” “A5,” and “A6” set forth below to the zoning designations indicated on Maps “B1,” “B2,” “B3,” “B4,” “B5,” and “B6” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e71da5be82ac5307ed255165fc511ded98864c465f111ca5d4379fae8cbd6ecc"
+}

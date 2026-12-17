@@ -1,0 +1,28 @@
+{
+ "file_number": "000542",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/2/2000",
+ "title": "Establishing a no motor home parking regulation on Bennington street, Pike street to Luzerne street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224980&GUID=98F51720-FCFF-46E7-9216-812B546AF7F3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00054200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198329&GUID=C3BA267D-BD80-40F6-86D0-DE07F5FC07E4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no motor home parking regulation on Bennington street, Pike street to Luzerne street, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no motor home parking regulation is hereby established:\n\r\n\n\r\n\nNO MOTOR HOME PARKING IN THIS STREET\n\r\n\n\r\n\nBennington street, Pike street to Luzerne street, both sides.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "19aa43c3abd47a7bd91cdf841ff3d413e6089084d67f800fe9598f8b10a1b443"
+}

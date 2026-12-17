@@ -1,0 +1,31 @@
+{
+ "file_number": "020078",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Chapter 14-200 entitled \"Residential Districts\" by amending Section 14-204 entitled \"R-3 Residential District,\" by amending the uses permitted, and by amending Chapter 14-1400 entitled \"Parking and Loading Facilities\" by amending Section 14-1402 entitled \"Parking in Residential Districts\" by making certain technical amendments, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226094&GUID=58DFAA47-873B-48AF-9057-26B2E417F946&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02007800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199279&GUID=B400C946-167A-4E75-9F86-02B6857FF556"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1402",
+  "14-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by amending Chapter 14-200 entitled “Residential Districts” by amending Section 14-204 entitled “R-3 Residential District,” by amending the uses permitted, and by amending Chapter 14-1400 entitled “Parking and Loading Facilities” by amending Section 14-1402 entitled “Parking in Residential Districts” by making certain technical amendments, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended by amending Section 14-204 entitled “R-3 Residential District,” by amending the uses permitted and by amending Section 14-1402 entitled “Parking in Residential Districts,” by making certain technical amendments to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-200. RESIDENTIAL DISTRICTS\n\n* * *\n\n§14-204. “R-3” Residential District.\n\n(1) Use Regulations. The specific uses permitted in this district shall be the erection, construction, alteration or use of buildings and/or land for:\n\n* * *\n\n(k) The following non-residential uses shall be permitted only if a Board of Adjustment certificate is obtained:\n\n* * *\n\n{+(.6) The parking of motor vehicles as a main use, provided that the parking lot is a surface open-air lot, of no less than 1.5 acres, and provided that the parking lot shall conform to the requirements of Section 14-1402(9), regarding driveways, aisles, walkways, screening, landscaping and lighting for parking in residential districts.+}\n\nCHAPTER 14-1400. PARKING AND LOADING FACILITIES\n\n* * *\n\n§14-1402. Parking in Residential Districts.\n\n* * *\n\n(8) Parking As A Principal Use.\n\n(a) Except as provided for below {+and as provided in Section 14-204 (1) (k) (.6),+} parking of motor vehicles as a main or principal use shall not be permitted in any residential district. Parking of motor vehicles under no circumstances shall constitute a reason for permitting the erection of a public garage or other building nor for the establishment of a trailer camp or the institution of any other use;\n\n* * *\n\n(9) Driveways, Aisles, Walkways, Screening, Landscaping and Lighting\n\n* * *\n\n(a) Parking facilities accessory to multi-family buildings and permitted non-residential uses {+and parking lots permitted under Section 14-204(1)(k)(. 6)+} shall comply with the following requirements:\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "de5f8f8e66f443c54945b6af893dc3dda40037087dea0d2387dd7f4b885710e8"
+}

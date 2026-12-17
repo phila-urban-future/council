@@ -1,0 +1,30 @@
+{
+ "file_number": "090516",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-622 of The Philadelphia Code, entitled \"Cigarettes and Tobacco Products,\" by prohibiting the retail sale of smokeless tobacco products and providing penalties for violations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233702&GUID=4EDC21D6-6FC2-4A6E-A398-D67B7E83E9D7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09051600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198071&GUID=45D2F46E-9FD3-427D-9661-B73612A98818"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-622"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-622 of The Philadelphia Code, entitled Cigarettes and Tobacco Products, by prohibiting the retail sale of smokeless tobacco products and providing penalties for violations, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-622 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n§9-622. Cigarettes and Tobacco Products.\n\r\n\n* * *\n\r\n\n{+(6) Retail sale of smokeless tobacco products prohibited. It shall be unlawful for any retail business to sell or furnish by gift, purchase or other means, snuff, chewing tobacco, dipping tobacco, or any other smokeless tobacco product.+}\n\r\n\n[(6)] {+(7)+} Enforcement and Penalties.\n\r\n\n* * *\n\r\n\n(f) In addition to the above penalties, any person who violates subsection 9-622(5) {+or subsection 9-622(6)+} shall be subject to the following penalties:\n\r\n\n(i) Any person who violates the provisions of subsection 9-622(5) {+or subsection 9-622(6)+} shall be subjected to a fine of not less than three hundred dollars ($300) and not more than seven hundred dollars ($700) for each violation committed during calendar year 2005; eleven hundred dollars ($1,100) for each violation committed during calendar year 2006; fifteen hundred dollars ($1,500) for each violation committed during calendar year 2007; nineteen hundred dollars ($1,900) for each violation committed during calendar year 2008; and two thousand dollars ($2,000) for each violation committed thereafter;\n\r\n\n(ii) In addition to the penalties outlined above, the Department of Licenses and Inspections may revoke the business privilege license of any person violating the provisions of subsection 9-622(5) {+or subsection 9-622(5)+}.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "2e60283288f7b4ccd6cd3e930e04e9f06c20e77f9bd98aa4c92c38eeabb71920"
+}

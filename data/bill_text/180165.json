@@ -1,0 +1,30 @@
+{
+ "file_number": "180165",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-1800 of The Philadelphia Code, entitled \"School Tax Authorization,\" to authorize the Board of Education to impose a real estate tax for the School District of Philadelphia, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3359742&GUID=4C141F94-A206-4DF0-B12A-2B32FD8B1449&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18016500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5846545&GUID=D0E7B912-0485-4E23-8896-25085A4BB240"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1801"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1800 of The Philadelphia Code, entitled “School Tax Authorization,” to authorize the Board of Education to impose a real estate tax for the School District of Philadelphia, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1800 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION.\n\n§ 19-1801. Authorization of Tax.\n\n(1) The Board of Education of The School District of Philadelphia is authorized to impose an annual tax for school district purposes on real estate within the City of Philadelphia for the years 1964 through [2018] {+2019+} and thereafter.\n\n* * *\n\n(3) For tax year 2014 and thereafter:\n\n* * *\n\n(a.2) For tax year 2016 [and thereafter,] {+through tax year 2018,+} the Tax Rate shall be 0.7681%, or seventy-six and eighty-one hundredths cents per one hundred dollars ($100) of Net Taxable Value.\n\n{+(a.3) For tax year 2019 and thereafter, the Tax Rate shall be 0.8521%, or eighty-five and twenty-one one-hundredths cents per one hundred dollars ($100) of Net Taxable Value.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "",
+ "sha256": "ee5138072c7ed399b749282bdf329d59dcab84ea0d5cd3d4f8bdbd797deb24b4"
+}

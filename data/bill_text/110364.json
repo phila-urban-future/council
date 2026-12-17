@@ -1,0 +1,30 @@
+{
+ "file_number": "110364",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Authorizing the striking from City Plan No. 42 and abandoning of a portion of a certain right-of-way reserved for municipal and public utility purposes which extends southwestwardly from the westerly side of former Thirty-second Street, south of Market Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235400&GUID=C22A2913-AF50-4089-9BD0-02BFB9C8C38A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11036400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202160&GUID=5934FF6B-72D1-4945-BE8E-8E02E18350C5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-403"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 16pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAuthorizing the striking from City Plan No. 42 and abandoning of a portion of a certain right-of-way reserved for municipal and public utility purposes which extends southwestwardly from the westerly side of former Thirtyecond Street, south of Market Street, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-403 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is hereby authorized to strike from City Plan No. 42 and abandon the northwesterly twentyfeet wide portion of a certain sixty feet wide right-of-way reserved for municipal and public utility purposes which extends from the westerly side of former Thirtyecond Street (stricken from City Plan and reserved as a right-of-way for drainage purposes, water main purposes, gas main purposes, and public utility purposes), approximately eight feet south of Market Street, southwestwardly approximately foursixtyfeet, connecting at its southwesterly end with a right-of-way for gas main purposes and public utility purposes which extends southwardly to the northerly side of Chestnut Street.\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements within two (2) years from the date this Ordinance becomes law:\n\r\n\r\n\nThe filing of an agreement, satisfactory to the City Solicitor, by the party in interest, to release, indemnify, and defend the City from all damages or claims for damages that may arise by reason of the City Plan changes authorized herein.\n\r\n\nThe filing of an agreement, satisfactory to the City Solicitor, by the party in interest, to make any and all changes and adjustments to any public utility facilities maintained within the right-of-way being affected which may be necessary in the judgment of the owners of said facilities. The agreement shall provide that this work be completed within one year from the date of approval by the Board of Surveyors of the City Plan changes authorized by this Ordinance.\n\r\n\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward costs thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.",
+ "certified_version": "",
+ "sha256": "da50c7e2c8ee26cf6ec6253af64107333597362d4a53f7f6843cb541643711e5"
+}

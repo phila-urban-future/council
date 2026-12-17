@@ -1,0 +1,28 @@
+{
+ "file_number": "030078",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/15/2003",
+ "title": "Naming and designating the West Philadelphia Regional Branch of the Free Library of Philadelphia located at 125 South Fifty-second street as the \"Lucien E. Blackwell Regional Branch of the Free Library of Philadelphia.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226935&GUID=3EA5D58A-1505-4D54-A02F-E5616E09542E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03007800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198932&GUID=B61FB96D-EEA7-495F-A70B-B03E35ECA9AD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nNaming and designating the West Philadelphia Regional Branch of the Free Library of Philadelphia located at 125 South Fifty-second street as the \"Lucien E. Blackwell Regional Branch of the Free Library of Philadelphia.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The West Philadelphia Regional Branch of the Free Library of Philadelphia located at 125 South Fifty-second street is hereby named and designated the Lucien E. Blackwell Branch of the Free Library of Philadelphia.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9d05ccdde101d09e6354d725ff402fd1cf85dd9e0bb5b3888a8e8167df1c62df"
+}

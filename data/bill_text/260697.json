@@ -1,0 +1,30 @@
+{
+ "file_number": "260697",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Section 9-647 of The Philadelphia Code, entitled “Fifth District Commercial Business Hour Restriction,” to extend business hour restrictions to additional locations; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8216668&GUID=5AAD93FF-E4B9-4414-974B-6DA40C535BAF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26069700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15929992&GUID=A1BFA083-41FE-4287-8B35-8AA978B0AADD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-647"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-647 of The Philadelphia Code, entitled “Fifth District Commercial Business Hour Restriction,” to extend business hour restrictions to additional locations; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-647 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-647. Fifth District Commercial Business Hour Restriction.\n\n* * *\n\n(2) Prohibited Conduct. Notwithstanding any other provision of this Code, no Commercial Establishment shall be open to the public between 11 p.m. and 6 a.m. at the following streets or any other location which Council shall from time to time ordain:\n\n* * *\n\n{+(e) N. 29th Street, both sides, from W. Dauphin Street to W. Huntingdon Street.+}\n\n{+(f) W. Susquehanna Avenue, both sides, from N. Broad Street to N. 15th Street.+}\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9522ea3d6c7a4c1e47c93ffcf384835cf7bfc8744c782a03b51b836985a75367"
+}

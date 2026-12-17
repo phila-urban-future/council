@@ -1,0 +1,28 @@
+{
+ "file_number": "020549",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Establishing a parking regulation on Forty-seventh street, east side, Walnut street to Locust street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226565&GUID=DC2A6B22-F4DC-4D6A-9845-41117B9C04E7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02054900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198808&GUID=E05114D1-3FFD-4A9A-82C1-E4E5C1B2315A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Forty-seventh street, east side, Walnut street to Locust street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nForty-seventh street, east side, Walnut street to Locust street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c7f8fb15651acd7bb745e6854777738bc6ea6b9ece7c65aaebc974c77abaf96b"
+}

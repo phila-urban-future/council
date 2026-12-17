@@ -1,0 +1,32 @@
+{
+ "file_number": "020164",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/9/2002",
+ "title": "Amending Title 4 of The Philadelphia Code (\"The Philadelphia Building Construction and Occupancy Code\"), Subcode \"PM\" (The Philadelphia Property Maintenance Code), by amending Section PM-102.7 entitled \"Penalties,\" to include provisions for the issuance of a Code Violation Notice (CVN) in a specific amount to persons who are licensed under this Section and fail to notify the Department of changes pursuant to the provisions of Section PM-102.6.3; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226180&GUID=6095CBA2-1D2E-4020-B4AE-79E97E7FC20E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02016400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198677&GUID=51392537-61D3-4DE5-8F3D-B7EBB8EEEB27"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "PM-102"
+ ],
+ "sections_cited": [
+  "1-112"
+ ],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 4 of The Philadelphia Code (\"The Philadelphia Building Construction and Occupancy Code\"), Subcode \"PM\" (The Philadelphia Property Maintenance Code), by amending Section PM-102.7 entitled \"Penalties,\" to include provisions for the issuance of a Code Violation Notice (CVN) in a specific amount to persons who are licensed under this Section and fail to notify the Department of changes pursuant to the provisions of Section PM-102.6.3; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Title 4 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 4-200 TEXT OF SUBCODES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE \"PM\" (THE PHILADELPHIA PROPERTY MAINTNENACE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 1 ADMINISTRATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION PM-102.0 LICENSING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nPM-102.7 Penalties: In addition to penalties set forth in the administrative code, the additional specific penalties set forth in Sections PM-102.7.1 [and PM-102.7.2] {+through PM-102.7.3+} shall apply.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+PM-102.7.3 Code Violation Notice: In accordance with the provisions of Section 1-112(5) of The Philadelphia Code, the code official shall issue a code violation notice in the amount of $75.00 to persons licensed under this Section who fail to comply with the provisions of PM-102.6.3 regarding notification to the Department of changes pursuant to the issuance of said license. Each day that a violation exists or a person refuses to submit such information as required shall constitute a separate offense.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0fc07dc40f3e294d712975b79fcbffb7380461b01fd8a4ba3883c7a4a8e6cd1c"
+}

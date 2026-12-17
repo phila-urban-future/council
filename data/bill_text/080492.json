@@ -1,0 +1,28 @@
+{
+ "file_number": "080492",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/19/2008",
+ "title": "Establishing a no truck parking regulation on both sides of Knorr Street, between Frankford Avenue and Charles Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232707&GUID=0E871CC0-C000-440C-B7C7-C3B3D4A840CD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08049200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197397&GUID=458479E4-E20C-45D3-B201-E26E97E6C000"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on both sides of Knorr Street, between Frankford Avenue and Charles Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING 6:00 P.M TO 6:00 A.M.\n\r\n\n\r\n\nBoth sides of Knorr Street between Charles Street and Frankford Avenue.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.",
+ "certified_version": "",
+ "sha256": "167a74778558942c75202847cff4c1abf57c4276ef5994bfb2ff855a1bc9ae94"
+}

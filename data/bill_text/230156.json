@@ -1,0 +1,28 @@
+{
+ "file_number": "230156",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing parking regulations in the vicinity of: Erie Avenue and Sydenham Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6048738&GUID=B2637D95-4543-4118-91CB-4CFAF6A2FFB1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23015600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11698906&GUID=E05222DD-095B-4A55-82B6-A0CA98ABE5E5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Erie Avenue and Sydenham Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 8:00 PM\n\nMonday - Friday\n\nExcept RPP#16\n\nErie avenue, both sides, Sydenham Street to N. 15th street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a5ab55aa967210a7bfb2f5ee3ad35ed210e8c1e3763ff36975c90aa3ef8a3731"
+}

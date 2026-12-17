@@ -1,0 +1,30 @@
+{
+ "file_number": "130953",
+ "type": "Bill",
+ "status": "WITHDRAWN WHILE IN COMMITTEE",
+ "final_action": "",
+ "title": "Establishing a one-way regulation on West Logan Street, from Germantown Avenue to Greene Street, westbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1533630&GUID=B974259A-8CDB-496C-98C8-8C22518F5F73&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13095300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2764800&GUID=A33C036F-427E-4E9F-8052-1F3D99DD2BB9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on West Logan Street, from Germantown Avenue to Greene Street, westbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nWest Logan Street, from Germantown Avenue to Greene Street, westbound.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e958665fc2a28d82b41ba7ebfe8dfe8907781953a7a1d17192f2653603eda625"
+}

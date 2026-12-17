@@ -1,0 +1,28 @@
+{
+ "file_number": "140722",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/10/2015",
+ "title": "Authorizing and directing the installation of a traffic signal on Parkside Avenue at the intersection of North 50th Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1913665&GUID=D0166846-9FC7-4759-8377-8F13751CC065&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14072200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4185606&GUID=F3384BDD-2508-471C-A778-8489F3BC87FC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing and directing the installation of a traffic signal on Parkside Avenue at the intersection of North 50th Street, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Subject to regulations of the Pennsylvania Department of Transportation, a traffic signal shall be placed and maintained on Parkside Avenue at the intersection of North 50th Street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after it becomes law.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bce3a4c4458438f7b3cc21da0042e7774f71c39ffbb09e65582524e6f4ee4aed"
+}

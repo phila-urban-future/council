@@ -1,0 +1,30 @@
+{
+ "file_number": "130818",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Chapter 14-300, entitled \"Administration and Procedures,\" by providing additional requirements regarding notice, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1502931&GUID=CF3C48B3-E258-4FD8-B1BB-83F824D52096&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13081800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2717776&GUID=ABBB6C1E-A1EB-4137-99E4-EF17F05BFD65"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-303"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 15,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nDRAFT\n\r\n\nCONFIDENTIAL\n\r\n\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by amending Chapter 14-300, entitled Administration and Procedures, by providing additional requirements regarding notice, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 14-300 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 14-300. ADMINISTRATION AND PROCEDURES\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n§ 14-303. Common Procedures and Requirements.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n(15) Appeals.\n\r\n\n\r\n\n(a) Appeals to the Zoning Board of Adjustment\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n{+(.10) No special exception, variance, or Zoning Board approval shall be granted unless the applicant has provided sworn written testimony, under penalty of perjury, that the applicant has complied with the notice provisions of § 14-303(12)(c) and § 14-303(13)(a)(.1). The applicant may attach any supporting documentation as exhibits to the sworn written testimony.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective thirty days after it becomes law.\n\r\n\n\r\n\n\r\n\n_______________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a4ceacf9b52d2b9a77b8187e14617ca4f809e4233bdea0e87b2caecaf332d9a5"
+}

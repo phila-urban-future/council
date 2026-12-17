@@ -1,0 +1,30 @@
+{
+ "file_number": "010660",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "12/31/2003",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designation of the following area of the City: area located on the south side of Bartram avenue, west of Eighty-fourth street and containing an area of approximately 16.26 acres.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225915&GUID=1574D87D-FE1E-4DD6-9F43-A66581B60015&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01066000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199261&GUID=7E4BA0B6-06D0-4161-BA1B-06AAD4B92650"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designation of the following area of the City: area located on the south side of Bartram avenue, west of Eighty-fourth street and containing an area of approximately 16.26 acres.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designation of the following area of City from Class \"C-3\" Commercial to Class \"R-9A\" Residential:\n\nALL THAT CERTAIN lot or piece of ground with the buildings and improvements erected thereon, situate in the Fortieth Ward of the City of Philadelphia, and described in accordance with a Plan of Property (00 16SK 5602 CP314 D2977) made November 2, 1999 for the Department of Law of the City of Philadelphia by Raymond E. Harvey, Surveyor & Regulator of the Seventh District, as follows:\n\nBEGINNING AT A POINT of curvature on the southwesterly side of the arc of a circle which connects the southwesterly side of Eighty-sixth street (60' wide) with the southeasterly side of Bartram avenue (112’ wide); thence extending from the nontangent point of beginning, along the arc of a circle curving northeastwardly in a clockwise direction, having a radius of 1373.870 feet, the arc distance of 438.118 feet to a point of tangency; thence extending North 62º 40' 18\" East, the distance of 495.235 feet to a point of curvature; thence extending along the arc of a circle curving northeastwardly in a counterclockwise direction, having a radius of 1485.87 feet, the arc distance of 38.85 feet to a point; thence extending South 53º 19' 42\" East, the distance of 645.280 feet to a point; thence extending South 45º 07' 31\" West, the distance of 352.929 feet to a point of curvature; thence extending along the arc of a circle curving southwestwardly in a counterclockwise direction, having a radius of 4091.457 feet, the arc distance of 420.831 feet to a point; thence extending North 53º 19' 42\" West, the distance of 549.882 feet to a point; thence extending along the arc of a circle curving southwestwardly in a clockwise direction, having a radius of 292.500 feet, the arc distance of 111.324 feet to a point of tangency; thence extending South 36º 40' 18\" West, the distance of 131.546 feet to a point; thence extending North 53º 19' 42\" West, the distance of 434.471 feet to a point; thence extending North 36º 40' 18\" East, the distance of 112.254 feet to the first mentioned POINT AND PLACE OF BEGINNING.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c6297d4922e8a403c713b2352abf6f8bc47ce615cef3c1907166818c0421a0b0"
+}

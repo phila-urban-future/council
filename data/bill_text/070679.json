@@ -1,0 +1,32 @@
+{
+ "file_number": "070679",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/13/2007",
+ "title": "Amending Chapter 10-1200 of The Philadelphia Code, entitled \"Posting of Signs,\" by authorizing code officials to issue a single code violation notice for multiple sign violations by the same person, in certain circumstances, and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231734&GUID=8BF85312-8843-42AC-972A-8AA147E7E24D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07067900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196879&GUID=70C6A56C-0073-40A3-A306-60CB5AF4EAAE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-1203"
+ ],
+ "sections_cited": [
+  "10-1202"
+ ],
+ "n_additions": 9,
+ "n_deletions": 4,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-1200 of The Philadelphia Code, entitled “Posting of Signs,” by authorizing code officials to issue a single code violation notice for multiple sign violations by the same person, in certain circumstances, and making certain technical changes, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HERBY ORDAINS:+}\n\nSECTION 1. Chapter 10-1200 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 10-1200. POSTING OF SIGNS.\n\n* * *\n\n§ 10-1203. Posting of Prohibited Signs[.] {+Enforcement and Penalties.+}\n\n{+(a) The code official shall issue a code violation notice for any sign posted in violation of this Chapter.+}\n\n{+(b) Multiple Violations. Where any person posts more than one sign in violation of this Chapter, within the same zip code, the code official is authorized to issue a single code violation notice on a form for multiple sign violations prepared by the Department of Licenses and Inspections. The Department of Licenses and Inspections is authorized to determine the maximum number of violations for which a single code violation notice may be issued. In addition, the Department of Licenses and Inspections may require that the code official photograph each sign in violation and, in writing on the photograph, identify the sign’s location as accurately as possible. The amount required to be remitted in response to a notice of multiple violations shall be the same as if separate violation notices for each sign had been issued.+}\n\n[(a)] {+(c)+} Any posted sign that does not comply with the provisions of § 10-1202 may be removed by the Department of Licenses & Inspections or its designees.\n\n[(b)] {+(d)+} Any person responsible for the posting of a sign not in compliance with the provisions of § 10-1202 shall be liable:\n\n(1) for the cost incurred in the removal thereof{+, including all related administrative costs+}; and\n\n(2) for a penalty of $75[.] {+per sign.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ba8a19258d7f1fcddf1a5dc632928d7422134ba5b0033cd28af73745cae9fb1e"
+}

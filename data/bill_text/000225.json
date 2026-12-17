@@ -1,0 +1,30 @@
+{
+ "file_number": "000225",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/28/2000",
+ "title": "Amending Chapter 19-1303(3) of The Philadelphia Code, entitled \"Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties,\" by changing the exemption schedule for improvements to deteriorated industrial, commercial or other business properties, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224662&GUID=D93B7FBA-F427-451C-B022-93CE91C0987E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00022500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198241&GUID=76C2624F-9B84-4603-B8E4-F3D6A847CB2A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Book Antiqua;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Book Antiqua;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1303(3) of The Philadelphia Code, entitled Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties, by changing the exemption schedule for improvements to deteriorated industrial, commercial or other business properties, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1303(3) of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-1303(3). Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nD. Exemptions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Exemption schedule.\n\r\n\n\r\n\r\n\nThe assessable amount of the improvement costs shall be exempted from real estate taxes for [three (3)] {+ten (10)+} years. The exemption shall commence in the tax year immediately following the year in which the initial certificate of occupancy for the property is issued. After the [third] {+tenth+} year, the exemption shall terminate.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Effective Date; Application. This Ordinance shall take effect immediately and shall apply only to exemptions for which application is made to the Board of Revision of Taxes on or after such effective date.\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6034683771c18c366c1a36dbebfbb0ccb5a23732155c03878e3f947d0a22cbb2"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "080654",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/6/2008",
+ "title": "Amending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors and Section 9-205 relating to Sidewalk Sales, by prohibiting street and sidewalk vending on certain portions of Spring Garden Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232870&GUID=C049D229-EAFB-4361-B04D-E8B58A5DE6C4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08065400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197604&GUID=F070EB94-5F66-4660-B7E2-10E34D94D3D1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-203",
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors and Section 9-205 relating to Sidewalk Sales, by prohibiting street and sidewalk vending on certain portions of Spring Garden Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as\n\r\n\nfollows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-203. Street Vendors.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Prohibited Conduct{+.+} No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n(o) stop, stand or park his vehicle or conveyance for the purpose of selling any\n\r\n\ngoods, wares and merchandise on the following roadways:\n\r\n\n\r\n\n* * *\n\r\n\n{+(.5) Spring Garden Street, from 16th Street to 18th Street.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n(8) Prohibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n* * *\n\r\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.379) Spring Garden Street, from 16th Street to 18th Street.+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "636a545adba02758f530418bd605314a229ebdece436a0ac585b6f921e96d83f"
+}

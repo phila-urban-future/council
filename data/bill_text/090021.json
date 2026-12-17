@@ -1,0 +1,28 @@
+{
+ "file_number": "090021",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/2/2009",
+ "title": "Establishing a parking regulation on Clarion street, west side, Federal street to No Outlet.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233207&GUID=DDE16CE2-34C9-42EB-8AEB-FBF6CAFA775D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09002100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197890&GUID=5B3747EE-347D-44E7-9D81-75037CF25050"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Clarion street, west side, Federal street to No Outlet.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nClarion street, west side, Federal street to No Outlet.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1c67d9aab06c177d06e0f4a471f268ad7e5669fe63532c356b98bb50eb73d707"
+}

@@ -1,0 +1,41 @@
+{
+ "file_number": "210957",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/10/2022",
+ "title": "To approve amendments to the University of Pennsylvania Master Plan in the area bounded by Walnut Street, 34th Street, Spruce Street, and 40th Street, related to the Graduate School of Education building at 3700 Walnut Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5346358&GUID=0C7F7910-1EC2-45DE-A02C-0E8B8F12D27F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "210957 - Exhibit, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10564934&GUID=8C3C6BE4-0F56-44D0-BB2F-B5C5547F1D19"
+  },
+  {
+   "name": "Bill No. 21095701, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10564935&GUID=82C57E68-67DF-46C4-9344-C8BDA17BB696"
+  },
+  {
+   "name": "CertifiedCopy21095701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10670608&GUID=D5EC3F5A-56B3-4109-A29E-B212B59DB83B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo approve amendments to the University of Pennsylvania Master Plan in the area bounded by Walnut Street, 34th Street, Spruce Street, and 40th Street, related to the Graduate School of Education building at 3700 Walnut Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of The Philadelphia Code, the University of Pennsylvania Master Plan is hereby amended, as set forth in attached Appendix “A” Master Plan dated October 7, 2021, along with Appendix “B” Master Plan Zoning Calculation Chart, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "17a069116ee8798604c1f5485f7a232e49b18aaeb7be093772605e1040555dc4"
+}

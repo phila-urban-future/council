@@ -1,0 +1,30 @@
+{
+ "file_number": "080904",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2008",
+ "title": "Amending Section 12-901 of The Philadelphia Code, entitled \"Stopping, Standing or Parking Prohibited at Certain Places,\" by permitting the overnight parking of commercial vehicles on the 600 block of Cheswick Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233120&GUID=8E2E5198-536C-451F-A43E-C04F8CC5C7D5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08090400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197675&GUID=5C7148E7-069F-4756-BF43-82E8CEC0D411"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-901"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-901 of The Philadelphia Code, entitled Stopping, Standing or Parking Prohibited at Certain Places, by permitting the overnight parking of commercial vehicles on the 600 block of Cheswick Road.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-901 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES.\n\r\n\n\r\n\n§ 12-901. Stopping, Standing or Parking Prohibited at Certain Places.\n\r\n\n\r\n\n* * *\n\r\n\n(3) No person shall park a commercial vehicle on any street within one hundred feet of any property used partially or completely for residential purposes between the hours of 6:00 P.M. to 6:00 A.M., except for the purpose of loading or unloading vehicles in the usual course of business with the occupiers of the residential property, or while carrying passengers for hire. This subsection shall not apply to any commercial vehicles having a capacity not in excess of one-half ton which has not been materially changed from the original manufacturer's design, nor to the following locations:\n\r\n\n\r\n\n* * *\n\r\n\n{+600 block of Cheswick Road, both sides.+}\n\r\n\n\r\n\nThe above exemption shall not apply to any vehicle which is loaded with debris, waste or recyclable materials.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n___________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "872ddcfe5088a2dd6357f36d4439f8d4154ae4815268ad93b8a200929ab39373"
+}

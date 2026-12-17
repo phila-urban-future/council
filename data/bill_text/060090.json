@@ -1,0 +1,30 @@
+{
+ "file_number": "060090",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230163&GUID=2534DB5A-3E87-4D21-9858-0630468E20F3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06009000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194399&GUID=E0AC0CB9-5C84-4C61-8C65-AC1DE5B51645"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 4,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-2604 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\r\n\n\r\n\n(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (Receipts rate in mills), and an annual tax on net income at the percentage rate shown in the third column (Net income rate %), except that a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column:\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nTax year(s)\n\r\n\nReceipts rate in mills\n\r\n\nNet income rate %\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n* * *\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n2005\n\r\n\n1.90 mills\n\r\n\n6.50%\n\r\n\n\r\n\n\r\n\n2006\n\r\n\n1.75 mills\n\r\n\n[6.50] {+6.48+}%\n\r\n\n\r\n\n\r\n\n2007\n\r\n\n1.625 mills\n\r\n\n[6.50] {+6.46+}%\n\r\n\n\r\n\n\r\n\n2008 [and thereafter]\n\r\n\n1.50 mills\n\r\n\n[6.50] {+6.44+}%\n\r\n\n\r\n\n\r\n\n{+2009+}\n\r\n\n{+1.5 mills+}\n\r\n\n{+6.42%+}\n\r\n\n\r\n\n\r\n\n{+2010 and thereafter+}\n\r\n\n{+1.5 mills+}\n\r\n\n{+6.40%+}\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "9f3d638a54b02699078f06101ca4d1f6f8785b18a9274d5a89847b9979ee92b0"
+}

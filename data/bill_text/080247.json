@@ -1,0 +1,28 @@
+{
+ "file_number": "080247",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/17/2008",
+ "title": "Authorizing the construction of sanitary sewers and appurtenant work in portions of River Road and Nixon Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232460&GUID=DC23BC90-11A4-471C-A5CE-A62B7AA3A86D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08024700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197207&GUID=DE99E171-7A69-4AA6-9766-F9C1A0C29751"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of sanitary sewers and appurtenant work in portions of River Road and Nixon Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of sanitary sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide public sanitary sewers, in the following locations:\n\r\n\n\r\n\nRiver Road from the Montgomery County Line to Port Royal Avenue\n\r\n\n\r\n\nNixon Street from Port Royal Avenue to approximately 800 feet north of Shawmont Avenue\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ca38b37e8081aa467faf81d6fc1b21c694f0679d1f2c081ea302ce7cb4642f8a"
+}

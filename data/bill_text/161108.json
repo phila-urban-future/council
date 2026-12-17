@@ -1,0 +1,31 @@
+{
+ "file_number": "161108",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/11/2017",
+ "title": "Amending Chapter 11-600 of The Philadelphia Code, entitled \"Construction, Encroachments and Projections Over, On and Under Streets,\" to provide additional requirements in connection with sidewalk closures, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2905058&GUID=589B369F-984D-4594-AA35-25AD20DADDC2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16110800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5190519&GUID=5F55CCDB-7D79-4150-BDB6-7AA02BDED52D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-601",
+  "11-612"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 3,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 11-600 of The Philadelphia Code, entitled “Construction, Encroachments and Projections Over, On and Under Streets,” to provide additional requirements in connection with sidewalk closures, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 11-600 of The Philadelphia Code is amended to read as follows:\n\nTITLE 11. STREETS.\n\n* * *\n\nCHAPTER 11-600. CONSTRUCTION, ENCROACHMENTS AND PROJECTIONS OVER, ON AND UNDER STREETS.\n\n* * *\n\n§ 11-601. Definitions.\n\n* * *\n\n{+(8.1) Protected Walkway. A portion of a sidewalk, roadway or street open to pedestrian traffic that is bordered by barriers adequate to protect the safety of pedestrians.+}\n\n* * *\n\n§ 11-612. Sidewalk and Roadway Lane Closures.\n\n* * *\n\n(2) The Department shall not issue any permit authorizing the closure of any sidewalk{+, or portion of a sidewalk,+} under the provisions of this Title 11, any regulation promulgated under this Title, or any other authority, without first making a written determination that a covered walkway in compliance with Title 4 is impracticable in the circumstances{+, and, if so, whether a protected walkway can be established that will adequately protect public safety and not unduly impact traffic safety+}. If a permit application seeks closure of a sidewalk that will extend beyond one week, then the permit application must be accompanied by an analysis prepared by an engineer licensed by the Commonwealth of Pennsylvania concluding [that] {+whether+} a covered walkway in compliance with Title 4 is [impracticable] {+practicable+} in the circumstances, {+and, if not, whether a protected walkway can be established that will adequately protect public safety and not unduly impact traffic safety.+} [and the] {+The+} Department shall consider such analysis before making its own written determination.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f1220a634e20c13963908c02e39427c8a5b795bd52da6b73572c20f63f8990b3"
+}

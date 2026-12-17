@@ -1,0 +1,31 @@
+{
+ "file_number": "140143",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 4 of The Philadelphia Code, entitled \"The Philadelphia Building Construction and Occupancy Code,\" by amending Subcode \"PM\", entitled The Philadelphia Property Maintenance Code, by requiring the registration of placement of solar panels on roofs, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1678199&GUID=1F2F15B6-3FAD-4CF2-AE0B-2DE792725E03&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14014300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2935609&GUID=E0AC7025-DDD9-4778-B274-C5D04342FB35"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "PM-607",
+  "PM-706"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 4 of The Philadelphia Code, entitled The Philadelphia Building Construction and Occupancy Code, by amending Subcode \"PM\", entitled The Philadelphia Property Maintenance Code, by requiring the registration of placement of solar panels on roofs, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 4 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION\n\r\n\nAND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE \"PM\" (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\r\n\n\r\n\n* * *\n\r\n\nCHAPTER 6\n\r\n\nFIRE AND LIFE SAFETY REQUIREMENTS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+SECTION PM-607.0 SOLAR PANEL REGISTRATION+}\n\r\n\n\r\n\n{+PM-607.1. No person shall maintain or install a solar panel on the roof of any property without registering such installation with the Fire Department, in such manner as may be prescribed by the Fire Department.+}\n\r\n\n\r\n\n\r\n\nSECTION 2. Effective January 1, 2015, Title 4 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION\n\r\n\nAND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE \"PM\" (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nChapter 7\n\r\n\nFire Safety Requirements\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSection PM-706\n\r\n\nSOLAR PANEL REGISTRATION\n\r\n\n\r\n\nPM-706.1 No person shall maintain or install a solar panel on the roof of any property without registering such installation with the Fire Department, in such manner as may be prescribed by the Fire Department.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1238a6cf98e335981ec961b29aadb44571b7b37699a4a56edf7eb7ed63f829fd"
+}

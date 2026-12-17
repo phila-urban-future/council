@@ -1,0 +1,34 @@
+{
+ "file_number": "230742",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "Authorizing Basic Utilities and Services use on a certain location within a section of West Fairmount Park bounded by Wynnefield Avenue (extended), Belmont Avenue, and Parkside Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6393728&GUID=432C6E77-C934-4D36-A73D-E3DF872CAEF2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L230742 - Exhibit Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12399644&GUID=B091A59C-2009-4EEE-A6D2-0E75EBBC0A6C"
+  },
+  {
+   "name": "CertifiedCopy23074200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12561627&GUID=C90FDB86-2FD4-4BF7-BB19-5E6AB6204CB4"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-407"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing Basic Utilities and Services use on a certain location within a section of West Fairmount Park bounded by Wynnefield Avenue (extended), Belmont Avenue, and Parkside Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-407(3)(a) of The Philadelphia Code, Basic Utilities and Services use is hereby authorized on the proposed site boundaries as set forth in attached “Exhibit A”, “Exhibit B,” and “Exhibit C,” within a section of West Fairmount Park bounded by Wynnefield Avenue (extended), Belmont Avenue, and Parkside Avenue.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "efa217d301f21925af389ab9f58f5dd1ef4bd411a5e00bfb7bdf9a9f8a02fd5e"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "150408",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a two-way regulation on Lindbergh Boulevard eastside service road, from 82nd Street to 600 ft south of intersection.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2272868&GUID=90CAF347-53E0-4477-8786-087575DC1599&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15040800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3741828&GUID=EB68FC45-546F-41AD-AE26-4E0F7D6C9D15"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a two-way regulation on Lindbergh Boulevard eastside service road, from 82nd Street to 600 ft south of intersection.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following two-way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nLindbergh Boulevard, from 82nd Street to 600 ft south of intersection.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3314a1cc9a93ebfe345025e1418b81af1609edeeac78a08ca59edd3efa1cf00b"
+}

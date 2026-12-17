@@ -1,0 +1,32 @@
+{
+ "file_number": "220812",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/17/2022",
+ "title": "Establishing a no truck parking regulation on both sides of Marlyn Road between Jefferson Street and Lebanon Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5866050&GUID=A643CA38-16CE-4E66-9D2C-89E3CBF356A0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22081200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11302011&GUID=90379F7B-1C3D-4EF7-A221-B5761F9952EA"
+  },
+  {
+   "name": "CertifiedCopy22081200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11497699&GUID=921E1381-19B2-4645-8F81-1AEF284B97E1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Marlyn Road between Jefferson Street and Lebanon Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides of Marlyn Road between Jefferson Street and Lebanon Avenue.\n\nSECTION 2: This ordinance will take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "0400e47a5ee164fe031ccf651c3f8b230d820fe1dc9620c7340a98de7677aba4"
+}

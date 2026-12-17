@@ -1,0 +1,30 @@
+{
+ "file_number": "030615",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-206(10) of The Philadelphia Code, entitled \"Designated Neighborhood Business Districts\" by adding a section (c) entitled \"Germantown Corridor Business District\" consisting of the area of Germantown Avenue extending south from York Street and North to Butler Street all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227472&GUID=BD70CD68-7722-486B-8457-8F5E677A0C69&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03061500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199497&GUID=FDA461A8-92AF-4F6E-BB3D-71A7F3C6A391"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-206"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-206(10) of The Philadelphia Code, entitled \"Designated Neighborhood Business Districts\" by adding a section (c) entitled \"Germantown Corridor Business District\" consisting of the area of Germantown Avenue extending south from York Street and North to Butler Street all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-206. Sidewalk Vendors in Neighborhood Business Districts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(10) Designated Neighborhood Business Districts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(c) Germantown Corridor Business District. The area of Germantown Avenue extending south to York Street and North to Butler Street. Within this district there shall be a maximum of fifty-five vendor sites permitted on the following blockfaces allocated as per regulations established by the Department.+}\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ae631baca169d536ebbdccbbf938aee80ccb1ee5a744782d75cd6d50065e065c"
+}

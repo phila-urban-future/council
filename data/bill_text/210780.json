@@ -1,0 +1,32 @@
+{
+ "file_number": "210780",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/2/2021",
+ "title": "Establishing parking regulations in the vicinity of: Clarion street and Reed street; Clarion street and Wharton street; Manton street and S. 8th street; Wilder street and S. 12th street; Franklin street and Tasker street; Marshall street to Wharton street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5153263&GUID=218E2AD2-2E3D-438A-91F4-EEBB2D1384FE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21078000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9866040&GUID=8C9E3D80-56D2-4D52-AA3C-7D0A6DCC6F9D"
+  },
+  {
+   "name": "CertifiedCopy21078000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10364315&GUID=401687DB-D407-4892-8178-88E680F001DA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Clarion street and Reed street; Clarion street and Wharton street; Manton street and S. 8th street; Wilder street and S. 12th street; Franklin street and Tasker street; Marshall street to Wharton street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #23\n\nClarion street, east side, Reed street to Dickinson street.\n\nSECTION 2 The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #23\n\nClarion street, east side, Wharton street to Reed street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 7:00 P.M.\n\nMonday - Friday\n\nExcept #23\n\nManton street, north side, S. 8th street to S. 7th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 11:00 P.M.\n\nMonday - Saturday\n\nExcept #23\n\nWilder street, north side, S. 12th street to Dickinson street.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n8:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #23\n\nFranklin street, east side, Tasker street to Dickinson street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo-Hour Parking\n\n7:00 A.M. to 12:00 A.M.\n\nMonday - Sunday\n\nExcept #23\n\nMarshall street, east side, Wharton street to Federal street.",
+ "certified_version": "0",
+ "sha256": "23fb4762397a650dd620f748a1be544c00a1dc07371dd8083200721d81372588"
+}

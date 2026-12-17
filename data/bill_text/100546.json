@@ -1,0 +1,28 @@
+{
+ "file_number": "100546",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Repealing Bill No. 090741, entitled \"An ordinance authorizing the revision of lines and grades on a portion of City Plan No. 296, in the area laying northwest of Shawmont Avenue and southwest of Eva Street, by striking from the City Plan and abandoning a portion of a right-of-way for sewers and placing on the City Plan, in an alternate location within the same area, a right-of-way for drainage purposes and water main purposes and authorizing acceptance of the grant to the City of the said right-of-way being placed, under certain terms and conditions,\" under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234689&GUID=71C8F687-A45B-4E89-A70D-070DB4F6A719&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10054600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201447&GUID=464C1816-B33E-4AFD-87CD-C22979BE0C1F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRepealing Bill No. 090741, entitled An ordinance authorizing the revision of lines and grades on a portion of City Plan No. 296, in the area laying northwest of Shawmont Avenue and southwest of Eva Street, by striking from the City Plan and abandoning a portion of a right-of-way for sewers and placing on the City Plan, in an alternate location within the same area, a right-of-way for drainage purposes and water main purposes and authorizing acceptance of the grant to the City of the said right-of-way being placed, under certain terms and conditions, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Bill No. 090741, signed into law on January 13, 2010, is hereby repealed.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3aa2d01dd0c7633b119cf41d020183e618b837d4214e93965c9876924a67a755"
+}

@@ -1,0 +1,31 @@
+{
+ "file_number": "170820",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/30/2017",
+ "title": "To amend Title 11 of The Philadelphia Code, entitled \"Streets,\" by revising certain provisions of Chapter 11-600, entitled \"Construction, Encroachments, and Projections Over, On, and Under Streets,\" to amend the encroachment regulations for signage, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3165451&GUID=255BD1AB-B834-4E1B-9448-CC2571370BBF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17082000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5704023&GUID=21B2B80C-03D4-41B0-9BD7-B92AB0721F88"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-601",
+  "11-604"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend Title 11 of The Philadelphia Code, entitled “Streets,” by revising certain provisions of Chapter 11-600, entitled “Construction, Encroachments, and Projections Over, On, and Under Streets,” to amend the encroachment regulations for signage, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 11 of The Philadelphia Code is hereby amended to read as follows:\n\nKey:\n\n1. In Tables that contain bracketed table notes, and in the table notes, deletions are indicated by { } rather than [ ].\n\nTITLE 11. STREETS.\n\n* * *\n\nCHAPTER 11-600. Construction, Encroachments, and Projections Over, On, and Under Streets.\n\n§ 11-601. Definitions.\n\n* * *\n\n{+(11.1) Portable Signs. Any sign that is movable and not permanently attached to a structure or the ground. Portable signs include standing or upright, A-frame, feather flag, banner, pennant, inflatable, wind-activated, and other movable signs.+}\n\n* * *\n\n§ 11-604. Encroachments Upon and Obstructions of the Streets.\n\n* * *\n\n{+(12) Portable Signs. Portable Signs, as defined in 11-601(11.1) shall not project beyond the street line or lessen the width of the sidewalk in any way.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "99007c5b2c33aa829ac204c72d3f961972ac3fa237c4da717ae2e8e45ec8525a"
+}

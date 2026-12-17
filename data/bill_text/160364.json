@@ -1,0 +1,30 @@
+{
+ "file_number": "160364",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Amending Chapter 17-1300 of The Philadelphia Code, entitled \"Philadelphia 21st Century Minimum Wage and Benefits Standard,\" to revise the benefits required to be provided in connection with application of the Philadelphia 21st Century Minimum Wage Standard, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2705363&GUID=CF2517B6-5AB5-4F9A-ACF1-94EC8A6179C4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16036400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4549537&GUID=D3781C94-6FA4-48A6-A21B-3CFDAD20EAEA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-1305"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 17-1300 of The Philadelphia Code, entitled “Philadelphia 21st Century Minimum Wage and Benefits Standard,” to revise the benefits required to be provided in connection with application of the Philadelphia 21st Century Minimum Wage Standard, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 17-1300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 17-1300. Philadelphia 21st Century Minimum Wage and Benefits Standard.\n\n* * *\n\n§ 17-1305. Compensation Required to be Paid to Employees.\n\nExcept as otherwise provided in this Chapter, an Employer subject to this Chapter shall provide its covered Employees the following minimum compensation:\n\n* * *\n\n(2) Minimum Benefits Standard. To the extent the employer provides health benefits to any of its employees, the Employer shall provide each full-time, non-temporary, non-seasonal covered Employee health benefits at least as valuable as the least valuable health benefits that are provided to any other full-time employees of the Employer. The Employer shall also provide to each [full-time, non-temporary, non-seasonal] covered Employee [at least the number of earned sick leave days that the Employer would have been required to provide to such Employees if the provisions of Bill No. 080474-AA, as passed by Council on June 16, 2011, had been enacted into law] {+sick leave benefits at the accrual rate set forth in, and pursuant to the terms of, Code Chapter 9-4100 (“Promoting Healthy Families and Workplaces”), except that subsection 9-4104(1)(a) and (b) shall not apply.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "98b153cdfb23c5ea8f7502f4a6f7224266536523d28143b69b2d9a8d9beca237"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "080433",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/6/2008",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled \"Service and Other Businesses,\" by amending Section 9-610, entitled \"Massage Businesses,\" by amending the requirements for operation of a Massage Business, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232647&GUID=97BA71B9-3F0A-47B0-8C70-2FBD5029154D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08043300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197598&GUID=770BE5FC-A97F-42C6-AD6B-6656353E0025"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-610"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Arial;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled Service and Other Businesses, by amending Section 9-610, entitled Massage Businesses, by amending the requirements for operation of a Massage Business, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-610. Massage Businesses.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(4) {+Prohibited Conduct.+} No person employed or engaged in the business of a masseur or masseuse shall treat a person of the opposite sex.]par [(5)]{+(4) Exemptions.+} The provisions of this ordinance shall not apply to massage treatments given\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c95e50e6a64270e8ed8ca7bbd032d34aee41781ce45bc493384b4724f3d58625"
+}

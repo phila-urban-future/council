@@ -1,0 +1,32 @@
+{
+ "file_number": "220939",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2023",
+ "title": "Establishing a no truck parking regulation on both sides of 63rd Street between Malvern Avenue and Wynnewood Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5954069&GUID=D4A73D61-F742-4C80-8E51-4DBB80CE00EA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22093900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11505271&GUID=D1A739DB-981C-4292-B7B9-55C0C42DCE5F"
+  },
+  {
+   "name": "CertifiedCopy22093900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11902423&GUID=B28C9522-3BC0-4453-BBEE-AFEDD3A5E9D3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of 63rd Street between Malvern Avenue and Wynnewood Road.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nOn both sides 63rd Street between Malvern Avenue and Wynnewood Road.\n\nSECTION 2: This regulation will take effect upon the postage of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "8c738d2177a469ee0feecdc0f051d0011cfb202be2b7f1c27d30ee088b187a9e"
+}

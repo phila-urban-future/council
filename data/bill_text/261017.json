@@ -1,0 +1,30 @@
+{
+ "file_number": "261017",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Euclid Avenue, Sedgley Avenue, Montgomery Avenue, and 31st Street. THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS: SECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Euclid Avenue, Sedgley Avenue, Montgomery Avenue, and 31st Street from the existing zoning designations indicated on Map “A,” set forth below,",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8326158&GUID=F7A013C6-E837-4E10-B00D-8905DAC26E00&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26101700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16158215&GUID=55086F9C-5C4A-42D5-B514-197A45F5AEE0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Euclid Avenue, Sedgley Avenue, Montgomery Avenue, and 31st Street.\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Euclid Avenue, Sedgley Avenue, Montgomery Avenue, and 31st Street from the existing zoning designations indicated on Map “A,” set forth below, to the zoning designations indicated on Map “B,” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "da5402d13c3b3777615545194861544602a39d32d37d77cc53c83919c1f1016c"
+}

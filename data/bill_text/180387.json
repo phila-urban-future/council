@@ -1,0 +1,36 @@
+{
+ "file_number": "180387",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by The Schuylkill Expressway, Greenland Drive, Martin Luther King Drive, and Montgomery Drive, and by amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by amending Section 14-905, entitled \"Non-Accessory Signs,\" by adding a new subsection to permit one advertising sign under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3487946&GUID=9ECFD319-EF1E-4B50-B70E-BEB0FF6C79BA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "180387 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6216069&GUID=B17F52A1-3020-4D54-86BF-5268B8C3434D"
+  },
+  {
+   "name": "Bill No. 18038700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6220141&GUID=A89DAC70-3A42-4C53-A8C1-C13CBA6DBD96"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-905"
+ ],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by The Schuylkill Expressway, Greenland Drive, Martin Luther King Drive, and Montgomery Drive, and by amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by amending Section 14-905, entitled “Non-Accessory Signs,” by adding a new subsection to permit one advertising sign under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING.\n\n* * *\n\nCHAPTER 14-900. SIGNS.\n\n* * *\n\n§ 14-905. Non-Accessory Signs.\n\n* * *\n\n{+(18) West Park+}\n\n{+Notwithstanding any other provisions of this Title to the contrary, one (1) free-standing, double-faced non-accessory outdoor digital advertising sign, mounted to a single support structure, shall be permitted within the area zoned I-2 General Industrial, generally bounded by The Schuylkill Expressway, Greenland Drive, Martin Luther King Drive, and Montgomery Drive, provided all of the following are satisfied:+}\n\n{+(a) The sign shall be in compliance with the provisions of this Chapter 14-900, except that it need not be in compliance with § 14-905(10)(l) (historic districts); § 14-905(10)(m) or (n) (distance from park or recreational facility); or § 14-905(12)(b) through (f) (permits).+}\n\n{+(b) No other non-accessory advertising signs shall be located within this area.+}\n\n* * *\n\nSECTION 2. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by The Schuylkill Expressway, Greenland Drive, Martin Luther King Drive, and Montgomery Drive, from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 3. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0f9501fab98a60dcbdbb0298ffe0797a0c795b2afe490c496e5d1810923dc1ee"
+}

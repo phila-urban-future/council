@@ -1,0 +1,28 @@
+{
+ "file_number": "100512",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "",
+ "title": "Authorizing the Committee on Labor and Civil Service to hold hearings to explore the implementation of internet-based \"cloud\" computing technology to enable the City and its workforce to provide better services to citizens more efficiently and at lower cost.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234654&GUID=95C151F9-1482-4ACC-981F-0F5A2EDE3C62&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 10051200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201365&GUID=963830C4-F28B-4688-B696-C86C5D819A40"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 2,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Committee on Labor and Civil Service to hold hearings to explore the implementation of internet-based cloud computing technology to enable the City and its workforce to provide better services to citizens more efficiently and at lower cost.\n\r\n\nBody\n\r\n\nWHEREAS, Testimony during this year's budget hearings highlighted potential areas for increased efficiency and cost-savings in the operation of City government, including through the implementation of technology; and\n\r\n\n\r\n\nWHEREAS, The City of Philadelphia plans to invest $125 million in technology over the course of the FY11-15 five-year plan; and\n\r\n\n\r\n\nWHEREAS, These investments are critical for improving the efficiency of City operations, including by streamlining antiquated workflow processes; and\n\r\n\n\r\n\nWHEREAS, In recent years, the use and development of internet-based cloud computing has improved the efficiency of computer applications by allowing users to access common software applications over the internet; and\n\r\n\n\r\n\nWHEREAS, Under a cloud computing model, customers pay only for services used and, as a result, may avoid certain capital expenditures for hardware, software, and underutilized services; and\n\r\n\n\r\n\nWHEREAS, The City of Philadelphia should, whenever feasible and cost-effective, implement internet-based computing technology to enable the City's workforce to perform its duties with greater flexibility, efficiency, and productivity while minimizing the need for expensive capital expenditures and software licensing agreements; and\n\r\n\n\r\n\nWHEREAS, Pursuant to the Rules of Council, the Committee on Labor and Civil Service shall hear, inter alia, [a]ll matters relating to labor relations, work flow processes, reinventing government, efficiency and productivity of the labor force, customer service, [and] the Civil Service Commission; now, therefore, be it\n\r\n\n\r\n\n{+RESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA,+}That the City Council Committee on Labor and Civil Service is authorized to hold hearings to explore the implementation of internet-based cloud computing technology to enable the City and its workforce to provide better services to its citizens more efficiently.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f13d421275006b1bef2883fb3bbd45e4f9dc99b0066d70715eac5e208fb2535e"
+}

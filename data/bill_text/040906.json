@@ -1,0 +1,30 @@
+{
+ "file_number": "040906",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by amending the provisions of Section 10-723.2 to prohibit the door-to-door distribution of handbills unless they are handed directly to an occupant; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228632&GUID=7B35C66D-6463-499E-991D-0E148E1BDCE2&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04090600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194962&GUID=9232F65C-F9A3-4710-B157-C59E24CE41DD"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "10-723"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled Refuse and Littering, by amending the provisions of Section 10-723.2 to prohibit the door-to-door distribution of handbills unless they are handed directly to an occupant; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 10-700. REFUSE AND LITTERING\n\r\n\n* * *\n\r\n\n§10-723.2. Prohibited Conduct.\n\r\n\n* * *\n\r\n\n(2) No Distributor, Distribution Business or other person shall:\n\r\n\n* * *\n\r\n\n(b) Place any commercial handbill or non-commercial handbill in or upon private property except by handing or transmitting any such handbill directly to the occupant. [or depositing any such handbill on the premises in such a manner as to prevent it from being scattered by the elements. The Department of Licenses and Inspections shall issue interpretive regulations to aid in the enforcement of this subsection and shall not enforce this subsection 10-723.2(2)(b) until those regulations are in effect.] {+This subsection shall not be deemed to prohibit or otherwise regulate the delivery of any matter by the United States Postal Service, or to prohibit the distribution of newspapers.+}\n\r\n\n* * *\n\r\n\n[(d) Place or permit any commercial or non-commercial handbill to be placed on private properties where the owner has notified the Department of Licenses and Inspections that they do not wish to receive such material or which are conspicuously posted against receiving such handbills. For purposes of this provision, conspicuous shall mean visible from the sidewalk.]\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "d92ef2ccd83678721c2154fda5283f84238a935a6fdea8db9f24afad1330acf2"
+}

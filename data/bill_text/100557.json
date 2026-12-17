@@ -1,0 +1,33 @@
+{
+ "file_number": "100557",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2010",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled \"City Funds - Deposits, Investments, Disbursements,\" by amending Section 19-203, entitled \"Payroll Deductions,\" to add the Philadelphia Police and Fire Pipes and Drums Band to the list of entities for which payroll deductions may be authorized by City employees, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234700&GUID=C630402B-E908-4E84-85D5-A3F658F6F883&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10055701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201693&GUID=56F6CEAB-6EAE-4990-9569-9A8FC7B313C2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-203"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled City Funds - Deposits, Investments, Disbursements, by amending Section 19-203, entitled Payroll Deductions, to add the Philadelphia Police and Fire Pipes and Drums Band to the list of entities for which payroll deductions may be authorized by City employees, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-200. CITY FUNDS - DEPOSITS, INVESTMENTS, DISBURSEMENTS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-203. Payroll Deductions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Payroll deductions may be authorized by City employees for:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(hh) The Philadelphia Police and Fire Pipes & Drums+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d7a6dfaa072416ab656758f8dba6b7ba7eb2983c5fc668c36dbdbe25ec39dc51"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "040061",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending the Ordinance approved January 3, 1992 (Bill No. 1205-AA), which, pursuant to subsection 9-204(8)(a) of The Philadelphia Code, designates the locations in Center City at which vending is permitted, by providing that all permitted vendor locations on both sides of Eleventh Street between Arch Street and Chestnut Street shall be assigned only to vendors licensed to sell prepared food, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227787&GUID=AF92865F-844F-4184-81B7-088B38722075&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04006100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195025&GUID=3A51CBC9-A93D-45E3-8DFE-680C23911038"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "9-204"
+ ],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending the Ordinance approved January 3, 1992 (Bill No. 1205-AA), which, pursuant to subsection 9-204(8)(a) of The Philadelphia Code, designates the locations in Center City at which vending is permitted, by providing that all permitted vendor locations on both sides of Eleventh Street between Arch Street and Chestnut Street shall be assigned only to vendors licensed to sell prepared food, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of the Ordinance approved January 3, 1992 (Bill No. 1205-AA) is hereby further amended to read as follows:\n\nSection 1. Pursuant to subsection 9-204(8)(a) of The Philadelphia Code, City Council hereby adopts the following vendor locations as those from which vending shall be permitted:\n\nStreet\n\nFrom:\n\nTo:\n\nSide\n\nNumber of Locations\n\n* * *\n\n11th\n\nArch\n\nFilbert\n\nEast\n\n1{+, provided that such location shall be assigned only to a vendor licensed to sell prepared food+}\n\n11th\n\nFilbert\n\nMarket\n\nEast\n\n3{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n11th\n\nMarket\n\nLudlow\n\nEast\n\n2{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n11th\n\nLudlow\n\nChestnut\n\nEast\n\n2{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n* * *\n\n11th\n\nArch\n\nFilbert\n\nWest\n\n1{+, provided that such location shall be assigned only to a vendor licensed to sell prepared food+}\n\n11th\n\nFilbert\n\nMarket\n\nWest\n\n2{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\n11th\n\nMarket\n\nLudlow\n\nWest\n\n1{+, provided that such location shall be assigned only to a vendor licensed to sell prepared food+}\n\n11th\n\nLudlow\n\nClover\n\nWest\n\n1{+, provided that such location shall be assigned only to a vendor licensed to sell prepared food+}\n\n11th\n\nClover\n\nChestnut\n\nWest\n\n1{+, provided that such location shall be assigned only to a vendor licensed to sell prepared food+}\n\n* * *\n\nSECTION 2. This ordinance shall be effective immediately. If any vending location listed in Section 1 is currently assigned to a vendor who is licensed to sell a category of goods other than prepared food, the Department of Licenses and Inspections (“Department”) shall provide written notice to such vendor that the vendor must cease operations at that location within ten days after such notice is issued. The Department shall reassign such location to a vendor who is licensed to sell prepared food in accordance with the provisions of Section 9-204(8)(d) of The Philadelphia Code.\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4e7698af850218fbd786ba8b54ab83f973ff7501b1096ae0cb36e55d8edd77c1"
+}

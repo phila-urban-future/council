@@ -1,0 +1,35 @@
+{
+ "file_number": "150611",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/8/2015",
+ "title": "Amending Bill No. 150162-A (approved June 18, 2015), entitled \"An Ordinance to adopt a Capital Program for the six Fiscal Years 2016-2021 inclusive,\" by adding and revising certain projects, amounts and sources, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2360992&GUID=40C118D7-33ED-423A-8D5B-0F56EB62E416&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "150611 - Attachment, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4072432&GUID=9AA366CC-4296-4366-92BB-1EF6DCCC17DE"
+  },
+  {
+   "name": "CertifiedCopy15061101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4101193&GUID=62F67A70-A444-4247-9D3A-A4756519333D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 4,
+ "italic_runs": 4,
+ "strike_runs": 4,
+ "markup": "Title\n\nAmending Bill No. 150162-A (approved June 18, 2015), entitled “An Ordinance to adopt a Capital Program for the six Fiscal Years 2016-2021 inclusive,” by adding and revising certain projects, amounts and sources, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of Bill No. 150162-A (approved June 18, 2015), is hereby amended to read as follows (matter added by amendment is in {+italics+}; matter deleted by amendment is in [-strikethrough-]):\n\nSECTION 1. A Capital Program for the six Fiscal Years 2016 to 2021, inclusive, totaling eight billion nine hundred [-sixty-four-] {+eighty-nine+} million eight hundred forty-seven thousand ([-8,964,847,000-] {+8,989,847,000+}) dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\nSECTION 2. Exhibit A of Bill No. 150162-A (approved June 18, 2015), is amended to read as follows (matter added by amendment is in ink; matter deleted by amendment is in [-strikethrough-]):\n\n(See attached for amendments)\n\nEnd",
+ "certified_version": "",
+ "sha256": "c958a14b1c91db9f4a4e5bc5d9f890f802228ec21a6de420175c5bc24e3789ff"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "180968",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Tolbut Street, Torresdale Avenue, Pennypack Street, and the Delaware Expressway.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3716657&GUID=056D7240-EB0F-4643-9D35-DB31860846C1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18096800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6721148&GUID=D1097E71-2DAC-448B-B406-02C7E2DA026B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Tolbut Street, Torresdale Avenue, Pennypack Street, and the Delaware Expressway.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Tolbut Street, Torresdale Avenue, Pennypack Street, and the Delaware Expressway from the existing zoning designations indicated on Map “A1” set forth below to the zoning designations indicated on Map “B1” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nMap A1 Existing Zoning\n\n(Reserved)\n\nMap B1 Proposed Zoning\n\n(Reserved)\n\nEnd",
+ "certified_version": "",
+ "sha256": "2da111898036ffdc8aa9b3798bac0f6aca1bb677109cc2b66e5ebfa7a749d897"
+}

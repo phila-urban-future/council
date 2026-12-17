@@ -1,0 +1,32 @@
+{
+ "file_number": "250064",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 6-800 of The Philadelphia Code, entitled “Lead Paint Disclosure and Certification,” to clarify the deadline for filing certain actions, all under certain terms and conditions",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7124453&GUID=5769FD32-F220-485B-B86A-07D05E25C9BA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25006400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13756374&GUID=628C7292-4379-4D56-BB3C-6BC980493D7A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-809"
+ ],
+ "sections_cited": [
+  "6-803"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 6-800 of The Philadelphia Code, entitled “Lead Paint Disclosure and Certification,” to clarify the deadline for filing certain actions, all under certain terms and conditions\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 6. HEALTH CODE\n\n* * *\n\nCHAPTER 6-800. LEAD PAINT DISCLOSURE AND CERTIFICATION\n\n* * *\n\n§ 6-809. Remedies.\n\n* * *\n\n(3) Where a lessor does not comply with any provision of Section 6-803, the lessee shall be entitled to bring an action in a court of competent jurisdiction {+prior to the expiration or termination of the lease,+} and a prevailing lessee shall be entitled to the following remedies:\n\n(a) an order requiring the lessor to provide the required certification and the performance of the necessary work to make the property lead safe;\n\n(b) damages for any harm caused by the failure to provide the certification;\n\n(c) exemplary damages of up to two thousand dollars ($2,000);\n\n(d) abatement and refund of rent for any period in which the lessee occupies the property\n\nwithout a required certification having been provided; and\n\n(e) attorney's fees and costs.\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "012c3bebca156e3bb846cbd63a3eb46e56ee82de3ffe9d17f866f4793193359e"
+}

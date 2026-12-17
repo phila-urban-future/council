@@ -1,0 +1,28 @@
+{
+ "file_number": "020487",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/24/2002",
+ "title": "Establishing a parking regulation on Redfield street, east side, Arch street to Filbert street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226503&GUID=83A6E7AE-882F-4AE9-9DA4-1110B6D73A24&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02048700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198784&GUID=AFBC51A6-F464-4370-B47C-B2B1B97D01FD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Redfield street, east side, Arch street to Filbert street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nRedfield street, east side, Arch street to Filbert street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4031e10704b4dd8fce5bd5223de35dd8678266f3fc5aa482348437039f8f16a7"
+}

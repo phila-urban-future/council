@@ -1,0 +1,31 @@
+{
+ "file_number": "100121",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Providing for the submission to the qualified electors of the City of Philadelphia of a proposed amendment of The Philadelphia Home Rule Charter set forth in a Resolution approved by Council relating to restrictions on the political activities of City officers and employees, and authorizing the appropriate officers to publish notice and to make arrangements for the special election.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234263&GUID=E860ACD3-2A36-4CC4-914E-60F5E8E2B5A5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 10012101, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201116&GUID=260B10B2-ACA2-46FF-A831-02AA96665118"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\n\r\n\n\r\n\nTitle\n\r\n\nProviding for the submission to the qualified electors of the City of Philadelphia of a proposed amendment of The Philadelphia Home Rule Charter set forth in a Resolution approved by Council relating to restrictions on the political activities of City officers and employees, and authorizing the appropriate officers to publish notice and to make arrangements for the special election.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. There shall be submitted for the approval or disapproval of the qualified electors of the City of Philadelphia at the election to be held November 2, 2010, the amendment to The Philadelphia Home Rule Charter contained in Resolution No. 100139 approved by Council on , and filed in the Office of the Clerk of Council.\n\r\n\n\r\n\nSECTION 2. There shall be placed on the ballot the following question to be answered Yes or No by the qualified electors participating in the election:\n\r\n\n\r\n\nShall The Philadelphia Home Rule Charter be amended to authorize the creation by ordinance of standards of ethical conduct with respect to the political activities of City officers and employees, and to provide penalties for violations?\n\r\n\n\r\n\nSECTION 3. The Clerk of Council is hereby directed to have printed in pamphlet form, in sufficient number for general distribution, the proposed amendment to The Philadelphia Home Rule Charter as set forth in Resolution No. 100139 together with the ballot question set forth in Section 2 of this Ordinance.\n\r\n\n\r\n\nSECTION 4. The Clerk of Council is hereby directed to cause to be published in three (3) newspapers of general circulation in the City and in the Legal Intelligencer the proposed amendment to The Philadelphia Home Rule Charter, together with the ballot question set forth in Section 2 of this Ordinance, once a week during the three (3) weeks preceding the election on November 2, 2010; and further, at such other time and in such other manner as he may consider desirable.\n\r\n\n\r\n\nSECTION 5. The Mayor is hereby authorized and directed to issue a proclamation giving at least thirty (30) days' notice of such election. The Clerk of Council shall cause a copy of the proclamation to be published, together with the notice provided for in Section 4 of this Ordinance.\n\r\n\n\r\n\nSECTION 6. The appropriate officers are authorized and directed to take such action as may be required for the holding of an election on the ballot question set forth in Section 2 of this Ordinance as provided for by the laws of the Commonwealth of Pennsylvania.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "bb5e28c810ecd98cb13a22979f24243055238f04977b7f988ca11c0c51d7b65a"
+}

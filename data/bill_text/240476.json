@@ -1,0 +1,36 @@
+{
+ "file_number": "240476",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2024",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” by adding a new section regulating the hours of operation of certain establishments and providing for penalties within the vicinity of an area bounded by North Broad Street and North Park Avenue, between West Chew Avenue and West Tabor Avenue, and in the vicinity of Wagner Avenue, between North Broad Street and Old York Road, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6696567&GUID=0B7ABFE2-14E4-4AD2-8953-6D6783E7A88A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24047600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12968915&GUID=8449BD51-55FA-46B2-8B7E-71844D2381D5"
+  },
+  {
+   "name": "CertifiedCopy24047600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13229621&GUID=CAEACF1C-BDB1-4679-859A-6D6DBCE21E86"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-640"
+ ],
+ "sections_cited": [
+  "6-102"
+ ],
+ "n_additions": 10,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” by adding a new section regulating the hours of operation of certain establishments and providing for penalties within the vicinity of an area bounded by North Broad Street and North Park Avenue, between West Chew Avenue and West Tabor Avenue, and in the vicinity of Wagner Avenue, between North Broad Street and Old York Road, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n{+§ 9-640. Commercial Business Hour Restriction Near the Boundary of the Eighth and Ninth Districs.+}\n\n{+(1) Definitions.+}\n\n{+(a) Commercial Establishment. An establishment involved in the buying and selling of goods where consumers primarily purchase goods intended for consumption or use off premises, including a Food Establishment as defined in Code Section 6-102.+}\n\n{+(2) Prohibited Conduct. Notwithstanding any other provision of this Code, no commercial establishment shall be open to the public between 11 p.m. and 6 a.m. at the following streets or any other location which Council shall from time to time ordain:+}\n\n{+(a) North Broad street between West Chew Avenue and West Tabor Road;+}\n\n{+(b) Old York Road between West Olney Avenue and West Tabor Road;+}\n\n{+(c) West Olney Avenue between North Broad Street and North Park Avenue; and+}\n\n{+(d) Wagner Avenue between North Broad Street and Old York Road.+}\n\n{+(3) Penalties. The penalty for a violation of this Section shall be a fine of $500 for each violation for each day the violation continues.+}\n\n{+(4) Sunset Provision. The provisions of this Section shall expire January 1, 2028.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5d6502d28781c980ad79da5c510f4989edc9fbc9dac45d753740d6f9d810c601"
+}

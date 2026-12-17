@@ -1,0 +1,34 @@
+{
+ "file_number": "130252",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ford Road, Conshohocken Road, Country Club Road, Wadsworth Road (Extended), Lankenau Road, and Cranston Road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1343922&GUID=478EAF8A-B117-48DF-8D61-A9FD1D592068&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "130252 Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2405198&GUID=6F50BE38-852C-4CE9-83AC-DCE89415E641"
+  },
+  {
+   "name": "Bill No. 13025200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2406139&GUID=2771455D-C956-4ECE-B60B-1C3BED4F0C30"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ford Road, Conshohocken Road, Country Club Road, Wadsworth Road (Extended), Lankenau Road, and Cranston Road.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Ford Road, Conshohocken Road, Country Club Road, Wadsworth Road (Extended), Lankenau Road, and Cranston Road, from the existing zoning designations indicated on Map A set forth below to the zoning designations indicated on Map B set forth below.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "10d0141af25e018b7e62cdfa77bd6e1269eee1f362d12f0322bd47027c76c1bd"
+}

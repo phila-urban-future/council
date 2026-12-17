@@ -1,0 +1,30 @@
+{
+ "file_number": "000102",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-700 of The Philadelphia Code, entitled \"Amusement Businesses,\" by amending Section 9-703 entitled \"Dance Halls and Dances,\" by prohibiting minors from entering or remaining on any premises which possess a Pennsylvania Liquor Control Board license, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224539&GUID=F9422379-864A-4EE2-80FB-59FE78E3BAD4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00010200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199153&GUID=B6DBA467-7A03-4C36-986C-253A4F3D3042"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "9-703"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-700 of The Philadelphia Code, entitled Amusement Businesses, by amending Section 9-703 entitled Dance Halls and Dances, by prohibiting minors from entering or remaining on any premises which possess a Pennsylvania Liquor Control Board license, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-700 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-700. AMUSEMENT BUSINESSES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) Operation of Dance Halls and Conduct of Dance Events.\n\r\n\n\r\n\n(a) It shall be the responsibility of every dance hall licensee and every dance event sponsor to insure that patrons do not congregate in a disorderly manner, and do not engage in any illegal activity, including non-compliance with 10-604 relating to alcoholic beverages in and around the immediate vicinity of the dance hall or dance location.\n\r\n\n\r\n\n(b) No public dance event shall take place between the hours of 2:00 A.M. and 7:00 A.M. Notwithstanding the foregoing, special application may be made to the Department for permission to conduct an after-hours dance. The Department shall grant such permission only upon showing that the proposed location and event are safe and proper for after-hours dancing.\n\r\n\n\r\n\n(c) No dance hall licensee shall allow a dance event to take place on the premises unless the dance event sponsor has obtained any amusement licensee required by Chapter 19-600 of this Code.\n\r\n\n\r\n\n{+(d) No dance hall licensee which is the possessor of a retail or wholesale liquor license granted by the Pennsylvania Liquor Control Board shall permit any minor to enter and remain on the premises unless accompanied by a parent or legal guardian.+}\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e533c341c1581793a7e9aaa62d8b44743489dc390d433b10372c4f49071502ce"
+}

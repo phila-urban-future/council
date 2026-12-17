@@ -1,0 +1,28 @@
+{
+ "file_number": "110831",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/15/2011",
+ "title": "Authorizing the Commissioner of Public Property to accept title to all that lot or certain piece of ground with the buildings and improvements, if any, thereon erected located at 4810 North 7th Street, Philadelphia, Pennsylvania, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235868&GUID=58CB90F2-ECA8-4E66-8E17-74D260E53A84&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11083100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202505&GUID=D00C9CE0-D214-45B0-A9DA-816CFBC95262"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to accept title to all that lot or certain piece of ground with the buildings and improvements, if any, thereon erected located at 4810 North 7th Street, Philadelphia, Pennsylvania, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to accept title to all that lot or certain piece of ground with the buildings and improvements, if any, thereon erected located at 4810 North 7th Street, Philadelphia, Pennsylvania.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve all instruments and documents necessary to effectuate this the transaction described in Section 1, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c51ecd5604a0866a5113211ddbf2de049feab5dbfea95d67ab26963a6681eacd"
+}

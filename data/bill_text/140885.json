@@ -1,0 +1,32 @@
+{
+ "file_number": "140885",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2014",
+ "title": "Authorizing the Commissioner of Public Property on behalf of the City of Philadelphia to enter into a lease with the Philadelphia Authority for Industrial Development for the lease of a certain parcel of City-owned land on the South side of Baltimore Avenue between 39th and 41st Streets, for further sublease, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2016334&GUID=7FBF400E-FAF2-4662-9A18-4EFB10536599&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140885 Exhibit Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3376820&GUID=BCF7F74E-4CF6-4AC0-A538-FA609F157D3A"
+  },
+  {
+   "name": "CertifiedCopy14088500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3424188&GUID=A0BD9F04-DD66-41D4-B159-F79C91A3DBEA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property on behalf of the City of Philadelphia to enter into a lease with the Philadelphia Authority for Industrial Development for the lease of a certain parcel of City-owned land on the South side of Baltimore Avenue between 39th and 41st Streets, for further sublease, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to enter into a lease with the Philadelphia Authority for Industrial Development, for a certain parcel of City-owned land located on the south side of Baltimore Avenue between 39th and 41st Streets, as shown on Exhibit A attached, for further sublease.\n\r\n\n\r\n\nSECTION 2. The Sublease shall include the terms outlined on Exhibit B attached, and require an Economic Opportunity Plan.\n\r\n\n\r\n\nSECTION 3. The City Solicitor is hereby authorized to review and approve the lease, sublease and all other instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\nSECTION 4. Net proceeds from the lease of this property shall be deposited in the City's General Fund.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b4e0019f274f0fd7f9c183ab93e31a74788d72136cae20eafd07b0e26abbd77b"
+}

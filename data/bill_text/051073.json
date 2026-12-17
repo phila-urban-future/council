@@ -1,0 +1,28 @@
+{
+ "file_number": "051073",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Regulating the direction of movement of traffic on Hamilton Street, from 15th street to 16th street westbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229901&GUID=97555E0F-CFD4-4A6D-8338-F98524DABD4F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05107300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194149&GUID=D0E065B8-346C-4F40-A29C-A66FE3E36E5D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on Hamilton Street, from 15th street to 16th street westbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following one way regulation is hereby established:\n\r\n\n\r\n\nHamilton Street, from 15th street to 16th street, westbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0e6ee1674d6f68f1d5aef3b18c376238a5b109639e999a72c6fca63462c00760"
+}

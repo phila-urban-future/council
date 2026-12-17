@@ -1,0 +1,28 @@
+{
+ "file_number": "190639",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a four-way stop on the intersection of 53rd and Woodland Streets.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133852&GUID=CCF724E3-65F9-46CA-912A-5FC84D8E1751&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19063900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712143&GUID=7E3AB644-C21C-425E-9C8A-FA2AB458E087"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a four-way stop on the intersection of 53rd and Woodland Streets.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Four-way stop signs on the following streets shall be installed:\n\nThe intersection of 53rd and Woodland Streets.\n\nSECTION 2. This Ordinance shall take effect upon enactment.\n\nEnd",
+ "certified_version": "",
+ "sha256": "e4fce49b90f24cfe9ac0ac9e516b813eb5da8952d14c831575b73bbf22ea9cc8"
+}

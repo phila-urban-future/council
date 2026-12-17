@@ -1,0 +1,30 @@
+{
+ "file_number": "050793",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section PM-302.2 of the Philadelphia Property Maintenance Code, entitled \"Sanitation,\" by extending a property owner's maintenance responsibility to certain public rights-of-way abutting the property and by making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229621&GUID=D100593F-D264-4CF9-A9B2-EF4C2A902160&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05079300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193957&GUID=9C19CD85-EF08-46E7-8E69-9F25259D2EF7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "PM-302"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section PM-302.2 of the Philadelphia Property Maintenance Code, entitled Sanitation, by extending a property owner's maintenance responsibility to certain public rights-of-way abutting the property and by making certain technical changes, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 4 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING CONSTRUCTION\n\r\n\nAND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 4-200. TEXT OF SUBCODES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE PM (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\nCHAPTER 3. GENERAL PROPERTY AND STRUCTURAL MAINTENANCE.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nPM-302.2 Sanitation: All exterior property and premises, including porches, patios{+, yards, courts+} and decks, {+and sidewalks, curbs and alleys abutting said property, extending one and one-half feet from the curb line into the street on which the property fronts,+} shall be maintained in a clean, safe and sanitary condition and free from any accumulation of:\n\r\n\n\r\n\n1. [rubbish or garbage] {+garbage, refuse, rubbish and litter. No person shall be responsible for cleaning the garbage, refuse, rubbish, and litter which accumulates at sewers or drains located within the one and one-half foot distance from the curb line into the street+};\n\r\n\n\r\n\n* * *\n\r\n\n{+___________________+}\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "99884976f05c0addfe48805b7a1ad150bb345987710555fa85f36570cfdd782e"
+}

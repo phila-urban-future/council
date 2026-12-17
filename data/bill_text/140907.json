@@ -1,0 +1,37 @@
+{
+ "file_number": "140907",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/26/2015",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" by adding a new Section 9-634, entitled \"Urban Experiential Displays,\" to provide for licensing and regulation of Urban Experiential Displays; and amending Chapter 10-400 of The Philadelphia Code, entitled \"Noise and Excessive Vibrations,\" to regulate the sound emanating from Urban Experiential Displays; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2016356&GUID=CF4501F1-AF97-48F4-BB07-D510755DB5A0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14090701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3701193&GUID=D82E8400-56A6-41DD-839A-7F586090D1C9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-635"
+ ],
+ "sections_cited": [
+  "14-203",
+  "14-517",
+  "9-634"
+ ],
+ "n_additions": 16,
+ "n_deletions": 0,
+ "italic_runs": 45,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, by adding a new Section 9-634, entitled Urban Experiential Displays, to provide for licensing and regulation of Urban Experiential Displays; and amending Chapter 10-400 of The Philadelphia Code, entitled Noise and Excessive Vibrations, to regulate the sound emanating from Urban Experiential Displays; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 9-635. Urban Experiential Displays.+}\n\r\n\n\r\n\r\n\n{+Installation, Permits and Licenses+}\n\r\n\n\r\n\n\r\n\r\n\n{+No person shall build, erect, install, alter or replace any structure to function as, or obtain any licenses to operate, an Urban Experiential Display, as defined at § 14-203, until all required permits are obtained (e.g., zoning, building, electrical, etc.).+}\n\r\n\n\r\n\n\r\n\r\n\n{+No Urban Experiential Display shall operate or function, unless the owner or operator of the Display obtains and maintains an Urban Experiential Display License.+}\n\r\n\n\r\n\n\r\n\r\n\n{+Applications for an Urban Experiential Display License shall set forth the following information:+}\n\r\n\n\r\n\n\r\n\n{+(.1) Name and address of the Applicant.+}\n\r\n\n{+(.2) Name and address of the owner of the premises.+}\n\r\n\n{+(.3) Legal address of the property where the Urban Experiential Display is to be located.+}\n\r\n\n{+(.4) Total square footage of the Urban Experiential Display.+}\n\r\n\n{+(.5) Department permit numbers of all applicable permits that were issued for the Urban Experiential Display.+}\n\r\n\n{+(.6) Any other information the Department requires.+}\n\r\n\n\r\n\r\n\n{+No license shall be issued or renewed until the applicable Urban Experiential Display fee has been paid.+}\n\r\n\n\r\n\n\r\n\r\n\n{+The Urban Experiential Display License must be renewed annually.+}\n\r\n\n\r\n\n\r\n\r\n\n{+The annual fee for a license is $4,000 for each Urban Experiential Display.+}\n\r\n\n\r\n\n\r\n\r\n\n{+No license shall be issued unless the Applicant certifies, to the satisfaction of the Department, that the Display is programmed to comply with the content allocation requirements of § 14-517(3)(q).+}\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6b62cc50b121661a1e0b140e4c5d6f8b8fa97ae7d6326cf1c78572061de06a0b"
+}

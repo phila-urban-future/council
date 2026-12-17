@@ -1,0 +1,28 @@
+{
+ "file_number": "210447",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Establishing a no truck parking regulation on both sides of Chester Avenue from 66th street to 67th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4953486&GUID=06C44563-4046-4248-843E-2F3DAA06BC1B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21044700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9537142&GUID=2CE66274-BC66-4DCE-B0D9-7967A06AA60D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Chester Avenue from 66th street to 67th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Chester Avenue from 66th street to 67th street.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3aa98909a406ae1304cbad78085c67b6e91e913b3aa27a7f8437ba5de9140fd1"
+}

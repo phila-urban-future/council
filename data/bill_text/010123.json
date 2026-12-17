@@ -1,0 +1,28 @@
+{
+ "file_number": "010123",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/22/2001",
+ "title": "Approving a License/Easement Agreement between the City of Philadelphia and B.B.C. Real Estate Corp., concerning premises known as 6740 Essington avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225378&GUID=898A77A5-4C32-4B7C-911A-04E171620462&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01012300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198433&GUID=8CA85686-3CC4-4500-AE23-8935B1097B43"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nApproving a License/Easement Agreement between the City of Philadelphia and B.B.C. Real Estate Corp., concerning premises known as 6740 Essington avenue.\n\r\n\nBody\n\r\n\nWHEREAS, On March 25, 1997, the City of Philadelphia, on behalf of the Philadelphia Gas Works, entered into an License/Easement Agreement (the \"License/Easement Agreement\") with B.B.C. Real Estate Corp. that shall convey to the City of Philadelphia a perpetual easement with respect to real property located at 6740 Essington avenue in Philadelphia upon approval by the Philadelphia Gas Commission and City Council; and\n\r\n\n\r\n\nWHEREAS, The City of Philadelphia now desires to have the interests granted in the License/Easement Agreement become perpetual interests in real property; and\n\r\n\n\r\n\nWHEREAS, The Philadelphia Gas Commission at a meeting duly held on February 15, 2001, approved the License/Easement Agreement and favorably recommended the transaction to City Council; now therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The City Council does hereby approve the License/Easement Agreement between the City of Philadelphia and the B.B.C. Real Estate Corp. dated March 25, 1997, set forth in Exhibit \"A\" attached hereto and made a part hereto.\n\r\n\n\r\n\nSECTION 2. The Exhibit \"A\" referred to and incorporated in this Ordinance shall be kept on file by the Chief Clerk of City Council and shall be available to the public for inspection, reading or copying at reasonable times.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5391586eb796832cb9a578ee1ab86dccf79cf2d959590bc7a7c168a4a17cb9ab"
+}

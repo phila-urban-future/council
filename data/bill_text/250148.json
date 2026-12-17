@@ -1,0 +1,36 @@
+{
+ "file_number": "250148",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/24/2025",
+ "title": "Amending Chapter 12-3400 of The Philadelphia Code, entitled “Use of An Automated Speed Enforcement System to Improve Safety,” by providing for the use, administration and enforcement of automated speed cameras on routes located within specified school zones, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7158344&GUID=1D42E41A-4516-4813-9E81-9F3135A77488&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25014800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13902161&GUID=2EC5C172-CD71-4CCD-97A1-8F633B51EEE2"
+  },
+  {
+   "name": "CertifiedCopy25014800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14202832&GUID=6FED2BAF-C72B-4711-8F8A-DC72BE01D2B9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3402",
+  "12-3403",
+  "12-3410"
+ ],
+ "sections_cited": [],
+ "n_additions": 22,
+ "n_deletions": 1,
+ "italic_runs": 35,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-3400 of The Philadelphia Code, entitled “Use of An Automated Speed Enforcement System to Improve Safety,” by providing for the use, administration and enforcement of automated speed cameras on routes located within specified school zones, under certain terms and conditions. \n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-3400 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-3400. USE OF AN AUTOMATED SPEED ENFORCEMENT SYSTEM TO IMPROVE SAFETY\n\n* * *\n\n§ 12-3402. Speed Limit Violations Using Automated Enforcement.\n\nThe owner of a vehicle that is recorded by an automated speed enforcement system exceeding the posted speed limit established under Section 3362 of the Vehicle Code (relating to maximum speed limits) {+or under Section 3365(b) (relating to special speed limitations)+} by 11 miles per hour or more at a location designated and equipped pursuant to this Chapter is in violation of this Chapter and Section 3370 of the Vehicle Code (relating to automated speed enforcement on designated highways) or {+Section 3371 of the Vehicle Code (relating to automated speed enforcement in designated school zones)+}, and subject to the fines and penalties established herein.\n\n* * *\n\n§ 12-3403. Locations at Which an Automated System May Be Installed.\n\n* * *\n\n(2) No automated system shall be used {+on a corridor identified in subsection 12-3403(1)+} unless:\n\n* * *\n\n(3) {+An automated speed enforcement system may be used to enforce this Chapter at the following locations, provided that no more than five (5) of the following school zones operate an active automated speed enforcement system concurrently:+}\n\n{+(a) Visitation B.V.M. School zone on East Lehigh Avenue between B Street and Kensington Avenue.+}\n\n{+(b) John B. Stetson Middle School zone on East Allegheny Avenue between A Street and B Street.+}\n\n{+(c) KIPP North Philadelphia Charter School zone on 16th Street between Cumberland Street and Huntingdon Street.+}\n\n{+(d) Widener Memorial School zone on West Olney Avenue between Broad Street and 16th Street.+}\n\n{+(e) Northeast High School zone on Cottman Avenue between Algon Avenue and Glendale Avenue.+}\n\n{+(f) High School of the Future school zone on West Girard Avenue between 39th Street and 40th Street.+}\n\n{+(g) William L. Sayre High School zone on Walnut Street between 58th Street and 59th Street.+}\n\n{+(4) No automated system shall be operated in a school zone identified in subsection 12-3403(3) unless for each active school zone:+}\n\n{+(a) warning signs are conspicuously posted as follows:+}\n\n{+(.1) two signs warning that an automated speed system is active and in use shall be posted at the beginning, and two such signs shall be posted at the end, of the stretch of each school zone along which camera locations may be installed; and+}\n\n{+(.2) at least one sign shall be posted before the area in which each automated speed enforcement device is used, providing notification that a device is in use immediately ahead.+}\n\n{+(b) an official traffic-control device with a posted speed limit of no greater than 15 miles per hour is flashing as an indication that the designated school zone is active; and+}\n\n{+(c) a notice identifying the location of the automated speed enforcement system is posted on the publicly accessible Internet website of the Philadelphia Parking Authority+}.\n\n(5{+) The Philadelphia Parking Authority shall provide notice to the Department of Transportation thirty (30) days prior to the operation of an automated speed enforcement system at a designated school zone listed in Section 3.+}\n\n{+(6) When an active automated speed enforcement system is operated at a designated school zone listed in Section 3, fines for violations of this Chapter are not authorized until after thirty (30) days following commencement of active system operation. The Philadelphia Parking Authority may, however, issue written warnings for violations during the initial thirty days of active operation.+}\n\n* * *\n\n§ 12-3410. Limitations.\n\nUse and maintenance of: an automated speed enforcement system; the images obtained in the use of such a system; and registered vehicle owner information obtained in connection with use of such a system shall be subject to the protections and limitations set forth in Section 3370(f) and {+Section 3371(f)+} of The Vehicle [Code.] {+Code, as applicable.+}\n\n* * *\n\nSECTION 2. This ordinance shall be effective immediately. \n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "c558fbceef0a054f314efdb50cb4b00b9e0606b3b8aac5f413d0fd7d72857617"
+}

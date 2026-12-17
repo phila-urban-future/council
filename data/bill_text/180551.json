@@ -1,0 +1,30 @@
+{
+ "file_number": "180551",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2018",
+ "title": "Establishing a one-way regulation on Filbert Street, from North 38th Street to North 37th Street, eastbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3514166&GUID=0B22F722-B64A-4D73-B9C3-1ACA995D28DC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18055100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6362580&GUID=BFAF8CD3-7C4D-4748-93DE-E926EB89DA58"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a one-way regulation on Filbert Street, from North 38th Street to North 37th Street, eastbound.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one\n\nway regulation, is hereby established.\n\nFilbert Street, from North 38th Street to North 37th Street, eastbound.\n\nSECTION 2. This Ordinance shall be effective upon the opening to public traffic of North 37th Street between Market Street and Filbert Street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3c1ba3bc2ea99db493883aad8b5c11eedddf93d99e08a551c5ad786b5aa10ceb"
+}

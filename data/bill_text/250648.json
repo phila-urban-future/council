@@ -1,0 +1,34 @@
+{
+ "file_number": "250648",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by North Street, Broad Street, Wallace Street, and 15th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7436524&GUID=8281CC9A-898E-4356-B395-1EDB430FE888&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25064800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14303341&GUID=2B415452-B4AD-42A3-9D3F-A6FADA172426"
+  },
+  {
+   "name": "L250648, Map Set, As Introduced",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14947752&GUID=03A26E4E-018A-422A-96B5-0AEB0C3154CC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by North Street, Broad Street, Wallace Street, and 15th Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by North Street, Broad Street, Wallace Street, and 15th Street from the existing zoning designations indicated on Map “A,” set forth below, to the zoning designations indicated on Map “B,” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "320a4d64606a9ddcaf58650ea93237f0429dbf18f5b77b17c092439cdb435aff"
+}

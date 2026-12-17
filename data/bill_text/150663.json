@@ -1,0 +1,28 @@
+{
+ "file_number": "150663",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2015",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Claridge Street and Shelmire Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456376&GUID=E96A8809-D0A9-4340-8257-F99A0B60C614&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15066300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4115226&GUID=1C246FE0-A3A3-445E-89AC-6C3B54DD2300"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAuthorizing the installation of all-way stop signs at the intersection of Claridge Street and Shelmire Avenue.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\n(a) Claridge Street and Shelmire Avenue.\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ff1173340cf581ee4868837625f5c9bdf544995e9576944195ed0504629b5afb"
+}

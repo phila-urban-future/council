@@ -1,0 +1,28 @@
+{
+ "file_number": "020543",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/31/2002",
+ "title": "Establishing a parking regulation on Farragut street, east side, Springfield avenue to Chester avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226559&GUID=5915600F-5C81-4AEB-8EE8-94DA4DC40025&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02054300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198802&GUID=2611B3B8-51B0-4151-B076-CAC53A59262E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Farragut street, east side, Springfield avenue to Chester avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to Midnight\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nFarragut street, east side, Springfield avenue to Chester avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fa920f55dee265b370e1233daefc8d548140ac5573773d6b6e28e06c3c666c85"
+}

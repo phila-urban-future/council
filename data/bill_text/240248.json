@@ -1,0 +1,30 @@
+{
+ "file_number": "240248",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "Amending Section 14-533 of The Philadelphia Code, entitled “/MIN, Mixed Income Neighborhoods Overlay District,” to expand the applicable area in the vicinity of Buckius Street and Tioga Street all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6615403&GUID=7248D17F-357B-465B-B79B-C7635CAC6C97&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24024800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12875117&GUID=A4525CFC-3ACC-481D-AD57-F96C41A00DA5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-533"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 14-533 of The Philadelphia Code, entitled “/MIN, Mixed Income Neighborhoods Overlay District,” to expand the applicable area in the vicinity of Buckius Street and Tioga Street all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS.\n\n* * *\n\n§ 14-533. /MIN, Mixed Income Neighborhoods Overlay District.\n\n* * *\n\n(1) Applicability.\n\nThe Mixed Income Neighborhoods Overlay District shall apply to Residential Housing Projects on lots located in the following area:\n\n* * *\n\n[]\n\n{Map to be added to Code:}\n\n* * *\n\n{+(e) The area bounded by Kensington Avenue, Buckius Street, Jasper Street, Castor Avenue, Glenwood Avenue, Pacific Street, Jasper Street, Venango Street, Ruth Street, Atlantic Street, Stouton Street, Clarence Street, Jasper Street, and Tioga Street as shown on map under (d) above, for illustrative purposes only; and+}\n\n* * *\n\n{+(f)+} [(e)] The area bounded by Roosevelt Boulevard, a former Conrail Right-of-Way, Annsbury Street, 6th Street, and Wingohocking Street, as shown on the following map, for illustrative purposes only.\n\n* * *\n\nSECTION 2. This Ordinance shall become effective immediately.\n\n____________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\n[Brackets] indicate matter deleted.\n\nEnd",
+ "certified_version": "",
+ "sha256": "ce4a55109f3c2e80d7fcb4e8d8616a5c35a00b5f4ea591bb7decb5b53efac9bc"
+}

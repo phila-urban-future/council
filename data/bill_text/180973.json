@@ -1,0 +1,36 @@
+{
+ "file_number": "180973",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 15th Street, Carpenter Street, Grays Ferry Avenue, 34th Street, the Schuylkill Expressway, 28th Street, Porter Street, Dover Street, Passyunk Avenue, and Wolf Street. As well as amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" to revise certain provisions of Chapter 14-500, entitled \"Overlay Zoning Districts,\" by creating an overlay district entitled \"/PGO, Point Breeze and Grays Ferry Overlay,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3716679&GUID=05CC12A3-59EE-4369-8CF7-49C38DB5E257&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "180973 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6712089&GUID=E4E1213B-CB6A-4C7E-A4EB-DB2EFA2E167B"
+  },
+  {
+   "name": "Bill No. 18097300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6721195&GUID=8F2E27A0-669A-4B72-892D-10B85BA27834"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-522"
+ ],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 15th Street, Carpenter Street, Grays Ferry Avenue, 34th Street, the Schuylkill Expressway, 28th Street, Porter Street, Dover Street, Passyunk Avenue, and Wolf Street. As well as amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" to revise certain provisions of Chapter 14-500, entitled \"Overlay Zoning Districts,\" by creating an overlay district entitled \"/PGO, Point Breeze and Grays Ferry Overlay,\" all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by 15th Street, Carpenter Street, Grays Ferry Avenue, 34th Street, the Schuylkill Expressway, 28th Street, Porter Street, Dover Street, Passyunk Avenue, and Wolf Street from the existing zoning designations indicated on Maps \"A1\" through \"A56\" set forth below to the zoning designations indicated on Maps \"B1\" through \"B56\" set forth below.\n\nSECTION 2. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n§ 14-522. /PGO, Point Breeze and Grays Ferry Overlay District.\n\n(1) Boundaries.\n\nThe standards and regulations of this section apply to the areas within the /PGO district set forth as follows:\n\n(a) Point Breeze and Grays Ferry Neighborhood Area.\n\nThe Point Breeze and Grays Ferry Neighborhood Area shall apply to the area bounded by Washington Avenue, 15th Street, Snyder Avenue, Point Breeze Avenue, 28th Street, Vare Avenue, New Hope Street, 29th Street, Tasker Street, 31st Street, Fernon Drive, 32nd Street, Tasker Street, 34th Street, and Grays Ferry Avenue.\n\n(b) Point Breeze Avenue Commercial Area.\n\nThe Point Breeze Avenue Commercial Area shall apply to lots with a base zoning district of CMX-2.5, Commercial Mixed-Use within the area bounded by 22nd Street, Wharton Street, 20th Street, and Dickinson Street.\n\n(2) Building Height.\n\nThe following height regulations apply to the areas set forth in each subsection.\n\n(a) Point Breeze and Grays Ferry Neighborhood Area.\n\nFor attached buildings on lots zoned RSA-5, RM-1, or CMX-1, where at least one building attached to the subject property contains only two stories of habitable space, the maximum building height shall be equal to the height of the tallest principal two-story building attached to the subject property. This height limit does not apply to corner lot properties.\n\n(b) Point Breeze Avenue Commercial Area.\n\nThe maximum building height shall be 45 feet.\n\nSECTION 3. This Ordinance shall become effective immediately.\n\n____________________________\nExplanation:\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "70bd4d60ebe04ac24bbb7e20a1a33754ee3c3d5f6bc1a36ce44e78bf9a994a0b"
+}

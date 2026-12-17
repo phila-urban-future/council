@@ -1,0 +1,30 @@
+{
+ "file_number": "150533",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/18/2015",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled \"Real Estate Taxes,\" by establishing a tax rate for City real estate tax; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2352191&GUID=6DA0B5C7-A5AA-4AC6-8DCC-7719A75A83C9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15053300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3840402&GUID=E9585F31-507B-4835-A2EF-FFB9C239CB76"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1301"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled Real Estate Taxes, by establishing a tax rate for City real estate tax; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\r\n\n\r\n\n§ 19-1301. Real Estate Taxes.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) For tax year 2014 and thereafter:\n\r\n\n\r\n\n[(a)] {+(a.1) For tax years 2014 and 2015,+} [The] {+the+} Tax Rate shall be 0.6018%, or sixty and eighteen one hundredths cents ($0.6018) per hundred dollars ($100).\n\r\n\n\r\n\n{+(a.2) For tax year 2016 and thereafter, the Tax Rate shall be 0.6317%, or sixty-three and seventeen one hundredths cents ($0.6317) per hundred dollars ($100).+}\n\r\n\n\r\n\n(b) A tax is hereby levied on all real property in the City in an amount equal to the product formed by multiplying the Tax Rate by the Net Taxable Value of the property. Net Taxable Value shall be calculated by subtracting the amount of Homestead Exclusion, if any, provided for in § 19-1301.1, from the assessed value of the property returned by the OPA in the year immediately preceding the tax year, but in no event may Net Taxable Value be less than zero.\n\r\n\n\r\n\n(.1) OPA stands for the Office of Property Assessment.\n\r\n\n\r\n\n* * *\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8de2c881c08e64c52e4f9a7d9f8cfc605628fb313fb1c0bec76f0bab56fbee81"
+}

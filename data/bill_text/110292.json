@@ -1,0 +1,33 @@
+{
+ "file_number": "110292",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 2 of The Philadelphia Code, entitled \"City-County Consolidation,\" by requiring the City to reimburse Property Assessors working in the City's Office of Property Assessment for costs incurred in acquiring and maintaining required certifications; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235328&GUID=A6718FF5-7A58-4E67-B35B-683F50EC58DB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11029200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201925&GUID=B997B160-1D81-4EC0-A188-05C2523F473D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "2-304"
+ ],
+ "sections_cited": [
+  "3-701",
+  "7-301"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 2 of The Philadelphia Code, entitled City-County Consolidation, by requiring the City to reimburse Property Assessors working in the City's Office of Property Assessment for costs incurred in acquiring and maintaining required certifications; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 2 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 2. CITY-COUNTY CONSOLIDATION.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\nCHAPTER 2-300. PROPERTY ASSESSMENT.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n§2-304. Office of Property Assessment; Creation; Principal Officers.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n(4) The Chief Assessment Officer shall appoint such other employees as are required to conduct the work of the Office, but the number and compensation of such employees shall be subject to the approval of the Mayor. The Chief Assessment Officer shall be treated as the head of a department for purposes of the appointment of deputies under Section 3-701 of the Philadelphia Home Rule Charter, and the Office of Property Assessment shall be treated as a department for purposes of determining the number of such deputies who may be exempt from civil service under Section 7-301 of the Philadelphia Home Rule Charter. All employees whose work responsibilities include determining real property assessments and valuations shall have relevant and appropriate qualifications, including any state-regulated certifications, as determined by the Civil Service Commission in consultation with the Chief Assessment Officer. {+The City shall be responsible for reimbursing said employees for costs incurred to acquire or maintain any required certifications.+}\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "cb0847fefe9b840afc0a3272e98997575f98866c7f9b039b9c13c299cc64af21"
+}

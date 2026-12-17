@@ -1,0 +1,39 @@
+{
+ "file_number": "240420",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2024",
+ "title": "Establishing a parking regulation on Ellsworth street between S. 60th street and S. 61st street; Ruby street between Springfield avenue and Chester avenue; Sansom street between S. 60th street and S. 61st street; Webster street between S. 60th street and S. 61st street; Rodman street between S. 56th street and S. 57th street; Willows avenue between S. 53rd street and S. 54th street; Cobbs Creek parkway between Spruce street and Locust street; S. 52nd street between Chester avenue and Springfield avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6663178&GUID=5EAAA49D-1372-4101-930B-4C233600969C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24042000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12956693&GUID=A93CF621-4E30-4239-AD2E-EE229F7EC136"
+  },
+  {
+   "name": "Bill No. 24042001, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12998522&GUID=69724DC5-A8A3-4937-AC08-820EAF87CD78"
+  },
+  {
+   "name": "CertifiedCopy24042001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13286401&GUID=53C68F6E-5C7B-4028-BBC4-876AA1AB390E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a parking regulation on Ellsworth street between S. 60th street and S. 61st street; Ruby street between Springfield avenue and Chester avenue; Sansom street between S. 60th street and S. 61st street; Webster street between S. 60th street and S. 61st street; Rodman street between S. 56th street and S. 57th street; Willows avenue between S. 53rd street and S. 54th street; Cobbs Creek parkway between Spruce street and Locust street; S. 52nd street between Chester avenue and Springfield avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSection 1. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n6:00AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 2\n\nEllsworth street, north side, S. 60th street to S. 61st street.\n\nSection 2. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n8:00 AM - 6:00 PM\n\nMonday - Friday\n\nExcept RPP #2\n\nRuby street, west side, Springfield avenue to Chester avenue.\n\nSection 3. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n8:00 AM - 12:00 AM\n\nMonday - Saturday\n\nExcept RPP #2\n\nSansom street, both sides, S. 60th street to S. 61st street.\n\nSection 4. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #2\n\nWebster street, both sides, S. 60th street to S. 61st street.\n\nSection 5. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP #2\n\nRodman street, south side, S. 56st street to S. 57th street.\n\nSection 6. The following parking regulation is hereby established.\n\nTwo Hour Parking\n\n8:00 AM - 6:00 PM\n\nMonday - Sunday\n\nExcept RPP# 2\n\nWillows avenue, both sides, S. 53rd street to S. 54th street.\n\nSection 7. The following parking regulation is hereby established.\n\nThree Hour parking\n\n8:00 AM - 10:00 PM\n\nSunday - Friday\n\nExcept RPP #2\n\nCobbs Creek parkway, east side, Spruce street to Locust street.\n\nSection 8. The following parking regulation is hereby established.\n\nTwo Hour parking\n\n8:00 AM - 10:00 PM\n\nMonday - Saturday\n\nExcept RPP #2\n\nS. 52nd street, both sides, Chester avenue to Springfield avenue.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "cf94250b7dc866cdc41e81f490e4f8cdd32eeec22b2f62bd4931a41569e106a2"
+}

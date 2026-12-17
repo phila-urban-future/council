@@ -1,0 +1,42 @@
+{
+ "file_number": "060634",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2006",
+ "title": "Amending Section 9-212 of The Philadelphia Code by prohibiting newsstands on both sides of 6th Street between Chestnut Street and Sansom Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230707&GUID=C2EA59A4-470B-4033-8E4B-CE52B607D694&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06063400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195487&GUID=14A4B5B3-6751-4486-ABD8-08D1A847D68E"
+  },
+  {
+   "name": "CertifiedCopy06063400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195719&GUID=B167ABB7-6BD5-41E3-B731-3DD81FFB4745"
+  },
+  {
+   "name": "Bill No. 06063400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195488&GUID=6DEA2246-B52E-4094-B5CF-6A1128BFA604"
+  },
+  {
+   "name": "CertifiedCopy06063400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195720&GUID=355DA286-8368-45CF-841C-6D54E7F79596"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-212"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-212 of The Philadelphia Code by prohibiting newsstands on both sides of 6th Street between Chestnut Street and Sansom Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-212 of The Philadelphia Code, relating to Newsstands is amended to read as follows:\n\r\n\n\r\n\n§9-212. Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Location of Newsstands.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(e) There shall be no newsstand in the following locations:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(.6) both sides of 6th Street, between Chestnut Street and Sansom Street. This location shall be exempt from the provisions of subsection 9-212(4)(f).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a24a4a831bf1febf29728c447b1db208d43aca60a81ad9f2c4fba451a13c6bff"
+}

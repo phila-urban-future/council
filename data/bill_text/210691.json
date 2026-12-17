@@ -1,0 +1,31 @@
+{
+ "file_number": "210691",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by creating a new Chapter 12-3600, entitled “Tractor Trailer Parking Ban,” to prohibit the parking of tractor trailers on public streets of the City of Philadelphia, in certain circumstances, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5143681&GUID=9623E122-763C-48DA-AC86-A9D740E1B161&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21069100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9836506&GUID=B1D70E41-1F26-4247-BD14-C7A421977D38"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-3601",
+  "12-3602"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by creating a new Chapter 12-3600, entitled “Tractor Trailer Parking Ban,” to prohibit the parking of tractor trailers on public streets of the City of Philadelphia, in certain circumstances, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: Title 12 of The Philadelphia Code, entitled “Traffic Code,” is amended as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\n{+CHAPTER 12-3600. TRACTOR TRAILER PARKING+}\n\n* * *\n\n{+§ 12-3601 Definitions.+}\n\n{+In this Chapter, the following definitions apply:+}\n\n{+(1) “Tractor Unit.” A motor vehicle designed primarily for drawing truck trailers.+}\n\n{+(2) “Trailer.” A nonautomotive freight vehicle to be drawn by a motortruck.+}\n\n{+(3) “Tractor Trailer.” The combination of a tractor unit (large truck) with a long trailer attached to the back of it to carry freight.+}\n\n{+§ 12-3602 Operation Tractor Trailer Parking Ban.+}\n\n{+(1) No trailers or tractor trailers shall be parked on a public street or roadway in the City of Philadelphia.+}\n\n{+(2) Trailers and tractor trailers parked on public streets in Philadelphia shall be towed at the expense of the tractor trailer’s owner.+}\n\nSECTION 2: This Ordinance is effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c1bf5cc8415a74f12f529eec454ea42ac44170c08f47af8cc23fb20393db76e4"
+}

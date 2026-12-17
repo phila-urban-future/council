@@ -1,0 +1,33 @@
+{
+ "file_number": "180002",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/5/2018",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" by providing for the reimbursement of filing fees for parking ticket appeals; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3320176&GUID=B4C1B266-1C3F-4008-BA30-7E821870F38F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18000201.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6204114&GUID=78E59AF6-F19D-4E16-9FA1-2020CD144BEA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2808"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by providing for the reimbursement of filing fees for parking ticket appeals; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-2800. ADMINISTRATIVE ADJUDICATION OF PARKING VIOLATIONS.\n\n* * *\n\n§ 12-2808. Administrative Review.\n\n* * *\n\n{+(6) If the appellant appeals the final determination of the Parking Appeals Panel to the Court of Common Pleas, the cost of the filing fee for such appeal shall be borne by the losing party.+}\n\n* * *\n\nSection 2. This Ordinance shall become effective July 1, 2018.\n\n__________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added\n\nEnd",
+ "certified_version": "",
+ "sha256": "f0c9ee096af5b1b9fede9307584dae289ea93f0b08cbde5cb5f56c2b6577c331"
+}

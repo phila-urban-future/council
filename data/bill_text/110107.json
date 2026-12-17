@@ -1,0 +1,28 @@
+{
+ "file_number": "110107",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on Wyoming avenue, both sides, 13th street to Old York road.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235143&GUID=59224720-9B45-452D-8AB8-7FB7D98B3EC7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11010700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201760&GUID=93202CEF-0EA5-464C-8647-7512BDBD011F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Wyoming avenue, both sides, 13th street to Old York road.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\n\r\n\nWyoming avenue, both sides, 13th street to Old York road.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ec519b056db3be2caa3e8744fb1f5b440e9ded900e1d1244f4c8abf0cf320627"
+}

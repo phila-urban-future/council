@@ -1,0 +1,32 @@
+{
+ "file_number": "100785",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/16/2010",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City, to accept from Scattergood Foundation easements in portions of land owned by Scattergood Foundation and upon which Friends Hospital is located, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234927&GUID=F477C9A3-406C-4FE6-A8AF-DCA77F106B57&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "100785 Exhibit A.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201591&GUID=1E0FFAAA-5E93-4958-B75F-79A0F03ABCFA"
+  },
+  {
+   "name": "CertifiedCopy10078500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201658&GUID=0524302B-D739-4087-A368-DBE797C59857"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City, to accept from Scattergood Foundation easements in portions of land owned by Scattergood Foundation and upon which Friends Hospital is located, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is authorized, on behalf of the City, to accept easements for recreational and related uses from Scattergood Foundation at the locations identified as Segment A and Segment B on the map attached hereto as Exhibit A.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve any documents necessary to effectuate the purpose of this Ordinance, which documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City of Philadelphia and to carry out the purpose of this Ordinance.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "1b49643d7169a987effbcb9c5489cc00ac9032c894a45c3d5c229a3d915ddf85"
+}

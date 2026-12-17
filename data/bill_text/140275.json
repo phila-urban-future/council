@@ -1,0 +1,32 @@
+{
+ "file_number": "140275",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2014",
+ "title": "Amending Bill No. 130946 (approved March 12, 2014), entitled \"An Ordinance authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to purchase from the Philadelphia Authority for Industrial Development a certain tract of land together with the improvements thereon situate in the area bounded by 46th Street, Market Street, Haverford Avenue, and 48th Street, known as 4601 Market Street, under certain terms and conditions,\" to include an Economic Opportunity Plan, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1694090&GUID=11FCCC28-84CE-45A7-A524-91E42B483AEF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140275 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2963119&GUID=35C619A2-57EE-46A6-A6C2-6A46917786DC"
+  },
+  {
+   "name": "CertifiedCopy14027500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3424185&GUID=C2B71C72-583C-4E57-8C61-C5078EAE95E9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Bill No. 130946 (approved March 12, 2014), entitled \"An Ordinance authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to purchase from the Philadelphia Authority for Industrial Development a certain tract of land together with the improvements thereon situate in the area bounded by 46th Street, Market Street, Haverford Avenue, and 48th Street, known as 4601 Market Street, under certain terms and conditions,\" to include an Economic Opportunity Plan, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Bill No. 130946 (approved March 12, 2014) is hereby amended by attaching as an exhibit to the Bill the Economic Opportunity Plan(s) attached hereto as Exhibit A.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "0fd6beaf047b549d76fc5d153ba383920844465c65a329f6cd368d6902b954db"
+}

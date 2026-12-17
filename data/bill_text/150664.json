@@ -1,0 +1,28 @@
+{
+ "file_number": "150664",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2015",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Claridge Street and Faunce Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2456377&GUID=22A36ABD-D565-4029-9486-1ED6153756C4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15066400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4115339&GUID=9EDE2B33-51A5-4702-AC57-CA57626B1D60"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAuthorizing the installation of all-way stop signs at the intersection of Claridge Street and Faunce Street.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\n(a) Claridge Street and Faunce Street.\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0df8d6423c399ebfc24545d510dadb6205ba50696928cc315cb08b8a5498921c"
+}

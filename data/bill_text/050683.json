@@ -1,0 +1,28 @@
+{
+ "file_number": "050683",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2005",
+ "title": "Establishing a parking regulation on Oregon avenue, south side, 12th street to 13th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229511&GUID=884DD8C3-A753-404D-B9A1-40A53ABEB781&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05068300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194175&GUID=D1D3D05A-BC5A-4ABE-AA8C-4435C345E16A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Oregon avenue, south side, 12th street to 13th street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n7:00 A.M. to 11:00 P.M.\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nOregon avenue, south side, 12th street to 13th street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e2625ff957dc8afbbabfd96ba906c79c91d95b16265b43d555d13f3f412c1922"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "040564",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2004",
+ "title": "Requiring the Philadelphia Gas Works to include with all monthly billing statements to customers information regarding the portion of the customer's bill attributable to the cost of service provided or to be provided to other customers for which the company has determined it cannot or will not be able to collect payment.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228290&GUID=C1756090-2EB2-4E11-BEAD-05CE177202F8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04056400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195236&GUID=4D43AFCF-D3F3-47D5-AACC-98AFE15390D7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRequiring the Philadelphia Gas Works to include with all monthly billing statements to customers information regarding the portion of the customer's bill attributable to the cost of service provided or to be provided to other customers for which the company has determined it cannot or will not be able to collect payment.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The Philadelphia Gas Works shall include with all monthly billing statements to customers information regarding the portion of the customer's bill attributable to the cost of service provided or to be provided to other customers for which the company has determined it cannot or will not be able to collect payment.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "527eca37a3158d545fa4ebce35afdb8eae7b23b4a4acd6d43ca47cb82cf285b7"
+}

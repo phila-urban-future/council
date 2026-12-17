@@ -1,0 +1,33 @@
+{
+ "file_number": "000184",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/8/2001",
+ "title": "Amending Section 9-103 of The Philadelphia Code, entitled \"Enforcement and Appeals,\" by providing that appeals to the Board of License and Inspection Review shall not stay proceedings in furtherance of the action appealed from, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224621&GUID=7C956F0F-0672-4FF6-BA32-06C8B5F1F023&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00018401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198229&GUID=39A50C00-E81A-4C72-A2D9-D48BBB2144DF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-103"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-103 of The Philadelphia Code, entitled Enforcement and Appeals, by providing that appeals to the Board of License and Inspection Review shall not stay proceedings in furtherance of the action appealed from, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-103 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\n§9-103. Enforcement and Appeals.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) [Except as otherwise provided, compliance] {+Compliance+} with an order shall [not] be required while an appeal is pending before the Board of License and Inspection Review or before a Court{+, except that the Board of License and Inspection Review, upon application of the appellant, shall have the power to issue a stay upon a showing of good cause and likelihood of success on the merits of the appeal+}.\n\r\n\n\r\n\n[(4) When an order requiring immediate action is issued, the person to whom it is directed shall comply immediately even though an appeal is pending before the Board of License and Inspection Review or any Court. The Board shall give priority to appeals from order requiring immediate action.]\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted\n\r\n\n{+Italics+} indicate new matter added\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9780db40b0af487c54f6db568debe3b90282eeb2cdab8271ba7bde2cdae34a87"
+}

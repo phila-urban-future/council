@@ -1,0 +1,33 @@
+{
+ "file_number": "050136",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-204 of The Philadelphia Code by providing that all permitted vendor locations on both sides of Twelfth Street between Arch Street and Chestnut Street shall be assigned only to vendors licensed to sell prepared food, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228964&GUID=C5680928-A1AD-4E7A-8691-E0A31E8785F8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 05013601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193560&GUID=F06EDA32-2463-4FB8-B323-D4A03FC740EA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-204 of The Philadelphia Code by providing that all permitted vendor locations on both sides of Twelfth Street between Arch Street and Chestnut Street shall be assigned only to vendors licensed to sell prepared food, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-204 of The Philadelphia Code, relating to Sidewalk Vendors in Center City is amended to read as follows:\n\r\n\n\r\n\n§9-204. Sidewalk Vendors in Center City.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Vending Locations.\n\r\n\n\r\n\n(a) The following vendor locations are hereby designated as locations from which vending shall be permitted, provided Council shall not ever designate more that 300 such locations in all of Center City:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n12th\n\r\n\nMarket\n\r\n\nChestnut\n\r\n\nEast\n\r\n\n3{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n12th\n\r\n\nMarket\n\r\n\nClover\n\r\n\nWest\n\r\n\n3{+, provided that such locations shall be assigned only to vendors licensed to sell prepared food+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n12th\n\r\n\nClover\n\r\n\nPoint 100'S of Clover\n\r\n\nWest\n\r\n\n1{+, provided that such location shall be assigned only to a vendor licensed to sell prepared food+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\nSECTION 2. This ordinance shall be effective immediately. If any vending location listed in Section 1 is currently assigned to a vendor who is licensed to sell a category of goods other than prepared food, the Department of Licenses and Inspections (Department) shall provide written notice to such vendor that the vendor must cease operations at that location within ten days after such notice is issued. The Department shall reassign such location to a vendor who is licensed to sell prepared food in accordance with the provisions of Section 9-204(8)(d) of The Philadelphia Code.\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c2440a08cc64f35e8aad82e937bd635c0df3c557c7938ab2fafd3af3a6deff32"
+}

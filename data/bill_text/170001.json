@@ -1,0 +1,31 @@
+{
+ "file_number": "170001",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2017",
+ "title": "Establishing parking regulations in the vicinity of: Farragut street and Locust street; Mt. Vernon street and 32nd street; Chancellor street and 51st street; 51st street and Hazel avenue; 36th street and Haverford avenue; Wyalusing avenue and 38th street; Sansom street and 42nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2947954&GUID=B9576116-1672-4FCE-B257-7FB46E542D57&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "0",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17000100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5132727&GUID=A0E9D730-0B68-4B19-BE45-788AEAEE6672"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Farragut street and Locust street; Mt. Vernon street and 32nd street; Chancellor street and 51st street; 51st street and Hazel avenue; 36th street and Haverford avenue; Wyalusing avenue and 38th street; Sansom street and 42nd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 10:00 PM\n\nMonday – Sunday\n\nExcept RPP#2\n\nFarragut street, east side, Locust street to Spruce street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 6:30 PM\n\nMonday – Friday\n\nExcept RPP #3\n\nMt. Vernon street, south side, 32nd street to 31st street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 6:30 PM\n\nMonday – Saturday\n\nExcept RPP#2\n\nChancellor street, south side, 51st street to 52nd street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 6:30 PM\n\nMonday – Friday\n\nExcept RPP #2\n\n51st street, west side, Hazel avenue to Cedar avenue.\n\nSECTION 5. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 7:00 PM\n\nMonday – Friday\n\nExcept RPP #3\n\n36th street, both sides, Haverford avenue to Brandywine street.\n\nSECTION 6. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 6:30 PM\n\nMonday – Sunday\n\nExcept RPP #3\n\nWyalusing avenue, south side, 38th street to 39th street.\n\nSECTION 7. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM – 8:00 PM\n\nMonday – Saturday\n\nExcept RPP #2\n\nSansom street, north side, 42nd street to 43rd street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c24e2fcf3370bbc7298e49f2ee16dd250f9c295b7b2fa2a70a1ac871eb3304ab"
+}

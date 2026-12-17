@@ -1,0 +1,28 @@
+{
+ "file_number": "160403",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Establishing parking regulations in the vicinity of: 13th street and Wharton street and Clymer street and 12th street; 13th street and Bainbridge street and 13th street and Fitzwater street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2711137&GUID=BA968911-CDCE-45B7-9E6C-D2723DF268C7&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16040300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4549543&GUID=A13B2737-1181-40EF-A500-AAF951CCEC6B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: 13th street and Wharton street and Clymer street and 12th street; 13th street and Bainbridge street and 13th street and Fitzwater street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\n13th street, north side, Wharton street to Federal street.\n\nTwo Hour Parking\n\n6:00 AM – Midnight\n\nMonday – Sunday\n\nExcept RPP# 23\n\nSECTION 2. The following parking regulation is hereby established:\n\nClymer street, north side, 12th street to Fawn street.\n\nTwo Hour Parking\n\n8:00 AM – 8:00 PM\n\nMonday – Sunday\n\nExcept RPP# 22\n\nSECTION 3. The following parking regulation is hereby established:\n\n13th street, west side, Bainbridge street to Fitzwater street.\n\nTwo Hour Parking\n\n8:00 AM – 10:00 PM\n\nMonday – Friday\n\nExcept RPP# 22\n\nSECTION 4. The following parking regulation is hereby established:\n\n13th street, east side, Fitzwater street to Kenilworth street.\n\nTwo Hour Parking\n\n8:00 AM – 10:00 PM\n\nMonday – Friday\n\nExcept RPP# 22\n\nEnd",
+ "certified_version": "",
+ "sha256": "3814800a0b314046ac21df5621d126d47c9737c6aa900ee105084a1802c40e03"
+}

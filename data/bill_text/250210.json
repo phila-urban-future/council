@@ -1,0 +1,36 @@
+{
+ "file_number": "250210",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Section 10-1001 of The Philadelphia Code, entitled \"Fees of Commissioner of Records,\" to increase the portion of fees for the recording of deeds and mortgages and related documents to be used for Housing Trust Fund purposes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7261137&GUID=614DA859-31CC-4305-AE0C-E171118F88AD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25021000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13938863&GUID=B4CBF23C-CE05-4232-B558-E628687DD76B"
+  },
+  {
+   "name": "CertifiedCopy25021000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14295300&GUID=AF857D90-5FA6-4D77-A1C6-10ED61445253"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-1001"
+ ],
+ "sections_cited": [
+  "2-202"
+ ],
+ "n_additions": 13,
+ "n_deletions": 12,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 10-1001 of The Philadelphia Code, entitled \"Fees of Commissioner of Records,\" to increase the portion of fees for the recording of deeds and mortgages and related documents to be used for Housing Trust Fund purposes, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 10-1001 of The Philadelphia Code is amended to read as follows:\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY\n\n* * *\n\nCHAPTER 10-1000. FEES\n\n* * *\n\n§ 10-1001. Fees of Commissioner of Records.\n\n(1) Unless otherwise specified by law, the fees to be charged and collected by the Commissioner of Records shall be as follows:\n\n(a) For recording deeds, two hundred [seventeen] {+twenty+} dollars [($217)] {+($220)+} to be allocated as follows: one hundred ten dollars ($110) to be placed in the General Fund; and one hundred [seven] {+ten+} dollars [($107)] {+($110)+} to be placed in the Housing Trust Fund to be used for the purposes specified in Chapter 21-1600 of this Code; for deeds subject to additional fees under Section 2-202, additional fees in an amount determined by regulation of the Department of Records to cover the additional costs incurred by the City in investigating, processing, and administering the recordation of such deeds. Upon presentation of such proof as the Commissioner of Records may require, the fees imposed pursuant to this subsection (1)(a) shall be waived for recording any deed that transfers title from a deceased spouse or life partner, or the estate thereof, to the surviving spouse or life partner; or for recording any deed that confirms title in a surviving spouse or life partner. For those who present documentation that a recorded deed was fraudulent, recording fees for corrective deeds shall be waived; required documentation shall be determined by the Commissioner of Records.\n\n(b) For recording mortgages, one hundred [eighty-seven] {+ninety+} dollars [($187)] {+($190)+} to be allocated as follows: ninety-five dollars ($95) to be placed in the General Fund; and [ninety-two] {+ninety-five+} dollars [($92)] {+($95)+} to be placed in the Housing Trust Fund to be used for the purposes specified in Chapter 21-1600 of this Code.\n\n(c) For recording mortgage satisfaction pieces and the release and assignment of mortgages, one hundred [eighty-five] {+eighty-eight+} dollars [($185)] {+($188)+} to be allocated as follows: ninety-four dollars ($94) to be placed in the General Fund; and [ninety-one] {+ninety-four+} dollars [($91)] {+($94)+} to be placed in the Housing Trust Fund, to be used for the purposes specified in Chapter 21-1600 of this Code.\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "5a739a32911d07d8b50303c642900c2af8a826235ba5602703c499d52d7b9c54"
+}

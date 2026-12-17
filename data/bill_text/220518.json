@@ -1,0 +1,34 @@
+{
+ "file_number": "220518",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Amending Chapter 12-3000 of The Philadelphia Code, entitled “Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations,” by authorizing the installation of red light enforcement systems at the intersection of 58th Street and Baltimore Avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663704&GUID=7E1D8345-4E2E-4EED-87B6-8B08FEEEF257&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22051800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10925113&GUID=A2CC372E-C6AD-4D98-B46E-7606AE940716"
+  },
+  {
+   "name": "CertifiedCopy22051800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11267108&GUID=1C75BC68-1053-46A5-ACE9-05B61A54041D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3005"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-3000 of The Philadelphia Code, entitled “Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations,” by authorizing the installation of red light enforcement systems at the intersection of 58th Street and Baltimore Avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-3000 of the Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 12-3000. USE OF AN AUTOMATED RED LIGHT ENFORCEMENT SYSTEM TO PREVENT RED LIGHT VIOLATIONS\n\n* * *\n\n§12-3005. Intersections At Which This Chapter Applies.\n\n(1) Automated red light enforcement systems that are approved by the Pennsylvania Department of Transportation may be used to enforce this Chapter only at the following intersections, and as this list may be amended from time to time by ordinance, subject to the designation of such intersections by agreement of the System Administrator and the Pennsylvania Secretary of Transportation:\n\n* * *\n\n{+(w) 58th & Baltimore Avenue+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n_________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "5f39b8a9435e731a33975cc35780b1a36ea9dc53f4a91b39173db7a3c9e12d54"
+}

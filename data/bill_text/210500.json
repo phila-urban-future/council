@@ -1,0 +1,39 @@
+{
+ "file_number": "210500",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/24/2021",
+ "title": "Amending Section 13-101 of The Philadelphia Code, entitled “Fixing and Regulating Rates and Charges,” to extend the prevailing wage provisions of the Code that apply in connection with the receipt of charity water rates and make technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4967758&GUID=26FAB18F-5481-4479-987F-26413ACFB604&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 21050001, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9474384&GUID=5395BCEC-A008-473D-A192-D4A69B843059"
+  },
+  {
+   "name": "CertifiedCopy21050001",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9675927&GUID=84A1B4C6-690C-4A2F-96E7-AA9D1E32DC5E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "13-101"
+ ],
+ "sections_cited": [
+  "17-107"
+ ],
+ "n_additions": 11,
+ "n_deletions": 8,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 13-101 of The Philadelphia Code, entitled “Fixing and Regulating Rates and Charges,” to extend the prevailing wage provisions of the Code that apply in connection with the receipt of charity water rates and make technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 13-101 of the Philadelphia Code is hereby amended to read as follows:\n\nTITLE 13. WATER AND SEWER\n\nCHAPTER 13-100. WATER, SEWER AND STORM WATER RATES\n\n§ 13-101. Fixing and Regulating Rates and Charges.\n\n* * *\n\n(4) Standards for Rates and Charges.\n\n* * *\n\n(e) Special rates and charges, to be designated as “charity water rates and charges”, shall be established for public and private schools, institutions of purely public charity, and places used for actual religious worship.\n\n(.1) {+Entities receiving “charity water rates and charges” pursuant to this subsection (e) shall be subject to the prevailing wage requirements of Section 17-107 applicable to properties that benefit from financial assistance.+} Upon [determination by the Labor Standards Unit (as established by Section 17-107 (“Contractors: Labor-Management Relationships of a] {+finding a covered entity is in+} violation of the requirements of [subsection 17-107(12) (“Recipients of Financial Assistance”) applicable to properties that benefit from financial assistance in connection with the receipt of charity water rates and charges, including the prevailing wage requirements and the bond posting conditions,] {+Section 17-107,+} the {+Labor Standards+} Unit {+or a court of competent jurisdiction+} [may] {+shall order such remedies as set forth in that Section, including 17-107(8)(b)-(d), 17-107(9),17-107(12)(c), and 17-107(14)(d), including back pay, reinstatement, compliance with the Section, and posting of a bond, and may order as additional remedies:+} [as a remedy for such violation:\n\n(.a) payment of appropriate back wages and benefits;\n\n(.b) compliance with the relevant wage and benefit standards;]\n\n{+(.a)+} [(.c)] termination of the receipt of charity water rates and charges until compliance; {+and+}\n\n[(.d) posting of a bond required under subsection 17-107(12)(c)(.2);]\n\n{+(.b)+} [(.e)] such other [remedy] {+remedies+} as may be appropriate in the circumstances.\n\n(.2) Determinations and orders {+of the Labor Standards Unit+} shall be subject to appeal before the Board of Labor Standards pursuant to the standards and procedures set forth in Code Section 17-107 (“Contractors: Labor-Management Relations”).\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "c0d9f6e8d05eb5ac442c86480431aa1e04debac0e8d175518cf154f269fd1b59"
+}

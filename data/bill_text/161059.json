@@ -1,0 +1,32 @@
+{
+ "file_number": "161059",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 16-900 of The Philadelphia Code, entitled \"Philadelphia Workforce Housing Opportunity Zones,\" by modifying the definitions; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2898505&GUID=7F292ADE-7039-4A84-8045-CC875B23B490&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16105900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4820956&GUID=2DEBB17C-CE7B-4833-9EF8-F46F39904583"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-901",
+  "16-902",
+  "16-903"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 3,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 16-900 of The Philadelphia Code, entitled “Philadelphia Workforce Housing Opportunity Zones,” by modifying the definitions; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 16-900 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 16-900. PHILADELPHIA WORKFORCE HOUSING OPPORTUNITY ZONES.\n\n§ 16-901. Definitions.\n\n(1) In this Chapter the following definitions shall apply:\n\n(a) Affordable Workforce [Homeownership] Housing. {+Homeownership and Rental+} [H]{+h+}ousing affordable to households whose income is between 80% and 120% of Area Median Income as established by the U.S. Department of Housing and Urban Development.\n\n§ 16-902. Designation of Zones.\n\n(1) The areas of the City generally known as follows shall be designated as Philadelphia Affordable Workforce Housing Opportunity Zones:\n\n(a) Reserved.\n\n§ 16-903. Authorization to Dispose of Publicly-Owned Property for Nominal Consideration.\n\n(1) Publicly owned properties in designated Philadelphia Affordable Workforce Housing Opportunity Zones shall be available for disposition for nominal consideration for the development of Affordable Workforce [Homeownership] Housing as defined in § 16-901(a), upon approval by ordinance.\n\nSECTION 2. This ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "707e8058e60627a8cd0bdb987cd88e0bcb18923137cfe842243a096efff11616"
+}

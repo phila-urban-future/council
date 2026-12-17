@@ -1,0 +1,32 @@
+{
+ "file_number": "110613",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/27/2011",
+ "title": "Amending Bill No. 110135 (approved June 24, 2011), entitled \"An Ordinance to adopt a Capital Program for the six Fiscal Years 2012-2017 inclusive,\" by adding and revising certain projects, amounts and sources, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235650&GUID=5828BD92-EDC4-4B77-8125-1BA9BF5C08C0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "110613 - amend9.11ExA.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202177&GUID=281A2774-C3E7-4750-92DE-C01050FA0212"
+  },
+  {
+   "name": "CertifiedCopy11061300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202289&GUID=29D14B64-2261-44EB-8323-B38B3CDE9CAE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 5,
+ "italic_runs": 2,
+ "strike_runs": 5,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: NENKF P+ Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: New York;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Bill No. 110135 (approved June 24, 2011), entitled An Ordinance to adopt a Capital Program for the six Fiscal Years 2012-2017 inclusive, by adding and revising certain projects, amounts and sources, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 1 of Bill No. 110135 (approved June 24, 2011), is hereby amended to read as follows (matter to be added is in bold; matter to be deleted is in [-strikeout-]):\n\r\n\n\r\n\nSECTION 1. A Capital Program for the six Fiscal Years 2012 to 2017, inclusive, totaling [-eight-] nine billion [-nine-hundred eighty-three-] six million nine-hundred eighty-three thousand ([-8,983,983,000-] 9,006,983,000) dollars in estimated costs, is hereby adopted as set forth in the attached Exhibit A.\n\r\n\n\r\n\nSECTION 2. Exhibit A of Bill No. 110135 (approved June 24, 2011) is amended to read as follows (matter added by amendment is in bold; matter deleted by amendment is in [-strikeout-]; matter not shown is not being amended):\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "93fbc16be10509f9d1998da5fe20fc2ab51ecc17e240d617504e5fb19cf68662"
+}

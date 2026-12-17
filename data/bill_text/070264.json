@@ -1,0 +1,32 @@
+{
+ "file_number": "070264",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1624 of The Philadelphia Code, entitled \"North Delaware Avenue Area Special District Controls,\" by changing the title and expanding the boundaries to include the area bounded generally by Oregon Avenue, Front Street, the Delaware River and Spring Garden Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231320&GUID=2281E7D7-CFF8-4757-9A39-83593C03D00E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 07026400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196108&GUID=EC7C8657-29E6-4544-989F-BFEEC2F09DF7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1624"
+ ],
+ "sections_cited": [
+  "14-1610"
+ ],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-1624 of The Philadelphia Code, entitled North Delaware Avenue Area Special District Controls, by changing the title and expanding the boundaries to include the area bounded generally by Oregon Avenue, Front Street, the Delaware River and Spring Garden Street, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-1610 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-1624. [North] Delaware Avenue Area Special District Controls.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) District Boundaries. For the purposes of this Section, the [North] Delaware Avenue Area Special District Controls shall apply to{+:+}\n\r\n\n\r\n\n{+(a) the area bounded by the north street line of Oregon Avenue on the south, the east street line of Front Street on the west, the west bank of the Delaware River on the east, and the south street line of Spring Garden on the north; and+}\n\r\n\n\r\n\n{+(b)+} the area bounded by the north street line of Spring Garden street on the south, the west bank of the Delaware River on the east, the south street line of Lehigh avenue on the north and the east street line of Frankford avenue, the north street line of Girard avenue and the east street line of 5th street on the west.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "283ff6d3e5979efd955ec8cc37118faa277acb65ed9ce1c06a1ca9834c080191"
+}

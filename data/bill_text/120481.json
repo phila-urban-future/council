@@ -1,0 +1,28 @@
+{
+ "file_number": "120481",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Naming and designating the juvenile detention facility located at 91 North 48th Street \"The Philadelphia Juvenile Justice Services Center.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236457&GUID=5AC3EFE4-7A42-4ADA-A904-D433C544C254&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12048100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202841&GUID=AC93952B-F14D-4BE5-984A-4B49E8983287"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nNaming and designating the juvenile detention facility located at 91 North 48th Street The Philadelphia Juvenile Justice Services Center.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The juvenile detention facility located at 91 North 48th Street is hereby named and designated The Philadelphia Juvenile Justice Services Center.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "18cddff0b9865ce9ce711aa97d49cff318f6ced47bececb4bd981457bd959c7c"
+}

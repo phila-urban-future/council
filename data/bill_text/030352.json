@@ -1,0 +1,30 @@
+{
+ "file_number": "030352",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2003",
+ "title": "Authorizing the revision of lines and grades on a portion of City Plan Nos. 307 and 308 by relocating certain portions of the curb lines of Chestnut street from Independence Mall East to Eighteenth street, the intersection of Fifteenth street and South Penn Square, the intersection of Fifteenth street and John F. Kennedy boulevard, the intersection of Juniper street and Commerce street and certain portions of the curb lines of Market street from Front street to Independence Mall East.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227209&GUID=82BE9C5C-061D-4F9E-9408-7A88BD792982&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03035200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199018&GUID=289D8848-75F1-44E7-B43A-B7E1FF7748E2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-404"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the revision of lines and grades on a portion of City Plan Nos. 307 and 308 by relocating certain portions of the curb lines of Chestnut street from Independence Mall East to Eighteenth street, the intersection of Fifteenth street and South Penn Square, the intersection of Fifteenth street and John F. Kennedy boulevard, the intersection of Juniper street and Commerce street and certain portions of the curb lines of Market street from Front street to Independence Mall East.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-404 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is authorized to revise the lines and grades on portions of City Plan Nos. 307 and 308 by:\n\r\n\n\r\n\n(a) Relocating certain portions of the curb lines of Chestnut street from Independence Mall East to Eighteenth street to conform to as-built conditions.\n\r\n\n\r\n\n(b) Relocating a portion of the southerly curb line of South Penn Square at Fifteenth street to conform to as-built conditions.\n\r\n\n\r\n\n(c) Relocating a portion of the northerly curb line of John F. Kennedy boulevard at Fifteenth street to conform to as-built conditions.\n\r\n\n\r\n\n(d) Relocating a portion of the easterly curb line of Juniper street at Commerce street to conform to as-built conditions.\n\r\n\n\r\n\n(e) Relocating certain portions of the curb lines of Market street from Front street to Independence Mall East to conform to as-built conditions.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "01bb8b3e43855317d85b014426e9e28e0581a1766d0bca2532d9f1fedcd5fdbd"
+}

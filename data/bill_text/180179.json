@@ -1,0 +1,30 @@
+{
+ "file_number": "180179",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by exempting sidewalk sales by owners and tenants of properties on both sides of Twenty-second street, between Lehigh avenue and Allegheny avenue, and by permitting such activity under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3359756&GUID=A8EC1621-DA78-4C75-B1F2-2B9F9607974D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18017900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6236222&GUID=28B34816-DEFA-43AB-8DE3-BDFD888B42CC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by exempting sidewalk sales by owners and tenants of properties on both sides of Twenty-second street, between Lehigh avenue and Allegheny avenue, and by permitting such activity under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§9-205. Sidewalk Sales.\n\n* * *\n\n(2) Exemptions. The provisions of this Section shall not apply to:\n\n* * *\n\n(e) Subsection (d) shall apply to owners and tenants of properties at the following locations:\n\n* * *\n\n{+(.3) Both sides of Twenty-second street between Lehigh avenue and Allegheny avenue.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "9e68ca281be3503a22b05e3ed228a87a4cb9dd4e8bf2ab8f85b427f92e0f7275"
+}

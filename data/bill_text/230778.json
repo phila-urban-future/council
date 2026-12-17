@@ -1,0 +1,34 @@
+{
+ "file_number": "230778",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2023",
+ "title": "To approve amendments to the University of Pennsylvania Master Plan in the area bounded by Chestnut Street, 33rd Street, Walnut Street, and 34th Street, related to the Student Performing Arts Center (SPAC).",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6401093&GUID=A5C13863-69D7-492F-89C1-1F8EC9F94284&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L230778 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12413828&GUID=5F558CCD-D460-43F5-B8DF-6473096B1DC1"
+  },
+  {
+   "name": "CertifiedCopy23077800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12561973&GUID=BA82BFD0-4C54-476F-9FD2-B13456F16349"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-304"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo approve amendments to the University of Pennsylvania Master Plan in the area bounded by Chestnut Street, 33rd Street, Walnut Street, and 34th Street, related to the Student Performing Arts Center (SPAC).\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-304(4) of the Philadelphia Code, the University of Pennsylvania Master Plan is hereby amended, as set forth in attached Exhibit “A” Master Plan dated August 25, 2023 along with Exhibit “B” Master Plan Zoning Calculation Chart, dated August 29, 2023, which is on file with the Chief Clerk’s Office, and a copy of which is attached hereto for reference.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "b7b7b6c9913334b9af71ae9ac633ae765efc9be04eee87ea70f974531daaa867"
+}

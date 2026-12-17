@@ -1,0 +1,28 @@
+{
+ "file_number": "010275",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "12/31/2003",
+ "title": "Establishing a parking regulation on Hilton street, both sides, from Twelfth street to Germantown avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225530&GUID=09C26877-2AEC-4E91-B1B4-F257B480778D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01027500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199227&GUID=7183E65B-376B-434C-8066-5C671808CA71"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Hilton street, both sides, from Twelfth street to Germantown avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM TO 8:00PM\n\r\n\n(Except Sunday)\n\r\n\n\r\n\nHilton street, both sides, from Twelfth street to Germantown avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "560a5bec36af5488177e91e65ff13b20ab3a4f8f041adc6d046ae439e5685f4b"
+}

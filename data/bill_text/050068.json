@@ -1,0 +1,35 @@
+{
+ "file_number": "050068",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" by enacting a new Chapter 12-700, entitled \"Prohibition Against Motor Vehicle Cruising,\" to prohibit motor vehicle cruising in an area bounded by Lombard Street on the north, Front Street on the east, Bainbridge Street on the south, and Eleventh Street on the west and in an area bounded by Chestnut Street on the north, Twelfth Street on the east, Spruce Street on the south and Thirteenth Street on the west; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228896&GUID=2D11B304-9F8C-4D2A-A4A1-F4ECA41456AF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05006800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193557&GUID=23C8ADD7-D6C5-41D4-8011-F144DBB407CF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-701",
+  "12-702",
+  "12-703",
+  "12-704",
+  "12-705",
+  "12-706"
+ ],
+ "sections_cited": [],
+ "n_additions": 30,
+ "n_deletions": 0,
+ "italic_runs": 40,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by enacting a new Chapter 12-700, entitled “Prohibition Against Motor Vehicle Cruising,” to prohibit motor vehicle cruising in an area bounded by Lombard Street on the north, Front Street on the east, Bainbridge Street on the south, and Eleventh Street on the west and in an area bounded by Chestnut Street on the north, Twelfth Street on the east, Spruce Street on the south and Thirteenth Street on the west; all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE.\n\n* * *\n\n{+CHAPTER 12-700. PROHIBITION AGAINST MOTOR VEHICLE CRUISING.+}\n\n{+§12-701. Definitions.+}\n\n{+For the purpose of this Chapter, the following definitions shall apply:+}\n\n{+(a) “The person having control and/or ownership of a motor vehicle” means either: the owner of the vehicle as stated on the vehicle registration, if present in the vehicle at any time the vehicle passes a traffic control point, regardless of whether such owner was driving the vehicle; or, if the owner is not present in the vehicle, the person operating the vehicle at any time when the vehicle passes a traffic control point.+}\n\n{+(b) \"Cruising\" means driving or riding in a motor vehicle on a street, past a traffic control point as established by the Police Department, more than twice in any two hour period, between the hours of 7:00 p.m. and 3:30 a.m.+}\n\n{+(c) \"Designated area\" means one of the following areas:+}\n\n{+(1) the area bounded by, and including, Lombard Street on the north, Front Street on the east, Bainbridge Street on the south, and Eleventh Street on the west.+}\n\n{+(2) the area bounded by, and including, Chestnut Street on the north, Twelfth Street on the east, Spruce Street on the south and Thirteenth Street on the west.+}\n\n{+(d) \"Traffic control point\" means a clearly identified reference point on a street in a designated area.+}\n\n{+§12-702. Cruising Prohibited.+}\n\n{+No person shall engage in cruising in a designated area. For purposes of this Chapter, the person having control and/or ownership of a motor vehicle shall be considered the person cruising.+}\n\n{+§12-703. Exclusions.+}\n\n{+The prohibition on cruising set forth in Section 12-702 shall not apply to:+}\n\n{+(a) any municipal, emergency, police, fire, ambulance or other governmental vehicle when operated in an official capacity;+}\n\n{+(b) any duly licensed public transportation vehicle;+}\n\n{+(c) any vehicle normally utilized for business and/or commercial purposes when operated for such business or commercial use;+}\n\n{+(d) any vehicle being operated as part of a bona fide neighborhood town watch patrol;+}\n\n{+(e) for the designated area defined in Section 12-701(c)(1), any vehicle bearing a valid residential parking permit for Districts 4, 7 or 22.+}\n\n{+(f) for the designated area defined in Section 12-701(c)(2), any vehicle bearing a valid residential parking permit for District 4.+}\n\n{+§12-704. Street Markings.+}\n\n{+The streets located within a designated area shall be clearly marked with permanent fixed signs advising the public that the designated area is subject to regulation under the Philadelphia Anti-Cruising Ordinance, sufficient to satisfy the requirements of Section 6109(c) of the Pennsylvania Vehicle Code.+}\n\n{+§12-705. Warning Notices.+}\n\n{+Any person who violates Section 12-702 shall be issued a written warning notice. The warning notice shall state that each successive trip past a traffic control point in violation of this Chapter, after receipt of this warning, shall constitute a separate violation of this Chapter, and no additional notice shall be required prior to issuance of any citation.+}\n\n{+§12-706. Penalty.+}\n\n{+Any person who violates the provisions of this Chapter shall be subject to the following penalties:+}\n\n{+(a) For the first offense, a fine of one hundred ($100) dollars;+}\n\n{+(b) For a second offense occurring within one year of a prior violation of this Chapter, a fine of two hundred ($200) dollars;+}\n\n{+(c) For a third or any subsequent offense occurring within one year of two or more prior violations, a fine of three hundred ($300) dollars.+}\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "8c22927ff73d7a7cd47e15180d488d973a14d837420869e2d21387f76790d676"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "040874",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1627 of The Philadelphia Code, entitled \"Gambling Establishments,\" which provides that licensed gambling establishments are not a permitted use unless specifically approved by ordinance, by lifting the three year \"sunset\" clause so as to make the provisions of Section 14-1627 apply permanently within the Penn's Landing area, defined as the area bounded by Columbus Boulevard, the Delaware River, Washington Street and Spring Garden Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228600&GUID=5D57A2DC-0B14-49D2-BF3B-67105D4E37F9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04087400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194965&GUID=342F7975-8A68-4CA7-8F60-A14011428C2B"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1627"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-1627 of The Philadelphia Code, entitled Gambling Establishments, which provides that licensed gambling establishments are not a permitted use unless specifically approved by ordinance, by lifting the three year sunset clause so as to make the provisions of Section 14-1627 apply permanently within the Penn's Landing area, defined as the area bounded by Columbus Boulevard, the Delaware River, Washington Street and Spring Garden Street, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 14-1627 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§14-1627. Gambling Establishments.\n\r\n\n\r\n\n(1) The conducting of licensed gambling operations, other than those licensed under the Local Option Small Games of Chance Act (10 P.S. §311 et seq.), shall not be a permitted use in any zoning district within the City, unless such use is expressly permitted by ordinance.\n\r\n\n\r\n\n(2) No variance shall be granted from this Section except where the denial of a variance would effect an unconstitutional taking.\n\r\n\n\r\n\n(3) The provisions of this Section shall expire three years after the date this Section became law{+, except with respect to the following areas, in which the provisions of this Section shall be permanent:+}\n\r\n\n\r\n\n{+(a) Penn's Landing, defined as the area bounded by Columbus Boulevard, the Delaware River, Washington Street and Spring Garden Street+}.\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e9f5e1ec384caf6bcdff7933eed38146a53fce30e76e5645c454e319cb302606"
+}

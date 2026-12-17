@@ -1,0 +1,32 @@
+{
+ "file_number": "150406",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City, to purchase from 7777 Philadelphia PA Loan Associates, LLC, a certain tract of land together with the improvements thereon, commonly known as 7777-R State Road, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2272862&GUID=4B662966-7CAC-4731-955F-759826A56E24&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "150406 Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3725796&GUID=7789F7A0-21A3-4E3C-AB62-8C900945F02A"
+  },
+  {
+   "name": "Bill No. 15040600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3741826&GUID=943C3F38-AA9E-49A9-B2FA-BD848B1E3988"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City, to purchase from 7777 Philadelphia PA Loan Associates, LLC, a certain tract of land together with the improvements thereon, commonly known as 7777-R State Road, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to purchase from 7777 Philadelphia Loan Associates, LLC, an approximately 58-acre tract of land together with the improvements thereon, commonly known as 7777-R State Road, and as more particularly described in Exhibit A hereto, for consideration not to exceed Seven Million Two Hundred Sixty Five Thousand Two Hundred Ninety-Nine Dollars ($7,265,299).\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve, prior to execution, all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "fc677e12771541bf1c31ac913054586b7eb55e5b7f0370d466c4c9a4f1c845f1"
+}

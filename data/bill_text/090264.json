@@ -1,0 +1,30 @@
+{
+ "file_number": "090264",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 21-501 of The Philadelphia Code, entitled \"Special Rights, Privileges and Franchises,\" by revising the fee relating to special ordinances and requiring that such fee be paid prior to introduction or adoption of such ordinances, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233450&GUID=B821CA3F-9D0A-435F-A65B-D44A117BD0E3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09026400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197856&GUID=01E39C5A-D324-42FB-A032-6CD893629F24"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "21-501"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 21-501 of The Philadelphia Code, entitled Special Rights, Privileges and Franchises, by revising the fee relating to special ordinances and requiring that such fee be paid prior to introduction or adoption of such ordinances, all under certain terms and conditions.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHIILADELPHIA HEREBY ORDAINS:+}\n\r\n\nSECTION 1. Section 21-501 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 21-501. Special Rights, Privileges and Franchises.\n\r\n\n\r\n\n(1) [Whenever the Council grants to any person any right, privilege or franchise, or otherwise enacts special ordinance at the request of any person, the right, privilege or franchise granted shall not be exercised until that person has paid 200 dollars to the City Treasurer for the costs of the special ordinance and has complied with all the requirements or conditions of the special ordinance.] {+No bill to grant any person a special right, privilege or franchise, including but not limited to any bill authorizing an encroachment onto the public right-of-way or any City Plan change upon private request, but not including zoning change bills, shall be introduced or adopted unless, prior thereto, the Department of Streets shall have certified to the Council that the person for whom such right, privilege or franchise is granted has paid into the Treasury the sum of three hundred dollars ($300).+}\n\r\n\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "115b19425f1c4e926566c0bbdfc6ee2f6b7e1785a7c36a97f2222d1964a7a715"
+}

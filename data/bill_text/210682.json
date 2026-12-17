@@ -1,0 +1,37 @@
+{
+ "file_number": "210682",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/14/2021",
+ "title": "Authorizing the City Treasurer, on behalf of the City, to enter into an amendment to an agreement with Citizens Bank of Pennsylvania for provision of payroll banking services to the City, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5143672&GUID=1F9388EF-E288-4B04-8579-2EF50F87CD9F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 21068201, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9867188&GUID=2C38E375-67F9-4870-A0B4-DC1138603ECF"
+  },
+  {
+   "name": "CertifiedCopy21068201",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9913758&GUID=DB0E5923-632A-42FB-87C6-BF6AA77CBF0C"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "19-201"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the City Treasurer, on behalf of the City, to enter into an amendment to an agreement with Citizens Bank of Pennsylvania for provision of payroll banking services to the City, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Office of the City Treasurer, on behalf of the City, is hereby authorized to enter into an amendment to contract number 2220058 (the “Amendment Agreement”) with Citizens Bank of Pennsylvania (“Citizens Bank”), substantially in the form set forth in Exhibit A, pursuant to which Citizens Bank shall continue to provide payroll banking services to the City, under certain terms and conditions.\n\nSECTION 2. The City Solicitor shall include in said Amendment Agreement such terms and conditions as she may deem necessary to protect the interests of the City.\n\nSECTION 3. In accordance with Section 19-201(8)(c)(.1) of the Philadelphia Code, Citizen Bank’s updated fair lending plan was attached to Bill No. 210508-A.\n\nSECTION 4. The Chief Clerk shall keep on file Exhibit A and shall make it available for inspection by the public during regular office hours.\n\nEXHIBIT A\n\nAMENDMENT AGREEMENT\n\nContract Number 2220058-01 City of Philadelphia\n\nOriginal Contract Number 2220058 City Treasurer’s Office\n\nSTANDARD AMENDMENT AGREEMENT\n\nTHIS STANDARD AMENDMENT AGREEMENT (“Amendment Agreement”) is made as of and effective the day of , 20 (the “Effective Date”) by and between The City of Philadelphia (the “City”), by and through its City Treasurer’s Office (“Department”), and Citizens Bank National Association (“Provider”).\n\nBACKGROUND\n\nThe City and Provider entered into a certain Contract, Contract Number 2220058, dated , 20 , for an Initial Term from July 1, 2021 through December 31, 2021, which Contract includes the General Provisions, the Provider Agreement and any and all exhibits and attachments thereto (collectively, the “Base Contract”), wherein Provider agreed to render various Services to the City in accordance therewith; and\n\nThe City and Provider have agreed to amend certain terms and conditions of the Base Contract, as set forth herein.\n\nIn consideration of the mutual obligations set forth herein, and each intending to be legally bound, the City and Provider covenant and agree as of the Effective Date as follows:\n\nARTICLE I: AMENDMENTS TO THE CONTRACT\n\nWith the exception of the following amendments set forth in this Amendment Agreement, and subject to councilmanic appropriation of funds, the terms and conditions of the Base Contract shall be and remain in full force and effect:\n\n1.1 Definitions.\n\na. Capitalized terms not otherwise defined herein shall have the meanings set forth in the Base Contract\n\n1.2 Term.\n\nThe Base Contract is amended to add an Additional Term, commencing January 1, 2022 and expiring on June 30, 2022.\n\n1.3 Electronic Signatures. The Parties agree to conduct this transaction electronically, including the execution of this Amendment Agreement using the means of electronic signature provided below.\n\nIN WITNESS OF THEIR AGREEMENT TO THE PROVISIONS ABOVE, the Parties have caused this Amendment Agreement to be executed and delivered by their respective duly authorized officers as of the first date in the preamble of this Provider Agreement.\n\nAPPROVED AS TO FORM\n\nTHE CITY OF PHILADELPHIA\n\nDIANA P. CORTES, CITY SOLICITOR\n\nThrough: City Treasurer’s Office\n\nPer:\\a-s\\\n\nBy:\\d-s\\\n\nName:\\a-n\\\n\nName:\\d-n\\\n\nTitle:\\a-t\\\n\nTitle:\\d-t\\\n\nCITIZENS BANK NATIONAL ASSOCIATION\n\nBy:\\s1\\\n\nName:\\s1-n\\\n\nTitle:\\s1-t\\\n\nATTEST\n\nBy:\\s2\\\n\nName:\\s2-n\\\n\nTitle:\\s2-t\\\n\nEnd",
+ "certified_version": "1",
+ "sha256": "b04fdac1a15472832b3655855d04fcf12e06e17fcaf7130a84c8338e9a5b96b5"
+}

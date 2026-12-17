@@ -1,0 +1,37 @@
+{
+ "file_number": "190004",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/14/2019",
+ "title": "Amending Chapter 19-2900 of Title 19 of The Philadelphia Code, entitled “Senior Citizen Low Income Special Tax Provisions,” by extending the deadline for low-income seniors to apply for a refund or forgiveness of Real Estate Taxes.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3847145&GUID=912DE30B-F7D3-4EE3-A971-5D6832E77472&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 19000401, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7021410&GUID=E04DA11C-C268-49EB-8319-BCB268CB7904"
+  },
+  {
+   "name": "CertifiedCopy19000401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7072895&GUID=9AE5E374-0E3E-4C05-9BB8-530EAEC54341"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2904"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2900 of Title 19 of The Philadelphia Code, entitled “Senior Citizen Low Income Special Tax Provisions,” by extending the deadline for low-income seniors to apply for a refund or forgiveness of Real Estate Taxes.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-2904 of Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\n§19-2904. Application; Proof of Claim.\n\n(1) Except as otherwise provided in this subsection, an application for real estate tax refund or forgiveness of taxes shall be filed with the Department on or before the thirty-first day of January of the calendar year in which real estate taxes are due and payable{+, provided however, that for calendar year 2019, an application for real estate tax refund or forgiveness of taxes shall be filed with the Department on or before the fifteenth day of March+}. Only one taxpayer for each homestead shall be entitled to the real estate tax refund or forgiveness of taxes. If two or more persons residing at any homestead meet the qualification for a real estate tax refund or forgiveness of taxes they may determine among themselves who shall receive the refund or forgiveness of taxes. If they are unable to agree, the Department shall determine to whom the refund or forgiveness of taxes is to apply.\n\n* * *\n\nSECTION 2. This Ordinance shall be effective upon final enactment.\n\n____________________________\n\nExplanation:\n\n[Brackets] indicates matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "326a25a67867f65286658b33fdcfc654ac4fb763443ab57e4f7b6b9ea1f8a3ef"
+}

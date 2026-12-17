@@ -1,0 +1,33 @@
+{
+ "file_number": "030660",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 13 of The Philadelphia Code, entitled \"Water and Sewer,\" by adding certain standards for Water Department rates and charges by requiring the collection of rates to fund a system of City payment or consumer credits for the cost of work performed to maintain certain water and sewer connections, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227517&GUID=D688374D-7D98-454B-B0AC-B75F5F06F599&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03066000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199502&GUID=4BCBF650-EDB9-4701-9A71-7ADC1388BBF0"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "13-101",
+  "13-201"
+ ],
+ "sections_cited": [
+  "5-801"
+ ],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 18,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 13 of The Philadelphia Code, entitled “Water and Sewer,” by adding certain standards for Water Department rates and charges by requiring the collection of rates to fund a system of City payment or consumer credits for the cost of work performed to maintain certain water and sewer connections, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 13 of The Philadelphia Code is amended to read as follows:\n\nTITLE 13. WATER AND SEWER.\n\nCHAPTER 13-100. WATER RATES.\n\n* * *\n\n§13-101. Standards.\n\n{+*+} {+*+} {+*+}\n\n(2) Standards for Rates and Charges: Pursuant to Section 5-801 of the Charter, the Water Department shall fix and regulate rates and charges for supplying water, without further authorization of Council, in accordance with the following standards:\n\n{+*+} {+*+} {+*+}\n\n{+(g) Rates and charges shall include charges, apportioned among all Philadelphia consumers regardless of need for repair or replacement work, to fund a system of City payment or consumer credits for the cost of necessary work performed to repair and replace Philadelphia consumers' section of service pipe between the connection to the City's water main and the curb line. Nothing in this subsection (g) shall require the City to assume liability for water leaks or the conditions of sidewalks, valve covers or other surface conditions related to the consumer's service pipe.+}\n\n* * *\n\n§13-201.\n\n* * *\n\n(2) Standards for Rates and Charges: Pursuant to Section 5-801 of the Charter, the Water Department shall fix and regulate rates and charges for supplying sewage disposal services, without further authorization of Council, in accordance with the following standards:\n\n* * *\n\n{+(h) Rates and charges shall include charges, apportioned among all Philadelphia consumers regardless of need for repair or replacement work, to fund a system of City payment or consumer credits for the cost of necessary work performed to repair and replace Philadelphia consumers' section of sewer lateral pipe between the connection to the City sewer system and the nearer point to the consumer's property of either:+}\n\n{+(.1) the curb line or;+}\n\n{+(.2) up to and including the trap, provided the trap is located in the public right-of-way.+}\n\n{+Nothing in this subsection (h) shall require the City to assume liability for clogged drains, sewer leaks or conditions of sidewalks, ventcaps or other surface conditions related to the consumer's sewer lateral pipe.+}\n\n* * *\n\n_______________\n\nExplanation:\n\n{+Italics+} indicate new matter added\n\nEnd",
+ "certified_version": "",
+ "sha256": "a7910325b73712f67bd5716af91de824a89d10e2c1d0218a16b9ec1062c69a86"
+}

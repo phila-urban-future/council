@@ -1,0 +1,31 @@
+{
+ "file_number": "020728",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/1/2003",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by adding provisions requiring members of Boards and Commissions of the City of Philadelphia to conduct certain of their deliberations, including deliberations with respect to adjudications pending before the Board or Commission, only at meetings open to the public, with certain exceptions, and under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226744&GUID=93A5299B-6CCA-4526-BAD1-E410E5AD86C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02072800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198869&GUID=49BAE013-C236-40FE-81A5-18175410AF91"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1501",
+  "21-1502"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 20,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 21 of The Philadelphia Code, entitled Miscellaneous, by adding provisions requiring members of Boards and Commissions of the City of Philadelphia to conduct certain of their deliberations, including deliberations with respect to adjudications pending before the Board or Commission, only at meetings open to the public, with certain exceptions, and under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 21 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 21. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 21-1500. BOARDS AND COMMISSIONS - PUBLIC DELIBERATIONS.+}\n\r\n\n\r\n\n{+§21-1501. Definitions.+}\n\r\n\n\r\n\n{+(1) Adjudication. Any final order, decree, decision, determination or ruling by a Board or Commission affecting personal or property rights, privileges, immunities, duties, liabilities or obligations of any or all of the parties to the proceeding in which the adjudication is made.+}\n\r\n\n\r\n\n{+(2) Board or Commission. A Board or Commission created by or pursuant to the provisions of the Philadelphia Home Rule Charter.+}\n\r\n\n\r\n\n{+(3) Deliberations. Discussions between or among members of a Board or Commission held for the purpose of making an Adjudication.+}\n\r\n\n\r\n\n\r\n\n{+§21-1502. Public Deliberation Required.+}\n\r\n\n\r\n\n{+(1) The members of a Board or Commission shall conduct Deliberations only at meetings of the Board or Commission that are open to the public and for which notice has been published in accordance with applicable law.+}\n\r\n\n\r\n\n{+(2) Exception. Members of a Board or Commission may conduct Deliberations at an executive session of the Board or Commission closed to the public only to the least extent necessary to prevent the disclosure of confidential information protected by law, and only if such executive session is conducted in accordance with all requirements of the Sunshine Act, 65 P.S. §701 et seq.+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "82c66d55d886452b3c82b3000146d8b65b9600ca46993b327613f48944a2cdf8"
+}

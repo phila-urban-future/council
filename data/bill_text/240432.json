@@ -1,0 +1,34 @@
+{
+ "file_number": "240432",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Kensington Avenue, Tioga Street, Jasper Street, and Allegheny Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6663190&GUID=06A3DF86-23CC-4BA2-9002-533D1781E757&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L240432 - Map Set, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12919958&GUID=E18ABEC6-2B1A-4D57-AA39-6726B6202F6B"
+  },
+  {
+   "name": "Bill No. 24043200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12956982&GUID=8C397639-393C-43C7-97DA-4F2E66D23093"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Kensington Avenue, Tioga Street, Jasper Street, and Allegheny Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Kensington Avenue, Tioga Street, Jasper Street, and Allegheny Avenue from the existing zoning designations indicated on Maps “A1” and “A2,” set forth below, to the zoning designations indicated on Maps “B1 and “B2,” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "6bcc72d2b13eaef08e437406bd63991fcbada822134c7bd54a83bbcb87afc257"
+}

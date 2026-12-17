@@ -1,0 +1,30 @@
+{
+ "file_number": "080248",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/17/2008",
+ "title": "Authorizing the paving of River Road from the existing northwesterly terminus of Nixon Street to a point approximately ten feet southeast of the Philadelphia-Montgomery County Line.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232461&GUID=A16B83FE-2C11-46CB-ABE9-0CE30CD05E09&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08024800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197208&GUID=0C12F73A-1996-4FCF-9ECA-AEC91DA41DA0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of River Road from the existing northwesterly terminus of Nixon Street to a point approximately ten feet southeast of the Philadelphia-Montgomery County Line.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of River Road from the existing northwesterly terminus of Nixon Street to a point approximately ten feet southeast of the Philadelphia-Montgomery County Line.\n\r\n\n\r\n\nEnd\n\r\n\n1",
+ "certified_version": "",
+ "sha256": "ad78d92eb880c024b93b9f687b5bb8dc00c60be1f0e2b700b67b9c42798492ff"
+}

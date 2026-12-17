@@ -1,0 +1,34 @@
+{
+ "file_number": "210249",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/29/2021",
+ "title": "Amending various chapters of the Philadelphia Code to amend the definitions of certain terms, and provide protections for persons affected by coercive control, including in the context of employment discrimination, employment leave, and housing protections, and making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4891299&GUID=046A3DA1-70CB-41B6-A4DB-CE4B602DC00E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21024901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9402260&GUID=225018BC-0F09-4E3D-830D-BF358A872BF0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3201",
+  "9-4103"
+ ],
+ "sections_cited": [],
+ "n_additions": 16,
+ "n_deletions": 1,
+ "italic_runs": 32,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending various chapters of the Philadelphia Code to amend the definitions of certain terms, and provide protections for persons affected by coercive control, including in the context of employment discrimination, employment leave, and housing protections, and making technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 9-4100 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-4100. PROMOTING HEALTHY FAMILIES AND WORKPLACES\n\n{+* * *+}\n\n§ 9-4103. Definitions.\n\n(1) \"Agency\" means such office as the Mayor shall designate.\n\n(2) \"Domestic abuse\" is abuse as defined in 23 Pa. C.S. [§ 6102(a).] {+§ 6102(a) or domestic violence as defined in Code Section 9-3201.+}\n\n{+* * *+}\n\nSection 2. Chapter 9-3200 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 9-3200. ENTITLEMENT TO LEAVE DUE TO DOMESTIC VIOLENCE,\n\nSEXUAL ASSAULT, OR STALKING\n\n§ 9-3201. Definitions.\n\n(1) \"Domestic violence\" means the occurrence of one or more of the following acts between family or household members, sexual or intimate partners or persons who share biological parenthood:\n\n{+* * *+}\n\n{+(f) “Coercive control” means a pattern of threatening, humiliating, or intimidating actions toward an individual used to punish or frighten the individual, including but not limited to a pattern of behavior that, in effect, takes away the individual’s liberty, freedom, or sense of self, safety, or bodily integrity; including, but not limited to, a pattern of one or more of the following actions:+}\n\n{+(.1) Isolating the victim from support networks;+}\n\n{+(.2) Controlling the victim’s economic and other resources, such as transportation;+}\n\n{+(.3) Closely monitoring the victim’s activities, communications or movements;+}\n\n{+(.4) Repetitively degrading and demeaning of the victim;+}\n\n{+(.5) Threatening to kill or harm the victim or the victim’s children or relatives or pets; or to take steps to separate the victim from the victim’s children and or pets;+}\n\n{+(.6) Threatening to publish or publishing sexualized, false, or embarrassing information, videos, photographs, or other depictions of the victim;+}\n\n{+(.7) Damaging or taking the victim’s property or possessions;+}\n\n{+(.8) Displaying or referring to weapons as a means to intimidate or threaten; or+}\n\n{+(.9) Forcing the victim to engage in unlawful activity.+}\n\n{+* * *+}\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "352fa932531eb2e86926035baecae36cba03033254cc1da729a743a151938029"
+}

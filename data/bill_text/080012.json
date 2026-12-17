@@ -1,0 +1,30 @@
+{
+ "file_number": "080012",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Subcode \"PM\" of Title 4 of The Philadelphia Code, entitled \"The Philadelphia Property Maintenance Code,\" by amending Section PM-102.0, entitled \"Licensing,\" to amend the requirements for identifying a local agent for service of notices and process, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232225&GUID=787878EA-4239-41AF-AEB5-7B233E4AA776&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08001200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196917&GUID=59AD4021-6DFE-46BD-91F5-54CD34AE5C95"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "PM-102"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subcode PM of Title 4 of The Philadelphia Code, entitled The Philadelphia Property Maintenance Code, by amending Section PM-102.0, entitled Licensing, to amend the requirements for identifying a local agent for service of notices and process, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Section PM-102.0 of Subcode PM of Title 4 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\nTITLE 4. THE PHILADELPHIA BUILDING\n\r\n\nCONSTRUCTION AND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE \"PM\"\n\r\n\n(THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION PM-102.0 LICENSING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nPM-102.6.5 Agent: The owner of a multiple-family dwelling, rooming house, dormitory or hotel shall designate a managing agent to receive service of notices, orders, or summonses issued by the Department. To qualify for such designations, an agent shall be a natural person over the age of eighteen years and shall reside within the City or customarily and regularly attend a business office maintained within the City. An owner or corporate principal who meets such qualifications shall be authorized to serve as the managing agent. {+The address provided for purposes of receipt of service shall be either the person's residence or the business office customarily and regularly attended within the City.+} If anyone located in Philadelphia other than the owner collects rent on the owner's behalf that person shall qualify as and be designated as the managing agent.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "28d403d9b96bd33952850b8b8bb29597941d905b50a9c9d81ad947e1064ad5d2"
+}

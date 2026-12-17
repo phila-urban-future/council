@@ -1,0 +1,28 @@
+{
+ "file_number": "210392",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/10/2021",
+ "title": "Establishing parking regulations in the vicinity of: Moore street and S. 6th street; McClellan street and S. 5th street; Mifflin street to S. 6th street; S. 3rd street to McKean street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4928071&GUID=9954F167-1A6F-4F1F-84BD-B1C67E333A49&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy21039200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9536692&GUID=E86EF2AE-00C2-4451-8042-26887AB8D9B7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Moore street and S. 6th street; McClellan street and S. 5th street; Mifflin street to S. 6th street; S. 3rd street to McKean street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 9:00 PM\n\nMonday - Sunday\n\nExcept RPP#34/24\n\nMoore street, both sides, S. 6th street to S. 5th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 34/24\n\nMcClellan street, south side, S. 5th street to S. 6th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 2:00 AM\n\nMonday - Sunday\n\nExcept RPP# 34/24\n\nMifflin street, both sides, S. 6th street to S. 5th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#34\n\nS. 3rd street, both sides, McKean street to Snyder avenue.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7031c1d6a50a30e2d16546d096cefd04ba03862934e9cb11c6a73bd7f789c2f2"
+}

@@ -1,0 +1,39 @@
+{
+ "file_number": "250484-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire fee simple title or a lesser real estate interest in and to all or a portion of the property known as 1822-1830 West Cayuga Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7375691&GUID=4280F053-54F7-4A8E-B493-4CFD970E21C3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25048400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14205742&GUID=F8D1BB7A-8E5D-4C1B-B470-05BBADCCA38A"
+  },
+  {
+   "name": "Bill No. 250484-A01, As Amended on the Floor",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14283293&GUID=0B7D0537-2DEA-4D55-9CF8-54075F63A03E"
+  },
+  {
+   "name": "CertifiedCopy250484-A01",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15133928&GUID=88C0D7C3-64A4-4701-B630-DEF67FC2049F"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire fee simple title or a lesser real estate interest in and to all or a portion of the property known as 1822-1830 West Cayuga Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to acquire fee simple title or lesser real estate interest, by purchase, condemnation, deed in lieu, donation, dedication, or otherwise in and to all or a portion of the property known at 1822-1830 West Cayuga and owned by the Philadelphia Redevelopment Authority, the Philadelphia Land Bank, or the Philadelphia Housing and Development Corporation. The Philadelphia Redevelopment Authority is authorized to transfer such property to the Philadelphia Land Bank for transfer to the City.\n\nSECTION 2. The Commissioner of Public Property is hereby authorized to execute any and all instruments and documents necessary or appropriate for the purpose of accepting fee simple title or a lesser real estate interest to all or a portion of the above-described property.\n\nSECTION 3. The City Solicitor is hereby authorized to review, negotiate, and approve all instruments and documents necessary to effectuate the acquisition authorized by this Ordinance, which instruments and documents shall contain such terms and conditions deemed by the City Solicitor to be necessary, desirable, and proper to protect the interests of the City of Philadelphia.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "fb55ec50a2e8fc3bced481b9c7084060cf6faa8d8021ba35fa5472458414039f"
+}

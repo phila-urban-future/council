@@ -1,0 +1,32 @@
+{
+ "file_number": "220516",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Establishing parking regulations on Saybrook avenue, from Melville street to 46th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663702&GUID=5A89171C-673B-4BAD-971D-05C6F971FE25&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22051600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10924995&GUID=C65CE338-46B1-4000-A2C4-241C3E08148F"
+  },
+  {
+   "name": "CertifiedCopy22051600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246954&GUID=9A669051-5F35-42B5-B7C3-939E9401D50B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations on Saybrook avenue, from Melville street to 46th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All existing street specific parking regulations on the following street are hereby terminated:\n\nSaybrook avenue, from Melville street to 46th street.\n\nSECTION 2. The following parking regulations are hereby established:\n\nNO STOPPING ANYTIME\n\nSaybrook avenue, south side, from Melville street to 46th street.\n\nSECTION 3: This Ordinance shall take effect upon placement of parking signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "b59c365a3291bf28bc18326219c0c098fd64ac8a83e166bd1aa8ec52b44c37f6"
+}

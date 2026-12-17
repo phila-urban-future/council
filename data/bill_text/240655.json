@@ -1,0 +1,41 @@
+{
+ "file_number": "240655",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/17/2024",
+ "title": "Amending Chapter 19-3200 of The Philadelphia Code, entitled “Keystone Opportunity Zone, Economic Development District, and Strategic Development Area,” to provide for additional extensions of certain benefits, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6851283&GUID=9BAFC077-7B0E-4E26-80CA-FD80643723CC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 24065500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13305771&GUID=442CCFF4-B9E6-4373-B5DE-9A47A1790FA4"
+  },
+  {
+   "name": "Bill No. 240655, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13369579&GUID=5375556E-10BB-4A7E-A17A-59FCA0CEB8B8"
+  },
+  {
+   "name": "CertifiedCopy24065501",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13389233&GUID=7A34A854-CEA3-4F48-8627-F484792F9484"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-3203"
+ ],
+ "sections_cited": [],
+ "n_additions": 34,
+ "n_deletions": 0,
+ "italic_runs": 43,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-3200 of The Philadelphia Code, entitled “Keystone Opportunity Zone, Economic Development District, and Strategic Development Area,” to provide for additional extensions of certain benefits, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-3200 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n{+* * *+}\n\nCHAPTER 19-3200. KEYSTONE OPPORTUNITY ZONE, ECONOMIC DEVELOPMENT\n\n{+* * *+}\n\n§ 19-3203. Authorization of Exemption, Abatement or Credits from Certain Taxes.\n\n* * *\n\n(2) The benefits provided for in subsection (1)(f) shall apply to:\n\n* * *\n\n(b) the following parcels in the Naval Business Center Keystone Opportunity Improvement Subzone (as designated in subsection 19-3201(3)(b)):\n\n* * *\n\n(5) The benefits provided for in subsection (1)(j) shall apply to:\n\nStreet Address OPA Account Number\n\n{+* * *+}\n\n{+(aaaaa)+}\n\n{+3143 W. Passyunk Ave+}\n\n{+88-4-097200+}\n\n{+(bbbbb)+}\n\n{+3406 Penrose Ave+}\n\n{+88-4-096506+}\n\n{+(ccccc)+}\n\n{+6902 Essington Ave+}\n\n{+88-4-096702+}\n\n{+(ddddd)+}\n\n{+2625 Frances Harper Drive (formerly 3144 W. Passyunk Ave)+}\n\n{+88-4-000093+}\n\n{+(eeeee)+}\n\n{+2525 Frances Harper Driver (formerly 3144 W. Passyunk Ave)+}\n\n{+88-4-000094+}\n\n{+(fffff)+}\n\n{+2526 Frances Harper Drive (formerly 3144 W. Passyunk Ave)+}\n\n{+88-5-000114+}\n\n{+(ggggg)+}\n\n{+3426 Frances Harper Drive (formerly 3144 W. Passyunk Ave and 3403 Penrose Ave)+}\n\n{+88-5-000115+}\n\n{+(hhhhh)+}\n\n{+3425 Frances Harper Drive (formerly 3144 W. Passyunk Ave)+}\n\n{+88-4-000116+}\n\n{+(iiiii)+}\n\n{+3636 Schuylkill Ave (formerly 3144 W. Passyunk Ave and 3407 Penrose Ave)+}\n\n{+88-5-000117+}\n\n{+(jjjjj)+}\n\n{+1900 Kitty Hawk Ave (Building 57+}\n\n{+78-8-007250+}\n\n{+* * *+}\n\nSECTION 2. This Ordinance shall be effective upon approval by the Commonwealth Department of Community and Economic Development of an application for the extension of benefits with respect to certain parcels, and only with respect to such parcels for which an extension is granted, and only for such period of time as the Commonwealth provides for exemptions, abatements or credits with respect to sales and use tax, personal income tax, corporate net income tax and capital stock franchise tax for businesses and residents on such parcels, all as set forth in Section 301.3(a)(1)(iii) of the Act of October 6, 1998 (P.L. 705, No. 92), known as the Keystone Opportunity Zone, Keystone Opportunity Expansion Zone and Keystone Opportunity Improvement Zone Act, and related legislation.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "9879ee1a4d7ba212a72343c60b491cc1e24a3050261ae4100f6d072a1604b1a2"
+}

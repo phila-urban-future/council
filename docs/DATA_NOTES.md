@@ -93,7 +93,10 @@ scripts means `code_amendment`, `zoning_map`, `fiscal`, `land_disposition`,
 
 ## Bill text
 
-`bill_text/` holds enacted bills only, in Philadelphia's drafting convention:
+`bill_text/` holds every bill and resolution, passed or not. For one that never
+passed, the text is the last version Council had in front of it; for one still
+before Council, it is refreshed each week until it passes or dies. Resolutions
+are plain text. Bills use Philadelphia's drafting convention:
 **`{+added+}`** is italic in the original (new language), **`[deleted]`** is
 bracketed in the original (removed language), and a few bills use
 strikethrough, written `[-deleted-]`. `source = certified_copy_pdf` means the
@@ -120,6 +123,3 @@ Items stay on a record even if a later version of the agenda drops them.
 - Subject areas are in [`taxonomy/`](../taxonomy), not in the records. They are version 1 and rule-based, and we will keep refining them.
 - The collection code, and its bookkeeping: when each item was first and
   last seen, content hashes, and the calendar checks' event log.
-- Attachments for bills that were not enacted. Legistar has them on each
-  detail page, but only enacted bills' attachments have been collected so
-  far.

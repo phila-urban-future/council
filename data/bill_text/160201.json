@@ -1,0 +1,30 @@
+{
+ "file_number": "160201",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by amending Chapter 19-1300, entitled \"Real Estate Taxes,\" to modify the terms of some abatements, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2600885&GUID=6B9FCE42-35B1-4A80-9DC7-F1B9A00B9891&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16020100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4299437&GUID=0C44193C-B332-4B05-9122-FF5376818DAB"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by amending Chapter 19-1300, entitled \"Real Estate Taxes,\" to modify the terms of some abatements, under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES.\n\n* * *\n\n§ 19-1303(2). Authorization to Offer Exemption from Real Estate Taxes on Improvements to Residential Properties.\n\n* * *\n\nC. Definitions.\n\n(1) In this Section the following definitions shall apply:\n\n(a) Eligible residential property shall be any property containing one or more dwelling units located in an eligible neighborhood; or any property containing one or more dwelling units which has been, or, upon request, is, certified by the Department of Licenses and Inspections or by the Department of Health as unfit for human habitation; or any property containing one or more dwelling units which has been the subject of any order to be vacated, condemned, or demolished by reason of noncompliance with laws, ordinances, or regulations of the City of Philadelphia.\n\n(b) [Reserved.] Reasonable price eligible residential property shall be any eligible residential property with an assessed value equal to or less than $250,000 in the tax year before the improvements.\n\n* * *\n\nE. Exemption Schedule.\n\n(1) The assessable amount of the improvement costs shall be exempted from real estate taxes for ten (10) years. The exemption shall commence for the first year for which improvements would otherwise be taxable. After the tenth year, the exemption shall terminate. Notwithstanding the foregoing, in the case of a reasonable price eligible residential property, the exemption period shall be twenty (20) years, after which the exemption shall terminate.\n\n* * *\n\n§ 19-1303(4). Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties.\n\n* * *\n\nB. Definitions.\n\n* * *\n\n(7) Reasonable price eligible dwelling unit means an eligible dwelling unit the initial sale of which is for $250,000 or less.\n\n* * *\n\nE. Exemption Schedule.\n\n(1) One hundred percent of the assessable amount of the construction costs shall be exempted from real estate taxes for a period of ten years immediately following the date on which settlement is made, and a required certificate of use and occupancy is issued on an eligible dwelling unit. After the tenth year, the exemption shall terminate. Notwithstanding the foregoing, in the case of a reasonable price eligible dwelling unit, the exemption period shall be twenty (20) years, after which the exemption shall terminate.\n\nSECTION 2. This Ordinance shall be effective beginning with applications received thirty (30) days after enactment of authorizing legislation by the General Assembly.\n\n___________________________________\nExplanation:\n\n[Brackets] indicate matter deleted.\nItalics indicate new matter added.\n\nEnd\n\n|10\u000213|",
+ "certified_version": "",
+ "sha256": "27a194850ea9773e66c9d03758dd54a2e5084058baea9f9ca725009f1cf1bcc8"
+}

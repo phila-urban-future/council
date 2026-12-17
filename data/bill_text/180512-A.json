@@ -1,0 +1,32 @@
+{
+ "file_number": "180512-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2018",
+ "title": "Revising parking regulations on Pine Street between South Broad Street and South Front Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3506503&GUID=D08259E7-07E9-4B1C-A1AD-595CFBAFCE70&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "2",
+ "versions": [
+  "0",
+  "1",
+  "2"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy180512-A02.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6441148&GUID=B3EEDC5F-5459-43A1-AA27-1750F2A304A3"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRevising parking regulations on Pine Street between South Broad Street and South Front Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All existing parking regulations on Pine Street between Front Street and Broad Street are hereby terminated.\n\nSECTION 2. The following parking regulations are hereby established:\n\nNo Parking Any Time\n\nPine Street from Broad Street to Front Street, North side.\n\n2-Hour Parking\n\n8:00am – 6:30pm\n\nMonday – Wednesday\n\n8:00am – midnight\n\nThursday – Saturday\n\nExcept Parking Permit 5\n\nPine Street from Front Street to 6th Street, South side.\n\n2-Hour Parking\n\n8:00am – 10:00pm\n\nMonday – Sunday\n\nExcept Parking Permit 5\n\nPine Street from 6th Street to 7th Street, South side.\n\n2-Hour Parking\n\n8:00am – 10:00pm\n\nMonday – Saturday\n\nExcept Parking Permit 4 and 5\n\nPine Street from 7th Street to 8th Street, South side.\n\n2-Hour Parking\n\n8:00am – 10:00pm\n\nMonday – Saturday\n\nExcept Parking Permit 4\n\nPine Street from 8th Street to 13th Street, South side.\n\n2-Hour Parking\n\n8:00am – 10:00pm\n\nMonday – Saturday\n\nExcept Parking Permit 4\n\nPine Street from 13th Street to Broad Street, South side.\n\nSECTION 3. This Ordinance shall be effective upon the placement of parking signs after the completion of the Department’s next resurfacing of Pine Street.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7083984f65e900915f173be9442acf808746219ba682caa9d285287c61e5f1b1"
+}

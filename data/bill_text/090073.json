@@ -1,0 +1,32 @@
+{
+ "file_number": "090073",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-2100 of The Philadelphia Code, entitled \"Petroleum Processing Tax,\" by making the tax on the privilege of processing petroleum effective again, beginning July 1, 2009, and increasing the rate of the tax, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233259&GUID=E57721EF-3F2C-43DA-A99F-069D0376985D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09007300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197716&GUID=94934818-921B-423B-BEF4-3821110C82DC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2102"
+ ],
+ "sections_cited": [
+  "19-2100"
+ ],
+ "n_additions": 2,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-2100 of The Philadelphia Code, entitled Petroleum Processing Tax, by making the tax on the privilege of processing petroleum effective again, beginning July 1, 2009, and increasing the rate of the tax, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 19-2100. PETROLEUM PROCESSING TAX.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-2102. Imposition of Tax.\n\r\n\n\r\n\n(1) A tax is hereby imposed [for the Fiscal Year July 1, 1976 - June 30, 1977 only] on the privilege of processing petroleum in the City of Philadelphia. The tax shall be measured by the number of barrels of petroleum placed in the processing process in a petroleum refinery, located in the City of Philadelphia, at the rate of [5 cents] {+thirty-five cents ($.35)+} per barrel or any portion of a barrel.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect July 1, 2009.\n\r\n\n\r\n\n_______________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate deleted matter\n\r\n\n{+Italics+} indicate new matter added\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "308baae40a038994182ef34d4c6e90907aed6d479837f8b12b7c612b7565aa85"
+}

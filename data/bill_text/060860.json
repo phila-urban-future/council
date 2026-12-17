@@ -1,0 +1,28 @@
+{
+ "file_number": "060860",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "11/16/2006",
+ "title": "Honoring and Congratulating Samuel L. Evans on the Occasion of his 104th Birthday.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230933&GUID=9E492A70-1F7B-465F-9AF0-B79395D284CA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Resolution No. 06086000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195746&GUID=58C8A20F-7084-42DA-A393-50F0854DBB53"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "title\n\nIf a client complains about 429 active x problems\n\n1) Run update.exe off the server in the exe folder.\n\n2) Run merge from server.\n\n3) If that does not work have the client copy over Legistar with the Legistar.exe off the server.\n\nbody\n\nIf it STILL DOES NOT WORK.\n\nThe dlls are not registered/\n\nRun registerdlls.bat depending on what the system root directory is for that machine. Usually it's system32 for XP machines.\n\n\\\\Server-name\\Legistar\\Generic\\Common\\dlls\n\nMUST BE LOGGED ON AS ADMINISTRATION.\n\nDelete Client Data.\n\nYada yada yada",
+ "certified_version": "",
+ "sha256": "f91f718a3ca56af3a53f09cf883ef913b3f991982f134585abf4ce614be9d6f1"
+}

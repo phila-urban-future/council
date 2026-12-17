@@ -1,0 +1,34 @@
+{
+ "file_number": "260765",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/19/2026",
+ "title": "Amending Chapter 12-900 (“Parking Regulations and Penalties”) of The Philadelphia Code to include the Eighth Councilmanic district in the regulation of parking of certain large vehicles, including boats, motor homes, house coaches, house trainers, truck campers, recreational cargo trainer, and recreational trailers, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8237670&GUID=726808AA-BD7C-44FF-99E2-DF169819F06C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26076500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15954185&GUID=8E816C38-EF1F-4026-BC2F-7BD5B4B5D077"
+  },
+  {
+   "name": "CertifiedCopy26076500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16199929&GUID=50B08090-825B-453F-A7B8-3055515EAE38"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-919"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-900 (“Parking Regulations and Penalties”) of The Philadelphia Code to include the Eighth Councilmanic district in the regulation of parking of certain large vehicles, including boats, motor homes, house coaches, house trainers, truck campers, recreational cargo trainer, and recreational trailers, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1: Title 12 of the Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-900. PARKING REGULATIONS AND PENALTIES\n\n* * *\n\n§ 12-919. On-Street Parking of Boats, Motor Homes, Truck Campers, Vending Carts and Other Large Vehicles.\n\n(1) Definitions. In this Section, the following definitions shall apply:\n\n(a) Block. An area of land bounded by streets which are confirmed on the City Plan and legally open.\n\n(b) Motor Home. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(c) Truck Camper. As defined in the Vehicle Code at 75 Pa. C.S. § 102\n\n(d) Semitrailer. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(e) Truck Tractor. As defined in the Vehicle Code at 75 Pa. C.S. § 102\n\n(f) House Coach. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(g) House Trailer. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(h) Recreational Trailer. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(i) Recreational Cargo Trailer. As defined in the Vehicle Code at 75 Pa. C.S. § 102.\n\n(2) Prohibited Conduct.\n\n* * *\n\n(b) No person shall park a semitrailer or truck tractor on a single block of any residential street or on any public street that has been determined by regulation of the Department of Streets to be a location with respect to which the safe and efficient use of the right-of-way by pedestrians or traffic would be impaired by such parking.\n\n(c) Within the First, Sixth, Seventh, {+Eighth,+} Ninth, and Tenth Councilmanic Districts, no person shall park a boat, motor home, house coach, house trailer, truck camper, recreational cargo trailer, or recreational trailer on any public street or City property for longer than three (3) hours or the posted legal parking limit, whichever is less.\n\nSECTION 2. Effective date. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.",
+ "certified_version": "0",
+ "sha256": "3e0036f1718f0fba82ba44aadffa1919856850eeb5dff112ce26e895e76729be"
+}

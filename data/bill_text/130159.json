@@ -1,0 +1,36 @@
+{
+ "file_number": "130159",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 16-400 of The Philadelphia Code, entitled \"Vacant and Surplus Properties,\" to define the membership, powers, and duties of the Vacant Property Review Committee, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1318166&GUID=1584C42A-579A-45E4-BCC1-2AEC83D97351&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13015900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2366395&GUID=6F1F10A2-BE1A-4801-8F82-83DD6A64C4A9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-402",
+  "16-403",
+  "16-404",
+  "16-405",
+  "16-406"
+ ],
+ "sections_cited": [
+  "16-508"
+ ],
+ "n_additions": 11,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000; background-color: #ffffff;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-400 of The Philadelphia Code, entitled Vacant and Surplus Properties, to define the membership, powers, and duties of the Vacant Property Review Committee, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 16 of The Philadelphia Code is amended as follows:\n\r\n\n\r\n\nTITLE 16. PUBLIC PROPERTY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nChapter 16-400 shall be renamed as follows:\n\r\n\n\r\n\n{+CHAPTER 16-400. VACANT PROPERTY REVIEW COMMITTEE.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 16-402. Definitions.\n\r\n\n\r\n\n(d) (.2) shall be deleted in its entirety, and the remaining subsections renumbered in sequence.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 16-403, entitled Acceptance of Title to Vacant Properties; Availability of Surplus Properties, is deleted in its entirety.\n\r\n\n\r\n\n§ 16-404. The Vacant Property Review Committee.\n\r\n\n\r\n\n(1)-(2) shall be deleted and replaced with the following:\n\r\n\n\r\n\n{+(1) A Vacant Property Review Committee is hereby created to be composed of the elected representatives of the ten Councilmanic Districts or their designees. The committee shall also include in a nonvoting advisory capacity the executive heads of the following or their designees:+}\n\r\n\n\r\n\n{+(a) The City Planning Commission;+}\n\r\n\n\r\n\n{+(b) The Department of Commerce;+}\n\r\n\n\r\n\n{+(c) The Department of Licenses and Inspections;+}\n\r\n\n\r\n\n{+(d) The Department of Revenue;+}\n\r\n\n\r\n\n{+(e) The Office of Housing and Community Development;+}\n\r\n\n\r\n\n{+(f) The Philadelphia Industrial Development Corporation;+}\n\r\n\n\r\n\n{+(g) The Philadelphia Land Bank; and+}\n\r\n\n\r\n\n{+(h) The Redevelopment Authority;+}\n\r\n\n\r\n\n{+(2) The Vacant Property Review Committee shall hold monthly public meetings for the purpose of reviewing proposed transfers of interest in real property owned by the Philadelphia Land Bank, as provided in § 16-508(1)(d). The Vacant Property Review Committee may additionally recommend properties to the Land Bank for certification for upset or judicial sale, and for acquisition through donation, where such action would effectuate the purposes of this Chapter.+}\n\r\n\n\r\n\n§ 16-404 (3) and (4) shall be deleted in their entirety.\n\r\n\n\r\n\n§ 16-405 shall be deleted in its entirety, and replaced by a new section § 16-405, entitled Blight Certification.\n\r\n\n\r\n\n§ 16-404 (5) shall be renumbered as § 16-405 (1).\n\r\n\n\r\n\n§ 16-406 (2) shall be deleted in its entirety, and the remaining subsections renumbered in sequence.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "34a3363e794132adc6e515e4410f6b3d210f1db00160fb6ab7541e34b5a36fb1"
+}

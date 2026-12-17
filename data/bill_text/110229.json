@@ -1,0 +1,33 @@
+{
+ "file_number": "110229",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Section 1108 of Chapter 21-1100 (\"Community Development\") of The Philadelphia Code relating to financing mixed-use projects on or around commercial corridors, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235265&GUID=86A4552F-2F44-4ACC-9180-52338BE3030C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11022901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202116&GUID=ED63F3BF-ACDB-491A-BF40-A38237133484"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1108"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 1108 of Chapter 21-1100 (Community Development) of The Philadelphia Code relating to financing mixed-use projects on or around commercial corridors, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 21-1100 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 21-1100. COMMUNITY DEVELOPMENT.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§21-1108. Economic Development.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n[(6) At least five percent (5%) of the annual Community Development Block Grant entitlement as provided by the federal department of Housing and Urban Development shall be allocated to economic development for mixed-use projects on or around commercial corridors.]\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6a0342dfd83211a4b8c128fde30b9aca04bb03d4274c4e9b55615c8be25b0e50"
+}

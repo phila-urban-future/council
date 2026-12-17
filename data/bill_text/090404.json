@@ -1,0 +1,30 @@
+{
+ "file_number": "090404",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Establishing a one way regulation on Belgrade Street, from Ash Street to Pratt Street, northbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233590&GUID=57EB878D-BDCB-467E-B2F9-84535361144F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09040400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198147&GUID=E536A9B7-5A23-416E-9578-8D0A264AE7D5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Albertus (W1);\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Courier New;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one way regulation on Belgrade Street, from Ash Street to Pratt Street, northbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one way regulation, heretofore established on a trial basis, is hereby established:\n\r\n\n\r\n\nBelgrade Street, from Ash Street to Pratt Street, northbound.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "44357c0b9c5bcf9aa1cd55bc991473b28c475f6b7ba0d072b47c2439800eb50f"
+}

@@ -1,0 +1,41 @@
+{
+ "file_number": "250774",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/16/2025",
+ "title": "Amending Section 9-3903 of The Philadelphia Code (“Certificate of Rental Suitability; Required Tenant Documents”) to include the provision of voter registration information to tenants, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7664642&GUID=6F0DE5FC-2E55-4E5B-AF11-BE5383083535&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25077400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14796073&GUID=E422959B-6E54-456E-B4EF-ED178B864A6D"
+  },
+  {
+   "name": "Bill No. 250774, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14840257&GUID=8349A86A-72EF-4A8D-A02F-3E54AB28C64C"
+  },
+  {
+   "name": "CertifiedCopy25077401",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14898658&GUID=4E6156E5-5DA6-4B3C-9318-67AB1D4E0ACF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3903"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-3903 of The Philadelphia Code (“Certificate of Rental Suitability; Required Tenant Documents”) to include the provision of voter registration information to tenants, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-3903 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 9-3903. Certificate of Rental Suitability; Required Tenant Documents.\n\n(1) Required.\n\n(a) The owner of any property for which a rental license is required shall, at the inception of each tenancy, provide to the tenant a Certificate of Rental Suitability that was issued by the Department no more than sixty days prior to the inception of the tenancy. The owner shall at the same time provide the tenant a copy of the owner's attestation to the suitability of the dwelling unit as received by the Department pursuant to subsection 9-3903(2)(b)(.3), [and] a copy of the \"City of Philadelphia Partners {+in+} Good Housing Handbook\" issued by the Department[,] or such other document as the Department shall require, {+and a link to the “How to Register” page on the City Commissioners’ website+}. The Certificate of Rental Suitability may be for either an individual dwelling unit, or for the entire building in which the unit is located.\n\nSECTION 2. This Ordinance shall become effective thirty days after its enactment.\n\n----------------------\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nBrackets indicate matter to be deleted.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "ef5601e819ce53c955f459ec2b049a5392f8bb1a3e29e31703e77792295e29e0"
+}

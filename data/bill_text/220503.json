@@ -1,0 +1,34 @@
+{
+ "file_number": "220503",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Regulating the direction of movement of traffic on Meadow street between Paul street and Frankford avenue, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663689&GUID=1B47A751-F42D-4512-B44D-E78B837116FA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22050300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10924868&GUID=BF5A8A79-A18B-4D6B-9C91-658FFAD6925B"
+  },
+  {
+   "name": "CertifiedCopy22050300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246951&GUID=45AFE8FD-2BE0-4769-AB58-DD8D7862A394"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on Meadow street between Paul street and Frankford avenue, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following two-way regulation is hereby established:\n\nMeadow street, between Paul street and Frankford avenue.\n\nSECTION 2. This Ordinance shall take effect upon placement of signage consistent with this Ordinance.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "87c5217f9ddbb5609694dcd3414cb2e2a6bd30e53c17d47f230acb1a3faee37d"
+}

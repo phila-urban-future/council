@@ -1,0 +1,35 @@
+{
+ "file_number": "060961",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/8/2007",
+ "title": "To amend an Ordinance approved June 8, 2006 (Bill No. 060001), relating to the Fiscal Year 2007-2012 Capital Program by decreasing project amounts in certain departments and increasing project amounts in other departments.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231034&GUID=96DCFF2C-471D-4665-B166-48D21F8BB383&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "TextFile06096101, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195976&GUID=66FB86C3-6031-4EE9-BC81-7135F5F83BFC"
+  },
+  {
+   "name": "CertifiedCopy06096101.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195977&GUID=EBD65F63-11C4-491E-82C4-404FFBAD9C24"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nTo amend an Ordinance approved June 8, 2006 (Bill No. 060001), relating to the Fiscal Year 2007-2012 Capital Program by decreasing project amounts in certain departments and increasing project amounts in other departments.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Ordinance approved June 8, 2006 (Bill No. 060001), relating to the Fiscal Year 2007-2012 Capital Program is amended by decreasing project amounts in certain departments and increasing project amounts in other departments, as set forth in the attached Exhibit A:",
+ "certified_version": "",
+ "sha256": "f20b1ce3ee4b7f66df25b0605bcecc69eeed41816f0b6e38305489a3af1d682f"
+}

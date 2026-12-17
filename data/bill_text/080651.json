@@ -1,0 +1,30 @@
+{
+ "file_number": "080651",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/6/2008",
+ "title": "Amending Section 12-918 of The Philadelphia Code, entitled \"Parking for Car Sharing Organizations,\" by adding locations, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232867&GUID=CD91D1D9-AC5A-4EDE-8E5D-2547C5E31513&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08065100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197603&GUID=936B98ED-E30B-4D29-969E-6D6299D42E06"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-918"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 20,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-918 of The Philadelphia Code, entitled Parking for Car Sharing Organizations, by adding locations, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Section 12-918 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\n§12-918. Parking for Car Sharing Organizations.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(3) One or more parking space{+s+} may be reserved for vehicles owned by car sharing organizations on each of following blockfaces, at specific locations to be designated by the Philadelphia Parking Authority:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(o) 9th Street between Walnut and Sansom Streets, east side+}\n\r\n\n\r\n\n{+(p) Moyamensing between Tasker and Morris Streets, west side+}\n\r\n\n\r\n\n{+(q) Washington Avenue between 3rd and 4th Streets, south side+}\n\r\n\n\r\n\n{+(r) 10th Street between Carpenter and Kimball Streets, west side+}\n\r\n\n\r\n\n{+(s) 9th Street between Bainbridge and South Street, west side+}\n\r\n\n\r\n\n* * *\n\r\n\n__________________________________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "341790ad787edafc3faef0f5fc08dadb3ec5cdb1c58de850fb098052629e250c"
+}

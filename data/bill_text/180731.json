@@ -1,0 +1,32 @@
+{
+ "file_number": "180731",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/29/2018",
+ "title": "Establishing a no truck parking regulation on the 4100 and 4200 blocks of Passmore Street, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3678660&GUID=7D76EB2B-FC27-445D-84A5-B1791061D5B0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18073100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6625588&GUID=B4891F38-2F83-4873-BD63-1189FF95F17D"
+  },
+  {
+   "name": "CertifiedCopy18073100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6862812&GUID=DCAD7C28-27E8-4226-A57B-FE3AA351C9ED"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on the 4100 and 4200 blocks of Passmore Street, both sides.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nThe 4100 and 4200 blocks of Passmore Street, both sides.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "657c71060d7f59ef35c6efe10cb9ef7ad3ad040ff8319e0a98bd9f72e80f483d"
+}

@@ -1,0 +1,28 @@
+{
+ "file_number": "010293",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/11/2001",
+ "title": "Establishing a parking regulation on Rosewood street, east side, Shunk street to Oregon avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225548&GUID=9185B168-87EA-4ED0-AAB1-17A901182C82&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01029300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198472&GUID=61C54CCA-AB8E-4018-8B31-ED8FF5083B66"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Rosewood street, east side, Shunk street to Oregon avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM TO 8:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nRosewood street, east side, Shunk street to Oregon avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f6feb8323f64a8a41f9b21c947fa067891297a2bdd7deb22f09c2e632fb03a43"
+}

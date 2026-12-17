@@ -1,0 +1,32 @@
+{
+ "file_number": "190062",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2019",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire fee simple title or a lesser real estate interest to all or a portion of a parcel or parcels of land, together with the improvements thereon, in and about the area bounded by Trenton Avenue, East Auburn Street, Tulip Street and East Rush Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3850397&GUID=43A84157-E768-430E-864F-97D38C04D19A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19006200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7057216&GUID=15C2A9C6-16C0-437A-BCE7-93A8DC0949B8"
+  },
+  {
+   "name": "CertifiedCopy19006200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7157215&GUID=9474AADD-F4AA-43D6-8434-A9779DE510DB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire fee simple title or a lesser real estate interest to all or a portion of a parcel or parcels of land, together with the improvements thereon, in and about the area bounded by Trenton Avenue, East Auburn Street, Tulip Street and East Rush Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to acquire some or all of the parcels of land, together with the improvements thereon, located in and about the area bounded by Trenton Avenue, East Auburn Street, Tulip Street and East Rush Street.\n\nSECTION 2. The City Solicitor is hereby authorized to review and to approve, prior to execution, all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "68962b031c5f197c22dd2ee91b1436d746c8ca4c95d08cd72bf4ff0173cc71eb"
+}

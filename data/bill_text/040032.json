@@ -1,0 +1,28 @@
+{
+ "file_number": "040032",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Repealing an Ordinance (Bill No. 030249), authorizing and directing the revision of lines and grades on a portion to City Plan No. 253 of the area lying generally northwardly from the intersection of Unruh avenue and Oakley street by striking from the City Plan a portion of Kerper Street and Kerper place; by placing on the City Plan certain portions of rights-of-way for drainage purposes and water main purposes; by striking from the City Plan and abandoning a certain right-of-way for drainage purposes and water main purposes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227758&GUID=D153C493-5D3C-4B98-881A-94821BB625A1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04003200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195018&GUID=582372CD-0A88-498F-8663-80BDA88BBD59"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRepealing an Ordinance (Bill No. 030249), authorizing and directing the revision of lines and grades on a portion to City Plan No. 253 of the area lying generally northwardly from the intersection of Unruh avenue and Oakley street by striking from the City Plan a portion of Kerper Street and Kerper place; by placing on the City Plan certain portions of rights-of-way for drainage purposes and water main purposes; by striking from the City Plan and abandoning a certain right-of-way for drainage purposes and water main purposes, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Bill Number 030249 signed by the Mayor on July 31, 2003, is hereby repealed in its entirety.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "43f30d3f81377518ea3f8ce20f6ba8b913026dda4ab4d9dc44c1f962b5377fcd"
+}

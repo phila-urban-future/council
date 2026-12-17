@@ -1,0 +1,28 @@
+{
+ "file_number": "210182",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing parking regulations in the vicinity of: Morris street and S. 2nd street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4815811&GUID=F872D21A-182A-43BA-BDC4-5CC66C9F5524&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21018200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9229745&GUID=4BBA6FB3-4FA5-43C7-AE99-9F34BBBDC738"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Morris street and S. 2nd street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 33/34\n\nMorris street, both sides, 2nd street to Moyamensing avenue.\n\nEnd",
+ "certified_version": "",
+ "sha256": "eea07e79417b6a7b0764141335514c262c5da4122d01f2d4f544ecc0b052b0e2"
+}

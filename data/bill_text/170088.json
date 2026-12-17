@@ -1,0 +1,34 @@
+{
+ "file_number": "170088",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 2-200, entitled \"Recording of Deeds,\" to prohibit the recording of any deed or instrument transferring title to real estate if delinquent payments are owed to the City; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2954146&GUID=B232F3E7-2164-45E6-9EBD-BB108518BA0E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 17008800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4953662&GUID=38DB40D0-0931-479D-A6E1-88D672B8069D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "2-202",
+  "2-203"
+ ],
+ "sections_cited": [
+  "19-1405",
+  "9-101"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 2-200, entitled “Recording of Deeds,” to prohibit the recording of any deed or instrument transferring title to real estate if delinquent payments are owed to the City; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 2 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 2. CITY-COUNTY CONSOLIDATION.\n\n* * *\n\nCHAPTER 2-200 RECORDING OF DEEDS.\n\n* * *\n\n§ 2-202. Requirements.\n\n* * *\n\n{+(7) No deed shall be recorded if the grantor is delinquent in the payment of any City or School District of Philadelphia taxes, charges, fees, rents or claims, or any penalties or fines related to the grantor’s business for which they are responsible, unless said grantor has entered into an agreement to pay any such delinquency and is abiding by the terms of such agreement. Compliance is required by the grantor. Proof of compliance by submission of a Tax Clearance Certificate, as defined in Section 9-101, shall be required prior to recording any deed.+}\n\n§ 2-203. Exemptions.\n\n{+(1)+} The provisions of Section 2-202(1) through (4) of this Chapter shall not apply to sheriff's deeds or deeds presented for recording by or for any title insurance company, title insurance agent, attorney or law firm or by or for any real estate broker or real estate agent licensed under the laws of the Commonwealth of Pennsylvania{+.+}\n\n{+(2) The provisions of Section 2-202(7) of this Chapter shall not apply to sheriff's deeds or deeds presented for recording by or for any title insurance company. The provisions of Section 2-202(7) shall also not apply if the transfer of title to real estate is excluded from the payment of the Realty Transfer Tax as listed in Section 19-1405.+}\n\nSECTION 2. This Ordinance shall be effective July 1, 2017 and shall apply to any deed or instrument transferring title to real estate presented for recording on or after July 1, 2017.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "00e3f2cc0fc74b9397498c244b77d489277850f51b270ca3a16c613faefa2cb7"
+}

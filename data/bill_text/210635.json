@@ -1,0 +1,34 @@
+{
+ "file_number": "210635",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/14/2021",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to require the maintenance and reporting of certain information related to vehicle stops, and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5007829&GUID=33E8CA43-B311-4219-A5A5-BBE600D14D55&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 21063500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9781101&GUID=3AF2D598-FC3A-4133-BC38-64A647298AAD"
+  },
+  {
+   "name": "CertifiedCopy21063500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=9927821&GUID=40000FE7-ED15-4B22-AA5E-EC4A7A23D872"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-201"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to require the maintenance and reporting of certain information related to vehicle stops, and making certain technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-200. ADMINISTRATION\n\n§ 12-201. Duties of Police Department.\n\n(1) The Police Department shall:\n\n* * *\n\n{+(e) Continue, in accordance with policies and practices developed in response to the June 21, 2011 Court Approved Settlement Agreement, Class Certification, and Consent Decree entered in Bailey v. City of Philadelphia, to record information relevant to each vehicle stop performed by the Philadelphia Police Department within the city limits (information currently contained within the standard Philadelphia Police Reports referred to as the 78-48A) into an electronic database.+}\n\n{+(.1) Within twelve (12) months of the effective date of the ordinance adding this subsection (1)(e) to the Code, the electronic database shall have the capability to retrieve digitized information for all vehicle stops by district control number; police service area; police district incident occurred in and police district assigned officer is assigned to; date, time and location; year, make and model of the vehicle; the drivers’ race, ethnicity, and gender, and the race, gender, and ethnicity of passengers, if any; the primary vehicle violation; any and all secondary violations, if any; police action taken, including, but not limited to: whether a warning or citation issued; whether occupant(s) of vehicle were frisked or searched; whether occupant(s) of vehicle were arrested; whether vehicle was frisked or searched; whether the vehicle stop resulted in recovery of contraband, delineated by type: “firearm”, “other weapon”, “narcotics”, or “other contraband;” and, any other relevant information necessary for effective monitoring of vehicle stops.+}\n\n{+(f) Develop procedures and policies to reasonably ensure information entered into the database, referenced in subsection (1)(e)(.1), is complete and accurate.+}\n\n{+(g) Publicly publish the information referenced in subsection (1)(e)(.1), as it becomes available or, at a minimum, monthly.+}\n\n{+(h) Regularly collaborate with the Citizen Police Oversight Committee to ensure nationally recognized best practices are implemented to mitigate racial bias or disparity in vehicle stops.+}\n\n{+(i) Transmit an annual report detailing the Police Department’s enforcement of the vehicle code within the city limits, and identifying any best-practice policy changes that were implemented over the preceding year, to the Council President and Chair of the Public Safety Committee two weeks prior to the public hearing scheduled in accordance with 17-2303 of this Code.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "29e6e7af7e61dd8c62ede59e755ebce8e9b29ba99a5d63ec51272fb14cf6f4b2"
+}

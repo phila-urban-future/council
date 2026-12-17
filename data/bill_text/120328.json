@@ -1,0 +1,35 @@
+{
+ "file_number": "120328",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2012",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" and related provisions of The Philadelphia Code pertinent to electric fences, to provide for the operation and regulation of electric fences, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236304&GUID=98D55112-FAEE-44D0-8034-1CAC627606FD&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12032801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203031&GUID=2D4F7C5F-F634-4F9F-A844-44E6697A1908"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-3801",
+  "9-3802",
+  "9-3803"
+ ],
+ "sections_cited": [],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 25,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 9 of The Philadelphia Code, entitled Regulation of Businesses, Trades and Professions, and related provisions of The Philadelphia Code pertinent to electric fences, to provide for the operation and regulation of electric fences, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 9-3800. ELECTRIC FENCES+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 9-3801. Scope. This Chapter provides for the operation of electric security fences. It does not apply to electric fences primarily for the containment of livestock or zoo animals.+}\n\r\n\n\r\n\n{+§ 9-3802. Regulations. The construction and use of electric security fences shall be allowed in the City of Philadelphia only as provided in this Section, subject to the following standards:+}\n\r\n\n\r\n\n{+(1) Electrification:+}\n\r\n\n\r\n\n{+(a) The energizer for electric security fences shall be driven by a commercial storage battery not to exceed 12 volts DC. The storage battery shall be charged primarily by a solar panel, and may be augmented by a commercial trickle charger.+}\n\r\n\n\r\n\n{+(b) The electric charge produced by the fence upon contact shall not exceed energizer characteristics set forth in paragraph 22.108 of International Electrotechnical Commission (IEC) Standard No. 60335-2-76 and depicted in Figure 102 thereof.+}\n\r\n\n\r\n\n{+(2) Perimeter fence or wall. No electric security fence shall be installed or used unless it is completely surrounded by a non-electric fence or wall that is not less than six feet in height.+}\n\r\n\n\r\n\n{+(3) Location. Electric fences shall not be permitted in any residentially-zoned district or in any property that includes a dwelling other than a caretakers' residence.+}\n\r\n\n\r\n\n{+(4) Height. Electric security fences shall have a height of no more than 10 feet.+}\n\r\n\n\r\n\n{+(5) Warning signs. Electric security fences shall be clearly identified with warning signs, at intervals of not less than thirty feet, which shall include the following words prominently displayed: \"Warning-Electric Fence.\" At least one warning sign shall be placed on each side of the fence facing an area accessible to the public.+}\n\r\n\n\r\n\n{+§ 9-3803. Penalties. A violation of this Chapter shall be a Class II offense.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4933a02117b4fe7997ab767ec5e9cbf4ae385660c180cf6d97509b02329070c1"
+}

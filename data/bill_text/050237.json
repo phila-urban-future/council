@@ -1,0 +1,32 @@
+{
+ "file_number": "050237",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 16-200 of The Philadelphia Code, entitled \"Sales, Leases and Other Grants of City-owned Buildings and Facilities,\" by authorizing the Department of Public Property to let concessions for commercial advertising on designated City-owned properties, and designating City-owned property located in the underground concourses extending from the area beneath Dilworth Plaza for such purpose, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229065&GUID=40FDB519-757A-4A28-A7F2-54F8469B1791&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05023700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193468&GUID=E0A1952C-3302-4A72-9E83-00AB6FADA179"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-204"
+ ],
+ "sections_cited": [
+  "8-201"
+ ],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-200 of The Philadelphia Code, entitled Sales, Leases and Other Grants of City-owned Buildings and Facilities, by authorizing the Department of Public Property to let concessions for commercial advertising on designated City-owned properties, and designating City-owned property located in the underground concourses extending from the area beneath Dilworth Plaza for such purpose, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 16-200 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 16-200. SALES, LEASES AND OTHER GRANTS OF CITY-OWNED BUILDINGS AND FACILITIES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§16-204. Other Grants.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(2) Commercial Advertising on Public Property.+}\n\r\n\n\r\n\n{+(a) Notwithstanding any other provision of this Code to the contrary, including, but not limited to, any provisions prohibiting the placement of signs on public property, the Department of Public Property may award concessions for commercial advertising on any of the City-owned properties designated in subsection (b). Such concessions shall be let in accordance with the provisions of Section 8-201 of the Philadelphia Home Rule Charter.+}\n\r\n\n\r\n\n{+(b) Designated Public Property Commercial Advertising Locations. The provisions of subsection (a) relating to the award of concessions for commercial advertising shall apply to the following properties:+}\n\r\n\n\r\n\n{+(i) All City-owned property located in the underground concourses extending from the area beneath Dilworth Plaza.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "da9c389fb2d4e7933ebdd3eaba2ec709937f45b261908d095695f9ee29e09d1e"
+}

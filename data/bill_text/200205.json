@@ -1,0 +1,30 @@
+{
+ "file_number": "200205",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” by revising certain tax rates, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4388070&GUID=DC670081-73F2-4940-ABBC-8E471F1A6880&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20020500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8183914&GUID=3B749775-670B-4A2B-AFCA-04E7525F360C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 7,
+ "n_deletions": 1,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” by revising certain tax rates, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended as follows:\n\nCHAPTER 19-2600. BUSINESS INCOME AND RECEIPTS TAXES\n\n* * *\n\n§ 19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (\"Receipts rate in mills\"), and an annual tax on net income at the percentage rate shown in the third column (\"Net income rate %\"), except that a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column:\n\nTax year(s)\n\nReceipts rate in mills\n\nNet income rate %\n\n* * *\n\n2020\n\n1.415 mills\n\n6.20%\n\n2021\n\n1.415 mills\n\n6.15%\n\n2022\n\n1.415 mills\n\n6.10%\n\n2023 [and thereafter]\n\n1.415 mills\n\n6.00%\n\n{+2024+}\n\n{+1.415 mills+}\n\n{+5.75%+}\n\n{+2025 and thereafter+}\n\n{+1.415 mills+}\n\n{+5.50%+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "448e899a9682284f330cfaf772d160bf3ba8d4d65ac571cd42f7fa63113f1a9e"
+}

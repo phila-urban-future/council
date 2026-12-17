@@ -1,0 +1,34 @@
+{
+ "file_number": "250489",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2025",
+ "title": "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on South 59th Street from Market Street to Baltimore Avenue, and the removal of a travel lane within the same limits, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7378068&GUID=D30E816C-E0C7-4B37-B17B-09FF3F5EB712&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25048900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14205817&GUID=F48B0EA7-3043-4F22-A096-1FB13243287D"
+  },
+  {
+   "name": "CertifiedCopy25048900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14331841&GUID=2010CA06-9777-42C3-9B22-2C576BDB56FB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on South 59th Street from Market Street to Baltimore Avenue, and the removal of a travel lane within the same limits, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 12-701 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-700. BICYCLE LANES\n\n* * *\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n* * *\n\n{+(*) 59th Street from Market Street to Baltimore Avenue, and removal of a travel lane within the same limits.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "43b0b8e5e97f04a4ad04e407af2855a56a0731575be8739aca1466b8bc4a7435"
+}

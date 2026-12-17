@@ -1,0 +1,30 @@
+{
+ "file_number": "180565",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/11/2018",
+ "title": "Amending Title 11 of The Philadelphia Code, entitled \"Streets,\" by amending Chapter 11-500, entitled \"Paving,\" by creating Section 11-508, entitled \"Private Development Projects,\" by providing that the Department of Streets may establish regulations to require certain private development projects to pave and mill the adjacent roadway, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3514180&GUID=F00D0A81-2614-417A-97AF-CA7C8DD2C0D0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18056500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6692520&GUID=58584778-80FB-4CD7-B1C6-99D1C32220C7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-508"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 11 of The Philadelphia Code, entitled \"Streets,\" by amending Chapter 11-500, entitled \"Paving,\" by creating Section 11-508, entitled \"Private Development Projects,\" by providing that the Department of Streets may establish regulations to require certain private development projects to pave and mill the adjacent roadway, all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 11 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 11. STREETS.\n\n* * *\n\nCHAPTER 11-500. PAVING.\n\n* * *\n\n§ 11-508. Private Development Projects.\n\n(1) The Department of Streets is authorized to establish by regulation various requirements for certain private development projects to pave and mill the full adjacent roadway area, if the private development project has disturbed in excess of 60% of the adjacent roadway area, or involves new construction or substantial improvement of twelve (12) or more adjacent residential lots or properties fronting on the same roadway block or at least two hundred linear feet (200') of frontage on a roadway block.\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n_________________________________________\nExplanation:\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "bc6d3607842b87e7fabce467b9a3289cb6cb40a221af153ce7975d067f064784"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "090847",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to execute and deliver deeds conveying fee simple title to certain parcels of vacant residential property located in the First Councilmanic District, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234035&GUID=8797892E-950E-401A-AE1A-AE671A55946C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09084700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200848&GUID=539DFF01-E666-479C-BD65-1D0517FDD59F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "5-900"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to execute and deliver deeds conveying fee simple title to certain parcels of vacant residential property located in the First Councilmanic District, under certain terms and conditions.\n\r\n\nBody\n\r\n\nWHEREAS, the City of Philadelphia is undertaking a pilot residential real estate sales initiative to efficiently and effectively sell selected City-owned vacant residential properties in order to increase revenue to the General Fund and reduce the City's residential property inventory;\n\r\n\n\r\n\nWHEREAS, in order to maximize revenues from such sales, such initiative shall utilize certain real estate sales methods traditionally utilized in private sector residential real estate sales;\n\r\n\n\r\n\nWHEREAS, the City is issuing a Request for Proposal for qualified local real estate brokers to act as the City's agents in developing and implementing a pilot real estate sales initiative to efficiently and effectively sell selected City-owned vacant residential properties;\n\r\n\n\r\n\nWHEREAS, the real estate sales initiative shall comply with the requirements of Section 5-900(a)(4) of The Philadelphia Home Rule Charter, and all applicable laws, policies and administrative practices of the City; and\n\r\n\n\r\n\nWHEREAS, the City has identified certain properties in the First Councilmanic District to be included in the real estate sale initiative; NOW, THEREFORE,\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property, on behalf of the City of Philadelphia, is hereby authorized to execute and deliver deeds conveying fee simple title to certain parcels of land, with any improvements thereon, located at the addresses provided in Exhibit A.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interests of the City and to carry out the purposes of this Ordinance.\n\r\n\n\r\n\n\r\n\nEXHIBIT A\n\r\n\n\r\n\r\n\n148 Brown Street\n\r\n\n414 Tasker Street\n\r\n\n505 Dickinson Street\n\r\n\n507 Dickinson Street\n\r\n\n629 Porter Street\n\r\n\n730 Daly Street\n\r\n\n944 S. 5th Street\n\r\n\n1140 Hope Street\n\r\n\n1326 Webster Street\n\r\n\n1439 S. Beulah Street\n\r\n\n1739 S. 5th Street\n\r\n\n1842 E. Schiller Street\n\r\n\n1912 E. Silver Street\n\r\n\n2013 S. 8th Street\n\r\n\n2544 S. 5th Street\n\r\n\n3075 Tilton Street\n\r\n\n3474 Braddock Street\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f47822a84d2a7281957b065c606d47208f15f5d4872d497617d8e776b8c9f522"
+}

@@ -1,0 +1,36 @@
+{
+ "file_number": "190911",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Amending Chapter 13-100 of The Philadelphia Code, entitled “Water, Sewer and Storm Water Rates,” to provide for enforcement of prevailing wage provisions of the Code that apply in connection with the receipt of charity water rates, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4231651&GUID=50FD85C4-CF62-4EE5-8EF0-0C89803EDDA9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19091100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7906150&GUID=2CCE5EFA-8516-4EEA-873C-1AEBCD446C0E"
+  },
+  {
+   "name": "CertifiedCopy19091100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8006821&GUID=A8DCC992-7808-4E5B-B4E0-63607191E7E7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "13-101"
+ ],
+ "sections_cited": [
+  "17-107"
+ ],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 13-100 of The Philadelphia Code, entitled “Water, Sewer and Storm Water Rates,” to provide for enforcement of prevailing wage provisions of the Code that apply in connection with the receipt of charity water rates, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 13-100 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 13-100. WATER, SEWER AND STORM WATER RATES\n\n* * *\n\n§ 13-101. Fixing and Regulating Rates and Charges.\n\n* * *\n\n(4) Standards for Rates and Charges.\n\n* * *\n\n(e) Special rates and charges, to be designated as \"charity water rates and charges\", shall be established for public and private schools, institutions of purely public charity, and places used for actual religious worship.\n\n{+(i) Upon determination by the Labor Standards Unit (as established by § 17-107 (“Contractors: Labor-Management Relationships)) of a violation of the requirements of § 17-107(12) (“Recipients of Financial Assistance”) applicable to properties that benefit from financial assistance in connection with the receipt of charity water rates and charges, including the prevailing wage requirements and the bond posting conditions, the Unit may order as a remedy for such violation:+}\n\n{+(.a) payment of appropriate back wages and benefits;+}\n\n{+(.b) compliance with the relevant wage and benefit standards;+}\n\n{+(.c) termination of the receipt of charity water rates and charges until compliance;+}\n\n{+(.d) posting of a bond required under Subsection 17-107(12)(c)(.2);+}\n\n{+(.e) such other remedy as may be appropriate in the circumstances.+}\n\n{+(ii) Such determinations and orders shall be subject to appeal before the Board of Labor Standards pursuant to the standards and procedures set forth in Code Section 17-107 (“Contractors: Labor-Management Relations”).+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "06db6b784b77a8c8e96fcf73c3831f45173e7387311878f871d56af0094f60a2"
+}

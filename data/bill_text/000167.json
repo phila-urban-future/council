@@ -1,0 +1,30 @@
+{
+ "file_number": "000167",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 12-1120 of The Philadelphia Code, entitled \"Abandoned Vehicles\" by amending the time that an abandoned automobile may remain on the street prior to removal and allowing notice of removal to be made by means of a sticker in the event the abandoned automobile is not properly registered or has no identifiable vehicle identification number, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224604&GUID=5FE9E682-1AC8-4BFB-9DF2-0CD3682026FE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00016700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199161&GUID=5EB5A71C-ECD3-4C9A-988F-E2300C40D1F4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-1120"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-1120 of The Philadelphia Code, entitled Abandoned Vehicles by amending the time that an abandoned automobile may remain on the street prior to removal and allowing notice of removal to be made by means of a sticker in the event the abandoned automobile is not properly registered or has no identifiable vehicle identification number, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-1120 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§12-1120. Abandoned Vehicles.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nSuch vehicle may be removed by the Police Department or by an authorized salvor pursuant to police direction as an abandoned vehicle if the vehicle is not moved after [ten] {+seven (7)+} days' written notice for removal has been sent to the last registered owner thereof, {+however if the car is not properly registered or has no identifiable vehicle identification number, the car may be posted with a sticker for seven (7) consecutive days indicating the cause of removal and the procedure to reclaim the vehicle+}, except that if the vehicle constitutes a safety hazard, the Police Department may remove it immediately and within [12] {+seventy two (72)+} hours send a written notice to the last registered owner, stating the cause of removal, the location of the vehicle and the procedure to follow in reclaiming the vehicle.\n\r\n\n\r\n\n\r\n\nSECTION 2. This Ordinance will take effect immediately.\n\r\n\n\r\n\n_______________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4da17914acc76de04b55283c895dc4bc542c9e223c1dc65e3a3f59312e44a39b"
+}

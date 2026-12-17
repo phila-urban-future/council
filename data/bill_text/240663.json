@@ -1,0 +1,34 @@
+{
+ "file_number": "240663",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/17/2024",
+ "title": "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” to provide for a mechanism for informal review of individual property assessments, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6851291&GUID=2875A896-EC73-484E-95A1-32DCD020D175&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24066300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13292834&GUID=20298C9B-A479-4936-AC0B-129B92A1ADB0"
+  },
+  {
+   "name": "CertifiedCopy24066300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13507921&GUID=537DA691-2CD6-4F55-BD1B-6580C50D9D75"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1310"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” to provide for a mechanism for informal review of individual property assessments, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n* * *\n\n{+§ 19-1310. Informal Assessment Review Homestead Exclusion.+}\n\n{+(1) For tax year 2025, the Office of Property Assessment shall provide a mechanism for informal review of any property assessment made on any property to determine whether adjustments should be made to such assessment, based on a mistake or other relevant consideration, and shall consider any evidence provided in connection with a request for such review up until November 18, 2024.+}\n\n* * *\n\n__________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "ea150049ad91bdb064ed588950b0517a10807787f569bf14279eba3b84170c77"
+}

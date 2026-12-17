@@ -1,0 +1,28 @@
+{
+ "file_number": "020049",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending the Ordinance approved January 3, 1992 (Bill No. 1205-AA), as amended, which, pursuant to subsection 9-204(8)(a) of The Philadelphia Code, designates the locations in Center City at which vending is permitted, by deleting all permitted vendor locations on both sides of Eighth street and Ninth street between Arch street and Market street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226065&GUID=20B1918F-4599-4DB0-ADA6-CE02E22B06FC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02004900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199276&GUID=603B8F50-7913-4185-A6E4-4FCC89C9C6A5"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 4,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending the Ordinance approved January 3, 1992 (Bill No. 1205-AA), as amended, which, pursuant to subsection 9-204(8)(a) of The Philadelphia Code, designates the locations in Center City at which vending is permitted, by deleting all permitted vendor locations on both sides of Eighth street and Ninth street between Arch street and Market street, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 1 of the Ordinance approved January 3, 1992 (Bill No. 1205-AA), as amended, is hereby further amended to read as follows:\n\r\n\n\r\n\nSection 1. Pursuant to subsection 9-204(8)(a) of The Philadelphia Code, City Council hereby adopts the following vendor locations as those from which vending shall be permitted:\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nStreet\n\r\n\nFrom:\n\r\n\nTo:\n\r\n\nSide\n\r\n\nNumber of Locations\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n[8th\n\r\n\nArch\n\r\n\nFilbert\n\r\n\nEast\n\r\n\n1]\n\r\n\n\r\n\n\r\n\n[8th\n\r\n\nFilbert\n\r\n\nMarket\n\r\n\nEast\n\r\n\n2]\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n[8th\n\r\n\nFilbert\n\r\n\nMarket\n\r\n\nWest\n\r\n\n3]\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n[9th\n\r\n\nFilbert\n\r\n\nMarket\n\r\n\nWest\n\r\n\n2]\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "18b772c08a5ce0ae372cb8951f5843bb202e579c0149f25f0a8dabe59201b759"
+}

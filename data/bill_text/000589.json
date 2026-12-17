@@ -1,0 +1,28 @@
+{
+ "file_number": "000589",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/2/2000",
+ "title": "Amending Section 1 (b) of an Ordinance (Bill No. 000374) approved August 11, 2000, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 121 by striking from the City Plan and vacating a portion of Chang street, and by placing a dead end turn around at the terminus of Chang street, all under certain terms and conditions.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225027&GUID=9764F4EC-0533-434B-999B-5B67DB4CF015&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00058900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198344&GUID=DE4BB9CF-1B93-45F8-B7D0-0599278C4212"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 1 (b) of an Ordinance (Bill No. 000374) approved August 11, 2000, entitled \"An Ordinance authorizing the revision of lines and grades on a portion of City Plan No. 121 by striking from the City Plan and vacating a portion of Chang street, and by placing a dead end turn around at the terminus of Chang street, all under certain terms and conditions.\"\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 1 (b) of an Ordinance (Bill No. 000374) approved August 11, 2000, is hereby amended as follows:\n\r\n\n\r\n\n(b) By placing on the City Plan a dead end turn around on the [easterly] {+westerly+} side of Chang street from a point approximately eighty (80) feet north of Poplar street to a point approximately fifty-nine (59) feet northwardly therefrom, having a width of twelve (12) feet.\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5a19c511d0be09413cb49e6d01093e366f8aabf6338db2e4c0ec9ee5de7fbb3a"
+}

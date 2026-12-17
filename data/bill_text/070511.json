@@ -1,0 +1,30 @@
+{
+ "file_number": "070511",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/25/2007",
+ "title": "Amending Section 6-307 of The Philadelphia Code, entitled \"Foods Containing Artificial Trans Fats,\" by exempting certain bakeries from the provisions prohibiting the use of artificial trans fats, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231567&GUID=E285B983-2F2B-4C6D-B811-DAEFE3D856F1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07051100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196638&GUID=EF2E1747-19C1-4A79-A595-F02C5E0ACDDD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-307"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #333333;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #003399;\r\n}\r\nspan.st5 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st6 \r\n{\r\nfont-family: Arial;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 6-307 of The Philadelphia Code, entitled Foods Containing Artificial Trans Fats, by exempting certain bakeries from the provisions prohibiting the use of artificial trans fats, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 6-307 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§6-307. Foods Containing Artificial Trans Fats.\n\r\n\n\r\n\n(1) No person shall store, distribute, hold for service, use in preparation of any menu item or serve any foods containing artificial trans fat, as defined in this section, in any food service establishment except food that is served directly to patrons in a manufacturer's original sealed package.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(4) Exemptions: The following establishments shall be exempt from the provisions of this section for bakery products only:+}\n\r\n\n\r\n\n{+(a) Any establishment engaged both in the preparation and retail sale of bakery products on the premises; or any other location operated by such establishment for the retail sale of its bakery products, provided it operates no more than three (3) such retail sales locations within the City.+}\n\r\n\n\r\n\n[(4)] {+(5) * * *+}\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e6c4b98af8699ad3b25e2d0b31a56098f7e4e6a2c1762e6c4413c650af0c218c"
+}

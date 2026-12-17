@@ -1,0 +1,31 @@
+{
+ "file_number": "240120",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapters 11-203 and 11-204 of The Philadelphia Code to impose penalties on applicants for failure to comply with the terms of their permit for the complete and satisfactory replacement of the permanent paving.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6562961&GUID=423B2417-E30B-4F90-9130-4E03628E2670&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24012000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12730491&GUID=1159DEEB-168C-4F8B-A86D-0881CF963132"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "11-203",
+  "11-204"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapters 11-203 and 11-204 of The Philadelphia Code to impose penalties on applicants for failure to comply with the terms of their permit for the complete and satisfactory replacement of the permanent paving.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 11-203 of the Philadelphia Code is amended to read as follows:\n\nTitle 11. The Streets\n\nChapter 11-200 Openings and Excavations in The Streets\n\n§ 11-203. Sewer and Water Pipe and Other Underground Service.\n\n* * *\n\n(11) No permit shall be issued to any person who has violated this Chapter until all charges, fines and penalties have been paid. {+The permitting department is authorized to impose additional penalties in an amount not exceeding $150.00 per violation, per day, upon the person who has violated this Chapter.+}\n\n* * *\n\n§ 11-204. Underground Wires.\n\n(1) No person permitted under Chapter 11-700 to construct underground wires in any street shall commence work thereon until he has obtained a permit as provided in Chapter 11-700.\n\n(2) No such permit shall be issued without the approval of the Department of Streets and of the Department concerned with the underground structures.\n\n(a) Any work done under this Section shall be done in accordance with the regulations of the appropriate City departments.\n\n(3) The permit shall provide that the permittee shall, at his own cost and expense, repave and maintain in a satisfactory manner as much of the street pavement as is opened under authority of the permit.\n\n{+(4) No permit shall be issued to any person who has violated this Chapter until all charges, fines and penalties have been paid. The permitting department is authorized to impose additional penalties in an amount not exceeding $150.00 per violation, per day, upon the person who has violated this Chapter. This paragraph shall not apply to a permittee whose compliance is already required by and enforceable under an existing right-of-way agreement or franchise.+}\n\n([4]{+5+}) Any person who has been permitted to lay underground wires shall relocate such wires upon the written request of the Department of Streets or any other City agency, when they will interfere with proposed construction.\n\nSection 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "822dbfbe4349081f00ba58e8c7a4beb1aa00fd9da18c586307372ebf9d35d2fb"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "200558",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-1303.4 of The Philadelphia Code, entitled “Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties,” by modifying the start date of certain changes to tax abatements with respect to new construction of residential properties, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4668777&GUID=651F4DED-C13B-4D4E-B21D-A985617DC501&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 20055800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8864648&GUID=B6E38A61-A976-4F04-99E1-2B03F041795A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-1303.4 of The Philadelphia Code, entitled “Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties,” by modifying the start date of certain changes to tax abatements with respect to new construction of residential properties, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1300. REAL ESTATE TAXES\n\n* * *\n\n§ 19-1303.4. Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties.\n\n* * *\n\n(5) Exemption Schedule.\n\n(1) With respect to applications for exemption initially applied for on or before [December 31, 2020] {+December 31, 2023+}, one hundred percent (100%) of the assessable amount of the construction costs shall be exempted from real estate taxes for a period of ten years immediately following the date on which settlement is made, and a required certificate of use and occupancy is issued on an eligible dwelling unit. After the tenth year, the exemption shall terminate.\n\n(2) With respect to applications for exemption initially applied for after [December 31, 2020] {+December 31, 2023+}, the assessable amount of the construction costs shall be exempted from real estate taxes for a period of ten years immediately following the date on which settlement is made, and a required certificate of use and occupancy is issued on an eligible dwelling unit, as follows: one hundred percent (100%) of the assessable amount of the construction costs shall be exempted in the first year; ninety percent (90%) in the second year; eighty percent (80%) in the third year; seventy percent (70%) in the fourth year; sixty percent (60%) in the fifth year; fifty percent (50%) in the sixth year; forty percent (40%) in the seventh year; thirty percent (30%) in the eighth year; twenty percent (20%) in the ninth year; and ten percent (10%) in the tenth year. After the tenth year, the exemption shall terminate.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect upon the enactment into law, on or before December 31, 2020, of Bill No. ________, providing for a Construction Impact Tax imposed on the privilege of constructing or making improvements to certain structures.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "923851a071aff974473cb89b80f440b6f521859f41835674995d360d11d2cf72"
+}

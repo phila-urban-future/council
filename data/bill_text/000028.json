@@ -1,0 +1,36 @@
+{
+ "file_number": "000028",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2000",
+ "title": "Amending Title 19 of The Philadelphia Code, entitled \"Finance, Taxes and Collections,\" by amending Chapter 19-2500 entitled \"Real Estate Non-Utilization Tax\" by changing the definition of vacant and abandoned property for the purpose of taxation under this section, changing the rate of assessment of the tax and modifying the means of collection, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224465&GUID=C1B0AA68-B37F-4E71-9288-F30A05A0DF27&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00002801.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198190&GUID=5358EC7F-B0B5-490E-91E5-97E3428F6E14"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2502",
+  "19-2503",
+  "19-2504",
+  "19-2506"
+ ],
+ "sections_cited": [],
+ "n_additions": 20,
+ "n_deletions": 4,
+ "italic_runs": 30,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” by amending Chapter 19-2500 entitled “Real Estate Non-Utilization Tax” by changing the definition of vacant and abandoned property for the purpose of taxation under this section, changing the rate of assessment of the tax and modifying the means of collection, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2500 of The Philadelphia Code, relating to “Real Estate Non-Utilization Tax”, is hereby amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTION\n\n* * *\n\nCHAPTER 19-2500. REAL ESTATE NON-UTILIZATION TAX\n\n* * *\n\n§19-2502. DEFINITIONS.\n\n* * *\n\n(1) “[Vacant and a ]{+A+}bandoned property.” Any property {+that is not a vacant lot, as defined in this Section; and+} which has:\n\n(a) either (i) remained continuously unoccupied during the privilege year {+and for the prior four calendar years+} or (ii) has been licensed as vacant for the entire privilege year in accordance with the provisions of [Chapter 7-500 of] {+Section PM-102.4 of Title 4 of+} The Philadelphia Code; and either\n\n(b) (i) (in the case of property containing one or more buildings used in whole or in part for one or more dwelling units immediately prior to the time such property became vacant) has been under continuous designation as a public nuisance pursuant to [Chapter 7-600] {+Section PM-307.0 of Title 4+} of The Code during the privilege year {+and for the year immediately preceding the privilege year+}; or\n\n(ii) (in the case of property containing one or more buildings none of which were used in whole or in part for one or more dwelling units immediately prior to the time such property became vacant) has been under continuous citation by an agency of the City for violation of Philadelphia Code provisions relating to the health or safety of citizens during the privilege year {+and for the year immediately preceding the privilege year.+}\n\n(iii) (in the case of land not containing any building) has been continuously under citation for violating Section [7-301(4) or 7-50293)] {+PM-102.4 or PM-302.0 of Title 4+} of The Philadelphia Code during the privilege year.\n\n* * *\n\n{+(5) “Vacant lot.” Any property which:+}\n\n{+(a) is unimproved or contains no buildings that are in compliance with all provisions of The Philadelphia Code relating to the health or safety of citizens; and+}\n\n{+(b) has a lien for demolition of any structures by the Department of Licenses and Inspections.+}\n\n§19-2503. Imposition of Tax.\n\n(1) A tax upon the privilege of utilizing property as vacant and abandoned property within the City during any privilege year commencing with the privilege year beginning with January 1, 1982, and every privilege year thereafter, is hereby imposed and assessed for 1982, and each year thereafter {+through and including calendar year 2000+}.\n\n{+(2) A tax upon the privilege of utilizing property as a vacant lot or abandoned property within the City during any privilege year commencing with the privilege year beginning January 1, 2001, and every privilege year thereafter, is hereby imposed and assessed for 2001, and each year thereafter.+}\n\n§19-2504. Rate of Tax.\n\n(1) The tax authorized by this Chapter {+for any privilege year commencing prior to January 1, 2001+}, shall be measured by the assessed value of the real estate at the rate of ten (10) dollars for each one hundred (100) dollars of the assessed value of the real estate as most recently returned by the Board of Revision of Taxes.\n\n{+(2) (a) The tax authorized by this Chapter for abandoned property for any privilege year commencing January 1, 2001, or thereafter shall be measured by the assessed value of the real estate at the rate of five percent of the assessed value of the real estate as most recently returned by the Board of Revision of Taxes.+}\n\n{+(b) The tax authorized by this Chapter for vacant lots for any privilege year commencing January 1, 2001, or thereafter shall be measured by the assessed value of the real estate at the rate of ten percent of the assessed value of the real estate as most recently returned by the Board of Revision of Taxes.+}\n\n* * *\n\n§19-2506. Appeals.\n\n(1) In any appeal from the imposition of the tax set forth in this Section, the Tax Review Board shall find in favor of an appellant who shows that the property assessed:\n\n{+* * *+}\n\n{+(c) In the case of vacant lots, had been completely fenced during the entire privilege year or subject to a written agreement, with the parties intending to be legally bound, between the owner of property abutting the vacant lot and the owner of the vacant lot allowing the abutting owner use of the vacant lot; or+}\n\n{+(d) In the case of vacant lots, is owned by the abutting property owner.+}\n\nSECTION 2. This Ordinance shall take effect January 1, 2001.\n\n____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "48d8fb64e6b59cd663b7fe5ce9457ed074f05ab8b875a5f4b46e62c05e1535e0"
+}

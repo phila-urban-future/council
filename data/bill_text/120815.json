@@ -1,0 +1,30 @@
+{
+ "file_number": "120815",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-3100 by requiring the filing and enforcement of judgments for delinquent taxes in any jurisdiction in the United States where the judgment debtor has assets and requiring the submission of an annual report, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236799&GUID=E087F102-2F94-4C2D-8572-2D60240CB1AB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 12081500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2203192&GUID=577FCB74-5FBA-4576-866E-FE2EF24700E8"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-3102"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 2,
+ "italic_runs": 26,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-3100 by requiring the filing and enforcement of judgments for delinquent taxes in any jurisdiction in the United States where the judgment debtor has assets and requiring the submission of an annual report, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-3100 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-3100. ATTORNEY AND OTHER COLLECTION FEES IN COLLECTION MATTERS; RETENTION OF PRIVATE ATTORNEYS AND OTHER COLLECTORS[.]{+; OBLIGATION TO FILE AND ENFORCE JUDGMENTS; ANNUAL REPORTS.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 19-3102. Retention of Private Attorneys and Collection Agencies in Collection Matters[.]{+; Obligation to File and Enforce Judgments; Annual Reports.+}\n\r\n\n\r\n\r\n\nWhen the Law Department retains private attorneys or collection agencies to handle to completion the collection of delinquent taxes and municipal claims, and for related matters, such contracts may be made on a contingent fee or hourly rate basis and shall be for such term and contain such conditions as the City Solicitor deems necessary or desirable in the interest of the City.\n\r\n\n\r\n\n\r\n\r\n\n{+The Law Department, through its own attorneys or through the retention of local counsel, shall in the discretion of the City Solicitor, file and enforce all judgments for delinquent taxes and city claims in any jurisdiction in the United States where the judgment debtor has assets real or personal, that can be attached in satisfaction of the City's delinquent taxes or claims.+}\n\r\n\n\r\n\n\r\n\r\n\n{+The Law Department shall file a report with the Chief Clerk of City Council by January 31 of each fiscal year detailing the:+}\r\n\r\n\n{+The number of judgments filed in foreign jurisdictions and where;+}\n\r\n\n\r\n\n\r\n\n\r\n\r\n\n{+The dollar-amount of the City taxes or claims represented by the judgments filed in foreign jurisdictions;+}\n\r\n\n\r\n\n\r\n\r\n\n{+The dollar-aount recovered as a result of filing and enforcing judgments in foreign jurisdictions; and+}\n\r\n\n\r\n\n\r\n\n\r\n\r\n\n{+The costs incurred during the preceding fiscal year related to filing and enforcing judgments in the foreign jurisdictions.+}\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9c040fb54bd6d25d0f74522da3a1c63ce51a0fd903ef08325ce12260db1cfe11"
+}

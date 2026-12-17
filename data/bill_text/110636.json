@@ -1,0 +1,30 @@
+{
+ "file_number": "110636",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1629 of The Philadelphia Code, entitled \"North Central Philadelphia Community Special District Controls,\" by specifically amending Section 14-1629(3), entitled \"District Boundaries,\" to prohibit student housing in certain neighborhoods near Temple University; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235673&GUID=16334365-6243-4949-A9F0-92A3B402323E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11063600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202205&GUID=55A57CDE-16E8-41B9-ACBF-C9CBFB95B944"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1629"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-1629 of The Philadelphia Code, entitled North Central Philadelphia Community Special District Controls, by specifically amending Section 14-1629(3), entitled District Boundaries, to prohibit student housing in certain neighborhoods near Temple University; all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n* * *\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\r\n\n* * *\n\r\n\n§ 14-1629. North Central Philadelphia Community Special District Controls.\n\r\n\n* * *\n\r\n\r\n\nDistrict Boundaries. For the purposes of this Section, the North Central Philadelphia Special District Controls shall apply to all residentially zoned (R9A, R10, R13, R20) properties within the following areas:\n\r\n\n\r\n\n* * *\n\r\n\n{+(h) The area bounded by N. 19th Street on the west, Lehigh Avenue on the north, Ninth Street on the east, southward along 9th Street to Cecil B. Moore Avenue, westward along Cecil B. Moore Avenue to 13th Street, southward along 13th Street to Girard Avenue, and Girard Avenue from 13th Street to 19th Street on the south.+}\n\r\n\n\r\n\n(4) Prohibited Uses. Within the area subject to the North Central Philadelphia Special District Controls, and notwithstanding any other Chapter of this Title, the following uses shall be prohibited:\n\r\n\n(a) Multiple-family dwellings;\n\r\n\n(b) Apartment houses;\n\r\n\n(c) Tenement houses;\n\r\n\n(d) Student housing not owner-occupied;\n\r\n\n(e) Fraternity/Sorority houses.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b21e2138d1c3342e0fed987039fadbd4dc71fe0303614be1a161f89f80ff126c"
+}

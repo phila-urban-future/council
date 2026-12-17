@@ -1,0 +1,28 @@
+{
+ "file_number": "150055",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/12/2015",
+ "title": "Establishing parking regulations in the vicinity of: Christian street and 11th street; Cross street and 10th street; Queen street and Front street; Moore street and 12th street; Water street and Washington avenue; Fitzgerald street and 11th street; Clarion street and Porter street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2160750&GUID=75BFF5D3-773F-4500-91E0-C57535791685&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15005500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3677971&GUID=F7174A68-7914-4028-8C3D-223F6183AAD1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing parking regulations in the vicinity of: Christian street and 11th street; Cross street and 10th street; Queen street and Front street; Moore street and 12th street; Water street and Washington avenue; Fitzgerald street and 11th street; Clarion street and Porter street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nQueen street, both sides, Front street - Swanson street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP #7\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nCross street, north side, 10th street - 11th street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n7:00 A.M. to Midnight\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP #23\n\r\n\n\r\n\n\r\n\nSECTION 3. The following parking regulation is hereby established:\n\r\n\n\r\n\nChristian street, both sides, 11th street - 12th street.\n\r\n\n\r\n\nNew Regulation\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nMonday - Friday\n\r\n\nExcept RPP #22\n\r\n\n\r\n\nOld Regulation\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. - 6:30 P.M.\n\r\n\nMonday - Friday\n\r\n\n\r\n\n\r\n\nSECTION 4. The following parking regulation is hereby established:\n\r\n\n\r\n\nMoore street, both sides, 12th street to 13th street.\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept RPP #24\n\r\n\n\r\n\nSECTION 5. The following parking regulation is hereby established:\n\r\n\n\r\n\nWater street, west side, Washington avenue to Christian street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to Midnight\n\r\n\nExcept Sunday\n\r\n\nExcept RPP #7\n\r\n\n\r\n\nSECTION 6. The following parking regulation is hereby established:\n\r\n\n\r\n\nFitzgerald street, north side, 11th street to 12th street.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 8:00 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept RPP #24\n\r\n\n\r\n\nSECTION 7. The following parking regulation is hereby established:\n\r\n\n\r\n\nClarion street, west side, Porter street to Moyamensing avenue.\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\nExcept Saturday and Sunday\n\r\n\nExcept RPP #24\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c854ed78a71e85ac186fdef585df1181cbb67f1a4f623b77dd06b6d5139eb66c"
+}

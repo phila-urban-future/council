@@ -1,0 +1,28 @@
+{
+ "file_number": "030246",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/12/2003",
+ "title": "Naming and designating the Southwark Branch of the Free Library of Philadelphia located at 932 South Seventh street as the \"Charles Santore Branch of the Free Library of Philadelphia.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227103&GUID=BCA1AEE6-BE64-4BEA-A351-A7940DB833A9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03024600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198972&GUID=3C095D85-3C9A-46DE-8DBB-0BB29B30F4B2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nNaming and designating the Southwark Branch of the Free Library of Philadelphia located at 932 South Seventh street as the \"Charles Santore Branch of the Free Library of Philadelphia.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Southwark Branch of the Free Library of Philadelphia located at 932 South Seventh street is hereby named and designated the Charles Santore Branch of the Free Library of Philadelphia.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "79a8a54c6d45380683b06321e35bf1cabdf45706ff01417a1b841714ccdd83e5"
+}

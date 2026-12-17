@@ -1,0 +1,30 @@
+{
+ "file_number": "150706",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/15/2015",
+ "title": "Authorizing the paving of Bucknell Street from Oxford Street to Jefferson Street, Twenty-Third Street from Oxford Street to Jefferson Street, and Bolton Street from Croskey Street to Twenty-Third Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2460914&GUID=DFA3E9BB-A36B-4F51-A853-F86C0B60490C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15070600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4115356&GUID=E93C6194-5E15-4E34-A7A8-010BE83A1BBA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the paving of Bucknell Street from Oxford Street to Jefferson Street, Twenty_Third Street from Oxford Street to Jefferson Street, and Bolton Street from Croskey Street to Twenty_Third Street, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Procurement Commissioner, pursuant to the provisions of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Bucknell Street from Oxford Street to Jefferson Street, Twenty_Third Street from Oxford Street to Jefferson Street, and Bolton Street from Croskey Street to Twenty_Third Street, said paving being required for new residential development.\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the City Solicitor and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Bucknell Street from Oxford Street to Jefferson Street, Twenty_Third Street from Oxford Street to Jefferson Street, and Bolton Street from Croskey Street to Twenty_Third Street at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\nSECTION 3. No contract or agreement for the paving work authorized herein shall be entered into unless and until the said streets have been properly dedicated or opened to the use of the public.\n\nSECTION 4. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\nEnd",
+ "certified_version": "",
+ "sha256": "cd917eb703c6d11034e763aae7a0579b3ac8984c46f9fbe05d8b652b93525e32"
+}

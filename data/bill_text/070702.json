@@ -1,0 +1,28 @@
+{
+ "file_number": "070702",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2007",
+ "title": "Establishing a no parking anytime regulation on the east side of Frankford Avenue, between Knights Road and Grant Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231757&GUID=33B764D9-1505-49CB-839F-6C1DC4EBCFCC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07070200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196721&GUID=DAC840DE-F4E0-49FC-95D1-B6BE2D5D5924"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking anytime regulation on the east side of Frankford Avenue, between Knights Road and Grant Avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no parking anytime regulation is hereby established:\n\r\n\n\r\n\nNO PARKING ANYTIME\n\r\n\n\r\n\nThe east side of Frankford Avenue, between Knights Road and Grant Avenue.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "788c352b95217efc6849352925df037c9342241d8f7230ae3ec9bba5942facea"
+}

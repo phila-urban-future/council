@@ -1,0 +1,32 @@
+{
+ "file_number": "240495",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/13/2024",
+ "title": "Authorizing the vacating of Beaumont Street from Fifty-First Street to its terminus southwestwardly therefrom.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6703013&GUID=C1688586-E633-417E-A948-A057D5811CB6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24049500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12977730&GUID=F4AF549E-C23E-434C-B1B0-B91EEC71B325"
+  },
+  {
+   "name": "CertifiedCopy24049500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13286503&GUID=EC3F0ACA-B5A9-475D-9EF5-CB545FBE3DB9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the vacating of Beaumont Street from Fifty-First Street to its terminus southwestwardly therefrom.\n\nBody\n\nWHEREAS, Beaumont Street (formerly known as Ameaseka Street), from Fifty-First Street to a terminus southwestwardly therefrom, was opened for public use by a dedication made on May 26, 1859, but was not plotted on the City Plan; and\n\nWHEREAS, the said Beaumont Street was not paved or otherwise improved and is not in use by public traffic; and\n\nWHEREAS, it is desirous for the City to vacate any rights in the bed of said Beaumont Street and allow it to revert to private property;\n\nNOW, THEREFORE,\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Board of Surveyors of the Department of Streets is hereby authorized to adopt a resolution and approve a plan vacating Beaumont Street from Fifty-First Street to its terminus southwestwardly therefrom at the northeasterly line of the West Chester and Philadelphia Railroad, within the area designated as City Plan No. 184.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "c5966c558892af660d35adcd15cf10aa28ff87a6ceb8ea7b0929ccfaa27dd244"
+}

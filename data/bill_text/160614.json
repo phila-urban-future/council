@@ -1,0 +1,28 @@
+{
+ "file_number": "160614",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2016",
+ "title": "Establishing a no truck parking regulation on both sides of Edmund Street, from Bleigh Avenue to Cottman Avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2748221&GUID=1187F10B-DDA3-48D2-BC7E-6B18F47C3B39&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16061400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4884120&GUID=1DEA42E6-3B27-44CC-8589-9802CF810302"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Edmund Street, from Bleigh Avenue to Cottman Avenue.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nBoth sides of Edmund Street from Bleigh Avenue to\n\nCottman Avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "1c71e31087949b3a3e06a976aa1fdb7c3fb9a15a0eeb74414a714835a87b5707"
+}

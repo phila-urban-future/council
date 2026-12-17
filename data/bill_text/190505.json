@@ -1,0 +1,36 @@
+{
+ "file_number": "190505",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/26/2019",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled “Health Code,” by adding a new Chapter 6-311, entitled “Children’s Meals at Food Service Establishments.”",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3974607&GUID=E64B9FBA-289E-43BB-A02A-241DAAEEFFCA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy19050501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7755004&GUID=6D1BCE3D-3522-4135-B961-434C918EFD7D"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "6-102",
+  "6-311"
+ ],
+ "sections_cited": [
+  "1-112"
+ ],
+ "n_additions": 12,
+ "n_deletions": 0,
+ "italic_runs": 19,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 6 of The Philadelphia Code, entitled “Health Code,” by adding a new Chapter 6-311, entitled “Children’s Meals at Food Service Establishments.”\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 6 of The Philadelphia Code is amended to read as follows:\n\nTITLE 6. HEALTH CODE\n\n* * *\n\nCHAPTER 6-100. GENERAL PROVISIONS.\n\n* * *\n\n§ 6-102. Definitions.\n\n* * *\n\n{+(6.3) Children’s Meal. Any combination of food and beverage items offered for sale together at a single price and primarily intended for consumption by children.+}\n\n* * *\n\n{+(11.1) Default Beverage. Any beverage that is automatically included or offered as part of a children’s meal, absent a specific request by the purchaser of the children’s meal for an alternative beverage.+}\n\n* * *\n\nCHAPTER 6-300. FOOD.\n\n* * *\n\n{+§ 6-311. Children’s Meals at Food Service Establishments.+}\n\n{+(1) No Food Service Establishment that offers a Children’s Meal that includes a beverage shall offer as a Default Beverage, or include in a menu of beverage options for such Children’s Meal, any beverage other than one of the following:+}\n\n{+(a) water, sparkling water or flavored water, with no added natural or artificial sweeteners;+}\n\n{+(b) nonfat or one percent flavored or unflavored milk or non-dairy milk alternative containing no more than 130 calories per container or serving as offered for sale; or+}\n\n{+(c) one hundred percent fruit or vegetable juice, or fruit or vegetable juice combined with water or carbonated water, with no added natural or artificial sweeteners, in a serving size of no more than eight ounces.+}\n\n{+(2) Nothing in this Section prohibits a Food Service Establishment from selling, or a customer from purchasing, a beverage other than the Default Beverage offered with a Children’s Meal, if the customer requests the substitute or alternative beverage.+}\n\n{+(3) The Department and Board may take all actions necessary for the implementation of this Section, including the promulgation of regulations by the Board.+}\n\n{+(4) Compliance with this Section shall be required three (3) months after the effective date.+}\n\n{+(5) Penalties. A violation of this Section shall be punishable by a fine of up to five hundred dollars ($500). For the purpose of enforcing the provisions of this Section, notices of violation shall be issued by authorized Department inspectors or any other persons authorized to enforce ordinances. Such notices of violation shall be issued under the procedures set forth in § 1-112, except that the amount required to be remitted in response to a notice of violation shall be two hundred fifty dollars ($250).+}\n\nSECTION 2. This Ordinance shall take effect April 1, 2020.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f434746f2b59498b9fc934ea8f95d049032e6ae05220353a164268590a2285c4"
+}

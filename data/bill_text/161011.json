@@ -1,0 +1,28 @@
+{
+ "file_number": "161011",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Bill No. 160171 (approved June 20, 2016), entitled \"An Ordinance to adopt a Fiscal 2017 Capital Budget,\" by adding, revising, and/or removing certain projects, amounts and sources, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2892212&GUID=B2B678E7-047B-4A95-8AAA-DCFDCDA9F194&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 16101100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4803147&GUID=A8B86129-AFB7-4C7F-A4B7-634BE635365A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 3,
+ "italic_runs": 1,
+ "strike_runs": 3,
+ "markup": "Title\n\nAmending Bill No. 160171 (approved June 20, 2016), entitled “An Ordinance to adopt a Fiscal 2017 Capital Budget,” by adding, revising, and/or removing certain projects, amounts and sources, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 1 of Bill No. 160171 (approved June 20, 2016) is hereby amended to read as follows (matter added by amendment is in bold; matter deleted by amendment is in [-strikeout-]):\n\nSECTION 1. A Capital Budget for the Fiscal Year 2017, totaling two billion five hundred [-forty-two-] forty-three million eight hundred six thousand and two hundred forty-two dollars [-($ 2,542,806,242)-] ($ 2,543,806,242), is hereby adopted as set forth in the attached Exhibit A.\n\nSECTION 2. Exhibit A of Bill No. 160171 (approved June 20, 2016) is hereby amended to incorporate the following changes:\n\n1. Under the “FREE LIBRARY” category, immediately after the “Rebuilding Community Infrastructure” project, insert a new project with the following attributes:\n\nProject Id: 52A1\n\nBudget Year: 2017\n\nProject Name: Free Library Improvements\n\nFunding Source: GO\n\nAmount: 1,000,000\n\n2. Conform all subtotals and totals shown in Exhibit “A” to reflect the increased and additional appropriation set forth in this amendment.\n\nEnd",
+ "certified_version": "",
+ "sha256": "25fe6fc21c53097330faee49cbe191fb87f057ba933b525dde2f18866944c0d0"
+}

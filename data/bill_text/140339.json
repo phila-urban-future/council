@@ -1,0 +1,30 @@
+{
+ "file_number": "140339",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning And Planning,\" by regulating the placement and location of utility meters in historic districts and on historic buildings and making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1737618&GUID=08839B1D-5A9D-4D75-8241-AF55A4DE185A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14033900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3052867&GUID=311ED434-682D-4CB3-83BD-A8CC231F7362"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-703"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 1,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning And Planning, by regulating the placement and location of utility meters in historic districts and on historic buildings and making technical changes, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nWHEREAS, Among the salutary purposes of the Historic Preservation Ordinance is the preservation and protection of historic districts and historic buildings to promote the architectural, cultural, historical, educational and economic values of the City; and\n\r\n\n\r\n\nWHEREAS, When appurtenances, such as utility meters, are placed in a publicly visible location on the exterior of historic buildings and buildings in historic districts, they detract from the architectural, cultural, historical, educational and economic integrity of those buildings and districts; and\n\r\n\n\r\n\nWHEREAS, Council desires to continue to ensure the preservation and protection of the City's valuable historic resources by regulating the placement of new utility meters in historic districts and on historic buildings; now, therefore\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-700. DEVELOPMENT STANDARDS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 14-703. Form and Design.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(4) Attached Building Design Standards.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(5) Design Standards for Historic Districts and Historic Buildings.+}\n\r\n\n\r\n\n{+(a) For historic districts and historic buildings, new utility meters shall be placed and located within the interior of buildings; however, when public safety requires, new utility meters may be placed on the exterior of buildings, provided the meters are not visible from any street frontage.+}\n\r\n\n\r\n\n{+(b) Each utility company shall file an annual report with the Philadelphia Historical Commission and with the Chief Clerk of Council, with a copy to the Council President, detailing: (i) the total number of utility meters that were installed, within the previous calendar year, in historic districts and on historic buildings; (ii) the number of such meters that were located on the exterior of buildings, the reason for the exterior location and whether the meters are visible from a street frontage.+}\n\r\n\n\r\n\n[(5)] {+(6)+} * * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate matter added.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "b9cf40304a0008f9b0de246ded0cb19208f6e8286e2285c572d731bba028c6e2"
+}

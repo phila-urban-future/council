@@ -1,0 +1,34 @@
+{
+ "file_number": "160810",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2016",
+ "title": "Amending Chapter 19-1400 of The Philadelphia Code, entitled \"Realty Transfer Tax,\" by closing certain loopholes, including by amending the definition of \"value\" as it relates to acquired real estate companies, the definitions of \"real estate company\" and \"acquired real estate company,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2843443&GUID=5132C326-D781-4385-86C4-0F4B77EAA150&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16081001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4888553&GUID=196A8A91-3AD3-4DB7-8D18-572A5248ECE0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1402",
+  "19-1407"
+ ],
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 5,
+ "italic_runs": 10,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-1400 of The Philadelphia Code, entitled “Realty Transfer Tax,” by closing certain loopholes, including by amending the definition of “value” as it relates to acquired real estate companies, the definitions of “real estate company” and “acquired real estate company,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-1400 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 19-1400. REALTY TRANSFER TAX.\n\n* * *\n\n§ 19-1402. Definitions.\n\n* * *\n\n(11) Real estate company.\n\n(a) A corporation or association which is primarily engaged in the business of holding, selling or leasing real estate, ninety percent or more of the ownership interest in which is held by thirty-five or fewer persons and which:\n\n(i) derives sixty percent or more of its annual gross receipts from the ownership or disposition of real {+estate or title to real+} estate; or\n\n(ii) holds real {+estate or title to real+} estate, the value of which comprises fifty percent or more of the value of its entire tangible asset holdings exclusive of tangible assets which are freely transferable and actively traded on an established market; or\n\n* * *\n\n(14) Value.\n\n* * *\n\n(b) In the case of a gift of real estate where the transfer is not arms length, sale by execution upon a judgment or upon the foreclosure of a mortgage by a judicial officer, or upon a deed in lieu of foreclosure, transactions without consideration or for consideration less than the actual monetary worth of the real estate, a lease subject to tax pursuant to § 19-1402(12)(b), an occupancy agreement, a leasehold or possessory interest, any exchange of properties, a transfer by merger, consolidation, or acquisition, a transfer effectuated pursuant to a plan of liquidation and dissolution, or the real estate of an acquired real estate company [or] {+that is+} a family farm corporation, the actual monetary worth of the real estate as determined by adjusting the assessed value of the real estate, as determined by the Board of Revision of Taxes for City real estate tax purposes, for the common level ratio factor for the City as established by the State Tax Equalization Board: Provided, that the value of real estate [transferred pursuant to a plan of liquidation and dissolution of a corporation or an association shall not include the proportionate value of the real estate which is attributable to securities or shares owned by persons who filed a Certificate of Transfer and paid Realty Transfer Tax upon the acquisition of the securities and shares;] {+shall never be less than the readily ascertainable market value of any property (including cash) for which the real estate is exchanged; and provided, further, that this subsection (b) shall not apply to any exchange of real estate exclusively for property (including cash) with a readily ascertainable fair market value;+}\n\n* * *\n\n{+(e) In the case of the real estate of an acquired real estate company other than a family farm corporation, the monetary value of the real estate directly or indirectly held by the company. Where the change in ownership is part of a bona fide arm’s length sale, there shall be a rebuttable presumption that the monetary value is the actual consideration paid for the company, provided that the taxpayer may rebut that presumption by alternative proof of the actual value of the included real estate.+}\n\n§ 19-1407. Acquired Real Estate Company.\n\n(1) A real estate company is an acquired real estate company upon a change in the ownership interest in the company, however effected, if the change:\n\n(a) does not affect the continuity of the company; and\n\n(b) of itself or together with prior changes has the effect of transferring, directly or indirectly, [ninety percent (90%)] {+seventy-five percent (75%)+} or more of the total ownership interest in the company within a period of [three (3)] {+six (6)+} years. A transfer shall be considered to have occurred within a period of [three] {+six+} years of another transfer or transfers, if a legally binding commitment to execute that transfer was made within that period.\n\nThe tax is measured by the value of the cumulative percentage of change.\n\n* * *\n\nSECTION 2. This Ordinance shall be effective July 1, 2017.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4e7dc181bae394883da16e319ac096fd958bd1d4d120f5637d2b58a463e05aa3"
+}

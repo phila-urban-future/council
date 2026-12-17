@@ -1,0 +1,32 @@
+{
+ "file_number": "130805",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2013",
+ "title": "Amending Section 10-1001 of The Philadelphia Code (\"Fees of Commissioner of Records\") to raise the fee for recording documents, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1502868&GUID=C4CDD471-E2B2-4876-99FB-B7C70B071931&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy13080500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2768843&GUID=091D8164-E6B5-4CBA-97B3-1E6171F235F0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-1001"
+ ],
+ "sections_cited": [
+  "2-202"
+ ],
+ "n_additions": 6,
+ "n_deletions": 4,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 10-1001 of The Philadelphia Code (Fees of Commissioner of Records) to raise the fee for recording documents, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILDELPHIA HEREBY ORDAINS:+}\n\r\n\n\r\n\nSECTION 1. Section 10-1001 of The Philadelphia Code is hereby amended as follows:\n\r\n\n\r\n\n§ 10-1001. Fees of Commissioner of Records.\n\r\n\n\r\n\n(1) Unless otherwise specified by law, the fees to be charged and collected by the Commissioner of Records shall be as follows:\n\r\n\n\r\n\n(a) For recording deeds, [$204.00: $102.00] {+$209.00 to be allocated as follows: $107.00+} to be placed in the General Fund; and $102.00 to be placed in the Housing Trust Fund to be used for the purposes specified in Chapter 21-1600 of this Code; for deeds subject to additional fees under Section 2-202, additional fees in an amount determined by regulation of the Department of Records to cover the additional costs incurred by the City in investigating, processing, and administering the recordation of such deeds. Upon presentation of such proof as the Commissioner of Records may require, the fees imposed pursuant to this subsection (1)(a) shall be waived for recording any deed that transfers title from a deceased spouse or life partner, or the estate thereof, to the surviving spouse or life partner; or for recording any deed that confirms title in a surviving spouse or life partner. For those who present documentation that a recorded deed was fraudulent, recording fees for corrective deeds shall be waived; required documentation shall be determined by the Commissioner of Records.\n\r\n\n\r\n\n(b) For recording mortgages, [$174.00: $87.00] {+$179.00 to be allocated as follows: $92.00+} to be placed in the General Fund; and $87.00 to be placed in the Housing Trust Fund to be used for the purposes specified in Chapter 21-1600 of this Code.\n\r\n\n\r\n\n(c) For recording mortgage satisfaction pieces and the release and assignment of mortgages, [$172.00: $86.00] {+$177.00 to be allocated as follows:$91.00+} to be placed in the General Fund; and $86.00 to be placed in the Housing Trust Fund, to be used for the purposes specified in Chapter 21-1600 of this Code.\n\r\n\n\r\n\n(d) For notary public commissions, City, county, or special police officer commissions, powers of attorney, and any other instrument of writing, including filings under the Uniform Commercial Code, [$86.00] {+$91.00+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "59867be6856333831b53ca4815fd6ab3ecc9b6d3b9ea8376402b898782ced036"
+}

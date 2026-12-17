@@ -1,0 +1,28 @@
+{
+ "file_number": "110076",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on 21st street, east side, Chew avenue to Conlyn street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235112&GUID=091F9064-D208-4D81-8A95-ACB3BE00D5ED&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11007600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201889&GUID=EA0678B3-CA98-4BB5-A15B-F238AE791252"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 21st street, east side, Chew avenue to Conlyn street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 6:30 P.M.\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\n21st street, east side, Chew avenue to Conlyn street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f8d00d44cea82eb3f11042ed58fafa3a41fe629170fb5fca90443aeafd50e1e2"
+}

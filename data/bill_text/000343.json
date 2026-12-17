@@ -1,0 +1,30 @@
+{
+ "file_number": "000343",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 19 of The Philadelphia Code (\"Finance, Taxes and Collections\"), by amending Chapter 19-1400 (\"Realty Transfer Tax\") to clarify that the definition of value in Section 19-1402(14)(b) includes a deed in lieu of foreclosure as well as the foreclosure of a mortgage by a judicial officer.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224780&GUID=BAB3883E-C4A0-4D74-85BD-F626DA37122D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00034300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199172&GUID=C50C276D-BD6C-46BA-85BC-7D9CCBF343A4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1402"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 19 of The Philadelphia Code (\"Finance, Taxes and Collections\"), by amending Chapter 19-1400 (\"Realty Transfer Tax\") to clarify that the definition of value in Section 19-1402(14)(b) includes a deed in lieu of foreclosure as well as the foreclosure of a mortgage by a judicial officer.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 19 of The Philadelphia Code is amended to read as follows:\n\nTITLE 19. FINANCE, TAXES AND COLLECTIONS\n\n* * *\n\nCHAPTER 19-1400. REALTY TRANSFER TAX\n\n* * *\n\n§19-1402. Definitions.\n\n* * *\n\n(14) Value\n\n* * *\n\n(b) In the case of a gift of real estate where the transfers is not arms length, sale by execution upon a judgment or upon the foreclosure of a mortgage by a judicial officer, {+a transfer by a deed in lieu of foreclosure,+} transactions without consideration or for consideration less than the actual monetary worth of the real estate, a lease subject to tax pursuant to §19-1402(12)(b), an occupancy agreement, a leasehold or possessory interest, any exchange of properties, a transfer by merger, consolidation, or acquisition, a transfer effectuated pursuant to a plan of liquidation and dissolution, or the real estate of an acquired real estate company or family farm corporation, the actual monetary worth of the real estate as determined by adjusting the assessed value of the real estate, as determined by the Board of Revision of Taxes for city real estate tax purposes, for the common level ratio factor for the City as established by the State Tax Equalization Board: Provided, that the value of real estate transferred pursuant to a plan of liquidation and dissolution of a corporation or an association shall not include the proportionate value of the real estate which is attributable to securities or shares owned by persons who filed a Certificate of Transfer and paid Realty Transfer Tax upon the acquisition of the securities and shares;\n\n* * *\n\n____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "782226545e36a42a8de3c758a0918c2c308cf71ba5301718a4c40c7495f3c361"
+}

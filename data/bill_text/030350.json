@@ -1,0 +1,30 @@
+{
+ "file_number": "030350",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2003",
+ "title": "Authorizing the revision of lines and grades on portions of City Plan No. 27-S by striking from the City Plan and vacating the legally open portions of Dilworth street from Wolf street to Ritner street; by striking from the City Plan Ritner street from Dilworth street to Weccacoe avenue; by vacating Martin street from Weccacoe avenue to a point approximately two hundred eighty-one (281) feet southwestwardly therefrom, and by vacating Greenville street from Weccacoe avenue to Dilworth street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227207&GUID=ACCC7675-FE95-4AE7-B7B2-D1C7AC637E5F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03035000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199016&GUID=24EA7478-F8D1-45D4-896A-32DC7162678A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-403"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the revision of lines and grades on portions of City Plan No. 27-S by striking from the City Plan and vacating the legally open portions of Dilworth street from Wolf street to Ritner street; by striking from the City Plan Ritner street from Dilworth street to Weccacoe avenue; by vacating Martin street from Weccacoe avenue to a point approximately two hundred eighty-one (281) feet southwestwardly therefrom, and by vacating Greenville street from Weccacoe avenue to Dilworth street, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 11-403 of The Philadelphia Code, the Board of Surveyors of the Department of Streets is authorized to revise the lines and grades on a portion of City Plan No. 27-S by:\n\r\n\n\r\n\n(a) Striking from the City Plan and vacating the legally open portions of Dilworth street from Wolf street to Ritner street.\n\r\n\n\r\n\n(b) Striking from the City Plan Ritner street from Dilworth street to Weccacoe avenue.\n\r\n\n\r\n\n(c) Vacating Martin street from Weccacoe avenue to a point approximately two hundred eighty-one (281) feet southwestwardly to its terminus.\n\r\n\n\r\n\n(d) Vacating Greenville street from Weccacoe avenue to Dilworth street.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "8f4b75baffd55cd7ef7e3e56681152eb7212a603d9e231feb233486a75900a0b"
+}

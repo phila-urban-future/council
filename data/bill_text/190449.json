@@ -1,0 +1,30 @@
+{
+ "file_number": "190449",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 11 of The Philadelphia Code, entitled “Streets,” to prohibit the construction of bay windows and balconies in and around the Point Breeze and Grays Ferry areas of the City, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3955901&GUID=E4B75AE7-EBD5-491E-AADA-1FCFF2BD1D86&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19044900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7272415&GUID=DD16EDC7-4F57-4867-9A18-F05A1CB81D8A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "11-603"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 11 of The Philadelphia Code, entitled “Streets,” to prohibit the construction of bay windows and balconies in and around the Point Breeze and Grays Ferry areas of the City, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 11 of The Philadelphia Code is hereby amended as follows:\n\nTITLE 11. STREETS.\n\n* * *\n\n§11-603. Projections Over the Street.\n\n* * *\n\n(4) Balconies and Bay Windows.\n\n* * *\n\n{+(e) No balconies or bay windows may be erected within the area bounded as follows: Washington Avenue, 15th Street, Snyder Avenue, Point Breeze Avenue, 28th Street, Vare Avenue, New Hope Street, 29th Street, Tasker Street, 31st Street, Fernon Drive, 32nd Street, Tasker Street, 34th Street, and Grays Ferry Avenue.+}\n\n[(e)] {+(f) Except for Subsection (e),+} [The] {+the+} provisions of this Section do not apply to balconies or bay windows which do not project beyond the streetline; provided, however, no balcony or bay window shall project more than 4 feet from the wall line of the building of which it is a part.\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "79ab3a5c19364d55577b922e1aff17876f0531dc316236d8ee7edd13d572b11c"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "000009",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/30/2000",
+ "title": "Amending Chapter 19-1800 of The Philadelphia Code, entitled \"School Tax Authorization,\" by amending Section 19-1804 to further authorize the Board of Education of the School District of Philadelphia to impose a tax on net income from real property and tangible and intangible personal property of residents of the School District of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224446&GUID=DBC85FCC-E58E-46FC-94FA-33670E3851D5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00000900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198177&GUID=E46EB415-E61C-401D-A87F-2FB2B8822ECD"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-1804"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-1800 of The Philadelphia Cod, entitled School Tax Authorization, by amending Section 19-1804 to further authorize the Board of Education of the School District of Philadelphia to impose a tax on net income from real property and tangible and intangible personal property of residents of the School District of Philadelphia.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-1800 of The Philadelphia Code, entitled School Tax Authorization, is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-1800. SCHOOL TAX AUTHORIZATION\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§19-1804. Authorization of Net Income Tax.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Imposition of the Tax.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(a.31) Except as excluded in subsection 3, the Board is authorized to impose a tax for Fiscal Year 2001 for general school purposes, on every person who is a resident of the School District of Philadelphia on the net income from the ownership, lease, sale or other dispositioin of real property and tangible and intangible personal property, received or credited to said person during the tax year 2000 including the net income paid to any beneficiary of a trust or estate and the income of any trust or estate of which such person is the substantial owner at the rate of four and five thousand six hundred thirty-five ten-thousandths percent (4.5635%), provided that, in the event the rate of any tax imposed hereunder is determined to exceed any limitation imposed by statute, it is the intent of this subsection to impose such tax at the maximum permissible rate.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\nItalics indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5e6c9db650710320c1876fad43d894931dd764985bc7f52ff0262ebbff685de4"
+}

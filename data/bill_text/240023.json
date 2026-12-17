@@ -1,0 +1,30 @@
+{
+ "file_number": "240023",
+ "type": "Bill",
+ "status": "IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Chapter 12-2700 of The Philadelphia Code, entitled \"Permit Parking Districts,\" by amending the boundaries for certain permit parking districts, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6496942&GUID=0B80CFBA-CC94-4D74-B9D1-EB5A4719D405&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24002300",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12628144&GUID=046267D6-26BB-4CB6-B41E-8EE2B212033E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-2703"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-2700 of The Philadelphia Code, entitled \"Permit Parking Districts,\" by amending the boundaries for certain permit parking districts, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 12-2700 of The Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nCHAPTER 12-2700. PERMIT PARKING DISTRICTS.\n\n* * *\n\n§ 12-2703. Designation of Permit Parking District.\n\n(v) District 21 -The area bounded by Stenton avenue to its intersection with [Cresheim Creek, Cresheim Creek] {+Mt. Pleasant Road, Mt. Pleasant Road+} to its intersection with {+Wissahickon avenue, Wissahickon avenue to+} Wissahickon Creek to its intersection with Northwestern avenue and Northwestern avenue to its intersection with Stenton avenue.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "3bc50e990a69b6ed8f4497c5267b3d5b6a2da7ef06c1aef4a14fd226a20c1c69"
+}

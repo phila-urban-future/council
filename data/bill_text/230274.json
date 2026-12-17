@@ -1,0 +1,32 @@
+{
+ "file_number": "230274",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/15/2023",
+ "title": "Establishing parking regulations in the vicinity of: Camac street and Johnston street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6169250&GUID=CB88579D-04F6-4669-B98A-854BF35B6454&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 23027400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11904755&GUID=6C44FB7C-BA30-4A69-A74F-AF1D70E48A7E"
+  },
+  {
+   "name": "CertifiedCopy23027400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12188229&GUID=CEE6F6F5-5429-49A6-87A7-2BD7A2F07F4B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Camac street and Johnston street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#29\n\nCamac street, east side, Johnston street to Bigler street\n\nEnd",
+ "certified_version": "0",
+ "sha256": "91fedcadaa31d804f456de08b45a68b1a44602f99a5cb8808696a36863ad3298"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "060006",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/25/2006",
+ "title": "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230079&GUID=F0829475-6278-426D-9038-067E3FEB09DA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06000600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194759&GUID=9E96CA4F-5853-40C8-9711-C291CB5F1B75"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-2604"
+ ],
+ "sections_cited": [],
+ "n_additions": 13,
+ "n_deletions": 12,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-2604 of The Philadelphia Code is amended to read as follows:\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n(1) Every business shall pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column of the following chart (“Receipts rate in mills”), and an annual tax on net income at the percentage rate shown in the third column (“Net income rate %”), except that a regulated industry shall only pay an annual tax on each dollar of annual receipts at the millage rate shown in the second column, and in an amount not to exceed the percentage of net income shown in the third column:\n\nTax year(s)\n\nReceipts rate in mills\n\nNet income rate %\n\n* * *\n\n* * *\n\n* * *\n\n2005\n\n1.90 mills\n\n6.50%\n\n2006\n\n[1.75] {+1.665+} mills\n\n6.50%\n\n2007\n\n[1.625] {+1.54+} mills\n\n6.50%\n\n2008 and thereafter\n\n[1.50] {+1.415+} mills\n\n6.50%\n\n* * *\n\n(3) Alternative Receipts Tax Computation. A manufacturer (other than a regulated industry) shall at its option be permitted to compute the gross receipts tax on manufacturing sales at the rate shown in the following chart under the column entitled “Manufacturers,” multiplied by receipts from manufacturing sales after deducting the applicable cost of goods sold as determined under the rules provided by the Federal Internal Revenue Code. A wholesaler (other than a regulated industry) shall at its option be permitted to compute the gross receipts tax on wholesale sales at the rate shown under the column entitled “Wholesalers,” multiplied by receipts from wholesale sales after deducting the applicable cost of goods and the applicable cost of labor. A retailer (other than a regulated industry) shall at its option be permitted to compute the gross receipts tax on retail sales at the rate shown under the column entitled “Retailers,” multiplied by receipts from retail sales after deducting the applicable cost of goods and the applicable cost of labor:\n\nTax year(s)\n\nManufacturer (%)\n\nWholesalers (%)\n\nRetailers (%)\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n2005\n\n3.14 %\n\n4.42 %\n\n1.05 %\n\n2006\n\n[2.89] {+2.75+} %\n\n[4.07] {+3.87+} %\n\n[0.97] {+0.92+} %\n\n2007\n\n[2.68] {+2.54+} %\n\n[3.78] {+3.58+} %\n\n[0.90] {+0.85+} %\n\n2008 and thereafter\n\n[2.48] {+2.34+} %\n\n[3.49] {+3.29+} %\n\n[0.83] {+0.78+} %\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "0b878ce3d898d0dc52a0577285d338d10352cf8185a44f17caa71d5d3f931d4e"
+}

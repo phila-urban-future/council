@@ -1,0 +1,30 @@
+{
+ "file_number": "090406",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled \"Sidewalk Sales,\" by prohibiting sidewalk sales on portions of Broad Street, Venango Street, Tioga Street and Ontario Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233592&GUID=A38866F7-B437-4B0E-B34C-E25326C5814D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09040600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198148&GUID=DAD25AE7-FF10-48C8-88AB-832C1776246A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-205 of The Philadelphia Code, entitled Sidewalk Sales, by prohibiting sidewalk sales on portions of Broad Street, Venango Street, Tioga Street and Ontario Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§9-205. Sidewalk Sales.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nProhibited Conduct. No vendor or person shall:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\r\n\nexhibit, display, offer for sale or sell any goods, wares or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+( ) Western side of Broad Street, between Westmoreland Street and Venango Street+}\n\r\n\n\r\n\n{+( ) Southern side of Venango Street, between Broad Street and Carlisle Street+}\n\r\n\n\r\n\n{+( ) Both sides of Tioga Street, between Broad Street and Carlisle Street+}\n\r\n\n\r\n\n{+( ) Both sides of Ontario Street, between Broad Street and Carlisle Street+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "addabd700673d3797170601a9af8298032e210a08f71ca99198755788f40e937"
+}

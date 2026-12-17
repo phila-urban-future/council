@@ -1,0 +1,31 @@
+{
+ "file_number": "130078",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 20-1000 of The Philadelphia Code, entitled \"Political Contributions and Expenditures,\" by providing for contribution limits for incumbents, and making technical changes, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1283712&GUID=D4419822-B10E-4A27-8C21-AEF12EAA0359&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13007800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2314540&GUID=5C1001CF-9F11-4FB6-990C-6AD6A435E62D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-1001",
+  "20-1002"
+ ],
+ "sections_cited": [],
+ "n_additions": 10,
+ "n_deletions": 2,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 20-1000 of The Philadelphia Code, entitled Political Contributions and Expenditures, by providing for contribution limits for incumbents, and making technical changes, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 20-1000 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 20-1000. POLITICAL CONTRIBUTIONS AND EXPENDITURES\n\r\n\n\r\n\n§ 20-1001. Definitions.\n\r\n\n\r\n\nFor purposes of this Chapter, the following definitions shall apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(11.1) Incumbent. An individual who holds a City elective office.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 20-1002. Contribution Limitations.\n\r\n\n\r\n\n(1) Except as provided in subsection [(6),] {+(9),+} no individual shall make total contributions per calendar year, including contributions made to or through one or more political committees, of more than two thousand five hundred dollars ($2,500) to a candidate for City elective office {+or to an incumbent+}.\n\r\n\n\r\n\n(2) Except as provided in subsection [(6),] {+(9),+} no person, other than individuals who are covered under § 20-1002(1), and no political committee shall make total contributions per calendar year, including contributions made to or through one or more political committees, of more than ten thousand dollars ($10,000) to a candidate for City elective office {+or to an incumbent+}.\n\r\n\n\r\n\n(3) During those calendar years in which a covered election is not occurring, candidates shall be limited in receiving political committee contributions as follows:\n\r\n\n\r\n\n(i) candidates for Mayor {+and an incumbent Mayor+} may receive political committee contributions totaling no more than two hundred fifty thousand dollars ($250,000) per year;\n\r\n\n\r\n\n(ii) candidates for District Attorney and City Controller {+and incumbents serving in either office+} may receive political committee contributions totaling no more than one hundred thousand dollars ($100,000) per year;\n\r\n\n\r\n\n(iii) candidates for City Council, Sheriff and City Commissioner {+and incumbents serving in any such office+} may receive political committee contributions totaling no more than seventy-five thousand dollars ($75,000) per year.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(12) No candidate for City elective office, {+no incumbent,+} and no political committee, shall accept any contribution or post- candidacy contribution which exceeds the contribution limits set forth in this Chapter.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e90858197e04082eb70f2cb91c21fcc39e1473bc78943303d413055f9dceedb0"
+}

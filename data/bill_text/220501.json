@@ -1,0 +1,32 @@
+{
+ "file_number": "220501",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2022",
+ "title": "Delegating to the Philadelphia Streets Department the authority to regulate the direction of movement of traffic and establish parking restrictions on certain streets within the bounded area of Wyoming avenue to 9th street to Pike street to Rising Sun avenue; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663687&GUID=199E9878-C414-467D-9790-ABA3EEFB7404&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22050100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10924842&GUID=E143AA8C-F907-436F-8564-900F370DAA04"
+  },
+  {
+   "name": "CertifiedCopy22050100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11246948&GUID=96BDE40C-7D7D-4B1D-95FC-0C3E47527B73"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nDelegating to the Philadelphia Streets Department the authority to regulate the direction of movement of traffic and establish parking restrictions on certain streets within the bounded area of Wyoming avenue to 9th street to Pike street to Rising Sun avenue; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The City of Philadelphia Streets Department shall promulgate regulations to regulate the direction of movement of traffic on certain streets within the bounded area of Wyoming avenue to 9th street to Pike street to Rising Sun avenue for the purpose of minimizing traffic hazards and traffic congestion and for the promotion of public safety.\n\nSECTION 2. The City of Philadelphia Streets Department shall promulgate regulations to establish parking restrictions on certain streets within the bounded area of Wyoming avenue to 9th street to Pike street to Rising Sun avenue consistent with protection of public safety and appropriate use of the right-of-way.\n\nSECTION 3. Such regulations shall take effect upon placement of signage consistent with such regulations.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "d5313b5a5599193ee4613f87dc69b2cfc18a6a5b0aa62009f80aafbe49d9bb61"
+}

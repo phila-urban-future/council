@@ -1,0 +1,28 @@
+{
+ "file_number": "030018",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/3/2003",
+ "title": "Authorizing the installation of all-way stop signs at the intersections of Valley avenue and Renz street and Valley avenue and Shalkop street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226875&GUID=1E157C7C-8687-46DF-A598-BC35A5E8F656&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03001800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198914&GUID=7D59504E-1057-470C-921A-7E1651338B3B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersections of Valley avenue and Renz street and Valley avenue and Shalkop street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersections in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) Valley avenue and Renz street;\n\r\n\n\r\n\n(b) Valley avenue and Shalkop street.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "df2f69e8917841339f67d837d1cad7f3255fe30c1aa5fd36f3454d865361022a"
+}

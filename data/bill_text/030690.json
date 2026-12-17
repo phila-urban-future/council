@@ -1,0 +1,28 @@
+{
+ "file_number": "030690",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no parking regulation on Grakyn Lane, Old Line Road to Wissahickon Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227547&GUID=544267AA-CFE7-4F6A-A063-B8C719249460&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03069000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199505&GUID=DF5F2E4F-6D2F-430B-915D-D463D3D0011E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no parking regulation on Grakyn Lane, Old Line Road to Wissahickon Avenue, both sides.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no parking regulation is hereby established:\n\r\n\n\r\n\nNO PARKING FROM 9:30 PM TO 6:00 AM\n\r\n\n\r\n\nGrakyn Lane, Old Line Road to Wissahickon Avenue, both sides.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "479addc3fae4a2afee3148cbe51a9e95f7d745c17564da4ced38799de74f658e"
+}

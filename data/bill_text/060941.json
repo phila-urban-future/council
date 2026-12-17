@@ -1,0 +1,28 @@
+{
+ "file_number": "060941",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/22/2007",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of 11th Street and Tioga Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231014&GUID=BE79337F-4506-4D09-8E07-7F729F7E8D3B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06094100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196038&GUID=BFA44258-6DD0-4E86-B954-8C99A4570DD5"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the installation of all-way stop signs at the intersection of 11th Street and Tioga Street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\r\n\n\r\n\n(a) 11th Street and Tioga Street\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect 30 days after final passage.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e957f7c9a83373be1fe607258fda268dd89fa313d22a63fec61c4064e2f978c3"
+}

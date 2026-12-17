@@ -1,0 +1,37 @@
+{
+ "file_number": "230016",
+ "type": "Resolution",
+ "status": "ADOPTED",
+ "final_action": "2/16/2023",
+ "title": "Proposing an amendment to the Philadelphia Home Rule Charter to provide for exemption from civil service for staff of the Citizens Police Oversight Commission; and providing for the submission of the amendment to the electors of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6000613&GUID=B5752025-7BA7-4AE2-9DCB-0719935654EB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Resolution No. 23001601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11625666&GUID=6CE59996-32D3-49C0-BA67-3BE917B24F7A"
+  },
+  {
+   "name": "Signature23001601",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11686170&GUID=24B206CE-54A6-4A99-8FB6-2A531C4EBBC2"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "7-301"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 1,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nProposing an amendment to the Philadelphia Home Rule Charter to provide for exemption from civil service for staff of the Citizens Police Oversight Commission; and providing for the submission of the amendment to the electors of Philadelphia.\n\nBody\n\nWHEREAS, Under Section 6 of the First Class City Home Rule Act (53 P.S. §13106), an amendment to the Philadelphia Home Rule Charter may be proposed by a resolution of the Council of the City of Philadelphia adopted with the concurrence of two-thirds of its elected members; now, therefore, be it\n\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That the following amendment to the Philadelphia Home Rule Charter is hereby proposed and shall be submitted to the electors of the City on an election date designated by ordinance:\n\nARTICLE VII\n\nEXECUTIVE AND ADMINISTRATIVE BRANCH - POWERS AND DUTIES\n\nPersonnel Director and Civil Service Commission and the Civil Service\n\n* * *\n\nCHAPTER 3\n\nCIVIL SERVICE: GENERAL PROVISIONS AND EXEMPTIONS\n\n* * *\n\n§ 7-301. Exemptions.\n\nAll officers and employees of the City, including all officers and employees of all departments, all independent boards and commissions and all departmental boards and commissions, shall be under civil service except:\n\n* * *\n\n(f) Persons who in times of public emergency may be appointed special employees for service not to exceed one month in [duration.] {+duration;+}\n\n{+(g) Employees appointed by the Citizens Police Oversight Commission.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "bead228059b881fabc46cec98e3c7891985834f3f02ba50704316e75e8273757"
+}

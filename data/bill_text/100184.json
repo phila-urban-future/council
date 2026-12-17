@@ -1,0 +1,33 @@
+{
+ "file_number": "100184",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/22/2010",
+ "title": "Amending Section 19-513 of The Philadelphia Code, entitled \"Tax Amnesty Program,\" by providing for treatment of additions to tax, and making technical amendments, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234326&GUID=2E52CDDE-080A-4749-9C44-0E90C082158C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10018400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201197&GUID=1CACA652-CD6E-4F96-A7B2-8062FB696FB8"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-513"
+ ],
+ "sections_cited": [
+  "19-1101",
+  "19-1303"
+ ],
+ "n_additions": 10,
+ "n_deletions": 2,
+ "italic_runs": 20,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-513 of The Philadelphia Code, entitled Tax Amnesty Program, by providing for treatment of additions to tax, and making technical amendments, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-513 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-513. Tax Amnesty Program.\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n(2) The Revenue Commissioner shall promulgate rules and regulations to implement the Program, consistent with the following:\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n(g) The Department shall execute an agreement with a participating taxpayer that:\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n(.2) Sets forth the taxpayer's obligation during the Amnesty Period to make payment of all delinquent taxes plus 50% of accrued interest, provided that for purposes of this subsection, {+the+} [additions] {+addition+} to tax {+equal to fifteen percent (15%) of the tax due,+} imposed pursuant to [§19-1101 or] §19-1303{+(4)(a), including any addition added on January 1, 2010; and the addition equal to ten-and-one-half percent (10½%) provided for by § 19-1101(1), (2); shall be considered part of the tax principal delinquency and+} shall {+not+} be treated as accrued interest;\n\r\n\n\r\n\n{+* * *+}\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4227297246d06cecb8c85ac13baa2e0d7cb3bc873a6451bc6acfecadad4994fc"
+}

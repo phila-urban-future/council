@@ -1,0 +1,30 @@
+{
+ "file_number": "070694",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2007",
+ "title": "Amending Section 9-208 of The Philadelphia Code, entitled \"Sidewalk Cafes,\" by limiting the hours of operation of sidewalk cafes located within certain areas of the City, and by making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1231749&GUID=CF00F0C6-6F70-4912-B759-6E54C9684AF8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy07069400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2196719&GUID=3F92833C-BFB2-4BC8-91A7-C5B06D43E3D7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-208"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 13,
+ "strike_runs": 2,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #ff0000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-208 of The Philadelphia Code, entitled Sidewalk Cafes, by limiting the hours of operation of sidewalk cafes located within certain areas of the City, and by making certain technical changes, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. Section 9-208 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-208. Sidewalk Cafes.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(7) Maintenance of Sidewalk Cafes.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(e) No sidewalk café, located within the following area, shall be operated or maintained between the hours of 12 midnight and 8AM:+}\n\r\n\n\r\n\n{+(.1) the area bounded by the south side of Shurs Lane to the north side of Green Lane and the east side of Cresson Street to the Schuylkill River.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSection 2. This Ordinance shall take effect thirty (30) days after enactment.\n\r\n\n\r\n\n____________\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "55c852b3eb3503094bb53d1fd539cb6cd35a5eb357d4b5b3cadd7ea67daa1aae"
+}

@@ -1,0 +1,34 @@
+{
+ "file_number": "190209",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/16/2019",
+ "title": "Amending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by prohibiting vending on City Avenue between Haverford Avenue and 77th Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3895915&GUID=FCA6FC6D-53AA-4555-B573-2F5660C1964C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19020900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7117311&GUID=4960A3A6-89F7-4864-9B47-2A3316D46E00"
+  },
+  {
+   "name": "CertifiedCopy19020900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7305752&GUID=8243A644-30E7-4705-82B8-57D802988746"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-205"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-205 of The Philadelphia Code, entitled “Sidewalk Sales,” by prohibiting vending on City Avenue between Haverford Avenue and 77th Street, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-205 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-200. COMMERCIAL ACTIVITIES ON STREETS.\n\n* * *\n\n§9-205. Sidewalk Sales.\n\n* * *\n\n(8) Prohibited Conduct. No vendor or person shall:\n\n* * *\n\n(p) exhibit, display, offer for sale or sell any goods, wares, or merchandise or place or allow any stand to remain on the sidewalks of the following streets or any other location which the Council shall from time to time ordain:\n\n* * *\n\n{+(.400) City Avenue, between Haverford Avenue and 77th Street+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "563ad1003ae6c45d6b9ec3486ae9f93070b469672db6f6917d9c52edad9a52d7"
+}

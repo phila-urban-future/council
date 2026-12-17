@@ -1,0 +1,28 @@
+{
+ "file_number": "130904",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a no truck parking regulation on Gilbert Street, between East Sedgwick Street and East Mount Pleasant Avenue, both sides.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1530034&GUID=CA5AEA7F-66A8-4181-86C5-2ECB078F5585&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13090400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2747574&GUID=19651C36-F92B-4AB3-BA21-644D9E29AE8C"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a no truck parking regulation on Gilbert Street, between East Sedgwick Street and East Mount Pleasant Avenue, both sides.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nGilbert Street, between East Sedgwick Street and East Mount Pleasant Avenue, both sides.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "686dc6e30f86de5bb75b62d7ca1c5e788f0776725d6ce3069be7cc8ec360e38f"
+}

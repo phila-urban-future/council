@@ -1,0 +1,28 @@
+{
+ "file_number": "120526",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/21/2013",
+ "title": "Establishing a parking regulation on 16th street, both sides, Wolf street to Ritner street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1236502&GUID=53CD760D-4FCF-4EED-8B5B-30CB562B6F22&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy12052600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2403942&GUID=5174E750-24AE-447A-A2C9-07B77F4474B2"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on 16th street, both sides, Wolf street to Ritner street.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\n\r\n\nTwoParking\n\r\n\n8:00 A.M. to 10:00 P.M.\n\r\n\nMonday - Sunday\n\r\n\nExcept #27\n\r\n\n\r\n\n16th street, both sides, Wolf street to Ritner street.\n\r\n\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "512bb008ab24091fb6c9dd8a690b86f3f105fe6089b615aac1a227b1fd7d293b"
+}

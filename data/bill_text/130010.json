@@ -1,0 +1,30 @@
+{
+ "file_number": "130010",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 17 of The Philadelphia Code, entitled \"Contracts and Procurement,\" by amending Section 17-109, entitled \"Local Bidding Preferences,\" to expand the criteria for obtaining certification as a \"Local Business Entity\" for purposes of competitive bidding on City contracts, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1306766&GUID=9E78D72B-86DC-4228-BF71-2E88592D5152&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 13001000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2344723&GUID=7672514E-2C4A-48FE-BCA3-0B086CD14DA6"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "17-109"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 17 of The Philadelphia Code, entitled Contracts and Procurement, by amending Section 17-109, entitled Local Bidding Preferences, to expand the criteria for obtaining certification as a Local Business Entity for purposes of competitive bidding on City contracts, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 17 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 17. CONTRACTS AND PROCUREMENT\n\r\n\n* * *\n\r\n\n§ 17-109. Local Bidding Preferences\n\r\n\n* * *\n\r\n\n(3) Certification.\n\r\n\n* * *\n\r\n\n(b) The Commissioner shall certify a Business Entity as a Local Business Entity if the Commissioner determines:\n\r\n\n(i) That the Business Entity, during the preceding 12 months, has filed a business income and receipts tax return with the City establishing that the contractor conducted business within the City within the calendar year preceding the filing of the return.\n\r\n\n(ii) That during the preceding eighteen (18) months the Business Entity {+has met the requirements of subsection (A) hereof, as well as the requirements of both (B) and (C); or has met the requirements of subsections (A) and (D)+}:\n\r\n\n(A) Has continuously maintained a valid commercial activity license and all other licenses and permits necessary to conduct business with the City;\n\r\n\n(B) Has continuously occupied an office within the City, where business is conducted; and\n\r\n\n(C) Satisfies at least one of the following requirements:\n\r\n\n(.1) More than half of the Business Entity's full-time employees work in the City at least sixty percent of the time;\n\r\n\n(.2) More than fifty of the Business Entity's full-time employees work in the City at least sixty percent of the time; or\n\r\n\n(.3) The Business Entity's principal place of business is located in the City.\n\r\n\n{+(D) The Business Entity employs no less than ten full-time employees and more than half of the Business Entity's full-time employees have been, and continue to be, bona fide residents of the City.+}\n\r\n\n(c) If a Business Entity's principal place of business is not located in the City, then the Commissioner, prior to certifying the Business Entity as a Local Business Entity, shall:\n\r\n\n(i) Require the Business Entity to provide employment and other data necessary to establish that the Business Entity has met the requirements for certification; and\n\r\n\n(ii) In the absence of documentation demonstrating the existence of an office within the City of Philadelphia, {+or demonstrating that the requirements of subsection 17-109(3)(b)(ii)(D) have been met,+} conduct a site inspection of the Business Entity's offices within the City.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c903e98465a504821921e5cc97676c9c94b6b62b86a4373ab7b4cd3e5a083e7c"
+}

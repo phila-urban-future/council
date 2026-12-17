@@ -1,0 +1,30 @@
+{
+ "file_number": "150497",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a one-way regulation on Melon Street, from Thirteenth Street to Park Avenue, westbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2322496&GUID=EC26B437-DDC2-425C-BBF9-E24ADA2D9A9F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 15049700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3761161&GUID=1F8F9DD1-B280-4B0C-8AF9-B3E911A67FEA"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a one-way regulation on Melon Street, from Thirteenth Street to Park Avenue, westbound.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation, hereby established on Melon Street, from Thirteenth Street to Park Avenue, westbound.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\nEnd\n\r\n\n\r\n\n\r\n\nDMEAST #21655956 v1",
+ "certified_version": "",
+ "sha256": "509b9730ac1c0f7311845d5c426a21d19e4fa242fbd177ac32113bb9db29da6b"
+}

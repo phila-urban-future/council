@@ -1,0 +1,28 @@
+{
+ "file_number": "250726",
+ "type": "Bill",
+ "status": "HELD IN COMMITTEE",
+ "final_action": "",
+ "title": "Amending Title 16 of The Philadelphia Code, by adding a new Chapter requiring that all City-owned vehicles carry a basic first aid kit and overdose prevention medication, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7658564&GUID=DD131629-BE3F-47A0-A9CF-D7BCF6244A1F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 25072600",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=14782361&GUID=A8B92342-14B7-4AAE-A7C3-5FDF1DA5D978"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 29,
+ "n_deletions": 0,
+ "italic_runs": 31,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 16 of The Philadelphia Code, by adding a new Chapter requiring that all City-owned vehicles carry a basic first aid kit and overdose prevention medication, all under certain terms and conditions.\n\nBody\n\nTitle 16 of The Philadelphia Code is hereby amended to add a new Chapter as follows:\n\nCHAPTER 16-300. MAINTENANCE AND SUPERVISION\n\n{+* * *+}\n\n{+CHAPTER 16-313. FIRST AID AND OVERDOSE PREVENTION SUPPLIES IN CITY VEHICLES+}\n\n{+(1) Purpose.+}\n\n{+(a) The purpose of this Chapter is to promote public health and safety by requiring all City-owned vehicles to be equipped with a basic first aid kit and opioid antagonist medication that can reverse the effects of an opioid overdose, as a proactive measure to reduce preventable deaths related to opioid overdoses.+}\n\n{+(2) Definitions.+}\n\n{+(a) City-Owned Vehicle. Any motor vehicle owned, leased, or operated by the City of Philadelphia or any of its departments, agencies, or offices.+}\n\n{+(b) First Aid Kit. A basic collection of medical supplies designed to provide initial care for illness or injury.+}\n\n{+(c) Opioid Antagonist. A medication approved by the FDA to reverse the effects of an opioid overdose.+}\n\n{+(d) Department. The Department of Public Health of the City of Philadelphia.+}\n\n{+(3) First Aid Kit and Opioid Antagonist Requirement.+}\n\n{+(a) No later than six (6) months after the effective date of this Chapter, all City-owned vehicles must be equipped with:+}\n\n{+(.1) A basic first aid kit meeting the minimum standards established by the Department; and+}\n\n{+(.2) A dose of a Department-approved opioid antagonist, such as naloxone (Narcan), , and personal protective equipment for administering an opioid antagonist.+}\n\n{+(b) Each Department shall be responsible for:+}\n\n{+(.1) Ensuring compliance with this requirement;+}\n\n{+(.2) Designating an employee or employees who will coordinate with the+}\n\n{+Department of Public Health to receive training on the storage, handling, and administration of naloxone;+}\n\n{+(.3) Replacing used or expired medications and supplies in a timely manner.+}\n\n{+(4) Department of Public Health Responsibilities.+}\n\n{+(a) Establish minimum standards for the contents of the required first aid kits and the form and type of opioid antagonist;+}\n\n{+(b) Provide annual optional training and educational resources for City personnel who want to be educated on how to administer basic first aid and/or an opioid antagonist;+}\n\n{+(c) Develop a procedure for use of the first aid kit and/or opioid antagonist to be reported to the City;+}\n\n{+(d) Coordinate procurement and distribution of first aid kits and an opioid antagonist in a cost-effective manner;+}\n\n{+(e) Monitor compliance and submit an annual report to City Council detailing implementation status, training outcomes, and usage data.+}\n\n{+(5) Exemptions.+}\n\n{+(a) The Department of Public Health may, in consultation with the Office of Fleet Management, grant exemptions to certain classes of vehicles where installation or storage of such kits is not practical due to size, function, or safety concerns.+}\n\n{+(6) Enforcement and Compliance.+}\n\n{+(a) Each City department shall certify compliance with this ordinance on an annual basis to the Department of Public Health.+}\n\n{+(b) The Office of Fleet Management shall assist in tracking and auditing compliance across the City fleet.+}\n\nEnd",
+ "certified_version": "",
+ "sha256": "1e316d0bdc68fa847d052568285acf97a3ff46f22bd49619bb1719d65cfabb4f"
+}

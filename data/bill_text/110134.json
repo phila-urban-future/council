@@ -1,0 +1,30 @@
+{
+ "file_number": "110134",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" by adding a new Section prohibiting the issuance of any permit for the construction of buildings, additions or roof decks, exceeding a certain height, on certain properties within the Point Breeze area of the City and providing that such prohibition shall expire after a specified period of time, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235170&GUID=ED4EC5C3-723F-45E2-9A79-A6A6D2C1D6E3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 11013400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201782&GUID=BA649CDA-F739-492F-93C5-22A644A4ED2E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-1643"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 16,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 14 of The Philadelphia Code, entitled Zoning and Planning, by adding a new Section prohibiting the issuance of any permit for the construction of buildings, additions or roof decks, exceeding a certain height, on certain properties within the Point Breeze area of the City and providing that such prohibition shall expire after a specified period of time, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§14-1643. Point Breeze Construction Permit Moratorium.+}\n\r\n\n\r\n\n{+(1) Purpose. The purpose of this Section is to establish, in portions of the Point Breeze neighborhood, a moratorium on the issuance of permits for the construction of new buildings, additions or roof decks that exceed the height of most of the residences in this characteristically two-story residential neighborhood to give Council the opportunity to explore ways to preserve the uniformity of the streetscape and the current scale and density of the area.+}\n\r\n\n\r\n\n{+(2) Moratorium Area. For purposes of this Section, the Moratorium Area shall include all residentially zoned properties located within the area bounded by Washington Avenue, Broad Street, Moore Street and 25th Street.+}\n\r\n\n\r\n\n{+(3) Permit Moratorium. Within the Moratorium Area, and notwithstanding any underlying zoning classification, no permit shall be issued for the construction of any building exceeding two (2) stories in height or for any addition or roof deck extending above the height of the second story of any building.+}\n\r\n\n\r\n\n{+(4) Sunset. The provisions of this Section shall expire one year after it became law.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n______\n\r\n\nExplanation:\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "87abaafc3130029932f774d37a1e58d99d28b2493f73ec6e62e43a41dd1a73d5"
+}

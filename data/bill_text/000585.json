@@ -1,0 +1,30 @@
+{
+ "file_number": "000585",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2000",
+ "title": "Amending Chapter 16-400 of The Philadelphia Code entitled \"Vacant and Surplus Properties\" by amending Section 16-404 entitled \"The Vacant Property Review Committee\" by adding subsection on The Department of Commerce.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225023&GUID=3321C7A9-7EC3-4280-A8C7-9BEDD813EC80&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00058500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198340&GUID=D6551272-367A-4103-9AC7-3385656EC8A9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-404"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 16-400 of The Philadelphia Code entitled \"Vacant and Surplus Properties\" by amending Section 16-404 entitled \"The Vacant Property Review Committee\" by adding subsection on The Department of Commerce.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 16-400 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\nCHAPTER 16-400. VACANT AND SURPLUS PROPERTIES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§16-404. The Vacant Property Review Committee.\n\r\n\n\r\n\n(1) A Vacant Property Review Committee is hereby created to be composed of the executive heads or their designees of the following:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(l) The Department of Commerce.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0d8d6f0f86fcc46a362f4c250100f1f88161dd00a876e8c228a9209a2d6127b5"
+}

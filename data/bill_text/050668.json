@@ -1,0 +1,28 @@
+{
+ "file_number": "050668",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Establishing a parking regulation on Ridge avenue, east side, Midvale avenue to Stanton street, Midvale avenue, south side, Ridge avenue to Creswell street, Midvale avenue, north side, Ridge avenue to Frederick street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229496&GUID=843EDF3F-6F15-4EED-9FBF-BDB5B07DF8AB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05066800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194318&GUID=17A82ABE-DCEE-4CA7-BE9C-27248D81874B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Ridge avenue, east side, Midvale avenue to Stanton street, Midvale avenue, south side, Ridge avenue to Creswell street, Midvale avenue, north side, Ridge avenue to Frederick street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n9:00 A.M. to 9:00 P.M.\n\r\n\n(Monday through Sunday)\n\r\n\n\r\n\nRidge avenue, east side, Midvale avenue to Stanton street.\n\r\n\nMidvale avenue, south side, Ridge avenue to Creswell street.\n\r\n\nMidvale avenue, north side, Ridge avenue to Frederick street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "f4344db506f50f209146a25217407eef4adecfdc10df4f88b12dd250c074ce85"
+}

@@ -1,0 +1,37 @@
+{
+ "file_number": "060506",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "9/14/2006",
+ "title": "Amending Section 22-310 of The Philadelphia Code, entitled \"Deferred Retirement Option Plan (DROP),\" by providing an extraordinary extension for purposes of enhancing public safety for participants in the DROP program who are public safety employees, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230579&GUID=255780B0-3092-4B80-B13A-DAAD6DBA25FF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No.06050601, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194787&GUID=587A7C88-EFF0-4B08-8C68-4F0029BF2737"
+  },
+  {
+   "name": "CertifiedCopy06050601.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195591&GUID=4E24D87F-03C9-481B-A8CE-247371CAAC38"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "22-310"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 22-310 of The Philadelphia Code, entitled “Deferred Retirement Option Plan (DROP),” by providing an extraordinary extension for purposes of enhancing public safety for participants in the DROP program who are public safety employees, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 22-310 of The Philadelphia Code, entitled “Deferred Retirement Option Plan (DROP),” is hereby amended to read as follows:\n\n§22-310. Deferred Retirement Option Plan (DROP).\n\n* * *\n\n(2) Basic Concept of a DROP. Eligible employees who elect to participate in the DROP make an irrevocable commitment to separate from City service and retire upon ceasing participation in the DROP, which they must do no later than four (4) years after entering the DROP. Such employees remain employees of the City for all other purposes (except that deductions for employee pension contributions cease and the employee no longer accrues additional service credit for City pension) and are not treated as separated from the City during their participation in the DROP. However, the determination of the retirement benefit amount is made and payment begun upon entry into the DROP, except that payments of that benefit are credited to a special DROP account subject to certain conditions, rather than to the employee directly.\n\n({+a) Extraordinary Extension. Based on a determination by the Mayor regarding the specific staffing needs in the Police Department or the Fire Department, the Mayor may determine that an extraordinary circumstanmce exists which threatens public health, safety and welfare, and where it would be in the City’s best overall interests to extend participation, participants in the DROP who are public safety employees in their fourth year in the program may remain employees of the City for up to one additional year beyond the four (4) year limit under the same terms and conditions of the DROP. For purposes of this paragraph a “public safety employee” refers to City employees in the Police Department or the Fire Department.+}\n\n* * *\n\n______________________________\n\nExplanation:\n\n{+Italics+} indicates new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "12ce58265272bb53fec92c54b3402d11aacab605387986fed71139312057ff10"
+}

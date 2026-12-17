@@ -1,0 +1,30 @@
+{
+ "file_number": "051106",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "2/9/2006",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" to provide for conditions on enforcement of prohibitions on parking a vehicle if the vehicle is not registered or not displaying a valid registration plate; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229934&GUID=597D92EF-1DEF-4FA6-A9AC-5501E2ADBA91&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05110600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194504&GUID=442E5AC4-F27F-4C5B-AE3A-38EAF483457E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-916"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 12 of The Philadelphia Code, entitled Traffic Code, to provide for conditions on enforcement of prohibitions on parking a vehicle if the vehicle is not registered or not displaying a valid registration plate; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 12. TRAFFIC CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-916. Additional Parking Prohibitions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) No person shall park a vehicle on any public highway if the person is not licensed as required by 75 Pa. C.S.A. Section 1501, if the vehicle is not registered as required by 75 Pa. C.S.A. Section 1301, if the vehicle does not display a registration plate as required by 75 Pa. C.S.A. Section 1332, if the vehicle is not covered by financial responsibility as required by 75 Pa. C.S.A. Section 1786, or if the vehicle does not display a currently valid certificate of inspection as required by 75 Pa. C.S.A. Section 4703. {+For purposes of enforcement of this subsection, absence of a current validation sticker cannot be the basis for a presumption that a vehicle is not registered or does not display a registration plate.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e304c149f3073cea208d9e3a753c3012b68e2503ebb2410266a3d3633cc2b7b3"
+}

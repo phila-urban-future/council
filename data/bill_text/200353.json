@@ -1,0 +1,33 @@
+{
+ "file_number": "200353",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/19/2020",
+ "title": "Amending Section 17-109 of The Philadelphia Code, entitled “Local Bidding Preferences,” to amend reporting requirements to require the establishment of local business usage goals and reporting on reaching such goals as a way to assist community businesses recover from the COVID-19 pandemic, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4553805&GUID=154E4409-C8D3-46F0-8E54-9262291294C5&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy20035301.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8951324&GUID=716EFF62-843A-4BA3-84EA-1239E9E97EB1"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "17-109"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 17-109 of The Philadelphia Code, entitled “Local Bidding Preferences,” to amend reporting requirements to require the establishment of local business usage goals and reporting on reaching such goals as a way to assist community businesses recover from the COVID-19 pandemic, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 17-109 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 17-100. PROCUREMENT CONTRACTS\n\n* * *\n\n§ 17-109. Local Bidding Preferences.\n\n* * *\n\n(9) Annual Report. Not later than February 1 of each year, the Commissioner shall issue a report in writing to the Mayor, the President of City Council, and the Chief Clerk of City Council identifying, with respect to the time period between January 1 and December 31 of the preceding year:\n\n(a) the types of contracts in which a bid preference was awarded;\n\n(b) the number of each type; and\n\n(c) the name of all Local Business Entities in breach of contract pursuant to subsection 5(c).\n\n{+(d) Such report shall also establish a percentage goal of the total dollar value of contracts awarded to Local Business Entities, as established by the Procurement Department or such other agency determined by the Mayor. The report shall explain how the goal for the current year was set and what plans and actions will be taken in furtherance of that established goal, address whether the amount of contracts awarded fall short of the goal provided for that year in the previous report and, if so, outline the corrective actions to be undertaken to achieve the goal in the upcoming year.+}\n\n{+(e) In Fiscal Year 2022, a goal shall be established by July 1, 2021.+}\n\n{+(f) The information required in subsection (d) shall be updated in the annual report and on August 1 of each year.+}\n\n* * *",
+ "certified_version": "",
+ "sha256": "982c11a3322bf963cbca726110ba24f499d5a308a52159d85ffd021d0cfd161d"
+}

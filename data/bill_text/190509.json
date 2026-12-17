@@ -1,0 +1,36 @@
+{
+ "file_number": "190509",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/17/2019",
+ "title": "Amending Chapter 19-200 of The Philadelphia Code, entitled “City Funds - Deposits, Investments, Disbursements”, by revising the list of City depositories; under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3974611&GUID=F29B37BA-9739-4F31-AF36-1DE9257A2D72&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19050900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7295133&GUID=C6FCA058-3345-45DA-9D3B-A14A57D35F15"
+  },
+  {
+   "name": "CertifiedCopy19050900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7862337&GUID=38C5F801-2D5D-4FA4-91D1-96C56B7263F6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "19-201"
+ ],
+ "sections_cited": [
+  "6-300"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 19-200 of The Philadelphia Code, entitled “City Funds - Deposits, Investments, Disbursements”, by revising the list of City depositories; under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 19-201 of The Philadelphia Code is hereby amended to read as follows:\n\n§19-201. City Depositories.\n\n(1) Pursuant to the provisions of Section 6-300 of the Charter, the City Treasurer is authorized to deposit City funds in the following banks or institutions:\n\n* * *\n\n{+(l) JPMorgan Chase Bank, N.A.+}\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4a33cce8db16d651b947847b464e61acab38105a7a889a57a6fb5cf36d742bd9"
+}

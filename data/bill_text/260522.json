@@ -1,0 +1,34 @@
+{
+ "file_number": "260522",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2026",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to designate East Memorial Hall Drive and West Memorial Hall Drive in Fairmount Park as one-way streets, under certain terms and conditions and authorize and/or empower the Department of Streets for the City of Philadelphia to take any and all necessary actions to enforce this Ordinance pursuant to Chapter 12-600 of The Philadelphia Code.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8028963&GUID=0D954654-803E-4E85-A46A-3819016D6114&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26052200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15493827&GUID=972489A0-F550-4A23-BED2-CFB99BED9157"
+  },
+  {
+   "name": "CertifiedCopy26052200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=15651926&GUID=57300BF1-6FFF-44FB-AFF6-07B2717C1486"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-602"
+ ],
+ "sections_cited": [],
+ "n_additions": 19,
+ "n_deletions": 0,
+ "italic_runs": 20,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to designate East Memorial Hall Drive and West Memorial Hall Drive in Fairmount Park as one-way streets, under certain terms and conditions and authorize and/or empower the Department of Streets for the City of Philadelphia to take any and all necessary actions to enforce this Ordinance pursuant to Chapter 12-600 of The Philadelphia Code.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\n{+TITLE 12. TRAFFIC CODE+}\n\n{+* * *+}\n\n{+CHAPTER 12-600. ONE-WAY STREETS, TURNING RESTRICTIONS, AND CROSSWALKS+}\n\n{+* * *+}\n\n{+§ 12-602. Operation on One-Way Streets.+}\n\n{+* * *+}\n\n{+(___) The following streets within Fairmount Park, in the area under the jurisdiction of the Department of Parks and Recreation, are hereby designated as one-way streets with vehicular traffic permitted only in the direction indicated:+}\n\n{+(.a) East Memorial Hall Drive, northbound, from Avenue of the Republic to Parkside Avenue.+}\n\n{+(.b) West Memorial Hall Drive, southbound, from Avenue of the Republic to Parkside Avenue.+}\n\n{+* * *+}\n\nSECTION 2. Title 12 of The Philadelphia Code is hereby further amended to read as follows:\n\n{+TITLE 12. TRAFFIC CODE+}\n\n{+* * *+}\n\n{+CHAPTER 12-900. PARKING REGULATIONS AND PENALTIES+}\n\n{+* * *+}\n\n{+(___) Parallel parking is hereby authorized on both sides of the following streets within the limits indicated:+}\n\n{+(.a) East Memorial Hall Drive, both sides, from Avenue of the Republic to Parkside Avenue.+}\n\n{+(.b) West Memorial Hall Drive, both sides, from Avenue of the Republic to Parkside Avenue.+}\n\n{+* * *+}\n\nSECTION 3.\n\nThe Department of Streets and the Department of Parks and Recreation for the City of Philadelphia are hereby authorized and directed to erect and maintain appropriate signs, markings, and other traffic control devices to give notice consistent with the designations established by this Ordinance.\n\nSECTION 4.\n\nThis Ordinance shall take effect thirty (30) days from and after the date of its enactment, the public welfare requiring it.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "88b8a60a0c4884dd2c002580e019d9203472752683a08aaf83c7c4adac607e33"
+}

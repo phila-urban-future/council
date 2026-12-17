@@ -1,0 +1,30 @@
+{
+ "file_number": "060139",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/16/2006",
+ "title": "Amending Chapter 21-1100 of The Philadelphia Code, entitled \"Community Development,\" by extending the applicability period.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230212&GUID=8B676170-959D-462B-A037-1FC44F782CDA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06013900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194536&GUID=36A50D60-443F-473A-AC6E-74675D941418"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1111"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 1,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: CG Times;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 21-1100 of The Philadelphia Code, entitled \"Community Development,\" by extending the applicability period.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Chapter 21-1100 of The Philadelphia Code, entitled \"Community Development,\" is hereby amended as follows:\n\r\n\n\r\n\n\r\n\nCHAPTER 21-1100. COMMUNITY DEVELOPMENT.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n§21-1111. Applicability Period.\n\r\n\n\r\n\nThe provisions of this Chapter shall remain in force and effect until March 18, [2006] 2016.\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n______________________________\n\r\n\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate existing matter deleted.\n\r\n\nUnderlining indicates new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4a81ef0be9c75d22996ec1ec9458f2312281f929c8b689151d4c64052fdff453"
+}

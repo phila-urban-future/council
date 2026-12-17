@@ -1,0 +1,30 @@
+{
+ "file_number": "080546",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/6/2008",
+ "title": "Amending Subcode \"PM\" (The Philadelphia Property Maintenance Code) of Title 4 of The Philadelphia Code, entitled \"The Philadelphia Building Construction and Occupancy Code,\" by amending Section PM-302.4, entitled \"Grading and drainage,\" by adding certain structures to the provisions prohibiting the accumulation of stagnant water, and making certain technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1232761&GUID=A4AFF0C4-A893-45EA-9CDF-ED285D2BDCBB&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy08054600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197599&GUID=F1F713BE-EF4C-4C4A-BF8D-59CE272084FE"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "PM-302"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 2,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Subcode PM (The Philadelphia Property Maintenance Code) of Title 4 of The Philadelphia Code, entitled The Philadelphia Building Construction and Occupancy Code, by amending Section PM-302.4, entitled Grading and drainage, by adding certain structures to the provisions prohibiting the accumulation of stagnant water, and making certain technical changes, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Subcode PM (The Philadelphia Property Maintenance Code) of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 4. THE BUILDING CONSTRUCTION\n\r\n\nAND OCCUPANCY CODE\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSUBCODE \"PM\"\n\r\n\n(THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION PM-302.0 EXTERIOR PROPERTY AREAS\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nPM-302.4 Grading and drainage: All premises shall be graded and maintained to prevent the accumulation of stagnant water thereon, or within any structure, including {+but not limited to,+} any swimming pool{+, pool designed with architectural features, fountain,+}[or ] decorative pond, {+spa or hot tub,+} located thereon [.] {+, in order to prevent the breeding of insects and other unhealthy conditions.+}\n\r\n\n\r\n\nException: Approved water retention areas and reservoirs.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective immediately.\n\r\n\n\r\n\n_____________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "95f03229213fe8161b6cf7575cdaa2c325ba2d6e5888c4a31447a469bf707e3c"
+}

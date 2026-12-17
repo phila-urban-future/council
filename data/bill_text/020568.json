@@ -1,0 +1,28 @@
+{
+ "file_number": "020568",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/19/2002",
+ "title": "Establishing a parking regulation on Thirteenth street, both sides, Snyder avenue to McKean street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226584&GUID=83F1ED2B-A831-4F10-8A0F-B8AD40C448DE&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02056800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198824&GUID=07B6DB8C-BFFD-44CF-AF0B-3637BA433A86"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Thirteenth street, both sides, Snyder avenue to McKean street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00AM to 6:00PM\n\r\n\n(Except Saturday and Sunday)\n\r\n\n\r\n\nThirteenth street, both sides, Snyder avenue to McKean street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "6a8352b93d04e997e8ea70ac4701b8bada1571326df4efde2f0e5c2b4ce65e59"
+}

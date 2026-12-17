@@ -1,0 +1,30 @@
+{
+ "file_number": "181003",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 14 of The Philadelphia Code, entitled \"Zoning and Planning,\" to revise certain provisions of Chapter 14-500, entitled \"Overlay Zoning Districts,\" by creating an overlay district entitled \"/ELZ, East Luzerne Street Overlay,\" all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3756191&GUID=DC675273-BB87-4BFB-A628-98AAA8E4F624&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18100300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6792236&GUID=8ADE591E-BD2A-45B1-8C6A-557AA7B7B202"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "14-523"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to revise certain provisions of Chapter 14-500, entitled “Overlay Zoning Districts,” by creating an overlay district entitled “/ELZ, East Luzerne Street Overlay,” all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 14. ZONING AND PLANNING\n\n* * *\n\nCHAPTER 14-500. OVERLAY ZONING DISTRICTS\n\n* * *\n\n{+§ 14-523. /ELZ, East Luzerne Street Overlay.+}\n\n{+(1) Applicability.+}\n\n{+The provisions of this section shall apply to all lots within the area bounded by East Luzerne Street, G Street, East Erie Avenue, and Whitaker Avenue, including lots on both sides of the bounding streets.+}\n\n{+(2) Use Regulations.+}\n\n{+The following uses are prohibited within the /ELZ Overlay:+}\n\n{+(a) Safety Services.+}\n\n{+(b) Group Living.+}\n\n{+(c) Group Medical, Dental, Health Practitioner.+}\n\nSECTION 2. This Ordinance shall be effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a35041cdf11939eff9bda886a93fc5ebff9eecf7b824ce79a1835d44614cb8a3"
+}

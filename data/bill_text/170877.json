@@ -1,0 +1,33 @@
+{
+ "file_number": "170877",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/14/2017",
+ "title": "Amending Chapter 16-300 of The Philadelphia Code, entitled \"Maintenance and Supervision,\" by authorizing the Commissioner of Public Property to promulgate regulations prohibiting City employees from possessing certain symbols, materials, and objects in City-owned or City-occupied facilities; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3186656&GUID=32E0EEB4-5DB1-4983-9922-6245DB9C71BC&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy17087701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5752009&GUID=B742086E-4EBA-4C61-BAAC-00E94F258BDA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "16-309"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 11,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 16-300 of The Philadelphia Code, entitled “Maintenance and Supervision,” by authorizing the Commissioner of Public Property to promulgate regulations prohibiting City employees from possessing certain symbols, materials, and objects in City-owned or City-occupied facilities; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 16 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 16. PUBLIC PROPERTY.\n\n* * *\n\nCHAPTER 16-300. Maintenance and Supervision.\n\n* * *\n\n{+§16-309. Prohibition of Symbols by City Employees.+}\n\n{+(1) Prohibited Conduct. The Office of Human Resources, or such other office as the Mayor may designate, is authorized to promulgate regulations, penalties and enforcement means prohibiting symbols, materials, objects, or characterizations which one knows, or has reasonable grounds to know, arouses anger, alarm or resentment in others on the basis of race, color, creed, religion, national origin, disability, gender, gender identity, and sexual orientation in any or all City-owned or City-occupied facilities by City employees if, in the judgment of the Commissioner, such symbols, materials, objects, or characterizations would cause workplace inefficiencies and disruptions.+}\n\nSECTION 2. This Ordinance shall take effect immediately upon its enactment.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f730dccd27c5eb5891c3c37fdcbc2fc27fd70ea3020994b12378645d0200e2c5"
+}

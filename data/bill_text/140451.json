@@ -1,0 +1,36 @@
+{
+ "file_number": "140451",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 19-2700 of The Philadelphia Code, entitled \"Sales and Use Tax and Hotel Occupancy Tax,\" by providing for additional sales and use tax and for the manner in which the tax revenues shall be used, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1798405&GUID=D4EEFEC9-805E-42DB-BC05-B7B7A9BAF21D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "140451 - Exhibit A, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3095912&GUID=F68EDE44-9AE6-4D65-84EE-FEF56F9DD21B"
+  },
+  {
+   "name": "Bill No. 14045100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3095921&GUID=413008CA-976B-4D6B-90BE-256E9636B4E3"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-2702"
+ ],
+ "sections_cited": [
+  "19-2701"
+ ],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 24,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 19-2700 of The Philadelphia Code, entitled Sales and Use Tax and Hotel Occupancy Tax, by providing for additional sales and use tax and for the manner in which the tax revenues shall be used, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 19-2700 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nCHAPTER 19-2700. SALES AND USE TAX AND HOTEL OCCUPANCY TAX.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+§ 19-2702. Additional Sales and Use Tax.+}\n\r\n\n\r\n\n{+(1) Sales Tax. Effective July 1, 2014, in addition to the tax imposed by § 19-2701, there is hereby imposed on the sale at retail of tangible personal property or services a tax at the rate of one percent (1%) on the purchase price. The tax shall be collected by the vendor from the purchaser and shall be paid over to the Commonwealth as provided by the statute authorizing the imposition of the tax.+}\n\r\n\n\r\n\n{+(2) Use Tax. Effective July 1, 2014, in addition to the tax imposed by § 19-2701, there is hereby imposed upon the use within the City of tangible personal property purchased at retail and on services purchased at retail a tax at the rate of one percent (1%) on the purchase price. The tax shall be paid to the Commonwealth by the person who makes such use as provided by the statute authorizing the imposition of the tax. The use tax shall not be paid by any person who has paid the City tax imposed under this Section equal to or greater than the tax imposed pursuant to either subsection (1) or this subsection.+}\n\r\n\n\r\n\n{+(3) Tax revenues collected pursuant to subsections (1) and (2) shall be distributed to the School District of Philadelphia and the City as set forth in subsections (3)(a) through (3)(d). Amounts allocated to the City pursuant to subsections (3)(a) through (3)(d) shall be used exclusively in accordance with the act of December 18, 1984 (P.L.1005, No.205), known as the Municipal Pension Plan Funding Standard and Recovery Act, except to the extent the General Assembly allows a portion to be used for debt service.+}\n\r\n\n\r\n\n{+(a) For fiscal year 2015, the first $120,000,000 shall be distributed to the School District of Philadelphia and the balance to the City.+}\n\r\n\n\r\n\n{+(b) For fiscal year 2016, seventy percent (70%) shall be distributed to the School District of Philadelphia and thirty percent (30%) to the City.+}\n\r\n\n\r\n\n{+(c) For fiscal year 2017, sixty percent (60%) shall be distributed to the School District of Philadelphia and forty percent (40%) to the City.+}\n\r\n\n\r\n\n{+(d) For fiscal year 2018 and each fiscal year thereafter, fifty percent (50%) shall be distributed to the School District of Philadelphia and fifty percent (50%) to the City.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall become effective upon the enactment of authorizing legislation by the General Assembly.\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "059bf9b50f0a87301537d48b3d62bebd93efb34406e70fd6e1f4e4b6986303c5"
+}

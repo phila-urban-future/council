@@ -1,0 +1,30 @@
+{
+ "file_number": "220530",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 2 of The Philadelphia Code, entitled “City-County Consolidation,” by adding new language to Section 2-305, “Office of Property Assessment; Chief Assessment Officer; Powers and Duties,” requiring the Office of Property Assessment to publicize methodologies and specific formulas used to calculate property values before it can certify annual assessments, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5663729&GUID=5002B47E-C29B-4C02-A7E4-F18E2C40F5E6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22053000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=10928543&GUID=411B90F1-F6EE-4C0D-BE98-8E3F11FAF109"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "2-305"
+ ],
+ "sections_cited": [],
+ "n_additions": 5,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 2 of The Philadelphia Code, entitled “City-County Consolidation,” by adding new language to Section 2-305, “Office of Property Assessment; Chief Assessment Officer; Powers and Duties,” requiring the Office of Property Assessment to publicize methodologies and specific formulas used to calculate property values before it can certify annual assessments, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 2 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 2. CITY-COUNTY CONSOLIDATION.\n\n* * *\n\nCHAPTER 2-300. PROPERTY ASSESSMENT.\n\n* * *\n\n§ 2-305. Office of Property Assessment; Chief Assessment Officer; Powers And Duties.\n\n* * *\n\n{+(3) Methodology used to create the annual assessment shall be made available.+}\n\n{+(a) Subsection 2-305 (2)(d)(.1) requires that the Chief Assessment Officer shall set forth a methodology for the valuation of properties for taxation purposes.+}\n\n{+(b) Subsection 2-305 (2)(u) requires that the Chief Assessment Officer make underlying supporting data, document methodology and any other information used to certify each property assessment publicly available by May 1.+}\n\n{+(c) Before the Office of Property Assessment can certify the annual assessment of city properties, the Chief Administrative Officer shall deliver to City Council and City Controller the methodology used to calculate property assessments. The information must also be publicized online and made available for inquiries from the general public. The method provided shall include the mathematical formula, and/or any calculations used to perform the assessments.+}\n\nSECTION 2. Effective Date. This Ordinance shall take effect immediately.\n\n_________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "a5060f961bad491061932bfcede89049dd30c3d12397f43fadea5a05efb094f0"
+}

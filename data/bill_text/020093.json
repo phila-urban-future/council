@@ -1,0 +1,28 @@
+{
+ "file_number": "020093",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "4/4/2002",
+ "title": "Authorizing the construction of sanitary sewers and appurtenant work in portions of Brierdale road and Graykyn lane.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226109&GUID=7B01CAE2-BC7F-439B-BBB8-2472993E3398&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02009300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198656&GUID=A53A2528-176A-452F-A1F6-0330F95C2243"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the construction of sanitary sewers and appurtenant work in portions of Brierdale road and Graykyn lane.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner is hereby authorized to enter into a contract for the construction of sanitary sewers and appurtenant work, in accordance with Chapter 13-400 of The Philadelphia Code, required to provide a public water main, in the following locations:\n\r\n\n\r\n\nBrierdale road from Cathedral road to Graykyn lane\n\r\n\nGraykyn lane from Ridge avenue to Brierdale road\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d12199acde34434e782eff740c3adceef54aebdb763dbfa0ebf55c52cc3e201a"
+}

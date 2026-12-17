@@ -1,0 +1,30 @@
+{
+ "file_number": "090659",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled \"Service and Other Businesses,\" to increase the application fee and annual renewal fee for a Valet Parking Operator's License; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233846&GUID=6E80BF2B-E09D-42D9-9A2A-1332D7DE672D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09065900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200324&GUID=F78A9EB8-9C75-4473-B314-B5055CD41263"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-601"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled Service and Other Businesses, to increase the application fee and annual renewal fee for a Valet Parking Operator's License; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-601. Garages, Parking Lots, Sales Lots and Sales Showrooms.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(6) Valet Parking Operator's License.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(b) The application shall be accompanied by the following:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.2) payment of a non-refundable application fee of $[75]{+150+}.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(d) The license shall be for a term of one year, as determined by the Department, and may be renewed annually upon payment of an annual renewal fee of $[75]{+150+}.\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect immediately upon becoming law.\n\r\n\n\r\n\n___________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "06a690c170227c3c3cf5316e24e93a7f284df7524111a0e1075a921dd76210df"
+}

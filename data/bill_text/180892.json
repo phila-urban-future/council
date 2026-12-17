@@ -1,0 +1,30 @@
+{
+ "file_number": "180892",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 9 of The Philadelphia Code, entitled \"Regulation of Businesses, Trades and Professions,\" to restrict meter installations, including by prohibiting installations in unlicensed premises and by requiring companies performing installations to provide information to the Department of Licenses and Inspections; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3703616&GUID=CEF8BE66-F978-4064-99FE-5870D2FBBCC4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 18089200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6682023&GUID=FD433EFD-EBFC-4C14-AE85-A07EBE7BEB8D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-637"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” to restrict meter installations, including by prohibiting installations in unlicensed premises and by requiring companies performing installations to provide information to the Department of Licenses and Inspections; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATION OF BUSINESSES, TRADES AND PROFESSIONS\n\n* * *\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\n* * *\n\n{+§ 9-637. Public Utilities - Meter Installations.+}\n\n{+(1) For purposes of this Section 9-637, a “public utility” means any provider to the public of gas, electric or water service.+}\n\n{+(2) No public utility shall install a meter at any residential premises, for purposes of monitoring usage, without first:+}\n\n{+(a) Confirming with the Department that the premises are properly licensed and properly zoned for the residential use, including multi-family use. Absent such confirmation, the public utility shall not perform the installation.+}\n\n{+(b) Notifying the Department of the location of the installation. Such notification shall be in such form and on schedule as the Department shall establish.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "55ca158ab6645edb1437c2c5bc9f212c819158f90c5e754f2d3fe808c362fdf8"
+}

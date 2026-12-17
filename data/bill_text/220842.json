@@ -1,0 +1,32 @@
+{
+ "file_number": "220842",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 16 of The Philadelphia Code to require that certain designated real estate conveyed by the City to the Philadelphia Redevelopment Authority or the Philadelphia Land Bank be insured under the City’s self-insurance or other insurance program following conveyance, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=5892358&GUID=E17F936F-5714-4A23-96D7-05F49C6073F4&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 22084200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=11358088&GUID=A2CA36AB-7FE9-4DD5-8BE4-0F26D2218D60"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "16-202"
+ ],
+ "sections_cited": [
+  "16-102"
+ ],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 3,
+ "strike_runs": 1,
+ "markup": "Title\n\nAmending Title 16 of The Philadelphia Code to require that certain designated real estate conveyed by the City to the Philadelphia Redevelopment Authority or the Philadelphia Land Bank be insured under the City’s self-insurance or other insurance program following conveyance, all under certain terms and conditions.\n\nBody\n\nLegislative Findings\n\nWHEREAS, the City, the Philadelphia Redevelopment Authority and the Land Bank are responsible for the stewardship of vast amounts of publicly owned real estate in the City; and\n\nWHEREAS, most of the publicly-owned real estate is not fenced or otherwise protected against unauthorized entry or use; and\n\nWHEREAS, many publicly owned properties are cleaned and maintained by neighborhood residents who sometimes use the properties for events, meetings and other activities benefitting the neighborhoods where the properties are located; and\n\nWHEREAS, the City, the Philadelphia Redevelopment Authority and the Land Bank are often aware that neighborhood residents are using publicly owned properties, without formal permission and in some cases, have done so for many years; and\n\nWHEREAS, to protect the City against potential liability, these publicly owned properties should be insured for claims related to their use; now, therefore\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 16 of the Philadelphia Code is hereby amended to read as follows:\n\n* * *\n\nTITLE 16. PUBLIC PROPERTY\n\n* * *\n\nCHAPTER 16-200. SALES, LEASES AND OTHER GRANTS OF CITY-OWNED LAND, BUILDINGS AND FACILITIES\n\n* * *\n\n§ 16-202. Required Appraisals[-.-]{+, and Insurance+}\n\n(1) Council shall not approve any acquisition by the City of title in real estate unless, prior to Council approval, the Commissioner of Public Property has filed with the Chief Clerk of Council an independent appraisal of the value of such real estate. This subsection (1) shall not apply under any of the following circumstances:\n\n(a) Acquisitions at Sheriff Sales pursuant to Section 16-102.\n\n(b) Acquisitions to be made pursuant to the City's exercise of its powers of eminent domain under state law.\n\n(c) Whenever application of subsection (1) would not be in the best interests of the City.\n\n(2) Council shall not approve any sale by the City of any real estate where the market value of such real estate, as assigned by the Office of Property Assessment, is in excess of two hundred thousand dollars ($200,000), unless, prior to Council approval, the Commissioner of Public Property has filed with the Chief Clerk of Council an independent appraisal of the value of the such real estate. This subsection (2) shall not apply whenever its application would not be in the best interests of the City.\n\n{+(3) Council shall not approve the transfer of certain designated real estate conveyed by the City to the Philadelphia Redevelopment Authority or the Philadelphia Land Bank unless the designated real estate will continue to be insured under the City’s self-insurance or other insurance program following conveyance.+}\n\nSECTION 2. This bill shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "493b95bee56e6faa4e3bde4e37e0dd9ff4ab7f3ec2cb40c0f61d97a58d761061"
+}

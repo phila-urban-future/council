@@ -1,0 +1,32 @@
+{
+ "file_number": "190657",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/10/2019",
+ "title": "Establishing parking regulations in the vicinity of: Reed street and S. 3rd street; Federal street and S. 5th street; Cross street and 6th street; Mountain street and S. 5th street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4133870&GUID=0D4C91C7-DCBE-4729-B1DD-75B1A778DC50&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19065700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7712254&GUID=9E77D06D-19F8-47D6-BFC9-D8FE3D0F34C7"
+  },
+  {
+   "name": "CertifiedCopy19065700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7836850&GUID=95425E09-BB07-44C4-B3F5-8EA9D9C056C9"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing parking regulations in the vicinity of: Reed street and S. 3rd street; Federal street and S. 5th street; Cross street and 6th street; Mountain street and S. 5th street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#33\n\nReed street, both sides, S. 3rd street to 4th street.\n\nSECTION 2. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#33/23\n\nFederal street, both sides, S. 5th street to S. 6th street.\n\nSECTION 3. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n8:00 AM- 12:00 AM\n\nMonday - Sunday\n\nExcept RPP# 33/23\n\nCross street, north side, S. 6th street to S. 5th street.\n\nSECTION 4. The following parking regulation is hereby established:\n\nTwo Hour Parking\n\n7:00 AM - 12:00 AM\n\nMonday - Sunday\n\nExcept RPP#33/23\n\nMountain street, north side, S. 5th street to S. 6th street.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "683c2a45e5ecc0404c83529a7d42356266eb6741cd61bf58ba9e1ad142bd830e"
+}

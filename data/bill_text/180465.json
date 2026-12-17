@@ -1,0 +1,35 @@
+{
+ "file_number": "180465",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/14/2018",
+ "title": "Amending Chapter 10-700 of The Philadelphia Code, entitled \"Refuse and Littering,\" by providing for additional penalties and consequences for short dumping, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3500438&GUID=EEB5E93A-2563-4ACC-939D-6168AEF70E91&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18046501.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6638034&GUID=77D21FEE-87A4-4BC3-97A5-AFD0B1712CE6"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-719"
+ ],
+ "sections_cited": [
+  "10-710"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 10-700 of The Philadelphia Code, entitled “Refuse and Littering,” by providing for additional penalties and consequences for short dumping, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 10-700 of The Philadelphia Code is amended to read as follows:\n\nCHAPTER 10-700. REFUSE AND LITTERING.\n\n* * *\n\n§10-719. Penalties.\n\n* * *\n\n{+(4.2) No person or entity that has been determined to have violated Section 10-710(2) shall be eligible to receive any City contract.+}\n\n* * *\n\nSECTION 2. This Ordinance shall be effective immediately.\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "f2d1f0aa3e932f1d7a2c80ff8171d303457bcbe811804919bac25b619df15cbe"
+}

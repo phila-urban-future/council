@@ -1,0 +1,28 @@
+{
+ "file_number": "010307",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/15/2001",
+ "title": "Revising parking regulations on Catharine street, north side, from Seventh street to Eighth street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225562&GUID=D156082E-DF49-44BC-8062-2B36555C4F90&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy01030700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198484&GUID=3990943B-A3E5-48BF-BB71-6714F6A26809"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRevising parking regulations on Catharine street, north side, from Seventh street to Eighth street.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following parking regulation is hereby terminated:\n\r\n\n\r\n\nTWO-HOUR PARKING\n\r\n\n8:00 AM to 10:00 PM\n\r\n\nMonday through Wednesday\n\r\n\n8:00 AM to Midnight\n\r\n\nThursday through Saturday\n\r\n\n\r\n\nCatharine street, north side, from Seventh street to Eighth street.\n\r\n\n\r\n\nSECTION 2. The following parking regulation is hereby established:\n\r\n\n\r\n\nFOUR-HOUR PARKING\n\r\n\n8:00 AM to 10:00 PM\n\r\n\nMonday through Wednesday\n\r\n\n8:00 AM to Midnight\n\r\n\nThursday through Saturday\n\r\n\n\r\n\nCatharine street, north side, Seventh street to Eighth street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c28b615926b9c1204b2131c70d1e34e64bfe1f1999841716c5f350c6e8bcfa67"
+}

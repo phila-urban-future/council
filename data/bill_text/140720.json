@@ -1,0 +1,38 @@
+{
+ "file_number": "140720",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/30/2014",
+ "title": "Amending Title 10 of The Philadelphia Code, entitled \"Regulation of Individual Conduct and Activity,\" to add a new Chapter 10-2100, entitled \"Hate Crimes,\" to provide for additional penalties for criminal conduct motivated by hatred toward certain characteristics of other persons, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1913558&GUID=AAA598E9-8448-484C-90C4-3654E036A04F&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14072001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3374425&GUID=27660BEF-EAC5-4FA4-B782-04BC7F23A014"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-2201",
+  "10-2202",
+  "10-2203"
+ ],
+ "sections_cited": [
+  "1-112",
+  "9-1102"
+ ],
+ "n_additions": 9,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 10 of The Philadelphia Code, entitled Regulation of Individual Conduct and Activity, to add a new Chapter 10-2100, entitled Hate Crimes, to provide for additional penalties for criminal conduct motivated by hatred toward certain characteristics of other persons, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 10 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 10. REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 10-2200. HATE CRIMES.+}\n\r\n\n\r\n\n{+§ 10-2201. Definitions.+}\n\r\n\n\r\n\n{+(1) Hate crime. Commission of an offense under Title 18, Chapter 25 (relating to criminal homicide), Chapter 27 (relating to assault), Chapter 29 (relating to kidnapping), Chapter 31 (relating to sexual offenses), Chapter 33 (relating to arson, criminal mischief and other property destruction), or Section 3503 (relating to criminal trespass) of the Pennsylvania Crimes Code, against an individual or group of individuals or the property of an individual or group, accompanied by malicious intent as defined in subsection (2) hereof.+}\n\r\n\n\r\n\n{+(2) Malicious intent. The intent to commit any act, the commission of which is a necessary element of any offense referred to in subsection (1) above, motivated by hatred toward the actual or perceived sexual orientation, gender or gender identity, or disability, as such terms are defined by § 9-1102 of this Code, of another individual or group of individuals.+}\n\r\n\n\r\n\n{+§ 10-2202. Prohibited Conduct.+}\n\r\n\n\r\n\n{+(1) No person shall commit a hate crime against another individual or group of individuals.+}\n\r\n\n\r\n\n{+§ 10-2203. Penalties.+}\n\r\n\n\r\n\n{+(1) Violation of this Chapter is punishable by a term of imprisonment of up to ninety (90) days, and a monetary fine not to exceed two thousand dollars ($2,000).+}\n\r\n\n\r\n\n{+(2) Section 1-112 (Notices of Violation) shall not be applicable to this Chapter.+}\n\r\n\n\r\n\nSECTION 2. Effective Date. This Ordinance shall be effective immediately.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a3536ac4e5d460fbb6e1f489e2752ce2aea66257994e543d52f04e1aa87863d1"
+}

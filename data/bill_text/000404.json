@@ -1,0 +1,33 @@
+{
+ "file_number": "000404",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/12/2000",
+ "title": "Amending Subcode \"PM\" of Title 4 of The Philadelphia Code, entitled \"The Philadelphia Property Maintenance Code,\" by amending Section PM-306.0, which requires owners of vacant buildings to prevent unauthorized entry to the building by securing or sealing doors, windows, or other entrances and openings to the building, by providing that a separate penalty may be imposed for each such entrance or opening that the owner has failed to secure after notice has been issued; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224842&GUID=4889BF80-038B-4DC9-AC07-E5B76235B5D9&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00040401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198304&GUID=881D1B96-9803-4514-99CF-402587013471"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "PM-306"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 5,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Subcode “PM” of Title 4 of The Philadelphia Code, entitled “The Philadelphia Property Maintenance Code,” by amending Section PM-306.0, which requires owners of vacant buildings to prevent unauthorized entry to the building by securing or sealing doors, windows, or other entrances and openings to the building, by providing that a separate penalty may be imposed for each such entrance or opening that the owner has failed to secure after notice has been issued; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Subcode “PM” of Title 4 of The Philadelphia Code is hereby amended to read as follows:\n\nSUBCODE “PM” (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)\n\n* * *\n\nCHAPTER 3 GENERAL PROPERTY AND STRUCTURAL MAINTENANCE\n\n* * *\n\nSECTION PM-306.0 VACANT PREMISES\n\n* * *\n\nPM-306.2 Responsibility: The owner of any vacant building shall keep all doors, windows and openings from the roof or other areas in good repair. Where such doors or windows or entrance to openings are readily accessible to trespassers, they shall be kept securely locked, fastened or otherwise secured. The owner shall take any other measures prescribed by the Department to prevent unauthorized entry to the premises by closing all openings with materials approved by the Department. A vacant building, which is not secured against entry shall be deemed unsafe within the meaning of Section PM-307.0.\n\nPM-306.3 Notice: Where the Department determines that any vacant building is unsafe, a written notice of that determination shall be given to the registered owner together with an appropriate order to comply with this code, and a copy shall be posted in a conspicuous place on the premises. {+Such written notice shall indicate the number of doors, windows or other entrances or openings to the building that the owner has failed to secure or seal in violation of PM-306.2.+}\n\n{+.+}\n\n* * *\n\nPM-306.5 Penalties: If the owner does not comply with the notice or fails to correct the conditions specified in the Department’s notice within the required period of time, the owner shall be subject to penalties set forth in the administrative code{+, provided that it shall be a separate offense, for which a separate fine may be imposed, for the owner to fail to secure or seal each separate door, window or other entrance or opening enumerated in the written notice required by PM-306.3. As provided in A-601.2, each day that each such separate offense continues after issuance of a notice or order shall also be deemed a separate offense for which a separate fine may be imposed.+}\n\n* * *\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4e59b5af92146ab9486604b81460c359ac557b04a34e042dfdb7887c7bdfc04b"
+}

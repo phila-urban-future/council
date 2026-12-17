@@ -1,0 +1,30 @@
+{
+ "file_number": "140865",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 6 of The Philadelphia Code, entitled \"Health Code,\" by amending Section 6-503, entitled \"Licenses and Permits,\" to provide for additional requirements relating to food establishments, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1988541&GUID=F5B67831-BA8F-4F31-94BF-894DDD9B5143&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 14086500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3307863&GUID=DC5616D8-8B4F-4B98-97ED-BEB5F6C7FD4A"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "6-503"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 12,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 6 of The Philadelphia Code, entitled Health Code, by amending Section 6-503, entitled Licenses and Permits, to provide for additional requirements relating to food establishments, under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 6 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 6. HEALTH CODE.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 6-500. ADMINISTRATIVE PROVISIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 6-503. Licenses and Permits.\n\r\n\n\r\n\n(1) Issuance and Conditions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(d) The Department of Licenses and Inspections shall not issue a food establishment license if:+}\n\r\n\n\r\n\n{+(.1) there are any outstanding, uncorrected violations at the premises of this Health Code, the Zoning Code, or any safety-related provision of The Philadelphia Code; or+}\n\r\n\n\r\n\n{+(.2) the Department certifies that, as a result of multiple violations of this Health Code, the Zoning Code, or any safety-related provisions of The Philadelphia Code at the premises during the immediately preceding twelve months, issuance of the license to the applicant presents a significant risk to the health, safety or welfare of the public. The Department may base such certification on violations for which the applicant or any related party was responsible; or+}\n\r\n\n\r\n\n{+(.3) a food establishment license was denied pursuant to subsection (.2), above, to either the applicant or a related party within the immediately preceding twelve months.+}\n\r\n\n\r\n\n[(d)] {+(e)+} All licenses shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "9b40774a8fe025627eb0aead62d0992fa2cc6f0c7c304d510ed7f40a9981fb12"
+}

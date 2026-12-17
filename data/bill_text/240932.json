@@ -1,0 +1,37 @@
+{
+ "file_number": "240932",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2024",
+ "title": "Amending Chapter 9-4100 of The Philadelphia Code, entitled “Promoting Healthy Families and Workplaces,” to modify the manner in which certain leave benefits are administered during a pandemic or epidemic, and making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6897879&GUID=22DDD422-9FD1-4887-ADA8-3002670A5602&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 24093200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13387230&GUID=F372E14A-82BA-4F06-B4FB-BCC526B99321"
+  },
+  {
+   "name": "CertifiedCopy24093200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13640446&GUID=43684A37-8A80-4290-8D9A-F5A4BC579B37"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-4103",
+  "9-4117"
+ ],
+ "sections_cited": [
+  "9-4105"
+ ],
+ "n_additions": 12,
+ "n_deletions": 10,
+ "italic_runs": 14,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 9-4100 of The Philadelphia Code, entitled “Promoting Healthy Families and Workplaces,” to modify the manner in which certain leave benefits are administered during a pandemic or epidemic, and making technical changes, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 9 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 9. REGULATIONS OF BUSINESSES TRADES AND PROFESSIONS.\n\n* * *\n\nCHAPTER 9-4100. PROMOTING HEALTHY FAMILIES AND WORKPLACES\n\n* * *\n\n§ 9-4103. Definitions.\n\n* * *\n\n(13) Pool employee means any health care professional, other than an employee of a temporary placement agency, who works only when he or she indicates that he or she is available for work and who has no obligation to work when he or she does not indicate availability.\n\n{+(14) Public Health Emergency means a declared or proclaimed emergency related to a public health threat, risk, disaster or emergency that affects Philadelphia that is made or issued by a federal, state or local official with the authority to make or issue such a declaration or proclamation, beginning on the earliest effective date of any such declaration or proclamation and ending on the date the last such declaration or proclamation ends, whether through expiration or termination.+}\n\n[(14)]{+(15)+} Retaliatory personnel action means the discharge, suspension, or demotion by an employer of an employee or any other adverse action taken by an employer against an employee.\n\n[(15)]{+(16)+} Seasonal worker means a person who has been hired for a temporary period of not more than sixteen weeks during a calendar year.\n\n[(16)]{+(17)+} Sexual assault means any physical sexual contact without the consent of the victim.\n\n[(17)]{+(18)+} Sick time means time off from work that is provided by an employer to an employee, whether paid or unpaid, that can be used for the purposes described in Section 9-4105 of this Chapter.\n\n[(18)]{+(19)+} Stalking is as defined in subsection 9-3201(7) of this Code.\n\n[(19)]{+(20)+} Epidemic means an outbreak of disease that spreads quickly and affects many individuals at the same time.\n\n[(20)]{+(21)+} Pandemic means an outbreak of disease that occurs over a wide geographic area and affects an exceptionally high proportion of the population.\n\n* * *\n\n§ 9-4117 Compensating Pool Employees and Healthcare Employees During a [Declared Pandemic or Epidemic Event] {+Public Health Emergency+}\n\n(1) The purpose of this Section is to ensure that Pool Employees and Healthcare Employees, as defined in subsections 9-4103(9) and (13), are compensated for lost wages and medical expenses in the event they contract a communicable disease during a pandemic or epidemic affecting the City of Philadelphia [declared to exist by the World Health Organization, the Centers for Disease Control and Prevention, or other recognized public interest health organization] {+for so long as a Public Health Emergency, as defined in subsection 9-4103(14), is in effect.+}\n\n(a) During a [declared pandemic or epidemic] {+Public Health Emergency arising from a pandemic or epidemic affecting the City of Philadelphia+}, health care employers shall provide benefits to a pool employee or healthcare employee if the employee contracts the pandemic or epidemic related disease during the pandemic or epidemic event and had worked for the employer at least 40 hours in the three months prior to contracting the disease.\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "891f34f67ea7c32cc523d1e3f0aedef6edc10091c9eadd74b2bb1c4754d2bb92"
+}

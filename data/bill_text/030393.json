@@ -1,0 +1,30 @@
+{
+ "file_number": "030393",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/5/2003",
+ "title": "Amending Chapter 11-300 of The Philadelphia Code, entitled \"Board of Surveyors,\" by amending Section 11-301, entitled \"Street Improvements,\" by adding new subsections authorizing the Board of Surveyors of the Department of Streets, by resolution, to file a supplemental plan to the City Plan showing any changes in curb lines and grades that in the judgment of the Board of Surveyors will enhance pedestrian safety and improve traffic calming, provided that these changes do not affect the curb line for an entire block, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227250&GUID=4FAFA686-DE2A-4BC6-B08E-0D3F8EB68D2B&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03039300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199035&GUID=E89C7A7D-F935-4A7A-BE9F-FEA6EC0390C7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "11-301"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 4,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 11-300 of The Philadelphia Code, entitled “Board of Surveyors,” by amending Section 11-301, entitled “Street Improvements,” by adding new subsections authorizing the Board of Surveyors of the Department of Streets, by resolution, to file a supplemental plan to the City Plan showing any changes in curb lines and grades that in the judgment of the Board of Surveyors will enhance pedestrian safety and improve traffic calming, provided that these changes do not affect the curb line for an entire block, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 11-300 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 11-300. BOARD OF SURVEYORS.\n\n§11-301. Street Improvements.\n\n* * *\n\n{+(6) Whenever any street is to be improved, and, in the judgment of the Board of Surveyors a partial lessening of the width of a roadway for a distance less than the entire block is desirable to improve the safety of pedestrians and increase traffic calming, a plan shall be prepared showing the proposed widths and location of the roadways, sidewalks and other surface improvements, including divisors or median strips, in accordance with a standard cross section for a street of that width on file with the Board. This plan, upon approval by the Board of Surveyors shall be filed as a supplement to the records of the confirmed plan, and shall be followed in making all street improvements.+}\n\n{+(7) Whenever any street is to be improved, and, in the judgment of the Board of Surveyors a partial widening of the width of the roadway for a distance less than the entire block that does not affect the abutting House Line but is desirable to improve the safety of pedestrians, a plan shall be prepared showing the proposed widths and location of the roadways, sidewalks and other surface improvements, including divisors or median strips, in accordance with a standard cross section for a street of that width on file with the Board. This plan, upon approval by the Board of Surveyors shall be filed as a supplement to the records of the confirmed plan, and shall be followed in making all street improvements.+}\n\n___________________________________\n\nExplanation:\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c78a0a87a2155604abac658f08bcf49b29f397c8084b37b86fd95152f01e2e25"
+}

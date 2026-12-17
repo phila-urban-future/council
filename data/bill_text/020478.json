@@ -1,0 +1,28 @@
+{
+ "file_number": "020478",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/13/2003",
+ "title": "Establishing a \"No Truck Parking\" regulation on Friendship street between Loretto avenue and Summerdale avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226494&GUID=F0D8A6F0-3D5E-4B74-9F05-749188F3FCD8&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy02047800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198778&GUID=0B41CC45-8B67-499D-BC92-CE62949E9700"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a No Truck Parking regulation on Friendship street between Loretto avenue and Summerdale avenue.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The following No Truck Parking regulation is hereby established:\n\r\n\n\r\n\nNO TRUCK PARKING ANYTIME\n\r\n\n\r\n\nFriendship street between Loretto avenue and Summerdale avenue.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "db103646b40b6f4893d537ae5175f7e2a8d8d0d87d435dd130b0953a8a71cbf0"
+}

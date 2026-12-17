@@ -1,0 +1,30 @@
+{
+ "file_number": "110308",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "",
+ "title": "Amending Chapter 12-3000 of The Philadelphia Code, entitled \"Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations,\" by authorizing the installation of red light enforcement systems at the intersection of Grant Avenue at Academy Road, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235344&GUID=506CFC82-6D4A-49EE-A591-8463CB6CDF23&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11030800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202467&GUID=5638E302-440F-44C7-ADC8-B92ADD3005B0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-3005"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 16pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 12-3000 of The Philadelphia Code, entitled Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations, by authorizing the installation of red light enforcement systems at the intersection of Grant Avenue at Academy Road, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 12-3000 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-3000. USE OF AN AUTOMATED RED LIGHT ENFORCEMENT SYSTEM TO PREVENT RED LIGHT VIOLATIONS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§12-3005. Intersections At Which This Chapter Applies.\n\r\n\n\r\n\n(1) Automated red light enforcement systems that are approved by the Pennsylvania Department of Transportation may be used to enforce this Chapter only at the following intersections, and as this list may be amended from time to time by ordinance, subject to the designation of such intersections by agreement of the System Administrator and the Pennsylvania Secretary of Transportation:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(y) Grant Avenue at Academy Road+}\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. This Ordinance shall be effective immediately.\n\r\n\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "797ec2d5a500f7697e29f0b6d0ab29d708dde3ded3653abd1e4c910e7c3c4c85"
+}

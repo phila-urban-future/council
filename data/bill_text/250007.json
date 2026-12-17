@@ -1,0 +1,41 @@
+{
+ "file_number": "250007",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/6/2025",
+ "title": "Amending Chapter 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on N. 23rd Street between Race Street and Market Street, under certain terms and conditions",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7104694&GUID=CF080591-1CC8-4BFB-9D19-7F9460ECB7F3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 25000700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13704004&GUID=AE5E97F6-AE23-4611-8324-F2BDC4D5FD34"
+  },
+  {
+   "name": "Bill No. 250007, As Amended",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13903818&GUID=FB4D3B33-BF55-4A70-B829-D567F38B13DB"
+  },
+  {
+   "name": "CertifiedCopy25000701",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=13948665&GUID=9FCF863E-26CD-430F-9E20-4D35E6107B75"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-701"
+ ],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Chapter 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on N. 23rd Street between Race Street and Market Street, under certain terms and conditions\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE\n\n* * *\n\nCHAPTER 12-700. BICYCLE LANES\n\n* * *\n\n§ 12-701. Designation of Bicycle Lanes.\n\n* * *\n\n(2) The Department is authorized to designate a bicycle lane upon the following streets and regulate the operation and use of vehicles and bicycles upon such streets in a manner consistent with Pennsylvania Department of Transportation (PennDOT) regulations:\n\n(ii) North 2nd Street, southbound, from Race Street to Market street: One bicycle lane, and the removal of a travel lane within the same limits.\n\n* * *\n\n{+(*) North 23rd Street, east side, from Race street to Market street: one bicycle lane; and North 23rd Street, east side, from Race street to Arch street: the removal of a travel lane.+}\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "1",
+ "sha256": "13178f8b40a5364fcc1ee72569ed7eafc33c7f62528594b98258f07bcc879aed"
+}

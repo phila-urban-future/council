@@ -1,0 +1,35 @@
+{
+ "file_number": "030769",
+ "type": "Bill",
+ "status": "VETOED",
+ "final_action": "12/18/2003",
+ "title": "Amending Section 19-1303(3) of The Philadelphia Code, entitled \"Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties,\" by extending the exemption period for certain existing grants of exemption, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227626&GUID=77D25240-473D-4A48-AD0A-632C86DCAF78&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 03076901, As Amended.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199514&GUID=88BF2112-F918-4324-B68F-C469C8B8C8DC"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1303"
+ ],
+ "sections_cited": [
+  "19-2401"
+ ],
+ "n_additions": 4,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 19-1303(3) of The Philadelphia Code, entitled \"Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties,\" by extending the exemption period for certain existing grants of exemption, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 19-1303(3) of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§19-1303(3). Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nC. In this section, the following definitions shall apply:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(4) Qualified building+}. {+A qualified building is any deteriorated property that is a hotel as defined in Philadelphia Code Section 19-2401(5).+}\n\r\n\n\r\n\nD. Exemptions.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Exemption schedule.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(c) The Board of Revision of Taxes shall extend to eight (8) years the term of any three (3) year real estate tax exemption issued pursuant to this Section 19-1303(3) upon any improvements to a qualified building for which a certificate of occupancy was issued after October 27, 1999. On or before July 1, 2008, Council shall consider whether the qualified buildings suffer sufficient economic distress to justify a further extension of the abatement for an additional two years.+}\n\r\n\n\r\n\n\r\n\n_____________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\nDSC:961422.4 - 1 -",
+ "certified_version": "",
+ "sha256": "14766f884649cb82552e7f3820782ea19ef8f4551a3055cf9aaa8f626f3e9929"
+}

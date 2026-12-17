@@ -1,0 +1,30 @@
+{
+ "file_number": "060626",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2006",
+ "title": "Authorizing the paving of Delaware Avenue from Levick Street to Magee Avenue and Magee Avenue from Delaware Avenue to New State Street, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230699&GUID=EA3E1518-5F19-4F97-9F4A-4323A5FD7A59&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy06062600.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195715&GUID=5180CA45-42EE-4794-B5C2-B83AC3F5362B"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "11-502"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the paving of Delaware Avenue from Levick Street to Magee Avenue and Magee Avenue from Delaware Avenue to New State Street, under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Procurement Commissioner, pursuant to the provision of Sections 11-502 and 11-503 of The Philadelphia Code, is hereby authorized to enter into a contract for the paving of Delaware Avenue from Levick Street to Magee Avenue and Magee Avenue from Delaware Avenue to New State Street.\n\r\n\n\r\n\nSECTION 2. In lieu of the provisions of Section 1, the party in interest shall file an agreement and bond with corporate surety, satisfactory to the Law Department and in an amount determined by the Streets Department, to cover the cost of the work required to completely pave Delaware Avenue from Levick Street to Magee Avenue and Magee Avenue from Delaware Avenue to New State Street at his sole cost and expense in accordance with the specifications and requirements of the City of Philadelphia.\n\r\n\n\r\n\nSECTION 3. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the cost thereof, is paid into the City Treasury within one hundred and twenty (120) days after this Ordinance becomes law.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "07b69ef8527e7b2898a246b61e2e8b121f0a0a7fd4eb363a01a747dc52b2177a"
+}

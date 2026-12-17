@@ -1,0 +1,33 @@
+{
+ "file_number": "000179",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/8/2000",
+ "title": "Amending Section 12-2809 of The Philadelphia Code, which prescribes the civil penalties and costs for violations of the Philadelphia Traffic Code, by increasing the civil penalty for violations of Section 12-1120, which prohibits a person from leaving parked any vehicle not capable of being moved under its own power, or with deflated tires, or without current license tags, and by increasing the civil penalty for violations of Section 12-916, which prohibits a person from parking a vehicle if the person is not licensed, if the vehicle is not registered or does not display a registration plate,",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224616&GUID=6D911049-A216-4C03-9005-D5D2B9109317&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy00017900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198225&GUID=9E3B249B-0F29-4B3F-8E71-8B8AE48234BC"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2809"
+ ],
+ "sections_cited": [
+  "12-1120",
+  "12-916"
+ ],
+ "n_additions": 3,
+ "n_deletions": 2,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-2809 of The Philadelphia Code, which prescribes the civil penalties and costs for violations of the Philadelphia Traffic Code, by increasing the civil penalty for violations of Section 12-1120, which prohibits a person from leaving parked any vehicle not capable of being moved under its own power, or with deflated tires, or without current license tags, and by increasing the civil penalty for violations of Section 12-916, which prohibits a person from parking a vehicle if the person is not licensed, if the vehicle is not registered or does not display a registration plate, or if the vehicle is not insured.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-2809 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§12-2809. Civil Penalties and Costs.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Any person violating the following provisions of Title 12 shall, upon a final finding of liability pursuant to this Chapter 12-2800, be liable for payment of the civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\nCode Provision\n\r\n\nViolation Description\n\r\n\nPenalty\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n12-916(2)\n\r\n\nParking Unregistered Vehicle;\n\r\n\n[$100.00] {+$300.00+}\n\r\n\n\r\n\n\r\n\n\r\n\nParking Without Driver's License\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n12-1120(2)\n\r\n\nAbandoning Vehicle\n\r\n\n[$100.00] {+$300.00+}\n\r\n\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "7181b5f8024c585d2ce70e4bb5da3dcfcbfccf176135f1f7398dff0b88e7cd17"
+}

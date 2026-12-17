@@ -1,0 +1,28 @@
+{
+ "file_number": "050652",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a parking regulation on the south side of Oregon avenue on the north, the east side of 7th street on the east, the approach to the Walt Whitman Bridge on the south and the east side of Broad street on the west.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229480&GUID=18401E17-2E9F-4C4A-9BCC-88F256A19035&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 05065200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2193548&GUID=711D39A8-A724-4AFA-A90D-3A2E9E88CDEE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on the south side of Oregon avenue on the north, the east side of 7th street on the east, the approach to the Walt Whitman Bridge on the south and the east side of Broad street on the west.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nPermit Parking Only During Stadium Events\n\r\n\n\r\n\nTow Zone\n\r\n\n\r\n\nThe south side of Oregon avenue on the north, the east side of 7th street on the east, the approach to the Walt Whitman Bridge on the south and the east side of Broad street on the west.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "40e3d31196f331102428d27f3089ec5e5ce59d7cf0ad8e8c6ec41d7c98c1e1fd"
+}

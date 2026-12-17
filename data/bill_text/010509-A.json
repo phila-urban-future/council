@@ -1,0 +1,33 @@
+{
+ "file_number": "010509-A",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "12/4/2003",
+ "title": "Amending Section 20-101 of The Philadelphia Code, entitled \"Residence Requirements,\" by providing that active law enforcement officers from elsewhere in the United States entering into civil service positions in the Philadelphia Police Department need not be bona fide residents of the City when appointed, but must establish and maintain bona fide residence in the City within six months after appointment.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225764&GUID=E8EA6B18-8382-40A0-91B4-614366ADDBED&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 010509-A01, As Amended on Floor.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199247&GUID=57102E9D-EE7B-4740-A8C9-9B821248E422"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "20-101"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 0,
+ "italic_runs": 9,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Georgia;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 20-101 of The Philadelphia Code, entitled Residence Requirements, by providing that active law enforcement officers from elsewhere in the United States entering into civil service positions in the Philadelphia Police Department need not be bona fide residents of the City when appointed, but must establish and maintain bona fide residence in the City within six months after appointment.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 20-101 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§20-101. Residence Requirements.\n\r\n\n\r\n\n(1) No person shall be appointed as an employee in the civil service of the City unless he {+or she+} has been a bona fide resident of the City for at least one year prior to his {+or her+} appointment{+, except that police and law enforcement officers currently employed in the United States and certified by their state or municipality who apply for civil service positions in the Philadelphia Police Department and who are appointed before October 31, 2005 shall have six months after appointment to establish bona fide residence in the City and shall thereafter maintain bona fide residence in the City+}.\n\r\n\n\r\n\n(2) Every employee in the civil service shall maintain his {+or her+} bona fide residence in the City, {+except to the extent set forth in subsection 20-101 (1) with respect to active law enforcement officers from elsewhere in the United States.+} The City Controller may require proof of the residence of any employee in the civil service.\n\r\n\n\r\n\n(3) The Civil Service Commission may, upon the request of the Personnel Director, waiver the above residence qualifications when in its discretion the circumstances warrant a waiver.\n\r\n\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "5683e68a515c8b5be4f5ef2947e1ccd3a940c377f11706420acb296355767600"
+}

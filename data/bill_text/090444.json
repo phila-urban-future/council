@@ -1,0 +1,38 @@
+{
+ "file_number": "090444",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/11/2009",
+ "title": "Amending Chapters 10-611 and 12-800 of The Philadelphia Code, entitled, respectively, \"Sidewalk Behavior\" and \"Bicycle Regulations and Penalties,\" to authorize the Department of Streets to designate sidewalks on which bicycle riding is permissible, providing for penalties, and making technical changes, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233630&GUID=51EF232A-B796-4C75-9CD0-D1D24E022E0C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy09044401.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198151&GUID=073E5A68-3E10-4269-BEBC-0787CFD7E4D7"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-611",
+  "12-808"
+ ],
+ "sections_cited": [
+  "1-112",
+  "12-804",
+  "12-811"
+ ],
+ "n_additions": 12,
+ "n_deletions": 7,
+ "italic_runs": 24,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapters 10-611 and 12-800 of The Philadelphia Code, entitled, respectively, Sidewalk Behavior and Bicycle Regulations and Penalties, to authorize the Department of Streets to designate sidewalks on which bicycle riding is permissible, providing for penalties, and making technical changes, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\n\r\n\nSECTION 1. Section 10-611 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§ 10-611. Sidewalk Behavior.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Obstructing the Sidewalk Prohibited. No person shall:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(c) Ride a bicycle upon any public sidewalk{+, subject to the provisions of Chapter 12-800.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(8) Penalties. A person found in violation of this Section shall be subject to penalty, as follows:\n\r\n\n\r\n\n(a) For a violation of subsections (2)(a), relating to parking a motorized vehicle on the sidewalk; (2)(b), relating to gambling on the sidewalk; (2)(g), relating to lying on the sidewalk; [(2)(c), relating to riding a bicycle on the sidewalk;] (2)(d), relating to riding a scooter, roller skates or skateboard on the sidewalk; (2)(h), relating to sitting on the sidewalk; (2)(l), relating to unreasonable obstructions on the sidewalk; and (2)(m), relating to unattended belongings on the sidewalk, a fine of twenty (20) dollars.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(i) For a violation of subsection (2)(c), relating to bicycles on the sidewalk, the penalty shall be that contained in Section 12-808.+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nSECTION 2. Chapter 12-800 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 12-800. BICYCLE REGULATIONS AND PENALTIES.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 12-808. Riding on Sidewalks.\n\r\n\n\r\n\n(1) No person shall ride a bicycle upon a sidewalk [within a business district, as such district is defined in The Vehicle Code.]{+, except as follows:+}\n\r\n\n\r\n\n{+(a) Children under the age of twelve may ride on the sidewalk, other than in a business district as defined in the Vehicle Code.+}\n\r\n\n\r\n\n{+(b) Riding a bicycle on the sidewalk is permitted where appropriate signs are posted for shared pedestrian and bicycling use by the Department of Streets at locations determined by the Department by regulation. The Department shall not adopt any such regulation or post such signs without first receiving a recommendation from the Philadelphia City Planning Commission and considering factors such as pedestrian safety and comfort, bicycle rider safety, existing and expected density of use by pedestrians and bicyclists, motorist safety, traffic flow, and the free ingress and egress to and from surrounding buildings. A sidewalk designated pursuant to this subsection shall not be considered a path for purposes of Section 12-804(2), relating to Riding on Roadway.+}\n\r\n\n\r\n\n\r\n\n[(2) No person 12 years of age or more shall ride a bicycle upon any sidewalk in any district.]\n\r\n\n\r\n\n[(3)] {+(2)+} Whenever any person is riding a bicycle upon a sidewalk, such person shall yield the right-of-way to any pedestrian and shall give audible signal before overtaking and passing such pedestrian.\n\r\n\n\r\n\n[(4)] {+(3)+} In areas under the jurisdiction of the Fairmount Park Commission, riding bicycles on sidewalks and foot paths may be permitted when authorized by regulations of the commission.\n\r\n\n\r\n\n[(5)] {+(4)+} Notwithstanding the provisions of Section 12-811 of this Chapter, the penalty for violation of this Section shall be a fine of {+fifty dollars (+}$[10]{+50)+}, together with the costs of prosecution. {+The amount required to be remitted in response to a notice of violation, pursuant to Section 1-112, shall be twenty dollars ($20).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "c2a52806c3a935c4d44332e26edd54316128d738def564fa8c16643762b6d326"
+}

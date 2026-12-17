@@ -1,0 +1,34 @@
+{
+ "file_number": "190858",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/12/2019",
+ "title": "Regulating the direction of movement of traffic on certain portions of Ruth Street, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=4211513&GUID=B1C0A5AC-F258-4CBC-ADEC-CBCDCAA1C997&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 19085800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=7851367&GUID=5662D844-6EE7-4E65-8AB4-3A2F3D48D2B7"
+  },
+  {
+   "name": "CertifiedCopy19085800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=8005307&GUID=1686F632-BB53-4397-BBD7-26F4D9C357BF"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nRegulating the direction of movement of traffic on certain portions of Ruth Street, all under certain terms and conditions.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one-way regulation is hereby established:\n\nRuth Street, between Hart Lane and E. Somerset Street, northbound.\n\nSECTION 2. This Ordinance shall take effect thirty days after it becomes law.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "845bbe5725463b102d19853283873c83a031f07b1b58106146c4a39d3fdfc95e"
+}

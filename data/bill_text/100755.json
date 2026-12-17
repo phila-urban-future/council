@@ -1,0 +1,31 @@
+{
+ "file_number": "100755",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/9/2011",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous,\" by creating a new Chapter 21-1800, entitled \"Foster Care,\" to provide for standards and procedures for approving foster parents and the placement of children in foster care, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234898&GUID=32B960BD-4315-4EF4-823B-5DF1E49FD07C&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy10075500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202113&GUID=78AA07BE-0587-4BD0-AE54-C5736B6ED763"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-1801",
+  "21-1802"
+ ],
+ "sections_cited": [],
+ "n_additions": 8,
+ "n_deletions": 0,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 14pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Title 21 of The Philadelphia Code, entitled Miscellaneous, by creating a new Chapter 21-1800, entitled Foster Care, to provide for standards and procedures for approving foster parents and the placement of children in foster care, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 21 of The Philadelphia Code is amended to read as follows:\n\r\n\n\r\n\nTITLE 21. MISCELLANEOUS.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+CHAPTER 21-1800. FOSTER CARE.+}\n\r\n\n\r\n\n{+§21-1801. Approval of Foster Parents.+}\n\r\n\n\r\n\n{+(1) After a prospective foster parent has been approved by a foster family care agency, pursuant to 23 Pa. C.S. §6344, the Department of Human Services, (hereinafter, The Department,) subject to its discretion as to appropriate management of foster care placements, shall not authorize any placement with such prospective foster parent until the Department has first:+}\n\r\n\n\r\n\n{+(a) Reviewed and considered any history of involvement with the Department by such prospective foster parent. The Department shall not place any child with a foster parent whose history of involvement with the Department, in combination with other relevant factors, demonstrates an inability to safely and appropriately care for a foster child.+}\n\r\n\n{+(b) Itself or through its agent, reviewed and considered the prospective foster parent's ability and willingness to accept a foster child's relationship with his or her own parents; and to work in partnership with a foster family care agency, including the prospective foster parent's role in facilitating appropriate family and sibling visits. Once a child is placed in a foster home, the Department shall not continue to authorize such placement if the foster parent demonstrates an unwillingness or inability to facilitate appropriate family and sibling visits.+}\n\r\n\n\r\n\n{+§21-1802. Consultation with Former and Current Foster Children.+}\n\r\n\n\r\n\n{+Former foster children who are now adults as well as current foster children shall be consulted by the Department in conjunction with policies concerning the placement of children with foster parents. Such consultation can be through an already established advisory board or through a newly created entity, however such entity shall have no less than four former foster care children and one current foster care child.+}\n\r\n\n\r\n\n\r\n\n______________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "bc97568291212d089dfce8cd0f5fa1da84b28ad2b8988a3df63bae10d459fa95"
+}

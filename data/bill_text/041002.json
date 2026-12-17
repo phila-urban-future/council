@@ -1,0 +1,37 @@
+{
+ "file_number": "041002",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Title 12 of The Philadelphia Code, entitled \"Traffic Code,\" by adding a new Chapter regulating the use and operation of Electric Personal Assistive Mobility Devices and by making conforming amendments to other sections of the Title, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228728&GUID=6AE5053C-D1AE-4A19-BE09-DE4032A2A643&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 04100200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194925&GUID=926445D5-E62A-4299-BB32-E7F8D0BD2372"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-102",
+  "12-2809",
+  "12-700",
+  "12-701",
+  "12-702",
+  "12-703"
+ ],
+ "sections_cited": [
+  "12-811"
+ ],
+ "n_additions": 23,
+ "n_deletions": 1,
+ "italic_runs": 26,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Title 12 of The Philadelphia Code, entitled “Traffic Code,” by adding a new Chapter regulating the use and operation of Electric Personal Assistive Mobility Devices and by making conforming amendments to other sections of the Title, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 12 of The Philadelphia Code, entitled “Traffic Code” is hereby amended to read as follows:\n\nTITLE 12. TRAFFIC CODE.\n\n* * *\n\n§12-102. Definitions.\n\n* * *\n\n{+(20) “Electric Personal Assistive Mobility Device” or “EPAMD”. A self-balancing two-nontandem-wheeled device designed to transport only one person with an electric propulsion system. This term does not include self-propelled wheelchairs or electrical mobility devices operated and designed for the exclusive use of persons with mobility related disabilities.+}\n\n* * *\n\n§12-700. [RESERVED]. {+Electric Personal Assistive Mobility Device Regulation and Penalties.+}\n\n{+§12-701. Operation on Streets.+}\n\n{+(1) Every person operating an EPAMD upon a street shall have all the rights and shall be subject to all of the duties applicable to a vehicle operator under the provisions of this Title and The Vehicle Code.+}\n\n{+§12-702. Operation on Sidewalks.+}\n\n{+(1) No person shall operate an EPAMD upon a sidewalk within a business district, as such district is defined in The Vehicle Code.+}\n\n{+(2) No person shall operate an EPAMD upon a sidewalk in the following areas:+}\n\n{+(a ) Center City, bounded by Spring Garden Street, South Street, the Delaware River, and the Schuylkill River;+}\n\n{+(3) No person shall operate an EPAMD upon a sidewalk at a speed in excess of five miles per hour.+}\n\n{+(4) Whenever any person is operating an EPAMD upon a sidewalk, such person shall yield the right-of-way to any pedestrian.+}\n\n{+(5) Notwithstanding the provisions of Section 12-811 of this Chapter, the penalty for violation of this Section shall be a fine of $300, together with the costs of prosecution.+}\n\n{+(6) This Section does not prohibit the operation of an EPAMD by a person with a mobility related disability.+}\n\n{+(7) The parent, legal guardian, or other adult legally responsible for any child under the age of eighteen (18) years who violates this Section shall also be in violation of this Section.+}\n\n{+§12-703. Parking and Stopping of EPAMDs.+}\n\n{+(1) No person shall park or stop an EPAMD upon a street other than against the curb.+}\n\n{+(2) No person shall park or stop an EPAMD upon the sidewalk in such a way as to restrict the pedestrian path to less than 48” or one-half the sidewalk width, whichever is greater.+}\n\n{+(3) Any person violating this Section shall be liable for payment of fines, costs and additional fees prescribed and assessed in accordance with the provisions of Chapter 12-2800 of this Title.+}\n\n* * *\n\n§12-2809. Civil Penalties and Costs.\n\n* * *\n\n(2) Any person violating the following provisions of Title 12 shall, upon a final finding of liability pursuant to this Chapter 12-2800, be liable for payment of the Civil penalty indicated, in addition to the costs and fees set forth in subsection 12-2809(1):\n\nCode Provision Violation Description Penalty\n\n{+12-703 (1)+} {+EPAMD Illegal Stopping or Parking in Street+} {+$50.00+}\n\n{+12-703 (2)+} {+EPAMD Illegal Stopping or Parking on Sidewalk $50.00+}\n\n12-807(1) Bicycle Illeg. Parking $15.00\n\n* * *\n\nSECTION 2. This Ordinance shall take effect immediately.\n\n__________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "2d9c070daab4f14b3af36d46e93e60c3232b2dc3eac0fc5065345b1e30251e10"
+}

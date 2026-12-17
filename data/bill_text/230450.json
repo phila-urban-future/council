@@ -1,0 +1,38 @@
+{
+ "file_number": "230450",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/22/2023",
+ "title": "Authorizing the City Treasurer, on behalf of the City, to enter into an amendment agreement with Citizens Bank National Association for provision of payroll banking services to the City, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=6229682&GUID=E851FE7A-95CE-4DEB-9A03-17348A6ADA3E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "L230450 - Exhibit, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12023877&GUID=8821D575-21FD-4201-A386-CDEA361D0CB8"
+  },
+  {
+   "name": "Bill No. 23045000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12054124&GUID=A8B8B695-3E85-405F-A3D4-EF9438D7378B"
+  },
+  {
+   "name": "CertifiedCopy23045000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=12132172&GUID=F8A4F5E8-1066-4202-9F8C-10E7DC9FF147"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "19-201"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the City Treasurer, on behalf of the City, to enter into an amendment agreement with Citizens Bank National Association for provision of payroll banking services to the City, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. The Office of the City Treasurer, on behalf of the City, is hereby authorized to enter into an amendment agreement (the “Amendment Agreement”) with Citizens Bank National Association (“Citizens Bank”), substantially in the form set forth in Exhibit A, pursuant to which Citizens Bank shall continue to provide payroll banking services to the City, under certain terms and conditions.\n\nSECTION 2. The City Solicitor shall include in said Amendment Agreement such terms and conditions as she may deem necessary to protect the interests of the City.\n\nSECTION 3. In accordance with Section 19-201(8)(c)(ii) of the Philadelphia Code, Citizen Bank’s updated fair lending plan is attached to this Ordinance as Exhibit B.\n\nSECTION 4. The Chief Clerk shall keep on file Exhibits A and B and shall make them available for inspection by the public during regular office hours.\n\nEnd",
+ "certified_version": "0",
+ "sha256": "9c93d9646c45995180c0157bb23ba19a91455012f1b649c7045bf83f0f3373c5"
+}

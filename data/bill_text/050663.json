@@ -1,0 +1,28 @@
+{
+ "file_number": "050663",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "11/3/2005",
+ "title": "Establishing a parking regulation on Cayuga street, north side, Malta street to H street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229491&GUID=C737E1E1-5424-4A6F-91B4-82C2B5AC8459&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05066300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194321&GUID=9A59538B-AF12-4AD1-884C-CB0B9D14E699"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nEstablishing a parking regulation on Cayuga street, north side, Malta street to H street.\n\r\n\nBody\n\r\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\r\n\n\r\n\nSection 1. The following parking regulation is hereby established:\n\r\n\n\r\n\nTwo-Hour Parking\n\r\n\n8:00 A.M. to 5:00 P.M.\n\r\n\n(Except Sunday)\n\r\n\n\r\n\n\r\n\nCayuga street, north side, Malta street to H street.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "3197b2af9bc99108272a03ca5a49f42bdb9b8c1514cf9f0620071f93e1bb0380"
+}

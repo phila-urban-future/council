@@ -1,0 +1,35 @@
+{
+ "file_number": "170674-A",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/26/2017",
+ "title": "Amending Section 10-825 of The Philadelphia Code, entitled \"Stun Guns,\" by further providing for the regulation of stun guns, also known as electric or electronic incapacitation devices, under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3088274&GUID=A69D3C6F-A817-4DFD-A80D-581877D03AE1&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy170674-A01.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=5561047&GUID=FC0F7BF3-E4CE-4F03-93AC-FB03B6B0522E"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "10-825"
+ ],
+ "sections_cited": [
+  "1-112"
+ ],
+ "n_additions": 15,
+ "n_deletions": 6,
+ "italic_runs": 22,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 10-825 of The Philadelphia Code, entitled “Stun Guns,” by further providing for the regulation of stun guns, also known as electric or electronic incapacitation devices, under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 10-825 of The Philadelphia Code is hereby amended to read as follows:\n\n§ 10-825. Stun Guns.\n\n(1) Definitions.\n\n(a) Stun Gun. Any device {+designed or intended by the manufacturer to be used to temporarily immobilize or incapacitate a person by means of electric pulse or current, including devices operating by means of carbon dioxide propellant;+} [which expels or projects a projectile which, upon coming in contact with a person, is capable of inflicting injury or an electric shock to such] [person.] {+also known as an electric or electronic incapacitation device.+}\n\n(2) Prohibited Conduct.\n\n{+(a)+} No person {+under eighteen (18) years of age+} shall own, use, possess, sell or otherwise transfer any \"stun gun\".\n\n{+(b) The parent, legal guardian or other legally responsible adult of any child under the age of eighteen (18) years who violates subsection 10-825(2)(a) shall be in violation of this Section and shall be responsible for payment of any fines assessed against the adult’s minor child.+}\n\n{+(c) No person shall sell, transfer or otherwise provide a stun gun to a person under the age of eighteen (18) years.+}\n\n{+(3) Nothing in this Section is intended to lessen or weaken any additional restrictions imposed by State law relating to stun guns.+}\n\n(3) Penalty.\n\n{+(a)+} Any person violating [any provision] {+subsection 10-825(2)(a) or (b)+} of this Section shall be subject to a fine of not more than [three] {+five+} hundred [(300)] {+(500)+} dollars;\n\n{+(b) Any person violating subsection 10-825(2)(c) hereof shall be subject to a fine of not more than two thousand (2,000) dollars+} [and/or imprisonment for not more than ninety (90) days].\n\n{+(c) The procedures set forth in § 1-112 of this Code shall not apply to violations of subsection 10-825(2)(c) of this Section+}. {+Such procedures shall apply to violations of subsections 10-825(2)(a) and (b), but the amount to be remitted under § 1-112(3) shall be not less than $150.00.+}\n\n___________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "4e0a599fac166986d2f4e3366ec73ecd62d1f883fc8e23244f0d34ec872e9d28"
+}

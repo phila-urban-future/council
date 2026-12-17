@@ -1,0 +1,30 @@
+{
+ "file_number": "090658",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled \"Service and Other Businesses,\" to increase the available off-street options for the parking of motor-driven cycles; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233845&GUID=C510F6AC-4FA9-47C0-B013-4E13E3C021B3&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 09065800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2200323&GUID=237CDDB5-2596-49A0-AFF7-6CC4108DF3A4"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-601"
+ ],
+ "sections_cited": [],
+ "n_additions": 3,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 9-600 of The Philadelphia Code, entitled Service and Other Businesses, to increase the available off-street options for the parking of motor-driven cycles; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Chapter 9-600 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nCHAPTER 9-600. SERVICE AND OTHER BUSINESSES\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n§ 9-601. Garages, Parking Lots, Sales Lots and Sales Showrooms.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Public Garages.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(10) Required Parking Spaces for Motorcycles or Motor-driven Cycles.+}\n\r\n\n\r\n\n{+Each Public Parking Lot or Public Garage which permits self-parking shall provide at least one parking space for motorcycles and/or motor-driven cycles for every 25 parking spaces provided for motor vehicles.+}\n\r\n\n\r\n\nSECTION 2. This Ordinance shall take effect six months after it becomes law.\n\r\n\n\r\n\n___________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd\n\r\n\n2",
+ "certified_version": "",
+ "sha256": "5ba9e22b2be7e172bf79eff64a09625ccfc79add4fac83e994c8ea141214d814"
+}

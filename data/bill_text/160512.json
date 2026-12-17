@@ -1,0 +1,34 @@
+{
+ "file_number": "160512",
+ "type": "Bill",
+ "status": "WITHDRAWN",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Sarah Street, Wildey Street, Shackamaxon Street and the Delaware Expressway.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2732858&GUID=B7BCBC3A-8006-4C95-91BE-F89256D73225&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "160512 - Map Set,, As Introduced.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4459046&GUID=57F6A143-E8EF-4368-A92B-A5BE830C5BFA"
+  },
+  {
+   "name": "Bill No. 16051200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4461272&GUID=331AB59F-197D-4A4D-B567-EE2BB9C6AB73"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-106"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Sarah Street, Wildey Street, Shackamaxon Street and the Delaware Expressway.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Pursuant to Section 14-106 of The Philadelphia Code, the Philadelphia Zoning Maps are hereby amended by changing the zoning designations of certain areas of land within an area bounded by Sarah Street, Wildey Street, Shackamaxon Street and the Delaware Expressway from the existing zoning designations indicated on Map “A” set forth below to the zoning designations indicated on Map “B” set forth below.\n\nSECTION 2. This Ordinance shall become effective immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "eb697346a30db8d716c88f0336a2a01ddb4361ea056d8f49c2244e4ce416fb62"
+}

@@ -1,0 +1,33 @@
+{
+ "file_number": "080797",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 19-2604, relating to tax rates, credits and alternative tax computation for the business privilege tax, by providing that a portion of the tax based upon gross receipts may be taken as a credit against the tax based upon net income, and making technical amendments to Section 19-1506 of The Philadelphia Code, relating to credits against the wage and net profits tax, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233013&GUID=E0C72239-91BE-4FBF-AFFD-89B613E752C6&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 08079700.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197512&GUID=D8941BF6-D872-4626-874F-CED98D62F2C9"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "19-1506",
+  "19-2604"
+ ],
+ "sections_cited": [
+  "19-1502"
+ ],
+ "n_additions": 24,
+ "n_deletions": 1,
+ "italic_runs": 29,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 19-2604, relating to tax rates, credits and alternative tax computation for the business privilege tax, by providing that a portion of the tax based upon gross receipts may be taken as a credit against the tax based upon net income, and making technical amendments to Section 19-1506 of The Philadelphia Code, relating to credits against the wage and net profits tax, all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Chapter 19-2600 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-2600. BUSINESS PRIVILEGE TAXES.\n\n* * *\n\n§19-2604. Tax Rates, Credits, and Alternative Tax Computation.\n\n* * *\n\n(4) Any person liable for the payment of taxes pursuant to this Chapter shall be given a credit in the amount of sixty percent (60%) of the tax liability based upon net income under this Chapter against net profits taxes owed pursuant to the provisions of Chapter 19-1500 of this Title. {+Such credit shall be calculated without regard to any reduction in tax provided under §19-2604(5), relating to the Credit for Gross Receipts Tax Against Net Income Tax, or §19-2604(6), relating to Credit for Contributions to Community Development Corporations.+}\n\n[(5) The credit against net profits tax liability, provided under § 19-2604(4), shall be calculated without regard to any reduction in tax provided under § 19-2604(6), relating to Credit for Contributions to Community Development Corporations.]\n\n{+(5) Credit for Gross Receipt Tax Against Net Income Tax.+}\n\n{+(a) Any person liable for the payment of the tax on gross receipts under this Chapter shall be given a credit of a specified percentage of such tax against any tax the person is liable to pay on net income under this Chapter, as follows:+}\n\n{+Tax Year(s)+}\n\n{+Percentage Credit+}\n\n{+2008 and before+}\n\n{+0.0%+}\n\n{+2009+}\n\n{+8.1%+}\n\n{+2010+}\n\n{+18.7%+}\n\n{+2011+}\n\n{+29.3%+}\n\n{+2012+}\n\n{+47.0%+}\n\n{+2013+}\n\n{+64.7%+}\n\n{+2014+}\n\n{+82.3%+}\n\n{+2015 and thereafter+}\n\n{+100%+}\n\n{+(b) The tax credit provided by this subsection (5) shall not exceed the amount of tax due upon net income in any year, provided that any unused tax credits may be carried forward for five years.+}\n\n* * *\n\nSECTION 2. Chapter 19-1500 of The Philadelphia Code is hereby amended to read as follows:\n\nCHAPTER 19-1500. WAGE AND NET PROFITS TAX.\n\n* * *\n\n§ 19-1506. Credit Against Tax.\n\n(1) Any person subject to a tax under §19-1502(1)(c) and (d) shall be given a credit in the amount of sixty percent (60%) of the tax liability based upon net income and paid as provided by Chapter 19-2600 of this Title, subject to the provisions of this Section.\n\n(a) The credit against net profits tax liability, provided under §19-2604(4), shall be calculated without regard to any reduction in tax provided under {+§19-2604(5), relating to the Credit for Gross Receipt Taxes Against Net Income Taxes, or+} §19-2604(6), relating to Credit for Contributions to Community Development Corporations.\n\n* * *\n\n______________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "bf183334c30c5da22da8f2836492ef47eb62cfec4f078794e66e0ec964f4e6db"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "100761",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 14-1629 of The Philadelphia Code, entitled \"Yorktown Special District Controls,\" by specifically amending Section 14-1629(3), entitled \"District Boundaries\"; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1234904&GUID=60D78EE0-39A9-4AD1-AC47-2C2F0709FD30&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 10076100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2201563&GUID=0EDA495C-41CB-4642-B7BC-1E3F4EBACF9F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-1629"
+ ],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 8,
+ "strike_runs": 1,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 14-1629 of The Philadelphia Code, entitled \"Yorktown Special District Controls,\" by specifically amending Section 14-1629(3), entitled District Boundaries; all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Title 14 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\nTITLE 14. ZONING AND PLANNING.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\nCHAPTER 14-1600. MISCELLANEOUS.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n(3) District Boundaries. For the purposes of this section, the North Central Philadelphia Special District Controls shall apply to all residentially zoned (R9A, R10, R13, R20) properties within the following areas:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n\r\n\r\n\n{+The area bounded on the north by Brown Street, on the south by Girard Avenue, on the east by Watts Street, and on the west by 12th Street.+}\n\r\n\n\r\n\n\r\n\n\r\n\n\r\n\n________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "e1bf8dbea9a6e69e58afb71b401def5c982ce560817ef047a9fbf19d5b4477fd"
+}

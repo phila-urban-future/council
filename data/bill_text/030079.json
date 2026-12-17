@@ -1,0 +1,30 @@
+{
+ "file_number": "030079",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "3/27/2003",
+ "title": "Amending Section 12-2703 of The Philadelphia Code, entitled \"Designation of Permit Parking Districts,\" by amending the definition of District 5 (the area generally bounded by Market street, the Delaware River, South street, and Seventh street) by removing certain portions of that area from the permit parking district, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226936&GUID=FDA8641E-4AE3-4940-8DB3-67F7354E3356&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy03007900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2198933&GUID=712DA394-5DE9-442D-84B2-D268706327D0"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "12-2703"
+ ],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 0,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 12-2703 of The Philadelphia Code, entitled \"Designation of Permit Parking Districts,\" by amending the definition of District 5 (the area generally bounded by Market street, the Delaware River, South street, and Seventh street) by removing certain portions of that area from the permit parking district, all under certain terms and conditions.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 12-2703 of The Philadelphia Code is hereby amended to read as follows:\n\r\n\n\r\n\n§12-2703. Designation of Permit Parking Districts.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(2) Permit Parking District Enumerated:\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(e) District 5 - The area bounded by Market street on the north, The Delaware River on the east, the north side of South street on the south and Seventh street on the west{+, excluding the area on the south side of Walnut street between the west side of Fourth street and the east side of Sixth street (and any building fronting on such portion of Walnut street).+}\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "0974a52a278f12a419a4e7360cf4881f4cb48aa8a409c75b9e6232abdfb3c13f"
+}

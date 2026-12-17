@@ -1,0 +1,33 @@
+{
+ "file_number": "150009",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/22/2015",
+ "title": "Amending Title 21 of The Philadelphia Code, entitled \"Miscellaneous\", by establishing a policy of posting all Missing and Endangered Persons Alerts on City websites and social media sites; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2141911&GUID=34CE6857-D833-4795-AAD6-67179EF00E96&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy15000901.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4131711&GUID=9E2E2672-5EC0-4118-A169-6C2DC4AFACBB"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "21-2901"
+ ],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "Title\nAmending Title 21 of The Philadelphia Code, entitled \"Miscellaneous\", by establishing a policy of posting all Missing and Endangered Persons Alerts on City websites and social media sites; all under certain terms and conditions.\n\nBody\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Title 21 of The Philadelphia Code is amended to read as follows:\n\nTITLE 21. MISCELLANEOUS.\n\n* * *\n\nCHAPTER 21-2900. DISSEMINATION OF MISSING AND ENDANGERED PERSONS ALERT VIA INTERNET.\n\n§ 21-2901. Disseminating Missing and Endangered Persons Alerts Through Use of the Internet.\n\n(1) Definitions.\n\n\"MEPAS\" shall mean the Missing Endangered Person Advisory System as established and maintained by the Pennsylvania State Police pursuant to the Act of November 24, 2004, P.L. 1270, No. 153.\n\n\"Missing persons who are at special risk of harm\" shall mean any person who is reported missing that has a physical or mental impairment which poses an increased vulnerability to the person's safety when left unattended for some period of time, including individuals diagnosed with intellectual disability, autistic disorders, dementia, Alzheimer's Disease, or other such impairments.\n\n(2) Internet Alerts. The Police Department, working in cooperation with other City departments, shall endeavor to post any public alert regarding individuals that were or are believed to have been in the vicinity of the City of Philadelphia when reported missing generated via the Missing Endangered Person Advisory System (MEPAS) on all City maintained websites and social media sites that routinely post advisories and other such alerts, to aid in the search and recovery of missing persons, including those who are at special risk of harm due to their disability or mental impairment. The alerts should encourage the public to remain vigilant for information regarding individuals who are the subject of an alert posted consistent with this section, and to immediately report any relevant information to the police.\n\n________________________\nExplanation:\n\nItalics indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "c4f764085b1c152f9115f4ba701a0ff98c63cacdd060a748f7b8d0d91942696b"
+}

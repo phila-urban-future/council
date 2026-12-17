@@ -1,0 +1,28 @@
+{
+ "file_number": "110209",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "5/12/2011",
+ "title": "Renaming and designating the Strawberry Mansion Health Center, located at 2840 West Dauphin Street, Philadelphia PA, as the \"Dr. Chetwynd Bowling Health Center.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1235245&GUID=BD17D04E-B945-40B7-8743-FC9ABB54A083&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy11020900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2202005&GUID=424C3F89-69A0-4CC3-80F1-F04679308C55"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Arial;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRenaming and designating the Strawberry Mansion Health Center, located at 2840 West Dauphin Street, Philadelphia PA, as the Dr. Chetwynd Bowling Health Center.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Strawberry Mansion Health Center, located at 2840 West Dauphin Street, Philadelphia PA, is hereby renamed as the Dr. Chetwynd Bowling Health Center.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "4274e50db16a4cb16366f880d11bbe8a99f1d177cdbe9ce659452cfcec217187"
+}

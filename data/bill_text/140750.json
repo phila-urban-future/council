@@ -1,0 +1,33 @@
+{
+ "file_number": "140750",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/11/2014",
+ "title": "Amending Section 9-613 of The Philadelphia Code, entitled \"Junk Dealers,\" to establish additional requirements in connection with engaging in the business of a junk dealer, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1935643&GUID=D11A7EA7-FF93-498D-A395-7A42EDDF06D0&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy14075001.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=3422729&GUID=8EE8FD92-CF79-47F3-9F50-60DE7C440079"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [
+  "9-613"
+ ],
+ "sections_cited": [],
+ "n_additions": 15,
+ "n_deletions": 6,
+ "italic_runs": 25,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 9pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Calibri;\r\nfont-size: 11pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 9-613 of The Philadelphia Code, entitled Junk Dealers, to establish additional requirements in connection with engaging in the business of a junk dealer, all under certain terms and conditions.\n\r\n\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 9-613 of The Philadelphia Code, entitled Junk Dealers, is amended as follows:\n\r\n\n\r\n\n§ 9-613. Junk Dealers.\n\r\n\n\r\n\r\n\nDefinitions.\n\r\n\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n{+(c) HVAC component. Any evaporator coil or condenser used in connection with an air conditioner of any size.+}\n\r\n\n\r\n\n(2) Records Required.\n\r\n\n\r\n\r\n\nAll junk dealers shall {+provide receipts to sellers and+} maintain adequate records [of] {+in connection with+} all business transactions pertaining to bronze, copper, all plumbing fixtures such as pipes, bathtubs, toilets, sinks and all similar material, {+and all HVAC components,+} as well as any other items of which they may be required to keep a record in accordance with certain regulations promulgated by the Department of Licenses and Inspections.\n\r\n\n\r\n\n\r\n\n(.1) Such {+receipts and+} records shall include information stating the name, address and commercial activity license number of the person and/or company with whom the junk dealer is transacting business; the type and amount of material involved in the transaction; the date of the transaction; {+the amount paid or received in connection with such transaction;+} and such other information [and] {+as may be required by any+} regulations [as] the Department of Licenses and Inspections shall from time to time promulgate.\n\r\n\n\r\n\n* * *\n\r\n\n\r\n\n(.3) The records of a junk dealer{+, including those required under subsection (3) of this Section,+} shall be retained for a period of two (2) years after the date of a transaction.\n\r\n\n\r\n\n{+(.4) In addition to the information required under subsection (a)(.1) to be set forth on a receipt for purchase of materials, the receipt shall contain the following statement: By accepting payment from [Insert name of Junk dealer], seller represents and warrants that the material documented by this receipt is owned or was lawfully obtained by the seller and the seller has the legal right to sell such materials.+}\n\r\n\n\r\n\n(3) Prohibited Conduct. No junk dealer shall handle, store, buy, sell, sort, pick or otherwise process any {+of the following items unless the person who sells such an item to the junk dealer provides proof of lawful possession and ownership of the materials or authorization to sell the materials on behalf of a documented owner:+} utility cover{+s+}[,]{+; cables used only in high voltage transmission lines; historical markers; cemetery plaques; traffic signs; refuse containers or refuse container components; HVAC components; new materials or new or used equipment or tools used in connection with building construction; or catalytic converters. Proof of lawful possession must be reasonable, taking into account the quantity and condition of the items.+}\n\r\n\n\r\n\n{+(4) No junk dealer shall purchase any of the types of materials or items identified in subsections (2)(a) or (3) with any form of payment other than by check.+}\n\r\n\n\r\n\n[(4)] {+(5) * * *+}\n\r\n\n\r\n\n\r\n\n___________________________________\n\r\n\nExplanation:\n\r\n\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a74db24bf8415d87b2ce479d7a140193e28268fb16d88488a13e5abe7c078d17"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "040560",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/21/2004",
+ "title": "Regulating the direction of movement of traffic on Twentieth Street, from Belfield Avenue to Olney Avenue, northbound.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1228286&GUID=BBA0C05C-AA12-4453-BCDA-8EFEF06A1E9D&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy04056000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195240&GUID=1C389D91-B2A9-4E42-BCA3-21F33D3991EA"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [
+  "12-203"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 2,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nRegulating the direction of movement of traffic on Twentieth Street, from Belfield Avenue to Olney Avenue, northbound.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Pursuant to Section 12-203 of The Philadelphia Code, the following one way regulation, heretofore established on a trial basis, is hereby affirmed.\n\r\n\n\r\n\nTwentieth Street, from Belfied Avenue to Olney Avenue, northbound.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "d03885587ec9fdd2d6e2ec706fbeaaa825aa98c4786d0466d13a2c859f2e780a"
+}

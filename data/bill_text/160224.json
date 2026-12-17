@@ -1,0 +1,28 @@
+{
+ "file_number": "160224",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "6/16/2016",
+ "title": "Authorizing the installation of all-way stop signs at the intersection of Boone Street and Dupont Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=2626406&GUID=BCC310FC-9A1F-41CB-81F5-EFA1A381F4FF&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy16022400.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=4542430&GUID=EA8BC9D4-324D-4445-B6AC-BAB08F2CBE68"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nAuthorizing the installation of all-way stop signs at the intersection of Boone Street and Dupont Street.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. All-way stop signs shall be placed and maintained at the following intersection in a manner consistent with PennDOT regulations:\n\n(a) Boone Street and Dupont.\n\nSECTION 2. This Ordinance shall take effect 30 days after it becomes law.\n\nEnd",
+ "certified_version": "",
+ "sha256": "7c8df212fb6f6927001cbe9f3544d413e24351d04dd21f63b1aebd3a2c84262d"
+}

@@ -1,0 +1,30 @@
+{
+ "file_number": "030613",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Section 9-602 of The Philadelphia Code, entitled \"Outdoor Advertising,\" by adding requirements for the issuance of a license to erect or maintain an outdoor advertising sign; in particular, providing that no such license shall be issued if there are outstanding violations relating to premises upon which the outdoor advertising sign will be erected or maintained, or if the applicant is delinquent in the payment of any taxes, charges, fees, rents or claims; all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227470&GUID=B64F6AE9-5042-4F03-A718-27567DABB967&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03061300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199495&GUID=C887D0F9-BF15-49F1-A447-DD07AFE23CBF"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "9-602"
+ ],
+ "sections_cited": [],
+ "n_additions": 4,
+ "n_deletions": 1,
+ "italic_runs": 7,
+ "strike_runs": 0,
+ "markup": "Title\n\nAmending Section 9-602 of The Philadelphia Code, entitled “Outdoor Advertising,” by adding requirements for the issuance of a license to erect or maintain an outdoor advertising sign; in particular, providing that no such license shall be issued if there are outstanding violations relating to premises upon which the outdoor advertising sign will be erected or maintained, or if the applicant is delinquent in the payment of any taxes, charges, fees, rents or claims; all under certain terms and conditions.\n\nBody\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\nSECTION 1. Section 9-602 of The Philadelphia Code is hereby amended to read as follows:\n\n§9-602. Outdoor Advertising.\n\n* * *\n\n(4) Licenses for Individual Signs. No license shall be issued unless:\n\n* * *\n\n(f) The applicant does not have any outstanding violations, for which all legal appeals have been exhausted, nor any outstanding court orders requiring the removal of any sign(s) for which all legal appeals have been exhausted, for erecting and/or maintaining outdoor advertising signs in violation of The Philadelphia Code.\n\n{+(g) There are no outstanding violations, for which all legal appeals have been exhausted, of The Philadelphia Code or regulations adopted pursuant to the Code, relating to the premises upon which the outdoor advertising sign is to be erected or maintained.+}\n\n{+(h) The applicant is not delinquent in the payment of any City or School District taxes, charges, fees, rents or claims, or has entered into an agreement to pay any such delinquency and is abiding by the terms of such agreement.+}\n\n[(g)] {+(i)+} The applicant or their representative affix on each sign and/or sign structure information indicating the owner of the sign and (if applicable) the individual or company responsible for erecting and/or maintaining the sign and/or sign structure.\n\n* * *\n\n_____________________________________\n\nExplanation:\n\n[Brackets] indicate matter deleted.\n\n{+Italics+} indicate new matter added.\n\nEnd",
+ "certified_version": "",
+ "sha256": "db2da4d9c8bcd6c9c1d8beb296654f66772d779fdad2c4ac96e4488a3d492110"
+}

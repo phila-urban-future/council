@@ -1,0 +1,31 @@
+{
+ "file_number": "050857",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/8/2005",
+ "title": "Amending Section 2 of an Ordinance (Bill No. 020429) approved November 13, 2002, entitled \"An Ordinance Authorizing the revision of lines and grades on a portion of City Plan No. 258 by striking from the City Plan and vacating Brill Street from Torresdale Avenue to Harbison Avenue, by striking from the City Plan and vacating a certain triangular section of Harbison Avenue and by reserving and placing on the City Plan a right-of-way for drainage purposes, water main purposes and gas main purposes, under certain terms and conditions.\"",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1229685&GUID=E48CEB15-A186-4FFD-B73D-ADC78BC4141A&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "CertifiedCopy05085701.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2194339&GUID=5DF39AE6-4947-4B4A-94A1-F29109AA1A06"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 2,
+ "n_deletions": 1,
+ "italic_runs": 6,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 10pt;\r\ncolor: #000000;\r\n}\r\nspan.st2 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\nspan.st3 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #000000;\r\n}\r\nspan.st4 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 8pt;\r\ncolor: #ff0000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Section 2 of an Ordinance (Bill No. 020429) approved November 13, 2002, entitled An Ordinance Authorizing the revision of lines and grades on a portion of City Plan No. 258 by striking from the City Plan and vacating Brill Street from Torresdale Avenue to Harbison Avenue, by striking from the City Plan and vacating a certain triangular section of Harbison Avenue and by reserving and placing on the City Plan a right-of-way for drainage purposes, water main purposes and gas main purposes, under certain terms and conditions.\n\r\n\nBody\n\r\n\nWHEREAS, An Ordinance (Bill No. 020429) approved November 13, 2002, was conditional upon certain requirements being satisfied within one (1) year from the date of approval.\n\r\n\n\r\n\nWHEREAS, An Ordinance (Bill No. 030734) approved December 31, 2003, amended Section 2 of Bill No. 020429, by extending the compliance period for satisfying the requirements to November 13, 2004.\n\r\n\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. Section 2 of an Ordinance (Bill No. 020429) approved November 13, 2002, as amended, is hereby amended to read as follows:\n\r\n\n\r\n\nSECTION 2. This authorization is conditional upon compliance with the following requirements by [November 13, 2004] {+November 13, 2006.+}\n\r\n\n\r\n\n***\n\r\n\n\r\n\nSECTION 2. This Ordinance shall not become effective unless the sum of two hundred dollars ($200.00), toward the costs thereof, is paid into the City Treasury within one hundred twenty (120) days after this Ordinance becomes law.\n\r\n\n\r\n\n\r\n\n\r\n\n____________________________\n\r\n\nExplanation:\n\r\n\n[Brackets] indicate matter deleted.\n\r\n\n{+Italics+} indicate new matter added.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "ab6bedc010e0d71a8fde65923962d942e405581c0e54d32c6bf5d5d2bb6edd3d"
+}

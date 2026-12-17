@@ -1,0 +1,32 @@
+{
+ "file_number": "060801",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "12/7/2006",
+ "title": "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to a certain tract of City-owned land with the buildings and improvements thereon, situate in a rectangular area generally bounded by Ruth Street on the northwest, Clearfield Street on the northeast, Emerald Street on the southeast, and Orleans Street on the southwest, for further conveyance to the School District of Philadelphia.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230874&GUID=1A68D781-E056-46BB-9063-67B28756080E&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 06080100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195666&GUID=3A965F26-4549-4E5A-940F-2F154CAC308E"
+  },
+  {
+   "name": "CertifiedCopy06080100.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2195898&GUID=7B1BBD73-66FD-4D41-AF52-7767BF20953A"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 3,
+ "strike_runs": 0,
+ "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAuthorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to a certain tract of City-owned land with the buildings and improvements thereon, situate in a rectangular area generally bounded by Ruth Street on the northwest, Clearfield Street on the northeast, Emerald Street on the southeast, and Orleans Street on the southwest, for further conveyance to the School District of Philadelphia.\n\r\n\nBody\n\r\n\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\n\r\n\n\r\n\nSECTION 1. The Commissioner of Public Property is hereby authorized to execute and deliver to the Philadelphia Authority for Industrial Development, for nominal consideration, a deed conveying fee simple title to a certain 4.96 acre tract of City-owned land with the buildings and improvements thereon, situate in a rectangular area generally bounded by Ruth Street on the northwest, Clearfield Street on the northeast, Emerald Street on the southeast, and Orleans Street on the southwest, for further conveyance to the School District of Philadelphia.\n\r\n\n\r\n\nSECTION 2. The City Solicitor is hereby authorized to review and approve all instruments and documents necessary to effectuate this Ordinance, which instruments and documents shall contain such terms and conditions as the City Solicitor shall deem necessary and proper to protect the interest of the City.\n\r\n\n\r\n\nSECTION 3. Net proceeds from the sale of this property shall be deposited in the City's General Fund.\n\r\n\nEnd",
+ "certified_version": "",
+ "sha256": "a168dd84813f0317160c9c58e0ee88d998469fba4e3343418a0ec742ad10f67e"
+}

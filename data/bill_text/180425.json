@@ -1,0 +1,28 @@
+{
+ "file_number": "180425",
+ "type": "Bill",
+ "status": "ENACTED",
+ "final_action": "10/18/2018",
+ "title": "Establishing a no truck parking regulation on both sides of Elmwood Avenue from South 68th Street to South 70th Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=3493636&GUID=00DEB1D2-EE3A-4060-994F-111A0EFDF4CA&FullText=1",
+ "retrieved": "2026-12-16",
+ "source": "web_full_text",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "CertifiedCopy18042500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=6716892&GUID=218068C6-CE07-46F3-9D74-3567D297E034"
+  }
+ ],
+ "has_certified_copy": true,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 1,
+ "n_deletions": 0,
+ "italic_runs": 1,
+ "strike_runs": 0,
+ "markup": "Title\n\nEstablishing a no truck parking regulation on both sides of Elmwood Avenue from South 68th Street to South 70th Street.\n\nBody\n\n{+THE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS+}:\n\nSECTION 1. The following no truck parking regulation is hereby established:\n\nNO TRUCK PARKING ANYTIME\n\nElmwood Avenue, from South 68th Street to South 70th Street, both sides.\n\nSECTION 2. This Ordinance shall take effect immediately.\n\nEnd",
+ "certified_version": "",
+ "sha256": "404b3fafa53028f0d7ed11c1aeaee68701a4c626dffa0d5d14173b2262b2d564"
+}
