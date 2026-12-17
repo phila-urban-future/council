@@ -1,0 +1,9 @@
+# Deploy from this folder: npx wrangler deploy
+# Secret (once): npx wrangler secret put GITHUB_DISPATCH_TOKEN
+name = "cpuf-council-scheduler"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false  # no public URL: it only runs on its schedule
+
+[triggers]
+crons = ["*/15 * * * *"]
