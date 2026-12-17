@@ -1,0 +1,54 @@
+---
+// Stats overview: Council's output, passage and splits for any year or Council term. The charts are drawn in the
+// browser from counts the build writes (src/lib/stats.ts), so they follow the record on every refresh.
+import Layout from "../../layouts/Layout.astro";
+import StatsNav from "../../components/StatsNav.astro";
+import StatsChart from "../../components/StatsChart.astro";
+import { REPO, asOf, fmtDate } from "../../lib/data";
+import { periodOptions, statsData } from "../../lib/stats";
+
+const { last, years, terms } = periodOptions();
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+<Layout title="Council by the numbers" description="What Philadelphia City Council filed, passed and voted on, by year or by Council term, with charts that update with the record.">
+  <h1>Council by the numbers</h1>
+  <StatsNav active="overview" />
+  <p class="how">What Council filed, passed and voted on. Pick a year or a Council term; every chart follows the record and updates with each refresh. Data through {fmtDate(asOf())}.</p>
+
+  <form class="pick">
+    <label>Show
+      <select id="period">
+        <optgroup label="Year">{years.map((y) => <option value={`y:${y}`} selected={y === last}>{y}{y === last ? " (so far)" : ""}</option>)}</optgroup>
+        <optgroup label="Council term">{terms.map((t) => <option value={`t:${t}`}>{t.replace("-", "–")} term</option>)}</optgroup>
+      </select>
+    </label>
+  </form>
+
+  <div class="stats" id="tiles"></div>
+  <StatsChart chart="output" />
+  <StatsChart chart="trend" />
+
+  <div class="more">
+    <a href={`${base}/stats/members/`} data-keep-period><b>Members →</b><span>Who filed what, which bills passed, and the subjects each member works on.</span></a>
+    <a href={`${base}/stats/votes/`} data-keep-period><b>Votes →</b><span>Who votes together, who breaks from the pack, and every divided vote.</span></a>
+  </div>
+
+  <p class="small muted">How items are sorted into policy, routine, hearings and ceremonial is explained on <a href={`${base}/stats/members/#how`}>Members</a>. "Passed" means passed by Council, including bills still with the Mayor. Roll calls appear when the Clerk posts them, often a week or more after a session. Source: <a href={REPO}>CPUF open data</a> from Legistar.</p>
+
+  <script is:inline type="application/json" id="stats-data" set:html={JSON.stringify(statsData())}></script>
+  <script>
+    import { mount } from "../../lib/stats-client";
+    mount({ select: "period" });
+  </script>
+</Layout>
+
+<style>
+  .pick { margin: 18px 0 4px; }
+  .pick label { font-weight: 600; display: inline-flex; gap: 10px; align-items: center; }
+  .pick select { font: inherit; font-weight: 500; padding: 6px 10px; border: 1px solid var(--ink); border-radius: 6px; background: #fff; }
+  .more { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 28px 0; }
+  .more a { display: block; border: 1px solid var(--ink); border-radius: 8px; padding: 14px 16px; color: var(--ink); }
+  .more a:hover { text-decoration: none; border-color: var(--mulberry); }
+  .more b { display: block; font-family: var(--heading); font-size: 1.15rem; color: var(--mulberry); }
+  .more span { font-size: 0.92rem; }
+</style>

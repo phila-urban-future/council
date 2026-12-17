@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import StatsNav from "../../components/StatsNav.astro";
 import { fmtDate, getStore, memberName, typeLabel } from "../../lib/data";
 import { stackedBars } from "../../lib/charts";
 import { AGREE_BINS, MIN_SHARED, Z_BINS, agreeBin, blocOrder, clusterOrder, termLabel, votesData, zBin } from "../../lib/votes";
@@ -80,8 +81,8 @@ const history = [...V.termList].reverse().map((t) => {
 const billLabel = (fn: string) => { const b = billsByNumber.get(fn); return b ? `${typeLabel(b.type)} ${fn}` : fn; };
 ---
 <Layout title="Who votes together: factions on divided votes" description={`Which Philadelphia City Council members vote together when Council splits: agreement between every pair of members, who votes No most, and every divided vote of the ${termLabel(term)} term.`}>
-  <p class="eyebrow">Factions and trends</p>
   <h1>Who votes together</h1>
+  <StatsNav active="votes" />
   {!V.available ? (
     <p class="note">The tables this page reads are not in this build. Run <code>python scripts/build_csv.py</code> and <code>python analysis/divided.py</code> from the repository root, then build again.</p>
   ) : <>

@@ -3,6 +3,9 @@
 // One section per Council term; a select switches between them (all are in the page, so it works without JS
 // as a long page).
 import Layout from "../../layouts/Layout.astro";
+import StatsNav from "../../components/StatsNav.astro";
+import StatsChart from "../../components/StatsChart.astro";
+import { statsData } from "../../lib/stats";
 import { OUTPUT_GROUPS, type OutputGroup, areaOf, areas, getStore, isCurrent, outputGroup, termOfYear, filedYear } from "../../lib/data";
 import { termLabel } from "../../lib/votes";
 
@@ -46,8 +49,8 @@ const label = Object.fromEntries(OUTPUT_GROUPS.map(([g, l]) => [g, l]));
 const currentIds = new Set([...members.values()].filter(isCurrent).map((m) => m.member_id));
 ---
 <Layout title="What members file, side by side" description="Each Philadelphia City Council member's prime-sponsored bills and resolutions, split into policy bills, routine district business, hearings and ceremonial resolutions, and the subjects their bills cover, compared term by term.">
-  <p class="small muted"><a href={`${base}/members/`}>Members</a></p>
   <h1>What members file, side by side</h1>
+  <StatsNav active="members" />
   <p class="how">Every item a member introduced as prime sponsor, sorted into four groups. A high count can mean a lot of lawmaking, or a lot of sidewalk cafés and birthday resolutions; this page tells them apart. Groups are set by rules, from the kind of act and the title; see <a href="#how">how items are grouped</a>.</p>
 
   <div class="controls">
@@ -118,6 +121,10 @@ const currentIds = new Set([...members.values()].filter(isCurrent).map((m) => m.
     </section>);
   })}
 
+  <h2>Which policy bills passed</h2>
+  <p class="how">Each member's policy bills filed in the chosen term, and how many have passed Council. Bills from the current term can still pass.</p>
+  <StatsChart chart="passed" />
+
   <h2 id="how">How items are grouped</h2>
   <dl class="facts">
     {OUTPUT_GROUPS.map(([g, l, about]) => <><dt>{l}</dt><dd>{about}.</dd></>)}
@@ -152,6 +159,13 @@ const currentIds = new Set([...members.values()].filter(isCurrent).map((m) => m.
     .heat__n { font-weight: 600; background: #fff !important; }
     @media (max-width: 640px) { .mix__row { grid-template-columns: 8.5rem 1fr 2.4rem; } .seg { margin-left: 0; } }
   </style>
+  <script is:inline type="application/json" id="stats-data" set:html={JSON.stringify(statsData())}></script>
+  <script>
+    import { mount } from "../../lib/stats-client";
+    // This page picks a whole term; a year arriving from the overview opens the term it falls in.
+    const termOf = (y: number) => { const s = y - (y % 4); return `${s}-${s + 3}`; };
+    mount({ select: "term", toValue: (v: string) => `t:${v}`, fromHash: (h: string) => h.startsWith("t:") ? h.slice(2) : h.startsWith("y:") ? termOf(+h.slice(2)) : "" });
+  </script>
   <script is:inline>
     (() => {
       const termSel = document.getElementById("term"), sortSel = document.getElementById("sort");

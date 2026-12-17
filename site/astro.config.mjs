@@ -4,13 +4,18 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 
+const base = process.env.BASE_PATH ?? "/phl-council-data";
+
 export default defineConfig({
   site: process.env.SITE_URL ?? "https://phila-urban-future.github.io",
-  base: process.env.BASE_PATH ?? "/phl-council-data",
+  base,
   trailingSlash: "always",
   outDir: process.env.OUT_DIR ?? "./dist",
   // Shared CSS goes in one cached file instead of inline in each of ~27k pages.
   build: { format: "directory", inlineStylesheets: "never" },
   // sitemap-index.xml lists every page, so search engines find all ~27k bill pages.
   integrations: [sitemap()],
+  // Who votes together and the member comparison moved under Stats. Astro doesn't add the base to a
+  // redirect's destination, so it's spelled out.
+  redirects: { "/votes/": `${base}/stats/votes/`, "/members/compare/": `${base}/stats/members/` },
 });
