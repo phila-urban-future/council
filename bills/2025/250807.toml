@@ -32,24 +32,24 @@ history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141402&GUID=A0
 seq = 2
 
 [[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35583283&GUID=B9080EBC-7C94-4E05-91DC-71B27ED2BB94"
+seq = 3
+
+[[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35613254&GUID=5FDC6D03-D052-4A11-8FA6-4EF3310D02B5"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35613259&GUID=C1FC625E-848C-4E98-9B76-43F0C85C7013"
-seq = 4
-
-[[actions]]
-action = "SUSPEND THE RULES OF THE COUNCIL"
-body = "CITY COUNCIL"
-date = "2025-12-11"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35583283&GUID=B9080EBC-7C94-4E05-91DC-71B27ED2BB94"
 seq = 5
 
 [[actions]]
