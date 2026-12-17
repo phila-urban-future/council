@@ -1,18 +1,50 @@
 // Counts behind the Stats pages, per year and per member, small enough to ship to the browser as JSON.
 // The browser adds up whichever years the reader picks (a year or a Council term) and draws the charts.
-import { OUTPUT_GROUPS, asOf, filedYear, getStore, outputGroup, type Bill } from "./data";
+import { OUTPUT_GROUPS, areaOf, areas, asOf, filedYear, getStore, outputGroup, type Bill } from "./data";
+import { votesData } from "./votes";
 
 export const FIRST_YEAR = 2000;
 const passedCouncil = (b: Bill) => b.outcome === "passed" || b.status === "ENACTED" || /MAYOR/i.test(b.status ?? "");
 
 export interface StatsData {
   years: Record<number, { g: number[]; passed: number; law: number; rc: number; split: number }>;
-  per: Record<string, Record<number, { g: number[]; pf: number; pp: number; no: number; votes: number }>>;
+  per: Record<string, Record<number, { g: number[]; pf: number; pp: number; no: number; votes: number; a?: Record<string, number> }>>;
+  areas: [string, string][];
+  base: string;
+  /** Policy bills by filed year: what became of them (FLOW order), and days from introduction to passing Council. */
+  flow: Record<number, { f: number[]; days: number[] }>;
+  /** Policy bills by filed year and committee: [referred, passed Council, never got a hearing]. */
+  comm: Record<number, Record<string, number[]>>;
   names: Record<string, string>;
   groups: [string, string][];
   first: number;
   last: number;
 }
+
+/** What became of a policy bill, furthest step first: became law; passed Council but not law (vetoed, or still with
+ *  the Mayor); reported out of committee but never passed; heard in committee but never reported; never got a
+ *  hearing. From the bill's Legistar actions. */
+export const FLOW = ["law", "passed", "reported", "heard", "none"] as const;
+function flowOf(b: Bill): (typeof FLOW)[number] {
+  if (b.status === "ENACTED") return "law";
+  if (passedCouncil(b) || /VETO/i.test(b.status ?? "")) return "passed";
+  let st = 0;
+  for (const a of b.actions ?? []) {
+    const x = (a.action ?? "").toUpperCase();
+    if (x.includes("PASSED")) return "passed";
+    if (x.includes("REPORTED") || /FIRST READING|SECOND READING|FINAL PASSAGE/.test(x) || x === "READ") st = Math.max(st, 2);
+    else if (x.includes("HEARING HELD")) st = Math.max(st, 1);
+  }
+  return st === 2 ? "reported" : st === 1 ? "heard" : "none";
+}
+const daysToPass = (b: Bill) => {
+  const d = (b.actions ?? []).filter((a) => a.date && /PASSED/i.test(a.action ?? "")).map((a) => a.date!.slice(0, 10)).sort()[0];
+  if (!d || !b.file_created) return null;
+  const n = Math.round((Date.parse(d) - Date.parse(b.file_created.slice(0, 10))) / 864e5);
+  return n >= 0 ? n : null;
+};
+/** "Committee on Streets and Services" -> "Streets and Services"; joint referrals count as "Joint committees". */
+const commName = (c?: string) => !c ? "" : /^Joint|^Committees on/.test(c) ? "Joint committees" : c === "CITY COUNCIL" ? "" : c.replace(/^Committee on (the )?/, "").replace(/^Committee of the Whole$/, "Committee of the Whole");
 
 let cached: StatsData | undefined;
 export function statsData(): StatsData {
@@ -23,6 +55,7 @@ export function statsData(): StatsData {
   const years: StatsData["years"] = {};
   const per: StatsData["per"] = {};
   const yr = (y: number) => (years[y] ??= { g: [0, 0, 0, 0], passed: 0, law: 0, rc: 0, split: 0 });
+  const flow: StatsData["flow"] = {}, comm: StatsData["comm"] = {};
   const pm = (m: string, y: number) => ((per[m] ??= {})[y] ??= { g: [0, 0, 0, 0], pf: 0, pp: 0, no: 0, votes: 0 });
   for (let y = FIRST_YEAR; y <= last; y++) yr(y);
 
@@ -33,10 +66,20 @@ export function statsData(): StatsData {
     if (g && y >= FIRST_YEAR && y <= last) {
       const i = G.indexOf(g);
       yr(y).g[i]++;
+      if (g === "policy" && b.type === "Bill") {
+        const fl = (flow[y] ??= { f: [0, 0, 0, 0, 0], days: [] }), k = flowOf(b);
+        fl.f[FLOW.indexOf(k)]++;
+        const d = daysToPass(b); if (d !== null) fl.days.push(d);
+        const c = commName(b.committee);
+        if (c) { const r = ((comm[y] ??= {})[c] ??= [0, 0, 0]); r[0]++; if (k === "law" || k === "passed") r[1]++; if (k === "none") r[2]++; }
+      }
       if (prime) {
         const r = pm(prime, y);
         r.g[i]++;
         if (g === "policy" && b.type === "Bill") { r.pf++; if (passedCouncil(b)) r.pp++; }
+        // Subjects: policy bills and routine business only, as on the member comparison.
+        const a = areaOf(b);
+        if ((g === "policy" || g === "routine") && a && a !== "ceremonial" && a !== "other") (r.a ??= {})[a] = (r.a[a] ?? 0) + 1;
       }
     }
     // Passed: bills by the year of their final action.
@@ -56,7 +99,13 @@ export function statsData(): StatsData {
     }
   }
   const names = Object.fromEntries(Object.keys(per).map((m) => [m, members.get(m)?.full_name ?? m]));
-  cached = { years, per, names, groups: OUTPUT_GROUPS.map(([, label, , color]) => [label, color]), first: FIRST_YEAR, last };
+  cached = {
+    years, per, names, groups: OUTPUT_GROUPS.map(([, label, , color]) => [label, color]), first: FIRST_YEAR, last,
+    areas: areas().areas.filter((a) => a.id !== "ceremonial" && a.id !== "other").map((a) => [a.id, a.name]),
+    base: import.meta.env.BASE_URL.replace(/\/$/, ""),
+    flow, comm,
+  };
+  for (const f of Object.values(flow)) f.days.sort((a, b) => a - b);
   return cached;
 }
 
@@ -67,4 +116,22 @@ export function periodOptions() {
   for (let s = last - (last % 4); s >= FIRST_YEAR; s -= 4) terms.push(`${s}-${s + 3}`);
   const years = Array.from({ length: last - FIRST_YEAR + 1 }, (_, i) => last - i);
   return { last, years, terms };
+}
+
+/** Divided votes for the browser: every divided decision from analysis/divided.py with each member's
+ *  Yes (1) or No (0), and the current Council's co-signing signals from analysis/nullmodel.py.
+ *  Pair agreement for any year or term is worked out from these the same way divided.py does it. */
+export function votesClientData() {
+  const V = votesData();
+  const { billsByNumber } = getStore();
+  const titles: Record<string, string> = {};
+  const decisions = V.decisions.map((d) => {
+    for (const f of d.files) titles[f] ??= (billsByNumber.get(f)?.title ?? "").slice(0, 180);
+    const v: Record<string, number> = {};
+    for (const [m, x] of d.votes) if (x === "Ayes" || x === "Nays") v[m] = x === "Ayes" ? 1 : 0;
+    return { d: d.date, f: d.files, y: d.ayes, n: d.nays, v };
+  });
+  const cos = V.signals.filter((x) => x.signal === "cosponsor" && x.z !== null && !x.thin)
+    .map((x) => ({ a: x.a, b: x.b, o: x.observed, e: Math.round(x.expected * 10) / 10, z: Math.round(x.z! * 100) / 100 }));
+  return { available: V.available, asOf: V.asOf, decisions, cos, titles };
 }

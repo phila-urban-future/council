@@ -7,6 +7,14 @@ const { chart } = Astro.props;
 <style>
   .stats-chart { margin: 28px 0 8px; padding: 18px 18px 10px; border: 1px solid var(--line); border-radius: 8px; }
   .stats-chart figcaption { text-align: right; }
+  /* Charts are drawn 900 wide. On a phone, shrinking them to fit makes the labels unreadably small, so below 700px
+     they keep a readable minimum width and scroll sideways instead. */
+  @media (max-width: 700px) {
+    .stats-chart { padding: 12px 10px 8px; }
+    .stats-chart .svg { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .stats-chart .svg :global(svg) { min-width: 640px; }
+    .stats-chart figcaption::before { content: "Swipe the chart sideways to see all of it."; float: left; font-size: 0.8rem; color: var(--muted, #5f5f5f); margin-top: 6px; }
+  }
   .dl { font: inherit; font-size: 0.85rem; padding: 4px 12px; border: 1px solid var(--ink); border-radius: 999px; background: #fff; cursor: pointer; }
   .dl:hover { background: var(--mulberry); border-color: var(--mulberry); color: #fff; }
 </style>
