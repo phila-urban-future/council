@@ -227,11 +227,12 @@ export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?
 // patterns for district business the kind of act doesn't separate out. Communications come from the
 // administration, not members, and are left out.
 export type OutputGroup = "policy" | "routine" | "hearing" | "ceremonial";
+// Colors checked for color-blind separation (OKLab ΔE ≥ 8 under protan and deutan, every pair); dark labels go on the light sage.
 export const OUTPUT_GROUPS: [OutputGroup, string, string, string][] = [
-  ["policy", "Policy bills", "Changes to the Code or Charter, budgets, taxes and other ordinances that set policy", "var(--mulberry)"],
-  ["routine", "Routine & district business", "Zoning map changes, land sales, sidewalk cafés and other encroachments, parking and traffic rules for a block, contracts, appointments", "var(--orange)"],
-  ["hearing", "Hearings & positions", "Resolutions that call a hearing, urge action or state Council's position", "var(--green)"],
-  ["ceremonial", "Ceremonial", "Resolutions that honor or recognize someone, and honorary street names", "var(--terracotta)"],
+  ["policy", "Policy bills", "Changes to the Code or Charter, budgets, taxes and other ordinances that set policy", "#8A2860"],
+  ["routine", "Routine & district business", "Zoning map changes, land sales, sidewalk cafés and other encroachments, parking and traffic rules for a block, contracts, appointments", "#D77A32"],
+  ["hearing", "Hearings & positions", "Resolutions that call a hearing, urge action or state Council's position", "#91CFA7"],
+  ["ceremonial", "Ceremonial", "Resolutions that honor or recognize someone, and honorary street names", "#3D6FA8"],
 ];
 const ROUTINE_KINDS = new Set(["zoning_map", "land_disposition", "contract", "appointment"]);
 const POLICY_KINDS = new Set(["code_amendment", "charter_amendment", "fiscal", "other_substantive"]);
@@ -251,13 +252,92 @@ const ROUTINE_TITLE = new RegExp([
   // District land: lots conveyed to the Redevelopment Authority or Land Bank, and urban-renewal contracts.
   "deeds? conveying|redevelopment (contract|proposal)|urban renewal|land bank to dispose|\\blots? or pieces of ground",
 ].join("|"), "i");
+// Resolutions the kind of act leaves as "other" that are plainly one of the other groups. Without these,
+// board appointments, district plans and charter questions filled about a quarter of "Hearings & positions".
+const ROUTINE_RESOLUTION = new RegExp([
+  "^(re)?appointing\\b", "^confirming the (re)?appointment",
+  "business improvement district|special services district|neighborhood improvement district|tax increment financing",
+  "hearing examiner|application for a permit to sell",
+].join("|"), "i");
+const CHARTER_QUESTION = /^(proposing|submitting)\b.{0,80}\b(home rule charter|electors)/i;
+const CEREMONIAL_TITLE = /^(a resolution )?(commemorat|honoring|in solemn recognition|also naming|adding the (honorable|name))|^(hereby )?(recogniz|proclaim|declar)\w*\b.{0,100}\b(day|days|week|weekend|month|year) (of|in|for)?\b.{0,40}$|^(hereby )?proclaim\w*\b.{0,60}\b(day|week|weekend|month)\b/i;
 export function outputGroup(b: Bill): OutputGroup | null {
   const k = b.work_kind, t = (b.title ?? "").replace(/\s+/g, " ").trim();
   if (k === "communication") return null;
-  if (k === "ceremonial" || areaOf(b) === "ceremonial") return "ceremonial";
-  if (ROUTINE_KINDS.has(k) || ROUTINE_TITLE.test(t)) return "routine";
-  if (POLICY_KINDS.has(k)) return "policy";
+  if (k === "ceremonial" || areaOf(b) === "ceremonial" || CEREMONIAL_TITLE.test(t)) return "ceremonial";
+  if (ROUTINE_KINDS.has(k) || ROUTINE_TITLE.test(t) || (b.type === "Resolution" && ROUTINE_RESOLUTION.test(t))) return "routine";
+  if (POLICY_KINDS.has(k) || CHARTER_QUESTION.test(t)) return "policy";
   return "hearing";
+}
+
+// Policy bills whose effect stops at one site, block, street segment or institution: a one-way street, a stop sign,
+// a sidewalk café, one owner's permission to build on the sidewalk, a university master plan. Checked by title.
+const STREET = String.raw`[A-Z0-9][\w.'’-]*(?: [A-Z0-9][\w.'’-]*)* (?:Street|Avenue|Road|Boulevard|Drive|Lane|Place|Pike|Parkway|Way|Terrace)`;
+const ONE_SITE = new RegExp([
+  String.raw`\b(one|two)-way regulation\b`,
+  String.raw`^authorizing the installation of\b.{0,60}\b(stop signs?|traffic signals?|signals?)\b`,
+  String.raw`\b(stop signs?|traffic (control )?signals?) at the intersection of\b`,
+  String.raw`^(granting permission|authorizing)\b.{0,120}\bowner of\b`,
+  String.raw`\b(newsstand|sidewalk caf[eé]|canopy|awning|marquee|conduit|vault|ramp|planters?|bollards?)\b.{0,80}\b(at|on|in front of)\b`,
+  String.raw`\b(on|along) (both sides of |the (north|south|east|west)(erly)? side of )?` + STREET + String.raw`,? (between|from)\b`,
+  String.raw`\b(premises|property) (known as|located at)\b`,
+  String.raw`^authorizing the construction of\b.{0,40}\b(sewer|water main|drain)`,
+  String.raw`\bmaster plan\b`,
+  // Renaming one street, park or building.
+  String.raw`\b(changing of the name of|renaming|officially naming)\b`,
+].join("|"), "i");
+export const oneSite = (b: Bill) => ONE_SITE.test((b.title ?? "").replace(/\s+/g, " "));
+
+/** A bill's title as [what it changes, how]: the name of the Code or Charter section when the title gives one
+ *  ("Water and Sewer Rents"), and a short phrase for the change. Without a section name, the label is null and the
+ *  phrase is the trimmed title. */
+export function titleParts(t: string | undefined, max = 90): [string | null, string] {
+  const s = (t ?? "").replace(/\s+/g, " ").trim().replace(/[,;]?\s*(all )?under certain terms and conditions\.?$/i, "").replace(/\.$/, "");
+  const clean = (x: string) => cap(shortTitle(x.replace(/[,;]?\s*and making (certain |other )?technical changes/i, "").replace(/^[,;:\s]+/, ""), max));
+  const charter = /^proposing an amendment to the (philadelphia )?home rule charter\b.*?\b(?:further )?(?:providing for|relating to|to provide for|by|to)\s+(.+)$/i.exec(s);
+  if (charter) return ["Charter change", clean(charter[2])];
+  // The innermost section named: "Title 12, entitled "Traffic Code," by amending Chapter 12-800, entitled "Bicycle
+  // Regulations," to…" is about bicycle regulations.
+  const named = /^.*\bentitled,?\s*["“]([^"”]+?)[,.]?["”],?\s*(.*)$/i.exec(s) ?? /^.*\(\s*["“]([^"”]+?)[,.]?["”]\s*\),?\s*(.*)$/.exec(s);
+  if (named) {
+    const how = named[2].replace(/^(by|to|so as to|in order to|that|which|providing for|and)\s+/i, "");
+    return [shortTitle(named[1].replace(/^\/[A-Z]+,\s*/, ""), 60), how ? clean(how) : ""];
+  }
+  return [null, clean(s)];
+}
+
+// Bills introduced for the administration: the Mayor sent them. Council logs each transmittal as a communication,
+// either "Transmitting a bill authorizing…" or a letter ending "…the following proposed Ordinance: AN ORDINANCE
+// Authorizing…". A bill counts when its title matches the transmitted title and it was filed within 120 days
+// after the letter. The yearly budget items (operating and capital budgets, appropriation transfers, bond and
+// revenue ordinances) count even when the letter's wording differs.
+const ADMIN_TITLE = /^(authorizing transfers in appropriations|to adopt a fiscal (year )?\d+ capital budget|to adopt a capital program|to amend bill no\. \d+\b.{0,120}\bcapital (program|budget)|making (operating |capital )?appropriations|adopting the (fiscal year \d+ )?(operating|capital) budget|approving the (amendment of the )?fiscal year \d+ capital (budget|program)|adopting the six-year capital program|(constituting|amending) the [\w-]+ supplemental ordinance|authorizing the issuance\b.{0,40}\b(general obligation|revenue) bonds|authorizing an increase in the non-electoral indebtedness)/i;
+let admin: Set<string> | null = null;
+// Long enough to get past the boilerplate opening ("Amending Title 14 of The Philadelphia Code, entitled…").
+const tnorm = (t: string) => t.toLowerCase().replace(/^an? (ordinance|resolution|bill)s?\s*/, "").replace(/[^a-z0-9]+/g, " ").trim();
+const tkey = (t: string) => tnorm(t).slice(0, 90);
+export function forMayor(b: Bill): boolean {
+  if (!admin) {
+    admin = new Set();
+    const sent = new Map<string, [number, string][]>();
+    for (const c of getStore().bills) {
+      if (c.work_kind !== "communication") continue;
+      const t = (c.title ?? "").replace(/\s+/g, " ");
+      const m = /\b(?:transmitting (?:a|an|the) (?:proposed )?(?:bill|ordinance|resolution)s?(?: entitled)?|following proposed (?:ordinance|resolution|bill)s?:\s*(?:an? (?:ordinance|resolution)))[,:]?\s+(.+)$/i.exec(t);
+      if (!m) continue;
+      const full = tnorm(m[1]);
+      if (full.length < 60) continue;
+      sent.set(tkey(full), [...(sent.get(tkey(full)) ?? []), [Date.parse(filed(c)), full]]);
+    }
+    for (const x of getStore().bills) {
+      if (x.work_kind === "communication") continue;
+      const d = Date.parse(filed(x)), own = tnorm(x.title ?? ""), hits = sent.get(tkey(own));
+      // The letter's copy of the title can be cut short, so compare as far as the shorter of the two runs (at least 160).
+      const same = (t: string) => { const n = Math.min(t.length, own.length); return n >= 160 || n === own.length ? t.slice(0, n) === own.slice(0, n) : false; };
+      if (hits?.some(([h, t]) => d - h >= -7 * 864e5 && d - h <= 120 * 864e5 && same(t)) || ADMIN_TITLE.test((x.title ?? "").replace(/\s+/g, " "))) admin.add(x.file_number);
+    }
+  }
+  return admin.has(b.file_number);
 }
 
 /** The Council term an item was filed in: "2024-2027" (terms start in years divisible by 4). */

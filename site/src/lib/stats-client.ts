@@ -5,7 +5,8 @@
 
 const FONT = "Helvetica Neue, Helvetica, Arial, sans-serif";
 const INK = "#1a1a1a", MUTED = "#5f5f5f", LINE = "#E6E1E4";
-const COLORS = ["#6A1A49", "#D77A32", "#528F6C", "#A74F39"]; // policy, routine, hearings, ceremonial (the site's group colors)
+const COLORS = ["#8A2860", "#D77A32", "#91CFA7", "#3D6FA8"]; // policy, routine, hearings, ceremonial: same as OUTPUT_GROUPS in data.ts
+const ON = ["#fff", "#000", "#000", "#fff"]; // label ink on each group color
 const W = 900;
 let D, V;
 /** Page settings a chart may read (the Members page's share/count switch). */
@@ -113,7 +114,7 @@ export const CHARTS = {
       r.g.forEach((n, i) => {
         const w = (n / (share ? r.total : max)) * bw, last = r.g.slice(i + 1).every((m) => !m);
         body += (last ? hbarEnd : rect)(x, y + 2, Math.max(0, w - 2), rh - 8, COLORS[i]);
-        if (share && w > 44) body += text(x + w / 2 - 1, y + 13, pct(n, r.total), { size: 11, fill: "#fff", anchor: "middle" });
+        if (share && w > 44) body += text(x + w / 2 - 1, y + 13, pct(n, r.total), { size: 11, fill: ON[i], anchor: "middle" });
         x += w;
       });
       body += text((share ? lw + bw : x) + 6, y + 13, fmt(r.total), { size: 12, fill: MUTED });

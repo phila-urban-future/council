@@ -1,0 +1,278 @@
+---
+// One member's prime-sponsored items for one period, told in four scroll steps: everything they introduced; split into
+// the four groups; grayed where the item binds no one, reaches only one site, or was sent by the Mayor; then the
+// policy bills left over, regrouped by subject. A "Download card" button makes a one-image summary of the period.
+import { OUTPUT_GROUPS, areaName, areaOf, asOf, filedYear, forMayor, getStore, oneSite, outGroup, outputGroup, termOfYear, titleParts } from "../lib/data";
+
+interface Props { member: string }
+const { member } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const G = OUTPUT_GROUPS.map(([g]) => g);
+const items = (getStore().sponsoredBy.get(member) ?? []).filter((x) => x.role === "prime").map((x) => x.bill);
+// [year, group, why gray (0 = not), outcome (0 pending, 1 passed, 2 died), file number, section name, what it does, subject]
+// Why gray: 1 binds no one (ceremonial, hearings & positions), 2 routine district business, 3 a policy bill for one site,
+// 4 a policy bill the Mayor sent, introduced for the administration.
+const rows = items.flatMap((b) => {
+  const g = outputGroup(b);
+  if (!g) return [];
+  const gi = G.indexOf(g);
+  const why = gi >= 2 ? 1 : gi === 1 ? 2 : forMayor(b) ? 4 : oneSite(b) ? 3 : 0;
+  const o = { pending: 0, passed: 1, died: 2 }[outGroup(b.outcome)];
+  const [label, what] = why ? [null, ""] : titleParts(b.title);
+  return [[filedYear(b), gi, why, o, b.file_number, label, what, why ? "" : areaName(areaOf(b)) || "Other / unclassified"]];
+}).sort((a, b) => (b[0] as number) - (a[0] as number));
+const terms = [...new Set(rows.map((r) => termOfYear(r[0] as number)))].sort().reverse();
+const name = getStore().members.get(member)?.full_name ?? member;
+const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(([, label, , color]) => [label, color]) };
+---
+{rows.length > 0 && (
+  <section class="story" id="story" data-step="3">
+    <div class="story__head">
+      <h2>What they introduced, step by step</h2>
+      <label class="small">Period <select id="story-period">
+        {terms.map((t) => <option value={t}>{t.replace("-", "–")} term</option>)}
+        <option value="all">All years</option>
+      </select></label>
+      <button type="button" class="dl" id="story-card">Download card</button>
+    </div>
+    <div class="story__body">
+      <div class="story__fig">
+        <ul class="story__legend">
+          {OUTPUT_GROUPS.map(([, label, , color]) => <li class="k"><i style={`background:${color}`}></i>{label}</li>)}
+          <li class="k u"><i style="background:#E6E1E4"></i>Grayed out</li>
+        </ul>
+        <svg id="story-svg" role="img" aria-label="One square per item this member introduced as prime sponsor"></svg>
+      </div>
+      <div class="story__steps">
+        <div class="step" data-n="1"><p id="s1"></p></div>
+        <div class="step" data-n="2"><p id="s2"></p><ul class="story__key" id="s2k"></ul></div>
+        <div class="step" data-n="3"><p id="s3"></p><ul class="story__why" id="s3w"></ul></div>
+        <div class="step" data-n="4"><p id="s4"></p><ul class="story__key">
+          <li><i style="background:#8A2860"></i>Passed Council</li><li><i style="background:#D4A9C1"></i>Pending</li><li><i style="background:#B9B3B6"></i>Died</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="story__list" id="story-list"></div>
+    <p class="small muted">Gray marks a fact about each item, not a judgment of it: whether it binds anyone, whether it reaches beyond one site, and whether the Mayor sent it. Ceremonial items and Hearings &amp; positions are resolutions that bind no one. Routine &amp; district business applies settled rules to one place or person. A policy bill counts as one site when its title limits it to a single property, block, street segment or campus. A bill counts as introduced for the administration when the Mayor's transmittal letter for it is in the record, or it is one of the yearly budget, capital and bond ordinances; Council Presidents introduce most of these. <a href={`${base}/stats/members/`}>How items are grouped →</a></p>
+    <script type="application/json" id="story-data" set:html={JSON.stringify(data)} />
+  </section>
+)}
+
+<script>
+  const el = document.getElementById("story");
+  if (el) {
+    const D = JSON.parse(document.getElementById("story-data")!.textContent!);
+    const sel = document.getElementById("story-period") as HTMLSelectElement;
+    const svg = document.getElementById("story-svg")!;
+    const $ = (id: string) => document.getElementById(id)!;
+    const n = (x: number) => x.toLocaleString();
+    const pl = (x: number, one: string, many: string) => `${n(x)} ${x === 1 ? one : many}`;
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+    const OUT = ["pending", "passed Council", "died"];
+    const inPeriod = (p: string) => D.rows.filter((r: any[]) => p === "all" || `${r[0] - (r[0] % 4)}-${r[0] - (r[0] % 4) + 3}` === p);
+    const bySubject = (kept: any[]) => [...new Set(kept.map((r) => r[7]))].map((a) => [a, kept.filter((r) => r[7] === a)] as [string, any[]])
+      .sort((x, y) => y[1].length - x[1].length);
+
+    function draw() {
+      const p = sel.value;
+      const rows = inPeriod(p);
+      const label = p === "all" ? "in this record" : `in the ${p.replace("-", "–")} term`;
+      // Squares in group order, kept items first within each group, so only colors change between steps.
+      const sq = [...rows].sort((a, b) => a[1] - b[1] || (a[2] ? 1 : 0) - (b[2] ? 1 : 0));
+      const N = sq.length, W = 400;
+      const cols = Math.max(10, Math.ceil(Math.sqrt(N * 1.25))), s = W / cols, gap = s > 6 ? 1.5 : 0.5;
+      // Step 4 regroups the kept squares by subject: a label, then that subject's squares.
+      const subj = bySubject(sq.filter((r) => !r[2]));
+      const sb = Math.min(s, 18), per = Math.floor(W / sb), posB = new Map();
+      let yb = 0;
+      const labels = subj.map(([a, rs]) => {
+        const t = `<text class="sl" x="0" y="${yb + 11}">${esc(a)} · ${rs.length}</text>`;
+        yb += 16;
+        rs.forEach((r, i) => posB.set(r, [(i % per) * sb, yb + Math.floor(i / per) * sb]));
+        yb += Math.ceil(rs.length / per) * sb + 10;
+        return t;
+      }).join("");
+      const H = Math.max(Math.ceil(N / cols) * s, yb);
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = labels + sq.map((r, i) => {
+        const a = [(i % cols) * s, Math.floor(i / cols) * s], b = posB.get(r) ?? a;
+        const tip = r[2] ? "" : `<title>${esc(r[5] ? `${r[5]}: ${r[6]}` : r[6] || `Bill ${r[4]}`)} (${OUT[r[3]]})</title>`;
+        const q = `<rect width="${s - gap}" height="${s - gap}" data-a="${a}" data-b="${b}" data-s="${(sb - gap) / (s - gap)}" class="g${r[1]}${r[2] ? " u" : ` o${r[3]}`}">${tip}</rect>`;
+        return r[2] ? q : `<a href="${D.base}/bills/${r[4]}/">${q}</a>`;
+      }).join("");
+      place();
+
+      const by = D.groups.map((_: any, g: number) => rows.filter((r: any[]) => r[1] === g).length);
+      const why = [1, 2, 3, 4].map((w) => rows.filter((r: any[]) => r[2] === w).length);
+      const kept = rows.filter((r: any[]) => !r[2]);
+      $("s1").textContent = `${pl(N, "item", "items")} introduced as prime sponsor ${label}. Each square is one.`;
+      $("s2").textContent = "Split by what kind of item it is:";
+      $("s2k").innerHTML = D.groups.map(([l, c]: string[], g: number) => `<li><i style="background:${c}"></i>${esc(l)}: <b>${n(by[g])}</b></li>`).join("");
+      $("s3").textContent = `${pl(N - kept.length, "item is", "items are")} grayed out:`;
+      $("s3w").innerHTML = [
+        [why[0], "binds no one", "bind no one", " (ceremonial, hearings and positions)"],
+        [why[1], "is routine business", "are routine business", " for one place or person"],
+        [why[2], "is a policy bill", "are policy bills", " that reach only one site"],
+        [why[3], "is a policy bill", "are policy bills", " the Mayor sent, introduced for the administration"],
+      ].filter(([c]) => c).map(([c, one, many, rest]) => `<li><b>${n(c as number)}</b> ${c === 1 ? one : many}${(c === 1 ? (rest as string).replace("reach ", "reaches ") : rest)}</li>`).join("");
+      $("s4").textContent = kept.length
+        ? `That leaves ${pl(kept.length, "policy bill", "policy bills")} of their own that reach beyond one site, here by subject. ${n(kept.filter((r: any[]) => r[3] === 1).length)} passed Council.`
+        : "That leaves no policy bills of their own that reach beyond one site.";
+      const li = (r: any[]) => `<li><a href="${D.base}/bills/${r[4]}/">${r[5] ? `<b>${esc(r[5])}</b>` : ""}${r[5] && r[6] ? ": " : ""}${r[6] ? esc(r[6]) : r[5] ? "" : `Bill ${r[4]}, title not posted yet`}</a> <span class="out o${r[3]}">${OUT[r[3]]}</span></li>`;
+      $("story-list").innerHTML = bySubject(kept).map(([a, rs]) => `<h3>${esc(a)} <span class="muted">${rs.length}</span></h3><ul>${rs.slice(0, 3).map(li).join("")}</ul>` +
+        (rs.length > 3 ? `<details><summary>${rs.length - 3} more</summary><ul>${rs.slice(3).map(li).join("")}</ul></details>` : "")).join("");
+    }
+    // Squares sit in the grid through step 3 and move to their subject rows at step 4.
+    function place() {
+      const b = el!.dataset.step === "4";
+      svg.querySelectorAll("rect").forEach((r) => {
+        const [x, y] = (b ? r.dataset.b! : r.dataset.a!).split(",");
+        r.style.transform = `translate(${x}px, ${y}px) scale(${b ? r.dataset.s : 1})`;
+      });
+    }
+    sel.addEventListener("change", draw);
+    draw();
+
+    document.getElementById("story-card")!.addEventListener("click", async () => {
+      const c = await card();
+      c.toBlob((b) => {
+        const a = document.createElement("a"); a.href = URL.createObjectURL(b!);
+        a.download = `${D.name}-${sel.value}.png`.toLowerCase().replace(/[^0-9a-z.]+/g, "-"); a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+    });
+
+    // A one-image summary of the selected period, 1080 × 1350 (portrait, fits Instagram and most feeds).
+    async function card() {
+      await document.fonts.ready;
+      const p = sel.value;
+      const rows = inPeriod(p);
+      const kept = rows.filter((r: any[]) => !r[2]);
+      const by = D.groups.map((_: any, g: number) => rows.filter((r: any[]) => r[1] === g).length);
+      const subj = bySubject(kept).slice(0, 4).map(([a, rs]) => [a, rs.length] as [string, number]);
+      const W = 1080, H = 1350, M = 80, HEAD = '"Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif', BODY = '"Inter", system-ui, sans-serif';
+      const c = document.createElement("canvas"); c.width = W; c.height = H;
+      const x = c.getContext("2d")!;
+      const font = (w: number, px: number, f = BODY) => { x.font = `${w} ${px}px ${f}`; };
+      x.fillStyle = "#fff"; x.fillRect(0, 0, W, H);
+      x.fillStyle = "#8A2860"; x.fillRect(0, 0, W, 14);
+      x.textBaseline = "alphabetic"; x.textAlign = "left";
+      x.fillStyle = "#4a4a4a"; font(600, 30);
+      x.fillText(p === "all" ? "Philadelphia City Council · all years" : `Philadelphia City Council · ${p.replace("-", "–")} term`, M, 110);
+      x.fillStyle = "#000"; font(800, 76, HEAD);
+      x.fillText(D.name, M, 200, W - 2 * M);
+
+      // Everything introduced, and the four-way split.
+      let y = 330;
+      font(800, 120, HEAD); x.fillText(n(rows.length), M, y);
+      const nw = x.measureText(n(rows.length)).width;
+      x.fillStyle = "#4a4a4a"; font(500, 34); x.fillText("items introduced", M + nw + 24, y - 12);
+      y += 40;
+      const bw = W - 2 * M, tot = rows.length || 1;
+      let bx = M;
+      by.forEach((v: number, g: number) => { const w = (v / tot) * bw; x.fillStyle = D.groups[g][1]; x.fillRect(bx, y, Math.max(0, w - 3), 44); bx += w; });
+      y += 90;
+      D.groups.forEach(([l, col]: string[], g: number) => {
+        const cx = M + (g % 2) * (bw / 2), cy = y + Math.floor(g / 2) * 52;
+        x.fillStyle = col; x.fillRect(cx, cy - 24, 26, 26);
+        x.fillStyle = "#000"; font(700, 30); x.fillText(n(by[g]), cx + 40, cy);
+        const vw = x.measureText(n(by[g])).width;
+        x.fillStyle = "#4a4a4a"; font(400, 26); x.fillText(l, cx + 40 + vw + 12, cy, bw / 2 - vw - 70);
+      });
+
+      // What is left after graying.
+      y += 170;
+      x.fillStyle = "#E6E1E4"; x.fillRect(M, y - 60, bw, 2);
+      x.fillStyle = "#8A2860"; font(800, 120, HEAD); x.fillText(n(kept.length), M, y + 70);
+      const kw = x.measureText(n(kept.length)).width;
+      x.fillStyle = "#000"; font(600, 32); x.fillText("policy bills of their own", M + kw + 24, y + 22);
+      x.fillText("that reach beyond one site", M + kw + 24, y + 62);
+      y += 120;
+      x.fillStyle = "#4a4a4a"; font(400, 28);
+      const oc = [[1, "passed Council"], [0, "pending"], [2, "died"]].map(([o, l]) => [kept.filter((r: any[]) => r[3] === o).length, l] as [number, string]);
+      x.fillText(oc.filter(([cnt], i) => cnt || i === 0).map(([cnt, l]) => `${n(cnt)} ${l}`).join(" · "), M, y);
+      const fm = rows.filter((r: any[]) => r[2] === 4).length;
+      if (fm) { y += 44; x.fillText(`Plus ${n(fm)} ${fm === 1 ? "bill" : "bills"} introduced for the Mayor`, M, y); }
+
+      // Top subjects among them.
+      y += 70;
+      const mx = subj[0]?.[1] || 1;
+      subj.forEach(([a, v], i) => {
+        const cy = y + i * 64;
+        x.fillStyle = "#000"; font(500, 28); x.fillText(a, M, cy, 520);
+        x.fillStyle = "#8A2860"; x.fillRect(M + 560, cy - 26, ((bw - 640) * v) / mx, 32);
+        x.fillStyle = "#000"; font(700, 28); x.fillText(n(v), M + 560 + ((bw - 640) * v) / mx + 14, cy);
+      });
+
+      // Source note, then the brand band.
+      x.fillStyle = "#4a4a4a"; font(400, 20);
+      x.fillText(`Items filed as prime sponsor, from Legistar. Record as of ${D.asOf}.`, M, H - 172);
+      x.fillStyle = "#E6E1E4"; x.fillRect(M, H - 150, bw, 2);
+      const mark = await new Promise<HTMLImageElement | null>((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = `${D.base}/favicon.svg`; });
+      const mh = 64, mw = mark ? (mh * mark.width) / mark.height : 0;
+      if (mark) x.drawImage(mark, W - M - mw, H - 120, mw, mh);
+      x.textAlign = "right"; x.fillStyle = "#000"; font(600, 24);
+      x.fillText(`${location.host}${D.base}/members/`, W - M - mw - 20, H - 92);
+      x.fillStyle = "#4a4a4a"; font(400, 22);
+      x.fillText("Center for Philadelphia's Urban Future", W - M - mw - 20, H - 62);
+      return c;
+    }
+
+    // Steps light up as they scroll past the middle of the screen. Without this script the page shows step 3.
+    el.dataset.step = "1";
+    place();
+    const io = new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) { el.dataset.step = (e.target as HTMLElement).dataset.n!; place(); }
+    }, { rootMargin: "-45% 0px -45% 0px" });
+    el.querySelectorAll(".step").forEach((s) => io.observe(s));
+  }
+</script>
+
+<style>
+  .story__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+  .story__head .dl { font: inherit; font-size: .9rem; padding: .3rem .8rem; border: 1px solid var(--ink); border-radius: 999px; background: #fff; cursor: pointer; }
+  .story__head .dl:hover { background: #8A2860; border-color: #8A2860; color: #fff; }
+  .story__body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem; }
+  .story__fig { position: sticky; top: 4rem; align-self: start; }
+  .story__legend { list-style: none; padding: 0; margin: 0 0 .6rem; display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .85rem; transition: opacity .4s; }
+  .story__legend i { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .35em; vertical-align: -.05em; }
+  .story[data-step="1"] .story__legend { opacity: 0; }
+  .story[data-step="2"] .story__legend .u { display: none; }
+  .story__fig svg { width: 100%; height: auto; max-height: 75vh; display: block; }
+  .step { min-height: 70vh; display: flex; flex-direction: column; justify-content: center; opacity: .35; transition: opacity .3s; }
+  .story[data-step="1"] .step[data-n="1"], .story[data-step="2"] .step[data-n="2"], .story[data-step="3"] .step[data-n="3"],
+  .story[data-step="4"] .step[data-n="4"] { opacity: 1; }
+  .step p { font-size: 1.15rem; margin: 0 0 .5rem; }
+  .story__key, .story__why { list-style: none; padding: 0; margin: 0; }
+  .story__key li, .story__why li { margin: .25rem 0; }
+  .story__key i, .story__key :global(i) { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .4em; vertical-align: -.05em; }
+  .story[data-step="2"] .step[data-n="4"] .story__key, .story[data-step="3"] .step[data-n="4"] .story__key { visibility: hidden; }
+  .story__list { margin: 1rem 0 1.5rem; }
+  .story__list :global(h3) { font-size: 1rem; margin: 1.1rem 0 .3rem; }
+  .story__list :global(ul) { list-style: none; padding: 0; margin: 0; columns: 2 300px; column-gap: 2rem; }
+  .story__list :global(li) { margin: 0 0 .45rem; line-height: 1.35; font-size: .95rem; break-inside: avoid; }
+  .story__list :global(li a) { color: inherit; text-decoration: none; }
+  .story__list :global(li a:hover) { text-decoration: underline; }
+  .story__list :global(li b) { color: #8A2860; }
+  .story__list :global(summary) { cursor: pointer; color: var(--muted); font-size: .9rem; margin: .1rem 0 .4rem; }
+  .story__list :global(.out) { font-size: .72rem; padding: .05rem .35rem; border-radius: 3px; white-space: nowrap; background: #F1EDEF; color: #4a4a4a; margin-left: .2rem; }
+  .story__list :global(.out.o1) { background: #8A2860; color: #fff; }
+  .story :global(rect) { fill: #4a4a4a; transition: fill .6s, transform .8s, opacity .5s; transform-box: view-box; transform-origin: 0 0; }
+  .story :global(text.sl) { font-size: 11px; fill: #000; opacity: 0; transition: opacity .4s; }
+  .story[data-step="4"] :global(text.sl) { opacity: 1; }
+  .story:not([data-step="1"]) :global(rect.g0) { fill: #8A2860; }
+  .story:not([data-step="1"]) :global(rect.g1) { fill: #D77A32; }
+  .story:not([data-step="1"]) :global(rect.g2) { fill: #91CFA7; }
+  .story:not([data-step="1"]) :global(rect.g3) { fill: #3D6FA8; }
+  .story[data-step="3"] :global(rect.u), .story[data-step="4"] :global(rect.u) { fill: #E6E1E4; }
+  .story[data-step="4"] :global(rect.u) { opacity: 0; }
+  .story[data-step="4"] :global(rect.g0.o0) { fill: #D4A9C1; }
+  .story[data-step="4"] :global(rect.g0.o2) { fill: #B9B3B6; }
+  @media (max-width: 760px) {
+    .story__body { grid-template-columns: 1fr; gap: 0; }
+    .story__fig { top: 3.5rem; background: #fff; padding: .5rem 0; z-index: 1; }
+    .story__fig svg { max-height: 40vh; }
+    .step { min-height: 55vh; }
+  }
+  @media (prefers-reduced-motion: reduce) { .story :global(rect), .step { transition: none; } }
+</style>
