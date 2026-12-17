@@ -1,0 +1,12 @@
+---
+// A chart drawn in the browser by stats-client, with a button that saves it as a PNG.
+interface Props { chart: string }
+const { chart } = Astro.props;
+---
+<figure class="stats-chart" data-chart={chart}><div class="svg"></div><figcaption><button type="button" class="dl">Download PNG</button></figcaption></figure>
+<style>
+  .stats-chart { margin: 28px 0 8px; padding: 18px 18px 10px; border: 1px solid var(--line); border-radius: 8px; }
+  .stats-chart figcaption { text-align: right; }
+  .dl { font: inherit; font-size: 0.85rem; padding: 4px 12px; border: 1px solid var(--ink); border-radius: 999px; background: #fff; cursor: pointer; }
+  .dl:hover { background: var(--mulberry); border-color: var(--mulberry); color: #fff; }
+</style>
