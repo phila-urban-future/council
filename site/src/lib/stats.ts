@@ -8,12 +8,12 @@ const passedCouncil = (b: Bill) => b.outcome === "passed" || b.status === "ENACT
 
 export interface StatsData {
   years: Record<number, { g: number[]; passed: number; law: number; rc: number; split: number }>;
-  per: Record<string, Record<number, { g: number[]; pf: number; pp: number; nh?: number; no: number; votes: number; a?: Record<string, number> }>>;
+  per: Record<string, Record<number, { g: number[]; pf: number; pp: number; fl?: number[]; no: number; votes: number; a?: Record<string, number> }>>;
   areas: [string, string][];
   base: string;
   /** Policy bills by filed year: what became of them (FLOW order), and days from introduction to passing Council. */
   flow: Record<number, { f: number[]; days: number[] }>;
-  /** Policy bills by filed year and committee: [referred, passed Council, never got a hearing]. */
+  /** Policy bills by filed year and committee: [referred, passed Council, sent there but never heard]. */
   comm: Record<number, Record<string, number[]>>;
   names: Record<string, string>;
   groups: [string, string][];
@@ -22,9 +22,9 @@ export interface StatsData {
 }
 
 /** What became of a policy bill, furthest step first: became law; passed Council but not law (vetoed, or still with
- *  the Mayor); reported out of committee but never passed; heard in committee but never reported; never got a
- *  hearing. From the bill's Legistar actions. */
-export const FLOW = ["law", "passed", "reported", "heard", "none"] as const;
+ *  the Mayor); reported out of committee but never passed; heard in committee but never reported; sent to a committee
+ *  but never heard; never sent to a committee. From the bill's Legistar actions. */
+export const FLOW = ["law", "passed", "reported", "heard", "unheard", "unsent"] as const;
 function flowOf(b: Bill): (typeof FLOW)[number] {
   if (b.status === "ENACTED") return "law";
   if (passedCouncil(b) || /VETO/i.test(b.status ?? "")) return "passed";
@@ -35,7 +35,12 @@ function flowOf(b: Bill): (typeof FLOW)[number] {
     if (x.includes("REPORTED") || /FIRST READING|SECOND READING|FINAL PASSAGE/.test(x) || x === "READ") st = Math.max(st, 2);
     else if (x.includes("HEARING HELD")) st = Math.max(st, 1);
   }
-  return st === 2 ? "reported" : st === 1 ? "heard" : "none";
+  if (st === 2) return "reported";
+  if (st === 1) return "heard";
+  // No hearing: was it sent to a committee at all? Sending (referral) is the Council President's call. A bill counts
+  // as sent when Legistar records a referral or names a committee for it.
+  const sent = (b.actions ?? []).some((a) => /REFERRED/i.test(a.action ?? "")) || (!!b.committee && b.committee !== "CITY COUNCIL");
+  return sent ? "unheard" : "unsent";
 }
 const daysToPass = (b: Bill) => {
   const d = (b.actions ?? []).filter((a) => a.date && /PASSED/i.test(a.action ?? "")).map((a) => a.date!.slice(0, 10)).sort()[0];
@@ -66,17 +71,19 @@ export function statsData(): StatsData {
     if (g && y >= FIRST_YEAR && y <= last) {
       const i = G.indexOf(g);
       yr(y).g[i]++;
-      if (g === "policy" && b.type === "Bill") {
-        const fl = (flow[y] ??= { f: [0, 0, 0, 0, 0], days: [] }), k = flowOf(b);
+      // A bill filed in the last 30 days with no Legistar history yet can't be placed: the next harvest fills it in.
+      const unknown = !(b.actions ?? []).length && Date.parse(asOf()) - Date.parse((b.file_created ?? "").slice(0, 10)) < 30 * 864e5;
+      if (g === "policy" && b.type === "Bill" && !unknown) {
+        const fl = (flow[y] ??= { f: [0, 0, 0, 0, 0, 0], days: [] }), k = flowOf(b);
         fl.f[FLOW.indexOf(k)]++;
         const d = daysToPass(b); if (d !== null) fl.days.push(d);
         const c = commName(b.committee);
-        if (c) { const r = ((comm[y] ??= {})[c] ??= [0, 0, 0]); r[0]++; if (k === "law" || k === "passed") r[1]++; if (k === "none") r[2]++; }
+        if (c) { const r = ((comm[y] ??= {})[c] ??= [0, 0, 0]); r[0]++; if (k === "law" || k === "passed") r[1]++; if (k === "unheard") r[2]++; }
       }
       if (prime) {
         const r = pm(prime, y);
         r.g[i]++;
-        if (g === "policy" && b.type === "Bill") { r.pf++; if (passedCouncil(b)) r.pp++; if (flowOf(b) === "none") r.nh = (r.nh ?? 0) + 1; }
+        if (g === "policy" && b.type === "Bill") { r.pf++; if (passedCouncil(b)) r.pp++; if (!unknown) (r.fl ??= [0, 0, 0, 0, 0, 0])[FLOW.indexOf(flowOf(b))]++; }
         // Subjects: policy bills and routine business only, as on the member comparison.
         const a = areaOf(b);
         if ((g === "policy" || g === "routine") && a && a !== "ceremonial" && a !== "other") (r.a ??= {})[a] = (r.a[a] ?? 0) + 1;
