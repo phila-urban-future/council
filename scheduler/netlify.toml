@@ -1,0 +1,5 @@
+# The external scheduler for this repository's workflows. Deployed by hand from
+# this folder (`netlify deploy --prod`); it serves no pages.
+[build]
+  publish = "public"
+  functions = "netlify/functions"
