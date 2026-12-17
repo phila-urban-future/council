@@ -14,6 +14,14 @@ import { OUTPUT_GROUPS } from "../../lib/data";
   <p class="how">Every item a member introduced as prime sponsor, sorted into four groups. A high count can mean a lot of lawmaking, or a lot of sidewalk cafés and birthday resolutions; this page tells them apart. Groups are set by rules, from the kind of act and the title; see <a href="#how">how items are grouped</a>. Click a name for the member&rsquo;s page.</p>
 
   <PeriodPicker initial="term">
+    <label>Sort by
+      <select id="sort">
+        <option value="policy">Share that is policy bills</option>
+        <option value="total">Most items</option>
+        {OUTPUT_GROUPS.slice(1).map(([g, l]) => <option value={g}>Share that is {l.toLowerCase()}</option>)}
+        <option value="name">Name</option>
+      </select>
+    </label>
     <span class="seg" role="group" aria-label="Bar length">
       <button type="button" data-mode="share" aria-pressed="true">Share</button><button type="button" data-mode="count" aria-pressed="false">Count</button>
     </span>

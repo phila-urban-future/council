@@ -9,7 +9,7 @@ const COLORS = ["#6A1A49", "#D77A32", "#528F6C", "#A74F39"]; // policy, routine,
 const W = 900;
 let D, V;
 /** Page settings a chart may read (the Members page's share/count switch). */
-export const state = { mode: "share" };
+export const state = { mode: "share", sort: "policy" };
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const fmt = (n) => n.toLocaleString("en-US");
@@ -99,8 +99,12 @@ export const CHARTS = {
   // Who filed what: each member's prime-sponsored items by kind, as shares (sorted by how much is policy) or counts.
   mix(p) {
     const share = state.mode === "share";
+    // Sort: a group's share (policy, routine, hearing, ceremonial), most items, or name.
+    const sh = (i) => D.groups[i][0].split(/ &| bills/)[0].toLowerCase(); // "policy", "routine", "hearings", "ceremonial"
+    const gi = ["policy", "routine", "hearing", "ceremonial"].indexOf(state.sort);
     const rows = members(p.years).filter((r) => r.total >= (p.kind === "year" ? 3 : 10))
-      .sort((a, b) => (share ? b.g[0] / b.total - a.g[0] / a.total : 0) || b.total - a.total);
+      .sort((a, b) => state.sort === "name" ? a.name.localeCompare(b.name)
+        : (gi >= 0 ? b.g[gi] / b.total - a.g[gi] / a.total : 0) || b.total - a.total);
     const max = Math.max(1, ...rows.map((r) => r.total)), lw = 190, bw = W - lw - 60, rh = 24;
     let body = legend(4);
     rows.forEach((r, k) => {
@@ -115,7 +119,7 @@ export const CHARTS = {
       body += text((share ? lw + bw : x) + 6, y + 13, fmt(r.total), { size: 12, fill: MUTED });
     });
     const t = rows.reduce((a, r) => (r.g.forEach((n, i) => (a[i] += n)), a), [0, 0, 0, 0]), all = t.reduce((a, b) => a + b, 0);
-    return frame(`What members file, ${p.label}`, `Each member's prime-sponsored items by kind${share ? ", as shares, most policy first" : ""}. Across all of them: ${D.groups.map(([l], i) => `${pct(t[i], all)} ${l.toLowerCase()}`).join(", ")}.`,
+    return frame(`What members file, ${p.label}`, `Items by kind${share ? ", as shares" : ""}, sorted by ${gi >= 0 ? `${sh(gi)} share` : state.sort === "name" ? "name" : "most items"}. All members: ${D.groups.map((_, i) => `${pct(t[i], all)} ${sh(i)}`).join(", ")}.`,
       30 + rows.length * rh, body, p.kind === "year" ? "members with 3 or more items" : "members with 10 or more items");
   },
 
@@ -350,6 +354,8 @@ export function mount({ select, toValue = (v) => v, fromHash = (h) => h, after =
     for (const a of document.querySelectorAll("a[data-keep-period]")) a.hash = cur.value;
   }
   sel.addEventListener("change", draw);
+  const sortSel = document.getElementById("sort");
+  if (sortSel) sortSel.addEventListener("change", () => { state.sort = sortSel.value; draw(); });
   for (const b of document.querySelectorAll("[data-mode]")) b.addEventListener("click", () => {
     state.mode = b.dataset.mode;
     for (const x of document.querySelectorAll("[data-mode]")) x.setAttribute("aria-pressed", String(x === b));
