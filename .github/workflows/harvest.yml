@@ -219,6 +219,27 @@ jobs:
             exit 1
           fi
 
+      - name: Fresh publish-bot token for the push
+        # The token minted at the start lasts one hour, and since the harvest
+        # slowed to 2 requests a second (2026-12) the run takes about two, so
+        # by now that token has expired: a test run on 2026-12-16 failed here
+        # with "could not read Username". Mint a new one and hand it to git.
+        if: env.SCOPED_RUN != '1'
+        id: app_push
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547  # v1
+        with:
+          app-id: ${{ secrets.PUBLIC_APP_ID }}
+          private-key: ${{ secrets.PUBLIC_APP_PRIVATE_KEY }}
+
+      - name: Use the fresh token for git
+        if: env.SCOPED_RUN != '1'
+        env:
+          PUSH_TOKEN: ${{ steps.app_push.outputs.token }}
+        run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git config --local http.https://github.com/.extraheader \
+            "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)"
+
       - name: Commit refreshed data, if anything changed
         # The structural fix, not just a downstream check: a scoped test
         # dispatch cannot reach this step at all, regardless of what
