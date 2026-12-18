@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://phila-urban-future.github.io/phl-council-data/sitemap-index.xml
+Sitemap: https://data.cpuf.org/council/sitemap-index.xml

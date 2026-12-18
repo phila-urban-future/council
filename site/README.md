@@ -36,7 +36,7 @@ root first; without their output the page says the tables are missing.
 ```bash
 cd site
 npm ci
-npm run dev        # http://localhost:4321/phl-council-data/
+npm run dev        # http://localhost:4321/council/
 npm run build      # writes dist/
 ```
 

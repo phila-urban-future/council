@@ -57,7 +57,7 @@ const FOOT = `<div class="foot"><img class="sr" src="../../site/public/second-re
     <div class="cp">A project of the Center for<br>Philadelphia&rsquo;s Urban Future<img src="../../site/public/cpuf-logomark-color.svg"></div></div>`;
 const q = new URLSearchParams(location.search), W = q.get("w"), S = q.get("s") || "cover";
 // The site's address, from render.sh (host + the site's base path), so a rename only changes astro.config.
-const SITE = q.get("site") || "data.cpuf.org/phl-council-data";
+const SITE = q.get("site") || "data.cpuf.org/council";
 const C = { policy: "var(--pol)", zoning: "var(--zon)", routine: "var(--rou)", hearing: "var(--hea)", ceremonial: "var(--cer)", communication: "#a99fa4", "": "#e2dcdf" };
 const md = (iso, wd) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", ...(wd ? { weekday: "long" } : {}) }).replace(/^(\w+), /, "$1, ").replace(/(Jan|Feb|Aug|Sep|Oct|Nov|Dec)\b/, "$1.").replace("Sep.", "Sept.");
 const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
