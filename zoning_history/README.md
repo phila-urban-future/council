@@ -122,7 +122,7 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
 - **Overlays.** Each property is scored with and without today's overlay districts, and the lower result is used.
   Overlays are not all modelled yet, so this is a cautious estimate.
 - **Not scored.** Special-purpose districts count as zero homes, and some districts the model has no rule for are
-  `properties_not_scored`. Cells with fewer than 10 property rezonings have their homes figures left blank.
+  `properties_not_scored`. CMX-1 and RMX-2 depend on neighboring districts; CMX-1 is scored since 2020 (see "The last two Council terms"), earlier CMX-1 and all RMX-2 changes are not. Cells with fewer than 10 property rezonings have their homes figures left blank.
 - **Basis.** `measured_map_change` rows come from comparing City map copies (August 2012 onward).
   `city_planning_polygons` rows are the planning department's own polygons for the few bills (2012 to March 2015)
   the comparison did not find, which are softer. Bills before 2012 have no capacity estimate: the districts were named differently.
@@ -137,8 +137,13 @@ the change (all passed 12 November 2026 or recently, plus 260238). Four are not 
 there was no district before, a bill that corrects measurements, and a 0.1-acre change the map already showed).
 Spot-checks of nine bills against the City's live map, and seven against the streets named in the bill titles, agree.
 Properties are scored on the rezoned piece of the lot where a lot is only partly rezoned (2% of rezoned lots).
-**Not scored:** CMX-1 has no capacity rule in the model, so 3% of rezonings since 2020 (mainly bills 220776, 240499 and
-210808) have no homes figure and count as `properties_not_scored`. **Round trips:** `round_trip_properties` counts
+**CMX-1** takes its standards from the adjacent district (the most restrictive one touching the lot), so it is scored from
+the neighbors on the map copy that matches the date: a lot bounded only by other CMX-1 land counts as one home, and a lot
+next to a single-family district is capped at one home. Where a lot is CMX-1 today, Build Philly Now's own CMX-1 analysis
+is used. Where that analysis names a controlling district, the neighbor rule reproduces it for 95% of lots. Only RMX-2
+rezonings (10 since 2020) are left unscored. CMX-1 homes are the same with and without bonuses.
+
+**Round trips:** `round_trip_properties` counts
 rezonings of properties that a later bill returned to their original district (for example 200713 and 210863), which
 inflates both gross up and down counts for the members involved; the net is not affected.
 
