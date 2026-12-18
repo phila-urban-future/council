@@ -1,0 +1,15 @@
+bill,flag,outcome,final,flag_sqft,matched_areas,matched_sqft,matched_in_flag_sqft,any_change_in_flag_sqft,attr_of_overlaps
+250648,set,in-or-held-committee,,54036,0,0,0,0,
+260238,set,passed,6/4/2026,490920,0,0,0,0,
+260298,cleared,passed,10/15/2026,3425615,2,716935,716935,716935,matched;outside_window
+260343-A,set,passed,10/15/2026,45,0,0,0,0,
+260344-A,cleared,passed,10/15/2026,107897,1,106793,106793,106793,matched
+260345-A,cleared,passed,10/15/2026,78472,1,46302,46302,46302,matched
+260462-A,set,pending,12/3/2026,389695,0,0,0,0,
+260687,set,passed,11/12/2026,787030,0,0,0,0,
+260711,set,passed,11/12/2026,577652,0,0,0,0,
+260759,set,passed,11/12/2026,8719,0,0,0,0,
+260760,set,passed,11/12/2026,68823,0,0,0,0,
+260796,set,passed,11/12/2026,56218,0,0,0,0,
+260800,set,passed,11/12/2026,44934,0,0,0,0,
+260855,set,pending,12/3/2026,135659,0,0,0,0,

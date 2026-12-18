@@ -1,0 +1,51 @@
+plan,recommended_layer,before_snapshot,outcome,acres,share_of_recommended_change
+River Wards district plan (2015),ProposedZoning,2015-03,adopted as recommended,219.0,0.493
+River Wards district plan (2015),ProposedZoning,2015-03,changed though no change was recommended,269.6,0.606
+River Wards district plan (2015),ProposedZoning,2015-03,changed to a different district,75.8,0.171
+River Wards district plan (2015),ProposedZoning,2015-03,"no change recommended, none made",2521.8,5.672
+River Wards district plan (2015),ProposedZoning,2015-03,recommended change not made,149.8,0.337
+River Wards district plan (2015),ProposedZoning,2015-03,bills that changed land with a recommended change,,030186-A;030221;040780;070002;120878;130589;150289;160336;160521;160715;170019;170310;170405;170430;170803;180907;200416;230780;240247-A
+South district plan (2015),ProposedZoning_AlteredSouth01,2015-03,adopted as recommended,230.4,0.302
+South district plan (2015),ProposedZoning_AlteredSouth01,2015-03,changed though no change was recommended,0.1,0.0
+South district plan (2015),ProposedZoning_AlteredSouth01,2015-03,changed to a different district,57.5,0.075
+South district plan (2015),ProposedZoning_AlteredSouth01,2015-03,"no change recommended, none made",99.1,0.13
+South district plan (2015),ProposedZoning_AlteredSouth01,2015-03,recommended change not made,473.9,0.622
+South district plan (2015),ProposedZoning_AlteredSouth01,2015-03,bills that changed land with a recommended change,,020590;050459;130080;150050;150355;150667;150863;160300;160518;160680;160776;161112;171128;190356;190415;190451;190711;190917;200013;210638;250207
+North district plan (2018),North_ProposedZoning,2016-05,adopted as recommended,706.1,0.348
+North district plan (2018),North_ProposedZoning,2016-05,changed though no change was recommended,0.9,0.0
+North district plan (2018),North_ProposedZoning,2016-05,changed to a different district,158.4,0.078
+North district plan (2018),North_ProposedZoning,2016-05,"no change recommended, none made",0.7,0.0
+North district plan (2018),North_ProposedZoning,2016-05,recommended change not made,1165.4,0.574
+North district plan (2018),North_ProposedZoning,2016-05,bills that changed land with a recommended change,,060088;090004;120724;120958;150861;160135;160947;171002;171003;180519;180971;181005-A;190306;210484;220973;230407;230547;240215;240216;241059;250431;250493-AA;250891;260211;260302-A
+Kensington focus area,Kensington_ProposedZoning,2018-07,adopted as recommended,81.5,0.908
+Kensington focus area,Kensington_ProposedZoning,2018-07,changed though no change was recommended,4.1,0.046
+Kensington focus area,Kensington_ProposedZoning,2018-07,changed to a different district,0.1,0.001
+Kensington focus area,Kensington_ProposedZoning,2018-07,"no change recommended, none made",47.9,0.533
+Kensington focus area,Kensington_ProposedZoning,2018-07,recommended change not made,8.1,0.09
+Kensington focus area,Kensington_ProposedZoning,2018-07,bills that changed land with a recommended change,,180519;200713
+Broad and Erie focus area,BroadandErie_ProposedZoning,2018-07,adopted as recommended,12.3,0.291
+Broad and Erie focus area,BroadandErie_ProposedZoning,2018-07,changed though no change was recommended,4.0,0.095
+Broad and Erie focus area,BroadandErie_ProposedZoning,2018-07,changed to a different district,10.7,0.253
+Broad and Erie focus area,BroadandErie_ProposedZoning,2018-07,"no change recommended, none made",18.1,0.428
+Broad and Erie focus area,BroadandErie_ProposedZoning,2018-07,recommended change not made,19.3,0.457
+Broad and Erie focus area,BroadandErie_ProposedZoning,2018-07,bills that changed land with a recommended change,,060088;210484;241059;250493-AA;250891
+Washington Avenue focus area,WashingtonAve_ProposedZoning,2018-07,changed though no change was recommended,0.0,0.0
+Washington Avenue focus area,WashingtonAve_ProposedZoning,2018-07,changed to a different district,0.0,0.0
+Washington Avenue focus area,WashingtonAve_ProposedZoning,2018-07,"no change recommended, none made",68.7,0.556
+Washington Avenue focus area,WashingtonAve_ProposedZoning,2018-07,recommended change not made,123.6,1.0
+Washington Avenue focus area,WashingtonAve_ProposedZoning,2018-07,bills that changed land with a recommended change,,
+North Philadelphia Station focus area,NorthPhillyStation_ProposedZoning,2018-07,adopted as recommended,0.0,0.0
+North Philadelphia Station focus area,NorthPhillyStation_ProposedZoning,2018-07,changed though no change was recommended,0.0,0.0
+North Philadelphia Station focus area,NorthPhillyStation_ProposedZoning,2018-07,changed to a different district,0.0,0.0
+North Philadelphia Station focus area,NorthPhillyStation_ProposedZoning,2018-07,"no change recommended, none made",36.1,1.186
+North Philadelphia Station focus area,NorthPhillyStation_ProposedZoning,2018-07,recommended change not made,30.4,0.999
+North Philadelphia Station focus area,NorthPhillyStation_ProposedZoning,2018-07,bills that changed land with a recommended change,,060088
+"Delaware Avenue, Fishtown focus area",DelawareAveFIshtown_ProposedZoning,2018-07,changed though no change was recommended,0.4,
+"Delaware Avenue, Fishtown focus area",DelawareAveFIshtown_ProposedZoning,2018-07,"no change recommended, none made",353.4,
+"Delaware Avenue, Fishtown focus area",DelawareAveFIshtown_ProposedZoning,2018-07,bills that changed land with a recommended change,,
+Carroll Park focus area,PropZoning_CarrollPark,2018-07,adopted as recommended,110.1,0.977
+Carroll Park focus area,PropZoning_CarrollPark,2018-07,changed though no change was recommended,0.0,0.0
+Carroll Park focus area,PropZoning_CarrollPark,2018-07,changed to a different district,0.4,0.004
+Carroll Park focus area,PropZoning_CarrollPark,2018-07,"no change recommended, none made",2.1,0.019
+Carroll Park focus area,PropZoning_CarrollPark,2018-07,recommended change not made,2.2,0.02
+Carroll Park focus area,PropZoning_CarrollPark,2018-07,bills that changed land with a recommended change,,180698;210247;250947
