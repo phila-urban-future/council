@@ -95,6 +95,9 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
 **Net homes allowed counts only lots under one acre (43,560 square feet).** Acres and the property counts include every lot.
 `lots_1_acre_plus_excluded` says how many larger lots were left out of each row's homes figures.
 
+- **Source of the estimates.** The homes-allowed figures were produced with Build Philly Now's BPN Property
+  Intelligence platform. The platform, its rules and the property-level results are not part of this repository;
+  only the aggregates in `council_aggregates.csv` are published. This is a work in progress.
 - **What it is.** For each property rezoned by a bill, a zoning-capacity model of the Philadelphia Zoning Code
   estimates the homes allowed by right before and after (lot area, density, floor-area ratio, height, and the
   Code's bonuses), using the City's own district rules. A property is upzoned if that number rose, downzoned if it
