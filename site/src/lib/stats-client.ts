@@ -7,7 +7,7 @@ import SR_MARK from "../../public/second-reading-mark.svg?raw";
 import CPUF_MARK from "../../public/cpuf-logomark-color.svg?raw";
 const FONT = "Helvetica Neue, Helvetica, Arial, sans-serif";
 const INK = "#1a1a1a", MUTED = "#5f5f5f", LINE = "#E6E1E4";
-const COLORS = ["#8A2860", "#7A5C2E", "#D77A32", "#91CFA7", "#3D6FA8"]; // policy, zoning, routine, hearings, ceremonial: same as OUTPUT_GROUPS in data.ts
+const COLORS = ["#8A2860", "#14A3A0", "#D77A32", "#91CFA7", "#3D6FA8"]; // policy, zoning, routine, hearings, ceremonial: same as OUTPUT_GROUPS in data.ts
 const ON = ["#fff", "#fff", "#000", "#000", "#fff"]; // label ink on each group color
 const W = 900;
 let D, V;

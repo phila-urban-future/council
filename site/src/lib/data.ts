@@ -259,7 +259,7 @@ export type OutputGroup = "policy" | "zoning" | "routine" | "hearing" | "ceremon
 // Colors checked for color-blind separation (OKLab ΔE ≥ 8 under protan and deutan, every pair); dark labels go on the light sage. Zoning's soil brown was added the same way (worst pair ΔE 10.2 deutan, 16.6 normal vision).
 export const OUTPUT_GROUPS: [OutputGroup, string, string, string][] = [
   ["policy", "Policy bills", "Changes to the Code or Charter, budgets, taxes and other ordinances that set policy", "#8A2860"],
-  ["zoning", "Zoning map changes", "Ordinances that change the zoning of land on the City's zoning map, from a single lot to a whole neighborhood remapping", "#7A5C2E"],
+  ["zoning", "Zoning map changes", "Ordinances that change the zoning of land on the City's zoning map, from a single lot to a whole neighborhood remapping", "#14A3A0"],
   ["routine", "Routine & district business", "Land sales, sidewalk cafés and other encroachments, parking and traffic rules for a block, contracts, appointments", "#D77A32"],
   ["hearing", "Hearings & positions", "Resolutions that call a hearing, urge action or state Council's position", "#91CFA7"],
   ["ceremonial", "Ceremonial", "Resolutions that honor or recognize someone, and honorary street names", "#3D6FA8"],
