@@ -27,16 +27,24 @@ The change-area shapes (`change_areas.geojson`, about 10 MB) and the City's map 
 
 ## How a change is measured
 
-- **Map copies compared:** March 2015, May 2016, September 2017, July 2018, December 2019,
+- **Map copies compared:** August 2012 and February 2013 (older copies, see below), March 2015, May 2016, September 2017, July 2018, December 2019,
   June 2020, December 2021, December 2022, March 2023, December 2024, December 2025, and the live
-  map on 17 December 2026. The City names its copies by month only; the 15th is used as the date.
+  map on 17 December 2026. The City names its copies by month only; the 15th is used as the date. The August 2012
+  copy is dated 21 August 2012 and the February 2013 copy 8 February 2013, from their own file dates.
+- **The two older copies** are not on the City's current service. The August 2012 copy (the first map under the
+  reformed Code) comes from OpenDataPhilly's historic zoning maps; the February 2013 copy is the City's file as
+  mirrored by PASDA and kept by the Internet Archive. Both have 29,403 polygons and the same district names as
+  the later copies. Between February 2013 and March 2015 every polygon was redrawn, so that comparison relies on
+  the overlay and the sliver filter; 93% of its acres match a single bill, and the City's own records agree
+  (see "How it was checked").
 - **Overlay, not IDs.** The City's polygon IDs do not persist between copies, so each pair is
   compared by geometry. Areas are in square feet (Pennsylvania State Plane South).
 - **Slivers are dropped.** A piece under 200 square feet, or under 4 feet wide on average, is treated
   as re-drawing noise. `intervals.csv` says how many were dropped in each comparison.
 - **`source`** says where a row comes from. `snapshot_diff` rows are measured change between two map
-  copies. `dpd_layer` rows (bills enacted 2000 to March 2015) are the planning department's polygons
-  for the bill, not a measured change. See the limits below.
+  copies. `dpd_layer` rows are the planning department's polygons for the bill, not a measured change: one
+  outline per bill for 2000 to 2011, and, from August 2012 to March 2015, only for the few bills the map
+  comparison did not find. See the limits below.
 
 ## How a change is matched to a bill
 
@@ -53,7 +61,7 @@ the new district. `attribution` records the result:
 | `code_mismatch` | A bill covers the area in the right period but proposed a different district |
 | `outside_window` | A bill covers the area but was enacted outside the period |
 | `unmatched` | No bill covers the area. These may be corrections to the map, not legislation |
-| `dpd_record` | Not measured: the planning department's own polygon for the bill, with its before and after district (2012 to March 2015) |
+| `dpd_record` | Not measured: the planning department's own polygon for the bill, with its before and after district. Used only for bills enacted from August 2012 to March 2015 that the map comparison did not find |
 | `dpd_outline` | Not measured: the planning department's outline of the bill's area, with no districts (2000 to 2011) |
 
 Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothing is guessed.
@@ -64,9 +72,10 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
   bill's own date is in `final_action`.
 - **Land that changed twice between copies shows as one change**, and land that changed and changed
   back does not show at all.
-- **No measured change before March 2015.** The City has a copy from just before the August 2012
-  zoning code and none between then and March 2015. The 2012 code renamed every district, so the
-  pre-2012 copy cannot be compared directly. Rows for 2000 to early 2015 are `dpd_layer` rows.
+- **No measured change before August 2012.** The 2012 code renamed every district, so earlier copies cannot be
+  compared directly. Rows for 2000 to 2011 are `dpd_layer` outlines. From August 2012 on, change is measured,
+  but the first two gaps are long: August 2012 to February 2013 (about 6 months) and February 2013 to March 2015
+  (about 25 months), so a bill's date inside the gap is its `final_action`, not the map's.
 - **`dpd_layer` rows overstate.** They are the area a bill covered, and some of that land may not
   have changed district. For bills before 2012 the layer holds one outline per bill and no
   districts; those outlines total far more land than was rezoned and should not be added to the
@@ -107,9 +116,9 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
   Overlays are not all modelled yet, so this is a cautious estimate.
 - **Not scored.** Special-purpose districts count as zero homes, and some districts the model has no rule for are
   `properties_not_scored`. Cells with fewer than 10 property rezonings have their homes figures left blank.
-- **Basis.** `measured_map_change` rows come from comparing City map copies (March 2015 onward).
-  `city_planning_polygons` rows (2012 to March 2015) come from the planning department's own polygons for each
-  bill, which are softer. Bills before 2012 have no capacity estimate: the districts were named differently.
+- **Basis.** `measured_map_change` rows come from comparing City map copies (August 2012 onward).
+  `city_planning_polygons` rows are the planning department's own polygons for the few bills (2012 to March 2015)
+  the comparison did not find, which are softer. Bills before 2012 have no capacity estimate: the districts were named differently.
 - **Today's lots and rules.** Lot sizes are today's, and the same current rules are applied before and after.
 
 ## Philadelphia2035 recommendations
@@ -137,8 +146,10 @@ remappings have no bill: many were proposed and never introduced. Built by
 
 - Against `zoning_remaps/`: the three bills whose pending flag has cleared all appear as changes and
   match the right bill. The eleven still flagged show no change, as they should.
-- Against the planning department's list: of its enacted base-district bills dated inside the
-  compared period, the share found as measured changes is in the findings note.
+- Against the planning department's list for August 2012 to March 2015: of its 66 enacted base-district bills
+  with before and after districts, the map comparison found 60 (91%). On those bills it measured 2,508 acres
+  against the department's 2,775 (90%). The six not found (87 acres) are kept as `dpd_record` rows. One
+  measured bill (120214-A, 27 acres) is not on the department's list.
 - Against the City's own pending flags: change areas that carried a pending-bill flag in the earlier
   copy are compared with the bill they matched (`flag_bill_before`, `flag_agrees`).
 

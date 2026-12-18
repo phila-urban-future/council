@@ -37,7 +37,8 @@ SQFT_PER_ACRE = 43560.0
 
 # (label, layer, nominal date). The City names copies by month only; we take the 15th.
 SNAPSHOTS = [
-    ("2012-08", "Zoning_PreAug2012", date(2012, 8, 15)),
+    ("2012-08", "zoning-base-philadelphia-2012-08", date(2012, 8, 21)),  # OpenDataPhilly historic maps; file dated 21 Aug 2012
+    ("2013-02", "PhiladelphiaZoning_BaseDistricts201302", date(2013, 2, 8)),  # PASDA copy via the Internet Archive
     ("2015-03", "Zoning_BaseDistricts_032015", date(2015, 3, 15)),
     ("2016-05", "Zoning_BaseDistricts_052016", date(2016, 5, 15)),
     ("2017-09", "zoning_basedistricts_092017", date(2017, 9, 15)),
@@ -290,7 +291,7 @@ def cmd_attribute(args):
 
 # ─── parcels, districts, committed tables ─────────────────────────────────────
 
-FIRST_NEW_CODE = pd.Timestamp("2015-03-15")
+FIRST_NEW_CODE = pd.Timestamp("2012-08-22")  # the reformed Zoning Code took effect
 
 
 def load_parcels(data: Path) -> gpd.GeoDataFrame:
@@ -328,14 +329,18 @@ def cmd_build(args):
     # Bills enacted before the first new-code copy: DPD's own polygons, not measured change.
     dpd = load_dpd(data)
     bills = load_bills().set_index("bill")
-    early = dpd[(dpd.remap_status == "Enacted") & (dpd.enacted >= "2000-01-01") & (dpd.enacted < FIRST_NEW_CODE)
+    # Before the 2012 code: DPD's outline per bill (not measured). From Aug 2012 to Mar 2015 the maps are compared
+    # directly; DPD's own polygons are kept only for bills the comparison did not find (flagged dpd_record).
+    early = dpd[(dpd.remap_status == "Enacted") & (dpd.enacted >= "2000-01-01") & (dpd.enacted < "2015-03-16")
                 & dpd.type_.str.contains("Base", na=False)].copy()
+    early["file_number"] = early.bill.map(lambda b: resolve(b, bills.index))
+    measured = set(ch.loc[ch.attribution == "matched", "file_number"])
+    early = early[(early.enacted < FIRST_NEW_CODE) | ~early.file_number.isin(measured)]
     pre = early.exist == "PRE2012"  # before the 2012 code DPD records only the bill's outline
     early = early[pre | (early.exist != early.prop)]
     pre = early.exist == "PRE2012"
     early = early.rename(columns={"exist": "old_code", "prop": "new_code"})
     early.loc[pre, ["old_code", "new_code"]] = ""
-    early["file_number"] = early.bill.map(lambda b: resolve(b, bills.index))
     early["work_kind"] = early.file_number.map(lambda f: bills.work_kind.get(f, "") if f else "")
     early["interval"] = "dpd_pre2015"
     early["date_before"] = ""
