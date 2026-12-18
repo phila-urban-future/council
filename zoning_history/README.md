@@ -16,7 +16,7 @@ pending since September 2026.
 | `changes.csv` | One row per change area: old district, new district, acres, parcels, the bill it is matched to |
 | `bills.csv` | One row per bill: change areas, acres, parcels, sponsor, Council session |
 | `intervals.csv` | One row per pair of map copies compared: dates, change areas, acres, slivers dropped |
-| `council_aggregates.csv` | For council profiles: per member, per session and per member and session: bills, acres, properties rezoned, how many went up or down in allowed capacity, and net homes allowed on lots under 50,000 sq ft |
+| `council_aggregates.csv` | For council profiles: per member, per session and per member and session: bills, acres, properties rezoned, how many went up or down in allowed capacity, and net homes allowed on lots under one acre |
 | `plan2035_outcomes.csv` | Philadelphia2035 recommended zoning against today's map: acres adopted as recommended, changed to something else, or not changed, per plan |
 | `plan2035_detail.csv` | The same by district: zoning before the plan, recommended, and now |
 | `remap_reasons.csv` | The planning department's stated reason for each remapping it tracked: where it came from and whether it was Corrective, Advance or Mixed |
@@ -83,18 +83,21 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
 
 ## Homes allowed (`council_aggregates.csv`): read this before using it
 
-**Net homes allowed counts only lots under 50,000 square feet.** Acres and the property counts include every lot.
-`lots_50k_plus_excluded` says how many larger lots were left out of each row's homes figures.
+**Net homes allowed counts only lots under one acre (43,560 square feet).** Acres and the property counts include every lot.
+`lots_1_acre_plus_excluded` says how many larger lots were left out of each row's homes figures.
 
 - **What it is.** For each property rezoned by a bill, a zoning-capacity model of the Philadelphia Zoning Code
   estimates the homes allowed by right before and after (lot area, density, floor-area ratio, height, and the
   Code's bonuses), using the City's own district rules. A property is upzoned if that number rose, downzoned if it
   fell. It is **zoning capacity on paper, not a forecast** of homes built, and it ignores what stands on the lot.
-- **Why lots under 50,000 sq ft.** About 830 of 116,000 rezoned lots are 50,000 sq ft or larger, mostly former
+- **Why lots under one acre.** About 960 of 116,000 rezoned lots are an acre or larger, mostly former
   industrial sites rezoned to mixed use. The model counts hundreds or thousands of homes on each, so they
-  swamp everything else: with them in, the citywide net is about +51,000; without them it is about −57,000. The
+  swamp everything else: with them in, the citywide net is about +51,000; without them it is about −66,000. The
   result depends on where the line is drawn (lots under 20,000 sq ft net about −109,000; under 100,000, about
-  −6,000), so large sites are best reported one by one, not summed. 50,000 sq ft is a judgement call.
+  −6,000), so large sites are best reported one by one, not summed. One acre is a judgement call.
+- **After the 2012 Zoning Code only.** Every bill in `council_aggregates.csv` was enacted on or after 22 August 2012,
+  when the reformed Zoning Code took effect. Earlier bills appear in `bills.csv` as outlines only and are not scored
+  or compared with later ones; how much the reform changed things is a separate question not addressed here.
 - **Bills that undo each other.** About 1,000 properties were rezoned and later restored (for example
   8800 Tinicum Blvd in 2024 and 2025). Each bill is credited with its own gains and losses, so a member's
   added and removed homes can both be inflated by a round trip; the net is not.
