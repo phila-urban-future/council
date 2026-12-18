@@ -260,15 +260,38 @@ def cmd_attribute(args):
         good = c[c.in_window & c.code_ok]
         win = c[c.in_window]
         flagged = [b for b in str(row.pending_bill_before or "").split(";") if b]
+        also = ""
+        area = float(row.area_sqft)
+
+        def covers(frame):  # share of this change area lying inside each candidate bill's polygons
+            return frame.groupby("bill").ov.sum() / area
+
         if good.bill.nunique() == 1:
             status, bill = "matched", good.bill.iloc[0]
         elif good.bill.nunique() > 1:
             g2 = good.groupby("bill").ov.sum().sort_values(ascending=False)
-            status, bill = "ambiguous", ";".join(g2.index)
+            if (g2 / area >= 0.6).all():
+                # twin bills drawn over the same land: credited to the larger, the other named in also_bills
+                status, bill, also = "matched_joint", g2.index[0], ";".join(g2.index[1:])
+            elif len({bills.prime_sponsor.get(resolve(x, bills.index), x) for x in g2.index}) == 1:
+                # different bills, same sponsor: the member's total is right either way; credited to the larger overlap
+                status, bill, also = "matched_joint", g2.index[0], ";".join(g2.index[1:])
+            else:
+                status, bill = "ambiguous", ";".join(g2.index)
+        elif win.bill.nunique() == 1 and covers(win).iloc[0] >= 0.8:
+            # the one bill enacted in this window covers the land, but the map shows a different district
+            status, bill = "matched_other_district", win.bill.iloc[0]
         elif win.bill.nunique() >= 1:
             status, bill = "code_mismatch", ";".join(sorted(win.bill.unique()))
         elif len(c):
             status, bill = "outside_window", ";".join(sorted(c.bill.unique()))
+            ok = c[c.code_ok]
+            if ok.bill.nunique() == 1 and covers(ok).iloc[0] >= 0.8:
+                en, b0, a0 = ok.enacted.iloc[0], pd.Timestamp(row.date_before), pd.Timestamp(row.date_after)
+                if b0 - pd.Timedelta(days=3 * 365) <= en < b0 - WINDOW_BEFORE:
+                    status, bill = "matched_late", ok.bill.iloc[0]  # City redrew its map after the usual lag
+                elif a0 + WINDOW_AFTER < en <= a0 + pd.Timedelta(days=365):
+                    status, bill = "matched_early", ok.bill.iloc[0]  # map edited before the bill's recorded date
         else:
             status, bill = "unmatched", ""
         top = (good if len(good) else c).sort_values("ov", ascending=False)
@@ -276,15 +299,16 @@ def cmd_attribute(args):
                     "origination": top.origination.iloc[0] if len(top) else "",
                     "remap_name": top.remap_name.iloc[0] if len(top) else "",
                     "flag_bill_before": ";".join(flagged),
+                    "also_bills": also,
                     "flag_agrees": (bill in flagged) if flagged and status == "matched" else ""})
     att = pd.DataFrame(out)
     res = ch.drop(columns="geometry").merge(att, on="change_id")
-    res["file_number"] = [resolve(b, bills.index) if s == "matched" else "" for b, s in zip(res.bill, res.attribution)]
+    res["file_number"] = [resolve(b, bills.index) if s.startswith("matched") else "" for b, s in zip(res.bill, res.attribution)]
     res["work_kind"] = res.file_number.map(lambda f: bills.work_kind.get(f, "") if f else "")
     res.to_csv(work / "attribution.csv", index=False)
     s = res.groupby("attribution").agg(n=("change_id", "size"), acres=("area_sqft", lambda x: x.sum() / SQFT_PER_ACRE))
     print(s.round(1))
-    m = res[res.attribution == "matched"]
+    m = res[res.attribution.str.startswith("matched")]
     print("matched bills with no record:", sorted(set(m.loc[m.file_number == "", "bill"])))
     print("work_kind of matched acres:", (m.groupby("work_kind").area_sqft.sum() / SQFT_PER_ACRE).round(1).to_dict())
 
@@ -323,7 +347,7 @@ def cmd_build(args):
     ch = gpd.read_file(work / "change_areas_raw.geojson").to_crs(CRS_FT)
     att = pd.read_csv(work / "attribution.csv", dtype=str)
     ch = ch.merge(att[["change_id", "attribution", "bill", "file_number", "work_kind", "origination",
-                       "remap_name", "flag_bill_before", "flag_agrees"]], on="change_id")
+                       "remap_name", "also_bills", "flag_bill_before", "flag_agrees"]], on="change_id")
     ch["source"] = "snapshot_diff"
 
     # Bills enacted before the first new-code copy: DPD's own polygons, not measured change.
@@ -334,7 +358,7 @@ def cmd_build(args):
     early = dpd[(dpd.remap_status == "Enacted") & (dpd.enacted >= "2000-01-01") & (dpd.enacted < "2015-03-16")
                 & dpd.type_.str.contains("Base", na=False)].copy()
     early["file_number"] = early.bill.map(lambda b: resolve(b, bills.index))
-    measured = set(ch.loc[ch.attribution == "matched", "file_number"])
+    measured = set(ch.loc[ch.attribution.str.startswith("matched"), "file_number"])
     early = early[(early.enacted < FIRST_NEW_CODE) | ~early.file_number.isin(measured)]
     pre = early.exist == "PRE2012"  # before the 2012 code DPD records only the bill's outline
     early = early[pre | (early.exist != early.prop)]
@@ -349,7 +373,7 @@ def cmd_build(args):
     early["source"] = "dpd_layer"
     early["area_sqft"] = early.area.round(1)
     early["change_id"] = [f"dpd-{b}-{i:03d}" for i, b in zip(early.groupby("bill").cumcount() + 1, early.bill)]
-    for c in ["pending_bill_before", "flag_bill_before", "flag_agrees"]:
+    for c in ["pending_bill_before", "flag_bill_before", "flag_agrees", "also_bills"]:
         early[c] = ""
     early = early[["interval", "date_before", "date_after", "old_code", "new_code", "pending_bill_before",
                    "area_sqft", "change_id", "attribution", "bill", "file_number", "work_kind", "origination",
@@ -380,7 +404,7 @@ def cmd_build(args):
 
     cols = ["change_id", "source", "interval", "date_before", "date_after", "old_code", "new_code", "acres",
             "area_sqft", "parcels", "attribution", "file_number", "bill", "work_kind", "session", "prime_sponsor",
-            "origination", "remap_name", "flag_bill_before", "flag_agrees", "planning_district",
+            "origination", "remap_name", "also_bills", "flag_bill_before", "flag_agrees", "planning_district",
             "council_district_2016", "council_district_2024", "lon", "lat"]
     t = allc[cols].copy()
     t["final_action"] = allc.final_action.dt.date.astype(str).replace("NaT", "")

@@ -15,6 +15,7 @@ pending since September 2026.
 |---|---|
 | `changes.csv` | One row per change area: old district, new district, acres, parcels, the bill it is matched to |
 | `bills.csv` | One row per bill: change areas, acres, parcels, sponsor, Council session |
+| `bills_since_2020_status.csv` | Every passed zoning-map bill since January 2020 (the last two Council terms): whether and how it shows on the City's map, acres, properties, and a plain note where it does not (not yet redrawn, not a map change, no change found) |
 | `intervals.csv` | One row per pair of map copies compared: dates, change areas, acres, slivers dropped |
 | `council_aggregates.csv` | For council profiles: per member, per session and per member and session: bills, acres, properties rezoned, how many went up or down in allowed capacity, and net homes allowed on lots under one acre |
 | `plan2035_outcomes.csv` | Philadelphia2035 recommended zoning against today's map: acres adopted as recommended, changed to something else, or not changed, per plan |
@@ -57,8 +58,11 @@ the new district. `attribution` records the result:
 | Value | Meaning |
 |---|---|
 | `matched` | Exactly one bill fits |
-| `ambiguous` | More than one bill fits; all are listed in `bill`, none is credited |
-| `code_mismatch` | A bill covers the area in the right period but proposed a different district |
+| `matched_joint` | Two bills cover the same land (twin bills, or the same sponsor's overlapping bills). Credited to the one covering more of it; the other is in `also_bills` |
+| `matched_other_district` | The one bill enacted in the period covers the land, but the map shows a different district than the bill proposed (for example 210204, proposed ICMX, map shows I-2). Counted for the bill, scored on the district the map shows |
+| `matched_late` / `matched_early` | The bill's district matches, but the City redrew its map after the usual lag (up to 3 years), or edited it before the bill's recorded date |
+| `ambiguous` | More than one unrelated bill fits; all are listed in `bill`, none is credited |
+| `code_mismatch` | A bill covers part of the area in the right period but proposed a different district |
 | `outside_window` | A bill covers the area but was enacted outside the period |
 | `unmatched` | No bill covers the area. These may be corrections to the map, not legislation |
 | `dpd_record` | Not measured: the planning department's own polygon for the bill, with its before and after district. Used only for bills enacted from August 2012 to March 2015 that the map comparison did not find |
@@ -123,6 +127,20 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
   `city_planning_polygons` rows are the planning department's own polygons for the few bills (2012 to March 2015)
   the comparison did not find, which are softer. Bills before 2012 have no capacity estimate: the districts were named differently.
 - **Today's lots and rules.** Lot sizes are today's, and the same current rules are applied before and after.
+
+## The last two Council terms (2020 to today)
+
+`bills_since_2020_status.csv` accounts for all 130 zoning-map bills passed since 6 January 2020. 116 show change on the
+City's map. Eight are flagged as pending on the City's live map and carry their old district until the City applies
+the change (all passed 12 November 2026 or recently, plus 260238). Four are not map changes (text amendments or a
+"return the bill" resolution). Three have no change to find (a 4.6-acre special-purpose area the City mapped where
+there was no district before, a bill that corrects measurements, and a 0.1-acre change the map already showed).
+Spot-checks of nine bills against the City's live map, and seven against the streets named in the bill titles, agree.
+Properties are scored on the rezoned piece of the lot where a lot is only partly rezoned (2% of rezoned lots).
+**Not scored:** CMX-1 has no capacity rule in the model, so 3% of rezonings since 2020 (mainly bills 220776, 240499 and
+210808) have no homes figure and count as `properties_not_scored`. **Round trips:** `round_trip_properties` counts
+rezonings of properties that a later bill returned to their original district (for example 200713 and 210863), which
+inflates both gross up and down counts for the members involved; the net is not affected.
 
 ## Philadelphia2035 recommendations
 
