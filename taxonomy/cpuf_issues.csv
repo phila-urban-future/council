@@ -1,0 +1,10 @@
+issue_id,group,name
+zoning_supply,housing,Zoning & housing supply
+affordable_housing,housing,Affordable & subsidized housing
+landlord_tenant,housing,Landlord & tenant
+homelessness,housing,Homelessness
+vacant_blight,housing,Vacant property & blight
+property_tax,housing,Property taxes
+transit,transportation,Transit
+street_safety,transportation,"Street safety, walking & biking"
+roads_highways,transportation,Roads & highways

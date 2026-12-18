@@ -43,6 +43,8 @@ jobs:
           python-version: "3.12"
       - run: pip install numpy
       - run: python scripts/build_csv.py && python analysis/divided.py --out build/votes
+      # CPUF issues for every bill, including ones the harvest added since the file was committed: the alert feeds read it.
+      - run: python taxonomy/build_cpuf_issues.py
       # Every pair of current members against a chance model that holds each member's own
       # volume fixed (co-sponsorship adjusted for how freely each member signs).
       - run: python analysis/nullmodel.py --csv build/votes/pair_signals.csv

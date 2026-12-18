@@ -1,0 +1,19 @@
+topic,issue,skip_kinds,note
+Zoning map changes,zoning_supply,,Rezonings
+Zoning code text,zoning_supply,,
+Overlay districts,zoning_supply,,
+Parking requirements (zoning),zoning_supply,,
+Transit-oriented development,zoning_supply;transit,,
+Affordable housing & inclusionary,affordable_housing,,
+Housing authority & public housing,affordable_housing,,
+"Home repair, preservation & homeownership",affordable_housing,,
+"Landlord, tenant & rental housing",landlord_tenant,,
+Homelessness & supportive housing,homelessness,,
+Land Bank & vacant property,vacant_blight,other_resolution;land_disposition,Routine Land Bank and parcel approvals left out
+Redevelopment Authority & urban renewal,vacant_blight,other_resolution;land_disposition,Routine approvals left out
+"Real estate tax, assessment & abatement",property_tax,,
+Transit & SEPTA,transit,,
+"Bicycles, bike lanes & pedestrians",street_safety,,
+"Speed & safety cameras, Vision Zero",street_safety,,
+"Street paving, maintenance & naming",roads_highways,other_resolution,Street-naming resolutions left out
+Telecommunications & broadband,broadband,,Flag
