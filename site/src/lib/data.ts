@@ -226,15 +226,16 @@ export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?
 // act (taxonomy/bill_acts.csv, the same `work_kind` on each record), the subject area, and a few title
 // patterns for district business the kind of act doesn't separate out. Communications come from the
 // administration, not members, and are left out.
-export type OutputGroup = "policy" | "routine" | "hearing" | "ceremonial";
-// Colors checked for color-blind separation (OKLab ΔE ≥ 8 under protan and deutan, every pair); dark labels go on the light sage.
+export type OutputGroup = "policy" | "zoning" | "routine" | "hearing" | "ceremonial";
+// Colors checked for color-blind separation (OKLab ΔE ≥ 8 under protan and deutan, every pair); dark labels go on the light sage. Zoning's soil brown was added the same way (worst pair ΔE 10.2 deutan, 16.6 normal vision).
 export const OUTPUT_GROUPS: [OutputGroup, string, string, string][] = [
   ["policy", "Policy bills", "Changes to the Code or Charter, budgets, taxes and other ordinances that set policy", "#8A2860"],
-  ["routine", "Routine & district business", "Zoning map changes, land sales, sidewalk cafés and other encroachments, parking and traffic rules for a block, contracts, appointments", "#D77A32"],
+  ["zoning", "Zoning map changes", "Ordinances that change the zoning of land on the City's zoning map, from a single lot to a whole neighborhood remapping", "#7A5C2E"],
+  ["routine", "Routine & district business", "Land sales, sidewalk cafés and other encroachments, parking and traffic rules for a block, contracts, appointments", "#D77A32"],
   ["hearing", "Hearings & positions", "Resolutions that call a hearing, urge action or state Council's position", "#91CFA7"],
   ["ceremonial", "Ceremonial", "Resolutions that honor or recognize someone, and honorary street names", "#3D6FA8"],
 ];
-const ROUTINE_KINDS = new Set(["zoning_map", "land_disposition", "contract", "appointment"]);
+const ROUTINE_KINDS = new Set(["land_disposition", "contract", "appointment"]);
 const POLICY_KINDS = new Set(["code_amendment", "charter_amendment", "fiscal", "other_substantive"]);
 // Ordinances and resolutions that apply settled rules to one place: an encroachment, a block's parking
 // or traffic, a city purchase, a lot sold through the Land Bank or Redevelopment Authority, a sidewalk café.
@@ -265,6 +266,7 @@ export function outputGroup(b: Bill): OutputGroup | null {
   const k = b.work_kind, t = (b.title ?? "").replace(/\s+/g, " ").trim();
   if (k === "communication") return null;
   if (k === "ceremonial" || areaOf(b) === "ceremonial" || CEREMONIAL_TITLE.test(t)) return "ceremonial";
+  if (k === "zoning_map") return "zoning";
   if (ROUTINE_KINDS.has(k) || ROUTINE_TITLE.test(t) || (b.type === "Resolution" && ROUTINE_RESOLUTION.test(t))) return "routine";
   if (POLICY_KINDS.has(k) || CHARTER_QUESTION.test(t)) return "policy";
   return "hearing";

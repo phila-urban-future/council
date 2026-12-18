@@ -8,10 +8,10 @@ import PeriodPicker from "../../components/PeriodPicker.astro";
 import { statsData } from "../../lib/stats";
 import { OUTPUT_GROUPS } from "../../lib/data";
 ---
-<Layout title="What members file, side by side" description="Each Philadelphia City Council member's prime-sponsored bills and resolutions, split into policy bills, routine district business, hearings and ceremonial resolutions, the subjects their bills cover, and which passed, by year or Council term.">
+<Layout title="What members file, side by side" description="Each Philadelphia City Council member's prime-sponsored bills and resolutions, split into policy bills, zoning map changes, routine district business, hearings and ceremonial resolutions, the subjects their bills cover, and which passed, by year or Council term.">
   <h1>What members file, side by side</h1>
   <StatsNav active="members" />
-  <p class="how">Every item a member introduced as prime sponsor, sorted into four groups. A high count can mean a lot of lawmaking, or a lot of sidewalk cafés and birthday resolutions; this page tells them apart. Groups are set by rules, from the kind of act and the title; see <a href="#how">how items are grouped</a>. Click a name for the member&rsquo;s page.</p>
+  <p class="how">Every item a member introduced as prime sponsor, sorted into five groups. A high count can mean a lot of lawmaking, a lot of rezoning, or a lot of sidewalk cafés and birthday resolutions; this page tells them apart. Zoning map changes get their own group because they are a large part of what district members do. Groups are set by rules, from the kind of act and the title; see <a href="#how">how items are grouped</a>. Click a name for the member&rsquo;s page.</p>
 
   <PeriodPicker initial="term">
     <label>Sort by

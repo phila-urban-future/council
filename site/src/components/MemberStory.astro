@@ -1,8 +1,8 @@
 ---
 // One member's prime-sponsored items for one period, told in four scroll steps: everything they introduced; split into
-// the four groups; grayed where the item binds no one, reaches only one site, or was sent by the Mayor; then the
-// policy bills left over, regrouped by subject. A "Download card" button makes a one-image summary of the period.
-import { OUTPUT_GROUPS, areaName, areaOf, asOf, filedYear, forMayor, getStore, oneSite, outGroup, outputGroup, termOfYear, titleParts } from "../lib/data";
+// the five groups; grayed where the item binds no one, reaches only one site, or was sent by the Mayor; then the
+// policy bills and zoning map changes left over, regrouped by subject. A "Download card" button makes a one-image summary of the period.
+import { OUTPUT_GROUPS, shortTitle, areaName, areaOf, asOf, filedYear, forMayor, getStore, oneSite, outGroup, outputGroup, termOfYear, titleParts } from "../lib/data";
 
 interface Props { member: string }
 const { member } = Astro.props;
@@ -16,11 +16,20 @@ const rows = items.flatMap((b) => {
   const g = outputGroup(b);
   if (!g) return [];
   const gi = G.indexOf(g);
-  const why = gi >= 2 ? 1 : gi === 1 ? 2 : forMayor(b) ? 4 : oneSite(b) ? 3 : 0;
+  // Zoning map changes are never grayed: rezoning is a large part of a district member's work.
+  const zoning = g === "zoning";
+  const why = gi >= 3 ? 1 : gi === 2 ? 2 : zoning ? 0 : forMayor(b) ? 4 : oneSite(b) ? 3 : 0;
   const o = { pending: 0, passed: 1, died: 2 }[outGroup(b.outcome)];
-  const [label, what] = why ? [null, ""] : titleParts(b.title);
-  return [[filedYear(b), gi, why, o, b.file_number, label, what, why ? "" : areaName(areaOf(b)) || "Other / unclassified"]];
+  const [label, what] = why ? [null, ""] : zoning ? ["Rezoning", rezoned(b.title)] : titleParts(b.title);
+  return [[filedYear(b), gi, why, o, b.file_number, label, what, why ? "" : zoning ? "Zoning map changes" : areaName(areaOf(b)) || "Other / unclassified"]];
 }).sort((a, b) => (b[0] as number) - (a[0] as number));
+// "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an
+// area bounded by A, B, C and D" says where; keep that part.
+function rezoned(t?: string) {
+  const s = (t ?? "").replace(/\s+/g, " ").trim().replace(/\.$/, "");
+  const m = /\b(?:within |located )?(?:an |the )?area bounded by (.+)$/i.exec(s) ?? /\b(?:at|located at) (.+)$/i.exec(s);
+  return m ? shortTitle(`the area bounded by ${m[1]}`.replace(/^the area bounded by (\d)/, "$1"), 90) : shortTitle(s, 90);
+}
 const terms = [...new Set(rows.map((r) => termOfYear(r[0] as number)))].sort().reverse();
 const name = getStore().members.get(member)?.full_name ?? member;
 const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(([, label, , color]) => [label, color]) };
@@ -49,11 +58,12 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
         <div class="step" data-n="3"><p id="s3"></p><ul class="story__why" id="s3w"></ul></div>
         <div class="step" data-n="4"><p id="s4"></p><ul class="story__key">
           <li><i style="background:#8A2860"></i>Passed Council</li><li><i style="background:#D4A9C1"></i>Pending</li><li><i style="background:#B9B3B6"></i>Died</li>
+          <li><i style="background:#7A5C2E"></i><i style="background:#CDBB9E"></i>Zoning map changes: passed, pending</li>
         </ul></div>
       </div>
     </div>
     <div class="story__list" id="story-list"></div>
-    <p class="small muted">Gray marks a fact about each item, not a judgment of it: whether it binds anyone, whether it reaches beyond one site, and whether the Mayor sent it. Ceremonial items and Hearings &amp; positions are resolutions that bind no one. Routine &amp; district business applies settled rules to one place or person. A policy bill counts as one site when its title limits it to a single property, block, street segment or campus. A bill counts as introduced for the administration when the Mayor's transmittal letter for it is in the record, or it is one of the yearly budget, capital and bond ordinances; Council Presidents introduce most of these. <a href={`${base}/stats/members/`}>How items are grouped →</a></p>
+    <p class="small muted">Gray marks a fact about each item, not a judgment of it: whether it binds anyone, whether it reaches beyond one site, and whether the Mayor sent it. Ceremonial items and Hearings &amp; positions are resolutions that bind no one. Routine &amp; district business applies settled rules to one place or person. Zoning map changes are never grayed: rezoning is a large part of what district members do, whether it covers one lot or a neighborhood. A policy bill counts as one site when its title limits it to a single property, block, street segment or campus. A bill counts as introduced for the administration when the Mayor's transmittal letter for it is in the record, or it is one of the yearly budget, capital and bond ordinances; Council Presidents introduce most of these. <a href={`${base}/stats/members/`}>How items are grouped →</a></p>
     <script type="application/json" id="story-data" set:html={JSON.stringify(data)} />
   </section>
 )}
@@ -104,7 +114,7 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
 
       const by = D.groups.map((_: any, g: number) => rows.filter((r: any[]) => r[1] === g).length);
       const why = [1, 2, 3, 4].map((w) => rows.filter((r: any[]) => r[2] === w).length);
-      const kept = rows.filter((r: any[]) => !r[2]);
+      const kept = rows.filter((r: any[]) => !r[2]), keptP = kept.filter((r: any[]) => r[1] === 0), keptZ = kept.filter((r: any[]) => r[1] === 1);
       $("s1").textContent = `${pl(N, "item", "items")} introduced as prime sponsor ${label}. Each square is one.`;
       $("s2").textContent = "Split by what kind of item it is:";
       $("s2k").innerHTML = D.groups.map(([l, c]: string[], g: number) => `<li><i style="background:${c}"></i>${esc(l)}: <b>${n(by[g])}</b></li>`).join("");
@@ -115,9 +125,11 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
         [why[2], "is a policy bill", "are policy bills", " that reach only one site"],
         [why[3], "is a policy bill", "are policy bills", " the Mayor sent, introduced for the administration"],
       ].filter(([c]) => c).map(([c, one, many, rest]) => `<li><b>${n(c as number)}</b> ${c === 1 ? one : many}${(c === 1 ? (rest as string).replace("reach ", "reaches ") : rest)}</li>`).join("");
+      const passed = (rs: any[]) => n(rs.filter((r: any[]) => r[3] === 1).length);
       $("s4").textContent = kept.length
-        ? `That leaves ${pl(kept.length, "policy bill", "policy bills")} of their own that reach beyond one site, here by subject. ${n(kept.filter((r: any[]) => r[3] === 1).length)} passed Council.`
-        : "That leaves no policy bills of their own that reach beyond one site.";
+        ? `That leaves ${pl(keptP.length, "policy bill", "policy bills")} of their own that reach beyond one site (${passed(keptP)} passed Council)` +
+          (keptZ.length ? ` and ${pl(keptZ.length, "zoning map change", "zoning map changes")} (${passed(keptZ)} passed)` : "") + ", here by subject."
+        : "That leaves no policy bills of their own that reach beyond one site, and no zoning map changes.";
       const li = (r: any[]) => `<li><a href="${D.base}/bills/${r[4]}/">${r[5] ? `<b>${esc(r[5])}</b>` : ""}${r[5] && r[6] ? ": " : ""}${r[6] ? esc(r[6]) : r[5] ? "" : `Bill ${r[4]}, title not posted yet`}</a> <span class="out o${r[3]}">${OUT[r[3]]}</span></li>`;
       $("story-list").innerHTML = bySubject(kept).map(([a, rs]) => `<h3>${esc(a)} <span class="muted">${rs.length}</span></h3><ul>${rs.slice(0, 3).map(li).join("")}</ul>` +
         (rs.length > 3 ? `<details><summary>${rs.length - 3} more</summary><ul>${rs.slice(3).map(li).join("")}</ul></details>` : "")).join("");
@@ -147,7 +159,7 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
       await document.fonts.ready;
       const p = sel.value;
       const rows = inPeriod(p);
-      const kept = rows.filter((r: any[]) => !r[2]);
+      const kept = rows.filter((r: any[]) => !r[2] && r[1] === 0), zoning = rows.filter((r: any[]) => r[1] === 1);
       const by = D.groups.map((_: any, g: number) => rows.filter((r: any[]) => r[1] === g).length);
       const subj = bySubject(kept).slice(0, 4).map(([a, rs]) => [a, rs.length] as [string, number]);
       const W = 1080, H = 1350, M = 80, HEAD = '"Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif', BODY = '"Inter", system-ui, sans-serif';
@@ -162,7 +174,7 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
       x.fillStyle = "#000"; font(800, 76, HEAD);
       x.fillText(D.name, M, 200, W - 2 * M);
 
-      // Everything introduced, and the four-way split.
+      // Everything introduced, and the split by group.
       let y = 330;
       font(800, 120, HEAD); x.fillText(n(rows.length), M, y);
       const nw = x.measureText(n(rows.length)).width;
@@ -181,7 +193,7 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
       });
 
       // What is left after graying.
-      y += 170;
+      y += 66 + Math.ceil(D.groups.length / 2) * 52;
       x.fillStyle = "#E6E1E4"; x.fillRect(M, y - 60, bw, 2);
       x.fillStyle = "#8A2860"; font(800, 120, HEAD); x.fillText(n(kept.length), M, y + 70);
       const kw = x.measureText(n(kept.length)).width;
@@ -192,6 +204,7 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
       const oc = [[1, "passed Council"], [0, "pending"], [2, "died"]].map(([o, l]) => [kept.filter((r: any[]) => r[3] === o).length, l] as [number, string]);
       x.fillText(oc.filter(([cnt], i) => cnt || i === 0).map(([cnt, l]) => `${n(cnt)} ${l}`).join(" · "), M, y);
       const fm = rows.filter((r: any[]) => r[2] === 4).length;
+      if (zoning.length) { y += 44; x.fillText(`Plus ${pl(zoning.length, "zoning map change", "zoning map changes")}, ${n(zoning.filter((r: any[]) => r[3] === 1).length)} passed`, M, y); }
       if (fm) { y += 44; x.fillText(`Plus ${n(fm)} ${fm === 1 ? "bill" : "bills"} introduced for the Mayor`, M, y); }
 
       // Top subjects among them.
@@ -261,13 +274,16 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
   .story :global(text.sl) { font-size: 11px; fill: #000; opacity: 0; transition: opacity .4s; }
   .story[data-step="4"] :global(text.sl) { opacity: 1; }
   .story:not([data-step="1"]) :global(rect.g0) { fill: #8A2860; }
-  .story:not([data-step="1"]) :global(rect.g1) { fill: #D77A32; }
-  .story:not([data-step="1"]) :global(rect.g2) { fill: #91CFA7; }
-  .story:not([data-step="1"]) :global(rect.g3) { fill: #3D6FA8; }
+  .story:not([data-step="1"]) :global(rect.g1) { fill: #7A5C2E; }
+  .story:not([data-step="1"]) :global(rect.g2) { fill: #D77A32; }
+  .story:not([data-step="1"]) :global(rect.g3) { fill: #91CFA7; }
+  .story:not([data-step="1"]) :global(rect.g4) { fill: #3D6FA8; }
   .story[data-step="3"] :global(rect.u), .story[data-step="4"] :global(rect.u) { fill: #E6E1E4; }
   .story[data-step="4"] :global(rect.u) { opacity: 0; }
   .story[data-step="4"] :global(rect.g0.o0) { fill: #D4A9C1; }
   .story[data-step="4"] :global(rect.g0.o2) { fill: #B9B3B6; }
+  .story[data-step="4"] :global(rect.g1.o0) { fill: #CDBB9E; }
+  .story[data-step="4"] :global(rect.g1.o2) { fill: #B9B3B6; }
   @media (max-width: 760px) {
     .story__body { grid-template-columns: 1fr; gap: 0; }
     .story__fig { top: 3.5rem; background: #fff; padding: .5rem 0; z-index: 1; }
