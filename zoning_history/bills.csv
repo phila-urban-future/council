@@ -1,0 +1,529 @@
+file_number,final_action,session,prime_sponsor,work_kind,source,origination,remap_name,change_areas,acres,parcels,intervals,planning_districts
+000062,,,Miller,zoning_map,dpd_layer,Pre2012,"Carpenter lane, Greene street, Westview avenue and Sherman road",1,5.1,26,dpd_pre2015,Upper Northwest
+070955-AA,,,O'Neill,zoning_map,dpd_layer,Pre2012,,1,133.43,80,dpd_pre2015,Central Northeast
+180003,,,Clarke,zoning_map,snapshot_diff,DistrictPlan,East Poplar,24,24.19,282,2017-09..2018-07,Central;Lower North
+100555,,,Clarke,zoning_map,dpd_layer,Pre2012,"Broad Street, Cecil B. Moore Avenue, Park Avenue, Oxford Street",1,2.48,3,dpd_pre2015,Lower North
+110185,,,DiCicco,zoning_map,dpd_layer,Pre2012,"Richmond Street, Cumberland Street, Beach Street, Schirra Drive",1,10.87,4,dpd_pre2015,River Wards
+110302,,,Miller,zoning_map,dpd_layer,Pre2012,"Northwestern Avenue, Meadowbrook Avenue, Stenton Avenue, Hillcrest Avenue, Germantown Avenue, Bells Mill Road, Wissahickon Turnpike",1,239.69,30,dpd_pre2015,Upper Northwest
+110312,,,Clarke,zoning_map,dpd_layer,Pre2012,West Poplar North,1,123.03,495,dpd_pre2015,Central
+110381,,,Quiñones Sánchez,zoning_map,dpd_layer,Pre2012,"Fifth Street, Master Street, Sixth Street, Jefferson Street",1,4.33,1,dpd_pre2015,Lower North
+110382,,,Jones,zoning_map,dpd_layer,Pre2012,"Dupont Street, Lawnton Street, Green Lane, Ridge Avenue",1,3.93,38,dpd_pre2015,Lower Northwest
+110719,,,DiCicco,zoning_map,dpd_layer,Pre2012,"North Delaware Avenue, the centerline of former Shackamaxon Street, the Pierhead Line of the Delaware River, a line approximately parallel to the former Shackamaxon Street",1,27.96,1,dpd_pre2015,Central
+120386,,,Blackwell,zoning_map,dpd_layer,DistrictPlan,Conestoga Rec Center,2,2.09,2,dpd_pre2015,West Park
+130007,,,Johnson,zoning_map,dpd_layer,Unknown,"Philadelphia County Border, the Delaware Expressway, 86th Street, Bartram Avenue, 84th Street, Mario Lanza Boulevard, Island Avenue, Penrose Avenue, Delaware Expressway, the Schuylkill River and the Delaware River",11,943.14,19,dpd_pre2015,Lower Southwest
+130305,,,Johnson,zoning_map,dpd_layer,Unknown,"Broad Street, Morris Street, 15th Street, and Castle Avenue",1,1.57,1,dpd_pre2015,South
+180173,,,Henon,zoning_map,snapshot_diff,DistrictPlan,Frankford Ave Holmesburg NDEL,16,7.03,25,2017-09..2018-07,North Delaware
+180172,,,Henon,zoning_map,snapshot_diff,DistrictPlan,Holmesburg NDEL,10,9.49,36,2017-09..2018-07,North Delaware
+180099,,,Clarke,zoning_map,snapshot_diff,OtherPlan,27th and Thompson Residential,3,1.73,35,2017-09..2018-07,Lower North
+060762,,,O'Neill,zoning_map,dpd_layer,Pre2012,"Tomlinson Road extended, a Railroad Right-of-Way, Bennett Road extended to a Railroad Right-of-Way, and Roosevelt Boulevard",1,63.39,46,dpd_pre2015,Upper Far Northeast
+020591,,,Nutter,zoning_map,dpd_layer,Pre2012,"City avenue, Fifty-second street, Overbrook avenue and Fifty-fourth street",1,16.35,71,dpd_pre2015,West Park
+170803,,,Squilla,zoning_map,snapshot_diff,DistrictPlan,Olde Richmond,70,31.04,429,2017-09..2018-07,River Wards
+000110,2000-04-27,2000-2003,O'Neill,zoning_map,dpd_layer,Pre2012,Knights Road (2000),1,756.08,4098,dpd_pre2015,Lower Far Northeast
+000544,2000-11-16,2000-2003,Nutter,zoning_map,dpd_layer,Pre2012,"Lancaster avenue, Fifty-sixth street, Haddington street and Fifty-seventh street",1,10.01,63,dpd_pre2015,West
+000728,2000-12-20,2000-2003,Verna,zoning_map,dpd_layer,Pre2012,"Packer avenue, Tenth street, Pattison avenue, Eleventh street, the Delaware Expressway and Lawrence street",1,227.6,19,dpd_pre2015,Lower South
+010129,2001-06-07,2000-2003,O'Neill,zoning_map,dpd_layer,Pre2012,"Rhawn street, Whitaker street, a certain railroad right-of-way, Kendrick street extended and Dorcas street",1,61.26,203,dpd_pre2015,Central Northeast
+010302,2001-06-14,2000-2003,Krajewski,zoning_map,dpd_layer,Pre2012,"Frankford avenue, Linden avenue, the I-95 Expressway on ramp and Torresdale avenue",1,47.95,7,dpd_pre2015,North Delaware
+010526,2001-12-06,2000-2003,Nutter,zoning_map,dpd_layer,Pre2012," Parkside avenue, Fiftieth street, a Railroad ROW and Fifty-first street",1,7.77,5,dpd_pre2015,West Park
+010745,2002-02-14,2000-2003,DiCicco,zoning_map,dpd_layer,Pre2012,"Christian street, Christopher Columbus boulevard, a line one hundred forty-three feet north of Fitzwater street and the I-95 Expressway",1,13.73,181,dpd_pre2015,Central
+010718,2002-02-14,2000-2003,Miller,zoning_map,dpd_layer,Pre2012,Wister (2002),1,300.84,1951,dpd_pre2015,Upper Northwest
+010632,2002-02-14,2000-2003,Verna,zoning_map,dpd_layer,Pre2012,"Redwing place, Meadowlark place, Lapwing place and Longspur place",1,12.95,50,dpd_pre2015,Lower Southwest
+010560,2002-02-14,2000-2003,Clarke,zoning_map,dpd_layer,Pre2012,"Poplar street, Ninth street, Percy street, Brown street, Tenth street, Fairmount avenue and Twelfth street",1,32.79,8,dpd_pre2015,Central
+020088,2002-03-21,2000-2003,Verna,zoning_map,dpd_layer,Pre2012,"Oregon avenue, Nineteenth street, Johnston street and Twentieth street",1,4.81,1,dpd_pre2015,South
+020041,2002-03-21,2000-2003,Mariano,zoning_map,dpd_layer,Pre2012,"Gillingham street, Tackawanna street, Orthodox street and Ditman street",1,2.09,28,dpd_pre2015,Lower Northeast
+010635,2002-03-21,2000-2003,Mariano,zoning_map,dpd_layer,Pre2012," Susquehanna avenue, American street, Diamond street and Third street",1,4.66,1,dpd_pre2015,Lower North
+020152,2002-04-18,2000-2003,Clarke,zoning_map,dpd_layer,Pre2012,"Fairmount avenue, Twenty-second street, Aspen street and Twenty-third street",1,3.34,1,dpd_pre2015,Central
+020045,2002-04-25,2000-2003,Miller,zoning_map,dpd_layer,Pre2012,"Woodbrook lane, a Railroad R.O.W., Roumfort road and Germantown avenue",1,19.69,7,dpd_pre2015,Upper Northwest
+020044,2002-04-25,2000-2003,Miller,zoning_map,dpd_layer,Pre2012, intersection Germantown avenue and Gowen avenue,1,64.89,59,dpd_pre2015,Upper Northwest
+020226,2002-06-06,2000-2003,Nutter,zoning_map,dpd_layer,Pre2012,"Roosevelt boulevard, a Railroad R.O.W., Scotts lane and Ridge avenue",1,24.06,4,dpd_pre2015,North
+020274,2002-06-13,2000-2003,Verna,zoning_map,dpd_layer,Pre2012,"Morris street, Thirty-second street, Tasker avenue, Thirtieth street, Morris street, Twenty-ninth street, New Hope street and Vare avenue",1,48.14,170,dpd_pre2015,South
+020345,2002-06-13,2000-2003,Krajewski,zoning_map,dpd_layer,Pre2012,"Frankford avenue, Carteret drive, St. Denis drive, the Poquessing Creek, Grant avenue, Ditman street, Primrose road, Frankford avenue, Fitler street, Leon street and Grant avenue",1,85.79,112,dpd_pre2015,North Delaware
+020346,2002-06-13,2000-2003,Krajewski,zoning_map,dpd_layer,Pre2012,Pleasant Hill (2002),1,44.06,282,dpd_pre2015,North Delaware
+020590,2002-11-21,2000-2003,Verna,zoning_map,dpd_layer,Pre2012,"Oregon avenue, Twentieth street, the Walt Whitman Bridge Approach and I-76",1,98.56,10,dpd_pre2015,South
+020684,2002-12-19,2000-2003,O'Neill,zoning_map,dpd_layer,Pre2012,"Roosevelt Blvd, Grant Ave, Blue Grass Rd",1,70.06,10,dpd_pre2015,Lower Far Northeast
+020738,2002-12-19,2000-2003,DiCicco,zoning_map,dpd_layer,Pre2012,"Snyder Ave, Christopher Columbus Blvd, Porter St, Weccacoe Ave, Vandalia St",1,51.65,7,dpd_pre2015,South
+020649,2003-02-13,2000-2003,Clarke,zoning_map,dpd_layer,Pre2012,"Norris St, Broad St, Diamond St, Fifteenth St",1,5.99,96,dpd_pre2015,Lower North
+020733,2003-02-13,2000-2003,Mariano,zoning_map,dpd_layer,Pre2012,"Annsbury St, H St, Ramona St, G St",1,5.48,6,dpd_pre2015,North
+030024,2003-03-20,2000-2003,Blackwell,zoning_map,dpd_layer,Pre2012,"Forty-eighth St, Brown St, Forty-fourth St, Fairmount Ave",1,14.68,12,dpd_pre2015,West
+030068,2003-05-01,2000-2003,Krajewski,zoning_map,dpd_layer,Pre2012,"Bridge St, Tacony St, a line north of Sanger St, Delaware River, Frankford Creek",1,129.12,6,dpd_pre2015,North Delaware
+030221,2003-06-12,2000-2003,DiCicco,zoning_map,dpd_layer,Pre2012,"Lehigh avenue, Aramingo avenue, a railroad right-of-way and the Delaware Expressway",1,29.05,222,dpd_pre2015,River Wards
+030187,2003-06-12,2000-2003,Clarke,zoning_map,dpd_layer,Pre2012," Broad street, Cecil B. Moore avenue, Fifteenth street and Oxford street",1,5.53,10,dpd_pre2015,Lower North
+030186-A,2003-06-12,2000-2003,DiCicco,zoning_map,dpd_layer,Pre2012,,1,157.01,2753,dpd_pre2015,River Wards
+030566,2003-11-13,2000-2003,O'Neill,zoning_map,dpd_layer,Pre2012,"Academy Road, Morrell Avenue, Black Lake Creek, Berea Street and President Street",1,81.5,421,dpd_pre2015,Lower Far Northeast
+030395,2003-11-13,2000-2003,O'Neill,zoning_map,dpd_layer,Pre2012,"Roosevelt Boulevard, Grant Avenue and Blue Grass Road.",1,70.06,10,dpd_pre2015,Lower Far Northeast
+030488,2003-11-20,2000-2003,DiCicco,zoning_map,dpd_layer,Pre2012,"Snyder Avenue, Vandalia Street, the former McKean Street and Christopher Columbus Boulevard",1,7.6,3,dpd_pre2015,South
+030670,2003-12-11,2000-2003,Mariano,zoning_map,dpd_layer,Pre2012,"2nd Street, Turner Street, Hancock Street and Oxford Street",1,2.0,4,dpd_pre2015,Lower North
+030767,2003-12-18,2000-2003,O'Neill,zoning_map,dpd_layer,Pre2012,Central Northeast,1,371.58,1972,dpd_pre2015,Central Northeast
+040007,2004-03-11,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,Delaware North I (2004),1,199.32,38,dpd_pre2015,North Delaware
+040029,2004-03-18,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012, McNulty and Townsend Roads,1,183.02,656,dpd_pre2015,Lower Far Northeast
+040030,2004-03-18,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,"Roosevelt Boulevard, Southampton Road, Carter Street and the Poquessing Creek",1,155.83,338,dpd_pre2015,Upper Far Northeast
+040066,2004-03-18,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,Whitman II (2004),1,166.1,3207,dpd_pre2015,South
+040092,2004-04-15,2004-2007,Nutter,zoning_map,dpd_layer,Pre2012,Fountain Street and the Manayunk Canal,1,2.54,2,dpd_pre2015,Lower Northwest
+040183,2004-04-15,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,Delaware North II (2004),2,523.07,36,dpd_pre2015,North Delaware
+040207,2004-05-20,2004-2007,Nutter,zoning_map,dpd_layer,Pre2012,"Umbria Street, Paoli Street, Cliff Street, Lodge Street, Livesey Street, Silverwood Street and Parker Avenue",1,36.1,176,dpd_pre2015,Lower Northwest
+040506,2004-06-21,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,North Delaware III (2004),1,137.36,103,dpd_pre2015,North Delaware
+040496,2004-06-21,2004-2007,Blackwell,zoning_map,dpd_layer,Pre2012,"Civic Center Boulevard, Convention Boulevard, South Street, Schuykill Expressway, North Drive and University Avenue",1,75.2,8,dpd_pre2015,University Southwest
+040611,2004-09-30,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Lawrence Street, Green Street, 4th Street, Fairmount Avenue, Galloway Street, Green Street, Bodine Street, Fairmount Avenue, American Street, Brown Street, Hancock Street, Fairmount Avenue, Front Street and Spring Garden Street",1,21.55,231,dpd_pre2015,Central
+040467,2004-11-04,2004-2007,Miller,zoning_map,dpd_layer,Pre2012,"Rittenhouse Street, Pulaski Avenue, Chelten Avenue and Morris Street",1,9.87,9,dpd_pre2015,Upper Northwest
+040937,2004-12-16,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Delaware Avenue, Penn Street, Ellen Street (extended), the Delaware River and Spring Garden Street (extended)",1,41.26,2,dpd_pre2015,Central
+040780,2004-12-16,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Frankford Creek, Aramingo Avenue, Wheatsheaf Lane, Sepviva Street, Butler Street, Frankford Avenue, Valetta Street, Coral Street, Vici Street and Frankford Avenue",1,98.53,27,dpd_pre2015,River Wards
+050058-A,2005-04-28,2004-2007,Verna,zoning_map,dpd_layer,Pre2012,,1,1981.3,93,dpd_pre2015,Lower South
+050339,2005-06-02,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"Bridge Street, Tacony Street, a line 245 feet north of Sanger Street, the Delaware River and the Frankford Creek",1,129.12,6,dpd_pre2015,North Delaware
+050285,2005-06-02,2004-2007,Verna,zoning_map,dpd_layer,Pre2012,"Essington Avenue, 67th Street, the Delaware River and the former Pennypacker Avenue",1,120.47,8,dpd_pre2015,Lower Southwest
+050466,2005-06-16,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"New State Road, Milnor Street, Princeton Avenue, the Delaware River and Unruh Avenue",1,139.58,22,dpd_pre2015,North Delaware
+050464,2005-06-16,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"State Road, former Rhawn Street, the Delaware River and Bleigh Avenue",1,226.99,14,dpd_pre2015,North Delaware
+050419,2005-06-16,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Penn Street, Laurel Street, the Delaware River and the former Fairmount Avenue",1,42.06,3,dpd_pre2015,Central
+050463,2005-06-16,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"Thompson Street, Alresford Street, Edgemont Street, Juniata Street, Salmon Street, Berkshire Street, Richmond Street and the Besty Ross Bridge",1,5.99,51,dpd_pre2015,River Wards
+050462,2005-06-16,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"Delaware River, the Tacony Bridge, Eldridge Street, New State Road and Unruh Avenue",1,83.93,7,dpd_pre2015,North Delaware
+050459,2005-06-16,2004-2007,Verna,zoning_map,dpd_layer,Pre2012,"Oregon Avenue, 20th Street, the Walt Whitman Bridge Approach and I-76",1,98.56,10,dpd_pre2015,South
+050300,2005-06-16,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Christopher Columbus Boulevard, Columbia Avenue, the Delaware River and Marlborough Street",1,12.0,3,dpd_pre2015,Central
+050421,2005-09-29,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,"Bluegrass Road, Grant Avenue, Ashton Road and Willits Road",1,326.2,146,dpd_pre2015,Lower Far Northeast
+050796,2005-10-27,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,SomertonVII,1,336.88,772,dpd_pre2015,Upper Far Northeast
+050510,2005-11-03,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012," Allegheny Avenue, Collins Street, Westmoreland Street and Tulip Street",1,18.99,5,dpd_pre2015,River Wards
+050418,2005-11-17,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Christopher Columbus Boulevard, Fairmount Avenue, Front Street, Brown Street, I-95, Poplar Street, Front Street, Laurel Street, Christopher Columbus Boulevard, Canal Street and Poplar Street",1,16.33,60,dpd_pre2015,Central
+051094,2005-12-15,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"Frankford Avenue, Carteret Drive, St Denis Drive, the Poquessing Creek, I-95 Expressway and Grant Avenue",1,65.28,80,dpd_pre2015,North Delaware
+050797-AA,2006-01-24,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,Bustleton A,1,163.78,717,dpd_pre2015,Upper Far Northeast
+051232,2006-02-09,2004-2007,Nutter,zoning_map,dpd_layer,Pre2012,"Parkside Avenue, 50th Street, a railroad right-of-way, 52nd Street, Columbia Avenue and 51st Street",1,41.87,7,dpd_pre2015,West Park
+051198,2006-03-09,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Butler Street, Sepviva Street, Wheatsheaf Lane and Aramingo Avenue",1,26.67,5,dpd_pre2015,River Wards
+060117,2006-03-23,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,"Bustleton Avenue, Fulmer Street, a Railroad R.O.W. and Grant Avenue",1,36.87,57,dpd_pre2015,Upper Far Northeast
+060044,2006-03-23,2004-2007,Verna,zoning_map,dpd_layer,Pre2012,"I-95 Expressway, Island Avenue and the County Line also known as the Philadelphia International Airport",1,709.57,1,dpd_pre2015,Lower Southwest
+060182,2006-05-04,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,"Verree Road, Charette Road, Alicia Street, Alicia Street extended and Marchman Road",1,36.16,130,dpd_pre2015,Upper Far Northeast
+060088,2006-05-04,2004-2007,Miller,zoning_map,dpd_layer,Pre2012,West Tioga,1,615.23,6941,dpd_pre2015,North
+060162,2006-05-11,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,"Worthington Road, the Poquessing Creek Park, Carter Road and Southampton Road",1,186.91,999,dpd_pre2015,Upper Far Northeast
+060142,2006-05-11,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,"Southampton Road, A Railroad Right-of-Way, Hornig Road and the Roosevelt Boulevard",1,111.88,3,dpd_pre2015,Upper Far Northeast
+060285,2006-06-01,2004-2007,Verna,zoning_map,dpd_layer,Pre2012,"I-76 Schuykill Expressway, a Railroad right-of-way and Penrose Ferry Road",1,94.28,381,dpd_pre2015,Lower South
+060263,2006-06-01,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"Bridge Street, Tacony Street, a line 245 feet north of Sanger Street, the Delaware River and the Frankford Creek",1,183.9,7,dpd_pre2015,North Delaware
+060288,2006-06-01,2004-2007,Nutter,zoning_map,dpd_layer,Pre2012,"Roberts Avenue, Wissahickon Avenue, Hunting Park Avenue, Crowell Street, Ontario Street, 22nd Street, Westmoreland Street, Stokely Street, 25th Street, Fox Street, Hunting Park Avenue and Henry Avenue",1,176.84,55,dpd_pre2015,North
+060344,2006-06-15,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Delaware Avenue, Penn Street, Ellen Street (extended), the Delaware River and Spring Garden Street (extended)",1,37.85,2,dpd_pre2015,Central
+060290,2006-06-15,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Poplar Street, Canal Street, Lewellen Street and Delaware Avenue",1,2.06,2,dpd_pre2015,Central
+060444,2006-06-15,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,Bustleton B,1,608.53,1884,dpd_pre2015,Upper Far Northeast
+060621,2006-11-02,2004-2007,Blackwell,zoning_map,dpd_layer,Pre2012," 57th Street, Market Street, 56th Street and Chestnut Street.",1,7.33,3,dpd_pre2015,West
+060625,2006-11-16,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"Delaware River, the Tacony Bridge, Eldridge Street, New State Road and Magee Avenue",1,83.55,7,dpd_pre2015,North Delaware
+060635,2006-11-16,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Christopher Columbus Boulevard, Fairmount Avenue, Front Street, Brown Street, I-95, Poplar Street, Front Street, Laurel Street, Christopher Columbus Boulevard, Canal Street and Poplar Street",1,16.33,60,dpd_pre2015,Central
+060740,2006-12-07,2004-2007,Tasco,zoning_map,dpd_layer,Pre2012,"Tacony Creek, Rising sun Avenue, Adams Avenue, W. Hill Creek Drive, Hill Creek Circle, S. Hill Creek Drive, Adams Avenue and Bingham Street",1,20.83,35,dpd_pre2015,Lower Northeast
+060731,2006-12-07,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Canal Street, Laurel Street, Delaware Avenue and Lewellen Street",1,5.45,6,dpd_pre2015,Central
+060580,2006-12-14,2004-2007,Nutter,zoning_map,dpd_layer,Pre2012,"W. Coulter Street, Stokely Street, Midvale Avenue and McMichael Street",1,11.79,38,dpd_pre2015,Lower Northwest
+060797-A,2007-02-08,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,,1,2.24,33,dpd_pre2015,River Wards
+060442-A,2007-02-08,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,,1,1.65,22,dpd_pre2015,Lower North
+070003,2007-03-01,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"Aramingo Avenue, a Railroad Right-of-Way, Delaware Expressway, Luzerne Street, Almond Street and Wheatsheaf Lane",1,310.6,71,dpd_pre2015,River Wards
+060901-A,2007-03-22,2004-2007,Clarke,zoning_map,dpd_layer,Pre2012,,1,44.22,50,dpd_pre2015,Lower North
+070009,2007-05-10,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Reed Street, Tasker Street (Extended), Christopher Columbus Boulevard, and the Delaware River",1,59.41,5,dpd_pre2015,South
+060743,2007-05-24,2004-2007,Clarke,zoning_map,dpd_layer,Pre2012,"Master Street, Second Street, Thompson Street and American Street",1,4.06,3,dpd_pre2015,Lower North
+060962,2007-05-24,2004-2007,Clarke,zoning_map,dpd_layer,Pre2012,"North Broad Street, Fairmount Avenue, North 13th Street, Wallace Street and Ridge Avenue",1,6.63,36,dpd_pre2015,Central
+070398,2007-06-07,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,Benjamin Rush State Park,1,286.89,2,dpd_pre2015,Upper Far Northeast
+070386,2007-06-07,2004-2007,O'Neill,zoning_map,dpd_layer,Pre2012,"Burholme Avenue, Napfle Avenue, Burholme Avenue, Hartel Avenue, Hasbrook Avenue, Central Avenue and Shelmire Avenue (Extended",1,62.88,79,dpd_pre2015,Central Northeast
+060342,2007-06-14,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Delaware Avenue, Columbia Street, the Delaware River and Shackamaxon Street",1,40.2,81,dpd_pre2015,Central
+070002,2007-06-14,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,"Orthodox Street, Garden Street, Lefevre Street, Richmond Street, Buckius Street and the Delaware River.",1,135.57,51,dpd_pre2015,River Wards
+070236,2007-06-14,2004-2007,Clarke,zoning_map,dpd_layer,Pre2012,Oxford,1,2.62,35,dpd_pre2015,Lower North
+070463,2007-09-20,2004-2007,Clarke,zoning_map,dpd_layer,Pre2012,"Pennsylvania Avenue, Twentieth Street, the Benjamin Franklin Parkway, and Twenty-first Street",1,6.24,1,dpd_pre2015,Central
+070371,2007-09-27,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Broad Street, Carpenter Street, S. 13th Street, Kimball Street, S. 12th Street and Washington Avenue",1,8.54,4,dpd_pre2015,South
+070677,2007-10-25,2004-2007,Blackwell,zoning_map,dpd_layer,Pre2012,"0th Street, Chestnut Street, Schuylkill Avenue and Walnut Street.",1,5.72,2,dpd_pre2015,University Southwest
+070437-A,2007-11-15,2004-2007,Krajewski,zoning_map,dpd_layer,Pre2012,East Torresdale II,1,213.05,455,dpd_pre2015,North Delaware
+060633,2007-11-29,2004-2007,DiCicco,zoning_map,dpd_layer,Pre2012,"Delaware Avenue, Penn Street, Ellen Street (extended), the Delaware River and Spring Garden Street (extended)",1,47.47,5,dpd_pre2015,Central
+080082,2008-04-03,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"Delaware Avenue, former Marlborough Street Right-of-way, the Delaware River and the former Shackamaxon Street",1,22.91,79,dpd_pre2015,Central
+080253-A,2008-05-01,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,,1,3.4,20,dpd_pre2015,Central
+080401,2008-06-05,2008-2011,Verna,zoning_map,dpd_layer,Pre2012,"Grays Ferry Avenue, 30th Street, Titan Street and 31st Street",1,4.09,2,dpd_pre2015,South
+080249,2008-06-19,2008-2011,Jones,zoning_map,dpd_layer,Pre2012,"County Line, a Railroad R.O.W., Shawmont Avenue and the Schuylkill River",1,57.88,45,dpd_pre2015,Lower Northwest
+080491,2008-06-19,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,"Harbison Avenue, Tulip Street, (former) Harbison Avenue, Eadom Street and Bridge Street",1,3.34,9,dpd_pre2015,Lower Northeast
+080469,2008-06-19,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,"State Road, Poquessing Creek, The Delaware River and Grant Avenue",1,47.71,1,dpd_pre2015,North Delaware
+080632,2008-10-30,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,"Thompson Street, Juniata Street, Salmons Street, Berkshire Street, Richmond Street, and the Betsy Ross Bridge Approach",1,12.45,34,dpd_pre2015,River Wards
+080548,2008-10-30,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"Allegheny Avenue, Collins Street, Westmoreland Street and Tulip Street",1,18.99,5,dpd_pre2015,River Wards
+080741,2008-11-13,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012," Eleventh Street, Filbert Street, Tenth Street and Market Street.",1,3.93,2,dpd_pre2015,Central
+080754,2008-12-04,2008-2011,Quiñones Sánchez,zoning_map,dpd_layer,Pre2012,"""B"" Street, Erie Street, ""G"" Street and Tioga Street",1,109.15,153,dpd_pre2015,North
+080756,2008-12-04,2008-2011,Jones,zoning_map,dpd_layer,Pre2012,"Roberts Avenue, Wissahickon Avenue, Hunting Park Avenue and Fox Street",1,82.05,17,dpd_pre2015,North
+080790,2008-12-04,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,Tacony II,1,186.99,2352,dpd_pre2015,North Delaware
+080789,2008-12-04,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,Wissinoming II,1,122.48,1658,dpd_pre2015,North Delaware
+080588,2008-12-11,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"Arch Street, 18th Street, Cuthbert Street, and 19th Street",1,2.1,1,dpd_pre2015,Central
+080874,2009-01-22,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,"Tacony Street, Homestead Street, Milnor Street extended, and Dark Run Lane",1,5.98,36,dpd_pre2015,North Delaware
+080877,2009-01-29,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,Northern Liberties II,1,211.69,2913,dpd_pre2015,Central
+090004,2009-03-05,2008-2011,Quiñones Sánchez,zoning_map,dpd_layer,Pre2012,"Allegheny Avenue, Hurley Street, Clearfield Street, and Boudinot Street",1,1.86,23,dpd_pre2015,North
+080949,2009-03-05,2008-2011,Jones,zoning_map,dpd_layer,Pre2012,"Ridge Avenue, Rector Street, Houghten Street, and Walnut Lane",1,11.62,19,dpd_pre2015,Lower Northwest
+080881,2009-03-05,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"Spring Garden Street, Broad Street, Buttonwood Street and 15th Street",1,2.76,3,dpd_pre2015,Central
+090005,2009-03-05,2008-2011,Quiñones Sánchez,zoning_map,dpd_layer,Pre2012,"Erie Avenue, K Street, Venango Street, and I Street",1,32.0,18,dpd_pre2015,North
+080954,2009-04-02,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"Broad Street, 15th Street, Oxford Street and Cecil B. Moore Avenue",1,5.53,10,dpd_pre2015,Lower North
+090296,2009-05-21,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"Front Street, Lombard Street, 2nd Street, and Pine Street,",1,2.57,20,dpd_pre2015,Central
+090246,2009-05-21,2008-2011,Quiñones Sánchez,zoning_map,dpd_layer,Pre2012,"Orthodox Street, Large Street, and Adams Avenue",1,1.28,2,dpd_pre2015,Lower Northeast
+090381,2009-06-11,2008-2011,Verna,zoning_map,dpd_layer,Pre2012,"Broad Street, the Delaware Expressway, Pattison Avenue, Packer Avenue, Delaware River and League Island Boulevard Extended",1,1413.72,25,dpd_pre2015,Lower South
+090295,2009-06-11,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"11th Street, Filbert Street, 8th Street and Market Street",1,11.8,5,dpd_pre2015,Central
+090169,2009-06-11,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,Central Delaware,1,189.79,377,dpd_pre2015,Central
+090069,2009-06-18,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,"Roosevelt Boulevard, Grant Avenue, Blue Grass Road and Railroad Right of Way",1,64.53,13,dpd_pre2015,Lower Far Northeast
+090412,2009-06-18,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"Cecil B. Moore Avenue, 11th Street, Montgomery Avenue and 12th Street",2,10.61,4,dpd_pre2015,Lower North
+090392-A,2009-06-18,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"Wyoming Avenue, Ramona Avenue, Adams Avenue, and Castor Avenue",1,58.84,39,dpd_pre2015,Lower Northeast
+090408,2009-09-17,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"220 feet north of Cumberland Street, the Delaware River, a line located approximately 328 feet south of Berks Street, Beach Street, Richmond Street, Schirra Drive, Beach Street and Cumberland Street",1,68.6,525,dpd_pre2015,River Wards
+090582,2009-11-19,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"Eighth Street, Filbert Street, Ninth Street and Market Street",1,2.78,1,dpd_pre2015,Central
+090584,2009-11-19,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"12th Street, Catharine Street, Fawn Street, and Clymer Street.",1,0.72,1,dpd_pre2015,Central
+090585,2009-11-19,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"12th Street, Spruce Street, Camac Street, Manning Street",1,0.51,9,dpd_pre2015,Central
+090471,2009-12-03,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"Ridge Avenue, Sedgley Avenue, Diamond Street and Glennwood Avenue",1,12.18,65,dpd_pre2015,Lower North
+090472,2009-12-03,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"Arch Street, 18th Street, Cuthbert Street, and 19th Street",1,2.1,1,dpd_pre2015,Central
+090517,2009-12-03,2008-2011,Blackwell,zoning_map,dpd_layer,Pre2012,"Walnut Street, 42nd Street, Locust Street and 43rd Street",1,6.41,53,dpd_pre2015,University Southwest
+090571,2009-12-03,2008-2011,Blackwell,zoning_map,dpd_layer,Pre2012,"Market Street, Farragut Street, Chestnut Street and 49th Street",1,18.04,61,dpd_pre2015,University Southwest
+090735,2009-12-17,2008-2011,Blackwell,zoning_map,dpd_layer,Pre2012,"Market Street, 48th Street, Haverford Avenue, 49th Street",1,22.57,3,dpd_pre2015,West
+090851-A,2009-12-17,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"19th Street, Vineyard Street, Cameron Street, Francis Street, Shirley Street",1,6.42,29,dpd_pre2015,Central
+100003,2010-03-04,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,Tacony III,1,73.8,917,dpd_pre2015,North Delaware
+090837,2010-04-22,2008-2011,Miller,zoning_map,dpd_layer,Pre2012,"Wayne Avenue, Walnut Lane, Penn Central Rail Road Right-of-Way",1,10.6,11,dpd_pre2015,Upper Northwest
+100096,2010-04-22,2008-2011,Jones,zoning_map,dpd_layer,Pre2012,"59th Street, Lancaster Avenue, 62nd Street, Woodbine Avenue, Upland Way",1,47.22,26,dpd_pre2015,West
+100197,2010-05-13,2008-2011,Miller,zoning_map,dpd_layer,Pre2012,Wayne Ave,1,36.3,526,dpd_pre2015,Upper Northwest
+100196,2010-05-13,2008-2011,Miller,zoning_map,dpd_layer,Pre2012,Chelten Ave,1,119.79,443,dpd_pre2015,Upper Northwest
+100195,2010-05-13,2008-2011,Miller,zoning_map,dpd_layer,Pre2012,Wayne Junction/Old Stenton,1,126.61,450,dpd_pre2015,Upper North
+100222,2010-06-17,2008-2011,Jones,zoning_map,dpd_layer,Pre2012,"Hunting Park Avenue, Henry Avenue, Roberts Avenue, Fox Street",1,69.08,11,dpd_pre2015,North
+100311,2010-06-17,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"Front Street, Lombard Street, 2nd Street, Pine Street",1,3.4,20,dpd_pre2015,Central
+100287,2010-06-17,2008-2011,Verna,zoning_map,dpd_layer,Pre2012,"Lindbergh Boulevard, 58th Street, Eastwick Avenue (extended), 61st Street",1,20.52,34,dpd_pre2015,Lower Southwest
+100377,2010-06-17,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,"Norris Street, 9th Street, Berks Street, 10th Street",1,4.56,2,dpd_pre2015,Lower North
+100784,2010-12-16,2008-2011,Quiñones Sánchez,zoning_map,dpd_layer,Pre2012,"Eighth Street, Somerset Street, Seventh Street, Lehigh Avenue",1,3.65,2,dpd_pre2015,North
+100656,2010-12-16,2008-2011,Clarke,zoning_map,dpd_layer,Pre2012,Granary on Callowhill,1,5.53,24,dpd_pre2015,Central
+100753,2010-12-16,2008-2011,Miller,zoning_map,dpd_layer,Pre2012,"East Moreland Avenue, Winston Street, East Mermaid Lane, Germantown Avenue",1,3.64,17,dpd_pre2015,Upper Northwest
+110053,2011-03-10,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,"Milnor Street, Levick Street, the Delaware River, Robbins Street",1,11.67,1,dpd_pre2015,North Delaware
+110051,2011-03-10,2008-2011,Krajewski,zoning_map,dpd_layer,Pre2012,"Tacony Street, Dark Horse Street, the Delaware River, Frankford Creek, Bridge Street",1,169.85,7,dpd_pre2015,North Delaware
+100873,2011-03-24,2008-2011,Quiñones Sánchez,zoning_map,dpd_layer,Pre2012,"Second Street, Rising Sun Avenue, Cayuga Street, Front Street, Hunting Park Avenue",1,26.79,11,dpd_pre2015,North
+100552-AA,2011-04-14,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"Race Street, 4th Street, 5th Street, Florist Street",1,1.29,1,dpd_pre2015,Central
+110184,2011-05-26,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"Walnut Street, 8th Street, Locust Street, 9th Street",1,3.24,13,dpd_pre2015,Central
+110670,2011-11-17,2008-2011,DiCicco,zoning_map,dpd_layer,Pre2012,"Rodman Street, Juniper Street, South Street, Broad Street",1,1.08,14,dpd_pre2015,Central
+110761,2011-12-15,2008-2011,Miller,zoning_map,dpd_layer,Pre2012,"Broad Street, Lehigh Avenue, 24th Street, Fox Street, Hunting Park Avenue, Erie Avenue",1,2.83,32,dpd_pre2015,North
+110762,2011-12-15,2008-2011,Miller,zoning_map,dpd_layer,Pre2012,"Germantown Avenue, Hartwell Lane, Shawnee Street, and Southampton Avenue",1,5.58,28,dpd_pre2015,Upper Northwest
+120724,2012-11-29,2012-2015,Quiñones Sánchez,zoning_map,dpd_layer,Unknown,"Fifth Street, Clearfield Street, Sixth Street, and Allegheny Avenue",1,1.17,2,dpd_pre2015,North
+120878,2012-12-13,2012-2015,Squilla,zoning_map,dpd_layer,Unknown,"Kensington Avenue, Torresdale Avenue, Hunting Park Avenue, Jasper Street and Pike Street",1,5.42,1,dpd_pre2015,River Wards
+120875,2012-12-13,2012-2015,Blackwell,zoning_map,dpd_layer,Unknown,"52nd Street, Master Street, Peach Street, and Media Street",2,2.09,2,dpd_pre2015,West Park
+120879,2012-12-13,2012-2015,Squilla,zoning_map,dpd_layer,Unknown,"Reed Street, Christopher Columbus Boulevard, the former Washington Avenue centerline, and the Delaware River",1,34.29,5,dpd_pre2015,Central
+120958,2013-02-07,2012-2015,Quiñones Sánchez,zoning_map,dpd_layer,Unknown,"Allegheny Avenue, American Street, Lippincott Street, 2nd Street, a railroad right-of-way and 5th Street",1,10.18,1,dpd_pre2015,North
+121033,2013-02-07,2012-2015,Henon,zoning_map,dpd_layer,Unknown,"Grant Avenue, Lavender Street, Primrose Road, Holyoke Road, and Academy Road",1,0.87,1,dpd_pre2015,Lower Far Northeast
+130060,2013-03-21,2012-2015,Jones,zoning_map,dpd_layer,Unknown,"Belmont Avenue, Monument Avenue, Ford Road and Edgley Avenue (extended) *See survey for measurements.",1,6.5,1,dpd_pre2015,West Park
+130080,2013-03-21,2012-2015,Johnson,zoning_map,dpd_layer,Unknown,Mifflin Broad McKean 15th,1,3.42,1,dpd_pre2015,South
+130136,2013-04-18,2012-2015,Clarke,zoning_map,dpd_layer,Unknown,"Spring Garden, 22nd, Penn, Hamilton, 21st",1,2.92,1,dpd_pre2015,Central
+130137-A,2013-04-25,2012-2015,Clarke,zoning_map,dpd_layer,Applicant,9th  and Girard,1,2.41,1,dpd_pre2015,Lower North
+130061,2013-05-09,2012-2015,Jones,zoning_map,dpd_layer,Unknown,"Overbrook Avenue, 54th Street, Woodbine Avenue, Wynnefield Avenue, and 56th Street",2,7.48,50,dpd_pre2015,West Park
+130062,2013-05-09,2012-2015,Jones,zoning_map,dpd_layer,DistrictPlan,St Joes IDD expansion part 1,2,9.51,4,dpd_pre2015,West Park
+130063,2013-05-09,2012-2015,Jones,zoning_map,dpd_layer,DistrictPlan,Remaining St Joes IDD,6,3.7,9,dpd_pre2015,West Park
+130352,2013-06-13,2012-2015,Quiñones Sánchez,zoning_map,dpd_layer,Applicant,1000 E. Venango,1,1.29,1,dpd_pre2015,North
+130349,2013-06-13,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Ridge Avenue Corridor,29,14.93,370,dpd_pre2015,Central
+130330,2013-06-13,2012-2015,Jones,zoning_map,dpd_layer,DistrictPlan,Philadelphia Business and Technology Center,4,9.02,6,dpd_pre2015,West Park
+130347,2013-06-13,2012-2015,Clarke,zoning_map,dpd_layer,Unknown,"Cecil B. Moore Avenue, 21st Street, Nicholas Street, and 22nd Street",2,1.29,2,dpd_pre2015,Lower North
+130350,2013-06-13,2012-2015,Henon,zoning_map,dpd_layer,Unknown,Holmesburg,1,12.9,2,dpd_pre2015,Lower Northeast
+130387,2013-06-20,2012-2015,Squilla,zoning_map,dpd_layer,Applicant,2101 Wheat Sheaf,1,23.99,1,dpd_pre2015,River Wards
+120959,2013-06-20,2012-2015,Quiñones Sánchez,zoning_map,dpd_layer,Unknown,"Erie Avenue, B Street, Venango Street, and Front Street.",1,16.16,5,dpd_pre2015,North
+130272-A,2013-10-10,2012-2015,Clarke,zoning_map,dpd_layer,Unknown,"Master Street, Second Street, Thompson Street, and American Street",1,0.25,0,dpd_pre2015,Lower North
+130491,2013-10-10,2012-2015,Squilla,zoning_map,dpd_layer,Applicant,Bainbridge and Passyunk,1,0.19,1,dpd_pre2015,Central
+130633,2013-11-14,2012-2015,O'Neill,zoning_map,dpd_layer,OtherPlan,Station and Maple,2,3.21,23,dpd_pre2015,Upper Far Northeast
+130629,2013-11-14,2012-2015,Henon,zoning_map,dpd_layer,Applicant,2400 Wheatsheaf,1,4.38,2,dpd_pre2015,River Wards
+130632,2013-11-14,2012-2015,Jones,zoning_map,dpd_layer,Community,Central Roxborough,19,15.72,70,dpd_pre2015,Lower Northwest
+130695,2013-11-14,2012-2015,Jones,zoning_map,dpd_layer,Unknown,"54th Street, Lebanon Avenue, Georges Lane, and Arlington Street",1,0.55,1,dpd_pre2015,West Park
+130590,2013-11-21,2012-2015,Squilla,zoning_map,dpd_layer,Applicant,2101 Wheat Sheaf,1,23.99,1,dpd_pre2015,River Wards
+130727,2013-12-12,2012-2015,Squilla,zoning_map,dpd_layer,DistrictPlan,Central Del Waterfront,29,90.15,109,dpd_pre2015,Central;South
+130589,2013-12-12,2012-2015,Squilla,zoning_map,dpd_layer,Applicant,Aramingo Avenue,9,70.56,76,dpd_pre2015,River Wards
+130908-A,2014-03-20,2012-2015,Squilla,zoning_map,dpd_layer,Applicant,Dranoff,2,0.57,1,dpd_pre2015,Central
+140005,2014-03-20,2012-2015,Clarke,zoning_map,dpd_layer,Applicant,Comcast 2 rezoning,1,1.45,1,dpd_pre2015,Central
+140053,2014-04-10,2012-2015,Johnson,zoning_map,dpd_layer,OtherPlan,LSW Industrial Rezone,37,230.42,323,dpd_pre2015,Lower Southwest
+140149,2014-05-01,2012-2015,Squilla,zoning_map,dpd_layer,DistrictPlan,N Liberties Squilla,33,29.63,294,dpd_pre2015,Central
+140233,2014-05-01,2012-2015,Jones,zoning_map,dpd_layer,Other,Roxborough redo,1,0.02,0,dpd_pre2015,Lower Northwest
+140234,2014-05-01,2012-2015,O'Neill,zoning_map,dpd_layer,DistrictPlan,Tabor Rd/Ave,1,4.18,46,dpd_pre2015,Central Northeast
+140076,2014-05-22,2012-2015,Blackwell,zoning_map,dpd_layer,DistrictPlan,40th and Girard/VS,13,14.5,362,dpd_pre2015,West Park
+140315,2014-06-12,2012-2015,Squilla,zoning_map,dpd_layer,DistrictPlan,Chinatown/8th and Arch,16,9.12,136,dpd_pre2015,Central
+140311,2014-06-12,2012-2015,Quiñones Sánchez,zoning_map,dpd_layer,Applicant,5th and Lehigh,2,1.61,1,dpd_pre2015,Lower North
+140447,2014-06-12,2012-2015,Quiñones Sánchez,zoning_map,dpd_layer,DistrictPlan,Frankford Phase 1,101,87.15,1355,dpd_pre2015,Lower Northeast
+140410,2014-06-12,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,1801 Vine,1,2.07,1,dpd_pre2015,Central
+140413,2014-06-12,2012-2015,Quiñones Sánchez,zoning_map,dpd_layer,DistrictPlan,Oxford Circle South,60,117.64,2988,dpd_pre2015,Lower Northeast
+140436,2014-06-12,2012-2015,Blackwell,zoning_map,dpd_layer,DistrictPlan,Walnut Hill,25,20.2,262,dpd_pre2015,University Southwest
+140341-A,2014-06-12,2012-2015,Henon,zoning_map,dpd_layer,Applicant,PIDC Arsenal,4,59.45,3,dpd_pre2015,North Delaware
+140277,2014-06-19,2012-2015,Johnson,zoning_map,dpd_layer,Applicant,7700 Lindbergh Blvd,1,2.28,1,dpd_pre2015,Lower Southwest
+140408-A,2014-06-19,2012-2015,Clarke,zoning_map,dpd_layer,Applicant,26th and Girard,1,1.33,5,dpd_pre2015,Lower North
+140437-A,2014-06-19,2012-2015,Blackwell,zoning_map,dpd_layer,Applicant,U City High and Drew,2,13.45,7,dpd_pre2015,University Southwest
+140442-A,2014-06-19,2012-2015,Clarke,zoning_map,dpd_layer,Applicant,23rd and JFK Base,1,0.64,1,dpd_pre2015,Central
+140444-A,2014-06-19,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,NoLibs Clarke,59,36.84,689,dpd_pre2015,Central
+140719,2014-10-23,2012-2015,Tasco,zoning_map,dpd_layer,Applicant,401 Tabor Rd,1,0.99,1,dpd_pre2015,Upper North
+140648,2014-10-23,2012-2015,Squilla,zoning_map,dpd_layer,OtherPlan,Front and Oregon,1,6.59,7,dpd_pre2015,South
+140647,2014-10-23,2012-2015,Squilla,zoning_map,dpd_layer,DistrictPlan,Society Hill corrective,4,2.08,48,dpd_pre2015,Central
+140633,2014-10-23,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Lower North Central,154,91.45,2132,dpd_pre2015,Lower North
+140652,2014-10-23,2012-2015,Squilla,zoning_map,dpd_layer,OtherPlan,3501 Cedar,2,2.96,5,dpd_pre2015,River Wards
+140745,2014-11-20,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Susquehanna East,133,64.7,2732,dpd_pre2015,Lower North
+140798,2014-11-20,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Brewerytown North,88,44.48,1935,dpd_pre2015,Lower North
+140799,2014-11-20,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Brewerytown South,134,77.0,2592,dpd_pre2015,Lower North
+140803,2014-11-20,2012-2015,O'Neill,zoning_map,dpd_layer,OtherPlan,Morrell Park,1,4.19,3,dpd_pre2015,Lower Far Northeast
+140744,2014-11-20,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Susquehanna West,131,107.22,2818,dpd_pre2015,Lower North
+140901,2014-12-11,2012-2015,Quiñones Sánchez,zoning_map,dpd_layer,DistrictPlan,Frankford Phase 2,106,122.79,1785,dpd_pre2015,Lower Northeast
+140888,2014-12-11,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Strawberry Mansion: North,106,102.31,3169,dpd_pre2015,Lower North
+140857,2014-12-11,2012-2015,Johnson,zoning_map,dpd_layer,Applicant,Royal Theatre Overlay and Base,2,0.41,9,dpd_pre2015,Central
+140859,2014-12-11,2012-2015,Johnson,zoning_map,dpd_layer,DistrictPlan,East Banks of Schuylkill River,1,8.86,2,dpd_pre2015,Central
+140889,2014-12-11,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Strawberry Mansion: South,97,90.15,1869,dpd_pre2015,Lower North
+140887,2014-12-11,2012-2015,Clarke,zoning_map,dpd_layer,DistrictPlan,Strawberry Mansion: Central,109,92.56,3209,dpd_pre2015,Lower North
+150050,2015-03-05,2012-2015,Johnson,zoning_map,snapshot_diff,Applicant,Carpenter Green,2,0.2,8,2015-03..2016-05,Central
+140936,2015-03-05,2012-2015,Blackwell,zoning_map,snapshot_diff,DistrictPlan,Superblocks West,2,20.06,3,2015-03..2016-05,West
+141031,2015-03-05,2012-2015,Squilla,zoning_map,snapshot_diff,DistrictPlan,Old City - Corrective,8,4.94,15,2015-03..2016-05,Central
+150007,2015-03-05,2012-2015,Clarke,zoning_map,snapshot_diff,Community,Fishtown Clarke,106,34.43,639,2015-03..2016-05,Lower North;River Wards
+150124,2015-04-09,2012-2015,Squilla,zoning_map,snapshot_diff,Applicant,Albion Mills,1,0.66,3,2015-03..2016-05,River Wards
+150239,2015-06-11,2012-2015,Bass,zoning_map,snapshot_diff,Applicant,Greene Street Friends School,2,3.56,2,2015-03..2016-05,Upper Northwest
+150355,2015-06-11,2012-2015,Squilla,zoning_map,snapshot_diff,Applicant,Mt. Sinai,2,2.77,82,2015-03..2016-05,South
+150487,2015-06-18,2012-2015,Tasco,zoning_map,snapshot_diff,DistrictPlan,Adams Ave Commercial,2,28.18,6,2015-03..2016-05,Lower Northeast
+150494,2015-06-18,2012-2015,Quiñones Sánchez,zoning_map,snapshot_diff,Applicant,Arizona St,1,0.14,1,2015-03..2016-05,River Wards
+150491,2015-06-18,2012-2015,Bass,zoning_map,snapshot_diff,OtherPlan,Queen Lane,4,3.37,38,2015-03..2016-05,Upper Northwest
+150490,2015-06-18,2012-2015,Bass,zoning_map,snapshot_diff,Applicant,Venice Island Paper Mill,3,2.05,9,2015-03..2016-05,North
+150489,2015-06-18,2012-2015,Jones,zoning_map,snapshot_diff,DistrictPlan,Shawmont Valley,11,524.16,80,2015-03..2016-05,Lower Northwest
+150350,2015-06-18,2012-2015,Clarke,zoning_map,snapshot_diff,Applicant,2221 N Broad St,1,0.24,1,2015-03..2016-05,Lower North
+150351,2015-06-18,2012-2015,Clarke,zoning_map,snapshot_diff,Applicant,420 W Thompson,1,0.02,1,2015-03..2016-05,Lower North
+150289,2015-06-18,2012-2015,Squilla,zoning_map,snapshot_diff,DistrictPlan,Fishtown Squilla,86,68.1,431,2015-03..2016-05,Central;River Wards
+150288,2015-06-18,2012-2015,Squilla,zoning_map,snapshot_diff,Applicant,Bok,1,2.26,1,2015-03..2016-05,South
+150284,2015-06-18,2012-2015,Squilla,zoning_map,snapshot_diff,Applicant,Cook and Shaker,2,0.08,4,2015-03..2016-05,River Wards
+150236,2015-06-18,2012-2015,Jones,zoning_map,snapshot_diff,Applicant,Mini Manayunk,4,0.94,26,2015-03..2016-05,Lower Northwest
+150215,2015-06-18,2012-2015,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,Fishtown Sanchez,22,14.82,131,2015-03..2016-05,Lower North
+150488,2015-06-18,2012-2015,Tasco,zoning_map,snapshot_diff,DistrictPlan,Rising Sun Ave,3,3.78,86,2015-03..2016-05,Central Northeast
+150542,2015-10-08,2012-2015,Bass,zoning_map,snapshot_diff,Other,7900 Cherokee St,1,5.98,1,2015-03..2016-05,Upper Northwest
+140858,2015-10-08,2012-2015,Johnson,zoning_map,snapshot_diff,Applicant,Chancellor St Hotel,1,0.46,2,2015-03..2016-05,Central
+150145,2015-10-08,2012-2015,Clarke,zoning_map,snapshot_diff,Other,Temple SPINS,4,3.64,1,2015-03..2016-05,Lower North
+150666,2015-10-29,2012-2015,Squilla,zoning_map,snapshot_diff,DistrictPlan,Callowhill/Chinatown N/Old City,57,43.04,268,2015-03..2016-05,Central
+150505,2015-11-12,2012-2015,Squilla,zoning_map,snapshot_diff,DistrictPlan,Callowhill East,10,41.62,32,2015-03..2016-05,Central
+150721,2015-12-03,2012-2015,Jones,zoning_map,snapshot_diff,DistrictPlan,Ridge Ave Central Roxborough,35,41.0,94,2015-03..2016-05,Lower Northwest
+150705,2015-12-03,2012-2015,Blackwell,zoning_map,snapshot_diff,Applicant,University 3.0/4.0,36,25.81,351,2015-03..2016-05,University Southwest
+150843,2015-12-10,2012-2015,Blackwell,zoning_map,snapshot_diff,DistrictPlan,37th-38th Chestnut Sansom,1,2.39,5,2015-03..2016-05,University Southwest
+150667,2015-12-10,2012-2015,Squilla,zoning_map,snapshot_diff,Applicant,9th and Washington,1,0.74,1,2015-03..2016-05,South
+150864,2015-12-10,2012-2015,Bass,zoning_map,snapshot_diff,Applicant,Cristo Rey High School,2,8.52,3,2015-03..2016-05,North
+150744,2015-12-10,2012-2015,Johnson,zoning_map,snapshot_diff,Applicant,Live! Casino,1,9.14,1,2015-03..2016-05,Lower South
+150861,2015-12-10,2012-2015,Jones,zoning_map,snapshot_diff,Unknown,Hunting Park West,10,110.85,146,2015-03..2016-05,North
+150859,2015-12-10,2012-2015,Jones,zoning_map,snapshot_diff,DistrictPlan,Conshohocken Ave,2,2.52,1,2015-03..2016-05,West Park
+150857,2015-12-10,2012-2015,Jones,zoning_map,snapshot_diff,Applicant,3000 North 34th St,2,1.95,10,2015-03..2016-05,North
+150844,2015-12-10,2012-2015,Clarke,zoning_map,snapshot_diff,OtherPlan,13th & Tioga,3,1.11,40,2015-03..2016-05,North
+150863,2015-12-10,2012-2015,Squilla,zoning_map,snapshot_diff,DistrictPlan,Bella Vista,143,23.05,683,2015-03..2016-05,Central;South
+160006,2016-05-05,2016-2019,Clarke,zoning_map,snapshot_diff,OtherPlan,Francisville Fix,3,1.63,56,2016-05..2017-09,Central
+160098,2016-05-05,2016-2019,Squilla,zoning_map,snapshot_diff,Applicant,Broad and Pine NEC,1,0.24,1,2015-03..2016-05,Central
+160135,2016-05-05,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,Applicant,3200 N Front Block,2,0.12,2,2016-05..2017-09,North
+160222,2016-05-05,2016-2019,Clarke,zoning_map,snapshot_diff,DistrictPlan,900 N Marshall,3,5.76,103,2015-03..2016-05,Lower North
+160246,2016-05-05,2016-2019,Clarke,zoning_map,snapshot_diff,OtherPlan,Brewerytown Multi to Single,8,8.28,138,2016-05..2017-09,Lower North
+160228-A,2016-05-12,2016-2019,Squilla,zoning_map,snapshot_diff,Applicant,Finnegan's Wake again,1,0.17,1,2016-05..2017-09,Central
+160271-A,2016-05-12,2016-2019,Clarke,zoning_map,snapshot_diff,Applicant,Brewerytown Square Master Plan Addition,1,0.17,1,2016-05..2017-09,Lower North
+160518,2016-06-16,2016-2019,Johnson,zoning_map,snapshot_diff,Applicant,2501 Washington,1,1.32,23,2016-05..2017-09,Central
+160522,2016-06-16,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,OtherPlan,4210 Adams Avenue,1,0.13,3,2016-05..2017-09,Lower Northeast
+160521,2016-06-16,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,East Kensington 7th,21,8.84,152,2016-05..2017-09,River Wards
+160515,2016-06-16,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,Parkside Industrial Park - Silvi Concrete & 4800 Parkside,4,15.14,5,2016-05..2017-09,West Park
+160300,2016-06-16,2016-2019,Johnson,zoning_map,snapshot_diff,Applicant,Lincoln Square Base,1,3.4,1,2016-05..2017-09,Central
+160336,2016-06-16,2016-2019,Squilla,zoning_map,snapshot_diff,DistrictPlan,East Kensington 1st,79,33.26,509,2016-05..2017-09,River Wards
+160328,2016-06-16,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,East Falls Business District,34,41.25,206,2016-05..2017-09,Lower Northwest
+160327,2016-06-16,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Lexington Park,17,14.05,42,2016-05..2017-09,Central Northeast
+160299,2016-06-16,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Wissahickon (WICA),35,30.2,281,2016-05..2017-09,Lower Northwest
+160275,2016-06-16,2016-2019,Henon,zoning_map,snapshot_diff,Applicant,8300 State Rd,1,2.1,2,2016-05..2017-09,North Delaware
+160223,2016-06-16,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,4200 Monument,2,6.54,1,2016-05..2017-09,West Park
+160460,2016-09-08,2016-2019,Clarke,zoning_map,snapshot_diff,Applicant,CHOICE Neighborhoods North Central,11,2.0,43,2016-05..2017-09,Lower North
+160398,2016-09-08,2016-2019,Clarke,zoning_map,snapshot_diff,OtherPlan,PHA Headquarters,8,4.38,3,2016-05..2017-09,Lower North
+160466,2016-09-15,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,South Kensington-Olde Kensington northwest,73,47.32,506,2016-05..2017-09,Lower North
+160681,2016-09-15,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,OtherPlan,North Front St Norris Square,10,6.4,129,2016-05..2017-09,Lower North
+160465,2016-09-15,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,SouthKensington- Olde Kensington northeast,53,31.65,370,2016-05..2017-09,Lower North
+160918,2016-12-01,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,Wissinoming NDEL (2),4,1.44,22,2016-05..2017-09,North Delaware
+160715,2016-12-01,2016-2019,Squilla,zoning_map,snapshot_diff,Applicant,East Kensington Fix,1,1.09,14,2016-05..2017-09,River Wards
+160869,2016-12-01,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Philadelphia University SP-INS,6,100.98,18,2016-05..2017-09,Lower Northwest
+160776,2016-12-01,2016-2019,Squilla,zoning_map,snapshot_diff,DistrictPlan,South of Oregon 1st District,48,26.61,1045,2016-05..2017-09,South
+160917,2016-12-01,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Wissinoming NDEL (1),19,4.37,52,2016-05..2017-09,North Delaware
+160969,2016-12-08,2016-2019,Clarke,zoning_map,snapshot_diff,DistrictPlan,Logan Square - All,36,45.98,208,2016-05..2017-09,Central
+160916,2016-12-08,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Frankford Ave Mayfair NDEL,44,22.37,90,2016-05..2017-09,North Delaware
+160947,2016-12-08,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,American Street: Berks to Indiana,114,61.22,741,2016-05..2017-09,Lower North;North
+160951,2016-12-08,2016-2019,Bass,zoning_map,snapshot_diff,Applicant,Logan Triangle,26,32.14,32,2016-05..2017-09,Upper North
+160920,2016-12-08,2016-2019,Squilla,zoning_map,snapshot_diff,DistrictPlan,Callowhill West Superblocks,5,28.76,28,2016-05..2017-09,Central
+161004,2017-04-20,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,7777R State,5,73.28,2,2016-05..2017-09,North Delaware
+161112,2017-04-20,2016-2019,Squilla,zoning_map,snapshot_diff,DistrictPlan,Queen Village - All,93,35.23,1324,2016-05..2017-09,Central;South
+170005,2017-04-20,2016-2019,Clarke,zoning_map,snapshot_diff,DistrictPlan,Cabot /Cecil B Moore,132,57.87,1159,2016-05..2017-09,Lower North
+170007,2017-04-20,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Ridge Avenue Wissahickon,37,35.84,191,2016-05..2017-09,Lower Northwest
+170019,2017-04-20,2016-2019,Squilla,zoning_map,snapshot_diff,DistrictPlan,Harrowgate: 1st District,267,196.13,3365,2016-05..2017-09,River Wards
+170021,2017-04-20,2016-2019,Bass,zoning_map,snapshot_diff,OtherPlan,Happy Hollow/Pulaski Ave,1,0.52,1,2016-05..2017-09,Upper Northwest
+170107,2017-04-20,2016-2019,Clarke,zoning_map,snapshot_diff,OtherPlan,Strawberry Mansion High School,1,4.48,1,2016-05..2017-09,Lower North
+170140-A,2017-05-11,2016-2019,Clarke,zoning_map,snapshot_diff,DistrictPlan,West Poplar,102,55.98,608,2016-05..2017-09,Central;Lower North
+170194,2017-05-11,2016-2019,Clarke,zoning_map,snapshot_diff,OtherPlan,Gideon Community School,1,2.02,4,2016-05..2017-09,Lower North
+170310,2017-05-11,2016-2019,Squilla,zoning_map,snapshot_diff,DistrictPlan,Kensington and Somerset - 1st District,29,29.33,193,2016-05..2017-09,River Wards
+170331,2017-05-11,2016-2019,Clarke,zoning_map,snapshot_diff,OtherPlan,Dobbins,2,3.92,1,2016-05..2017-09,Lower North
+170333,2017-05-11,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,OtherPlan,1300 Fillmore Street,13,18.15,429,2016-05..2017-09,Lower Northeast
+160680,2017-05-11,2016-2019,Johnson,zoning_map,snapshot_diff,DistrictPlan,Girard Estates,244,104.85,2767,2016-05..2017-09,South
+170265-A,2017-05-25,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Industrial Waterfront Focus Area NDEL,33,141.93,183,2016-05..2017-09,North Delaware
+170516,2017-06-22,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,West Kensington- Norris Square,201,59.24,2679,2016-05..2017-09,Lower North
+170503,2017-06-22,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Wissinoming NDEL (3),22,18.52,126,2016-05..2017-09,North Delaware
+170501,2017-06-22,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Mayfair NDEL,18,12.02,95,2016-05..2017-09,North Delaware
+170496,2017-06-22,2016-2019,Blackwell,zoning_map,snapshot_diff,DistrictPlan,East Parkside,62,30.76,891,2016-05..2017-09,West Park
+170476,2017-06-22,2016-2019,Squilla,zoning_map,snapshot_diff,OtherPlan,901 N. Front Street,1,0.49,2,2016-05..2017-09,Central
+170436,2017-06-22,2016-2019,O'Neill,zoning_map,snapshot_diff,Council,Knights & Clarendon,1,0.78,1,2016-05..2017-09,Lower Far Northeast
+170463,2017-06-22,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,East Torresdale NDEL,53,159.89,807,2016-05..2017-09,Lower Far Northeast;North Delaware
+170266,2017-06-22,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,New West Development,1,1.57,1,2016-05..2017-09,West
+170192,2017-06-22,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,Penn Dental,1,1.21,0,2016-05..2017-09,University Southwest
+170465,2017-06-22,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Central Roxborough Residential,115,127.21,1511,2016-05..2017-09,Lower Northwest
+170403,2017-06-22,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,Shedwick & Clearfield,1,0.34,5,2016-05..2017-09,North
+170398,2017-06-22,2016-2019,Blackwell,zoning_map,snapshot_diff,Community,Mantua,253,90.16,2363,2016-05..2017-09,West
+170428,2017-06-22,2016-2019,Clarke,zoning_map,snapshot_diff,Other,PHA North Central Choice Phase 3 and 5,5,5.86,18,2016-05..2017-09,Lower North
+170430,2017-06-22,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,Kensington - Cambria to Allegheny,22,15.06,177,2016-05..2017-09,River Wards
+160839,2017-06-22,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,Schuylkill Yards Phase 1,2,4.81,5,2016-05..2017-09,University Southwest
+170405,2017-10-12,2016-2019,Squilla,zoning_map,snapshot_diff,Community,Oakdale and Tulip,2,0.9,35,2017-09..2018-07,River Wards
+170819,2017-11-30,2016-2019,Clarke,zoning_map,snapshot_diff,DistrictPlan,Ludlow,135,66.14,882,2017-09..2018-07,Lower North
+170902-A,2017-11-30,2016-2019,Parker,zoning_map,snapshot_diff,OtherPlan,Vernon Road (East Mount Airy /NCA),1,1.22,16,2017-09..2018-07,Upper North
+170924,2017-11-30,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Torresdale Ave Tacony NDEL,29,15.08,118,2017-09..2018-07,North Delaware
+170987,2017-12-14,2016-2019,Blackwell,zoning_map,snapshot_diff,Community,Spruce Hill,11,7.29,150,2017-09..2018-07,University Southwest
+170990,2017-12-14,2016-2019,Clarke,zoning_map,snapshot_diff,Other,23rd and Oxford,1,0.81,19,2017-09..2018-07,Lower North
+170997-A,2018-02-01,2016-2019,Jones,zoning_map,snapshot_diff,OtherPlan,Venice Island,1,5.61,61,2017-09..2018-07,Lower Northwest
+170793,2018-02-15,2016-2019,Clarke,zoning_map,snapshot_diff,DistrictPlan,South Kensington-Olde Kensington south,91,35.87,615,2017-09..2018-07,Lower North
+180005,2018-03-08,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,Beeber Annex,1,0.96,2,2017-09..2018-07,West Park
+180075,2018-03-08,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Holme Circle,2,1.9,2,2017-09..2018-07,Lower Far Northeast
+171003,2018-03-08,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,North 5th Street,153,58.23,1798,2017-09..2018-07,North
+171002,2018-03-08,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,Juniata Park,136,189.4,4491,2017-09..2018-07,North
+170996,2018-03-08,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Ridge II,48,55.04,223,2017-09..2018-07,Lower Northwest
+170995,2018-03-08,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Germany Hill,42,93.6,437,2017-09..2018-07,Lower Northwest
+171128,2018-03-08,2016-2019,Squilla,zoning_map,snapshot_diff,Applicant,600 Block Moore,2,0.96,27,2017-09..2018-07,South
+180097,2018-04-05,2016-2019,Blackwell,other_substantive,snapshot_diff,Applicant,Penn Master Plan Amendment-  3620 Locust Walk,1,1.15,3,2017-09..2018-07,Lower Northwest
+180101,2018-04-05,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,St Marys Manayunk,1,0.45,2,2017-09..2018-07,Lower Northwest
+180137,2018-04-05,2016-2019,Parker,zoning_map,snapshot_diff,DistrictPlan,Olney,30,90.25,940,2017-09..2018-07,Lower Northeast;Upper North
+180385,2018-06-07,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Ridge Park Rezoning,17,29.71,133,2017-09..2018-07,Lower Northwest
+180395,2018-06-07,2016-2019,O'Neill,zoning_map,snapshot_diff,DistrictPlan,Pelbano Recreation Center,2,9.98,1,2017-09..2018-07,Central Northeast
+180507,2018-06-21,2016-2019,Jones,zoning_map,snapshot_diff,OtherPlan,Billy Murphy's Irish Saloon,1,0.1,3,2018-07..2019-12,Lower Northwest
+180519,2018-06-21,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,Kensington/Harrowgate,401,156.56,4847,2018-07..2019-12,North
+180518,2018-06-21,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,OtherPlan,Northwood RM2,3,1.87,18,2018-07..2019-12,Lower Northeast
+180517,2018-06-21,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,OtherPlan,1300 Fillmore 2018,2,0.13,4,2018-07..2019-12,Lower Northeast
+180505,2018-06-21,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,63rd Street,8,5.74,88,2018-07..2019-12,West
+180423,2018-06-21,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Upper Holmesburg NDEL,35,99.01,212,2018-07..2019-12,Lower Far Northeast;North Delaware
+180454,2018-06-21,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Sandalwood Apts,8,21.53,300,2018-07..2019-12,Lower Far Northeast
+180427,2018-06-21,2016-2019,O'Neill,zoning_map,snapshot_diff,DistrictPlan,Parkwood Youth Organization,1,24.29,0,2018-07..2019-12,Lower Far Northeast
+180426,2018-06-21,2016-2019,Johnson,zoning_map,snapshot_diff,DistrictPlan,Southern Blvd (Vet Neighbors),8,7.72,167,2018-07..2019-12,Lower South
+180286-A,2018-06-21,2016-2019,Clarke,zoning_map,snapshot_diff,DistrictPlan,Francisville Left-overs,114,29.41,819,2018-07..2019-12,Central;Lower North
+180503,2018-06-21,2016-2019,Henon,zoning_map,snapshot_diff,DistrictPlan,Welshwood Apartments,4,20.11,10,2018-07..2019-12,Lower Far Northeast
+180645,2018-10-18,2016-2019,Clarke,zoning_map,snapshot_diff,Applicant,Temple - Broad and Master,1,0.82,1,2018-07..2019-12,Lower North
+180697,2018-10-18,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,48th and Parkside,2,1.37,1,2018-07..2019-12,West Park
+180698,2018-10-18,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Overbrook,99,147.8,3087,2018-07..2019-12,West;West Park
+180732,2018-10-18,2016-2019,Jones,zoning_map,snapshot_diff,OtherPlan,461 Parker,1,0.02,1,2018-07..2019-12,Lower Northwest
+180872,2018-11-29,2016-2019,Bass,zoning_map,snapshot_diff,DistrictPlan,West Central Mount Airy,14,12.84,128,2018-07..2019-12,Upper Northwest
+180907,2018-11-29,2016-2019,Henon,zoning_map,snapshot_diff,OtherPlan,Port Richmond East Corrective,21,24.41,148,2018-07..2019-12,River Wards
+180971,2018-12-13,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,3449 Scotts Lane,1,3.31,1,2018-07..2019-12,North
+180970,2018-12-13,2016-2019,Henon,zoning_map,snapshot_diff,OtherPlan,Britton Industries,1,48.88,5,2018-07..2019-12,North Delaware
+180966,2018-12-13,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,Belmont - East Parkside,6,3.61,13,2018-07..2019-12,West Park
+180948,2018-12-13,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,Hillside and Flamingo,1,0.08,1,2018-07..2019-12,Lower Northwest
+181005-A,2019-03-07,2016-2019,Quiñones Sánchez,zoning_map,snapshot_diff,DistrictPlan,Hunting Park,338,191.13,5274,2018-07..2019-12,North;Upper North
+190016,2019-03-07,2016-2019,Bass,zoning_map,snapshot_diff,DistrictPlan,Ogontz,162,115.95,2952,2018-07..2019-12,Upper North
+190058,2019-03-07,2016-2019,Clarke,zoning_map,snapshot_diff,OtherPlan,St. Laurentius,1,0.2,8,2018-07..2019-12,River Wards
+190151,2019-05-02,2016-2019,Clarke,zoning_map,snapshot_diff,Applicant,PHA 20th and Oxford,1,0.37,0,2018-07..2019-12,Lower North
+190448,2019-06-20,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,Hunting Park and Indiana,1,1.4,4,2018-07..2019-12,North
+190447,2019-06-20,2016-2019,Jones,zoning_map,snapshot_diff,DistrictPlan,Wissahickon Park Clean Up,17,263.3,53,2018-07..2019-12,Lower Northwest
+190444-A,2019-06-20,2016-2019,Clarke,zoning_map,snapshot_diff,Applicant,17th and Vine,1,3.94,4,2018-07..2019-12,Central
+190435,2019-06-20,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,3201 Race,1,0.06,0,2018-07..2019-12,University Southwest
+190415,2019-06-20,2016-2019,Squilla,zoning_map,snapshot_diff,DistrictPlan,S 7th Street Area,103,13.36,521,2018-07..2019-12,South
+190407,2019-06-20,2016-2019,Jones,zoning_map,snapshot_diff,Applicant,659 N 56th,1,0.03,1,2018-07..2019-12,West
+190362,2019-06-20,2016-2019,Squilla,zoning_map,snapshot_diff,Applicant,4th and Race,1,0.53,1,2018-07..2019-12,Central
+190409,2019-06-20,2016-2019,Johnson,zoning_map,snapshot_diff,DistrictPlan,Cemetery Ave,219,149.17,3997,2018-07..2019-12,Lower Southwest;University Southwest
+190359,2019-06-20,2016-2019,O'Neill,zoning_map,snapshot_diff,Council,Grant & Blvd,2,47.36,8,2018-07..2019-12,Lower Far Northeast
+190181,2019-06-20,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,Schuylkill Yards,3,6.27,5,2018-07..2019-12,University Southwest
+190254,2019-06-20,2016-2019,O'Neill,zoning_map,snapshot_diff,Council,Philadelphia Mills Environs,3,125.27,33,2018-07..2019-12,Lower Far Northeast
+190256,2019-06-20,2016-2019,Bass,zoning_map,snapshot_diff,DistrictPlan,Mt. Airy- Germantown Ave,44,46.96,240,2018-07..2019-12,Upper Northwest
+190360,2019-06-20,2016-2019,O'Neill,zoning_map,snapshot_diff,Council,Saligman Apartments,1,1.97,1,2018-07..2019-12,Upper Far Northeast
+190312,2019-06-20,2016-2019,Johnson,zoning_map,snapshot_diff,DistrictPlan,CCRA-South of Spruce,74,15.98,328,2018-07..2019-12,Central
+190356,2019-06-20,2016-2019,Johnson,code_amendment,snapshot_diff,Applicant,West Oregon Avenue Overlay,1,17.92,9,2018-07..2019-12,South
+190306,2019-06-20,2016-2019,Clarke,zoning_map,snapshot_diff,DistrictPlan,11th and Venango Play Lot,1,0.82,1,2018-07..2019-12,North
+190551,2019-10-24,2016-2019,Blackwell,zoning_map,snapshot_diff,DistrictPlan,Saunders Park,2,14.15,2,2018-07..2019-12,University Southwest
+190711,2019-10-24,2016-2019,Johnson,zoning_map,snapshot_diff,DistrictPlan,Lower Moyamensing,38,23.07,780,2018-07..2019-12,South
+190451,2019-12-05,2016-2019,Johnson,zoning_map,snapshot_diff,Applicant,2401 Washington Ave,1,1.43,20,2018-07..2019-12,Central
+190718,2019-12-05,2016-2019,Bass,zoning_map,snapshot_diff,DistrictPlan,Cliveden Park,43,46.04,636,2019-12..2020-06,Upper Northwest
+190762,2019-12-05,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,3800 block of Chestnut,1,1.01,1,2019-12..2020-06,University Southwest
+190763,2019-12-05,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,3800 Chestnut North Side,1,1.48,2,2019-12..2020-06,University Southwest
+190825,2019-12-05,2016-2019,Blackwell,zoning_map,snapshot_diff,OtherPlan,339-41 Sloan St ,1,0.04,2,2019-12..2020-06,University Southwest
+190917,2019-12-12,2016-2019,Squilla,zoning_map,snapshot_diff,DistrictPlan,LoMo Combo,74,16.06,119,2019-12..2020-06,South
+190902,2019-12-12,2016-2019,Clarke,zoning_map,snapshot_diff,Applicant,2100 Market St,2,1.14,6,2019-12..2020-06,Central
+190898,2019-12-12,2016-2019,Blackwell,zoning_map,snapshot_diff,DistrictPlan,Kingsessing,194,230.9,7453,2019-12..2020-06,University Southwest
+190897,2019-12-12,2016-2019,Blackwell,zoning_map,snapshot_diff,DistrictPlan,PHA West Park Towers and Vicinity,12,23.81,110,2019-12..2020-06,University Southwest
+190894,2019-12-12,2016-2019,Blackwell,zoning_map,snapshot_diff,DistrictPlan,Cobbs Creek SE Quad,92,109.48,3530,2019-12..2020-06,University Southwest;West
+190890,2019-12-12,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,West Catholic ,1,1.55,1,2018-07..2019-12,University Southwest
+190891,2019-12-12,2016-2019,Blackwell,zoning_map,snapshot_diff,Applicant,Medical Examiner and Consortium,5,3.82,3,2019-12..2020-06,University Southwest
+190889,2019-12-12,2016-2019,Blackwell,zoning_map,snapshot_diff,Community,Powelton Village Request,6,0.87,39,2019-12..2020-06,University Southwest
+190766,2019-12-12,2016-2019,Johnson,zoning_map,snapshot_diff,Applicant,2200 Market St,1,0.6,3,2019-12..2020-06,Central
+190638-A,2019-12-12,2016-2019,Blackwell,zoning_map,snapshot_diff,DistrictPlan,Garden Court,41,31.88,532,2019-12..2020-06,University Southwest;West
+190893,2019-12-12,2016-2019,Blackwell,zoning_map,snapshot_diff,OtherPlan,843-5 Preston St Rezoning,2,1.17,18,2019-12..2020-06,West
+200013,2020-03-05,2020-2023,Johnson,zoning_map,snapshot_diff,DistrictPlan,Vare Rec Redux,1,3.68,1,2019-12..2020-06,South
+200346,2020-06-25,2020-2023,Jones,zoning_map,snapshot_diff,Applicant,56th and Market,4,8.09,12,2020-06..2021-12,West
+200095,2020-10-01,2020-2023,Squilla,zoning_map,snapshot_diff,Community,Society Hill Remapping Redux,41,16.29,199,2020-06..2021-12,Central
+200144,2020-10-01,2020-2023,Clarke,zoning_map,snapshot_diff,Community,Brewerytown - 24th to 25th,22,5.99,233,2020-06..2021-12,Lower North
+200161,2020-10-01,2020-2023,Jones,zoning_map,snapshot_diff,Applicant,Manayunk Crossing,1,4.61,1,2020-06..2021-12,Lower Northwest
+200416,2020-12-03,2020-2023,Henon,zoning_map,snapshot_diff,DistrictPlan,Bridesburg Park,4,95.79,6,2020-06..2021-12,River Wards
+200601,2020-12-10,2020-2023,Gauthier,zoning_map,snapshot_diff,Council,Haverford Village II,1,1.32,10,2020-06..2021-12,West
+200602,2020-12-10,2020-2023,Gauthier,zoning_map,snapshot_diff,Council,30th and Chestnut Redux,1,0.69,1,2020-06..2021-12,University Southwest
+200571,2020-12-10,2020-2023,Clarke,zoning_map,snapshot_diff,Council,1100 Diamond Street,1,1.91,16,2020-06..2021-12,Lower North
+200592,2020-12-10,2020-2023,Jones,zoning_map,snapshot_diff,Applicant,Philadelphia Youth Basketball,1,4.82,2,2020-06..2021-12,North
+210207,2021-04-29,2020-2023,O'Neill,zoning_map,snapshot_diff,OtherPlan,CA-2 to CA-1 10th District,21,157.67,79,2020-06..2021-12,Central Northeast;Lower Far Northeast;Upper Far Northeast
+210246,2021-04-29,2020-2023,Henon,zoning_map,snapshot_diff,Applicant,PWD Northeast Treatment Plant,1,0.98,25,2020-06..2021-12,River Wards
+210247,2021-04-29,2020-2023,Jones,zoning_map,snapshot_diff,DistrictPlan,Carroll Park,177,90.8,2816,2020-06..2021-12,West
+200713,2021-06-10,2020-2023,Quiñones Sánchez,zoning_map,snapshot_diff,Community,Norris Square Fixes,280,72.15,2047,2020-06..2021-12,Lower North
+210467,2021-06-24,2020-2023,Clarke,zoning_map,snapshot_diff,Applicant,PHA- 20th/Cecil B Moore,3,2.93,3,2020-06..2021-12,Lower North
+210468,2021-06-24,2020-2023,Clarke,zoning_map,snapshot_diff,Council,Girard Avenue,12,8.74,25,2020-06..2021-12,Lower North
+210480,2021-06-24,2020-2023,Gauthier,zoning_map,snapshot_diff,Applicant,CHOP Osler,3,10.11,6,2020-06..2021-12,University Southwest
+210483,2021-06-24,2020-2023,Squilla,zoning_map,snapshot_diff,Applicant,2201 E Allegheny Ave,1,7.21,1,2020-06..2021-12,River Wards
+210484,2021-06-24,2020-2023,Bass,zoning_map,snapshot_diff,DistrictPlan,Nicetown (South),131,116.13,1820,2020-06..2021-12,North
+210638,2021-11-04,2020-2023,Squilla,zoning_map,snapshot_diff,Applicant,/SMH overlay and remapping,2,2.96,4,2021-12..2022-12,South
+210687,2021-11-04,2020-2023,Squilla,zoning_map,snapshot_diff,Applicant,E William St,1,1.25,71,2021-12..2022-12,River Wards
+210863,2021-12-09,2020-2023,Quiñones Sánchez,zoning_map,snapshot_diff,Council,Norris Square Affordable,31,9.63,474,2021-12..2022-12,Lower North
+210744,2021-12-09,2020-2023,Henon,zoning_map,snapshot_diff,Council,9242 N Delaware Ave,1,0.66,3,2021-12..2022-12,North Delaware
+210861,2021-12-09,2020-2023,Clarke,zoning_map,snapshot_diff,DistrictPlan,St. Laurentius (un-remapping),1,0.2,8,2021-12..2022-12,River Wards
+210686,2021-12-09,2020-2023,Squilla,zoning_map,snapshot_diff,Applicant,900 Block Walnut Street,1,3.19,3,2021-12..2022-12,Central
+210926,2021-12-16,2020-2023,Henon,zoning_map,snapshot_diff,DistrictPlan,Frankford & Academy,3,11.36,44,2021-12..2022-12,Lower Far Northeast
+210689,2021-12-16,2020-2023,Bass,zoning_map,snapshot_diff,Applicant,Oak Lane Diner,1,0.31,1,2021-12..2022-12,Upper North
+210922,2022-01-20,2020-2023,Jones,zoning_map,snapshot_diff,Council,Ridge Avenue Fountain to Paoli,6,8.83,19,2021-12..2022-12,Lower Northwest
+210807,2022-03-10,2020-2023,Bass,zoning_map,snapshot_diff,Other,PPR West Penn St Park,1,0.07,3,2021-12..2022-12,Upper Northwest
+220005,2022-03-10,2020-2023,Jones,zoning_map,snapshot_diff,Council,54th and Girard,7,5.7,41,2021-12..2022-12,West
+210933,2022-05-05,2020-2023,Squilla,zoning_map,snapshot_diff,Applicant,16 Snyder Ave,1,5.31,1,2021-12..2022-12,South
+220451,2022-06-23,2020-2023,Gauthier,zoning_map,snapshot_diff,DistrictPlan,52nd Street (2021),101,52.07,1238,2021-12..2022-12,West
+220450,2022-06-23,2020-2023,Gauthier,zoning_map,snapshot_diff,Council,51st and Woodland,2,0.99,5,2021-12..2022-12,University Southwest
+220445,2022-06-23,2020-2023,Parker,zoning_map,snapshot_diff,DistrictPlan,Burlholme (9th),4,16.18,5,2021-12..2022-12,Central Northeast
+220363,2022-06-23,2020-2023,Gauthier,zoning_map,snapshot_diff,Applicant,UPenn Ott Center Master Plan and Zoning Map Amendments,4,15.72,2,2021-12..2022-12,University Southwest
+220776,2022-12-01,2020-2023,O'Neill,zoning_map,snapshot_diff,Council,10th District CMX-2 to CMX-1,78,93.41,376,2022-12..2023-03,Central Northeast;Lower Far Northeast;Upper Far Northeast
+220917,2022-12-15,2020-2023,Jones,zoning_map,snapshot_diff,Other,Belmont Resevoir,3,61.8,4,2022-12..2023-03,West Park
+220919,2022-12-15,2020-2023,Jones,zoning_map,snapshot_diff,Applicant,3300 Henry Avenue,1,12.84,1,2022-12..2023-03,Lower Northwest
+220942,2023-01-26,2020-2023,Jones,zoning_map,snapshot_diff,Council,4862-70 Parkside Ave,1,0.55,1,2022-12..2023-03,West Park
+220973,2023-03-09,2020-2023,Bass,zoning_map,snapshot_diff,Council,North 17th Street I-3,1,3.72,4,2022-12..2023-03,North
+230107,2023-04-13,2020-2023,Jones,zoning_map,snapshot_diff,Applicant,63rd and Callowhill SP-CIV,1,1.29,1,2023-03..2024-12,West
+230034-A,2023-04-13,2020-2023,Gauthier,zoning_map,snapshot_diff,DistrictPlan,Belmont,168,75.48,1757,2023-03..2024-12,West
+230302,2023-06-15,2020-2023,Jones,zoning_map,snapshot_diff,Applicant,Hawk Hill SP-INS Amendment,2,4.18,2,2023-03..2024-12,West Park
+230407,2023-06-22,2020-2023,Clarke,zoning_map,snapshot_diff,Applicant,Project HOME Hunting Park,3,1.42,2,2023-03..2024-12,North
+230412,2023-06-22,2020-2023,Gauthier,zoning_map,snapshot_diff,Council,Bartram Village,6,28.12,4,2023-03..2024-12,University Southwest
+230442,2023-06-22,2020-2023,Lozada,zoning_map,snapshot_diff,Applicant,4735 Duffield Avenue,1,0.21,1,2023-03..2024-12,Lower Northeast
+230446,2023-06-22,2020-2023,Gauthier,zoning_map,snapshot_diff,Council,ACANA 55th and Chester St,1,0.29,1,2023-03..2024-12,University Southwest
+230447,2023-06-22,2020-2023,Gauthier,zoning_map,snapshot_diff,Council,50th and Warrington,1,1.9,2,2023-03..2024-12,University Southwest
+230455,2023-06-22,2020-2023,Bass,zoning_map,snapshot_diff,DistrictPlan,Germantown North,52,34.94,162,2023-03..2024-12,Upper Northwest
+230547,2023-11-02,2020-2023,Clarke,zoning_map,snapshot_diff,Council,3000 block N Marshall,1,0.11,4,2023-03..2024-12,North
+230585,2023-11-02,2020-2023,Bass,zoning_map,snapshot_diff,DistrictPlan,West Germantown North,39,64.59,188,2023-03..2024-12,Upper Northwest
+230627,2023-11-02,2020-2023,Squilla,zoning_map,snapshot_diff,Community,Northern Liberties Rear Streets,15,2.77,108,2023-03..2024-12,Central
+230650,2023-11-02,2020-2023,Gauthier,zoning_map,snapshot_diff,Council,5000 Block of Market,5,5.05,18,2023-03..2024-12,University Southwest;West
+230782,2023-12-14,2020-2023,Squilla,zoning_map,snapshot_diff,Applicant,3001 Martha Street RSA6,2,1.72,56,2023-03..2024-12,River Wards
+230780,2023-12-14,2020-2023,Driscoll,zoning_map,snapshot_diff,Applicant,3364 Braddock Rezoning,1,0.1,1,2023-03..2024-12,River Wards
+230745,2023-12-14,2020-2023,Johnson,zoning_map,snapshot_diff,Applicant,23rd and Greenwich RSA6,2,0.8,46,2023-03..2024-12,South
+230770,2023-12-14,2020-2023,Clarke,zoning_map,snapshot_diff,Applicant,Parkway Central Library - 1800 block of Wood Street CMX4 with Overlay,2,6.49,2,2023-03..2024-12,Central
+230714,2023-12-14,2020-2023,Lozada,zoning_map,snapshot_diff,Applicant,Mosaic at Frankford,3,2.44,2,2023-03..2024-12,Lower Northeast
+230651,2023-12-14,2020-2023,Gauthier,zoning_map,snapshot_diff,DistrictPlan,Belmont Revisions,1,0.4,2,2023-03..2024-12,West
+230744,2023-12-14,2020-2023,Johnson,zoning_map,snapshot_diff,Applicant,1300 block of Dover Street LIHTC RSA6,2,0.79,49,2023-03..2024-12,South
+240064,2024-03-07,2024-2027,Driscoll,zoning_map,snapshot_diff,Council,AMY School. Port Richmond. River Wards,1,1.45,1,2023-03..2024-12,River Wards
+240065,2024-03-07,2024-2027,Driscoll,zoning_map,snapshot_diff,Council,Thomas Holme School,1,15.42,2,2023-03..2024-12,Lower Far Northeast
+240066,2024-04-18,2024-2027,Squilla,zoning_map,snapshot_diff,Applicant,4xx Vine St,1,0.26,1,2023-03..2024-12,Central
+240159,2024-04-18,2024-2027,Bass,zoning_map,snapshot_diff,Council,West Mount Airy RM-1,4,8.31,95,2023-03..2024-12,Upper Northwest
+240215,2024-05-09,2024-2027,Lozada,zoning_map,snapshot_diff,Applicant,HACE Rail Park 239 W Indiana Ave,1,1.22,1,2023-03..2024-12,North
+240216,2024-05-09,2024-2027,Lozada,zoning_map,snapshot_diff,Applicant,2739 N 5th Street,3,0.27,4,2023-03..2024-12,Lower North;North
+240247-A,2024-05-16,2024-2027,Driscoll,zoning_map,snapshot_diff,Unknown,"Kensington Avenue, Buckius Street, Frankford Avenue, and Tioga Street",7,16.49,71,2023-03..2024-12,River Wards
+240281,2024-05-16,2024-2027,Young,zoning_map,snapshot_diff,Council,Yorktown.10th and Jefferson.5th Council District Remap,8,13.68,92,2023-03..2024-12,Lower North
+240012-A,2024-05-23,2024-2027,Jones,zoning_map,snapshot_diff,Applicant,/FDO Queen Lane Spins,3,91.47,3,2023-03..2024-12,Lower Northwest
+240220-A,2024-05-30,2024-2027,O'Neill,zoning_map,snapshot_diff,Council,Somerton Remapping,4,37.09,8,2023-03..2024-12,Upper Far Northeast
+240415,2024-06-13,2024-2027,Johnson,zoning_map,snapshot_diff,Applicant,8800 Block of Tinicum Avenue,2,29.76,1,2023-03..2024-12,Lower Southwest
+240421,2024-06-13,2024-2027,Jones,zoning_map,snapshot_diff,Community,Ridge Ave Remap,20,27.53,62,2023-03..2024-12,Lower Northwest
+240385,2024-06-13,2024-2027,Squilla,zoning_map,snapshot_diff,Applicant,600 block of Snyder Avenue.SEAMAC base zoning,1,0.34,11,2023-03..2024-12,South
+240426,2024-06-13,2024-2027,Lozada,zoning_map,snapshot_diff,Other,Friends Health Center,1,98.82,2,2023-03..2024-12,Lower Northeast
+240499,2024-10-31,2024-2027,Squilla,zoning_map,snapshot_diff,Community,Washington West Bespoke,53,13.85,182,2023-03..2024-12;2024-12..2025-12,Central
+240871,2024-12-12,2024-2027,Phillips,zoning_map,snapshot_diff,Council,6233 N Broad Split Zoning,1,0.09,0,2024-12..2025-12,Upper North
+241055,2024-12-12,2024-2027,Johnson,zoning_map,snapshot_diff,Applicant,700 Packer Avenue,1,12.13,1,2024-12..2025-12,Lower South
+241059,2024-12-12,2024-2027,Young,zoning_map,snapshot_diff,Council,Hunting Park South 5th District,84,72.76,1071,2024-12..2025-12,North
+250207,2025-05-01,2024-2027,Squilla,zoning_map,snapshot_diff,Community,Passyunk Square ICMX to RSA5,1,0.57,18,2024-12..2025-12,South
+250371,2025-06-05,2024-2027,Gauthier,zoning_map,snapshot_diff,Other,CSI Forensic Lab,1,0.96,1,2024-12..2025-12,University Southwest
+250378,2025-06-05,2024-2027,O'Neill,zoning_map,snapshot_diff,Council,8300 Castor Avenue - Farrell Elementary School CMX-4 to SP-CIV,2,3.82,1,2024-12..2025-12,Central Northeast
+250431,2025-06-12,2024-2027,Young,zoning_map,snapshot_diff,Applicant,"Roy Street, 11th Street, Allegheny Avenue, and Germantown Avenue",1,0.27,1,2024-12..2025-12,North
+250706,2025-10-16,2024-2027,Phillips,zoning_map,snapshot_diff,Applicant,5751 N Broad Street,1,0.36,1,2024-12..2025-12,Upper North
+250719,2025-10-16,2024-2027,Young,zoning_map,snapshot_diff,Applicant,Habitat for Humanity 19th and Montgomery,2,0.39,3,2024-12..2025-12,Lower North
+250767,2025-10-30,2024-2027,Johnson,zoning_map,snapshot_diff,Council,Repealing of Bill No. 240415 In Its Entirety,2,29.54,1,2024-12..2025-12,Lower Southwest
+250811,2025-10-30,2024-2027,Bass,zoning_map,snapshot_diff,Council,Ardleigh and Sedgwick RM1 to RTA1,1,2.22,16,2024-12..2025-12,Upper Northwest
+250493-AA,2025-11-13,2024-2027,Young,zoning_map,snapshot_diff,Council,Hunting Park North 5th District,67,72.07,1199,2024-12..2025-12,North
+250891,2025-11-20,2024-2027,Bass,zoning_map,snapshot_diff,Council,"N. Sydenham Street, Venango Street, N. Smedley Street, and W. Tioga Street",2,0.57,22,2024-12..2025-12,North
+250987,2025-12-11,2024-2027,Jones,zoning_map,snapshot_diff,Other,PWD Upper Roxborough Clear Wells and Storage Basins,1,30.22,1,2025-12..2026-12,Lower Northwest
+250985,2025-12-11,2024-2027,Jones,zoning_map,snapshot_diff,Applicant,Rezone the 5000 Block of Nevada Street,1,0.15,1,2025-12..2026-12,West Park
+250947,2025-12-11,2024-2027,Jones,zoning_map,snapshot_diff,Applicant,"House of Umoja.N Frazier St., Master St., N Ithan St., and Media St",2,0.17,7,2025-12..2026-12,West
+250984,2025-12-11,2024-2027,Jones,zoning_map,snapshot_diff,Other,PWD Roxborough Pump Station and Lower Roxborough Filtered Water Basins,3,23.81,1,2025-12..2026-12,Lower Northwest
+251031,2026-02-12,2024-2027,Johnson,zoning_map,snapshot_diff,Council,Repealing 7th and Packer Bill No. 241055,1,12.13,1,2025-12..2026-12,Lower South
+260022,2026-03-19,2024-2027,Jones,zoning_map,snapshot_diff,Applicant,Rezone the Wissahickon Transit Center to ICMX,1,5.24,3,2025-12..2026-12,Lower Northwest
+260297,2026-05-28,2024-2027,Gauthier,zoning_map,snapshot_diff,Applicant,Rezone 3701 Civic Center Boulevard,1,6.58,2,2025-12..2026-12,University Southwest
+260212,2026-05-28,2024-2027,Lozada,zoning_map,snapshot_diff,Applicant,Rezone 2000 McKinley Street,1,0.07,1,2025-12..2026-12,North Delaware
+260301,2026-05-28,2024-2027,Driscoll,zoning_map,snapshot_diff,Applicant,Tacony Boat Launch,4,38.8,3,2025-12..2026-12,North Delaware
+260207,2026-06-04,2024-2027,Johnson,zoning_map,snapshot_diff,Council,Rezone 3100 Penrose Ferry Road,2,14.45,2,2025-12..2026-12,Lower South
+260302-A,2026-06-04,2024-2027,Bass,zoning_map,snapshot_diff,Applicant,3031 N 21st Street LIHTC,2,1.06,1,2025-12..2026-12,North
+260523,2026-06-11,2024-2027,Jones,zoning_map,snapshot_diff,Applicant,Former Budd Manufacturing 4th Council District,1,44.23,11,2025-12..2026-12,North
+260239,2026-06-11,2024-2027,Gauthier,zoning_map,snapshot_diff,Council,Rezone Schools in Council District 3 to SPCIV Batch 2,1,8.41,21,2025-12..2026-12,University Southwest
+260211,2026-06-11,2024-2027,Lozada,zoning_map,snapshot_diff,Applicant,HACE 3200 Block of N Hancock Street,13,34.6,24,2025-12..2026-12,North
+260534,2026-06-11,2024-2027,Squilla,zoning_map,snapshot_diff,Council,Port Richmond Turn the Key 1st Council District,3,0.1,3,2025-12..2026-12,River Wards
+260429,2026-10-08,2024-2027,Driscoll,zoning_map,snapshot_diff,Applicant,2173 Butler Street Map Change,1,34.13,2,2025-12..2026-12,River Wards
+260344-A,2026-10-15,2024-2027,Bass,zoning_map,snapshot_diff,Council,Rezone Wagner Middle School,1,2.45,1,2025-12..2026-12,Upper North
+260345-A,2026-10-15,2024-2027,Bass,zoning_map,snapshot_diff,Council,Rezone Fitler Academics Plus Elementary,1,1.06,1,2025-12..2026-12,Upper Northwest
+260298,2026-10-15,2024-2027,Jones,zoning_map,snapshot_diff,Council,Rezone Lankenau High School and Vicinity,2,16.46,2,2025-12..2026-12,Lower Northwest
