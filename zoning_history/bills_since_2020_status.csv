@@ -9,12 +9,12 @@ file_number,final_action,session,prime_sponsor,status,change_areas,acres,propert
 200592,12/10/2020,2020-2023,Jones,measured,1,4.8,2,matched,,,Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 200601,12/10/2020,2020-2023,Gauthier,measured,1,1.3,10,matched,,,"Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by amending certain prov"
 200602,12/10/2020,2020-2023,Gauthier,measured,1,0.7,1,matched,,,"Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by amending certain prov"
-210247,4/29/2021,2020-2023,Jones,measured,177,90.8,2816,matched,,,Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
+210247,4/29/2021,2020-2023,Jones,measured,178,90.8,2817,matched;matched_nearby,,,Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 210228,4/29/2021,2020-2023,Squilla,measured,1,0.4,20,matched_joint,200095,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 210246,4/29/2021,2020-2023,Henon,measured,1,1.0,25,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain portions of the
 210207,4/29/2021,2020-2023,O'Neill,measured,21,157.7,79,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 210204,6/10/2021,2020-2023,Henon,measured,1,27.5,4,matched_other_district,,"Checked against the bill's map exhibit: RSA-3 and parks to I-2, as on the City map",To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
-200713,6/10/2021,2020-2023,Quiñones Sánchez,measured,281,72.3,2048,matched;matched_other_district,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
+200713,6/10/2021,2020-2023,Quiñones Sánchez,measured,285,72.4,2049,matched;matched_nearby;matched_other_district,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 210467,6/24/2021,2020-2023,Clarke,measured,3,2.9,3,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 210468,6/24/2021,2020-2023,Clarke,measured,12,8.7,25,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 210480,6/24/2021,2020-2023,Gauthier,measured,3,10.1,6,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
@@ -39,14 +39,14 @@ file_number,final_action,session,prime_sponsor,status,change_areas,acres,propert
 220450,6/23/2022,2020-2023,Gauthier,measured,2,1.0,5,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 220451,6/23/2022,2020-2023,Gauthier,measured,101,52.1,1238,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 220456,6/23/2022,2020-2023,Squilla,no_change_found,0,0.0,0,,,City mapped SP-PO-A on 4.6 acres that had no district on the earlier copy; the comparison covers changes between districts only,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
-220776,12/1/2022,2020-2023,O'Neill,measured,78,93.4,376,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
+220776,12/1/2022,2020-2023,O'Neill,measured,80,95.1,395,matched;matched_nearby,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 220917,12/15/2022,2020-2023,Jones,measured,3,61.8,4,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 220919,12/15/2022,2020-2023,Jones,measured,1,12.8,1,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designation of certain areas of land lo
 220770,1/26/2023,2020-2023,Clarke,no_change_found,0,0.0,0,,,Corrects the measurements of districts already redrawn; the district change appears under an earlier bill's date,To amend the Philadelphia Zoning Maps by changing the measurements of zoning designations of certain
 220942,1/26/2023,2020-2023,Jones,measured,1,0.6,1,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designation of certain areas of land lo
 220973,3/9/2023,2020-2023,Bass,measured,1,3.7,4,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 230107,4/13/2023,2020-2023,Jones,measured,1,1.3,1,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
-230034-A,4/13/2023,2020-2023,Gauthier,measured,171,75.5,1758,matched;matched_joint;matched_other_district,230651,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
+230034-A,4/13/2023,2020-2023,Gauthier,measured,173,75.6,1760,matched;matched_joint;matched_nearby;matched_other_district,230651,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 230302,6/15/2023,2020-2023,Jones,measured,2,4.2,2,matched,,,To approve a major amendment to the Saint Joseph’s University Master Plan related to a proposed Resi
 230407,6/22/2023,2020-2023,Clarke,measured,3,1.4,2,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 230412,6/22/2023,2020-2023,Gauthier,measured,6,28.1,4,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
@@ -77,7 +77,7 @@ file_number,final_action,session,prime_sponsor,status,change_areas,acres,propert
 240012-A,5/23/2024,2024-2027,Jones,measured,3,91.5,3,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 240220-A,5/30/2024,2024-2027,O'Neill,measured,4,37.1,8,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 240426,6/13/2024,2024-2027,Lozada,measured,1,98.8,2,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
-240421,6/13/2024,2024-2027,Jones,measured,25,27.7,62,matched;matched_other_district,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
+240421,6/13/2024,2024-2027,Jones,measured,28,27.8,62,matched;matched_nearby;matched_other_district,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 240385,6/13/2024,2024-2027,Squilla,measured,1,0.3,11,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 240415,6/13/2024,2024-2027,Johnson,measured,2,29.8,1,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 240499,10/31/2024,2024-2027,Squilla,measured,53,13.9,182,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
@@ -105,13 +105,13 @@ file_number,final_action,session,prime_sponsor,status,change_areas,acres,propert
 250985,12/11/2025,2024-2027,Jones,measured,1,0.2,1,matched,,,Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 250987,12/11/2025,2024-2027,Jones,measured,1,30.2,1,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 251031,2/12/2026,2024-2027,Johnson,measured,1,12.1,1,matched,,,"Repealing in its entirety Bill No. 241055 (approved December 23, 2024), entitled “An ordinance to am"
-260022,3/19/2026,2024-2027,Jones,measured,1,5.2,3,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
+260022,3/19/2026,2024-2027,Jones,measured,2,5.3,3,matched;matched_nearby,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 260074,3/19/2026,2024-2027,Driscoll,not_a_map_change,0,0.0,0,,,"Text amendment or resolution, not a map change","To amend Title 14 of The Philadelphia Code by adding Section 14-546 entitled /SIX, Sixth District Ov"
 260301,5/28/2026,2024-2027,Driscoll,measured,4,38.8,3,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 260212,5/28/2026,2024-2027,Lozada,measured,1,0.1,1,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 260297,5/28/2026,2024-2027,Gauthier,measured,1,6.6,2,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 260238,6/4/2026,2024-2027,Gauthier,pending_on_map,0,0.0,0,,,The City map flags these polygons as pending this bill; the new district is not applied yet,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
-260207,6/4/2026,2024-2027,Johnson,measured,2,14.4,2,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
+260207,6/4/2026,2024-2027,Johnson,measured,3,15.8,2,matched;matched_nearby,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 260302-A,6/4/2026,2024-2027,Bass,measured,2,1.1,1,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 260239,6/11/2026,2024-2027,Gauthier,measured,1,8.4,21,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l
 260534,6/11/2026,2024-2027,Squilla,measured,3,0.1,3,matched,,,To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land l

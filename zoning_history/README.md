@@ -64,10 +64,13 @@ the new district. `attribution` records the result:
 | `matched_joint` | Two bills cover the same land (twin bills, or the same sponsor's overlapping bills). Credited to the one covering more of it; the other is in `also_bills` |
 | `matched_other_district` | The one bill enacted in the period covers the land, but the map shows a different district than the one Planning's proposal layer lists (for example 210204: Planning lists ICMX, the map shows I-2). Counted for the bill, scored on the district the map shows. For the four largest cases (210204, 210808, 241058, 250848) the enacted bill's own map exhibit was read: the City's map matches the enacted exhibit each time, so the difference is in Planning's proposal layer |
 | `matched_late` / `matched_early` | The bill's district matches, but the City redrew its map after the usual lag (up to 3 years), or edited it before the bill's recorded date |
+| `matched_nearby` | A leftover piece within 150 feet of one bill's matched area, in the same interval and with the same new district, and with no other candidate bill (a park or street parcel drawn with the bill's area; for example the park land in 210204). 76 pieces, 73 acres |
 | `ambiguous` | More than one unrelated bill fits; all are listed in `bill`, none is credited |
 | `code_mismatch` | A bill covers part of the area in the right period but proposed a different district |
 | `outside_window` | A bill covers the area but was enacted outside the period |
 | `unmatched` | No bill covers the area. These may be corrections to the map, not legislation |
+
+After all matching, 1,017 pieces (224 acres) are left with no bill, against 10,500 acres matched. Six in ten of them are 0.05 acre or smaller, which look like boundary corrections rather than rezonings.
 | `dpd_record` | Not measured: the planning department's own polygon for the bill, with its before and after district. Used only for bills enacted from August 2012 to March 2015 that the map comparison did not find |
 | `dpd_outline` | Not measured: the planning department's outline of the bill's area, with no districts (2000 to 2011) |
 
