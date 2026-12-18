@@ -3,9 +3,12 @@
 // picked years, and draws each <figure data-chart> as SVG. Every chart's title, note and source are
 // inside its SVG, so "Download PNG" saves a picture that stands on its own.
 
+import SR_MARK from "../../public/second-reading-mark.svg?raw";
+import CPUF_MARK from "../../public/cpuf-logomark-color.svg?raw";
 const FONT = "Helvetica Neue, Helvetica, Arial, sans-serif";
 const INK = "#1a1a1a", MUTED = "#5f5f5f", LINE = "#E6E1E4";
-const COLORS = ["#6A1A49", "#D77A32", "#528F6C", "#A74F39"]; // policy, routine, hearings, ceremonial (the site's group colors)
+const COLORS = ["#8A2860", "#7A5C2E", "#D77A32", "#91CFA7", "#3D6FA8"]; // policy, zoning, routine, hearings, ceremonial: same as OUTPUT_GROUPS in data.ts
+const ON = ["#fff", "#fff", "#000", "#000", "#fff"]; // label ink on each group color
 const W = 900;
 let D, V;
 /** Page settings a chart may read (the Members page's share/count switch). */
@@ -24,14 +27,14 @@ export function period(v) {
   return { value: v, label: `${a}–${b} term`, years: ys, kind: "term", partial: b > D.last };
 }
 function sumYears(ys) {
-  const t = { g: [0, 0, 0, 0], passed: 0, law: 0, rc: 0, split: 0 };
+  const t = { g: [0, 0, 0, 0, 0], passed: 0, law: 0, rc: 0, split: 0 };
   for (const y of ys) { const r = D.years[y]; if (!r) continue; r.g.forEach((n, i) => (t.g[i] += n)); for (const k of ["passed", "law", "rc", "split"]) t[k] += r[k]; }
   return t;
 }
 function members(ys) {
   const out = [];
   for (const [m, byY] of Object.entries(D.per)) {
-    const r = { id: m, name: D.names[m], g: [0, 0, 0, 0], pf: 0, pp: 0, fl: [0, 0, 0, 0, 0, 0], no: 0, votes: 0 };
+    const r = { id: m, name: D.names[m], g: [0, 0, 0, 0, 0], pf: 0, pp: 0, fl: [0, 0, 0, 0, 0, 0], no: 0, votes: 0 };
     for (const y of ys) { const x = byY[y]; if (!x) continue; x.g.forEach((n, i) => (r.g[i] += n)); r.pf += x.pf; r.pp += x.pp; (x.fl ?? []).forEach((n, i) => (r.fl[i] += n)); r.no += x.no; r.votes += x.votes; }
     r.total = r.g.reduce((a, b) => a + b, 0);
     if (r.total || r.votes) out.push(r);
@@ -45,14 +48,27 @@ const rect = (x, y, w, h, fill) => (w > 0 && h > 0 ? `<rect x="${x.toFixed(1)}" 
 // Bars get a 4px rounded cap on the data end only; the baseline end stays square.
 const hbarEnd = (x, y, w, h, fill) => { if (w <= 0) return ""; const r = Math.min(4, w, h / 2); return `<path d="M${x},${y}h${w - r}a${r},${r} 0 0 1 ${r},${r}v${h - 2 * r}a${r},${r} 0 0 1 -${r},${r}h-${w - r}z" fill="${fill}"/>`; };
 const vbarEnd = (x, y, w, h, fill) => { if (h <= 0) return ""; const r = Math.min(4, h, w / 2); return `<path d="M${x},${y + h}v-${h - r}a${r},${r} 0 0 1 ${r},-${r}h${w - 2 * r}a${r},${r} 0 0 1 ${r},${r}v${h - r}z" fill="${fill}"/>`; };
+// The two marks are inlined, not linked, so a downloaded PNG keeps them.
+const mark = (svg, x, y, hgt) => {
+  const [, , vw, vh] = (/viewBox="([^"]+)"/.exec(svg)?.[1] ?? "0 0 1 1").split(/[\s,]+/).map(Number);
+  return svg.replace(/\sid="[^"]*"/, "").replace(/^[\s\S]*?<svg\b/, `<svg x="${x}" y="${y}" width="${((hgt * vw) / vh).toFixed(1)}" height="${hgt}"`).replace(/<!--[\s\S]*?-->/g, "");
+};
 function frame(title, sub, h, body, note) {
   const foot = `Source: Philadelphia City Council records via Legistar · CPUF open data${note ? " · " + note : ""}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${h + 96}" width="100%" role="img" aria-label="${esc(title)}"><rect width="${W}" height="${h + 96}" fill="#fff"/>` +
+  // Sign-off row: the site's mark and name at left, CPUF's map logomark at right.
+  const y = h + 104;
+  const sign = `<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="${LINE}"/>` +
+    mark(SR_MARK, 0, y + 9, 28) + text(30, y + 28, "Second Reading", { size: 14, weight: 700 }) +
+    text(146, y + 28, "the Philadelphia City Council record", { size: 12, fill: MUTED }) +
+    text(W - 44, y + 28, `${location.host}${D.base}/stats/`, { size: 12, fill: MUTED, anchor: "end" }) +
+    mark(CPUF_MARK, W - 32, y + 10, 26);
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${y + 40}" width="100%" role="img" aria-label="${esc(title)}"><rect width="${W}" height="${y + 40}" fill="#fff"/>` +
     text(0, 26, title, { size: 22, weight: 700 }) + text(0, 50, sub, { size: 14, fill: MUTED }) +
-    `<g transform="translate(0,70)">${body}</g>` + text(0, h + 90, foot, { size: 11, fill: MUTED }) + `</svg>`;
+    `<g transform="translate(0,70)">${body}</g>` + text(0, h + 90, foot, { size: 11, fill: MUTED }) + sign + `</svg>`;
 }
 const nameLink = (id, x, y, s, o = {}) => `<a href="${D.base}/members/${id}/">${text(x, y, s, o)}</a>`;
-const legend = (y) => D.groups.map(([label], i) => `<rect x="${i * 210}" y="${y - 10}" width="12" height="12" rx="2" fill="${COLORS[i]}"/>` + text(i * 210 + 18, y, label, { size: 12.5 })).join("");
+// Legend items sit side by side, each as wide as its label (about 6.6px a character at 12.5px).
+const legend = (y) => { let x = 0; return D.groups.map(([label], i) => { const at = x; x += 18 + label.length * 6.6 + 22; return `<rect x="${at}" y="${y - 10}" width="12" height="12" rx="2" fill="${COLORS[i]}"/>` + text(at + 18, y, label, { size: 12.5 }); }).join(""); };
 
 // ---- Charts. Each takes the picked period and returns an SVG string.
 export const CHARTS = {
@@ -60,11 +76,11 @@ export const CHARTS = {
   output(p) {
     const ys = p.kind === "year" ? [p.years[0] - 2, p.years[0] - 1, p.years[0]].filter((y) => y >= D.first) : p.years;
     const max = Math.max(1, ...ys.flatMap((y) => (D.years[y] ? D.years[y].g : [0])));
-    const pw = W / 4, H = 230, bw = Math.min(46, (pw - 40) / ys.length - 8);
+    const pw = W / D.groups.length, H = 230, bw = Math.min(46, (pw - 40) / ys.length - 8);
     let body = "";
     D.groups.forEach(([label], i) => {
       const x0 = i * pw;
-      body += text(x0, 12, label, { size: 13.5, weight: 700 });
+      body += text(x0, 12, label.replace(/ business$/, ""), { size: 13, weight: 700 });
       ys.forEach((y, j) => {
         const n = D.years[y] ? D.years[y].g[i] : 0, h = (n / max) * (H - 70), x = x0 + 6 + j * (bw + 8), top = 30 + (H - 70) - h;
         const faded = p.kind === "year" && y !== p.years[0];
@@ -75,13 +91,13 @@ export const CHARTS = {
       body += `<line x1="${x0}" x2="${x0 + pw - 24}" y1="${30 + H - 70}" y2="${30 + H - 70}" stroke="${LINE}"/>`;
     });
     const t = sumYears(p.years), tot = t.g.reduce((a, b) => a + b, 0);
-    return frame(`What Council filed, ${p.label}`, `${fmt(tot)} bills and resolutions by all members, by kind. ${pct(t.g[3], tot)} were ceremonial.`, H, body);
+    return frame(`What Council filed, ${p.label}`, `${fmt(tot)} bills and resolutions by all members, by kind. ${pct(t.g[4], tot)} were ceremonial.`, H, body);
   },
 
   // Every year since 2000, by kind, with the picked years highlighted.
   trend(p) {
     const ys = []; for (let y = D.first; y <= D.last; y++) ys.push(y);
-    const max = Math.max(1, ...ys.flatMap((y) => D.years[y].g)), H = 300, ph = (H - 30) / 4 - 14, lw = 210, cw = (W - lw - 10) / ys.length;
+    const max = Math.max(1, ...ys.flatMap((y) => D.years[y].g)), H = 360, ph = (H - 30) / D.groups.length - 14, lw = 210, cw = (W - lw - 10) / ys.length;
     let body = "";
     D.groups.forEach(([label], i) => {
       const y0 = i * (ph + 14);
@@ -99,9 +115,9 @@ export const CHARTS = {
   // Who filed what: each member's prime-sponsored items by kind, as shares (sorted by how much is policy) or counts.
   mix(p) {
     const share = state.mode === "share";
-    // Sort: a group's share (policy, routine, hearing, ceremonial), most items, or name.
-    const sh = (i) => D.groups[i][0].split(/ &| bills/)[0].toLowerCase(); // "policy", "routine", "hearings", "ceremonial"
-    const gi = ["policy", "routine", "hearing", "ceremonial"].indexOf(state.sort);
+    // Sort: a group's share (policy, zoning, routine, hearing, ceremonial), most items, or name.
+    const sh = (i) => D.groups[i][0].split(/ &| bills| map/)[0].toLowerCase(); // "policy", "zoning", "routine", "hearings", "ceremonial"
+    const gi = ["policy", "zoning", "routine", "hearing", "ceremonial"].indexOf(state.sort);
     const rows = members(p.years).filter((r) => r.total >= (p.kind === "year" ? 3 : 10))
       .sort((a, b) => state.sort === "name" ? a.name.localeCompare(b.name)
         : (gi >= 0 ? b.g[gi] / b.total - a.g[gi] / a.total : 0) || b.total - a.total);
@@ -113,12 +129,12 @@ export const CHARTS = {
       r.g.forEach((n, i) => {
         const w = (n / (share ? r.total : max)) * bw, last = r.g.slice(i + 1).every((m) => !m);
         body += (last ? hbarEnd : rect)(x, y + 2, Math.max(0, w - 2), rh - 8, COLORS[i]);
-        if (share && w > 44) body += text(x + w / 2 - 1, y + 13, pct(n, r.total), { size: 11, fill: "#fff", anchor: "middle" });
+        if (share && w > 44) body += text(x + w / 2 - 1, y + 13, pct(n, r.total), { size: 11, fill: ON[i], anchor: "middle" });
         x += w;
       });
       body += text((share ? lw + bw : x) + 6, y + 13, fmt(r.total), { size: 12, fill: MUTED });
     });
-    const t = rows.reduce((a, r) => (r.g.forEach((n, i) => (a[i] += n)), a), [0, 0, 0, 0]), all = t.reduce((a, b) => a + b, 0);
+    const t = rows.reduce((a, r) => (r.g.forEach((n, i) => (a[i] += n)), a), D.groups.map(() => 0)), all = t.reduce((a, b) => a + b, 0);
     return frame(`What members file, ${p.label}`, `Items by kind${share ? ", as shares" : ""}, sorted by ${gi >= 0 ? `${sh(gi)} share` : state.sort === "name" ? "name" : "most items"}. All members: ${D.groups.map((_, i) => `${pct(t[i], all)} ${sh(i)}`).join(", ")}.`,
       30 + rows.length * rh, body, p.kind === "year" ? "members with 3 or more items" : "members with 10 or more items");
   },
@@ -446,26 +462,18 @@ export function tiles(p, el) {
 }
 
 // PNG: draw the chart's SVG onto a canvas at 2x. The SVG uses system fonts, so the image matches the page.
-// Saved PNGs carry a band along the bottom with the site address and the CPUF map mark, so a chart shared on its
-// own still says where it came from.
-const BAND = 52, M = 28; // the bottom band, and a margin all round
+// The chart's own sign-off row (see frame) carries both marks and the address, so a chart shared on its own
+// still says where it came from.
+const M = 28; // a margin all round
 const loadImg = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
 async function download(fig, p) {
   const svg = fig.querySelector("svg"), vb = svg.viewBox.baseVal, s = 2;
   const chart = await loadImg("data:image/svg+xml;charset=utf-8," + encodeURIComponent(new XMLSerializer().serializeToString(svg)));
-  const mark = await loadImg(`${D.base}/favicon.svg`).catch(() => null);
-  const c = document.createElement("canvas"); const w = vb.width + 2 * M, h = vb.height + BAND + 2 * M;
+  const c = document.createElement("canvas"); const w = vb.width + 2 * M, h = vb.height + 2 * M;
   c.width = w * s; c.height = h * s;
   const ctx = c.getContext("2d"); ctx.scale(s, s);
   ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h);
   ctx.drawImage(chart, M, M, vb.width, vb.height);
-  ctx.fillStyle = LINE; ctx.fillRect(M, M + vb.height + 4, vb.width, 1);
-  const mh = 34, mw = mark ? (mh * mark.width) / mark.height : 0, my = M + vb.height + 14, rx = M + vb.width;
-  if (mark) ctx.drawImage(mark, rx - mw, my, mw, mh);
-  ctx.fillStyle = INK; ctx.font = `600 13px ${FONT}`; ctx.textAlign = "right"; ctx.textBaseline = "middle";
-  ctx.fillText(`${location.host}${D.base}/stats/`, rx - mw - 12, my + mh / 2 - 8);
-  ctx.fillStyle = MUTED; ctx.font = `12px ${FONT}`;
-  ctx.fillText("Center for Philadelphia's Urban Future", rx - mw - 12, my + mh / 2 + 9);
   c.toBlob((b) => {
     const a = document.createElement("a"); a.href = URL.createObjectURL(b);
     a.download = `phl-council-${fig.dataset.chart}-${p.label.replace(/[^0-9a-z]+/gi, "-")}.png`.toLowerCase(); a.click();

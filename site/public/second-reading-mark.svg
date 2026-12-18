@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 1017" role="img" aria-label="Second Reading">
+  <!-- Temporary mark (two bill pages with a bar chart), traced from a generated sketch; replaced by the January brand package. -->
+  <g stroke="#6A1A49" stroke-width="26" stroke-linejoin="miter" fill="#F6F3EF">
+    <path d="M126 13H614L777 176V892H126Z"/>
+    <path d="M13 126H482L675 319V1004H13Z"/>
+  </g>
+  <g fill="#6A1A49">
+    <path d="M606 13L777 184H606Z"/>
+    <path d="M474 126L675 327H474Z"/>
+    <rect x="96" y="228" width="314" height="19"/>
+    <rect x="96" y="307" width="314" height="19"/>
+    <rect x="277" y="423" width="314" height="19"/>
+    <rect x="277" y="502" width="314" height="19"/>
+    <rect x="458" y="580" width="133" height="19"/>
+    <rect x="458" y="659" width="133" height="19"/>
+    <rect x="96" y="409" width="133" height="582"/>
+  </g>
+  <rect x="277" y="580" width="133" height="411" fill="#528F6C"/>
+  <rect x="458" y="774" width="133" height="217" fill="#D77A32"/>
+</svg>

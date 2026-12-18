@@ -59,9 +59,9 @@ export function statsData(): StatsData {
   const last = Number(asOf().slice(0, 4));
   const years: StatsData["years"] = {};
   const per: StatsData["per"] = {};
-  const yr = (y: number) => (years[y] ??= { g: [0, 0, 0, 0], passed: 0, law: 0, rc: 0, split: 0 });
+  const yr = (y: number) => (years[y] ??= { g: [0, 0, 0, 0, 0], passed: 0, law: 0, rc: 0, split: 0 });
   const flow: StatsData["flow"] = {}, comm: StatsData["comm"] = {};
-  const pm = (m: string, y: number) => ((per[m] ??= {})[y] ??= { g: [0, 0, 0, 0], pf: 0, pp: 0, no: 0, votes: 0 });
+  const pm = (m: string, y: number) => ((per[m] ??= {})[y] ??= { g: [0, 0, 0, 0, 0], pf: 0, pp: 0, no: 0, votes: 0 });
   for (let y = FIRST_YEAR; y <= last; y++) yr(y);
 
   for (const b of bills) {
