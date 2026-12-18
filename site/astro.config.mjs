@@ -17,5 +17,5 @@ export default defineConfig({
   integrations: [sitemap()],
   // Who votes together and the member comparison moved under Stats. Astro doesn't add the base to a
   // redirect's destination, so it's spelled out.
-  redirects: { "/votes/": `${base}/stats/votes/`, "/members/compare/": `${base}/stats/members/` },
+  redirects: { "/votes/": `${base}/stats/votes/`, "/coming-up/": `${base}/agendas/`, "/members/compare/": `${base}/stats/members/` },
 });

@@ -2,14 +2,15 @@
 // One member's prime-sponsored items for one period, told in four scroll steps: everything they introduced; split into
 // the five groups; grayed where the item binds no one, reaches only one site, or was sent by the Mayor; then the
 // policy bills and zoning map changes left over, regrouped by subject. A "Download card" button makes a one-image summary of the period.
-import { OUTPUT_GROUPS, shortTitle, areaName, areaOf, asOf, filedYear, fmtDate, forMayor, getStore, oneSite, outGroup, outputGroup, seatOf, termOfYear, titleParts } from "../lib/data";
+import { OUTPUT_GROUPS, shortTitle, areaName, areaOf, asOf, filedYear, fmtDate, forMayor, getStore, oneSite, outGroup, outputGroup, roleOf, seatOf, termOfYear, titleParts } from "../lib/data";
 
 interface Props { member: string }
 const { member } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const G = OUTPUT_GROUPS.map(([g]) => g);
 const items = (getStore().sponsoredBy.get(member) ?? []).filter((x) => x.role === "prime").map((x) => x.bill);
-// [year, group, why gray (0 = not), outcome (0 pending, 1 passed, 2 died), file number, section name, what it does, subject]
+// [year, group, why gray (0 = not), outcome (0 pending, 1 passed, 2 died), file number, section name, what it does, subject,
+//  1 if an appointment or confirmation to a board or office]
 // Why gray: 1 binds no one (ceremonial, hearings & positions), 2 routine district business, 3 a policy bill for one site,
 // 4 a policy bill the Mayor sent, introduced for the administration.
 const rows = items.flatMap((b) => {
@@ -21,7 +22,8 @@ const rows = items.flatMap((b) => {
   const why = gi >= 3 ? 1 : gi === 2 ? 2 : zoning ? 0 : forMayor(b) ? 4 : oneSite(b) ? 3 : 0;
   const o = { pending: 0, passed: 1, died: 2 }[outGroup(b.outcome)];
   const [label, what] = why ? [null, ""] : zoning ? ["Rezoning", rezoned(b.title)] : titleParts(b.title);
-  return [[filedYear(b), gi, why, o, b.file_number, label, what, why ? "" : zoning ? "Zoning map changes" : areaName(areaOf(b)) || "Other / unclassified"]];
+  return [[filedYear(b), gi, why, o, b.file_number, label, what, why ? "" : zoning ? "Zoning map changes" : areaName(areaOf(b)) || "Other / unclassified",
+    b.work_kind === "appointment" ? 1 : 0]];
 }).sort((a, b) => (b[0] as number) - (a[0] as number));
 // "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an
 // area bounded by A, B, C and D" says where; keep that part.
@@ -35,10 +37,13 @@ const m = getStore().members.get(member);
 const name = m?.full_name ?? member;
 // The seat they held in each period, for the pinned header: "District 8", "At-large".
 const seatName = (iso: string) => { const st = seatOf(m, iso); return !st ? "" : st.kind === "district" ? `District ${st.n}` : "At-large"; };
-const offices: Record<string, string> = Object.fromEntries(terms.map((t) => [t, seatName(`${Number(t.slice(0, 4)) + 1}-06-30`)]));
-offices.all = [...new Set(terms.slice().reverse().map((t) => offices[t]).filter(Boolean))].join(", then ");
+// The seat, led by any leadership post held that term: "Council President · District 2", "Majority Leader · At-large".
+const mid = (t: string) => `${Number(t.slice(0, 4)) + 1}-06-30`;
+const roles: Record<string, string> = Object.fromEntries(terms.map((t) => [t, roleOf(m, mid(t)) ?? ""]));
+const offices: Record<string, string> = Object.fromEntries(terms.map((t) => [t, [roles[t], seatName(mid(t))].filter(Boolean).join(" · ")]));
+offices.all = [...new Set(terms.slice().reverse().map((t) => seatName(mid(t))).filter(Boolean))].join(", then ");
 const years = rows.map((r) => r[0] as number);
-const data = { base, name, asOf: asOf(), asOfLabel: fmtDate(asOf()), first: Math.min(...years), last: Math.max(...years), offices, rows, terms,
+const data = { base, name, roles, asOf: asOf(), asOfLabel: fmtDate(asOf()), first: Math.min(...years), last: Math.max(...years), offices, rows, terms,
   groups: OUTPUT_GROUPS.map(([, label, , color]) => [label, color]) };
 ---
 {rows.length > 0 && (
@@ -146,16 +151,28 @@ const data = { base, name, asOf: asOf(), asOfLabel: fmtDate(asOf()), first: Math
       $("pin-range").textContent = p === "all" ? `${D.first}–${D.last}, all years` : `${p.replace("-", "–")} term${Number(p.slice(5)) >= Number(D.asOf.slice(0, 4)) ? ", so far" : ""}`;
       $("pin-asof").textContent = D.asOfLabel;
       $("pin-url").textContent = `${location.host}${location.pathname}`;
-      $("s1").textContent = `${pl(N, "item", "items")} introduced as prime sponsor ${label}. Each square is one.`;
+      // The Council President is the formal sponsor of much of what the office handles: the Mayor's bills, the budget,
+      // and appointments to boards and commissions. Say so up front, and set those apart first in step 3.
+      const pres = D.roles[p] === "Council President";
+      const apt = rows.filter((r: any[]) => r[8] && r[2] === 2).length;
+      $("s1").textContent = pres
+        ? `${pl(N, "item", "items")} filed under the Council President's name ${label}. Each square is one. Many come with the office: the Council President introduces the Mayor's bills, the budget, and appointments to boards and commissions.`
+        : `${pl(N, "item", "items")} introduced as prime sponsor ${label}. Each square is one.`;
       $("s2").textContent = "Split by what kind of item it is:";
       $("s2k").innerHTML = D.groups.map(([l, c]: string[], g: number) => `<li><i style="background:${c}"></i>${esc(l)}: <b>${n(by[g])}</b></li>`).join("");
       $("s3").textContent = `${pl(N - kept.length, "item is", "items are")} grayed out:`;
-      $("s3w").innerHTML = [
+      $("s3w").innerHTML = (pres ? [
+        [why[3], "is a policy bill", "are policy bills", " the Mayor sent, which the Council President introduces"],
+        [apt, "is an appointment", "are appointments", " or confirmations to boards and offices"],
+        [why[1] - apt, "is other routine business", "are other routine business", " for one place or person"],
+        [why[0], "binds no one", "bind no one", " (ceremonial, hearings and positions)"],
+        [why[2], "is a policy bill", "are policy bills", " that reach only one site"],
+      ] : [
         [why[0], "binds no one", "bind no one", " (ceremonial, hearings and positions)"],
         [why[1], "is routine business", "are routine business", " for one place or person"],
         [why[2], "is a policy bill", "are policy bills", " that reach only one site"],
         [why[3], "is a policy bill", "are policy bills", " the Mayor sent, introduced for the administration"],
-      ].filter(([c]) => c).map(([c, one, many, rest]) => `<li><b>${n(c as number)}</b> ${c === 1 ? one : many}${(c === 1 ? (rest as string).replace("reach ", "reaches ") : rest)}</li>`).join("");
+      ]).filter(([c]) => c).map(([c, one, many, rest]) => `<li><b>${n(c as number)}</b> ${c === 1 ? one : many}${(c === 1 ? (rest as string).replace("reach ", "reaches ") : rest)}</li>`).join("");
       const passed = (rs: any[]) => n(rs.filter((r: any[]) => r[3] === 1).length);
       $("s4").textContent = kept.length
         ? `That leaves ${pl(keptP.length, "policy bill", "policy bills")} of their own that reach beyond one site (${passed(keptP)} passed Council)` +
@@ -238,7 +255,7 @@ const data = { base, name, asOf: asOf(), asOfLabel: fmtDate(asOf()), first: Math
       x.fillStyle = "#8A2860"; x.fillRect(0, 0, W, 14);
       x.textBaseline = "alphabetic"; x.textAlign = "left";
       x.fillStyle = "#4a4a4a"; font(600, 30);
-      x.fillText(p === "all" ? "Philadelphia City Council · all years" : `Philadelphia City Council · ${p.replace("-", "–")} term`, M, 110);
+      x.fillText(p === "all" ? "Philadelphia City Council · all years" : `Philadelphia City Council · ${D.roles[p] ? `${D.roles[p]} · ` : ""}${p.replace("-", "–")} term`, M, 110);
       x.fillStyle = "#000"; font(800, 76, HEAD);
       x.fillText(D.name, M, 200, W - 2 * M);
 
@@ -246,7 +263,7 @@ const data = { base, name, asOf: asOf(), asOfLabel: fmtDate(asOf()), first: Math
       let y = 330;
       font(800, 120, HEAD); x.fillText(n(rows.length), M, y);
       const nw = x.measureText(n(rows.length)).width;
-      x.fillStyle = "#4a4a4a"; font(500, 34); x.fillText("items introduced", M + nw + 24, y - 12);
+      x.fillStyle = "#4a4a4a"; font(500, 34); x.fillText(D.roles[p] === "Council President" ? "items filed under the office" : "items introduced", M + nw + 24, y - 12);
       y += 40;
       const bw = W - 2 * M, tot = rows.length || 1;
       let bx = M;
@@ -337,6 +354,7 @@ const data = { base, name, asOf: asOf(), asOfLabel: fmtDate(asOf()), first: Math
   .pin__name { font-family: var(--heading); font-weight: 800; font-size: clamp(1.5rem, 3.4vw, 2.3rem); line-height: 1.02; color: #6A1A49; letter-spacing: -.015em; }
   .pin__meta { font-weight: 600; font-size: .95rem; margin-top: .25rem; }
   .pin__meta .dot { color: var(--muted); margin: 0 .4em; }
+  .pin__meta > span:not(.dot) { white-space: nowrap; }
   .pin__steps { list-style: none; display: flex; gap: .35rem; margin: 0; padding: 0 0 .15rem; }
   .pin__steps li { width: 1.55rem; height: 1.55rem; border-radius: 50%; display: grid; place-items: center; font-size: .75rem; font-weight: 700;
     color: #8f8389; background: #F1EDEF; transition: background .35s, color .35s; }

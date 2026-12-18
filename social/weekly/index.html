@@ -56,6 +56,8 @@
 const FOOT = `<div class="foot"><img class="sr" src="../../site/public/second-reading-mark.svg"><div class="nm">Second Reading<small>the Philadelphia City Council record</small></div>
     <div class="cp">A project of the Center for<br>Philadelphia&rsquo;s Urban Future<img src="../../site/public/cpuf-logomark-color.svg"></div></div>`;
 const q = new URLSearchParams(location.search), W = q.get("w"), S = q.get("s") || "cover";
+// The site's address, from render.sh (host + the site's base path), so a rename only changes astro.config.
+const SITE = q.get("site") || "data.cpuf.org/phl-council-data";
 const C = { policy: "var(--pol)", zoning: "var(--zon)", routine: "var(--rou)", hearing: "var(--hea)", ceremonial: "var(--cer)", communication: "#a99fa4", "": "#e2dcdf" };
 const md = (iso, wd) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", ...(wd ? { weekday: "long" } : {}) }).replace(/^(\w+), /, "$1, ").replace(/(Jan|Feb|Aug|Sep|Oct|Nov|Dec)\b/, "$1.").replace("Sep.", "Sept.");
 const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
@@ -101,7 +103,7 @@ Promise.all(["data/" + W + ".json", "data/picks.json", "data/labels.json"].map((
       <div class="kick" style="color:#E9C6D8">Every week, every agenda</div>
       <h2 style="font-size:112px;color:#fff">Know what&rsquo;s on the agenda before Thursday</h2>
       <p class="lede" style="margin-top:34px;color:#F1DCE7;max-width:860px">Every item links to its full record: the text, the sponsors and every vote.</p>
-      <div style="margin-top:70px;background:#fff;color:var(--m);border-radius:18px;padding:34px 40px;font-size:38px;font-weight:700;line-height:1.25">data.cpuf.org<br>/phl-council-data/coming-up</div>`,
+      <div style="margin-top:70px;background:#fff;color:var(--m);border-radius:18px;padding:34px 40px;font-size:38px;font-weight:700;line-height:1.25">${SITE.replace(/\//, "<br>/")}/agendas</div>`,
     wide: `<div class="bar"></div><div style="display:grid;grid-template-columns:1fr 780px;gap:64px;align-items:start">
       <div><div class="kick">This week at City Council</div><h1 style="font-size:104px">Week of ${md(d.week.mon)}</h1>
       <p class="lede" style="margin-top:28px;font-size:32px">${s.n} items Thursday, ${d.final.n} up for a final vote. Plus ${nh} committee ${nh === 1 ? "hearing" : "hearings"}.</p></div>

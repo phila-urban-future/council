@@ -196,6 +196,21 @@ export function seatOf(m: Member | undefined, iso: string): Seat | undefined {
   return (hit ?? segs[segs.length - 1]).seat;
 }
 
+// Council leadership by date: Council President from each member's president_terms; the floor leaders and whips
+// from taxonomy/leadership.csv (member_id, role, start, end; a blank end means still serving).
+let leadCache: { member_id: string; role: string; start: string; end: string }[] | null = null;
+export function roleOf(m: Member | undefined, iso: string): string | null {
+  if (!m) return null;
+  if (m.president_terms) {
+    const ys = [...m.president_terms.matchAll(/\b(19|20)\d{2}\b/g)].map((x) => Number(x[0]));
+    const y = Number(iso.slice(0, 4)), to = /present/i.test(m.president_terms) ? 9999 : ys[1] ?? 9999;
+    if (ys[0] && ys[0] <= y && y < to) return "Council President";
+  }
+  leadCache ??= readCsv(path.join(DATA_DIR, "taxonomy", "leadership.csv")) as typeof leadCache;
+  const r = leadCache!.find((x) => x.member_id === m.member_id && x.start <= iso && (!x.end || iso <= x.end));
+  return r?.role ?? null;
+}
+
 /** Votes counted from the per-member record. */
 export function countVotes(rc: RollCall): Record<string, number> {
   const c: Record<string, number> = {};
