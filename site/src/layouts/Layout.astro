@@ -7,16 +7,19 @@ import { PLACE, SITE_NAME, TAGLINE } from "../lib/data";
 // Page titles lead with what a searcher typed and end with the brand:
 // "Bill 250001: Authorizing the Procurement Commissioner… | Philadelphia City Council | Second Reading".
 // The home page leads with the brand and its plain description.
-interface Props { title: string; description?: string; home?: boolean }
-const { title, description, home = false } = Astro.props;
+interface Props { title: string; description?: string; home?: boolean; image?: string; imageAlt?: string }
+const { title, description, home = false, image = "/og/default.png", imageAlt = "Second Reading: the Philadelphia City Council record. A project of the Center for Philadelphia's Urban Future." } = Astro.props;
 const fullTitle = home ? `${SITE_NAME}: ${TAGLINE}` : `${title} | ${PLACE} | ${SITE_NAME}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+// Share previews (Slack, X, Bluesky, iMessage): one branded card for now; pages can pass their own.
+const ogImage = new URL(`${base}${image}`, Astro.site).href;
 const path = Astro.url.pathname.slice(base.length);
 const nav = [
   ["/", "Overview"],
   ["/bills/", "Bills"],
   ["/members/", "Members"],
+  ["/subjects/", "Subjects"],
   ["/stats/", "Stats"],
   ["/data/", "Data"],
 ];
@@ -35,6 +38,14 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     {description && <meta property="og:description" content={description} />}
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={home ? fullTitle : title} />
+    {description && <meta name="twitter:description" content={description} />}
+    <meta name="twitter:image" content={ogImage} />
     <link rel="sitemap" href={`${base}/sitemap-index.xml`} />
     <link rel="icon" href={`${base}/second-reading-mark.svg`} type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -88,7 +99,7 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     --place: var(--mulberry); --place-text: var(--mulberry);
     --heading: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
     /* Votes: Aye green and Nay orange. */
-    --ayes: var(--green); --nays: var(--orange);
+    --ayes: #8A2860; --nays: var(--orange);
     /* Kinds of item and outcomes, used by every chart: the white chart style's four series colors. */
     --k-sub: var(--mulberry); --k-oth: var(--green); --k-com: var(--orange); --k-cer: var(--terracotta);
     --o-passed: var(--mulberry); --o-pending: var(--orange); --o-died: var(--green);

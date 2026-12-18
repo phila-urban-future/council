@@ -1,7 +1,8 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import Chamber from "../../components/Chamber.astro";
 import {
-  type Bill, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
+  type Bill, EMPTY_VOTE, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
   bodyLabel, fmtAcres, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap,
 } from "../../lib/data";
 
@@ -23,6 +24,7 @@ const agendas = (agendaFor.get(bill.file_number) ?? []).slice().sort((a, b) => b
 const area = areaOf(bill);
 const remap = zoningRemap(bill.file_number);
 const sections = (bill.code_sections ?? []).filter((c) => c.src === "legistar" || c.section_ref);
+const VOTE_WORD: Record<string, string> = { Ayes: "Yes", Nays: "No" };
 const record = `bills/${bill.file_year}/${bill.file_number}.toml`;
 // Search snippet: the status and sponsor first, then as much of the title as fits.
 const description = [
@@ -49,7 +51,7 @@ const description = [
 
   <dl class="facts small">
     <dt>Filed</dt><dd>{fmtDate(bill.file_created)}{bill.year !== Number(bill.file_year) && <span class="muted"> · listed under {bill.year}</span>}</dd>
-    {area && <><dt>Subject</dt><dd><a href={`${base}/bills/?area=${area}`}>{areaName(area)}</a> <span class="muted">· assigned by rule</span></dd></>}
+    {area && <><dt>Subject</dt><dd><a href={`${base}/subjects/${area}/`}>{areaName(area)}</a> <span class="muted">· assigned by rule</span></dd></>}
     {(bill.index_terms?.length ?? 0) > 0 && <><dt>Clerk&rsquo;s tags</dt><dd>{bill.index_terms!.map((t, i) => <>{i > 0 && ", "}<a href={`${base}/bills/?q=${encodeURIComponent(t.toLowerCase())}`}>{t.toLowerCase()}</a></>)}</dd></>}
     {sections.length > 0 && <><dt>Code sections</dt><dd>{sections.map((c) => c.section_ref ?? `Title ${c.title_num}`).join(", ")}</dd></>}
     {remap && <><dt>Zoning map</dt><dd>The City marked {remap.polygons} zoning area{remap.polygons === 1 ? "" : "s"} as changing under this bill, {fmtAcres(remap.acres)} in all
@@ -93,9 +95,18 @@ const description = [
             {divided && <span class="chip tone-pending">Divided vote</span>}
             <a class="small" href={rc.history_url}>Legistar</a>
           </header>
-          <ul class="votes">
-            {byVote.map(([id, v]) => <li><i class="sw" style={`background:${VOTE_COLORS[v]}`}></i><a href={`${base}/members/${id}/`}>{name(id)}</a> <span class="muted">{v}</span></li>)}
-          </ul>
+          <Chamber rc={rc} />
+          {[...new Set(byVote.map(([, v]) => v))].map((v) => {
+            const who = byVote.filter(([, x]) => x === v);
+            return (
+              <div class="vgroup">
+                <h4>{VOTE_WORD[v] ?? v} <span class="muted">{who.length}</span></h4>
+                <ul class="vchips">
+                  {who.map(([id]) => <li><a href={`${base}/members/${id}/`} class={EMPTY_VOTE.has(v) ? "empty" : ""}
+                    style={EMPTY_VOTE.has(v) ? "" : `background:${VOTE_COLORS[v]}`}>{v === "Nays" && "✕ "}{name(id)}</a></li>)}
+                </ul>
+              </div>);
+          })}
         </section>);
     })}
 
@@ -128,7 +139,11 @@ const description = [
   .rc__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
   .rc__head h3 { margin: 8px 0 0; }
   .rc__tally { font-size: 1.15rem; }
-  .votes { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 2px 12px; font-size: 0.875rem; }
+  .vgroup h4 { margin: 8px 0 4px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  .vchips { list-style: none; padding: 0; margin: 0 0 4px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .vchips a { display: inline-block; font-size: 0.8rem; font-weight: 600; color: #fff; text-decoration: none; border-radius: 6px; padding: 3px 8px; }
+  .vchips a.empty { color: var(--muted); border: 1.5px dashed #b9b3b6; background: transparent; }
+  .vchips a:hover { opacity: 0.85; }
   .timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--line); }
   .timeline li { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding: 4px 0 4px 14px; font-size: 0.9rem; position: relative; }
   .timeline li::before { content: ""; position: absolute; left: -6px; top: 11px; width: 10px; height: 10px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); }

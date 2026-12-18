@@ -176,8 +176,25 @@ export function sortName(full: string): string {
   return `${parts[i]}, ${parts.slice(0, i).join(" ")}`.toLowerCase();
 }
 export const VOTE_ORDER: Record<string, number> = { Ayes: 0, Nays: 1, Abstain: 2, Present: 3, Absent: 4, Excused: 5 };
-// CPUF green and orange for Aye and Nay; the rest are no vote either way.
-export const VOTE_COLORS: Record<string, string> = { Ayes: "#528F6C", Nays: "#D77A32", Abstain: "#6A1A49", Present: "#6A1A49", Absent: "#BDBDBD", Excused: "#BDBDBD" };
+// CPUF mulberry and orange for Aye and Nay (the pair passes the colorblind check; green and orange
+// did not). Nays also carry a ✕ wherever they are drawn. The rest are no vote either way: gray for
+// abstain/present, an empty dashed seat for absent/excused.
+export const VOTE_COLORS: Record<string, string> = { Ayes: "#8A2860", Nays: "#D77A32", Abstain: "#9A8F95", Present: "#9A8F95", Absent: "#FFFFFF", Excused: "#FFFFFF" };
+export const EMPTY_VOTE = new Set(["Absent", "Excused"]);
+
+/** The seat a member held on a date, read from council_terms ("District 7: 1988 – 1992; At-large: 2004 – 2012"). */
+export type Seat = { kind: "district"; n: number } | { kind: "at-large" };
+export function seatOf(m: Member | undefined, iso: string): Seat | undefined {
+  if (!m?.council_terms) return undefined;
+  const y = Number(iso.slice(0, 4));
+  const segs = m.council_terms.split(";").map((t) => {
+    const ys = [...t.matchAll(/\b(19|20)\d{2}\b/g)].map((x) => Number(x[0]));
+    const seat: Seat = /^\s*District\s+(\d+)/i.test(t) ? { kind: "district", n: Number(/District\s+(\d+)/i.exec(t)![1]) } : { kind: "at-large" };
+    return { seat, from: ys[0] ?? 0, to: /present/i.test(t) ? 9999 : ys[1] ?? ys[0] ?? 9999 };
+  });
+  const hit = segs.filter((s) => s.from <= y && y <= s.to).sort((a, b) => b.from - a.from)[0];
+  return (hit ?? segs[segs.length - 1]).seat;
+}
 
 /** Votes counted from the per-member record. */
 export function countVotes(rc: RollCall): Record<string, number> {

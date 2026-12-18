@@ -1,0 +1,27 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { areas, asOf, filedYear, getStore, outputGroup, termOfYear } from "../../lib/data";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { bills } = getStore();
+const { areas: list, byBill } = areas();
+const term = termOfYear(Number(asOf().slice(0, 4)));
+const rows = list.map((a) => {
+  const mine = bills.filter((b) => byBill.get(b.file_number) === a.id);
+  const now = mine.filter((b) => termOfYear(filedYear(b)) === term);
+  return { ...a, all: mine.length, now: now.length, policy: now.filter((b) => outputGroup(b) === "policy").length };
+}).sort((a, b) => b.policy - a.policy || b.now - a.now);
+---
+<Layout title="Bills by subject" description={`Philadelphia City Council bills and resolutions by subject, from housing and land use to public safety, with counts for the ${term} term and since 2000.`}>
+  <h1>Bills by subject</h1>
+  <p class="how">Every item is given one subject by published rules (<a href="https://github.com/phila-urban-future/phl-council-data/blob/main/taxonomy/README.md">how</a>), shared with the Pennsylvania record so the two can be compared. Counts are items filed; the {term} term is the current one.</p>
+  <table class="sortable">
+    <thead><tr><th>Subject</th><th class="num">This term</th><th class="num">Policy bills this term</th><th class="num">Since 2000</th></tr></thead>
+    <tbody>
+      {rows.map((r) => (
+        <tr><td><a href={`${base}/subjects/${r.id}/`}><b>{r.name}</b></a><br /><span class="small muted">{r.about}</span></td>
+          <td class="num">{r.now.toLocaleString()}</td><td class="num">{r.policy.toLocaleString()}</td><td class="num">{r.all.toLocaleString()}</td></tr>
+      ))}
+    </tbody>
+  </table>
+</Layout>
