@@ -18,6 +18,7 @@ pending since September 2026.
 | `intervals.csv` | One row per pair of map copies compared: dates, change areas, acres, slivers dropped |
 | `plan2035_outcomes.csv` | Philadelphia2035 recommended zoning against today's map: acres adopted as recommended, changed to something else, or not changed, per plan |
 | `plan2035_detail.csv` | The same by district: zoning before the plan, recommended, and now |
+| `remap_reasons.csv` | The planning department's stated reason for each remapping it tracked: where it came from and whether it was Corrective, Advance or Mixed |
 | `validation_zoning_remaps.csv` | The check against the 14 bills in `zoning_remaps/` |
 
 The change-area shapes (`change_areas.geojson`, about 10 MB) and the City's map copies (about
@@ -88,6 +89,17 @@ recommended a new district is sorted into adopted as recommended, changed to a d
 or not changed. The other 15 district plans' recommendations exist only as PDF maps and are not
 covered. For the focus areas the plan date is not in the data; July 2018 is used as "before", so a
 recommendation enacted earlier reads as "no change recommended".
+
+## Planning's reasons
+
+`remap_reasons.csv` gathers the reason fields from the City's remapping tracking layers
+(`Remappings`, `ProposedZoning_Mapboard`, `ProposedZoning_AlteredSouth01`, `PropZoning_CarrollPark`).
+`plan_reason` is the department's own label: **Corrective** (zoning brought in line with what is
+already there), **Advance** (zoning changed to bring about the plan), or **Mixed**. `bill_source`
+says whether the bill number is the layer's own (`layer`) or was filled in because the remapping's
+name matches exactly one bill in the City's rezoning-bill layer (`name_match`). About half the
+remappings have no bill: many were proposed and never introduced. Built by
+`scripts/zoning_remap_reasons.py`.
 
 ## How it was checked
 
