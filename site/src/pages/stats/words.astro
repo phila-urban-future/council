@@ -1,0 +1,34 @@
+---
+// Stats, Words: what each member talks about. A picture for now, made outside this repo from hearing and
+// session transcripts; swap the file in public/words/ to update it.
+import Layout from "../../layouts/Layout.astro";
+import StatsNav from "../../components/StatsNav.astro";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const image = `${base}/words/council-words-2024-2026.jpg`;
+---
+<Layout title="What each Council member talks about" description="The words each Philadelphia City Council member uses far more than their colleagues, from committee hearings and Council sessions, 2024 to 2026.">
+  <h1>What each Council member talks about</h1>
+  <StatsNav active="words" />
+  <p class="how">The words each member uses far more than the rest of Council in committee hearings and Council sessions, 2024 to 2026. Bigger means more distinctive.</p>
+
+  <figure class="words">
+    <a href={image}><img src={image} width="2000" height="2600" loading="lazy" alt="Seventeen word clouds, one for each Philadelphia City Council member, showing the words each uses far more than the rest of Council in hearings and sessions from 2024 to 2026." /></a>
+    <figcaption class="small muted">Select the image to see it full size.</figcaption>
+  </figure>
+
+  <h2 id="how">How to read it</h2>
+  <ul>
+    <li><b>These are distinctive words, not the most common ones.</b> A word is large when a member says it much more often than the rest of Council does, so each cloud shows what sets that member apart.</li>
+    <li><b>The words come straight from the public record.</b> They are what members said in committee hearings and Council sessions. Procedural words, filler and people&rsquo;s names are left out.</li>
+    <li><b>Some members speak far less on the record than others.</b> The count beside each name is how many words that cloud rests on. A cloud built on fewer words is a rougher picture.</li>
+  </ul>
+
+  <p class="small muted">Source: committee hearing and Council session transcripts, 2024 to 2026, from transcriptroom.org. This picture was made on December 18, 2026 and does not update with the record yet.</p>
+</Layout>
+
+<style>
+  .words { margin: 8px 0 24px; }
+  .words img { display: block; width: 100%; height: auto; border: 1px solid var(--ink); }
+  .words figcaption { margin-top: 6px; }
+</style>
