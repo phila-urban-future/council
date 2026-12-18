@@ -17,8 +17,10 @@ pending since September 2026.
 | `bills.csv` | One row per bill: change areas, acres, parcels, sponsor, Council session |
 | `bills_since_2020_status.csv` | Every passed zoning-map bill since January 2020 (the last two Council terms): whether and how it shows on the City's map, acres, properties, and a plain note where it does not (not yet redrawn, not a map change, no change found) |
 | `bills_2012_2019_status.csv` | The same account for every passed zoning-map bill from 22 August 2012 to 2019 (the two earlier terms) |
-| `overlay_exposure.csv` | For each overlay district: rezoned lots under one acre inside it today, share of all rezoned lots, whether the homes model measures it, and net homes with and without it |
+| `overlay_exposure.csv` | For each overlay district: rezoned lots under one acre inside it when rezoned, share of all rezoned lots, what it regulates, whether the homes model measures it, and net homes with and without it |
 | `overlay_bills.csv` | Every passed bill since 22 Aug 2012 about an overlay district: date, sponsor, overlay named, kind (read from the title) |
+| `overlay_business_rules.csv` | What 13 overlays do to business uses (prohibit, special exception, size cap, ground floor required), in plain language, from Title 14 |
+| `overlay_business_exposure.csv` | Per overlay: active licensed businesses inside it by type group, and commercial or industrial rezonings (acres, bills) inside it while in force. Exposure, not impact |
 | `intervals.csv` | One row per pair of map copies compared: dates, change areas, acres, slivers dropped |
 | `council_aggregates.csv` | For council profiles: per member, per session and per member and session: bills, acres, properties rezoned, how many went up or down in allowed capacity, and net homes allowed on lots under one acre |
 | `plan2035_outcomes.csv` | Philadelphia2035 recommended zoning against today's map: acres adopted as recommended, changed to something else, or not changed, per plan |
@@ -126,7 +128,7 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
 - **Changed piece only.** For lots of 20,000 sq ft or more that were only partly rezoned, only the rezoned part
   is counted. Smaller split lots are counted whole.
 - **Overlays.** Each property is scored with and without today's overlay districts, and the lower result is used.
-  Only 12 of the 54 overlay districts are measured, and they are today's overlays, not those in force at each vote. See "Overlay districts".
+  Twelve overlay districts are measured, applied only where they were in force at the time. See "Overlay districts".
 - **Not scored.** Special-purpose districts count as zero homes, and some districts the model has no rule for are
   `properties_not_scored`. CMX-1 is scored from its neighbors (see "The last two Council terms"); RMX-2 is not scored: the Zoning Code sets its limits for a whole district of at least one acre rather than for each lot, so a per-lot home count would be invented. Cells with fewer than 10 property rezonings have their homes figures left blank.
 - **Basis.** `measured_map_change` rows come from comparing City map copies (August 2012 onward).
@@ -164,14 +166,23 @@ credited to bill 160228-A. Five are not map changes (text amendments or "return 
 
 ## Overlay districts
 
-Overlays add rules on top of the base district (height, density, parking, uses). Two files cover them.
+Overlays add rules on top of the base district (height, density, parking, uses, review). Two files cover them.
 
-`overlay_exposure.csv` counts, for each of the City's 54 overlay districts, the rezoned lots under one acre that sit inside it today. 91% of rezoned lots are inside at least one overlay. The largest: /NIS (Narcotics Injection Sites, 84% of lots), /SEV (Seventh District, 26%), /VDO (Fifth District, 24%), /MIN (Mixed Income Neighborhoods, 18%), /AHC (Airport Hazard Control, 9%), /NCO (Neighborhood Conservation, 9%), /FDO (Fourth District, 8%), /TOC (transit, 7%), /CTR (Center City, 6%).
+`overlay_exposure.csv` counts, for each overlay district, the rezoned lots under one acre that sat inside it when they were rezoned. 71% of rezoned lots were inside at least one overlay then (91% on today's overlay map, because several overlays are new: /NIS 2023, /SEV 2025, /AHP 2022, /RAN 2024, /SIX 2026, /TOC 2026). The largest: /VDO (Fifth District, 24%), /MIN (Mixed Income Neighborhoods, 18%), /AHC (Airport Hazard Control, 9%), /NCO (Neighborhood Conservation, 9%), /FDO (Fourth District, 8%), /CTR (Center City, 6%), /EDO (6%), /NCP (5%). The file also says what each overlay regulates and whether it is expected to change homes allowed, read from Title 14 (via Build Philly Now's Title 14 summaries).
 
 How far the homes figures can be trusted for overlays:
-- **Twelve overlays are measured** (including /VDO, /FDO, /EDO, /MIN, /SIX, /FNE, /TOC). Where they apply, scoring with them changes the homes figure for about 1 lot in 100, and the net for lots under one acre moves from -50,401 to -49,769 (1%). For /MIN the City's own density table is not applied yet, so its effect may be understated.
-- **Forty-two overlays are not measured**, among them /NIS, /SEV, /AHC, /NCO, /NCA, /CTR and /WWO. Some limit height or density (airport hazard, conservation, Center City) and could lower a lot's homes; /NIS is a use rule with little bearing on home counts. Homes figures for lots under these overlays are upper bounds, not exact.
-- **Overlays are today's.** The City's overlay layer has no dated copies and does not say which bill created each area, so we cannot tell which overlays applied at the time of each rezoning. /TOC, for example, dates from 2026.
+- **Overlays in force at the time.** An overlay is applied to a rezoning only if it existed at the start of the interval. The creation dates come from the bills that created them (`overlay_bills.csv`); all other overlays are assumed to date from the 2012 Code. The City's overlay layer has no dated copies, so boundaries are today's, and later amendments to an overlay's rules are not tracked.
+- **Measured.** Twelve overlays are measured in the homes figures (including /VDO, /FDO, /EDO, /MIN, /FNE, /TOC, /SIX). Scoring with them changes the homes figure for about 1 lot in 100, and the net for lots under one acre moves 2% (-25,964 to -25,485 on the lots under overlays). For /MIN the City's own density table is not applied yet, so its effect may be understated.
+- **Not measured, probably no effect on homes by right.** /NCO and /UCO are review processes. /NIS bars one use. /CTR, /CDO and /ECO mostly bear on bonuses.
+- **Not measured, could lower homes.** /AHC (airport height limits, 9% of rezoned lots) has no rule source yet. /WWO (Wissahickon impervious cover, 2%) and /CAO (City Avenue) are small areas. /NCP, /NCA and /NDO have not been reviewed. Homes figures for lots under these overlays are upper bounds.
+
+### Overlays and businesses
+
+Overlays regulate businesses more than they regulate home counts. `overlay_business_rules.csv` lists, in plain language, what 13 overlays do to business uses, from Title 14: /SEV (pharmacies and convenience stores by special exception; assembly and entertainment barred and bars and restaurants by special exception in the Fishtown area; ground-floor retail on American Street), /SIX (medical and dental offices barred in commercial districts; 14 uses barred in industrial areas), /PCH (restaurants capped at 3,000 sq ft), /VDO (retail by special exception on named corridors), /FNE (auto businesses barred in industrial districts, hotels kept from homes), /TOC (parking garages by special exception, active ground floors required), /RAN (ground-floor retail required on Ridge Avenue), /NIS (injection sites barred), and others. Four (/FDO, /NDO, /EDO, /NCA) restrict uses in review areas whose detail was not reviewed.
+
+`overlay_business_exposure.csv` counts, for each such overlay, the active licensed businesses inside it today (City business licenses, rentals and dumpster licenses excluded, grouped as food and drink, vehicle and parking, lodging, assembly and entertainment, vendors, child care and other) and the commercial or industrial rezonings (acres and bills) that fell inside it while it was in force.
+
+Read it as exposure, not impact. A count says how many businesses of a kind sit inside an overlay, not how many are affected: many rules apply only in a named subarea (for example /SEV's eating and drinking rule applies only in the Fishtown area), and the counts use the whole overlay. /NIS covers most of the city and bars one use, so its 11,700 businesses are not constrained by it. Business licenses carry no medical or dental offices, so /SIX's main rule cannot be counted from them. Overlays are today's boundaries.
 
 `overlay_bills.csv` lists the 148 passed bills since 22 August 2012 whose titles are about overlay districts: 22 create an overlay, 1 repeals one, 12 are map changes, and 113 amend an overlay's rules. The kind is read from the bill title and is a guide, not a legal reading. It does not measure how much an overlay bill changed what can be built; that needs the bill text and the overlay map as it stood. Council members with the most overlay bills: Squilla 35, Jones 29, Clarke 21, Gauthier 17, Johnson 13.
 
