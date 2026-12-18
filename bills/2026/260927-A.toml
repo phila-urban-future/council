@@ -1,0 +1,125 @@
+committee = "Committee on Finance"
+file_created = "2026-10-29"
+file_number = "260927-A"
+file_year = "2026"
+index_terms = ["TAXES"]
+outcome = "pending"
+prime_sponsor = "harrity"
+status = "IN COUNCIL - SECOND READING"
+title = "Amending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” by adding a new Chapter 19-4800, entitled “Automated Services Displacement Tax,” to impose a tax upon certain services performed within the City of Philadelphia by automated devices in place of services formerly performed by human beings, including delivery services and transportation services; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303627&GUID=B0FEBA85-6985-4707-B3E8-6A75A0490F75&Options=&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225531&GUID=4D440CA3-B5C3-4A85-9D2F-CACCB400A839"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275362&GUID=8AE62CB4-338F-4903-8530-DF77195409BA"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275458&GUID=D2BEF2D1-A52B-4D00-9267-D429ECBBE411"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178652&GUID=07538A1D-831B-45F9-8E6C-DF1D0047F23B"
+seq = 4
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38232070&GUID=19CB2A1B-8C5A-4CE1-9B75-11ABD266A37C"
+seq = 5
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030590&GUID=F4A37416-9CE3-4437-B97C-4165C0C999CD"
+seq = 6
+
+[[code_sections]]
+section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "co"
+seq = 9
