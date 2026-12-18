@@ -1,0 +1,56 @@
+"""taxonomy/bill_cpuf_issues.csv: the CPUF issues on Council bills, which feed the alert feeds.
+
+Checks that the map names only topics rules.py has and issues the list has, that every committed row is what the
+build gives that bill now (bills the weekly harvest added since are counted, not failed), and that bills that only
+communicate, honor, set procedure or appoint carry no issue.
+"""
+import csv
+import os
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TAX = os.path.join(ROOT, "taxonomy")
+sys.path.insert(0, TAX)
+import build_cpuf_issues as B  # noqa: E402
+
+for _m in ("build_cpuf_issues", "rules"):
+    sys.modules.pop(_m, None)
+
+
+def read(path):
+    with open(path, newline="", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+class CpufIssues(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.leg = read(os.environ.get("LEGISLATION", B.LEGISLATION))
+        cls.stored = {r["file_number"]: [t for t in r["topics"].split("; ") if t] for r in read(os.path.join(TAX, "bill_topics.csv"))}
+        cls.built = {r["file_number"]: r for r in B.build(cls.leg, cls.stored)}
+        cls.committed = read(os.path.join(TAX, "bill_cpuf_issues.csv"))
+
+    def test_map_names_known_topics_and_issues(self):
+        topics = {t for _, t, _, _ in B.rules.R}
+        issues = {r["issue_id"] for r in read(os.path.join(TAX, "cpuf_issues.csv"))} | set(B.TITLE_FLAGS) | {"broadband"}
+        for r in read(os.path.join(TAX, "cpuf_issue_map.csv")):
+            self.assertIn(r["topic"], topics)
+            for i in r["issue"].split(";"):
+                self.assertIn(i, issues)
+
+    def test_committed_rows_match_the_build(self):
+        stale = [r["file_number"] for r in self.committed
+                 if r["file_number"] in self.built and r != self.built[r["file_number"]]]
+        self.assertEqual(stale, [], "rerun python taxonomy/build_cpuf_issues.py")
+        new = len(set(self.built) - {r["file_number"] for r in self.committed})
+        print(f"\n{new} bills added since bill_cpuf_issues.csv was built (the site build tags them)")
+
+    def test_routine_kinds_get_no_issue(self):
+        kind = {r["file_number"]: r["work_kind"] for r in self.leg}
+        bad = [fn for fn in self.built if kind[fn] in B.SKIP_KINDS]
+        self.assertEqual(bad, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

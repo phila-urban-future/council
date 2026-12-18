@@ -1,7 +1,9 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { REPO, asOf, fmtDate, getStore } from "../../lib/data";
+import { CPUF_GROUPS, cpufIssues } from "../../lib/alerts";
 const { bills, members, meetings } = getStore();
+const feed = (id: string) => `${import.meta.env.BASE_URL}alerts/${id}.xml`;
 ---
 <Layout title="Download the data" description="Download the Philadelphia City Council record and read how it was built.">
   <h1>The data</h1>
@@ -12,6 +14,11 @@ const { bills, members, meetings } = getStore();
     <li><b>{meetings.length} meetings</b> with their agendas in <code>meetings/</code>.</li>
     <li>Subject areas in <code>taxonomy/</code>, shared with the <a href="https://phila-urban-future.github.io/pa-legislature-data/">Pennsylvania General Assembly record</a>.</li>
   </ul>
+  <h2 id="follow">Follow an issue</h2>
+  <p>RSS feeds of housing and transportation bills: new bills, hearings and Council agendas, and bills that pass or are signed. Paste a feed&rsquo;s address into a feed reader, or into Slack with <code>/feed subscribe</code>. Issues are matched by computer from the Clerk&rsquo;s subject tags, so some are missed or wrong.</p>
+  {Object.entries(CPUF_GROUPS).map(([g, label]) => <p><a href={feed(g)}><b>All of {label.toLowerCase()}</b></a>: {cpufIssues().filter((i) => i.group === g).map((i, n) => <>{n > 0 && " · "}<a href={feed(i.id)}>{i.name}</a></>)}</p>)}
+  <p class="small">The same issues are followed in the <a href="https://phila-urban-future.github.io/pa-legislature-data/issues/#cpuf">Pennsylvania General Assembly record</a>. For software: <a href={`${import.meta.env.BASE_URL}alerts/events.json`}>the last 90 days as JSON</a>.</p>
+
   <p>Charts of what Council filed, passed and voted on, by year or term, are on <a href={`${import.meta.env.BASE_URL}stats/`}>Stats</a>.</p>
   <p>Read <a href={`${REPO}/blob/main/docs/DATA_NOTES.md`}>the data notes</a> before drawing conclusions. The records are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cite them with <a href={`${REPO}/blob/main/CITATION.cff`}>CITATION.cff</a>.</p>
 </Layout>
