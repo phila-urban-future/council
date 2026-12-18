@@ -1,15 +1,20 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Licenses and Inspections"
 file_created = "2026-12-10"
 file_number = "261086"
 file_year = "2026"
-outcome = "pending"
+outcome = "in-or-held-committee"
 prime_sponsor = "bass"
-status = "IN COUNCIL"
+status = "IN COMMITTEE"
 title = "Amending Title 4 of The Philadelphia Code, entitled “The Philadelphia Building Construction and Occupancy Code,” by amending Subcode “PM” (“The Philadelphia Property Maintenance Code”), to modify the regulation and abatement of encroaching trees, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351730&GUID=D0B3FA42-7124-4665-8D8D-49D3FB0E97B7&Options=&Search="
 work_kind = "code_amendment"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
 
 [[code_sections]]
 section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"

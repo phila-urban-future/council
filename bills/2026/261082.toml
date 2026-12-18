@@ -1,16 +1,21 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Streets and Services"
 file_created = "2026-12-10"
 file_number = "261082"
 file_year = "2026"
 index_terms = ["DUMPSTERS"]
-outcome = "pending"
+outcome = "in-or-held-committee"
 prime_sponsor = "squilla"
-status = "IN COUNCIL"
+status = "IN COMMITTEE"
 title = "Authorizing the Department of Sanitation to issue a Request for Information regarding dumpster technology and the creation of franchised districts for collection, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351653&GUID=CECFC5B3-A6C0-49DF-9AF1-67B27DCE6597&Options=&Search="
 work_kind = "other_substantive"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
 
 [[sponsors]]
 legistar_name = "Councilmember Squilla"

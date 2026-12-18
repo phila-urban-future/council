@@ -1,16 +1,21 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Commerce & Economic Development"
 file_created = "2026-12-10"
 file_number = "261077"
 file_year = "2026"
 index_terms = ["HOURS OF OPERATION"]
-outcome = "pending"
+outcome = "in-or-held-committee"
 prime_sponsor = "gauthier"
-status = "IN COUNCIL"
+status = "IN COMMITTEE"
 title = "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” by adding a new section regulating the hours of operation of certain establishments in the Third Councilmanic District in the area of 38th Street, Filbert Street, 41st Street, and Ludlow Street, and on in the area of Westminster Avenue, N. 40th Street, Haverford Avenue, and North 46th Street, and providing for penalties, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351621&GUID=9FFF08B0-66EC-49E4-9C0F-8E947519CFF0&Options=&Search="
 work_kind = "code_amendment"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
 
 [[code_sections]]
 section_ref = "9-600 - Service and Other Businesses"

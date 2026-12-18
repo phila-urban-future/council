@@ -1,16 +1,21 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Appropriations"
 file_created = "2026-12-10"
 file_number = "261081"
 file_year = "2026"
 index_terms = ["GRANTS REVENUE FUND"]
-outcome = "pending"
+outcome = "in-or-held-committee"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COUNCIL"
+status = "IN COMMITTEE"
 title = "Authorizing transfers in appropriations for Fiscal Year 2026 from: the General Fund, the Water Fund, the Water Residual Fund, the Grants Revenue Fund, and the Aviation Fund, all from certain or all City offices, departments, boards and commissions; to the General Fund, the Water Fund, the Water Residual Fund and the Aviation Fund, all to certain or all City offices, departments, boards and commissions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351652&GUID=160C0F26-A99C-4686-BD7A-C553FAC0F8EC&Options=&Search="
 work_kind = "fiscal"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

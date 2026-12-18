@@ -1,16 +1,21 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Commerce & Economic Development"
 file_created = "2026-12-10"
 file_number = "261085"
 file_year = "2026"
 index_terms = ["DUMPING"]
-outcome = "pending"
+outcome = "in-or-held-committee"
 prime_sponsor = "bass"
-status = "IN COUNCIL"
+status = "IN COMMITTEE"
 title = 'Amending Title 9, entitled "Regulation of Businesses, Trades and Professions," to provide for the suspension of the license of any food or grocery business found to have engaged in illegal dumping, and to require remediation and a neighborhood abatement plan as a condition of reinstatement.'
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351729&GUID=37D667A0-94E9-4488-A7EF-6E39D5AA483C&Options=&Search="
 work_kind = "code_amendment"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
 
 [[code_sections]]
 section_ref = "Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
