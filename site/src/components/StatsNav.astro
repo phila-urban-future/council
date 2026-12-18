@@ -1,9 +1,9 @@
 ---
 // Tabs across the Stats pages. Links carry the picked year or term along (stats-client sets their hash).
-interface Props { active: "overview" | "members" | "votes" }
+interface Props { active: "overview" | "members" | "votes" | "words" }
 const { active } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const tabs = [["overview", "/stats/", "Overview"], ["members", "/stats/members/", "Members"], ["votes", "/stats/votes/", "Votes"]] as const;
+const tabs = [["overview", "/stats/", "Overview"], ["members", "/stats/members/", "Members"], ["votes", "/stats/votes/", "Votes"], ["words", "/stats/words/", "Words"]] as const;
 ---
 <nav class="stats-tabs" aria-label="Stats">
   {tabs.map(([id, href, label]) => <a href={`${base}${href}`} data-keep-period aria-current={id === active ? "page" : undefined}>{label}</a>)}
