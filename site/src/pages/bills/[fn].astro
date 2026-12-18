@@ -23,6 +23,7 @@ const rollCalls = [...(bill.roll_calls ?? [])].sort((a, b) => b.date.localeCompa
 const agendas = (agendaFor.get(bill.file_number) ?? []).slice().sort((a, b) => b.meeting.meeting_date.localeCompare(a.meeting.meeting_date));
 const area = areaOf(bill);
 const sections = (bill.code_sections ?? []).filter((c) => c.src === "legistar" || c.section_ref);
+const VOTE_WORD: Record<string, string> = { Ayes: "Yes", Nays: "No" };
 const record = `bills/${bill.file_year}/${bill.file_number}.toml`;
 // Search snippet: the status and sponsor first, then as much of the title as fits.
 const description = [
@@ -96,7 +97,7 @@ const description = [
             const who = byVote.filter(([, x]) => x === v);
             return (
               <div class="vgroup">
-                <h4>{({ Ayes: "Yes", Nays: "No" } as Record<string, string>)[v] ?? v} <span class="muted">{who.length}</span></h4>
+                <h4>{VOTE_WORD[v] ?? v} <span class="muted">{who.length}</span></h4>
                 <ul class="vchips">
                   {who.map(([id]) => <li><a href={`${base}/members/${id}/`} class={EMPTY_VOTE.has(v) ? "empty" : ""}
                     style={EMPTY_VOTE.has(v) ? "" : `background:${VOTE_COLORS[v]}`}>{v === "Nays" && "✕ "}{name(id)}</a></li>)}
