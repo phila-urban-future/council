@@ -265,19 +265,20 @@ Object.assign(CHARTS, {
     // From each bill's place in the flow: passed, heard but not passed, sent but never heard, never sent.
     const rows = members(p.years).map((r) => { const f = r.fl; return { ...r, n: f.reduce((a, b) => a + b, 0), ps: f[0] + f[1], hd: f[2] + f[3], nh: f[4], nu: f[5] }; })
       .filter((r) => r.n >= min).sort((a, b) => (b.nh + b.nu) / b.n - (a.nh + a.nu) / a.n || b.nu - a.nu || b.n - a.n);
-    const lw = 190, bw = W - lw - 230, rh = 24, cols = [FLOWK[0][1], FLOWK[3][1], FLOWK[4][1], FLOWK[5][1]];
+    // Bars are drawn to scale by how many policy bills a member filed, so 8 bills and 152 bills don't look alike.
+    const max = Math.max(1, ...rows.map((r) => r.n)), lw = 190, bw = W - lw - 230, rh = 24, cols = [FLOWK[0][1], FLOWK[3][1], FLOWK[4][1], FLOWK[5][1]];
     let body = [["Passed Council", cols[0]], ["Heard, not passed", cols[1]], ["Sent to committee, never heard", cols[2]], ["Never sent to committee", cols[3]]]
       .map(([l, c], i) => `<g>${i === 3 ? `<title>${esc(NEVER_SENT)}</title>` : ""}<rect x="${i * 200}" y="-6" width="12" height="12" rx="2" fill="${c}"/>` + text(i * 200 + 18, 4, l, { size: 12.5 }) + "</g>").join("");
     rows.forEach((r, k) => {
       const y = 22 + k * rh, parts = [r.ps, r.hd, r.nh, r.nu];
       body += nameLink(r.id, lw - 10, y + 13, short(r.name), { size: 13, anchor: "end" });
       let x = lw;
-      parts.forEach((v, i) => { const w = (v / r.n) * bw; body += (parts.slice(i + 1).every((m) => !m) ? hbarEnd : rect)(x, y + 2, Math.max(0, w - (i < 3 && parts.slice(i + 1).some((m) => m) ? 2 : 0)), rh - 8, cols[i]); x += w; });
+      parts.forEach((v, i) => { const w = (v / max) * bw; body += (parts.slice(i + 1).every((m) => !m) ? hbarEnd : rect)(x, y + 2, Math.max(0, w - (i < 3 && parts.slice(i + 1).some((m) => m) ? 2 : 0)), rh - 8, cols[i]); x += w; });
       body += `<g><title>${esc(`${r.name}: ${r.n} policy bills; ${r.ps} passed Council, ${r.nh} sent to committee and never heard, ${r.nu} never sent to committee`)}</title><rect x="${lw}" y="${y}" width="${bw}" height="${rh}" fill="transparent"/></g>`;
-      body += text(lw + bw + 8, y + 13, `${r.nh + r.nu} of ${r.n} never heard (${pct(r.nh + r.nu, r.n)})${r.nu ? `, ${r.nu} never sent` : ""}`, { size: 11.5, fill: MUTED });
+      body += text(x + 8, y + 13, `${r.nh + r.nu} of ${r.n} never heard (${pct(r.nh + r.nu, r.n)})${r.nu ? `, ${r.nu} never sent` : ""}`, { size: 11.5, fill: MUTED });
     });
     const t = rows.reduce((a, r) => [a[0] + r.n, a[1] + r.nh + r.nu, a[2] + r.nu], [0, 0, 0]);
-    return frame(`Whose policy bills get a hearing, ${p.label}`, `Policy bills by prime sponsor, most never heard first. ${pct(t[1], t[0])} never got a hearing; ${fmt(t[2])} ${t[2] === 1 ? "was" : "were"} never sent to committee.`,
+    return frame(`Whose policy bills get a hearing, ${p.label}`, `Policy bills by prime sponsor, bars to scale, most never heard first. ${pct(t[1], t[0])} never got a hearing; ${fmt(t[2])} ${t[2] === 1 ? "was" : "were"} never sent to committee.`,
       30 + rows.length * rh, body, `members with ${min} or more policy bills${open(p) ? " · recent bills can still be sent and heard" : ""}`);
   },
   // Committees: policy bills referred, how many passed, how many never got a hearing.
