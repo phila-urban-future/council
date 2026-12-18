@@ -1,0 +1,85 @@
+name: Weekly social draft
+
+# Opens the "This week at City Council" checklist issue once the next Council session's agenda is posted.
+# The checklist suggests items for the weekly graphics (built environment and technology first) with draft
+# labels. A person checks the picks, rewrites the labels and adds the "render" label; social-render.yml
+# then makes the images. Nothing is posted anywhere from here.
+on:
+  workflow_run:
+    workflows: ["Agenda watch"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Any date in the week (YYYY-MM-DD). Blank: the week of the next session with an agenda."
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: social-draft
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Cheap check first (the agenda watch runs hourly): is there a Council session in the next week with an
+      # agenda, and no checklist for its week yet? Only then set up Node and build the checklist.
+      - name: Which week
+        id: week
+        run: |
+          W=$(python3 - "${{ inputs.week }}" <<'PY'
+          import sys, tomllib, datetime as dt
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          arg = sys.argv[1] if len(sys.argv) > 1 else ""
+          monday = lambda d: d - dt.timedelta(days=d.weekday())
+          if arg:
+              print(monday(dt.date.fromisoformat(arg))); sys.exit()
+          today = dt.datetime.now(ZoneInfo("America/New_York")).date()
+          dates = []
+          for f in Path("meetings").rglob("*.toml"):
+              m = tomllib.loads(f.read_text(encoding="utf-8"))
+              d = dt.date.fromisoformat(m["meeting_date"])
+              if m.get("body") == "CITY COUNCIL" and m.get("status") != "canceled" and m.get("items") and today <= d <= today + dt.timedelta(days=7):
+                  dates.append(d)
+          if dates:
+              print(monday(min(dates)))
+          PY
+          )
+          if [ -n "$W" ] && [ -z "${{ inputs.week }}" ] && gh issue list --label social-week --state all --search "\"week of $W\" in:title" --json number --jq '.[].number' | grep -q .; then
+            echo "Checklist for $W already exists."; W=""; fi
+          echo "week=$W" >> "$GITHUB_OUTPUT"; echo "Week: ${W:-none}"
+      - if: steps.week.outputs.week != ''
+        run: python taxonomy/build_cpuf_issues.py
+      - if: steps.week.outputs.week != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - if: steps.week.outputs.week != ''
+        run: npm ci --omit=optional
+        working-directory: site
+      - name: Open the checklist unless one exists for this week
+        if: steps.week.outputs.week != ''
+        working-directory: site
+        run: |
+          W=${{ steps.week.outputs.week }}
+          gh label create social-week --color 6A1A49 --description "Weekly Council graphics checklist" 2>/dev/null || true
+          gh label create render --color 14A3A0 --description "Make the weekly graphics from this checklist" 2>/dev/null || true
+          node scripts/social-week.ts "$W" --issue > body.md
+          gh issue create --title "This week at City Council: week of $W" --label social-week --body-file body.md

@@ -1,0 +1,69 @@
+name: Weekly social render
+
+# Makes the weekly graphics when the "render" label is added to a checklist issue from social-draft.yml.
+# The checked items and their labels are used as written. The PNGs go to the social-drafts branch
+# (weekly/<monday>/) and are shown in a comment on the issue. Nothing is posted anywhere from here.
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: social-render-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    if: github.event.label.name == 'render' && contains(github.event.issue.labels.*.name, 'social-week')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python taxonomy/build_cpuf_issues.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci --omit=optional
+        working-directory: site
+      - name: Read the checklist
+        id: picks
+        run: |
+          gh issue view "$N" --json body --jq .body > body.md
+          if ! W=$(python scripts/social_issue.py body.md social/weekly/data 2> err.txt); then
+            { echo "Couldn't make the graphics yet:"; echo; cat err.txt; echo; echo "Fix the checklist above, then add the **render** label again."; } > comment.md
+            gh issue comment "$N" --body-file comment.md; gh issue edit "$N" --remove-label render; exit 1
+          fi
+          echo "week=$W" >> "$GITHUB_OUTPUT"
+      - name: Week data
+        working-directory: site
+        run: node scripts/social-week.ts "${{ steps.picks.outputs.week }}" > ../social/weekly/data/${{ steps.picks.outputs.week }}.json
+      - name: Render
+        run: CHROME=$(command -v google-chrome) social/weekly/render.sh "${{ steps.picks.outputs.week }}" "$RUNNER_TEMP/png"
+      - name: Save to the social-drafts branch and show them on the issue
+        run: |
+          W=${{ steps.picks.outputs.week }}
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin social-drafts 2>/dev/null && git worktree add -q "$RUNNER_TEMP/drafts" origin/social-drafts \
+            || { git worktree add -q --detach "$RUNNER_TEMP/drafts"; git -C "$RUNNER_TEMP/drafts" checkout -q --orphan social-drafts; git -C "$RUNNER_TEMP/drafts" rm -rqf .; }
+          cd "$RUNNER_TEMP/drafts"; rm -rf "weekly/$W"; mkdir -p "weekly/$W"; cp "$RUNNER_TEMP"/png/*.png "weekly/$W/"
+          git add "weekly/$W"; git commit -qm "Weekly graphics, week of $W (#$N)" || true
+          git push -q origin HEAD:social-drafts
+          SHA=$(git rev-parse HEAD); RAW="https://raw.githubusercontent.com/${{ github.repository }}/$SHA/weekly/$W"
+          { echo "Graphics for the week of $W, from the checklist as it stands now. Edit the checklist and add **render** again to redo them."; echo
+            for f in $(ls "weekly/$W" | sort); do echo "**$f**"; echo; echo "<img src=\"$RAW/$f\" width=\"360\">"; echo; done
+            echo "All files: https://github.com/${{ github.repository }}/tree/social-drafts/weekly/$W"; } > "$RUNNER_TEMP/comment.md"
+          gh issue comment "$N" --body-file "$RUNNER_TEMP/comment.md" -R "${{ github.repository }}"
+          gh issue edit "$N" --remove-label render -R "${{ github.repository }}"
