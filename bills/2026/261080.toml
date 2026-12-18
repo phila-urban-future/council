@@ -1,16 +1,21 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Commerce & Economic Development"
 file_created = "2026-12-10"
 file_number = "261080"
 file_year = "2026"
 index_terms = ["RETAIL SALES"]
-outcome = "pending"
+outcome = "in-or-held-committee"
 prime_sponsor = "o_rourke"
-status = "IN COUNCIL"
+status = "IN COMMITTEE"
 title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” to add a new chapter establishing prohibitions and penalties related to anti-competitive retail practices, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8351624&GUID=A0B79E5B-30D3-439E-9C1A-0998D11C126F&Options=&Search="
 work_kind = "code_amendment"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-12-10"
+seq = 0
 
 [[code_sections]]
 section_ref = "Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"

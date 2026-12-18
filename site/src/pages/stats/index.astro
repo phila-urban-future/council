@@ -22,7 +22,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   <StatsChart chart="trend" />
 
   <h2>How bills move</h2>
-  <p class="how">Policy bills only: what became of them, how long passing took, and which committees they went to. A bill counts as <i>heard</i> once its committee has held a hearing on it, and <i>reported out</i> once the committee sends it to the floor. From each bill&rsquo;s Legistar history.</p>
+  <p class="how">Policy bills only: what became of them, how long passing took, and which committees they went to. A bill is <i>sent to committee</i> when the Council President refers it to one, <i>heard</i> once that committee holds a hearing on it, and <i>reported out</i> once the committee sends it to the floor. A bill never sent to committee can&rsquo;t get a hearing. From each bill&rsquo;s Legistar history.</p>
   <StatsChart chart="fate" />
   <StatsChart chart="speed" />
   <StatsChart chart="committees" />
