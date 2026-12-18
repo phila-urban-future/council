@@ -1,0 +1,77 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { OUTPUT_GROUPS, areas, asOf, fmtDate, filedYear, getStore, outGroup, outputGroup, shortTitle, statusLabel, termOfYear, typeLabel } from "../../lib/data";
+import { stackedBars } from "../../lib/charts";
+
+export function getStaticPaths() {
+  return areas().areas.map((area) => ({ params: { id: area.id }, props: { area } }));
+}
+interface Props { area: { id: string; name: string; about: string } }
+const { area } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { bills, members } = getStore();
+const byBill = areas().byBill;
+const mine = bills.filter((b) => byBill.get(b.file_number) === area.id);
+const last = Number(asOf().slice(0, 4)), term = termOfYear(last);
+
+// Items filed each year, by what kind of output they are (same five groups as the Stats pages).
+const years = Array.from({ length: last - 2000 + 1 }, (_, i) => 2000 + i);
+const series = years.map((y) => ({ label: y, partial: y === last, parts: OUTPUT_GROUPS.map(() => 0) }));
+for (const b of mine) {
+  const g = outputGroup(b), d = series[filedYear(b) - 2000];
+  if (g && d) d.parts[OUTPUT_GROUPS.findIndex((x) => x[0] === g)]++;
+}
+const chart = stackedBars(series, OUTPUT_GROUPS.map(([, name, , color]) => ({ name, color })), { label: `${area.name}: items filed each year`, height: 220 });
+
+// Who files policy bills on this subject this term.
+const policyNow = mine.filter((b) => outputGroup(b) === "policy" && termOfYear(filedYear(b)) === term);
+const bySponsor = new Map<string, { n: number; passed: number }>();
+for (const b of policyNow) {
+  if (!b.prime_sponsor) continue;
+  const r = bySponsor.get(b.prime_sponsor) ?? { n: 0, passed: 0 };
+  r.n++; if (b.outcome === "passed") r.passed++;
+  bySponsor.set(b.prime_sponsor, r);
+}
+const sponsors = [...bySponsor].sort((a, b) => b[1].n - a[1].n).slice(0, 10);
+const recent = mine.filter((b) => outputGroup(b) === "policy").sort((a, b) => (b.file_created ?? "").localeCompare(a.file_created ?? "")).slice(0, 30);
+const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" }[outGroup(o)]);
+---
+<Layout title={`${area.name}: Council bills on this subject`} description={`${area.name} in Philadelphia City Council: ${mine.length.toLocaleString()} bills and resolutions since 2000, ${policyNow.length} policy bills this term. ${area.about}.`}>
+  <p class="small muted"><a href={`${base}/subjects/`}>Subjects</a></p>
+  <h1>{area.name}</h1>
+  <p class="how">{area.about}.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="stat__n">{mine.length.toLocaleString()}</div><div class="stat__l">items since 2000</div></div>
+    <div class="stat"><div class="stat__n">{policyNow.length.toLocaleString()}</div><div class="stat__l">policy bills this term ({term})</div></div>
+    <div class="stat"><div class="stat__n">{policyNow.filter((b) => b.outcome === "passed").length.toLocaleString()}</div><div class="stat__l">of them passed so far</div></div>
+  </div>
+
+  <h2>Filed each year</h2>
+  <div class="chart" set:html={chart} />
+  <p class="legend small">{OUTPUT_GROUPS.map(([, name, , color]) => <span><i class="sw" style={`background:${color}`}></i>{name}</span>)}</p>
+
+  {sponsors.length > 0 && <>
+    <h2>Who files policy bills on this subject, {term}</h2>
+    <table class="sortable">
+      <thead><tr><th>Prime sponsor</th><th class="num">Policy bills</th><th class="num">Passed</th></tr></thead>
+      <tbody>{sponsors.map(([id, r]) => <tr><td><a href={`${base}/members/${id}/`}>{members.get(id)?.full_name ?? id}</a></td><td class="num">{r.n}</td><td class="num">{r.passed}</td></tr>)}</tbody>
+    </table>
+  </>}
+
+  <h2>Recent policy bills</h2>
+  <ul class="recent">
+    {recent.map((b) => (
+      <li><a href={`${base}/bills/${b.file_number}/`}><b>{typeLabel(b.type)} {b.file_number}</b></a> <span class={`chip tone-${tone(b.outcome)}`}>{statusLabel(b.status) || b.outcome}</span>
+        <span class="muted small"> · {fmtDate(b.file_created)}{b.prime_sponsor && <> · {members.get(b.prime_sponsor)?.full_name}</>}</span><br />
+        <span class="small">{b.title ? shortTitle(b.title) : ""}</span></li>
+    ))}
+  </ul>
+  <p><a href={`${base}/bills/?area=${area.id}`}>All {mine.length.toLocaleString()} items on this subject, with filters →</a></p>
+</Layout>
+<style>
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .legend .sw { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .recent { list-style: none; padding: 0; }
+  .recent li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+</style>

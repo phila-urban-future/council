@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import MemberStory from "../../components/MemberStory.astro";
+import SeatTiles from "../../components/SeatTiles.astro";
 import { KIND_GROUPS, type Member, asOf, filedYear, fmtDate, getStore, isCurrent, kindGroup, kindLabel, outGroup, statusLabel } from "../../lib/data";
 import { stackedBars } from "../../lib/charts";
 import { cosignPartners, memberTerm, termLabel, votesData } from "../../lib/votes";
@@ -44,12 +45,14 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
 ---
 <Layout title={`${member.full_name}: bills sponsored and voting record`} description={`${member.full_name}${member.council_terms ? ` (${member.council_terms.split(";")[0]})` : ""}: ${prime.length.toLocaleString()} bills and resolutions as prime sponsor, ${primeSub.length.toLocaleString()} of them substantive, and ${(votesBy.get(member.member_id) ?? 0).toLocaleString()} recorded roll-call votes in Philadelphia City Council.`}>
   <p class="small muted"><a href={`${base}/members/`}>Members</a></p>
+  <div class="mhead"><div>
   <h1>{member.full_name}</h1>
   <p class="how">
     {member.council_terms}{member.president_terms && <><br />Council President: {member.president_terms}</>}
     <br />In this record from {fmtDate(member.first_seen)}{isCurrent(member) ? "" : ` to ${fmtDate(member.last_seen)}`}.
     {member.source && <> <a href={member.source}>Source for term dates</a></>}
   </p>
+  </div><SeatTiles member={member} /></div>
 
   <div class="stats">
     <div class="stat"><div class="stat__n">{prime.length.toLocaleString()}</div><div class="stat__l">items as prime sponsor</div></div>
@@ -103,3 +106,6 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
     </dl>
   </>}
 </Layout>
+<style>
+  .mhead { display: flex; gap: 12px 32px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+</style>
