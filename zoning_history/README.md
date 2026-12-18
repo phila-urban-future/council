@@ -16,6 +16,7 @@ pending since September 2026.
 | `changes.csv` | One row per change area: old district, new district, acres, parcels, the bill it is matched to |
 | `bills.csv` | One row per bill: change areas, acres, parcels, sponsor, Council session |
 | `bills_since_2020_status.csv` | Every passed zoning-map bill since January 2020 (the last two Council terms): whether and how it shows on the City's map, acres, properties, and a plain note where it does not (not yet redrawn, not a map change, no change found) |
+| `bills_2012_2019_status.csv` | The same account for every passed zoning-map bill from 22 August 2012 to 2019 (the two earlier terms) |
 | `intervals.csv` | One row per pair of map copies compared: dates, change areas, acres, slivers dropped |
 | `council_aggregates.csv` | For council profiles: per member, per session and per member and session: bills, acres, properties rezoned, how many went up or down in allowed capacity, and net homes allowed on lots under one acre |
 | `plan2035_outcomes.csv` | Philadelphia2035 recommended zoning against today's map: acres adopted as recommended, changed to something else, or not changed, per plan |
@@ -147,6 +148,14 @@ every period from 2012; only RMX-2 rezonings (167 in all, 10 since 2020) are lef
 **Round trips:** `round_trip_properties` counts
 rezonings of properties that a later bill returned to their original district (for example 200713 and 210863), which
 inflates both gross up and down counts for the members involved; the net is not affected.
+
+## The two earlier terms (August 2012 to 2019)
+
+`bills_2012_2019_status.csv` accounts for all 252 zoning-map bills passed between the reformed Code taking effect
+(22 August 2012) and 5 January 2020: 245 show change on the City's map (2012 to 2015: 100; 2016 to 2019: 145). One has its
+shape from the City planning implementation layer only (130387, 24 acres, not found by comparing map copies). One has no
+change of its own: 150473 (CMX-2 to CMX-3, 0.16 acre, June 2015) shows on the map only in 2017, and that change is
+credited to bill 160228-A. Five are not map changes (text amendments or "return the bill" resolutions).
 
 ## Philadelphia2035 recommendations
 
