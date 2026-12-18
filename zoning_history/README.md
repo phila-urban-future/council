@@ -122,7 +122,7 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
 - **Overlays.** Each property is scored with and without today's overlay districts, and the lower result is used.
   Overlays are not all modelled yet, so this is a cautious estimate.
 - **Not scored.** Special-purpose districts count as zero homes, and some districts the model has no rule for are
-  `properties_not_scored`. CMX-1 is scored from its neighbors (see "The last two Council terms"); RMX-2 also depends on neighboring districts and is not scored yet. Cells with fewer than 10 property rezonings have their homes figures left blank.
+  `properties_not_scored`. CMX-1 is scored from its neighbors (see "The last two Council terms"); RMX-2 is not scored: the Zoning Code sets its limits for a whole district of at least one acre rather than for each lot, so a per-lot home count would be invented. Cells with fewer than 10 property rezonings have their homes figures left blank.
 - **Basis.** `measured_map_change` rows come from comparing City map copies (August 2012 onward).
   `city_planning_polygons` rows are the planning department's own polygons for the few bills (2012 to March 2015)
   the comparison did not find, which are softer. Bills before 2012 have no capacity estimate: the districts were named differently.
@@ -141,7 +141,7 @@ Properties are scored on the rezoned piece of the lot where a lot is only partly
 the neighbors on the map copy that matches the date: a lot bounded only by other CMX-1 land counts as one home, and a lot
 next to a single-family district is capped at one home. Where a lot is CMX-1 today, Build Philly Now's own CMX-1 analysis
 is used. Where that analysis names a controlling district, the neighbor rule reproduces it for 92 to 95% of lots. This covers
-every period from 2012; only RMX-2 rezonings (167 in all, 10 since 2020) are left unscored. CMX-1 homes are the same with and without bonuses.
+every period from 2012; only RMX-2 rezonings (167 in all, 10 since 2020) are left unscored, on purpose (see above). CMX-1 homes are the same with and without bonuses.
 
 **Round trips:** `round_trip_properties` counts
 rezonings of properties that a later bill returned to their original district (for example 200713 and 210863), which
