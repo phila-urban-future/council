@@ -60,7 +60,7 @@ the new district. `attribution` records the result:
 |---|---|
 | `matched` | Exactly one bill fits |
 | `matched_joint` | Two bills cover the same land (twin bills, or the same sponsor's overlapping bills). Credited to the one covering more of it; the other is in `also_bills` |
-| `matched_other_district` | The one bill enacted in the period covers the land, but the map shows a different district than the bill proposed (for example 210204, proposed ICMX, map shows I-2). Counted for the bill, scored on the district the map shows |
+| `matched_other_district` | The one bill enacted in the period covers the land, but the map shows a different district than the one Planning's proposal layer lists (for example 210204: Planning lists ICMX, the map shows I-2). Counted for the bill, scored on the district the map shows. For the four largest cases (210204, 210808, 241058, 250848) the enacted bill's own map exhibit was read: the City's map matches the enacted exhibit each time, so the difference is in Planning's proposal layer |
 | `matched_late` / `matched_early` | The bill's district matches, but the City redrew its map after the usual lag (up to 3 years), or edited it before the bill's recorded date |
 | `ambiguous` | More than one unrelated bill fits; all are listed in `bill`, none is credited |
 | `code_mismatch` | A bill covers part of the area in the right period but proposed a different district |
