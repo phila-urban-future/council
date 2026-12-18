@@ -1,0 +1,124 @@
+---
+// What's coming up: Council and committee meetings on Legistar's calendar, with what is on each agenda.
+// The page is built hourly on weekdays with the agenda watch, but it can sit between builds, so a small script
+// re-sorts meetings into "Coming up" and "Just happened" by the reader's own date.
+import Layout from "../../layouts/Layout.astro";
+import Item from "../../components/AgendaRow.astro";
+import { OUTPUT_GROUPS, bodyLabel, fmtDate, getStore, outputGroup, shortTitle, titleParts } from "../../lib/data";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { meetings, billsByNumber } = getStore();
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+const addDays = (iso: string, n: number) => new Date(Date.parse(`${iso}T12:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
+const since = addDays(today, -21);
+const color = Object.fromEntries(OUTPUT_GROUPS.map(([g, label, , c]) => [g, [label, c]]));
+const timeOf = (t?: string) => { const m = /(\d+):(\d+)\s*([AP])M/i.exec(t ?? ""); return m ? ((+m[1] % 12) + (m[3].toUpperCase() === "P" ? 12 : 0)) * 60 + +m[2] : 0; };
+const shown = meetings.filter((m) => m.meeting_date >= since)
+  .sort((a, b) => a.meeting_date.localeCompare(b.meeting_date) || timeOf(a.meeting_time) - timeOf(b.meeting_time));
+const upcoming = shown.filter((m) => m.meeting_date >= today);
+const recent = shown.filter((m) => m.meeting_date < today).reverse();
+const day = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
+const where = (s?: string) => (s ?? "").replace(/\s*PLEASE USE THE AGENDA PDF.*$/i, "").trim();
+const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+// One meeting's agenda, in agenda order, grouped by section. Council sessions run to 90 items, so each section
+// shows six and folds the rest.
+function sectionsOf(m: (typeof meetings)[number]) {
+  const items = [...(m.items ?? [])].sort((a, b) => (a.seq ?? 0) - (b.seq ?? 0));
+  const out = new Map<string, typeof items>();
+  for (const it of items) { const s = it.section || "On the agenda"; if (!out.has(s)) out.set(s, []); out.get(s)!.push(it); }
+  return [...out].map(([s, its]) => ({ name: s, items: its.map((it) => {
+    const bill = billsByNumber.get(it.file_number);
+    const g = bill ? outputGroup(bill) : null;
+    const [label, what] = titleParts(bill?.title ?? it.title);
+    return { fn: it.file_number, linked: !!bill, label, what: what || (label ? "" : shortTitle(it.title, 110)),
+      sponsor: (it.sponsor ?? "").replace(/^Councilmembers? /, ""), group: g ? color[g] : null, result: it.result };
+  }) }));
+}
+const cards = (list: typeof shown) => list.map((m) => ({ m, sections: sectionsOf(m), n: m.items?.length ?? 0, council: m.body === "CITY COUNCIL" }));
+const groups = [{ id: "up", heading: "Coming up", list: cards(upcoming) }, { id: "recent", heading: "Just happened", list: cards(recent) }];
+---
+<Layout title="What's coming up" description="Philadelphia City Council and committee meetings on the calendar, and what is on each agenda.">
+  <h1>What&rsquo;s coming up</h1>
+  <p class="lede">Council sessions and committee hearings on the City&rsquo;s calendar, and what is on each agenda. Legistar lists meetings for this month and next; new meetings and agendas show up here within the hour on weekdays.</p>
+
+  {groups.map(({ id, heading, list }) => (
+    <section class="cal" id={`cal-${id}`}>
+      <h2>{heading}</h2>
+      {id === "up" && <p class="empty" hidden={list.length > 0}>Nothing is on the calendar yet. Council is usually on recess from mid-December into January, and committees post hearings a week or two ahead. The most recent meetings are below.</p>}
+      <div class="cal__list">
+        {list.map(({ m, sections, n, council }) => (
+          <article class={`mtg${council ? " mtg--council" : ""}${m.status === "canceled" ? " mtg--off" : ""}`} data-date={m.meeting_date} data-t={timeOf(m.meeting_time)}>
+            <div class="mtg__when">
+              <div class="mtg__day">{day(m.meeting_date)}</div>
+              <div class="small muted">{m.meeting_time}</div>
+            </div>
+            <div class="mtg__body">
+              <h3>{council ? "City Council session" : bodyLabel(m.body)}{m.status === "canceled" && <span class="off">Canceled</span>}</h3>
+              <p class="small muted">
+                {where(m.location)}{where(m.location) && " · "}
+                {n ? plural(n, "item") : "No agenda posted yet"}
+                {m.agenda_url && <> · <a href={m.agenda_url}>Agenda PDF</a></>}
+                {m.detail_url && <> · <a href={m.detail_url}>Legistar</a></>}
+              </p>
+              {sections.map((s) => (
+                <div class="sec">
+                  {(sections.length > 1 || council) && <h4>{s.name} <span class="muted">{s.items.length}</span></h4>}
+                  <ul class="items">{s.items.slice(0, 6).map((it) => <Item it={it} />)}</ul>
+                  {s.items.length > 6 && <details><summary>{plural(s.items.length - 6, "more item")}</summary><ul class="items">{s.items.slice(6).map((it) => <Item it={it} />)}</ul></details>}
+                </div>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+  <ul class="key small muted">
+    {OUTPUT_GROUPS.map(([, label, , c]) => <li><i class="dot" style={`background:${c}`}></i>{label}</li>)}
+  </ul>
+  <p class="small muted">From Legistar&rsquo;s calendar and each meeting&rsquo;s agenda PDF, checked hourly on weekdays. Agendas change: a bill can be added, held or dropped up to the day of the meeting, so check the City&rsquo;s agenda before you go. Meetings from the past three weeks stay under &ldquo;Just happened&rdquo;. As of {fmtDate(today)}.</p>
+</Layout>
+
+<script>
+  // Re-sort by the reader's date (Philadelphia time), in case the page was built a day or more ago.
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+  const up = document.querySelector("#cal-up .cal__list")!, recent = document.querySelector("#cal-recent .cal__list")!;
+  const all = [...document.querySelectorAll<HTMLElement>(".mtg")];
+  const key = (e: HTMLElement) => `${e.dataset.date}${String(e.dataset.t).padStart(5, "0")}`;
+  const next = all.filter((e) => e.dataset.date! >= today).sort((a, b) => key(a).localeCompare(key(b)));
+  const past = all.filter((e) => e.dataset.date! < today).sort((a, b) => key(b).localeCompare(key(a)));
+  up.replaceChildren(...next); recent.replaceChildren(...past);
+  (document.querySelector("#cal-up .empty") as HTMLElement).hidden = next.length > 0;
+  document.getElementById("cal-recent")!.hidden = past.length === 0;
+</script>
+
+<style>
+  .lede { max-width: 46rem; }
+  .cal { margin: 1.5rem 0 2rem; }
+  .cal h2 { border-bottom: 3px solid #6A1A49; padding-bottom: .35rem; }
+  .empty { background: #F6F3EF; border-left: 3px solid #8A2860; padding: .8rem 1rem; max-width: 46rem; }
+  .mtg { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+  .mtg__day { font-family: var(--heading); font-weight: 700; font-size: 1.1rem; line-height: 1.15; }
+  .mtg--council .mtg__day { color: #6A1A49; }
+  .mtg h3 { margin: 0 0 .2rem; font-size: 1.1rem; }
+  .mtg--council h3 { font-size: 1.3rem; }
+  .mtg--off { opacity: .6; }
+  .off { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; background: #D77A32; color: #fff; border-radius: 3px; padding: .1rem .4rem; margin-left: .5rem; vertical-align: .15em; }
+  .sec h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: #8A2860; margin: .9rem 0 .3rem; }
+  .items { list-style: none; padding: 0; margin: 0; }
+  .items :global(li) { display: grid; grid-template-columns: .7rem 4.2rem minmax(0, 1fr) auto; gap: .2rem .6rem; align-items: baseline; padding: .28rem 0; font-size: .95rem; line-height: 1.35; }
+  .items :global(.fn) { font-variant-numeric: tabular-nums; font-size: .85rem; }
+  .items :global(.t b) { color: #8A2860; font-weight: 600; }
+  .items :global(.who) { font-size: .82rem; color: var(--muted); white-space: nowrap; }
+  .items :global(.res) { grid-column: 3 / -1; font-size: .78rem; color: var(--muted); }
+  :global(.dot) { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; background: #E6E1E4; }
+  details summary { cursor: pointer; color: var(--muted); font-size: .88rem; margin: .2rem 0 .3rem 1.3rem; }
+  .key { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: 0 0 .6rem; }
+  .key .dot { margin-right: .35em; vertical-align: -.05em; }
+  @media (max-width: 760px) {
+    .mtg { grid-template-columns: 1fr; gap: .3rem; }
+    .items :global(li) { grid-template-columns: .7rem 4rem minmax(0, 1fr); }
+    .items :global(.who) { grid-column: 3; white-space: normal; }
+  }
+</style>
