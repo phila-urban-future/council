@@ -236,6 +236,18 @@ export function areas() {
   return areaCache;
 }
 export const areaOf = (b: Bill) => areas().byBill.get(b.file_number);
+// zoning_remaps/index.csv: for rezoning bills pending since CPUF began saving the City's zoning map
+// weekly (September 2026), the zoning areas the City marked as changing and their total area.
+export interface ZoningRemap { polygons: number; acres: number; snapshot: string; flag: string }
+let remapCache: Map<string, ZoningRemap> | null = null;
+export function zoningRemap(fn: string): ZoningRemap | undefined {
+  remapCache ??= new Map(readCsv(path.join(DATA_DIR, "zoning_remaps", "index.csv")).map((r) => [r.file_number, {
+    polygons: Number(r.polygon_count), acres: Number(r.area_sqft) / 43560, snapshot: r.before_state_snapshot, flag: r.pending_flag,
+  }]));
+  return remapCache.get(fn);
+}
+export const fmtAcres = (a: number) => (a < 0.1 ? "under 0.1 acre" : `${a < 10 ? a.toFixed(1) : Math.round(a).toLocaleString()} acre${a.toFixed(1) === "1.0" ? "" : "s"}`);
+
 export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?.name ?? id ?? "";
 
 // ---------------------------------------------------------------- what a member's output is made of

@@ -1,0 +1,164 @@
+# Zoning map changes over time
+
+Which land changed zoning district, when, from what to what, and under which bill.
+
+The City publishes dated full copies of its zoning map (the base-district layer). This folder
+compares each copy with the next one and records every piece of land whose base district changed.
+Each change is then matched to the Council bill that made it, using the City planning department's
+own record of rezoning bills. It is a companion to [`bills/`](../bills) (join on the Legistar file
+number) and to [`zoning_remaps/`](../zoning_remaps), which holds the weekly before-state of bills
+pending since September 2026.
+
+## Files
+
+| Path | What it holds |
+|---|---|
+| `changes.csv` | One row per change area: old district, new district, acres, parcels, the bill it is matched to |
+| `bills.csv` | One row per bill: change areas, acres, parcels, sponsor, Council session |
+| `intervals.csv` | One row per pair of map copies compared: dates, change areas, acres, slivers dropped |
+| `council_aggregates.csv` | For council profiles: per member, per session and per member and session: bills, acres, properties rezoned, how many went up or down in allowed capacity, and net homes allowed on lots under one acre |
+| `plan2035_outcomes.csv` | Philadelphia2035 recommended zoning against today's map: acres adopted as recommended, changed to something else, or not changed, per plan |
+| `plan2035_detail.csv` | The same by district: zoning before the plan, recommended, and now |
+| `remap_reasons.csv` | The planning department's stated reason for each remapping it tracked: where it came from and whether it was Corrective, Advance or Mixed |
+| `validation_zoning_remaps.csv` | The check against the 14 bills in `zoning_remaps/` |
+
+The change-area shapes (`change_areas.geojson`, about 10 MB) and the City's map copies (about
+60 MB each) are too big for git history. They are kept outside the repo for a release.
+
+## How a change is measured
+
+- **Map copies compared:** August 2012 and February 2013 (older copies, see below), March 2015, May 2016, September 2017, July 2018, December 2019,
+  June 2020, December 2021, December 2022, March 2023, December 2024, December 2025, and the live
+  map on 17 December 2026. The City names its copies by month only; the 15th is used as the date. The August 2012
+  copy is dated 21 August 2012 and the February 2013 copy 8 February 2013, from their own file dates.
+- **The two older copies** are not on the City's current service. The August 2012 copy (the first map under the
+  reformed Code) comes from OpenDataPhilly's historic zoning maps; the February 2013 copy is the City's file as
+  mirrored by PASDA and kept by the Internet Archive. Both have 29,403 polygons and the same district names as
+  the later copies. Between February 2013 and March 2015 every polygon was redrawn, so that comparison relies on
+  the overlay and the sliver filter; 93% of its acres match a single bill, and the City's own records agree
+  (see "How it was checked").
+- **Overlay, not IDs.** The City's polygon IDs do not persist between copies, so each pair is
+  compared by geometry. Areas are in square feet (Pennsylvania State Plane South).
+- **Slivers are dropped.** A piece under 200 square feet, or under 4 feet wide on average, is treated
+  as re-drawing noise. `intervals.csv` says how many were dropped in each comparison.
+- **`source`** says where a row comes from. `snapshot_diff` rows are measured change between two map
+  copies. `dpd_layer` rows are the planning department's polygons for the bill, not a measured change: one
+  outline per bill for 2000 to 2011, and, from August 2012 to March 2015, only for the few bills the map
+  comparison did not find. See the limits below.
+
+## How a change is matched to a bill
+
+The planning department publishes a layer of every rezoning bill's areas, with the bill number, the
+enactment date, and the district before and after (`Proposed_Zoning_Implementation_Public`). A
+measured change is matched to a bill when the bill's area covers it, the bill was enacted between
+the two map copies (with 45 days' grace before and 20 after), and the bill's proposed district is
+the new district. `attribution` records the result:
+
+| Value | Meaning |
+|---|---|
+| `matched` | Exactly one bill fits |
+| `ambiguous` | More than one bill fits; all are listed in `bill`, none is credited |
+| `code_mismatch` | A bill covers the area in the right period but proposed a different district |
+| `outside_window` | A bill covers the area but was enacted outside the period |
+| `unmatched` | No bill covers the area. These may be corrections to the map, not legislation |
+| `dpd_record` | Not measured: the planning department's own polygon for the bill, with its before and after district. Used only for bills enacted from August 2012 to March 2015 that the map comparison did not find |
+| `dpd_outline` | Not measured: the planning department's outline of the bill's area, with no districts (2000 to 2011) |
+
+Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothing is guessed.
+
+## Reading it correctly
+
+- **Annual at best.** A change is dated to the gap between two map copies, 3 to 21 months apart. The
+  bill's own date is in `final_action`.
+- **Land that changed twice between copies shows as one change**, and land that changed and changed
+  back does not show at all.
+- **No measured change before August 2012.** The 2012 code renamed every district, so earlier copies cannot be
+  compared directly. Rows for 2000 to 2011 are `dpd_layer` outlines. From August 2012 on, change is measured,
+  but the first two gaps are long: August 2012 to February 2013 (about 6 months) and February 2013 to March 2015
+  (about 25 months), so a bill's date inside the gap is its `final_action`, not the map's.
+- **`dpd_layer` rows overstate.** They are the area a bill covered, and some of that land may not
+  have changed district. For bills before 2012 the layer holds one outline per bill and no
+  districts; those outlines total far more land than was rezoned and should not be added to the
+  measured acres.
+- **The map lags the vote.** A bill that has passed may still be flagged as pending on the live map.
+  It appears here once the City has redrawn the map.
+- **Base districts only.** Overlay districts, and bills that change only an overlay, are not here.
+- **Parcels are today's.** `parcels` counts current Water Department parcels whose centre point falls
+  in the change area. Lots have been split and merged since.
+- **`session`** is the four-year Council term of the bill's final action. `planning_district` is the
+  City's 18 planning districts; `council_district_2016` and `_2024` are the district lines then in force.
+- **`origination`** is the planning department's label for where the remapping came from:
+  `DistrictPlan` (a Philadelphia2035 district plan), `Community`, `Council`, `Applicant`, and others.
+
+## Homes allowed (`council_aggregates.csv`): read this before using it
+
+**Net homes allowed counts only lots under one acre (43,560 square feet).** Acres and the property counts include every lot.
+`lots_1_acre_plus_excluded` says how many larger lots were left out of each row's homes figures.
+
+- **Source of the estimates.** The homes-allowed figures were produced with Build Philly Now's BPN Property
+  Intelligence platform. The platform, its rules and the property-level results are not part of this repository;
+  only the aggregates in `council_aggregates.csv` are published. This is a work in progress.
+- **What it is.** For each property rezoned by a bill, a zoning-capacity model of the Philadelphia Zoning Code
+  estimates the homes allowed by right before and after (lot area, density, floor-area ratio, height, and the
+  Code's bonuses), using the City's own district rules. A property is upzoned if that number rose, downzoned if it
+  fell. It is **zoning capacity on paper, not a forecast** of homes built, and it ignores what stands on the lot.
+- **Why lots under one acre.** About 960 of 116,000 rezoned lots are an acre or larger, mostly former
+  industrial sites rezoned to mixed use. The model counts hundreds or thousands of homes on each, so they
+  swamp everything else: with them in, the citywide net is about +51,000; without them it is about −66,000. The
+  result depends on where the line is drawn (lots under 20,000 sq ft net about −109,000; under 100,000, about
+  −6,000), so large sites are best reported one by one, not summed. One acre is a judgement call.
+- **After the 2012 Zoning Code only.** Every bill in `council_aggregates.csv` was enacted on or after 22 August 2012,
+  when the reformed Zoning Code took effect. Earlier bills appear in `bills.csv` as outlines only and are not scored
+  or compared with later ones; how much the reform changed things is a separate question not addressed here.
+- **Bills that undo each other.** About 1,000 properties were rezoned and later restored (for example
+  8800 Tinicum Blvd in 2024 and 2025). Each bill is credited with its own gains and losses, so a member's
+  added and removed homes can both be inflated by a round trip; the net is not.
+- **Changed piece only.** For lots of 20,000 sq ft or more that were only partly rezoned, only the rezoned part
+  is counted. Smaller split lots are counted whole.
+- **Overlays.** Each property is scored with and without today's overlay districts, and the lower result is used.
+  Overlays are not all modelled yet, so this is a cautious estimate.
+- **Not scored.** Special-purpose districts count as zero homes, and some districts the model has no rule for are
+  `properties_not_scored`. Cells with fewer than 10 property rezonings have their homes figures left blank.
+- **Basis.** `measured_map_change` rows come from comparing City map copies (August 2012 onward).
+  `city_planning_polygons` rows are the planning department's own polygons for the few bills (2012 to March 2015)
+  the comparison did not find, which are softer. Bills before 2012 have no capacity estimate: the districts were named differently.
+- **Today's lots and rules.** Lot sizes are today's, and the same current rules are applied before and after.
+
+## Philadelphia2035 recommendations
+
+The City publishes the recommended-zoning map as a layer for three of the 18 district plans
+(River Wards, South, North) and for six later focus areas. `scripts/zoning_plan2035.py` lays each
+one over the map copy from just before the plan and over the live map. Land where the plan
+recommended a new district is sorted into adopted as recommended, changed to a different district,
+or not changed. The other 15 district plans' recommendations exist only as PDF maps and are not
+covered. For the focus areas the plan date is not in the data; July 2018 is used as "before", so a
+recommendation enacted earlier reads as "no change recommended".
+
+## Planning's reasons
+
+`remap_reasons.csv` gathers the reason fields from the City's remapping tracking layers
+(`Remappings`, `ProposedZoning_Mapboard`, `ProposedZoning_AlteredSouth01`, `PropZoning_CarrollPark`).
+`plan_reason` is the department's own label: **Corrective** (zoning brought in line with what is
+already there), **Advance** (zoning changed to bring about the plan), or **Mixed**. `bill_source`
+says whether the bill number is the layer's own (`layer`) or was filled in because the remapping's
+name matches exactly one bill in the City's rezoning-bill layer (`name_match`). About half the
+remappings have no bill: many were proposed and never introduced. Built by
+`scripts/zoning_remap_reasons.py`.
+
+## How it was checked
+
+- Against `zoning_remaps/`: the three bills whose pending flag has cleared all appear as changes and
+  match the right bill. The eleven still flagged show no change, as they should.
+- Against the planning department's list for August 2012 to March 2015: of its 66 enacted base-district bills
+  with before and after districts, the map comparison found 60 (91%). On those bills it measured 2,508 acres
+  against the department's 2,775 (90%). The six not found (87 acres) are kept as `dpd_record` rows. One
+  measured bill (120214-A, 27 acres) is not on the department's list.
+- Against the City's own pending flags: change areas that carried a pending-bill flag in the earlier
+  copy are compared with the bill they matched (`flag_bill_before`, `flag_agrees`).
+
+## Source and license
+
+Zoning polygons and the rezoning-bill layer are the City of Philadelphia's, published on its ArcGIS
+service. Comparison and compilation are by the Center for Philadelphia's Urban Future, under
+[CC BY 4.0](../LICENSE-DATA). Credit the City of Philadelphia as the source of the underlying geometry.
+Built by `scripts/zoning_history.py`.

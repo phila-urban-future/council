@@ -3,7 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import Chamber from "../../components/Chamber.astro";
 import {
   type Bill, EMPTY_VOTE, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
-  bodyLabel, outGroup, shortTitle, sortName, statusLabel, typeLabel,
+  bodyLabel, fmtAcres, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -22,6 +22,7 @@ const actions = [...(bill.actions ?? [])].sort((a, b) => b.seq - a.seq);
 const rollCalls = [...(bill.roll_calls ?? [])].sort((a, b) => b.date.localeCompare(a.date));
 const agendas = (agendaFor.get(bill.file_number) ?? []).slice().sort((a, b) => b.meeting.meeting_date.localeCompare(a.meeting.meeting_date));
 const area = areaOf(bill);
+const remap = zoningRemap(bill.file_number);
 const sections = (bill.code_sections ?? []).filter((c) => c.src === "legistar" || c.section_ref);
 const VOTE_WORD: Record<string, string> = { Ayes: "Yes", Nays: "No" };
 const record = `bills/${bill.file_year}/${bill.file_number}.toml`;
@@ -53,6 +54,8 @@ const description = [
     {area && <><dt>Subject</dt><dd><a href={`${base}/subjects/${area}/`}>{areaName(area)}</a> <span class="muted">· assigned by rule</span></dd></>}
     {(bill.index_terms?.length ?? 0) > 0 && <><dt>Clerk&rsquo;s tags</dt><dd>{bill.index_terms!.map((t, i) => <>{i > 0 && ", "}<a href={`${base}/bills/?q=${encodeURIComponent(t.toLowerCase())}`}>{t.toLowerCase()}</a></>)}</dd></>}
     {sections.length > 0 && <><dt>Code sections</dt><dd>{sections.map((c) => c.section_ref ?? `Title ${c.title_num}`).join(", ")}</dd></>}
+    {remap && <><dt>Zoning map</dt><dd>The City marked {remap.polygons} zoning area{remap.polygons === 1 ? "" : "s"} as changing under this bill, {fmtAcres(remap.acres)} in all
+      <span class="muted"> · before-bill shapes from the City&rsquo;s map, saved {fmtDate(remap.snapshot)} · <a href={`${REPO}/blob/main/zoning_remaps/${bill.file_number}.geojson`}>map data</a></span></dd></>}
     <dt>Official record</dt><dd><a href={bill.url}>Legistar file {bill.file_number}</a></dd>
   </dl>
 
