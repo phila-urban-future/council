@@ -1,10 +1,10 @@
-// Published to GitHub Pages at https://phila-urban-future.github.io/phl-council-data/.
+// Published to GitHub Pages at https://phila-urban-future.github.io/council/ (data.cpuf.org/council/).
 // SITE_URL and BASE_PATH override that for local previews or a custom domain.
 // Same setup as the Pennsylvania site in phila-urban-future/pa-legislature-data.
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 
-const base = process.env.BASE_PATH ?? "/phl-council-data";
+const base = process.env.BASE_PATH ?? "/council";
 
 export default defineConfig({
   site: process.env.SITE_URL ?? "https://phila-urban-future.github.io",
