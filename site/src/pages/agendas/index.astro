@@ -38,8 +38,8 @@ function sectionsOf(m: (typeof meetings)[number]) {
 const cards = (list: typeof shown) => list.map((m) => ({ m, sections: sectionsOf(m), n: m.items?.length ?? 0, council: m.body === "CITY COUNCIL" }));
 const groups = [{ id: "up", heading: "Coming up", list: cards(upcoming) }, { id: "recent", heading: "Just happened", list: cards(recent) }];
 ---
-<Layout title="What's coming up" description="Philadelphia City Council and committee meetings on the calendar, and what is on each agenda.">
-  <h1>What&rsquo;s coming up</h1>
+<Layout title="Agendas" description="Philadelphia City Council and committee meetings on the calendar, and what is on each agenda.">
+  <h1>Agendas</h1>
   <p class="lede">Council sessions and committee hearings on the City&rsquo;s calendar, and what is on each agenda. Legistar lists meetings for this month and next; new meetings and agendas show up here within the hour on weekdays.</p>
 
   {groups.map(({ id, heading, list }) => (
