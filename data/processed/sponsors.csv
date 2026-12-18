@@ -36349,6 +36349,16 @@ file_number,year,work_kind,member_id,legistar_name,role,seq
 260927,2026,code_amendment,o_rourke,Councilmember O'Rourke,co,7
 260927,2026,code_amendment,bass,Councilmember Bass,co,8
 260927,2026,code_amendment,ahmad,Councilmember Ahmad,co,9
+260927-A,2026,code_amendment,harrity,Councilmember Harrity,prime,0
+260927-A,2026,code_amendment,gauthier,Councilmember Gauthier,co,1
+260927-A,2026,code_amendment,jones,Councilmember Jones,co,2
+260927-A,2026,code_amendment,landau,Councilmember Landau,co,3
+260927-A,2026,code_amendment,lozada,Councilmember Lozada,co,4
+260927-A,2026,code_amendment,young,Councilmember Young,co,5
+260927-A,2026,code_amendment,brooks,Councilmember Brooks,co,6
+260927-A,2026,code_amendment,o_rourke,Councilmember O'Rourke,co,7
+260927-A,2026,code_amendment,bass,Councilmember Bass,co,8
+260927-A,2026,code_amendment,ahmad,Councilmember Ahmad,co,9
 260928,2026,ceremonial,phillips,Councilmember Phillips,prime,0
 260928,2026,ceremonial,landau,Councilmember Landau,co,1
 260928,2026,ceremonial,brooks,Councilmember Brooks,co,2
