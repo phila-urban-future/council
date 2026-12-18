@@ -16,6 +16,9 @@ pending since September 2026.
 | `changes.csv` | One row per change area: old district, new district, acres, parcels, the bill it is matched to |
 | `bills.csv` | One row per bill: change areas, acres, parcels, sponsor, Council session |
 | `bills_since_2020_status.csv` | Every passed zoning-map bill since January 2020 (the last two Council terms): whether and how it shows on the City's map, acres, properties, and a plain note where it does not (not yet redrawn, not a map change, no change found) |
+| `bills_2012_2019_status.csv` | The same account for every passed zoning-map bill from 22 August 2012 to 2019 (the two earlier terms) |
+| `overlay_exposure.csv` | For each overlay district: rezoned lots under one acre inside it today, share of all rezoned lots, whether the homes model measures it, and net homes with and without it |
+| `overlay_bills.csv` | Every passed bill since 22 Aug 2012 about an overlay district: date, sponsor, overlay named, kind (read from the title) |
 | `intervals.csv` | One row per pair of map copies compared: dates, change areas, acres, slivers dropped |
 | `council_aggregates.csv` | For council profiles: per member, per session and per member and session: bills, acres, properties rezoned, how many went up or down in allowed capacity, and net homes allowed on lots under one acre |
 | `plan2035_outcomes.csv` | Philadelphia2035 recommended zoning against today's map: acres adopted as recommended, changed to something else, or not changed, per plan |
@@ -59,12 +62,15 @@ the new district. `attribution` records the result:
 |---|---|
 | `matched` | Exactly one bill fits |
 | `matched_joint` | Two bills cover the same land (twin bills, or the same sponsor's overlapping bills). Credited to the one covering more of it; the other is in `also_bills` |
-| `matched_other_district` | The one bill enacted in the period covers the land, but the map shows a different district than the bill proposed (for example 210204, proposed ICMX, map shows I-2). Counted for the bill, scored on the district the map shows |
+| `matched_other_district` | The one bill enacted in the period covers the land, but the map shows a different district than the one Planning's proposal layer lists (for example 210204: Planning lists ICMX, the map shows I-2). Counted for the bill, scored on the district the map shows. For the four largest cases (210204, 210808, 241058, 250848) the enacted bill's own map exhibit was read: the City's map matches the enacted exhibit each time, so the difference is in Planning's proposal layer |
 | `matched_late` / `matched_early` | The bill's district matches, but the City redrew its map after the usual lag (up to 3 years), or edited it before the bill's recorded date |
+| `matched_nearby` | A leftover piece within 150 feet of one bill's matched area, in the same interval and with the same new district, and with no other candidate bill (a park or street parcel drawn with the bill's area; for example the park land in 210204). 76 pieces, 73 acres |
 | `ambiguous` | More than one unrelated bill fits; all are listed in `bill`, none is credited |
 | `code_mismatch` | A bill covers part of the area in the right period but proposed a different district |
 | `outside_window` | A bill covers the area but was enacted outside the period |
 | `unmatched` | No bill covers the area. These may be corrections to the map, not legislation |
+
+After all matching, 1,017 pieces (224 acres) are left with no bill, against 10,500 acres matched. Six in ten of them are 0.05 acre or smaller, which look like boundary corrections rather than rezonings.
 | `dpd_record` | Not measured: the planning department's own polygon for the bill, with its before and after district. Used only for bills enacted from August 2012 to March 2015 that the map comparison did not find |
 | `dpd_outline` | Not measured: the planning department's outline of the bill's area, with no districts (2000 to 2011) |
 
@@ -86,7 +92,7 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
   measured acres.
 - **The map lags the vote.** A bill that has passed may still be flagged as pending on the live map.
   It appears here once the City has redrawn the map.
-- **Base districts only.** Overlay districts, and bills that change only an overlay, are not here.
+- **Base districts only.** Changes to the base map are measured. Overlay districts are handled separately (see "Overlay districts"): the City keeps no dated copies of its overlay layer, so overlay changes cannot be measured from maps.
 - **Parcels are today's.** `parcels` counts current Water Department parcels whose centre point falls
   in the change area. Lots have been split and merged since.
 - **`session`** is the four-year Council term of the bill's final action. `planning_district` is the
@@ -120,7 +126,7 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
 - **Changed piece only.** For lots of 20,000 sq ft or more that were only partly rezoned, only the rezoned part
   is counted. Smaller split lots are counted whole.
 - **Overlays.** Each property is scored with and without today's overlay districts, and the lower result is used.
-  Overlays are not all modelled yet, so this is a cautious estimate.
+  Only 12 of the 54 overlay districts are measured, and they are today's overlays, not those in force at each vote. See "Overlay districts".
 - **Not scored.** Special-purpose districts count as zero homes, and some districts the model has no rule for are
   `properties_not_scored`. CMX-1 is scored from its neighbors (see "The last two Council terms"); RMX-2 is not scored: the Zoning Code sets its limits for a whole district of at least one acre rather than for each lot, so a per-lot home count would be invented. Cells with fewer than 10 property rezonings have their homes figures left blank.
 - **Basis.** `measured_map_change` rows come from comparing City map copies (August 2012 onward).
@@ -147,6 +153,27 @@ every period from 2012; only RMX-2 rezonings (167 in all, 10 since 2020) are lef
 **Round trips:** `round_trip_properties` counts
 rezonings of properties that a later bill returned to their original district (for example 200713 and 210863), which
 inflates both gross up and down counts for the members involved; the net is not affected.
+
+## The two earlier terms (August 2012 to 2019)
+
+`bills_2012_2019_status.csv` accounts for all 252 zoning-map bills passed between the reformed Code taking effect
+(22 August 2012) and 5 January 2020: 245 show change on the City's map (2012 to 2015: 100; 2016 to 2019: 145). One has its
+shape from the City planning implementation layer only (130387, 24 acres, not found by comparing map copies). One has no
+change of its own: 150473 (CMX-2 to CMX-3, 0.16 acre, June 2015) shows on the map only in 2017, and that change is
+credited to bill 160228-A. Five are not map changes (text amendments or "return the bill" resolutions).
+
+## Overlay districts
+
+Overlays add rules on top of the base district (height, density, parking, uses). Two files cover them.
+
+`overlay_exposure.csv` counts, for each of the City's 54 overlay districts, the rezoned lots under one acre that sit inside it today. 91% of rezoned lots are inside at least one overlay. The largest: /NIS (Narcotics Injection Sites, 84% of lots), /SEV (Seventh District, 26%), /VDO (Fifth District, 24%), /MIN (Mixed Income Neighborhoods, 18%), /AHC (Airport Hazard Control, 9%), /NCO (Neighborhood Conservation, 9%), /FDO (Fourth District, 8%), /TOC (transit, 7%), /CTR (Center City, 6%).
+
+How far the homes figures can be trusted for overlays:
+- **Twelve overlays are measured** (including /VDO, /FDO, /EDO, /MIN, /SIX, /FNE, /TOC). Where they apply, scoring with them changes the homes figure for about 1 lot in 100, and the net for lots under one acre moves from -50,401 to -49,769 (1%). For /MIN the City's own density table is not applied yet, so its effect may be understated.
+- **Forty-two overlays are not measured**, among them /NIS, /SEV, /AHC, /NCO, /NCA, /CTR and /WWO. Some limit height or density (airport hazard, conservation, Center City) and could lower a lot's homes; /NIS is a use rule with little bearing on home counts. Homes figures for lots under these overlays are upper bounds, not exact.
+- **Overlays are today's.** The City's overlay layer has no dated copies and does not say which bill created each area, so we cannot tell which overlays applied at the time of each rezoning. /TOC, for example, dates from 2026.
+
+`overlay_bills.csv` lists the 148 passed bills since 22 August 2012 whose titles are about overlay districts: 22 create an overlay, 1 repeals one, 12 are map changes, and 113 amend an overlay's rules. The kind is read from the bill title and is a guide, not a legal reading. It does not measure how much an overlay bill changed what can be built; that needs the bill text and the overlay map as it stood. Council members with the most overlay bills: Squilla 35, Jones 29, Clarke 21, Gauthier 17, Johnson 13.
 
 ## Philadelphia2035 recommendations
 

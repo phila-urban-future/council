@@ -302,6 +302,20 @@ def cmd_attribute(args):
                     "also_bills": also,
                     "flag_agrees": (bill in flagged) if flagged and status == "matched" else ""})
     att = pd.DataFrame(out)
+    # Nearby pass: a leftover piece within NEARBY_FT of one bill's matched area, in the same interval and with the same
+    # new district, and with no other candidate bill, belongs to that bill (a park or street parcel drawn with it).
+    g2 = ch[["change_id", "interval", "new_code", "geometry"]].merge(att[["change_id", "attribution", "bill"]], on="change_id")
+    g2 = g2.set_geometry("geometry").to_crs(CRS_FT)
+    left = g2[g2.attribution.isin(["outside_window", "unmatched"])]
+    base = g2[(g2.attribution == "matched") & (g2.bill != "")]
+    if len(left) and len(base):
+        sj = gpd.sjoin(left.assign(geometry=left.buffer(NEARBY_FT))[["change_id", "interval", "new_code", "geometry"]],
+                       base[["bill", "interval", "new_code", "geometry"]], predicate="intersects", lsuffix="l", rsuffix="b")
+        sj = sj[(sj.interval_l == sj.interval_b) & (sj.new_code_l == sj.new_code_b)]
+        one = sj.groupby("change_id").bill.agg(lambda x: x.unique().tolist())
+        one = one[one.map(len) == 1]
+        for cid, bl in one.items():
+            att.loc[att.change_id == cid, ["attribution", "bill"]] = ["matched_nearby", bl[0]]
     res = ch.drop(columns="geometry").merge(att, on="change_id")
     res["file_number"] = [resolve(b, bills.index) if s.startswith("matched") else "" for b, s in zip(res.bill, res.attribution)]
     res["work_kind"] = res.file_number.map(lambda f: bills.work_kind.get(f, "") if f else "")
@@ -315,6 +329,7 @@ def cmd_attribute(args):
 
 # ─── parcels, districts, committed tables ─────────────────────────────────────
 
+NEARBY_FT = 150
 FIRST_NEW_CODE = pd.Timestamp("2012-08-22")  # the reformed Zoning Code took effect
 
 
