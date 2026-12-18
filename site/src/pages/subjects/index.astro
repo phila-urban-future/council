@@ -10,7 +10,7 @@ const rows = list.map((a) => {
   const mine = bills.filter((b) => byBill.get(b.file_number) === a.id);
   const now = mine.filter((b) => termOfYear(filedYear(b)) === term);
   return { ...a, all: mine.length, now: now.length, policy: now.filter((b) => outputGroup(b) === "policy").length };
-}).sort((a, b) => b.now - a.now);
+}).sort((a, b) => b.policy - a.policy || b.now - a.now);
 ---
 <Layout title="Bills by subject" description={`Philadelphia City Council bills and resolutions by subject, from housing and land use to public safety, with counts for the ${term} term and since 2000.`}>
   <h1>Bills by subject</h1>
