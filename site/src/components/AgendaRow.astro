@@ -1,0 +1,13 @@
+---
+// One agenda line on the Coming up page: kind of item, file number, what it does, sponsor, and the result once there is one.
+interface Props { it: { fn: string; linked: boolean; label: string | null; what: string; sponsor: string; group: string[] | null; result?: string } }
+const { it } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+<li>
+  <i class="dot" style={it.group ? `background:${it.group[1]}` : undefined} title={it.group?.[0]}></i>
+  {it.linked ? <a href={`${base}/bills/${it.fn}/`} class="fn">{it.fn}</a> : <span class="fn">{it.fn}</span>}
+  <span class="t">{it.label && <b>{it.label}</b>}{it.label && it.what && ": "}{it.what}</span>
+  {it.sponsor && <span class="who">{it.sponsor}</span>}
+  {it.result && <span class="res">{it.result}</span>}
+</li>
