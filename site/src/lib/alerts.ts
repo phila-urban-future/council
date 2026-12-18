@@ -61,6 +61,7 @@ function load() {
       case "veto_overridden": kind = "passed"; title = `Council overrode the veto of ${label}`; break;
       case "signed": kind = "signed"; title = `${label} signed by the Mayor`; break;
       case "vetoed": kind = "vetoed"; title = `${label} vetoed`; break;
+      case "mayor_no_action": kind = "signed"; title = `${label} became law without the Mayor's signature`; break;
       default: continue;
     }
     if (!r.event_date) continue;
