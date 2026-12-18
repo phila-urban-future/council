@@ -3,6 +3,8 @@
 // picked years, and draws each <figure data-chart> as SVG. Every chart's title, note and source are
 // inside its SVG, so "Download PNG" saves a picture that stands on its own.
 
+import SR_MARK from "../../public/second-reading-mark.svg?raw";
+import CPUF_MARK from "../../public/cpuf-logomark-color.svg?raw";
 const FONT = "Helvetica Neue, Helvetica, Arial, sans-serif";
 const INK = "#1a1a1a", MUTED = "#5f5f5f", LINE = "#E6E1E4";
 const COLORS = ["#8A2860", "#7A5C2E", "#D77A32", "#91CFA7", "#3D6FA8"]; // policy, zoning, routine, hearings, ceremonial: same as OUTPUT_GROUPS in data.ts
@@ -46,11 +48,23 @@ const rect = (x, y, w, h, fill) => (w > 0 && h > 0 ? `<rect x="${x.toFixed(1)}" 
 // Bars get a 4px rounded cap on the data end only; the baseline end stays square.
 const hbarEnd = (x, y, w, h, fill) => { if (w <= 0) return ""; const r = Math.min(4, w, h / 2); return `<path d="M${x},${y}h${w - r}a${r},${r} 0 0 1 ${r},${r}v${h - 2 * r}a${r},${r} 0 0 1 -${r},${r}h-${w - r}z" fill="${fill}"/>`; };
 const vbarEnd = (x, y, w, h, fill) => { if (h <= 0) return ""; const r = Math.min(4, h, w / 2); return `<path d="M${x},${y + h}v-${h - r}a${r},${r} 0 0 1 ${r},-${r}h${w - 2 * r}a${r},${r} 0 0 1 ${r},${r}v${h - r}z" fill="${fill}"/>`; };
+// The two marks are inlined, not linked, so a downloaded PNG keeps them.
+const mark = (svg, x, y, hgt) => {
+  const [, , vw, vh] = (/viewBox="([^"]+)"/.exec(svg)?.[1] ?? "0 0 1 1").split(/[\s,]+/).map(Number);
+  return svg.replace(/\sid="[^"]*"/, "").replace(/^[\s\S]*?<svg\b/, `<svg x="${x}" y="${y}" width="${((hgt * vw) / vh).toFixed(1)}" height="${hgt}"`).replace(/<!--[\s\S]*?-->/g, "");
+};
 function frame(title, sub, h, body, note) {
   const foot = `Source: Philadelphia City Council records via Legistar · CPUF open data${note ? " · " + note : ""}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${h + 96}" width="100%" role="img" aria-label="${esc(title)}"><rect width="${W}" height="${h + 96}" fill="#fff"/>` +
+  // Sign-off row: the site's mark and name at left, CPUF's map logomark at right.
+  const y = h + 104;
+  const sign = `<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="${LINE}"/>` +
+    mark(SR_MARK, 0, y + 9, 28) + text(30, y + 28, "Second Reading", { size: 14, weight: 700 }) +
+    text(146, y + 28, "the Philadelphia City Council record", { size: 12, fill: MUTED }) +
+    text(W - 44, y + 28, `${location.host}${D.base}/stats/`, { size: 12, fill: MUTED, anchor: "end" }) +
+    mark(CPUF_MARK, W - 32, y + 10, 26);
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${y + 40}" width="100%" role="img" aria-label="${esc(title)}"><rect width="${W}" height="${y + 40}" fill="#fff"/>` +
     text(0, 26, title, { size: 22, weight: 700 }) + text(0, 50, sub, { size: 14, fill: MUTED }) +
-    `<g transform="translate(0,70)">${body}</g>` + text(0, h + 90, foot, { size: 11, fill: MUTED }) + `</svg>`;
+    `<g transform="translate(0,70)">${body}</g>` + text(0, h + 90, foot, { size: 11, fill: MUTED }) + sign + `</svg>`;
 }
 const nameLink = (id, x, y, s, o = {}) => `<a href="${D.base}/members/${id}/">${text(x, y, s, o)}</a>`;
 // Legend items sit side by side, each as wide as its label (about 6.6px a character at 12.5px).
@@ -445,26 +459,18 @@ export function tiles(p, el) {
 }
 
 // PNG: draw the chart's SVG onto a canvas at 2x. The SVG uses system fonts, so the image matches the page.
-// Saved PNGs carry a band along the bottom with the site address and the CPUF map mark, so a chart shared on its
-// own still says where it came from.
-const BAND = 52, M = 28; // the bottom band, and a margin all round
+// The chart's own sign-off row (see frame) carries both marks and the address, so a chart shared on its own
+// still says where it came from.
+const M = 28; // a margin all round
 const loadImg = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
 async function download(fig, p) {
   const svg = fig.querySelector("svg"), vb = svg.viewBox.baseVal, s = 2;
   const chart = await loadImg("data:image/svg+xml;charset=utf-8," + encodeURIComponent(new XMLSerializer().serializeToString(svg)));
-  const mark = await loadImg(`${D.base}/favicon.svg`).catch(() => null);
-  const c = document.createElement("canvas"); const w = vb.width + 2 * M, h = vb.height + BAND + 2 * M;
+  const c = document.createElement("canvas"); const w = vb.width + 2 * M, h = vb.height + 2 * M;
   c.width = w * s; c.height = h * s;
   const ctx = c.getContext("2d"); ctx.scale(s, s);
   ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h);
   ctx.drawImage(chart, M, M, vb.width, vb.height);
-  ctx.fillStyle = LINE; ctx.fillRect(M, M + vb.height + 4, vb.width, 1);
-  const mh = 34, mw = mark ? (mh * mark.width) / mark.height : 0, my = M + vb.height + 14, rx = M + vb.width;
-  if (mark) ctx.drawImage(mark, rx - mw, my, mw, mh);
-  ctx.fillStyle = INK; ctx.font = `600 13px ${FONT}`; ctx.textAlign = "right"; ctx.textBaseline = "middle";
-  ctx.fillText(`${location.host}${D.base}/stats/`, rx - mw - 12, my + mh / 2 - 8);
-  ctx.fillStyle = MUTED; ctx.font = `12px ${FONT}`;
-  ctx.fillText("Center for Philadelphia's Urban Future", rx - mw - 12, my + mh / 2 + 9);
   c.toBlob((b) => {
     const a = document.createElement("a"); a.href = URL.createObjectURL(b);
     a.download = `phl-council-${fig.dataset.chart}-${p.label.replace(/[^0-9a-z]+/gi, "-")}.png`.toLowerCase(); a.click();

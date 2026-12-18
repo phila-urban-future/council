@@ -221,7 +221,7 @@ const data = { base, name, asOf: asOf(), rows, terms, groups: OUTPUT_GROUPS.map(
       x.fillStyle = "#4a4a4a"; font(400, 20);
       x.fillText(`Items filed as prime sponsor, from Legistar. Record as of ${D.asOf}.`, M, H - 172);
       x.fillStyle = "#E6E1E4"; x.fillRect(M, H - 150, bw, 2);
-      const mark = await new Promise<HTMLImageElement | null>((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = `${D.base}/favicon.svg`; });
+      const mark = await new Promise<HTMLImageElement | null>((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = `${D.base}/cpuf-logomark-color.svg`; });
       const mh = 64, mw = mark ? (mh * mark.width) / mark.height : 0;
       if (mark) x.drawImage(mark, W - M - mw, H - 120, mw, mh);
       x.textAlign = "right"; x.fillStyle = "#000"; font(600, 24);
