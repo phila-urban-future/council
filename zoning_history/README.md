@@ -30,7 +30,7 @@ The change-area shapes (`change_areas.geojson`, about 10 MB) and the City's map 
 
 - **Map copies compared:** August 2012 and February 2013 (older copies, see below), March 2015, May 2016, September 2017, July 2018, December 2019,
   June 2020, December 2021, December 2022, March 2023, December 2024, December 2025, and the live
-  map on 17 December 2026. The City names its copies by month only; the 15th is used as the date. The August 2012
+  map as re-pulled on 18 December 2026. The City names its copies by month only; the 15th is used as the date. The August 2012
   copy is dated 21 August 2012 and the February 2013 copy 8 February 2013, from their own file dates.
 - **The two older copies** are not on the City's current service. The August 2012 copy (the first map under the
   reformed Code) comes from OpenDataPhilly's historic zoning maps; the February 2013 copy is the City's file as
@@ -130,9 +130,10 @@ Only `matched`, `dpd_record` and `dpd_outline` rows carry a `file_number`. Nothi
 
 ## The last two Council terms (2020 to today)
 
-`bills_since_2020_status.csv` accounts for all 130 zoning-map bills passed since 6 January 2020. 116 show change on the
-City's map. Eight are flagged as pending on the City's live map and carry their old district until the City applies
-the change (all passed 12 November 2026 or recently, plus 260238). Four are not map changes (text amendments or a
+`bills_since_2020_status.csv` accounts for all 131 zoning-map bills passed since 6 January 2020. 122 show change on the
+City's map. Two are flagged as pending on the City's live map and carry their old district until the City applies
+the change (260238, and 260686, which is flagged only by a link). Six bills passed on 12 November 2026 were still
+pending on 17 December and appeared on the map by 18 December. Four are not map changes (text amendments or a
 "return the bill" resolution). Three have no change to find (a 4.6-acre special-purpose area the City mapped where
 there was no district before, a bill that corrects measurements, and a 0.1-acre change the map already showed).
 Spot-checks of nine bills against the City's live map, and seven against the streets named in the bill titles, agree.
