@@ -189,6 +189,31 @@ An action string the map doesn't know is published as `other` and named in a
 run warning; add it to the map, then run `python events.py --retype` so the
 reclassified events are not sent out as news.
 
+## `bill_stages.csv` — where each bill is now
+
+**Key:** `file_number`. Built by `pipeline/stages.py` from `legislation.csv`,
+`actions.csv`, `agenda_items.csv` and the action map, rebuilt on every publish.
+See `stages.py`'s docstring for the stages and the rules.
+
+| column | notes |
+|---|---|
+| `stage` | the bill's current stage: `introduced`, `referred`, `hearing_noticed`, `hearing_held`, `reported`, `first_reading`, `final_passage_calendar`, `passed`, `with_mayor`, or an ending: `enacted`, `adopted`, `vetoed`, `failed`, `withdrawn`, `tabled`, `filed`, `lapsed` |
+| `stage_date` | ISO date of the step that put it there |
+| `committee_ids` | the committee(s) it was last before, `;`-separated ids from `taxonomy/committees.csv` (a joint hearing lists each) |
+| `reached` | every stage it met, in date order (agenda stages included) |
+| `skipped` | usual stages it went past without meeting, e.g. `referred;hearing_held;reported` for a bill introduced straight onto the final-passage calendar |
+| `on_agenda_date`, `on_agenda_meeting_id` | its latest agenda appearance on or after its last action: an upcoming meeting, or one Legistar has not posted an action for yet |
+| `n_unlabeled` | committee rows Legistar lists with no action name; while above 0, committee stages are not called skipped |
+
+## `bill_stage_events.csv` — each step, with ids
+
+**Key:** `(file_number, stage, date, body, action_id, meeting_id)`. One row per
+step that moved a bill. `action_id` is `h` + Legistar's HistoryDetail ID, or
+`x` + a hash where Legistar gave the row no link (`pipeline/ids.py`); a bill
+and its amended copy share action ids. `meeting_id` is set for agenda rows.
+`source` is `action` or `agenda`. `committee_activity` / `council_activity`
+mark rows Legistar left without an action name.
+
 ## `member_terms.csv` — who held which seat, when
 
 **Key:** `(member_id, start)`. One row per term, parsed by `member_terms.py`

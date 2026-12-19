@@ -23,6 +23,8 @@ collect it again: please use it instead of collecting it yourself.
 | `build_db.py` | Builds the store from the raw records and writes the flat tables. Merges into what was published before, never overwrites it |
 | `classify.py` | `work_kind` (what an item does) and the issue bucket (what it is about, rolled up from the Clerk's index terms) |
 | `events.py` | Typed change events (introduced, referred, hearing noticed, passed, signed and so on) with a first-seen time and a baseline marker |
+| `stages.py` | Each bill's current stage and every step it took, with committee, meeting and action ids (`bill_stages.csv`, `bill_stage_events.csv`) |
+| `ids.py` | The stable ids: action ids, and committee ids for every Legistar body name (`taxonomy/committee_names.csv`) |
 | `verify_history.py` | Fails the run if genuine history regressed: a bill lost rows, or a first-seen date moved |
 | `member_terms.py`, `build_roster.py` | Council seats and terms, and the roster derived from sponsorship and votes |
 | `analyze.py` | Summary tables over the classified record |
@@ -46,6 +48,7 @@ what is committed at `HEAD`.
 python /path/to/pipeline/build_db.py --skip-pending   # build and export
 python /path/to/pipeline/verify_history.py            # fail if history regressed
 python /path/to/pipeline/events.py                    # rebuild data/processed/events.csv
+python /path/to/pipeline/stages.py                    # rebuild bill_stages.csv and bill_stage_events.csv
 ```
 
 Inputs, read from the working directory: the raw files from `collect/` (`details.jsonl`,

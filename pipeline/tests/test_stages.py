@@ -1,0 +1,128 @@
+"""Tests for ids.py (stable ids) and stages.py (where a bill is).
+
+unittest, so `python -m unittest discover -s pipeline/tests` runs them with no install.
+"""
+import os
+import sys
+import unittest
+
+PIPELINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(PIPELINE)
+sys.path.insert(0, PIPELINE)
+import events as E  # noqa: E402
+import ids  # noqa: E402
+import stages as S  # noqa: E402
+
+AMAP = E.load_map(os.path.join(ROOT, E.ACTION_MAP))
+
+
+def act(action, date, body="CITY COUNCIL", seq=0, fn="260001", kind="Bill", url="", result=""):
+    return {"file_number": fn, "action": action, "action_date": date, "body": body,
+            "seq": seq, "history_url": url, "result": result, "_kind": kind}
+
+
+def run(bill, rows, agenda=()):
+    steps = S.order(S.dedupe(S.action_steps(rows, AMAP) + S.agenda_steps(list(agenda))))
+    return S.summarize(bill, steps)
+
+
+class CommitteeIds(unittest.TestCase):
+    def test_renamed_committee_keeps_its_id(self):
+        self.assertEqual(ids.committee_ids("Committee on the Disabled and the Handicapped"), ["disabilities"])
+        self.assertEqual(ids.committee_ids("Legislative Oversight Committee"), ["legislative_oversight"])
+
+    def test_joint_hearing_names_each_committee(self):
+        self.assertEqual(
+            sorted(ids.committee_ids("Joint Committees on Public Safety and Streets & Services")),
+            ["public_safety", "streets"])
+        self.assertEqual(sorted(ids.committee_ids("Joint Committees on Whole and Finance")),
+                         ["finance", "whole"])
+
+    def test_child_separation_is_not_children_and_youth(self):
+        self.assertEqual(ids.committee_ids("Special Committee on Child Separation In Philadelphia"),
+                         ["child_separation"])
+
+    def test_every_published_body_name_has_an_id(self):
+        missing = [n for n in ids.body_names() if not ids.committee_ids(n)]
+        self.assertEqual(missing, [], "add these to taxonomy/committees.csv")
+
+    def test_committee_ids_are_unique(self):
+        got = [c["committee_id"] for c in ids.committees()]
+        self.assertEqual(len(got), len(set(got)))
+
+
+class ActionIds(unittest.TestCase):
+    def test_legistar_history_id_when_there_is_one(self):
+        url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38225531&GUID=4D44"
+        self.assertEqual(ids.action_id("260927", "2026-12-03", "CITY COUNCIL", "X", 1, url), "h38225531")
+
+    def test_hash_otherwise_and_it_is_repeatable(self):
+        a = ids.action_id("260927", "2026-12-03", "CITY COUNCIL", "READ", 1)
+        self.assertTrue(a.startswith("x"))
+        self.assertEqual(a, ids.action_id("260927", "2026-12-03", "CITY COUNCIL", "READ", 1))
+
+
+class Stages(unittest.TestCase):
+    def test_full_path_to_enactment(self):
+        rows = [act("Introduced and Referred", "2/13/2025"),
+                act("HEARING HELD", "3/11/2025", "Committee on Streets and Services"),
+                act("REPORTED FAVORABLY, RULE SUSPENSION REQUESTED", "11/9/2026", "Committee on Streets and Services"),
+                act("READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR", "11/12/2026"),
+                act("READ AND PASSED", "11/19/2026", result="Pass"),
+                act("SIGNED", "12/2/2026", "MAYOR")]
+        got = run({"file_number": "260001", "type": "Bill", "status": "ENACTED"}, rows)
+        self.assertEqual(got["stage"], "enacted")
+        self.assertEqual(got["stage_date"], "2026-12-02")
+        self.assertEqual(got["reached"].split(";"),
+                         ["introduced", "referred", "hearing_held", "reported", "first_reading",
+                          "final_passage_calendar", "passed", "signed"])
+        self.assertEqual(got["skipped"], "")
+        self.assertEqual(got["committee_ids"], "streets")
+
+    def test_rules_suspended_bill_skips_committee(self):
+        rows = [act("Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended", "3/5/2026"),
+                act("PASSED", "3/5/2026", result="Pass")]
+        got = run({"file_number": "260001", "type": "Bill", "status": "IN MAYOR'S OFFICE"}, rows)
+        self.assertEqual(got["stage"], "with_mayor")
+        self.assertEqual(got["skipped"], "referred;hearing_held;reported;first_reading")
+
+    def test_unlabeled_committee_rows_are_not_skips(self):
+        rows = [act("Introduced and Referred", "4/9/2026"),
+                act("", "5/13/2026", "Committee on Rules"),
+                act("READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR", "10/8/2026"),
+                act("Passed on Consent", "10/15/2026", result="Pass")]
+        got = run({"file_number": "260001", "type": "Bill", "status": "IN MAYOR'S OFFICE"}, rows)
+        self.assertEqual(got["skipped"], "")
+        self.assertEqual(got["n_unlabeled"], 1)
+
+    def test_resolution_adopted_same_day_skips_nothing(self):
+        rows = [act("Introduced, Read and Adopted", "3/5/2026", kind="Resolution")]
+        got = run({"file_number": "260001", "type": "Resolution", "status": "ADOPTED"}, rows)
+        self.assertEqual(got["stage"], "adopted")
+        self.assertEqual(got["skipped"], "")
+
+    def test_in_committee_status_wins_over_a_later_council_step(self):
+        rows = [act("Introduced and Referred", "6/12/2025"),
+                act("READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR", "10/23/2025"),
+                act("RECOMMITTED", "11/20/2025")]
+        got = run({"file_number": "260001", "type": "Bill", "status": "IN COMMITTEE"}, rows)
+        self.assertEqual((got["stage"], got["stage_date"]), ("referred", "2025-11-20"))
+
+    def test_same_day_steps_follow_the_process_not_page_order(self):
+        rows = [act("READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR", "10/23/2025", seq=0),
+                act("ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR", "10/23/2025", seq=1)]
+        got = run({"file_number": "260001", "type": "Bill", "status": "IN COUNCIL - SECOND READING"}, rows)
+        self.assertEqual(got["stage"], "final_passage_calendar")
+
+    def test_upcoming_agenda_is_reported_not_the_stage(self):
+        rows = [act("Introduced and Referred", "12/3/2026")]
+        agenda = [{"meeting_id": "1457596", "body": "Committee on Finance", "meeting_date": "2026-12-15",
+                   "section": "Items for Discussion", "file_number": "260001"}]
+        got = run({"file_number": "260001", "type": "Bill", "status": "IN COMMITTEE"}, rows, agenda)
+        self.assertEqual(got["stage"], "referred")
+        self.assertEqual((got["on_agenda_date"], got["on_agenda_meeting_id"]), ("2026-12-15", "1457596"))
+        self.assertEqual(got["committee_ids"], "finance")
+
+
+if __name__ == "__main__":
+    unittest.main()

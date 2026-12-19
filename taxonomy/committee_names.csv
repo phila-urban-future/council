@@ -1,0 +1,126 @@
+body_name,committee_ids,joint
+CITY COUNCIL,council,0
+COUNCIL PRESIDENT,council_president,0
+Committee of the Whole,whole,0
+Committee on Aging,aging,0
+Committee on Appropriations,appropriations,0
+Committee on Children and Youth,children_youth,0
+Committee on Commerce & Economic Development,commerce,0
+Committee on Education,education,0
+Committee on Finance,finance,0
+Committee on Fiscal Stability and Intergovernmental Cooperation,fiscal_stability,0
+Committee on Global Opportunities & Creative/Innovative Economy,global_opportunities,0
+"Committee on Housing, Neighborhood Development and The Homeless",housing,0
+Committee on Intergenerational Affairs & Aging,aging,0
+Committee on Labor and Civil Service,labor,0
+Committee on Law and Government,law_government,0
+Committee on Legislative Oversight,legislative_oversight,0
+Committee on Licenses and Inspections,licenses_inspections,0
+"Committee on Parks, Recreation and Cultural Affairs",parks,0
+Committee on People with Disabilities and Special Needs,disabilities,0
+Committee on Public Health and Human Services,public_health,0
+Committee on Public Property and Public Works,public_property,0
+Committee on Public Safety,public_safety,0
+Committee on Rules,rules,0
+Committee on Streets and Services,streets,0
+Committee on Technology and Information Services,technology,0
+Committee on The Disabled and Persons with Special Needs,disabilities,0
+Committee on The Disabled and Special Needs,disabilities,0
+Committee on Transportation and Public Utilities,transportation,0
+Committee on the Disabled and the Handicapped,disabilities,0
+Committee on the Environment,environment,0
+Committees on Commerce & Economic Development and Public Health & Human Services,commerce;public_health,1
+Committees on Finance & Transportation,finance;transportation,1
+Committees on Global Opportunities & Creative/Innovative Economy and Transportation & Pubic Utilities,global_opportunities;transportation,1
+Committees on Law & Government and Public Safety,law_government;public_safety,1
+Committees on Public Health and Human Services and Public Safety,public_health;public_safety,1
+Committees on Public Safety and Legislative Oversight,legislative_oversight;public_safety,1
+Joint Committee on Finance & Special Committee on Gun Violence Prevention,finance;gun_violence,1
+"Joint Committees of the Whole & Housing, Neighborhood Development and the Homeless",whole;housing,1
+"Joint Committees on Appropriations & Housing, Neighborhood Development and the Homeless",appropriations;housing,1
+Joint Committees on Children & Youth and Education,children_youth;education,1
+Joint Committees on Children & Youth and Housing Neighborhood Development and The Homeless,children_youth;housing,1
+Joint Committees on Children & Youth and Public Health & Human Services,children_youth;public_health,1
+Joint Committees on Children and Youth & Finance,children_youth;finance,1
+Joint Committees on Commerce & Economic Development and Public Health & Human Services,commerce;public_health,1
+Joint Committees on Education and Children & Youth,children_youth;education,1
+Joint Committees on Education and Global Opportunities and the Creative/Innovative Economy,education;global_opportunities,1
+"Joint Committees on Education and Housing, Neighborhood Development & The Homeless",education;housing,1
+Joint Committees on Education and Public Safety,education;public_safety,1
+Joint Committees on Education and the Environment,education;environment,1
+Joint Committees on Finance & Commerce and Economic Development,commerce;finance,1
+Joint Committees on Finance & Transportation and Public Utilities,finance;transportation,1
+Joint Committees on Finance and Education,education;finance,1
+Joint Committees on Finance and Global Opportunities & the Creative/Innovative Economy,finance;global_opportunities,1
+Joint Committees on Global Opportunities & the Creative/Innovative Economy and Public Safety,global_opportunities;public_safety,1
+"Joint Committees on Housing, Neighborhood Development & The Homeless and Public Health and Human Services",housing;public_health,1
+"Joint Committees on Housing, Neighborhood Development & the Homeless and Commerce & Economic Development",commerce;housing,1
+"Joint Committees on Housing, Neighborhood Development & the Homeless and Licenses and Inspections",housing;licenses_inspections,1
+Joint Committees on Labor & Civil Service and Technology & Information Services,labor;technology,1
+"Joint Committees on Labor and Civil Service & Parks, Recreation, and Cultural Affairs",labor;parks,1
+Joint Committees on Labor and Civil Service & Transportation and Public Utilities,labor;transportation,1
+Joint Committees on Law & Government and Streets & Services,law_government;streets,1
+Joint Committees on Law and Government & Commerce and Economic Development,commerce;law_government,1
+Joint Committees on Legislative Oversight & Parks and Recreation,legislative_oversight;parks,1
+Joint Committees on Legislative Oversight and Commerce & Economic Development,commerce;legislative_oversight,1
+Joint Committees on Legislative Oversight and Labor & Civil Service,labor;legislative_oversight,1
+Joint Committees on Legislative Oversight and Public Health & Human Services,legislative_oversight;public_health,1
+Joint Committees on Legislative Oversight and Public Safety,legislative_oversight;public_safety,1
+Joint Committees on Legislative Oversight and Transportation & Public Utilities,legislative_oversight;transportation,1
+Joint Committees on Licenses & Inspections and Public Health & Human Services,licenses_inspections;public_health,1
+Joint Committees on Licenses & Inspections and Public Safety,licenses_inspections;public_safety,1
+"Joint Committees on Parks, Recreation & Cultural Affairs and Education",education;parks,1
+"Joint Committees on Parks, Recreation & Cultural Affairs and Rules",parks;rules,1
+Joint Committees on People with Disabilities and Special Needs & Public Health and Human Services,disabilities;public_health,1
+Joint Committees on Public Health & Human Services and Children & Youth,children_youth;public_health,1
+Joint Committees on Public Health & Human Services and Legislative Oversight,legislative_oversight;public_health,1
+Joint Committees on Public Health & Human Services and Public Safety,public_health;public_safety,1
+Joint Committees on Public Health and Human Services & the Environment,environment;public_health,1
+Joint Committees on Public Property & Public Works and Appropriations,appropriations;public_property,1
+"Joint Committees on Public Property & Public Works and Parks, Recreation & Cultural Affairs",parks;public_property,1
+Joint Committees on Public Property and Public Works & Labor and Civil Service,labor;public_property,1
+Joint Committees on Public Property and Public Works and Technology and Information Services,public_property;technology,1
+Joint Committees on Public Safety & Education,education;public_safety,1
+Joint Committees on Public Safety & Licenses and Inspections,licenses_inspections;public_safety,1
+Joint Committees on Public Safety and Children & Youth,children_youth;public_safety,1
+"Joint Committees on Public Safety and Housing, Neighborhood Development & The Homeless",housing;public_safety,1
+Joint Committees on Public Safety and Legislative Oversight,legislative_oversight;public_safety,1
+"Joint Committees on Public Safety and Parks, Recreation & Cultural Affairs",parks;public_safety,1
+Joint Committees on Public Safety and Public Health and Human Services,public_health;public_safety,1
+Joint Committees on Public Safety and Public Property & Public Works,public_property;public_safety,1
+Joint Committees on Public Safety and Streets & Services,public_safety;streets,1
+Joint Committees on Public Safety and Technology & Information Services,public_safety;technology,1
+Joint Committees on Public Safety and Transportation & Public Utilities,public_safety;transportation,1
+Joint Committees on Public Safety and the Special Committee on Gun Violence Prevention,public_safety;gun_violence,1
+"Joint Committees on Public Safety, Commerce & Economic Development and Global Opportunities & Creative/Innovative Economy",commerce;global_opportunities;public_safety,1
+"Joint Committees on Public Safety, Labor and Civil Service & Fiscal Stability and Intergovernmental Cooperation",fiscal_stability;labor;public_safety,1
+Joint Committees on Streets & Services and Education,education;streets,1
+Joint Committees on Streets & Services and Global Opportunities and the Creative/Innovative Economy,global_opportunities;streets,1
+Joint Committees on Streets & Services and Public Safety,public_safety;streets,1
+Joint Committees on Streets & Services and Transportation & Public Utilities,streets;transportation,1
+Joint Committees on Streets and Services & The Environment,environment;streets,1
+Joint Committees on Technology & Information Services and Public Property & Public Works,public_property;technology,1
+Joint Committees on The Disabled & Persons with Special Needs and on Aging,aging;disabilities,1
+Joint Committees on The Disabled & Special Needs and Public Safety,disabilities;public_safety,1
+Joint Committees on The Environment and Legislative Oversight,environment;legislative_oversight,1
+Joint Committees on Transportation & Public Utilities and The Environment,environment;transportation,1
+Joint Committees on Transportation and Public Utilities & Public Safety,public_safety;transportation,1
+Joint Committees on Whole and Finance,whole;finance,1
+Joint Committees on the Environment and Global Opportunities and the Creative/Innovative Economy,environment;global_opportunities,1
+"Joint Committees on the Environment and Parks, Recreation & Cultural Affairs",environment;parks,1
+Joint Committees on the Environment and Transportation & Public Utilities,environment;transportation,1
+Joint Special Committee on Gun Violence Prevention & Committee on Children and Youth,children_youth;gun_violence,1
+Legislative Oversight Committee,legislative_oversight,0
+MAYOR,mayor,0
+Select Committee on Fiscal Stability and Intergovernmental Cooperation,fiscal_stability,0
+Special Committee on Child Separation In Philadelphia,child_separation,0
+Special Committee on Criminal Justice Reform,criminal_justice,0
+Special Committee on DEI,dei,0
+Special Committee on Energy Opportunities for Philadelphia,energy,0
+Special Committee on Gun Violence Prevention,gun_violence,0
+Special Committee on Kensington,kensington,0
+Special Committee on Poverty Reduction and Prevention,poverty,0
+Special Committee on Regulatory Review and Reform,regulatory_review,0
+Special Investigating Committee on Demolition Practices in the City of Philadelphia,demolition,0
+Tax Reform Commission,tax_reform,0
+Veterans Advisory Committee,veterans_advisory,0
