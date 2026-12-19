@@ -388,3 +388,41 @@ export function forMayor(b: Bill): boolean {
 
 /** The Council term an item was filed in: "2024-2027" (terms start in years divisible by 4). */
 export const termOfYear = (y: number) => { const s = y - (y % 4); return `${s}-${s + 3}`; };
+
+// ---------------------------------------------------------------- stages
+// data/processed/bill_stages.csv and bill_stage_events.csv, built by pipeline/stages.py:
+// where each bill is now, and the first date it reached each stage.
+export interface BillStage {
+  stage: string; stage_date: string; committee_ids: string[]; reached: string[]; skipped: string[];
+  on_agenda_date: string; on_agenda_meeting_id: string; n_unlabeled: number;
+}
+let stageCache: Map<string, BillStage> | null = null;
+let stageDates: Map<string, Map<string, string>> | null = null;
+let committeeCache: Map<string, string> | null = null;
+const split = (s: string) => (s ? s.split(";") : []);
+export function stageOf(fn: string): BillStage | undefined {
+  stageCache ??= new Map(readCsv(path.join(DATA_DIR, "data", "processed", "bill_stages.csv")).map((r) => [r.file_number, {
+    stage: r.stage, stage_date: r.stage_date, committee_ids: split(r.committee_ids), reached: split(r.reached),
+    skipped: split(r.skipped), on_agenda_date: r.on_agenda_date, on_agenda_meeting_id: r.on_agenda_meeting_id,
+    n_unlabeled: Number(r.n_unlabeled || 0),
+  }]));
+  return stageCache.get(fn);
+}
+/** First date the bill reached each stage. */
+export function stageDatesOf(fn: string): Map<string, string> {
+  if (!stageDates) {
+    stageDates = new Map();
+    for (const r of readCsv(path.join(DATA_DIR, "data", "processed", "bill_stage_events.csv"))) {
+      let m = stageDates.get(r.file_number);
+      if (!m) stageDates.set(r.file_number, (m = new Map()));
+      if (!m.has(r.stage) || r.date < m.get(r.stage)!) m.set(r.stage, r.date);
+    }
+  }
+  return stageDates.get(fn) ?? new Map();
+}
+/** taxonomy/committees.csv: committee_id -> short name ("Rules", "Streets and Services"). */
+export function committeeName(id: string): string {
+  committeeCache ??= new Map(readCsv(path.join(DATA_DIR, "taxonomy", "committees.csv"))
+    .map((r) => [r.committee_id, r.name.replace(/^(Special |Select )?(Investigating )?Committee (on|of) (the )?/i, "")]));
+  return committeeCache.get(id) ?? id;
+}

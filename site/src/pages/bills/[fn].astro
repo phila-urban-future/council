@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import Chamber from "../../components/Chamber.astro";
+import StageTracker from "../../components/StageTracker.astro";
 import {
   type Bill, EMPTY_VOTE, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
   bodyLabel, fmtAcres, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap,
@@ -48,6 +49,8 @@ const description = [
     {bill.committee && <div><div class="status__l">Committee</div><div class="status__v">{bill.committee.replace(/^Committee on (the )?/, "")}</div></div>}
     <div><div class="status__l">Prime sponsor</div><div class="status__v">{bill.prime_sponsor ? <a href={`${base}/members/${bill.prime_sponsor}/`}>{name(bill.prime_sponsor)}</a> : "None recorded"}</div></div>
   </div>
+
+  <StageTracker bill={bill} />
 
   <dl class="facts small">
     <dt>Filed</dt><dd>{fmtDate(bill.file_created)}{bill.year !== Number(bill.file_year) && <span class="muted"> · listed under {bill.year}</span>}</dd>
