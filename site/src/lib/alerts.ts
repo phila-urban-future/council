@@ -82,6 +82,9 @@ function load() {
 export const cpufIssues = () => load().issues;
 export const cpufName = (id: string) => load().issues.find((i) => i.id === id)?.name ?? CPUF_FLAGS[id] ?? id;
 export const allIssueEvents = () => load().events;
+/** The CPUF issues and flags on one bill (empty when it has none). */
+export const cpufTagsOf = (fileNumber: string): string[] => load().bills.get(fileNumber) ?? [];
+export const cpufBillNumbers = () => [...load().bills.keys()];
 /** Events for one issue or flag id, or for a group ("housing", "transportation"). */
 export function issueEvents(tag: string): IssueEvent[] {
   const group = cpufIssues().filter((i) => i.group === tag).map((i) => i.id);
