@@ -116010,6 +116010,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 250042,introduced,2025-01-30,CITY COUNCIL,,,h32543836,Introduced and Referred,action
 250042,referred,2025-01-30,CITY COUNCIL,,,h32543836,Introduced and Referred,action
 250042,committee_agenda,2026-12-02,Committee on Rules,rules,1464272,,Items for Discussion,agenda
+250042,hearing_held,2026-12-02,Committee on Rules,rules,1464272,,On the committee agenda; reported out,agenda
 250042,reported,2026-12-02,Committee on Rules,rules,,h38233965,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 250042,first_reading,2026-12-03,CITY COUNCIL,,,h38275346,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 250042,first_reading,2026-12-03,CITY COUNCIL,,,h38275347,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -116299,6 +116300,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 250099,hearing_held,2025-03-11,Committee on Streets and Services,streets,,h32923024,HEARING HELD,action
 250099,hearing_held,2025-03-11,Committee on Streets and Services,streets,,h32923025,RECESSED,action
 250099,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+250099,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 250099,reported,2026-11-09,Committee on Streets and Services,streets,,h38045708,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 250099,first_reading,2026-11-12,CITY COUNCIL,,,h38140631,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 250099,first_reading,2026-11-12,CITY COUNCIL,,,h38140632,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -124151,6 +124153,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260515,committee_activity,2026-06-03,Committee on Rules,rules,,x6e75581e62c1,,action
 260515,committee_activity,2026-06-03,Committee on Rules,rules,,x31a160d82aa0,,action
 260515,committee_agenda,2026-12-02,Committee on Rules,rules,1464272,,Items for Discussion,agenda
+260515,hearing_held,2026-12-02,Committee on Rules,rules,1464272,,On the committee agenda; reported out,agenda
 260515,reported,2026-12-02,Committee on Rules,rules,,h38233966,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260515,first_reading,2026-12-03,CITY COUNCIL,,,h38275348,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260515,first_reading,2026-12-03,CITY COUNCIL,,,h38275349,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -124413,6 +124416,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260567,introduced,2026-05-28,CITY COUNCIL,,,h36870346,Introduced and Referred,action
 260567,referred,2026-05-28,CITY COUNCIL,,,h36870346,Introduced and Referred,action
 260567,committee_agenda,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,Items for Discussion,agenda
+260567,hearing_held,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,On the committee agenda; reported out,agenda
 260567,reported,2026-10-21,Committee on Public Property and Public Works,public_property,,h37860363,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260567,first_reading,2026-10-22,CITY COUNCIL,,,h37990772,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260567,first_reading,2026-10-22,CITY COUNCIL,,,h37990773,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -124623,6 +124627,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260638,introduced,2026-06-11,CITY COUNCIL,,,h36987595,Introduced and Referred,action
 260638,referred,2026-06-11,CITY COUNCIL,,,h36987595,Introduced and Referred,action
 260638,committee_agenda,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,Items for Discussion,agenda
+260638,hearing_held,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,On the committee agenda; reported out,agenda
 260638,reported,2026-10-21,Committee on Public Property and Public Works,public_property,,h37973001,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260638,first_reading,2026-10-22,CITY COUNCIL,,,h37990774,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260638,first_reading,2026-10-22,CITY COUNCIL,,,h37990775,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -124643,6 +124648,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260640,introduced,2026-06-11,CITY COUNCIL,,,h36987576,Introduced and Referred,action
 260640,referred,2026-06-11,CITY COUNCIL,,,h36987576,Introduced and Referred,action
 260640,committee_agenda,2026-11-23,Committee on Commerce & Economic Development,commerce,1460931,,Items for Discussion,agenda
+260640,hearing_held,2026-11-23,Committee on Commerce & Economic Development,commerce,1460931,,On the committee agenda; reported out,agenda
 260640,reported,2026-11-23,Committee on Commerce & Economic Development,commerce,,h38192221,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260640,first_reading,2026-12-03,CITY COUNCIL,,,h38275424,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260640,first_reading,2026-12-03,CITY COUNCIL,,,h38275439,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -124653,8 +124659,10 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260641,introduced,2026-06-11,CITY COUNCIL,,,h36987577,Introduced and Referred,action
 260641,referred,2026-06-11,CITY COUNCIL,,,h36987577,Introduced and Referred,action
 260641,committee_agenda,2026-10-05,Committee on Streets and Services,streets,1449203,,Items for Discussion,agenda
+260641,hearing_held,2026-10-05,Committee on Streets and Services,streets,1449203,,On the committee agenda; reported out,agenda
 260641,committee_activity,2026-10-05,Committee on Streets and Services,streets,,x602e2ba86f13,,action
 260641,committee_agenda,2026-11-30,Committee on Streets and Services,streets,1467949,,Items for Discussion,agenda
+260641,hearing_held,2026-11-30,Committee on Streets and Services,streets,1467949,,On the committee agenda; reported out,agenda
 260641,reported,2026-11-30,Committee on Streets and Services,streets,,h38177940,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260641,first_reading,2026-12-03,CITY COUNCIL,,,h38275410,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260641,first_reading,2026-12-03,CITY COUNCIL,,,h38275449,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -124770,6 +124778,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260688,introduced,2026-09-17,CITY COUNCIL,,,h37661490,Introduced and Referred,action
 260688,referred,2026-09-17,CITY COUNCIL,,,h37661490,Introduced and Referred,action
 260688,committee_agenda,2026-11-17,Committee on Rules,rules,1460409,,Items for Discussion,agenda
+260688,hearing_held,2026-11-17,Committee on Rules,rules,1460409,,On the committee agenda; reported out,agenda
 260688,reported,2026-11-17,Committee on Rules,rules,,h38011251,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260688,first_reading,2026-11-19,CITY COUNCIL,,,h38211876,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260688,first_reading,2026-11-19,CITY COUNCIL,,,h38211877,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -124781,6 +124790,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260689,introduced,2026-09-17,CITY COUNCIL,,,h37661491,Introduced and Referred,action
 260689,referred,2026-09-17,CITY COUNCIL,,,h37661491,Introduced and Referred,action
 260689,committee_agenda,2026-11-17,Committee on Rules,rules,1460409,,Items for Discussion,agenda
+260689,hearing_held,2026-11-17,Committee on Rules,rules,1460409,,On the committee agenda; reported out,agenda
 260689,reported,2026-11-17,Committee on Rules,rules,,h38011252,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260689,first_reading,2026-11-19,CITY COUNCIL,,,h38211878,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260689,first_reading,2026-11-19,CITY COUNCIL,,,h38211879,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -124868,6 +124878,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260698,introduced,2026-09-17,CITY COUNCIL,,,h37661500,Introduced and Referred,action
 260698,referred,2026-09-17,CITY COUNCIL,,,h37661500,Introduced and Referred,action
 260698,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+260698,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 260698,reported,2026-11-09,Committee on Streets and Services,streets,,h38095023,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260698,first_reading,2026-11-12,CITY COUNCIL,,,h38140633,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260698,first_reading,2026-11-12,CITY COUNCIL,,,h38140634,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125168,6 +125179,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260761,introduced,2026-09-24,CITY COUNCIL,,,h37739440,Introduced and Referred,action
 260761,referred,2026-09-24,CITY COUNCIL,,,h37739440,Introduced and Referred,action
 260761,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+260761,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 260761,reported,2026-11-09,Committee on Streets and Services,streets,,h38045710,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260761,first_reading,2026-11-12,CITY COUNCIL,,,h38140635,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260761,first_reading,2026-11-12,CITY COUNCIL,,,h38140636,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125190,6 +125202,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260763,introduced,2026-09-24,CITY COUNCIL,,,h37739442,Introduced and Referred,action
 260763,referred,2026-09-24,CITY COUNCIL,,,h37739442,Introduced and Referred,action
 260763,committee_agenda,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,Items for Discussion,agenda
+260763,hearing_held,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,On the committee agenda; reported out,agenda
 260763,reported,2026-10-21,Committee on Public Property and Public Works,public_property,,h37860365,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260763,first_reading,2026-10-22,CITY COUNCIL,,,h37972817,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260763,first_reading,2026-10-22,CITY COUNCIL,,,h37990777,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125201,6 +125214,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260764,introduced,2026-09-24,CITY COUNCIL,,,h37739443,Introduced and Referred,action
 260764,referred,2026-09-24,CITY COUNCIL,,,h37739443,Introduced and Referred,action
 260764,committee_agenda,2026-11-17,Committee on Rules,rules,1460409,,Items for Discussion,agenda
+260764,hearing_held,2026-11-17,Committee on Rules,rules,1460409,,On the committee agenda; reported out,agenda
 260764,reported,2026-11-17,Committee on Rules,rules,,h38149221,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260764,first_reading,2026-11-19,CITY COUNCIL,,,h38211880,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260764,first_reading,2026-11-19,CITY COUNCIL,,,h38211881,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125211,6 +125225,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260765,introduced,2026-09-24,CITY COUNCIL,,,h37739444,Introduced and Referred,action
 260765,referred,2026-09-24,CITY COUNCIL,,,h37739444,Introduced and Referred,action
 260765,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+260765,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 260765,reported,2026-11-09,Committee on Streets and Services,streets,,h38045711,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260765,first_reading,2026-11-12,CITY COUNCIL,,,h38140637,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260765,first_reading,2026-11-12,CITY COUNCIL,,,h38140638,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125308,6 +125323,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260793,council_agenda,2026-10-01,CITY COUNCIL,,1443437,,Introduced at session,agenda
 260793,referred,2026-10-22,COUNCIL PRESIDENT,,,h37984046,Referred,action
 260793,committee_agenda,2026-11-18,Committee on the Environment,environment,1460926,,Items for Discussion,agenda
+260793,hearing_held,2026-11-18,Committee on the Environment,environment,1460926,,On the committee agenda; reported out,agenda
 260793,reported,2026-11-18,Committee on the Environment,environment,,h38032758,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260793,first_reading,2026-11-19,CITY COUNCIL,,,h38212157,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260793,first_reading,2026-11-19,CITY COUNCIL,,,h38212158,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125320,6 +125336,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260794,council_agenda,2026-10-01,CITY COUNCIL,,1443437,,Introduced at session,agenda
 260794,referred,2026-10-22,COUNCIL PRESIDENT,,,h37984047,Referred,action
 260794,committee_agenda,2026-11-18,Committee on the Environment,environment,1460926,,Items for Discussion,agenda
+260794,hearing_held,2026-11-18,Committee on the Environment,environment,1460926,,On the committee agenda; reported out,agenda
 260794,reported,2026-11-18,Committee on the Environment,environment,,h38163109,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260794,first_reading,2026-11-19,CITY COUNCIL,,,h38212159,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260794,first_reading,2026-11-19,CITY COUNCIL,,,h38212160,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125356,6 +125373,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260797,referred,2026-10-01,CITY COUNCIL,,,h37822186,Introduced and Referred,action
 260797,council_agenda,2026-10-01,CITY COUNCIL,,1443437,,Introduced at session,agenda
 260797,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+260797,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 260797,reported,2026-11-09,Committee on Streets and Services,streets,,h38045712,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260797,first_reading,2026-11-12,CITY COUNCIL,,,h38140639,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260797,first_reading,2026-11-12,CITY COUNCIL,,,h38140640,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125368,6 +125386,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260798,referred,2026-10-01,CITY COUNCIL,,,h37822187,Introduced and Referred,action
 260798,council_agenda,2026-10-01,CITY COUNCIL,,1443437,,Introduced at session,agenda
 260798,committee_agenda,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,Items for Discussion,agenda
+260798,hearing_held,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,On the committee agenda; reported out,agenda
 260798,reported,2026-10-21,Committee on Public Property and Public Works,public_property,,h37973002,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260798,first_reading,2026-10-22,CITY COUNCIL,,,h37990778,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260798,first_reading,2026-10-22,CITY COUNCIL,,,h37990779,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125380,6 +125399,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260799,referred,2026-10-01,CITY COUNCIL,,,h37822188,Introduced and Referred,action
 260799,council_agenda,2026-10-01,CITY COUNCIL,,1443437,,Introduced at session,agenda
 260799,committee_agenda,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,Items for Discussion,agenda
+260799,hearing_held,2026-10-21,Committee on Public Property and Public Works,public_property,1454355,,On the committee agenda; reported out,agenda
 260799,reported,2026-10-21,Committee on Public Property and Public Works,public_property,,h37973003,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260799,first_reading,2026-10-22,CITY COUNCIL,,,h37990780,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260799,first_reading,2026-10-22,CITY COUNCIL,,,h37990781,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125405,6 +125425,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260801,referred,2026-10-01,CITY COUNCIL,,,h37822190,Introduced and Referred,action
 260801,council_agenda,2026-10-01,CITY COUNCIL,,1443437,,Introduced at session,agenda
 260801,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+260801,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 260801,reported,2026-11-09,Committee on Streets and Services,streets,,h38045713,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260801,first_reading,2026-11-12,CITY COUNCIL,,,h38140641,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260801,first_reading,2026-11-12,CITY COUNCIL,,,h38140642,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125492,6 +125513,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260820,council_agenda,2026-10-01,CITY COUNCIL,,1443437,,Introduced at session,agenda
 260820,referred,2026-10-13,COUNCIL PRESIDENT,,,h37910648,Referred,action
 260820,committee_agenda,2026-11-10,Committee of the Whole,whole,1461246,,Items for Discussion,agenda
+260820,hearing_held,2026-11-10,Committee of the Whole,whole,1461246,,On the committee agenda; reported out,agenda
 260820,reported,2026-11-10,Committee of the Whole,whole,,h38046429,REPORTED FAVORABLY,action
 260820,reported,2026-11-12,CITY COUNCIL,,,h38103770,FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING,action
 260820,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
@@ -125540,6 +125562,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260829,referred,2026-10-08,CITY COUNCIL,,,h37879230,Introduced and Referred,action
 260829,council_agenda,2026-10-08,CITY COUNCIL,,1449169,,Introduced at session,agenda
 260829,committee_agenda,2026-11-18,Committee on Law and Government,law_government,1462053,,Items for Discussion,agenda
+260829,hearing_held,2026-11-18,Committee on Law and Government,law_government,1462053,,On the committee agenda; reported out,agenda
 260829,reported,2026-11-18,Committee on Law and Government,law_government,,h38064563,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260829,first_reading,2026-11-19,CITY COUNCIL,,,h38212153,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260829,first_reading,2026-11-19,CITY COUNCIL,,,h38212154,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125551,6 +125574,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260830,referred,2026-10-08,CITY COUNCIL,,,h37879231,Introduced and Referred,action
 260830,council_agenda,2026-10-08,CITY COUNCIL,,1449169,,Introduced at session,agenda
 260830,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+260830,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 260830,reported,2026-11-09,Committee on Streets and Services,streets,,h38045714,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260830,first_reading,2026-11-12,CITY COUNCIL,,,h38140643,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260830,first_reading,2026-11-12,CITY COUNCIL,,,h38140644,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125563,6 +125587,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260831,referred,2026-10-08,CITY COUNCIL,,,h37879232,Introduced and Referred,action
 260831,council_agenda,2026-10-08,CITY COUNCIL,,1449169,,Introduced at session,agenda
 260831,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+260831,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 260831,reported,2026-11-09,Committee on Streets and Services,streets,,h38045715,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260831,first_reading,2026-11-12,CITY COUNCIL,,,h38140645,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260831,first_reading,2026-11-12,CITY COUNCIL,,,h38140646,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125575,6 +125600,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260832,referred,2026-10-08,CITY COUNCIL,,,h37879233,Introduced and Referred,action
 260832,council_agenda,2026-10-08,CITY COUNCIL,,1449169,,Introduced at session,agenda
 260832,committee_agenda,2026-12-02,Committee on Rules,rules,1464272,,Items for Discussion,agenda
+260832,hearing_held,2026-12-02,Committee on Rules,rules,1464272,,On the committee agenda; reported out,agenda
 260832,reported,2026-12-02,Committee on Rules,rules,,h38233967,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260832,first_reading,2026-12-03,CITY COUNCIL,,,h38275350,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260832,first_reading,2026-12-03,CITY COUNCIL,,,h38275351,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125635,6 +125661,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260845,referred,2026-10-08,CITY COUNCIL,,,h37879246,Introduced and Referred,action
 260845,council_agenda,2026-10-08,CITY COUNCIL,,1449169,,Introduced at session,agenda
 260845,committee_agenda,2026-11-18,Committee on Law and Government,law_government,1462053,,Items for Discussion,agenda
+260845,hearing_held,2026-11-18,Committee on Law and Government,law_government,1462053,,On the committee agenda; reported out,agenda
 260845,reported,2026-11-18,Committee on Law and Government,law_government,,h38155918,REPORTED FAVORABLY,action
 260845,reported,2026-11-19,CITY COUNCIL,,,h38161343,FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING,action
 260845,council_agenda,2026-11-19,CITY COUNCIL,,1457594,,Other session business,agenda
@@ -125667,6 +125694,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260851,referred,2026-10-15,CITY COUNCIL,,,h37933686,Introduced and Referred,action
 260851,council_agenda,2026-10-15,CITY COUNCIL,,1449170,,Introduced at session,agenda
 260851,committee_agenda,2026-11-17,Committee on Rules,rules,1460409,,Items for Discussion,agenda
+260851,hearing_held,2026-11-17,Committee on Rules,rules,1460409,,On the committee agenda; reported out,agenda
 260851,reported,2026-11-17,Committee on Rules,rules,,h38011256,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260851,first_reading,2026-11-19,CITY COUNCIL,,,h38212145,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260851,first_reading,2026-11-19,CITY COUNCIL,,,h38212146,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125684,6 +125712,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260854,referred,2026-10-15,CITY COUNCIL,,,h37933689,Introduced and Referred,action
 260854,council_agenda,2026-10-15,CITY COUNCIL,,1449170,,Introduced at session,agenda
 260854,committee_agenda,2026-11-09,Committee on Streets and Services,streets,1461245,,Items for Discussion,agenda
+260854,hearing_held,2026-11-09,Committee on Streets and Services,streets,1461245,,On the committee agenda; reported out,agenda
 260854,reported,2026-11-09,Committee on Streets and Services,streets,,h38045716,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260854,first_reading,2026-11-12,CITY COUNCIL,,,h38140647,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260854,first_reading,2026-11-12,CITY COUNCIL,,,h38140648,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125695,6 +125724,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260855,referred,2026-10-15,CITY COUNCIL,,,h37933690,Introduced and Referred,action
 260855,council_agenda,2026-10-15,CITY COUNCIL,,1449170,,Introduced at session,agenda
 260855,committee_agenda,2026-11-17,Committee on Rules,rules,1460409,,Items for Discussion,agenda
+260855,hearing_held,2026-11-17,Committee on Rules,rules,1460409,,On the committee agenda; reported out,agenda
 260855,reported,2026-11-17,Committee on Rules,rules,,h38149222,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260855,first_reading,2026-11-19,CITY COUNCIL,,,h38212147,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260855,first_reading,2026-11-19,CITY COUNCIL,,,h38212148,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125814,6 +125844,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260890,referred,2026-10-22,CITY COUNCIL,,,h37999502,Introduced and Referred,action
 260890,council_agenda,2026-10-22,CITY COUNCIL,,1454938,,Introduced at session,agenda
 260890,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260890,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260890,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178178,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260890,first_reading,2026-12-03,CITY COUNCIL,,,h38275372,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260890,first_reading,2026-12-03,CITY COUNCIL,,,h38275389,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -125827,6 +125858,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260891,referred,2026-10-22,CITY COUNCIL,,,h37999503,Introduced and Referred,action
 260891,council_agenda,2026-10-22,CITY COUNCIL,,1454938,,Introduced at session,agenda
 260891,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260891,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260891,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178179,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260891,first_reading,2026-12-03,CITY COUNCIL,,,h38275374,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260891,first_reading,2026-12-03,CITY COUNCIL,,,h38275392,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -125840,6 +125872,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260892,council_agenda,2026-10-22,CITY COUNCIL,,1454938,,Introduced at session,agenda
 260892,referred,2026-10-29,COUNCIL PRESIDENT,,,h38035954,Referred,action
 260892,committee_agenda,2026-11-17,Committee on Transportation and Public Utilities,transportation,1462051,,Items for Discussion,agenda
+260892,hearing_held,2026-11-17,Committee on Transportation and Public Utilities,transportation,1462051,,On the committee agenda; reported out,agenda
 260892,reported,2026-11-17,Committee on Transportation and Public Utilities,transportation,,h38064504,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260892,first_reading,2026-11-19,CITY COUNCIL,,,h38212155,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260892,first_reading,2026-11-19,CITY COUNCIL,,,h38212156,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125851,6 +125884,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260893,referred,2026-10-22,CITY COUNCIL,,,h37999505,Introduced and Referred,action
 260893,council_agenda,2026-10-22,CITY COUNCIL,,1454938,,Introduced at session,agenda
 260893,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260893,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260893,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178180,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260893,first_reading,2026-12-03,CITY COUNCIL,,,h38275377,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260893,first_reading,2026-12-03,CITY COUNCIL,,,h38275394,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -125864,6 +125898,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260894,council_agenda,2026-10-22,CITY COUNCIL,,1454938,,Introduced at session,agenda
 260894,referred,2026-11-17,COUNCIL PRESIDENT,,,h38148376,Referred,action
 260894,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260894,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260894,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178181,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260894,first_reading,2026-12-03,CITY COUNCIL,,,h38275379,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260894,first_reading,2026-12-03,CITY COUNCIL,,,h38275396,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -125877,6 +125912,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260895,referred,2026-10-22,CITY COUNCIL,,,h37999507,Introduced and Referred,action
 260895,council_agenda,2026-10-22,CITY COUNCIL,,1454938,,Introduced at session,agenda
 260895,committee_agenda,2026-11-17,Committee on Rules,rules,1460409,,Items for Discussion,agenda
+260895,hearing_held,2026-11-17,Committee on Rules,rules,1460409,,On the committee agenda; reported out,agenda
 260895,reported,2026-11-17,Committee on Rules,rules,,h38011258,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260895,first_reading,2026-11-19,CITY COUNCIL,,,h38212149,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260895,first_reading,2026-11-19,CITY COUNCIL,,,h38212150,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125888,6 +125924,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260896,referred,2026-10-22,CITY COUNCIL,,,h37999508,Introduced and Referred,action
 260896,council_agenda,2026-10-22,CITY COUNCIL,,1454938,,Introduced at session,agenda
 260896,committee_agenda,2026-11-17,Committee on Rules,rules,1460409,,Items for Discussion,agenda
+260896,hearing_held,2026-11-17,Committee on Rules,rules,1460409,,On the committee agenda; reported out,agenda
 260896,reported,2026-11-17,Committee on Rules,rules,,h38149223,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260896,first_reading,2026-11-19,CITY COUNCIL,,,h38212151,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260896,first_reading,2026-11-19,CITY COUNCIL,,,h38212152,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125980,6 +126017,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260919,referred,2026-10-29,CITY COUNCIL,,,h38030581,Introduced and Referred,action
 260919,council_agenda,2026-10-29,CITY COUNCIL,,1454939,,Introduced at session,agenda
 260919,committee_agenda,2026-12-02,Committee on Rules,rules,1464272,,Items for Discussion,agenda
+260919,hearing_held,2026-12-02,Committee on Rules,rules,1464272,,On the committee agenda; reported out,agenda
 260919,reported,2026-12-02,Committee on Rules,rules,,h38132992,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260919,first_reading,2026-12-03,CITY COUNCIL,,,h38275352,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260919,first_reading,2026-12-03,CITY COUNCIL,,,h38275353,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -125991,6 +126029,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260920,referred,2026-10-29,CITY COUNCIL,,,h38030582,Introduced and Referred,action
 260920,council_agenda,2026-10-29,CITY COUNCIL,,1454939,,Introduced at session,agenda
 260920,committee_agenda,2026-12-02,Committee on Rules,rules,1464272,,Items for Discussion,agenda
+260920,hearing_held,2026-12-02,Committee on Rules,rules,1464272,,On the committee agenda; reported out,agenda
 260920,reported,2026-12-02,Committee on Rules,rules,,h38132993,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260920,first_reading,2026-12-03,CITY COUNCIL,,,h38275354,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260920,first_reading,2026-12-03,CITY COUNCIL,,,h38275355,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126002,6 +126041,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260921,referred,2026-10-29,CITY COUNCIL,,,h38030583,Introduced and Referred,action
 260921,council_agenda,2026-10-29,CITY COUNCIL,,1454939,,Introduced at session,agenda
 260921,committee_agenda,2026-12-02,Committee on Rules,rules,1464272,,Items for Discussion,agenda
+260921,hearing_held,2026-12-02,Committee on Rules,rules,1464272,,On the committee agenda; reported out,agenda
 260921,reported,2026-12-02,Committee on Rules,rules,,h38132994,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260921,first_reading,2026-12-03,CITY COUNCIL,,,h38275356,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260921,first_reading,2026-12-03,CITY COUNCIL,,,h38275357,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126013,6 +126053,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260922,referred,2026-10-29,CITY COUNCIL,,,h38030585,Introduced and Referred,action
 260922,council_agenda,2026-10-29,CITY COUNCIL,,1454939,,Introduced at session,agenda
 260922,committee_agenda,2026-11-30,Committee on Streets and Services,streets,1467949,,Items for Discussion,agenda
+260922,hearing_held,2026-11-30,Committee on Streets and Services,streets,1467949,,On the committee agenda; reported out,agenda
 260922,reported,2026-11-30,Committee on Streets and Services,streets,,h38177938,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260922,first_reading,2026-12-03,CITY COUNCIL,,,h38275412,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260922,first_reading,2026-12-03,CITY COUNCIL,,,h38275455,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126024,6 +126065,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260923,referred,2026-10-29,CITY COUNCIL,,,h38030586,Introduced and Referred,action
 260923,council_agenda,2026-10-29,CITY COUNCIL,,1454939,,Introduced at session,agenda
 260923,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260923,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260923,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178182,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260923,first_reading,2026-12-03,CITY COUNCIL,,,h38275380,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260923,first_reading,2026-12-03,CITY COUNCIL,,,h38275398,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -126036,6 +126078,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260924,referred,2026-10-29,CITY COUNCIL,,,h38030587,Introduced and Referred,action
 260924,council_agenda,2026-10-29,CITY COUNCIL,,1454939,,Introduced at session,agenda
 260924,committee_agenda,2026-12-02,Committee on Rules,rules,1464272,,Items for Discussion,agenda
+260924,hearing_held,2026-12-02,Committee on Rules,rules,1464272,,On the committee agenda; reported out,agenda
 260924,reported,2026-12-02,Committee on Rules,rules,,h38233968,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260924,first_reading,2026-12-03,CITY COUNCIL,,,h38275358,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260924,first_reading,2026-12-03,CITY COUNCIL,,,h38275359,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126051,6 +126094,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260926,referred,2026-10-29,CITY COUNCIL,,,h38030589,Introduced and Referred,action
 260926,council_agenda,2026-10-29,CITY COUNCIL,,1454939,,Introduced at session,agenda
 260926,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260926,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260926,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178183,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260926,first_reading,2026-12-03,CITY COUNCIL,,,h38275381,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260926,first_reading,2026-12-03,CITY COUNCIL,,,h38275400,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -126064,6 +126108,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260927,referred,2026-10-29,CITY COUNCIL,,,h38030590,Introduced and Referred,action
 260927,council_agenda,2026-10-29,CITY COUNCIL,,1454939,,Introduced at session,agenda
 260927,committee_agenda,2026-12-02,Committee on Finance,finance,1464558,,Items for Discussion,agenda
+260927,hearing_held,2026-12-02,Committee on Finance,finance,1464558,,On the committee agenda; reported out,agenda
 260927,reported,2026-12-02,Committee on Finance,finance,,h38178652,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260927,first_reading,2026-12-03,CITY COUNCIL,,,h38275362,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260927,first_reading,2026-12-03,CITY COUNCIL,,,h38275458,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126074,6 +126119,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260927-A,introduced,2026-10-29,CITY COUNCIL,,,h38030590,Introduced and Referred,action
 260927-A,referred,2026-10-29,CITY COUNCIL,,,h38030590,Introduced and Referred,action
 260927-A,committee_agenda,2026-12-02,Committee on Finance,finance,1464558,,Not on printed agenda,agenda
+260927-A,hearing_held,2026-12-02,Committee on Finance,finance,1464558,,On the committee agenda; reported out,agenda
 260927-A,reported,2026-12-02,Committee on Finance,finance,,h38178652,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260927-A,first_reading,2026-12-03,CITY COUNCIL,,,h38275362,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260927-A,first_reading,2026-12-03,CITY COUNCIL,,,h38275458,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126199,6 +126245,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260963,referred,2026-11-12,CITY COUNCIL,,,h38140575,Introduced and Referred,action
 260963,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260963,committee_agenda,2026-12-02,Committee on Rules,rules,1464272,,Items for Discussion,agenda
+260963,hearing_held,2026-12-02,Committee on Rules,rules,1464272,,On the committee agenda; reported out,agenda
 260963,reported,2026-12-02,Committee on Rules,rules,,h38132996,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260963,first_reading,2026-12-03,CITY COUNCIL,,,h38275360,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260963,first_reading,2026-12-03,CITY COUNCIL,,,h38275361,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126210,6 +126257,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260964,referred,2026-11-12,CITY COUNCIL,,,h38140576,Introduced and Referred,action
 260964,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260964,committee_agenda,2026-12-02,Committee on Finance,finance,1464558,,Items for Discussion,agenda
+260964,hearing_held,2026-12-02,Committee on Finance,finance,1464558,,On the committee agenda; reported out,agenda
 260964,reported,2026-12-02,Committee on Finance,finance,,h38178645,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260964,first_reading,2026-12-03,CITY COUNCIL,,,h38275363,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260964,first_reading,2026-12-03,CITY COUNCIL,,,h38275459,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126221,6 +126269,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260965,referred,2026-11-12,CITY COUNCIL,,,h38140577,Introduced and Referred,action
 260965,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260965,committee_agenda,2026-12-02,Committee on Finance,finance,1464558,,Items for Discussion,agenda
+260965,hearing_held,2026-12-02,Committee on Finance,finance,1464558,,On the committee agenda; reported out,agenda
 260965,reported,2026-12-02,Committee on Finance,finance,,h38178646,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260965,first_reading,2026-12-03,CITY COUNCIL,,,h38275364,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260965,first_reading,2026-12-03,CITY COUNCIL,,,h38275460,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126233,6 +126282,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260966,referred,2026-11-12,CITY COUNCIL,,,h38140578,Introduced and Referred,action
 260966,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260966,committee_agenda,2026-12-02,Committee on Finance,finance,1464558,,Items for Discussion,agenda
+260966,hearing_held,2026-12-02,Committee on Finance,finance,1464558,,On the committee agenda; reported out,agenda
 260966,reported,2026-12-02,Committee on Finance,finance,,h38178647,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260966,first_reading,2026-12-03,CITY COUNCIL,,,h38275365,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260966,first_reading,2026-12-03,CITY COUNCIL,,,h38275461,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126245,6 +126295,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260967,referred,2026-11-12,CITY COUNCIL,,,h38140579,Introduced and Referred,action
 260967,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260967,committee_agenda,2026-12-02,Committee on Finance,finance,1464558,,Items for Discussion,agenda
+260967,hearing_held,2026-12-02,Committee on Finance,finance,1464558,,On the committee agenda; reported out,agenda
 260967,reported,2026-12-02,Committee on Finance,finance,,h38178648,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260967,first_reading,2026-12-03,CITY COUNCIL,,,h38275366,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260967,first_reading,2026-12-03,CITY COUNCIL,,,h38275462,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126257,6 +126308,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260968,referred,2026-11-12,CITY COUNCIL,,,h38140580,Introduced and Referred,action
 260968,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260968,committee_agenda,2026-12-02,Committee on Finance,finance,1464558,,Items for Discussion,agenda
+260968,hearing_held,2026-12-02,Committee on Finance,finance,1464558,,On the committee agenda; reported out,agenda
 260968,reported,2026-12-02,Committee on Finance,finance,,h38178649,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260968,first_reading,2026-12-03,CITY COUNCIL,,,h38275367,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260968,first_reading,2026-12-03,CITY COUNCIL,,,h38275463,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126269,6 +126321,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260969,referred,2026-11-12,CITY COUNCIL,,,h38140581,Introduced and Referred,action
 260969,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260969,committee_agenda,2026-11-30,Committee on Streets and Services,streets,1467949,,Items for Discussion,agenda
+260969,hearing_held,2026-11-30,Committee on Streets and Services,streets,1467949,,On the committee agenda; reported out,agenda
 260969,reported,2026-11-30,Committee on Streets and Services,streets,,h38177939,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260969,first_reading,2026-12-03,CITY COUNCIL,,,h38275414,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260969,first_reading,2026-12-03,CITY COUNCIL,,,h38275464,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126285,6 +126338,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260971,referred,2026-11-12,CITY COUNCIL,,,h38140583,Introduced and Referred,action
 260971,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260971,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260971,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260971,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178184,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260971,first_reading,2026-12-03,CITY COUNCIL,,,h38275383,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260971,first_reading,2026-12-03,CITY COUNCIL,,,h38275401,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -126298,6 +126352,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260972,referred,2026-11-12,CITY COUNCIL,,,h38140584,Introduced and Referred,action
 260972,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260972,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260972,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260972,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178185,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260972,first_reading,2026-12-03,CITY COUNCIL,,,h38275385,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260972,first_reading,2026-12-03,CITY COUNCIL,,,h38275404,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -126311,6 +126366,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260973,referred,2026-11-12,CITY COUNCIL,,,h38140585,Introduced and Referred,action
 260973,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260973,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+260973,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 260973,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178186,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260973,first_reading,2026-12-03,CITY COUNCIL,,,h38275386,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260973,first_reading,2026-12-03,CITY COUNCIL,,,h38275406,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -126329,6 +126385,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260976,referred,2026-11-12,CITY COUNCIL,,,h38140588,Introduced and Referred,action
 260976,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260976,committee_agenda,2026-11-30,Committee on Transportation and Public Utilities,transportation,1467942,,Items for Discussion,agenda
+260976,hearing_held,2026-11-30,Committee on Transportation and Public Utilities,transportation,1467942,,On the committee agenda; reported out,agenda
 260976,reported,2026-11-30,Committee on Transportation and Public Utilities,transportation,,h38212451,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260976,first_reading,2026-12-03,CITY COUNCIL,,,h38275428,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260976,first_reading,2026-12-03,CITY COUNCIL,,,h38275468,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126341,6 +126398,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260978,referred,2026-11-12,CITY COUNCIL,,,h38140590,Introduced and Referred,action
 260978,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260978,committee_agenda,2026-11-30,Committee on Transportation and Public Utilities,transportation,1467942,,Items for Discussion,agenda
+260978,hearing_held,2026-11-30,Committee on Transportation and Public Utilities,transportation,1467942,,On the committee agenda; reported out,agenda
 260978,reported,2026-11-30,Committee on Transportation and Public Utilities,transportation,,h38177490,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260978,first_reading,2026-12-03,CITY COUNCIL,,,h38275430,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260978,first_reading,2026-12-03,CITY COUNCIL,,,h38275469,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126353,6 +126411,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 260979,referred,2026-11-12,CITY COUNCIL,,,h38140591,Introduced and Referred,action
 260979,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Other session business,agenda
 260979,committee_agenda,2026-11-30,Committee on Transportation and Public Utilities,transportation,1467942,,Items for Discussion,agenda
+260979,hearing_held,2026-11-30,Committee on Transportation and Public Utilities,transportation,1467942,,On the committee agenda; reported out,agenda
 260979,reported,2026-11-30,Committee on Transportation and Public Utilities,transportation,,h38177491,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 260979,first_reading,2026-12-03,CITY COUNCIL,,,h38275432,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 260979,first_reading,2026-12-03,CITY COUNCIL,,,h38275470,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126507,6 +126566,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 261007,referred,2026-11-19,CITY COUNCIL,,,h38179692,Introduced and Referred,action
 261007,council_agenda,2026-11-19,CITY COUNCIL,,1457594,,Other session business,agenda
 261007,committee_agenda,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,Items for Discussion,agenda
+261007,hearing_held,2026-12-01,Committee on Public Property and Public Works,public_property,1464555,,On the committee agenda; reported out,agenda
 261007,reported,2026-12-01,Committee on Public Property and Public Works,public_property,,h38178188,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 261007,first_reading,2026-12-03,CITY COUNCIL,,,h38275387,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 261007,first_reading,2026-12-03,CITY COUNCIL,,,h38275408,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
@@ -126520,6 +126580,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 261008,referred,2026-11-19,CITY COUNCIL,,,h38179693,Introduced and Referred,action
 261008,council_agenda,2026-11-19,CITY COUNCIL,,1457594,,Introduced at session,agenda
 261008,committee_agenda,2026-11-30,Committee on Streets and Services,streets,1467949,,Items for Discussion,agenda
+261008,hearing_held,2026-11-30,Committee on Streets and Services,streets,1467949,,On the committee agenda; reported out,agenda
 261008,reported,2026-11-30,Committee on Streets and Services,streets,,h38177941,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 261008,first_reading,2026-12-03,CITY COUNCIL,,,h38275416,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 261008,first_reading,2026-12-03,CITY COUNCIL,,,h38275472,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126531,6 +126592,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 261009,referred,2026-11-19,CITY COUNCIL,,,h38179694,Introduced and Referred,action
 261009,council_agenda,2026-11-19,CITY COUNCIL,,1457594,,Introduced at session,agenda
 261009,committee_agenda,2026-11-30,Committee on Streets and Services,streets,1467949,,Items for Discussion,agenda
+261009,hearing_held,2026-11-30,Committee on Streets and Services,streets,1467949,,On the committee agenda; reported out,agenda
 261009,reported,2026-11-30,Committee on Streets and Services,streets,,h38177942,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 261009,first_reading,2026-12-03,CITY COUNCIL,,,h38275418,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 261009,first_reading,2026-12-03,CITY COUNCIL,,,h38275473,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126542,6 +126604,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 261010,referred,2026-11-19,CITY COUNCIL,,,h38179695,Introduced and Referred,action
 261010,council_agenda,2026-11-19,CITY COUNCIL,,1457594,,Introduced at session,agenda
 261010,committee_agenda,2026-11-30,Committee on Streets and Services,streets,1467949,,Items for Discussion,agenda
+261010,hearing_held,2026-11-30,Committee on Streets and Services,streets,1467949,,On the committee agenda; reported out,agenda
 261010,reported,2026-11-30,Committee on Streets and Services,streets,,h38177943,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 261010,first_reading,2026-12-03,CITY COUNCIL,,,h38275420,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 261010,first_reading,2026-12-03,CITY COUNCIL,,,h38275474,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126553,6 +126616,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 261011,referred,2026-11-19,CITY COUNCIL,,,h38179696,Introduced and Referred,action
 261011,council_agenda,2026-11-19,CITY COUNCIL,,1457594,,Introduced at session,agenda
 261011,committee_agenda,2026-11-30,Committee on Streets and Services,streets,1467949,,Items for Discussion,agenda
+261011,hearing_held,2026-11-30,Committee on Streets and Services,streets,1467949,,On the committee agenda; reported out,agenda
 261011,reported,2026-11-30,Committee on Streets and Services,streets,,h38177944,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 261011,first_reading,2026-12-03,CITY COUNCIL,,,h38275422,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 261011,first_reading,2026-12-03,CITY COUNCIL,,,h38275475,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126564,6 +126628,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 261012,referred,2026-11-19,CITY COUNCIL,,,h38179697,Introduced and Referred,action
 261012,council_agenda,2026-11-19,CITY COUNCIL,,1457594,,Introduced at session,agenda
 261012,committee_agenda,2026-12-02,Committee on Finance,finance,1464558,,Items for Discussion,agenda
+261012,hearing_held,2026-12-02,Committee on Finance,finance,1464558,,On the committee agenda; reported out,agenda
 261012,reported,2026-12-02,Committee on Finance,finance,,h38178650,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 261012,first_reading,2026-12-03,CITY COUNCIL,,,h38275369,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 261012,first_reading,2026-12-03,CITY COUNCIL,,,h38275476,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action
@@ -126597,6 +126662,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source
 261018,committee_agenda,2026-12-02,Committee on Appropriations,appropriations,1470302,,Items for Discussion,agenda
 261018,hearing_held,2026-12-02,Committee on Appropriations,appropriations,,h38222341,RECESSED,action
 261018,committee_agenda,2026-12-03,Committee on Appropriations,appropriations,1470875,,Items for Discussion,agenda
+261018,hearing_held,2026-12-03,Committee on Appropriations,appropriations,1470875,,On the committee agenda; reported out,agenda
 261018,reported,2026-12-03,Committee on Appropriations,appropriations,,h38238638,"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",action
 261018,first_reading,2026-12-03,CITY COUNCIL,,,h38275370,ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR,action
 261018,first_reading,2026-12-03,CITY COUNCIL,,,h38275477,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,action

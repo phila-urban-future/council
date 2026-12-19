@@ -1,0 +1,125 @@
+---
+// Where a bill is in Council's process: one step per stage a bill normally meets,
+// marked done (with the date), skipped, current, or not reached. Reads
+// data/processed/bill_stages.csv; the rules are in pipeline/stages.py.
+import { type Bill, committeeName, fmtDate, getStore, stageDatesOf, stageOf } from "../lib/data";
+
+interface Props { bill: Bill }
+const { bill } = Astro.props;
+const st = stageOf(bill.file_number);
+const isBill = bill.type === "Bill";
+const isRes = /Resolution/.test(bill.type);
+const show = !!st && (isBill || isRes);
+const dates = stageDatesOf(bill.file_number);
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
+type Step = { key: string; label: string; stages: string[] };
+const BILL_STEPS: Step[] = [
+  { key: "introduced", label: "Introduced", stages: ["introduced"] },
+  { key: "referred", label: "Sent to committee", stages: ["referred"] },
+  { key: "hearing", label: "Hearing", stages: ["hearing_held"] },
+  { key: "reported", label: "Reported out", stages: ["reported"] },
+  { key: "first", label: "First reading", stages: ["first_reading"] },
+  { key: "calendar", label: "Final passage calendar", stages: ["final_passage_calendar"] },
+  { key: "passed", label: "Passed Council", stages: ["passed"] },
+  { key: "mayor", label: "Mayor", stages: ["signed", "unsigned", "vetoed", "veto_overridden"] },
+  { key: "law", label: "Law", stages: ["enacted"] },
+];
+// A resolution's committee steps show only when it went to committee.
+const RES_STEPS: Step[] = [
+  { key: "introduced", label: "Introduced", stages: ["introduced"] },
+  ...(st?.reached.includes("referred") ? [
+    { key: "referred", label: "Sent to committee", stages: ["referred"] },
+    { key: "hearing", label: "Hearing", stages: ["hearing_held"] },
+    { key: "reported", label: "Reported out", stages: ["reported"] },
+  ] : []),
+  { key: "adopted", label: "Adopted", stages: ["passed", "adopted"] },
+];
+const steps = isBill ? BILL_STEPS : RES_STEPS;
+
+const ENDED: Record<string, string> = {
+  lapsed: "Died when the Council term ended", failed: "Failed", withdrawn: "Withdrawn",
+  filed: "Placed on file", tabled: "Tabled", vetoed: "Vetoed",
+};
+const ended = st && ENDED[st.stage] && !(st.stage === "vetoed" && st.reached.includes("veto_overridden")) ? st.stage : "";
+const done = (st?.stage === "enacted" || st?.stage === "adopted");
+
+// The step holding the current stage. "with_mayor" sits on the Mayor step;
+// hearing_noticed on Hearing.
+const CURRENT_ALIAS: Record<string, string> = { with_mayor: "signed", hearing_noticed: "hearing_held" };
+const curStage = st ? (CURRENT_ALIAS[st.stage] ?? st.stage) : "";
+const curIdx = done ? steps.length - 1 : steps.findIndex((s) => s.stages.includes(curStage));
+const lastReached = Math.max(-1, ...steps.map((s, i) => (s.stages.some((x) => st?.reached.includes(x)) ? i : -1)));
+
+const MAYOR_WORD: Record<string, string> = { signed: "Signed", unsigned: "Became law unsigned", vetoed: "Vetoed", veto_overridden: "Veto overridden" };
+const STAGE_NOTE: Record<string, string> = { with_mayor: "Waiting on the Mayor", hearing_noticed: "Hearing scheduled" };
+
+const afterCouncil = !!st && ["with_mayor", "signed", "unsigned", "vetoed", "veto_overridden", "enacted"]
+  .some((x) => st.stage === x || st.reached.includes(x));
+const rows = steps.map((s, i) => {
+  // Passing Council is implied once a bill is with the Mayor or law, even when
+  // Legistar hasn't posted the vote yet.
+  const implied = s.key === "passed" && afterCouncil;
+  const hit = s.stages.filter((x) => st?.reached.includes(x) || (s.key === "law" && done) || (s.key === "adopted" && done));
+  if (implied && !hit.length) hit.push("passed");
+  const date = hit.map((x) => dates.get(x)).filter(Boolean).sort()[0] ?? (s.key === "law" || s.key === "adopted" ? (done ? st!.stage_date : "") : "");
+  let state: "done" | "current" | "skipped" | "ahead" | "unknown" | "unreached";
+  if (i === curIdx && !ended && !done) state = "current";
+  else if (hit.length) state = "done";
+  else if (s.stages.some((x) => st?.skipped.includes(x))) state = "skipped";
+  else if (i < Math.max(lastReached, curIdx)) state = "unknown";
+  else state = ended ? "unreached" : "ahead";
+  let note = "";
+  if (s.key === "mayor") note = s.stages.filter((x) => st?.reached.includes(x)).map((x) => MAYOR_WORD[x]).join(", then ");
+  if (state === "current" && STAGE_NOTE[st!.stage]) note = STAGE_NOTE[st!.stage];
+  if ((s.key === "referred" || s.key === "hearing") && st?.committee_ids.length && (state === "done" || state === "current"))
+    note = note || st.committee_ids.map(committeeName).join(" + ");
+  const shown = state === "current" && st!.stage_date ? st!.stage_date : date;
+  return { ...s, state, date: shown, note };
+});
+const STATE_WORD = { done: "Done", current: "Now", skipped: "Skipped", ahead: "Not yet", unknown: "Not recorded", unreached: "Not reached" };
+
+const today = new Date().toISOString().slice(0, 10);
+const agenda = st?.on_agenda_date ? getStore().meetings.find((m) => String(m.meeting_id) === st.on_agenda_meeting_id) : undefined;
+const agendaBody = agenda ? (agenda.body === "CITY COUNCIL" ? "the Council session" : agenda.body) : "";
+---
+{show && (
+  <section class="tracker" aria-labelledby="tracker-h">
+    <h2 id="tracker-h">Where it is in the process</h2>
+    {ended && <p class="tracker__end"><span class="chip tone-dead">{ENDED[ended]}</span> {st!.stage_date && ended !== "lapsed" && <span class="muted small">{fmtDate(st!.stage_date)}</span>}</p>}
+    {agenda && st!.on_agenda_date >= today && <p class="tracker__next">Next: on the agenda for {agendaBody} on <b>{fmtDate(st!.on_agenda_date)}</b>{agenda.agenda_url && <> · <a href={agenda.agenda_url}>agenda</a></>}</p>}
+    {agenda && st!.on_agenda_date < today && !ended && !done && <p class="tracker__next muted">On the agenda for {agendaBody} on {fmtDate(st!.on_agenda_date)}. Legistar hasn&rsquo;t posted what happened yet.</p>}
+    <ol class="steps">
+      {rows.map((r) => (
+        <li class={`step step--${r.state}`} aria-current={r.state === "current" ? "step" : undefined}>
+          <span class="step__dot" aria-hidden="true">{r.state === "done" ? "✓" : r.state === "skipped" ? "–" : r.state === "current" ? "●" : ""}</span>
+          <span class="step__label">{r.label}</span>
+          <span class="step__meta"><span class="step__state">{STATE_WORD[r.state]}</span>{r.date && (r.state === "done" || r.state === "current") && <> · {fmtDate(r.date)}</>}</span>
+          {r.note && <span class="step__note">{r.note}</span>}
+        </li>
+      ))}
+    </ol>
+    <p class="how">From Legistar&rsquo;s action history. &ldquo;Skipped&rdquo; means Council moved the bill past that step, usually by suspending its rules.
+      {st!.n_unlabeled > 0 && <> Legistar lists {st!.n_unlabeled} committee step{st!.n_unlabeled === 1 ? "" : "s"} for this item with no description, so committee steps aren&rsquo;t marked skipped.</>}
+      <a href={`${base}/data/`}>About the data</a></p>
+  </section>
+)}
+<style>
+  .tracker { margin: 20px 0 8px; }
+  .tracker__end, .tracker__next { margin: 4px 0 10px; }
+  .tracker__end { display: flex; align-items: center; gap: 8px; }
+  .tracker .how { margin-top: 10px; }
+  .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+  .step { display: grid; grid-template-rows: auto auto auto auto; gap: 2px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); font-size: 0.85rem; position: relative; }
+  .step__dot { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 0.75rem; font-weight: 700; border: 2px solid #b9b3b6; color: #fff; background: #fff; }
+  .step__label { font-weight: 600; }
+  .step__meta { color: var(--muted); font-size: 0.78rem; }
+  .step__note { font-size: 0.78rem; }
+  .step--done .step__dot { background: var(--accent); border-color: var(--accent); }
+  .step--current { border: 2px solid var(--accent); }
+  .step--current .step__dot { border-color: var(--accent); color: var(--accent); }
+  .step--current .step__state { color: var(--accent); font-weight: 700; }
+  .step--skipped .step__dot { border-style: dashed; color: #6b6468; }
+  .step--skipped .step__label, .step--ahead .step__label, .step--unknown .step__label, .step--unreached .step__label { color: var(--muted); font-weight: 500; }
+  .step--ahead, .step--unknown, .step--unreached { background: transparent; border-style: dashed; }
+</style>

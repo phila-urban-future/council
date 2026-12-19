@@ -79,6 +79,7 @@ USUAL = {
     "Resolution": ["introduced", "passed"],
 }
 COMMITTEE_STAGES = {"referred", "hearing_held", "reported"}
+SKIPPABLE = COMMITTEE_STAGES | {"first_reading"}
 
 # event type (from the action map) -> stage
 EVENT_STAGE = {
@@ -194,6 +195,24 @@ def dedupe(steps: list[dict]) -> list[dict]:
     return out
 
 
+def heard_on_agenda(steps: list[dict]) -> list[dict]:
+    """A committee meeting with the bill on its agenda, followed by the
+    committee reporting it out, is a hearing even when Legistar records no
+    HEARING HELD (it often doesn't when the rules are suspended)."""
+    out = list(steps)
+    by_bill: dict[str, list[dict]] = {}
+    for s in steps:
+        by_bill.setdefault(s["file_number"], []).append(s)
+    for fn, st in by_bill.items():
+        reports = [s["date"] for s in st if s["stage"] == "reported"]
+        held = {s["date"] for s in st if s["stage"] == "hearing_held"}
+        for s in st:
+            if (s["stage"] == "committee_agenda" and s["date"] not in held
+                    and any(r >= s["date"] for r in reports)):
+                out.append({**s, "stage": "hearing_held", "detail": "On the committee agenda; reported out"})
+    return out
+
+
 def order(steps: list[dict]) -> list[dict]:
     return sorted(steps, key=lambda s: (s["date"], RANK[s["stage"]]))
 
@@ -235,8 +254,14 @@ def summarize(bill: dict, steps: list[dict]) -> dict:
             hit = after[-1] if after else None
             stage, stage_date = (hit["stage"], hit["date"]) if hit else ("referred", "")
         elif want:
+            # Legistar's status can lag its own history ("REPORTED FAVORABLY,
+            # SUSPENSION" on a bill already on the final-passage calendar): take
+            # whichever is further along.
             hit = latest({want})
             stage, stage_date = want, (hit or last or {"date": ""})["date"]
+            later = latest({x for x in COUNCIL_STAGES if RANK[x] > RANK[want]} - {"tabled"})
+            if later:
+                stage, stage_date = later["stage"], later["date"]
         else:
             hit = latest(set(COUNCIL_STAGES))
             stage, stage_date = (hit["stage"], hit["date"]) if hit else ("introduced", "")
@@ -244,8 +269,12 @@ def summarize(bill: dict, steps: list[dict]) -> dict:
     k = kind(bill.get("type", ""))
     usual = USUAL.get(k, [])
     furthest = max((usual.index(s) for s in reached if s in usual), default=-1)
-    skipped = [s for s in usual[:furthest] if s not in reached
-               and not (s in COMMITTEE_STAGES and n_unlabeled)]
+    # Only committee and first reading can be skipped (rules suspended). A
+    # referral is implied by a hearing or report; a final-passage calendar
+    # that Legistar didn't record is unrecorded, not skipped.
+    skipped = [s for s in usual[:furthest] if s in SKIPPABLE and s not in reached
+               and not (s in COMMITTEE_STAGES and n_unlabeled)
+               and not (s == "referred" and {"hearing_held", "reported"} & set(reached))]
 
     committee = ""
     for s in reversed(steps):
@@ -280,7 +309,7 @@ def build() -> tuple[list[dict], list[dict]]:
     bills = read("legislation.csv")
     kinds = {b["file_number"]: kind(b.get("type", "")) for b in bills}
     actions = [{**a, "_kind": kinds.get(a["file_number"], "")} for a in read("actions.csv")]
-    steps = dedupe(action_steps(actions, amap) + agenda_steps(read("agenda_items.csv")))
+    steps = heard_on_agenda(dedupe(action_steps(actions, amap) + agenda_steps(read("agenda_items.csv"))))
     by_bill: dict[str, list[dict]] = {}
     for s in steps:
         by_bill.setdefault(s["file_number"], []).append(s)
