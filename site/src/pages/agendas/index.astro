@@ -4,7 +4,7 @@
 // re-sorts meetings into "Coming up" and "Just happened" by the reader's own date.
 import Layout from "../../layouts/Layout.astro";
 import Item from "../../components/AgendaRow.astro";
-import { OUTPUT_GROUPS, bodyLabel, fmtDate, getStore, outputGroup, shortTitle, titleParts } from "../../lib/data";
+import { OUTPUT_GROUPS, bodyLabel, fmtDate, getStore, meetingIndex, outputGroup, shortTitle, titleParts } from "../../lib/data";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { meetings, billsByNumber } = getStore();
@@ -36,6 +36,7 @@ function sectionsOf(m: (typeof meetings)[number]) {
   }) }));
 }
 const cards = (list: typeof shown) => list.map((m) => ({ m, sections: sectionsOf(m), n: m.items?.length ?? 0, council: m.body === "CITY COUNCIL" }));
+const pageOf = new Map(meetingIndex().flatMap((r) => r.legistar_meeting_ids.map((id) => [id, r.meeting_key] as const)));
 const groups = [{ id: "up", heading: "Coming up", list: cards(upcoming) }, { id: "recent", heading: "Just happened", list: cards(recent) }];
 ---
 <Layout title="Agendas" description="Philadelphia City Council and committee meetings on the calendar, and what is on each agenda.">
@@ -54,7 +55,7 @@ const groups = [{ id: "up", heading: "Coming up", list: cards(upcoming) }, { id:
               <div class="small muted">{m.meeting_time}</div>
             </div>
             <div class="mtg__body">
-              <h3>{council ? "City Council session" : bodyLabel(m.body)}{m.status === "canceled" && <span class="off">Canceled</span>}</h3>
+              <h3>{pageOf.has(m.meeting_id) ? <a href={`${base}/meetings/${pageOf.get(m.meeting_id)}/`}>{council ? "City Council session" : bodyLabel(m.body)}</a> : council ? "City Council session" : bodyLabel(m.body)}{m.status === "canceled" && <span class="off">Canceled</span>}</h3>
               <p class="small muted">
                 {where(m.location)}{where(m.location) && " · "}
                 {n ? plural(n, "item") : "No agenda posted yet"}

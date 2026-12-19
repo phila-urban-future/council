@@ -7,7 +7,12 @@ Reads data/processed/{legislation,actions,agenda_items}.csv and the action map
 
 bill_stage_events.csv, one row per step that moved a bill:
     file_number, stage, date, body, committee_ids, meeting_id, action_id,
-    detail, source
+    detail, source, meeting_key
+
+meeting_key (ids.meeting_key) names the Council session or committee meeting
+the step happened at; it is blank for steps that are not taken at a meeting
+(hearing notices, withdrawals by letter, filing, the Mayor's actions, and
+the Council President's referrals between sessions).
 
 bill_stages.csv, one row per file number:
     file_number, type, status, stage, stage_date, committee_ids, reached,
@@ -183,6 +188,17 @@ def agenda_steps(rows: list[dict]) -> list[dict]:
     return out
 
 
+# Steps taken at a Council session or committee meeting, which therefore name one.
+MEETING_STAGES = {"introduced", "referred", "first_reading", "final_passage_calendar", "passed",
+                  "failed", "tabled", "veto_overridden", "council_activity", "council_agenda",
+                  "hearing_held", "reported", "committee_activity", "committee_agenda"}
+
+
+def with_meeting_keys(steps: list[dict]) -> list[dict]:
+    return [{**s, "meeting_key": ids.meeting_key(s["date"], s["body"])
+             if s["stage"] in MEETING_STAGES and s["body"] not in ("MAYOR", "COUNCIL PRESIDENT") else ""} for s in steps]
+
+
 def dedupe(steps: list[dict]) -> list[dict]:
     """One row per (file, stage, date, body, action_id): Legistar lists some
     actions twice, and a two-type action ("Introduced and Referred") is two stages."""
@@ -298,7 +314,7 @@ def summarize(bill: dict, steps: list[dict]) -> dict:
 
 
 EVENT_COLS = ["file_number", "stage", "date", "body", "committee_ids", "meeting_id",
-              "action_id", "detail", "source"]
+              "action_id", "detail", "source", "meeting_key"]
 BILL_COLS = ["file_number", "type", "status", "stage", "stage_date", "committee_ids",
              "reached", "skipped", "on_agenda_date", "on_agenda_meeting_id",
              "last_action_date", "n_unlabeled"]
@@ -309,7 +325,7 @@ def build() -> tuple[list[dict], list[dict]]:
     bills = read("legislation.csv")
     kinds = {b["file_number"]: kind(b.get("type", "")) for b in bills}
     actions = [{**a, "_kind": kinds.get(a["file_number"], "")} for a in read("actions.csv")]
-    steps = heard_on_agenda(dedupe(action_steps(actions, amap) + agenda_steps(read("agenda_items.csv"))))
+    steps = with_meeting_keys(heard_on_agenda(dedupe(action_steps(actions, amap) + agenda_steps(read("agenda_items.csv")))))
     by_bill: dict[str, list[dict]] = {}
     for s in steps:
         by_bill.setdefault(s["file_number"], []).append(s)

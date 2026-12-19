@@ -54,14 +54,15 @@ for attempt in 1 2 3 4 5; do
     while IFS= read -r f; do foreign+=("$f"); done \
       < <(git ls-tree -r --name-only origin/main -- data export | grep -vxF -f <(printf '%s\n' "$@"))
   fi
-  for f in "${foreign[@]}" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv; do
+  for f in "${foreign[@]}" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv data/processed/meeting_index.csv; do
     if git cat-file -e "origin/main:$f" 2>/dev/null; then
       git checkout origin/main -- "$f"
     fi
   done
   "${PYTHON:-python}" pipeline/events.py
   "${PYTHON:-python}" pipeline/stages.py
-  git add -- "$@" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv
+  "${PYTHON:-python}" pipeline/meetings.py
+  git add -- "$@" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv data/processed/meeting_index.csv
   if git diff --cached --quiet; then
     echo "No changes."
     exit 0
