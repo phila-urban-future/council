@@ -18,6 +18,8 @@ pending since September 2026.
 | `bills_since_2020_status.csv` | Every passed zoning-map bill since January 2020 (the last two Council terms): whether and how it shows on the City's map, acres, properties, and a plain note where it does not (not yet redrawn, not a map change, no change found) |
 | `bills_2012_2019_status.csv` | The same account for every passed zoning-map bill from 22 August 2012 to 2019 (the two earlier terms) |
 | `overlay_exposure.csv` | For each overlay district: rezoned lots under one acre inside it when rezoned, share of all rezoned lots, whether the homes model measures it, and net homes with and without it |
+| `overlay_changes.csv` | One row per overlay change in a bill since Aug 2012 (BPN's ledger from bill text), with direction, term and today's acres and parcels where matched |
+| `overlay_member_terms.csv` | Overlay counts per prime sponsor and Council term, by change type and direction |
 | `overlay_bills.csv` | Every passed bill since 22 Aug 2012 about an overlay district: date, sponsor, overlay named, kind (read from the title) |
 | `overlay_business_exposure.csv` | Per overlay known to carry use rules: active licensed businesses inside it by type group, and commercial or industrial rezonings (acres, bills) inside it while in force. Exposure, not impact |
 | `intervals.csv` | One row per pair of map copies compared: dates, change areas, acres, slivers dropped |
@@ -174,6 +176,14 @@ How far the homes figures can be trusted for overlays:
 - **Measured.** Twelve overlays are measured in the homes figures (including /VDO, /FDO, /EDO, /MIN, /FNE, /TOC, /SIX). Scoring with them changes the homes figure for about 1 lot in 100, and the net for lots under overlays moves about 3% (-13,972 to -13,493). The overlay rules are still being reviewed with Build Philly Now, so these effects will change. Where a lot's sub-condition cannot be told from the map (for example which sub-area of an overlay it is in), the more permissive limit is used. The /MIN density table (for projects of 10 or more homes with an affordability set-aside) is not counted as by right. Where an overlay's older text is not reconstructed, no rule applies before the date the current text took effect, so earlier years may overstate homes allowed.
 - **Not measured, probably no effect on homes by right.** /NCO and /UCO are review processes. /NIS bars one use. /CTR, /CDO and /ECO mostly bear on bonuses.
 - **Not measured, could lower homes.** /AHC (airport height limits, 9% of rezoned lots) has no rule source yet. /WWO (Wissahickon impervious cover, 2%) and /CAO (City Avenue) are small areas. /NCP, /NCA and /NDO have not been reviewed. Homes figures for lots under these overlays are upper bounds.
+
+### What Council did with overlays, by member and term
+
+`overlay_changes.csv` has one row per overlay change in a bill enacted since 22 August 2012 (208 changes in 167 bills). The ledger comes from Build Philly Now's reading of the stored bill text and Title 14; each row links to the bill. `overlay_member_terms.csv` counts those changes per prime sponsor and Council term: bills, overlays created, boundaries expanded or shrunk, amendments, repeals, and a direction count.
+
+- **Direction** (`restricts`, `liberalizes`, `mixed`, `neutral`, `unclear`) is my first-pass reading of each change's one-line summary. It is not a measure, and it should be reviewed before anyone quotes it. 67 changes restrict, 65 liberalize, 20 are mixed, and 56 are neutral or unclear.
+- **Acres and parcels** are today's City overlay polygon, matched to the overlay a bill created (24 of 46 creations matched). They are not the area at the time of the bill, and they are not measured for expansions, because the City layer has no dated copies and the maps attached to bills are not in the data. /MIN's figure includes the later expansion bills.
+- **Homes added or removed by overlay changes, and business use standards before and after** are not in these tables yet. They need the figures from Build Philly Now (see the BPN request in the project notes). Housing estimates, when added, will be aggregates derived from Title 14 and City parcel data.
 
 ### Overlays and businesses
 
