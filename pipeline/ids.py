@@ -7,7 +7,8 @@
 |--------------|------------------------------------------------------------------|
 | bill         | file_number (Legistar's own)                                     |
 | member       | member_id (ours, members/*.toml)                                 |
-| meeting      | meeting_id (Legistar's MeetingDetail ID)                         |
+| meeting      | meeting_key(): "<date>-<body>", e.g. 2026-12-02-finance; also    |
+|              | meeting_id, Legistar's MeetingDetail ID, where known (2026-10 on) |
 | action       | action_id(): "h" + Legistar's HistoryDetail ID, else "x" + hash  |
 | agenda item  | (meeting_id, file_number)                                        |
 | committee    | committee_id (taxonomy/committees.csv)                           |
@@ -73,6 +74,30 @@ def committee_ids(body: str) -> list[str]:
     if "child_separation" in ids:
         ids = [i for i in ids if i != "children_youth"]
     return ids
+
+
+COUNCIL_BODIES = {"CITY COUNCIL", "COUNCIL PRESIDENT"}
+
+
+def body_slug(body: str) -> str:
+    """The body part of a meeting key: "council" for a Council session, else
+    the committee ids joined with "-and-" (a joint hearing names each), else the
+    body name made URL-safe."""
+    if (body or "").strip().upper() in COUNCIL_BODIES:
+        return "council"
+    c = [i for i in committee_ids(body) if i not in ("council", "mayor", "council_president")]
+    if c:
+        return "-and-".join(c)
+    return re.sub(r"[^a-z0-9]+", "-", (body or "").lower()).strip("-") or "unknown"
+
+
+def meeting_key(date: str, body: str) -> str:
+    """Stable id for a meeting: its ISO date and body ("2026-12-02-finance",
+    "2026-12-04-council"). Legistar gives meeting ids only for meetings on its
+    calendar since 2026-10; this key works back to 2000 from bill histories
+    and hearing transcripts, and stays the same when a Legistar id is found.
+    Two meetings of one body on one day share a key."""
+    return f"{date}-{body_slug(body)}"
 
 
 def body_names() -> set[str]:

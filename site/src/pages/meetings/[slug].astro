@@ -1,0 +1,202 @@
+---
+// Two kinds of page under /meetings/: a year (/meetings/2026/), listing every session and committee meeting that
+// year, and one meeting (/meetings/2026-12-02-finance/): what happened to each bill there, and its agenda.
+// Meetings come from data/processed/meeting_index.csv (pipeline/meetings.py), which reaches back to 2000 through
+// bill histories and hearing transcripts; Legistar's own calendar only starts in 2026-10.
+import Layout from "../../layouts/Layout.astro";
+import Item from "../../components/AgendaRow.astro";
+import {
+  type MeetingRec, type Meeting, OUTPUT_GROUPS, getStore, meetingIndex, meetingName, memberName, outputGroup,
+  shortTitle, stepsAt, titleParts,
+} from "../../lib/data";
+
+export function getStaticPaths() {
+  const all = meetingIndex();
+  const years = [...new Set(all.map((m) => m.date.slice(0, 4)))];
+  const bySlug = new Map<string, MeetingRec[]>();
+  for (const m of all) { if (!bySlug.has(m.body_slug)) bySlug.set(m.body_slug, []); bySlug.get(m.body_slug)!.push(m); }
+  return [
+    ...years.map((y) => ({ params: { slug: y }, props: { year: y, years } })),
+    ...all.map((m) => {
+      const same = bySlug.get(m.body_slug)!, i = same.indexOf(m);
+      return { params: { slug: m.meeting_key }, props: { meeting: m, prev: same[i - 1], next: same[i + 1] } };
+    }),
+  ];
+}
+interface Props { year?: string; years?: string[]; meeting?: MeetingRec; prev?: MeetingRec; next?: MeetingRec }
+const { year, years, meeting, prev, next } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { meetings: calendar, billsByNumber } = getStore();
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+const color = Object.fromEntries(OUTPUT_GROUPS.map(([g, label, , c]) => [g, [label, c]]));
+const long = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+const short = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+const plural = (n: number, one: string, many = `${one}s`) => `${n.toLocaleString()} ${n === 1 ? one : many}`;
+const href = (m: MeetingRec) => `${base}/meetings/${m.meeting_key}/`;
+
+// One bill line, as on the Agendas page.
+function itemFor(fn: string, fallbackTitle = "", sponsor = "", result = "") {
+  const bill = billsByNumber.get(fn);
+  const g = bill ? outputGroup(bill) : null;
+  const [label, what] = titleParts(bill?.title ?? fallbackTitle);
+  const prime = bill?.sponsors?.find((s) => s.role === "prime")?.member_id;
+  return { fn, linked: !!bill, label, what: what || (label ? "" : shortTitle(bill?.title ?? fallbackTitle, 110)),
+    sponsor: prime ? memberName(prime) : sponsor.replace(/^Councilmembers? /, ""), group: g ? color[g] : null, result };
+}
+
+// What happened, grouped by step in the order a bill meets them.
+const HAPPENED: [string, string][] = [
+  ["introduced", "Introduced"], ["referred", "Sent to committee"], ["hearing_held", "Heard"],
+  ["reported", "Reported out of committee"], ["first_reading", "First reading"],
+  ["final_passage_calendar", "Placed on the final passage calendar"], ["passed", "Passed or adopted"],
+  ["veto_overridden", "Veto overridden"], ["failed", "Failed"], ["tabled", "Tabled"],
+  ["council_activity", "Recorded with no action named"], ["committee_activity", "Recorded with no action named"],
+];
+const steps = meeting ? stepsAt(meeting.meeting_key).filter((s) => s.source === "action") : [];
+const happened = HAPPENED.map(([stage, label]) => {
+  const fns = [...new Set(steps.filter((s) => s.stage === stage).map((s) => s.file_number))].sort();
+  // An amended copy ("260927-A") is listed under its original when both are here.
+  const shown = fns.filter((fn) => !(fn.includes("-") && fns.includes(fn.split("-")[0])));
+  return { stage, label, items: shown.map((fn) => itemFor(fn)) };
+}).filter((g) => g.items.length);
+
+// Its printed agenda, from Legistar's calendar (2026-10 on).
+const listed: Meeting[] = meeting ? calendar.filter((c) => meeting.legistar_meeting_ids.includes(c.meeting_id)) : [];
+const agendaSections = (() => {
+  const out = new Map<string, ReturnType<typeof itemFor>[]>();
+  for (const c of listed) for (const it of [...(c.items ?? [])].sort((a, b) => (a.seq ?? 0) - (b.seq ?? 0))) {
+    const s = it.section || "On the agenda";
+    if (!out.has(s)) out.set(s, []);
+    if (!out.get(s)!.some((x) => x.fn === it.file_number)) out.get(s)!.push(itemFor(it.file_number, it.title, it.sponsor, it.result));
+  }
+  return [...out];
+})();
+const legistar = listed.find((c) => c.status === "scheduled") ?? listed[0];
+const canceled = meeting?.legistar_status === "canceled" && !steps.length;
+const ahead = !!meeting && meeting.date >= today && !steps.length;
+const waiting = !!meeting && meeting.date < today && !steps.length && !canceled && meeting.sources.includes("legistar");
+
+// Year page.
+const ofYear = year ? meetingIndex().filter((m) => m.date.startsWith(year)) : [];
+const months = [...new Set(ofYear.map((m) => m.date.slice(0, 7)))].map((ym) => ({
+  name: new Date(`${ym}-15T12:00:00Z`).toLocaleDateString("en-US", { month: "long", timeZone: "UTC" }),
+  list: ofYear.filter((m) => m.date.startsWith(ym)),
+}));
+const nCouncil = ofYear.filter((m) => m.kind === "council").length;
+const SOURCE: Record<string, string> = { legistar: "Legistar's calendar", actions: "bill histories", agenda: "its agenda", transcript: "a hearing transcript" };
+
+const title = meeting ? `${meetingName(meeting)}, ${short(meeting.date)}` : `Meetings in ${year}`;
+const description = meeting
+  ? `${meetingName(meeting)} on ${long(meeting.date)}: ${steps.length ? `what happened to ${plural(meeting.n_bills, "bill")}` : "the agenda"}, from the Philadelphia City Council record.`
+  : `Every Philadelphia City Council session and committee meeting in ${year}, with what happened to each bill.`;
+---
+<Layout title={title} description={description}>
+  {meeting ? (
+    <>
+      <p class="crumbs small"><a href={`${base}/meetings/`}>Meetings</a> › <a href={`${base}/meetings/${meeting.date.slice(0, 4)}/`}>{meeting.date.slice(0, 4)}</a></p>
+      <h1>{meetingName(meeting)}{canceled && <span class="off">Canceled</span>}</h1>
+      <p class="when">{long(meeting.date)}{meeting.meeting_time && <> · {meeting.meeting_time}</>}</p>
+      <p class="small muted links">
+        {meeting.n_bills > 0 && <>{plural(meeting.n_bills, "bill")} acted on</>}
+        {meeting.n_agenda_items > 0 && <>{meeting.n_bills > 0 && " · "}{plural(meeting.n_agenda_items, "item")} on the agenda</>}
+        {legistar?.detail_url && <> · <a href={legistar.detail_url}>Legistar</a></>}
+        {legistar?.agenda_url && <> · <a href={legistar.agenda_url}>Agenda PDF</a></>}
+        {meeting.transcript_url && <> · <a href={meeting.transcript_url}>Transcript</a>{meeting.n_motions && Number(meeting.n_motions) > 0 && ` (${plural(Number(meeting.n_motions), "motion")})`}</>}
+      </p>
+
+      {ahead && <p class="note">This meeting hasn&rsquo;t happened yet. What&rsquo;s on its agenda is below; the City can add, hold or drop items up to the day.</p>}
+      {waiting && <p class="note">Legistar hasn&rsquo;t posted what happened at this meeting yet. It usually does within a few days.</p>}
+      {!steps.length && !meeting.n_agenda_items && meeting.transcript_url && <p class="note">The transcript records this hearing, but Legistar shows no bill actions on this date. It may have heard testimony only, or Legistar dated the actions another day.</p>}
+
+      {happened.length > 0 && (
+        <section>
+          <h2>What happened</h2>
+          {happened.map((g) => (
+            <div class="sec">
+              <h3>{g.label} <span class="muted">{g.items.length}</span></h3>
+              <ul class="items">{g.items.slice(0, 12).map((it) => <Item it={it} />)}</ul>
+              {g.items.length > 12 && <details><summary>{g.items.length - 12} more</summary><ul class="items">{g.items.slice(12).map((it) => <Item it={it} />)}</ul></details>}
+            </div>
+          ))}
+        </section>
+      )}
+
+      {agendaSections.length > 0 && (
+        <section>
+          <h2>{happened.length ? "The agenda" : "On the agenda"}</h2>
+          {agendaSections.map(([name, items]) => (
+            <div class="sec">
+              {(agendaSections.length > 1 || meeting.kind === "council") && <h3>{name} <span class="muted">{items.length}</span></h3>}
+              <ul class="items">{items.slice(0, 12).map((it) => <Item it={it} />)}</ul>
+              {items.length > 12 && <details><summary>{plural(items.length - 12, "more item")}</summary><ul class="items">{items.slice(12).map((it) => <Item it={it} />)}</ul></details>}
+            </div>
+          ))}
+        </section>
+      )}
+
+      <nav class="pn small">
+        {prev ? <a href={href(prev)}>← Previous: {short(prev.date)}</a> : <span></span>}
+        {next ? <a href={href(next)}>Next: {short(next.date)} →</a> : <span></span>}
+      </nav>
+      <p class="small muted">
+        Known from {meeting.sources.map((s) => SOURCE[s] ?? s).join(", ").replace(/, ([^,]*)$/, " and $1")}.
+        {meeting.date < "2026-10-01" && " Legistar's calendar of meetings and agendas only reaches back to October 2026; earlier meetings are pieced together from the actions on each bill and from committee hearing transcripts, so a meeting where nothing was recorded on any bill doesn't appear."}
+        {" "}Meeting id <code>{meeting.meeting_key}</code>.
+      </p>
+    </>
+  ) : (
+    <>
+      <p class="crumbs small"><a href={`${base}/meetings/`}>Meetings</a></p>
+      <h1>Meetings in {year}</h1>
+      <p class="lede">{plural(nCouncil, "Council session")} and {plural(ofYear.length - nCouncil, "committee meeting")}.</p>
+      <nav class="years small">{years!.slice().reverse().map((y) => y === year ? <b>{y}</b> : <a href={`${base}/meetings/${y}/`}>{y}</a>)}</nav>
+      {months.slice().reverse().map((mo) => (
+        <section class="month">
+          <h2>{mo.name}</h2>
+          <ul class="mlist">
+            {mo.list.slice().reverse().map((m) => (
+              <li class={m.kind === "council" ? "council" : undefined}>
+                <span class="d">{new Date(`${m.date}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" })}</span>
+                <a href={href(m)}>{meetingName(m)}</a>
+                <span class="n muted">{m.legistar_status === "canceled" && !m.n_steps ? "Canceled" : m.n_bills ? plural(m.n_bills, "bill") : m.n_agenda_items ? `${plural(m.n_agenda_items, "item")} on agenda` : m.transcript_url ? "Transcript" : ""}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </>
+  )}
+</Layout>
+
+<style>
+  .crumbs { margin: 0 0 .3rem; color: var(--muted); }
+  .when { font-family: var(--heading); font-weight: 600; font-size: 1.15rem; margin: 0 0 .3rem; }
+  .links { margin: 0 0 1rem; }
+  .note { background: #F6F3EF; border-left: 3px solid #8A2860; padding: .7rem 1rem; max-width: 46rem; }
+  .off { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; background: #D77A32; color: #fff; border-radius: 3px; padding: .1rem .4rem; margin-left: .6rem; vertical-align: .3em; }
+  section { margin: 1.4rem 0; }
+  section h2 { border-bottom: 3px solid #6A1A49; padding-bottom: .35rem; }
+  .sec h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: #8A2860; margin: 1rem 0 .3rem; }
+  .items { list-style: none; padding: 0; margin: 0; }
+  .items :global(li) { display: grid; grid-template-columns: .7rem 4.2rem minmax(0, 1fr) auto; gap: .2rem .6rem; align-items: baseline; padding: .28rem 0; font-size: .95rem; line-height: 1.35; }
+  .items :global(.fn) { font-variant-numeric: tabular-nums; font-size: .85rem; }
+  .items :global(.t b) { color: #8A2860; font-weight: 600; }
+  .items :global(.who) { font-size: .82rem; color: var(--muted); white-space: nowrap; }
+  .items :global(.res) { grid-column: 3 / -1; font-size: .78rem; color: var(--muted); }
+  .items :global(.dot) { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; background: #E6E1E4; }
+  details summary { cursor: pointer; color: var(--muted); font-size: .88rem; margin: .2rem 0 .3rem 1.3rem; }
+  .pn { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); padding-top: .8rem; margin-top: 2rem; }
+  .years { display: flex; flex-wrap: wrap; gap: .3rem .8rem; margin: .5rem 0 1rem; }
+  .month h2 { font-size: 1.1rem; margin-bottom: .3rem; }
+  .mlist { list-style: none; padding: 0; margin: 0; }
+  .mlist li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: .8rem; padding: .3rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .mlist li.council a { font-weight: 600; color: #6A1A49; }
+  .mlist .d { font-variant-numeric: tabular-nums; font-size: .88rem; color: var(--muted); }
+  .mlist .n { font-size: .85rem; white-space: nowrap; }
+  @media (max-width: 760px) {
+    .items :global(li) { grid-template-columns: .7rem 4rem minmax(0, 1fr); }
+    .items :global(.who) { grid-column: 3; white-space: normal; }
+    .mlist li { grid-template-columns: 5.5rem minmax(0, 1fr); }
+    .mlist .n { grid-column: 2; }
+  }
+</style>

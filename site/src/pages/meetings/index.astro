@@ -1,0 +1,55 @@
+---
+// Every Council session and committee meeting back to 2000: the most recent ones, then a page per year.
+import Layout from "../../layouts/Layout.astro";
+import { meetingIndex, meetingName } from "../../lib/data";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const all = meetingIndex();
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+const recent = all.filter((m) => m.date < today && !(m.legistar_status === "canceled" && !m.n_steps)).slice(-30).reverse();
+const years = [...new Set(all.map((m) => m.date.slice(0, 4)))].reverse().map((y) => {
+  const of = all.filter((m) => m.date.startsWith(y));
+  return { y, council: of.filter((m) => m.kind === "council").length, committee: of.filter((m) => m.kind === "committee").length };
+});
+const day = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+const plural = (n: number, one: string, many = `${one}s`) => `${n.toLocaleString()} ${n === 1 ? one : many}`;
+---
+<Layout title="Meetings" description="Every Philadelphia City Council session and committee meeting since 2000, and what happened to each bill at it.">
+  <h1>Meetings</h1>
+  <p class="lede">Every Council session and committee meeting since 2000 ({plural(all.length, "meeting")}), and what happened to each bill at it. For what&rsquo;s on the calendar next, see <a href={`${base}/agendas/`}>Agendas</a>.</p>
+
+  <h2>Most recent</h2>
+  <ul class="mlist">
+    {recent.map((m) => (
+      <li class={m.kind === "council" ? "council" : undefined}>
+        <span class="d">{day(m.date)}</span>
+        <a href={`${base}/meetings/${m.meeting_key}/`}>{meetingName(m)}</a>
+        <span class="n muted">{m.n_bills ? plural(m.n_bills, "bill") : m.n_agenda_items ? `${plural(m.n_agenda_items, "item")} on agenda` : ""}</span>
+      </li>
+    ))}
+  </ul>
+
+  <h2>By year</h2>
+  <ul class="ylist">
+    {years.map(({ y, council, committee }) => (
+      <li><a href={`${base}/meetings/${y}/`}>{y}</a> <span class="small muted">{plural(council, "session")}, {plural(committee, "committee meeting")}</span></li>
+    ))}
+  </ul>
+  <p class="small muted">Legistar&rsquo;s calendar only reaches back to October 2026. Earlier meetings are pieced together from the actions recorded on each bill and from committee hearing transcripts, so a meeting where nothing was recorded on any bill isn&rsquo;t listed.</p>
+</Layout>
+
+<style>
+  .lede { max-width: 46rem; }
+  h2 { border-bottom: 3px solid #6A1A49; padding-bottom: .35rem; margin-top: 1.6rem; }
+  .mlist { list-style: none; padding: 0; margin: 0; }
+  .mlist li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: .8rem; padding: .3rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .mlist li.council a { font-weight: 600; color: #6A1A49; }
+  .mlist .d { font-variant-numeric: tabular-nums; font-size: .88rem; color: var(--muted); }
+  .mlist .n { font-size: .85rem; white-space: nowrap; }
+  .ylist { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .4rem 1.5rem; }
+  .ylist a { font-weight: 600; font-variant-numeric: tabular-nums; }
+  @media (max-width: 760px) {
+    .mlist li { grid-template-columns: 6.5rem minmax(0, 1fr); }
+    .mlist .n { grid-column: 2; }
+  }
+</style>

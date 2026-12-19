@@ -212,7 +212,32 @@ step that moved a bill. `action_id` is `h` + Legistar's HistoryDetail ID, or
 `x` + a hash where Legistar gave the row no link (`pipeline/ids.py`); a bill
 and its amended copy share action ids. `meeting_id` is set for agenda rows.
 `source` is `action` or `agenda`. `committee_activity` / `council_activity`
-mark rows Legistar left without an action name.
+mark rows Legistar left without an action name. `meeting_key` names the session
+or committee meeting the step was taken at (see `meeting_index.csv`); it is
+blank for steps not taken at a meeting: hearing notices, withdrawals, filing,
+the Mayor's actions, and the Council President's referrals between sessions.
+
+## `meeting_index.csv` — every session and committee meeting, back to 2000
+
+**Key:** `meeting_key`, `<date>-<body>`: `2026-12-03-council`,
+`2026-12-02-finance`, `2001-05-10-public_safety-and-streets` for a joint hearing
+(committee ids from `taxonomy/committees.csv`, joined by `-and-`). Legistar's
+calendar (`meetings.csv`) only goes back to 2026-10, so older meetings come
+from what happened at them: steps in `bill_stage_events.csv` and hearing
+transcripts in `committee_hearings.csv`. Built by `pipeline/meetings.py`.
+
+| Column | Meaning |
+|---|---|
+| `date`, `body`, `body_slug`, `committee_ids`, `kind` | when, the body name it was most often recorded under, and `council` or `committee` |
+| `legistar_meeting_ids`, `legistar_status`, `meeting_time` | from Legistar's calendar, where listed (`;`-separated if it listed two) |
+| `n_bills`, `n_steps` | file numbers acted on (an `-A` copy counts with its original) and stage steps recorded |
+| `n_agenda_items` | file numbers on its printed agenda |
+| `transcript_key`, `transcript_url`, `n_motions` | the committee hearing transcript and motions parsed from it |
+| `sources` | where it is known from: `legistar`, `actions`, `agenda`, `transcript` |
+
+Two meetings of one body on one day share a key. About 40 Council dates have
+only one or two bills recorded; some are real (the 2020 inaugural session),
+others may be actions Legistar dated off a session day.
 
 ## `member_terms.csv` — who held which seat, when
 
