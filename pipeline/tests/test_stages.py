@@ -22,7 +22,7 @@ def act(action, date, body="CITY COUNCIL", seq=0, fn="260001", kind="Bill", url=
 
 
 def run(bill, rows, agenda=()):
-    steps = S.order(S.dedupe(S.action_steps(rows, AMAP) + S.agenda_steps(list(agenda))))
+    steps = S.order(S.heard_on_agenda(S.dedupe(S.action_steps(rows, AMAP) + S.agenda_steps(list(agenda)))))
     return S.summarize(bill, steps)
 
 
@@ -122,6 +122,27 @@ class Stages(unittest.TestCase):
         self.assertEqual(got["stage"], "referred")
         self.assertEqual((got["on_agenda_date"], got["on_agenda_meeting_id"]), ("2026-12-15", "1457596"))
         self.assertEqual(got["committee_ids"], "finance")
+
+    def test_stale_status_does_not_pull_a_bill_back(self):
+        rows = [act("Introduced and Referred", "10/29/2026"),
+                act("REPORTED FAVORABLY, RULE SUSPENSION REQUESTED", "12/2/2026", "Committee on Finance"),
+                act("READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR", "12/3/2026")]
+        agenda = [{"meeting_id": "1", "body": "Committee on Finance", "meeting_date": "2026-12-02",
+                   "section": "Items for Discussion", "file_number": "260001"}]
+        got = run({"file_number": "260001", "type": "Bill", "status": "REPORTED FAVORABLY, SUSPENSION"}, rows, agenda)
+        self.assertEqual((got["stage"], got["stage_date"]), ("final_passage_calendar", "2026-12-03"))
+        self.assertIn("hearing_held", got["reached"].split(";"))
+        self.assertEqual(got["skipped"], "")
+
+    def test_referral_implied_by_hearing_and_calendar_never_skipped(self):
+        rows = [act("Introduced", "2/16/2023"),
+                act("HEARING HELD", "3/20/2023", "Committee on Transportation and Public Utilities"),
+                act("REPORTED FAVORABLY", "3/20/2023", "Committee on Transportation and Public Utilities"),
+                act("READ", "3/23/2023"),
+                act("PASSED", "3/30/2023", result="Pass"),
+                act("SIGNED", "4/12/2023", "MAYOR")]
+        got = run({"file_number": "260001", "type": "Bill", "status": "ENACTED"}, rows)
+        self.assertEqual(got["skipped"], "")
 
 
 if __name__ == "__main__":
