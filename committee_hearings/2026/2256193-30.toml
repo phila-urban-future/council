@@ -1,0 +1,10 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "COMMITTEE_OF_THE_WHOLE_112026.pdf"
+hearing_date = "2026-11-20"
+listed_date = "2026-11-20"
+members_present = ["ahmad", "bass", "brooks", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_rourke", "phillips", "young"]
+transcript_key = "2256193-30"
+transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2256193?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_112026.pdf"

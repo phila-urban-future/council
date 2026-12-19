@@ -1,0 +1,10 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "COMMITTEE_ON_APPROPRIATIONS_120126.pdf"
+hearing_date = "2026-12-01"
+listed_date = "2026-12-01"
+members_present = ["gauthier", "gilmore_richardson", "lozada", "thomas"]
+transcript_key = "8043932-30"
+transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8043932?docType=30&FileName=COMMITTEE_ON_APPROPRIATIONS_120126.pdf"
