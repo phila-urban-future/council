@@ -295,7 +295,9 @@ export function zoningChanges(fn: string): ZoningChanges | undefined {
   return zchCache.get(fn);
 }
 export const OVERLAY_KIND: Record<string, string> = {
-  creates_overlay: "Creates", amends_overlay_rules: "Amends the rules of", repeals: "Repeals",
+  creates_overlay: "Creates", amends_overlay_rules: "Amends the rules of",
+  // The one bill of this kind (130274) repealed the /CDO section and replaced it with new rules.
+  repeals: "Repeals and replaces the rules of",
 };
 
 export const fmtAcres = (a: number) => (a < 0.1 ? "under 0.1 acre" : `${a < 10 ? a.toFixed(1) : Math.round(a).toLocaleString()} acre${a.toFixed(1) === "1.0" ? "" : "s"}`);
