@@ -83,6 +83,14 @@ env:
   # environment; it's a run that can never legitimately reconstruct the
   # published corpus and would be permanently blocked from committing.
   FULL_YEARS: "2026 2025 2024 2023 2022 2021 2020 2019"
+  # The time budget, in minutes from the job's start (see timeout-minutes below). The detail stage starts no
+  # fetch after DETAILS_MINUTES, roll calls and bill text none after FETCH_MINUTES; what each fetched is already
+  # written, and the next run picks up the rest (collect/README.md, "Partial runs"). The rest, up to
+  # timeout-minutes, is kept to build, check, publish (about 10 minutes a try in publish.sh) and archive.
+  DETAILS_MINUTES: "200"
+  FETCH_MINUTES: "235"
+  # The detail stage saves a checkpoint of the raw scrape to this run's release this often.
+  CHECKPOINT_MINUTES: "40"
 
 jobs:
   harvest:
@@ -90,11 +98,28 @@ jobs:
     # chromium there ("does not support chromium on ubuntu26.04-x64") and every weekly run from
     # 2026-10-05 failed before harvesting. Move this only together with a Playwright that supports it.
     runs-on: ubuntu-24.04
-    # Widened from 90: the default scope is now the full 8-year history
-    # (2019-2026), not a 3-year window, so grid search alone is ~32 searches
-    # instead of ~12.
-    timeout-minutes: 180
+    # Widened from 180 (2026-12-21): run 50870734120 fetched all 8,203 detail
+    # pages from nothing at about 0.8 a second (164 minutes), was cancelled at
+    # 180 minutes in the bill-text stage, and saved nothing. The detail stage
+    # now refetches only what may have moved plus a rotation (refetch_plan.py),
+    # about 40 minutes, and every fetch stage stops at the deadlines above. 300
+    # leaves a full refetch from nothing (a parser bump) room to finish in one
+    # run, keeps an hour under GitHub's 360 for a step that hangs, and ends a
+    # Monday run long before Tuesday's daily refresh, which shares the
+    # legistar-record concurrency group.
+    timeout-minutes: 300
     steps:
+      - name: Start the clock
+        # The fetch deadlines are counted from here, and the run's release tag is fixed here so a run that
+        # crosses midnight UTC keeps one release.
+        run: |
+          now=$(date +%s)
+          {
+            echo "JOB_START=$now"
+            echo "RUN_STARTED_AT=$(date -u -d "@$now" +%Y-%m-%dT%H:%M:%SZ)"
+            echo "RUN_TAG=harvest-$(date -u -d "@$now" +%Y-%m-%d)-${GITHUB_RUN_ID}"
+          } >> "$GITHUB_ENV"
+
       - name: Token that may push to main (the publish bot, this repository only)
         id: app
         uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547  # v1
@@ -133,6 +158,7 @@ jobs:
         # not the primary defense.
         env:
           YEARS_INPUT: ${{ github.event.inputs.years }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
         run: |
           YEARS="${YEARS_INPUT:-$FULL_YEARS}"
           if ! [[ "$YEARS" =~ ^[0-9]{4}([[:space:]]+[0-9]{4})*$ ]]; then
@@ -140,6 +166,11 @@ jobs:
             exit 1
           fi
           echo "YEARS=$YEARS" >> "$GITHUB_ENV"
+          # Save the raw scrape to a harvest-* release (checkpoints and the end of the run): never for a
+          # scoped run or a hand-started dry run, since the daily refresh restores the newest one.
+          if [ "$YEARS" = "$FULL_YEARS" ] && [ -z "$DRY_RUN" ]; then
+            echo "ARCHIVE=1" >> "$GITHUB_ENV"
+          fi
           if [ "$YEARS" != "$FULL_YEARS" ]; then
             echo "SCOPED_RUN=1" >> "$GITHUB_ENV"
             echo "::warning::Scoped run (years='$YEARS', full scope is '$FULL_YEARS') — this run will execute normally but will NOT commit its output, because a scoped run's data/processed/*.csv is a strict subset of the published contract and committing it would delete every row outside that scope, exactly as happened on 2026-09-19."
@@ -148,28 +179,52 @@ jobs:
       # Stage 1 no longer searches. Since about 2026-12-07 Legistar's firewall refuses the headless
       # browser harvest_grid.py drives (403 "Access Denied"), while plain requests with our User-Agent
       # still load every page. So the list of items starts from the last weekly scrape's grid and
-      # adds what was introduced at Council sessions since (harvest_sessions.py). Every detail page
-      # is still fetched fresh below, and each item's status is taken from it (Stage 2b), so the
-      # weekly run still rebuilds everything but the list of file numbers from Legistar itself.
-      - name: Stage 1a — restore the last weekly grid
+      # adds what was introduced at Council sessions since (harvest_sessions.py).
+      #
+      # The detail records and roll calls are restored too (until 2026-12-21 only the grid was, so
+      # every one of ~8,200 detail pages was fetched again each week). Stage 2 fetches again what
+      # may have moved and a rotation of the oldest, and each item's status is taken from its
+      # newest record (Stage 2b).
+      - name: Stage 1a — restore the last weekly scrape
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          tag=$(gh release list --limit 20 --json tagName,createdAt \
-                  --jq '[.[] | select(.tagName | startswith("harvest-"))] | sort_by(.createdAt) | last | .tagName')
-          [ -n "$tag" ] || { echo "::error::no harvest-* release to restore"; exit 1; }
-          echo "restoring the grid from $tag"
-          gh release download "$tag" --pattern 'raw-scrape-*.tar.gz' --dir "$RUNNER_TEMP/scrape"
-          tar xzf "$RUNNER_TEMP"/scrape/raw-scrape-*.tar.gz grid
+          scripts/restore_scrape.sh grid details.jsonl rollcalls.jsonl
           ls grid | wc -l
+          wc -l details.jsonl rollcalls.jsonl
 
       - name: Stage 1b — new items from recent Council sessions
         run: python collect/harvest_sessions.py discover
 
-      - name: Stage 2 — bill detail pages
-        # Two workers, and every request to Legistar waits its turn at 2 a second (collect/polite.py):
-        # about 80 minutes for the ~9,700 detail and roll-call pages, where it was 16 a second.
-        run: python collect/harvest_details.py 2
+      - name: Stage 1c — plan which detail pages to fetch again
+        # Errors, items on agendas since the restored scrape, items published as changed since it,
+        # live items, then the 1,500 fetched longest ago (collect/refetch_plan.py). Requests nothing.
+        run: python collect/refetch_plan.py --since-tag "$RESTORED_TAG"
+
+      - name: Stage 2 — bill detail pages (new, then planned)
+        # Two workers, and every request to Legistar waits its turn at 2 a second (collect/polite.py);
+        # in practice about 0.8 a second. New items and the plan: about 1,800 pages, 40 minutes.
+        #
+        # In passes of CHECKPOINT_MINUTES: harvest_details.py stops at the end of a pass with exit
+        # 75, the scrape so far is saved to this run's release, and the next pass resumes. It stops
+        # for good at DETAILS_MINUTES; what is left is reported by the summary step and fetched
+        # next week. Exit 75 is not a failure here.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          end=$((JOB_START + DETAILS_MINUTES * 60))
+          while :; do
+            pass_end=$(( $(date +%s) + CHECKPOINT_MINUTES * 60 ))
+            [ "$pass_end" -lt "$end" ] || pass_end=$end
+            rc=0
+            HARVEST_UNTIL=$pass_end python collect/harvest_details.py 2 --refetch refetch.json || rc=$?
+            [ "$rc" -eq 75 ] && [ "$(date +%s)" -lt "$end" ] || break
+            if [ "$ARCHIVE" = 1 ]; then
+              scripts/archive_scrape.sh "$RUN_TAG" "Weekly harvest run ${GITHUB_RUN_ID}: in progress, checkpoint of $(date -u +%H:%MZ)." \
+                || echo "::warning::checkpoint upload failed; the run goes on"
+            fi
+          done
+          [ "$rc" -eq 0 ] || [ "$rc" -eq 75 ] || exit "$rc"
 
       - name: Stage 2b — statuses from the detail pages
         run: python collect/harvest_sessions.py sync-status
@@ -178,7 +233,11 @@ jobs:
         run: python pipeline/analyze.py $YEARS
 
       - name: Stage 4 — roll calls
-        run: python collect/rollcalls.py
+        # Only roll calls the restored cache lacks (or that failed before). Stops at FETCH_MINUTES (exit 75).
+        run: |
+          rc=0
+          HARVEST_UNTIL=$((JOB_START + FETCH_MINUTES * 60)) python collect/rollcalls.py || rc=$?
+          [ "$rc" -eq 0 ] || [ "$rc" -eq 75 ] || exit "$rc"
 
       - name: Stage 5 — pending zoning-remap snapshot
         run: python collect/remap_pending.py
@@ -197,9 +256,14 @@ jobs:
         # block the commit of the roll-call, sponsor and status data, so the step
         # may fail (it still shows red) and the commit step runs regardless.
         # Scoped test runs never commit, so they skip it.
+        # Stops at FETCH_MINUTES (exit 75, not a failure); each file is written whole as it is
+        # fetched, and what is left is fetched next run.
         if: env.SCOPED_RUN != '1'
         continue-on-error: true
-        run: python collect/harvest_text.py
+        run: |
+          rc=0
+          HARVEST_UNTIL=$((JOB_START + FETCH_MINUTES * 60)) python collect/harvest_text.py || rc=$?
+          [ "$rc" -eq 0 ] || [ "$rc" -eq 75 ] || exit "$rc"
 
       - name: Verify no genuine history regressed (fails the run, blocks the commit)
         env:
@@ -222,9 +286,12 @@ jobs:
 
       - name: Fresh publish-bot token for the push
         # The token minted at the start lasts one hour, and since the harvest
-        # slowed to 2 requests a second (2026-12) the run takes about two, so
-        # by now that token has expired: a test run on 2026-12-16 failed here
-        # with "could not read Username". Mint a new one and hand it to git.
+        # slowed to 2 requests a second (2026-12) the run takes longer than
+        # that, so by now that token has expired: a test run on 2026-12-16
+        # failed here with "could not read Username". Mint a new one and hand
+        # it to git. Keep this step right before the commit step: the push is
+        # the only thing that uses it. The checkpoints and the release use the
+        # job's own token, which lasts as long as the job.
         if: env.SCOPED_RUN != '1'
         id: app_push
         uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547  # v1
@@ -245,7 +312,7 @@ jobs:
         # The structural fix, not just a downstream check: a scoped test
         # dispatch cannot reach this step at all, regardless of what
         # verify_history.py would or wouldn't have caught. Do not weaken
-        # this to "warn and continue" — the whole point is that a partial
+        # this to "warn and continue" — the whole point is that a scoped
         # run has no path to `git push`.
         # The hourly agenda watch (watch.yml) pushes during this run, and both
         # change data/processed/events.csv. publish.sh commits on top of the
@@ -267,17 +334,24 @@ jobs:
         # thrown away after the run, and Legistar may not always be
         # scrapeable; a release asset is kept indefinitely (unlike an Actions
         # artifact, 90 days at most), so any week can be re-parsed later.
-        # A hand-started dry run must not leave a harvest-* release: the daily refresh restores the latest one.
-        if: env.SCOPED_RUN != '1' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
+        #
+        # Runs whether or not the run published (always()): the raw scrape is
+        # whole even when a stage stopped early or a check failed (see
+        # scripts/archive_scrape.sh), so the fetching is never lost and the
+        # next run, and the daily refresh, continue from it. The derived CSVs
+        # are pushed only by the commit step above, after its checks.
+        # A scoped run or a hand-started dry run must not leave a harvest-*
+        # release (ARCHIVE is unset): the daily refresh restores the latest one.
+        if: always() && env.ARCHIVE == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          day=$(date -u +%Y-%m-%d)
-          tag="harvest-${day}-${GITHUB_RUN_ID}"
-          tar czf "raw-scrape-${day}.tar.gz" grid details.jsonl items.json \
-                  rollcalls.jsonl philacouncil.sqlite
-          ls -la "raw-scrape-${day}.tar.gz"
-          gh release create "$tag" "raw-scrape-${day}.tar.gz" \
-            --target "$(git rev-parse HEAD)" \
-            --title "Raw Legistar scrape ${day}" \
-            --notes "Weekly harvest run ${GITHUB_RUN_ID}: search grid, detail-page fields, roll calls and the built philacouncil.sqlite. Published CSVs are in data/processed/ at this commit."
+          scripts/archive_scrape.sh "$RUN_TAG" "Weekly harvest run ${GITHUB_RUN_ID}: search grid, detail-page fields, roll calls and the built philacouncil.sqlite. $(python scripts/harvest_summary.py --since "$RUN_STARTED_AT" --line) Published CSVs are in data/processed/ at the run's 'Weekly Legistar harvest refresh' commit, if it published."
+
+      - name: Summary, and whether a stopped run needs a person
+        # A run that stopped at a deadline saves and publishes what it has
+        # and stays green when only background work (the rotation, bill
+        # text) is left; it ends red when new, live, changed or agenda items,
+        # or roll calls, are left, so the failed-run watcher reports it.
+        if: always()
+        run: python scripts/harvest_summary.py --since "$RUN_STARTED_AT"
