@@ -11,6 +11,7 @@ ROOT = os.path.dirname(PIPELINE)
 sys.path.insert(0, PIPELINE)
 import events as E  # noqa: E402
 import ids  # noqa: E402
+import meetings as M  # noqa: E402
 import stages as S  # noqa: E402
 
 AMAP = E.load_map(os.path.join(ROOT, E.ACTION_MAP))
@@ -24,6 +25,47 @@ def act(action, date, body="CITY COUNCIL", seq=0, fn="260001", kind="Bill", url=
 def run(bill, rows, agenda=()):
     steps = S.order(S.heard_on_agenda(S.dedupe(S.action_steps(rows, AMAP) + S.agenda_steps(list(agenda)))))
     return S.summarize(bill, steps)
+
+
+def keyed(rows, agenda=()):
+    return S.with_meeting_keys(S.dedupe(S.action_steps(rows, AMAP) + S.agenda_steps(list(agenda))))
+
+
+class Meetings(unittest.TestCase):
+    def test_meeting_key(self):
+        self.assertEqual(ids.meeting_key("2026-12-03", "CITY COUNCIL"), "2026-12-03-council")
+        self.assertEqual(ids.meeting_key("2026-12-02", "Committee on Finance"), "2026-12-02-finance")
+        self.assertEqual(ids.meeting_key("2001-05-10", "Joint Committees on Public Safety and Streets & Services"),
+                         "2001-05-10-public_safety-and-streets")
+
+    def test_only_steps_taken_at_a_meeting_get_a_key(self):
+        steps = keyed([act("HEARING NOTICES SENT", "11/25/2026", "Committee on Finance"),
+                       act("HEARING HELD", "12/02/2026", "Committee on Finance", seq=1),
+                       act("Referred", "10/13/2026", "COUNCIL PRESIDENT", seq=2),
+                       act("SIGNED", "12/12/2026", "MAYOR", seq=3)])
+        got = {s["stage"]: s["meeting_key"] for s in steps}
+        self.assertEqual(got, {"hearing_noticed": "", "hearing_held": "2026-12-02-finance",
+                               "referred": "", "signed": ""})
+
+    def test_index_joins_actions_agenda_legistar_and_transcripts(self):
+        steps = keyed([act("HEARING HELD", "12/02/2026", "Committee on Finance"),
+                       act("REPORTED FAVORABLY, RULE SUSPENSION REQUESTED", "12/02/2026", "Committee on Finance",
+                           seq=1, fn="260001-A")],
+                      [{"meeting_id": "99", "body": "Committee on Finance", "meeting_date": "2026-12-02",
+                        "file_number": "260001", "section": ""}])
+        legistar = [{"meeting_id": "99", "body": "Committee on Finance", "meeting_date": "2026-12-02",
+                     "status": "scheduled", "meeting_time": "10:00 AM"},
+                    {"meeting_id": "98", "body": "Committee on Rules", "meeting_date": "2026-12-20",
+                     "status": "canceled", "meeting_time": ""}]
+        hearings = [{"committee": "Committee on Finance", "hearing_date": "2026-12-02",
+                     "transcript_key": "1-30", "url": "https://t/1", "n_motions": "2"}]
+        rows = {r["meeting_key"]: r for r in M.build(steps, legistar, hearings)}
+        fin = rows["2026-12-02-finance"]
+        self.assertEqual((fin["n_bills"], fin["n_steps"], fin["n_agenda_items"]), (1, 2, 1))
+        self.assertEqual((fin["legistar_meeting_ids"], fin["transcript_key"], fin["n_motions"]), ("99", "1-30", 2))
+        self.assertEqual(fin["sources"], "legistar;actions;agenda;transcript")
+        self.assertEqual((rows["2026-12-20-rules"]["legistar_status"], rows["2026-12-20-rules"]["n_bills"]),
+                         ("canceled", 0))
 
 
 class CommitteeIds(unittest.TestCase):

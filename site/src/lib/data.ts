@@ -408,17 +408,66 @@ export function stageOf(fn: string): BillStage | undefined {
   }]));
   return stageCache.get(fn);
 }
+/** One row of bill_stage_events.csv. */
+export interface StageStep { file_number: string; stage: string; date: string; body: string; detail: string; source: string; meeting_key: string }
+let stepsByMeeting: Map<string, StageStep[]> | null = null;
+let meetingOfAction: Map<string, string> | null = null;
+function loadSteps() {
+  if (stageDates) return;
+  stageDates = new Map(); stepsByMeeting = new Map(); meetingOfAction = new Map();
+  for (const r of readCsv(path.join(DATA_DIR, "data", "processed", "bill_stage_events.csv"))) {
+    let m = stageDates.get(r.file_number);
+    if (!m) stageDates.set(r.file_number, (m = new Map()));
+    if (!m.has(r.stage) || r.date < m.get(r.stage)!) m.set(r.stage, r.date);
+    if (!r.meeting_key) continue;
+    const step = r as unknown as StageStep;
+    let list = stepsByMeeting.get(r.meeting_key);
+    if (!list) stepsByMeeting.set(r.meeting_key, (list = []));
+    list.push(step);
+    meetingOfAction.set(`${r.file_number}|${r.date}|${r.body}`, r.meeting_key);
+  }
+}
 /** First date the bill reached each stage. */
 export function stageDatesOf(fn: string): Map<string, string> {
-  if (!stageDates) {
-    stageDates = new Map();
-    for (const r of readCsv(path.join(DATA_DIR, "data", "processed", "bill_stage_events.csv"))) {
-      let m = stageDates.get(r.file_number);
-      if (!m) stageDates.set(r.file_number, (m = new Map()));
-      if (!m.has(r.stage) || r.date < m.get(r.stage)!) m.set(r.stage, r.date);
-    }
-  }
-  return stageDates.get(fn) ?? new Map();
+  loadSteps();
+  return stageDates!.get(fn) ?? new Map();
+}
+/** Every bill step recorded at one meeting. */
+export function stepsAt(key: string): StageStep[] { loadSteps(); return stepsByMeeting!.get(key) ?? []; }
+/** The meeting a bill's action (date, Legistar body) was taken at, if it was taken at one. */
+export function meetingOf(fn: string, date: string | undefined, body: string | undefined): string | undefined {
+  loadSteps();
+  return date ? meetingOfAction!.get(`${fn}|${date}|${body}`) : undefined;
+}
+
+/** data/processed/meeting_index.csv: every Council session and committee meeting back to 2000. */
+export interface MeetingRec {
+  meeting_key: string; date: string; body: string; body_slug: string; committee_ids: string[]; kind: "council" | "committee";
+  legistar_meeting_ids: string[]; legistar_status: string; meeting_time: string; n_bills: number; n_steps: number;
+  n_agenda_items: number; transcript_key: string; transcript_url: string; n_motions: string; sources: string[];
+}
+let meetingCache: MeetingRec[] | null = null;
+export function meetingIndex(): MeetingRec[] {
+  meetingCache ??= readCsv(path.join(DATA_DIR, "data", "processed", "meeting_index.csv")).map((r) => ({
+    ...(r as unknown as MeetingRec), committee_ids: split(r.committee_ids), legistar_meeting_ids: split(r.legistar_meeting_ids),
+    n_bills: Number(r.n_bills || 0), n_steps: Number(r.n_steps || 0), n_agenda_items: Number(r.n_agenda_items || 0), sources: split(r.sources),
+  })).sort((a, b) => a.date.localeCompare(b.date) || a.meeting_key.localeCompare(b.meeting_key));
+  return meetingCache;
+}
+/** "City Council session", "Finance", "Public Safety and Streets and Services (joint)". */
+export function meetingName(m: MeetingRec): string {
+  if (m.kind === "council") return "City Council session";
+  if (!m.committee_ids.length) return bodyLabel(m.body);
+  if (m.committee_ids.length === 1) return committeeFullName(m.committee_ids[0]);
+  const names = m.committee_ids.map(committeeName);
+  return `Joint hearing: ${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
+}
+
+let committeeFull: Map<string, string> | null = null;
+/** taxonomy/committees.csv: committee_id -> its name ("Committee on Finance"). */
+export function committeeFullName(id: string): string {
+  committeeFull ??= new Map(readCsv(path.join(DATA_DIR, "taxonomy", "committees.csv")).map((r) => [r.committee_id, r.name]));
+  return committeeFull.get(id) ?? id;
 }
 /** taxonomy/committees.csv: committee_id -> short name ("Rules", "Streets and Services"). */
 export function committeeName(id: string): string {

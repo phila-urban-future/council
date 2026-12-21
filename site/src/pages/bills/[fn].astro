@@ -4,7 +4,7 @@ import Chamber from "../../components/Chamber.astro";
 import StageTracker from "../../components/StageTracker.astro";
 import {
   type Bill, EMPTY_VOTE, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
-  bodyLabel, fmtAcres, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap,
+  bodyLabel, fmtAcres, meetingOf, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -118,7 +118,9 @@ const description = [
   <ol class="timeline">
     {actions.map((a) => (
       <li>
-        <span class="timeline__date">{fmtDate(a.date)}</span>
+        {(() => { const k = meetingOf(bill.file_number, a.date, a.body); return k
+          ? <a class="timeline__date" href={`${base}/meetings/${k}/`} title="What else happened at this meeting">{fmtDate(a.date)}</a>
+          : <span class="timeline__date">{fmtDate(a.date)}</span>; })()}
         <span><b>{bodyLabel(a.body)}</b>{a.action ? <> · {statusLabel(a.action)}</> : <span class="muted"> · committee meeting</span>}
         {a.tally && <b> {a.tally}</b>}{a.result && <span class="muted"> ({a.result})</span>}</span>
       </li>
