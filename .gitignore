@@ -12,6 +12,8 @@ __pycache__/
 /philacouncil.sqlite.gz
 /philacouncil.sqlite-shm
 /philacouncil.sqlite-wal
+/refetch.json
+/harvest_status/
 /tr_cache/
 /remap_cache/
 /plans/
