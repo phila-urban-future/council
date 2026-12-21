@@ -4710,30 +4710,30 @@ meeting_key,date,body,body_slug,committee_ids,kind,legistar_meeting_ids,legistar
 2026-10-29-council,2026-10-29,CITY COUNCIL,council,,council,1454939,scheduled,10:00 AM,53,125,66,,,,legistar;actions;agenda
 2026-11-06-streets,2026-11-06,Committee on Streets and Services,streets,streets,committee,1457597,scheduled,10:00 AM,1,1,1,1586551-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/1586551?docType=30&FileName=COMMITTEE_ON_STREETS_AND_SERVICES_110626.pdf,0,legistar;actions;agenda;transcript
 2026-11-09-housing,2026-11-09,"Committee on Housing, Neighborhood Development and The Homeless",housing,housing,committee,1460923;1461435,scheduled,1:00 PM,1,1,1,,,,legistar;actions;agenda
-2026-11-09-streets,2026-11-09,Committee on Streets and Services,streets,streets,committee,1461245,scheduled,2:00 PM,9,9,9,,,,legistar;actions;agenda
+2026-11-09-streets,2026-11-09,Committee on Streets and Services,streets,streets,committee,1461245,scheduled,2:00 PM,9,9,9,7388446-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/7388446?docType=30&FileName=COMMITTEE_ON_STREETS_AND_SERVICES_110926.pdf,2,legistar;actions;agenda;transcript
 2026-11-10-whole,2026-11-10,Committee of the Whole,whole,whole,committee,1461246,scheduled,9:00 AM,2,2,2,,,,legistar;actions;agenda
 2026-11-12-council,2026-11-12,CITY COUNCIL,council,,council,1457593,scheduled,10:00 AM,72,154,98,,,,legistar;actions;agenda
 2026-11-13-public_safety-and-transportation,2026-11-13,Joint Committees on Transportation and Public Utilities & Public Safety,public_safety-and-transportation,public_safety;transportation,committee,1461294,scheduled,10:00 AM,1,1,1,,,,legistar;actions;agenda
 2026-11-13-transportation,2026-11-13,Committee on Transportation and Public Utilities,transportation,transportation,committee,1460699;1461247,scheduled,10:00 AM,0,0,2,,,,legistar;agenda
 2026-11-16-legislative_oversight,2026-11-16,Committee on Legislative Oversight,legislative_oversight,legislative_oversight,committee,1460301,scheduled,10:00 AM,1,1,1,,,,legistar;actions;agenda
-2026-11-16-public_health,2026-11-16,Committee on Public Health and Human Services,public_health,public_health,committee,1460401,scheduled,2:00 PM,1,1,1,,,,legistar;actions;agenda
+2026-11-16-public_health,2026-11-16,Committee on Public Health and Human Services,public_health,public_health,committee,1460401,scheduled,2:00 PM,1,1,1,4504018-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/4504018?docType=30&FileName=COMMITTEE_ON_PUBLIC_HEALTH_AND_HUMAN_SERVICES_111626.pdf,0,legistar;actions;agenda;transcript
 2026-11-17-rules,2026-11-17,Committee on Rules,rules,rules,committee,1460409,scheduled,10:00 AM,8,8,9,,,,legistar;actions;agenda
 2026-11-17-transportation,2026-11-17,Committee on Transportation and Public Utilities,transportation,transportation,committee,1462051,scheduled,1:00 PM,1,1,1,,,,legistar;actions;agenda
 2026-11-18-environment,2026-11-18,Committee on the Environment,environment,environment,committee,1460926,scheduled,1:00 PM,2,2,2,,,,legistar;actions;agenda
 2026-11-18-law_government,2026-11-18,Committee on Law and Government,law_government,law_government,committee,1462053,scheduled,10:00 AM,2,2,2,,,,legistar;actions;agenda
 2026-11-19-council,2026-11-19,CITY COUNCIL,council,,council,1457594,scheduled,10:00 AM,58,120,77,,,,legistar;actions;agenda
-2026-11-20-whole,2026-11-20,Committee of the Whole,whole,whole,committee,1465503,scheduled,10:00 AM,1,1,1,,,,legistar;actions;agenda
+2026-11-20-whole,2026-11-20,Committee of the Whole,whole,whole,committee,1465503,scheduled,10:00 AM,1,1,1,2256193-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/2256193?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_112026.pdf,0,legistar;actions;agenda;transcript
 2026-11-23-commerce,2026-11-23,Committee on Commerce & Economic Development,commerce,commerce,committee,1460931,scheduled,11:00 AM,3,3,2,,,,legistar;actions;agenda
 2026-11-23-legislative_oversight,2026-11-23,Committee on Legislative Oversight,legislative_oversight,legislative_oversight,committee,1464371,scheduled,2:00 PM,1,1,1,,,,legistar;actions;agenda
 2026-11-30-streets,2026-11-30,Committee on Streets and Services,streets,streets,committee,1467949,scheduled,1:00 PM,7,7,7,,,,legistar;actions;agenda
 2026-11-30-transportation,2026-11-30,Committee on Transportation and Public Utilities,transportation,transportation,committee,1467942,scheduled,10:00 AM,3,3,3,,,,legistar;actions;agenda
-2026-12-01-appropriations,2026-12-01,Committee on Appropriations,appropriations,appropriations,committee,1467933,scheduled,12:00 PM,1,1,1,,,,legistar;actions;agenda
+2026-12-01-appropriations,2026-12-01,Committee on Appropriations,appropriations,appropriations,committee,1467933,scheduled,12:00 PM,1,1,1,8043932-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/8043932?docType=30&FileName=COMMITTEE_ON_APPROPRIATIONS_120126.pdf,0,legistar;actions;agenda;transcript
 2026-12-01-parks,2026-12-01,"Committee on Parks, Recreation and Cultural Affairs",parks,parks,committee,1464557,scheduled,1:00 PM,1,1,1,,,,legistar;actions;agenda
 2026-12-01-public_property,2026-12-01,Committee on Public Property and Public Works,public_property,public_property,committee,1464555,scheduled,10:00 AM,11,11,11,,,,legistar;actions;agenda
-2026-12-02-appropriations,2026-12-02,Committee on Appropriations,appropriations,appropriations,committee,1470302,scheduled,9:00 AM,1,1,1,,,,legistar;actions;agenda
+2026-12-02-appropriations,2026-12-02,Committee on Appropriations,appropriations,appropriations,committee,1470302,scheduled,9:00 AM,1,1,1,6368255-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/6368255?docType=30&FileName=COMMITTEE_ON_APPROPRIATIONS_120226.pdf,0,legistar;actions;agenda;transcript
 2026-12-02-finance,2026-12-02,Committee on Finance,finance,finance,committee,1464558,scheduled,10:00 AM,7,8,10,,,,legistar;actions;agenda
 2026-12-02-rules,2026-12-02,Committee on Rules,rules,rules,committee,1464272,scheduled,1:00 PM,10,10,10,,,,legistar;actions;agenda
-2026-12-03-appropriations,2026-12-03,Committee on Appropriations,appropriations,appropriations,committee,1470875,scheduled,9:00 AM,1,1,1,,,,legistar;actions;agenda
+2026-12-03-appropriations,2026-12-03,Committee on Appropriations,appropriations,appropriations,committee,1470875,scheduled,9:00 AM,1,1,1,3213055-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/3213055?docType=30&FileName=COMMITTEE_ON_APPROPRIATIONS_120326.pdf,2,legistar;actions;agenda;transcript
 2026-12-03-council,2026-12-03,CITY COUNCIL,council,,council,1457595,scheduled,10:00 AM,78,190,94,,,,legistar;actions;agenda
 2026-12-04-public_health,2026-12-04,Committee on Public Health and Human Services,public_health,public_health,committee,1467631;1467932,scheduled,10:00 AM,0,0,1,,,,legistar;agenda
 2026-12-07-public_health,2026-12-07,Committee on Public Health and Human Services,public_health,public_health,committee,1467688,scheduled,10:00 AM,0,0,1,,,,legistar;agenda
