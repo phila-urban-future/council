@@ -261,6 +261,43 @@ export function zoningRemap(fn: string): ZoningRemap | undefined {
   }]));
   return remapCache.get(fn);
 }
+// What a passed bill did to zoning, from zoning_history/: the land it rezoned (measured by comparing
+// dated copies of the City's zoning map, or the planning department's outline before 2015) and the
+// overlay districts it created, amended or repealed (read from bill titles).
+export interface ZoningChanges {
+  acres?: number; parcels?: number; source?: string;      // snapshot_diff or dpd_layer
+  pairs: { from: string; to: string; acres: number }[]; // largest first
+  status?: string; note?: string;                        // when the map shows no measured change
+  overlayKind?: string; overlays: string[];
+}
+let zchCache: Map<string, ZoningChanges> | null = null;
+export function zoningChanges(fn: string): ZoningChanges | undefined {
+  if (!zchCache) {
+    const zh = (f: string) => path.join(DATA_DIR, "zoning_history", f);
+    const m = new Map<string, ZoningChanges>();
+    const get = (k: string) => { let z = m.get(k); if (!z) m.set(k, z = { pairs: [], overlays: [] }); return z; };
+    if (fs.existsSync(zh("bills.csv"))) {
+      for (const r of readCsv(zh("bills.csv"))) if (r.acres) Object.assign(get(r.file_number), { acres: Number(r.acres), parcels: Number(r.parcels), source: r.source });
+      for (const f of ["bills_2012_2019_status.csv", "bills_since_2020_status.csv"])
+        for (const r of readCsv(zh(f))) if (r.status !== "measured") Object.assign(get(r.file_number), { status: r.status, note: r.note });
+      const pairs = new Map<string, Map<string, number>>();
+      for (const r of readCsv(zh("changes.csv"))) {
+        if (!r.old_code || !r.new_code || !/^matched|^dpd/.test(r.attribution)) continue;
+        const p = pairs.get(r.file_number) ?? new Map<string, number>(); pairs.set(r.file_number, p);
+        const k = `${r.old_code}\t${r.new_code}`; p.set(k, (p.get(k) ?? 0) + Number(r.acres));
+      }
+      for (const [k, p] of pairs) get(k).pairs = [...p].map(([s, a]) => { const [from, to] = s.split("\t"); return { from, to, acres: a }; }).sort((a, b) => b.acres - a.acres);
+      for (const r of readCsv(zh("overlay_bills.csv"))) if (r.kind !== "map_change")
+        Object.assign(get(r.file_number), { overlayKind: r.kind, overlays: r.overlays_named.split(";").map((s) => s.trim()).filter(Boolean).map((s) => `/${s}`) });
+    }
+    zchCache = m;
+  }
+  return zchCache.get(fn);
+}
+export const OVERLAY_KIND: Record<string, string> = {
+  creates_overlay: "Creates", amends_overlay_rules: "Amends the rules of", repeals: "Repeals",
+};
+
 export const fmtAcres = (a: number) => (a < 0.1 ? "under 0.1 acre" : `${a < 10 ? a.toFixed(1) : Math.round(a).toLocaleString()} acre${a.toFixed(1) === "1.0" ? "" : "s"}`);
 
 export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?.name ?? id ?? "";
