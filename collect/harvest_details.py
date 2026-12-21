@@ -370,7 +370,8 @@ def main(grid_dir="grid", workers=8, refetch: str | None = None) -> int:
     if retry:
         print(f"retrying {len(retry)} failed page(s) one at a time", flush=True)
         for r in retry:
-            time.sleep(5)
+            if not polite.out_of_time():
+                time.sleep(5)
             work(r)
     fh.close()
     errors = sorted({r["file_number"] for r in failed})
