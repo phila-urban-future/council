@@ -4,7 +4,7 @@ import Chamber from "../../components/Chamber.astro";
 import StageTracker from "../../components/StageTracker.astro";
 import {
   type Bill, EMPTY_VOTE, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
-  bodyLabel, fmtAcres, meetingOf, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap,
+  bodyLabel, fmtAcres, meetingOf, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap, zoningChanges, OVERLAY_KIND,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -24,6 +24,17 @@ const rollCalls = [...(bill.roll_calls ?? [])].sort((a, b) => b.date.localeCompa
 const agendas = (agendaFor.get(bill.file_number) ?? []).slice().sort((a, b) => b.meeting.meeting_date.localeCompare(a.meeting.meeting_date));
 const area = areaOf(bill);
 const remap = zoningRemap(bill.file_number);
+const zch = zoningChanges(bill.file_number);
+const STATUS_NOTE: Record<string, string> = {
+  pending_on_map: "Not yet redrawn on the City's zoning map",
+  no_change_found: "No change found on the City's zoning map",
+  not_a_map_change: "Not a change to the zoning map",
+};
+const zMap = zch && (zch.acres !== undefined || zch.status);
+const zPairs = zch?.pairs.slice(0, 3) ?? [];
+const overlayLine = !zch?.overlayKind ? "" : zch.overlays.length === 0
+  ? (zch.overlayKind === "amends_overlay_rules" ? "Amends overlay district rules" : `${OVERLAY_KIND[zch.overlayKind]} an overlay district`)
+  : `${OVERLAY_KIND[zch.overlayKind]} the ${zch.overlays.join(", ")} overlay${zch.overlays.length === 1 ? "" : "s"}`;
 const sections = (bill.code_sections ?? []).filter((c) => c.src === "legistar" || c.section_ref);
 const VOTE_WORD: Record<string, string> = { Ayes: "Yes", Nays: "No" };
 const record = `bills/${bill.file_year}/${bill.file_number}.toml`;
@@ -59,6 +70,13 @@ const description = [
     {sections.length > 0 && <><dt>Code sections</dt><dd>{sections.map((c) => c.section_ref ?? `Title ${c.title_num}`).join(", ")}</dd></>}
     {remap && <><dt>Zoning map</dt><dd>The City marked {remap.polygons} zoning area{remap.polygons === 1 ? "" : "s"} as changing under this bill, {fmtAcres(remap.acres)} in all
       <span class="muted"> · before-bill shapes from the City&rsquo;s map, saved {fmtDate(remap.snapshot)} · <a href={`${REPO}/blob/main/zoning_remaps/${bill.file_number}.geojson`}>map data</a></span></dd></>}
+    {zch && (zMap || zch.overlayKind) && <><dt>Zoning changes</dt><dd>
+      {zMap && (zch.status && zch.status !== "city_polygon_record"
+        ? <>{STATUS_NOTE[zch.status] ?? zch.note}</>
+        : <>Rezoned {fmtAcres(zch.acres!)}{zch.parcels ? <>, {zch.parcels.toLocaleString()} propert{zch.parcels === 1 ? "y" : "ies"}</> : ""}{zPairs.length > 0 && <>: {zPairs.map((p, i) => <>{i > 0 && "; "}{`${p.from} to ${p.to} `}<span class="muted">({fmtAcres(p.acres)})</span></>)}{zch.pairs.length > 3 && <span class="muted"> and {zch.pairs.length - 3} more</span>}</>}</>)}
+      {zMap && zch.overlayKind && <br />}
+      {zch.overlayKind && overlayLine}
+      <span class="muted"> · {zMap && !zch.status && (zch.source === "dpd_layer" ? "from the planning department's outline of the bill · " : "measured from dated copies of the City's zoning map · ")}<a href={`${REPO}/tree/main/zoning_history`}>zoning history data</a></span></dd></>}
     <dt>Official record</dt><dd><a href={bill.url}>Legistar file {bill.file_number}</a></dd>
   </dl>
 
