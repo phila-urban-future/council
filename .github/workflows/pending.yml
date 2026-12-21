@@ -88,14 +88,10 @@ jobs:
         # so does this run.
         env:
           GH_TOKEN: ${{ github.token }}
+        # scripts/restore_scrape.sh: the newest harvest-* release with a whole
+        # scrape (a weekly run that stopped early still archives one).
         run: |
-          tag=$(gh release list --limit 20 --json tagName,createdAt \
-                  --jq '[.[] | select(.tagName | startswith("harvest-"))] | sort_by(.createdAt) | last | .tagName')
-          [ -n "$tag" ] || { echo "::error::no harvest-* release to restore"; exit 1; }
-          echo "restoring $tag"
-          echo "WEEKLY_TAG=$tag" >> "$GITHUB_ENV"
-          gh release download "$tag" --pattern 'raw-scrape-*.tar.gz' --dir "$RUNNER_TEMP/scrape"
-          tar xzf "$RUNNER_TEMP"/scrape/raw-scrape-*.tar.gz grid details.jsonl rollcalls.jsonl
+          scripts/restore_scrape.sh grid details.jsonl rollcalls.jsonl
           ls -la grid/_manifest.json details.jsonl rollcalls.jsonl
 
       - name: Clear what can have moved
@@ -103,7 +99,7 @@ jobs:
         # Each run restarts from the weekly scrape, so a bill that moved and
         # then stopped being live would otherwise revert and fail the
         # history check (2026-11-29).
-        run: python collect/pending_refresh.py "$(date -u +%Y)" --since-tag "$WEEKLY_TAG"
+        run: python collect/pending_refresh.py "$(date -u +%Y)" --since-tag "$RESTORED_TAG"
 
       - name: Stage 1 — new items from recent Council sessions
         # Not the search grid: since about 2026-12-07 Legistar's firewall refuses the headless browser

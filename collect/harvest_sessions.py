@@ -138,7 +138,7 @@ def discover(since: str | None, until: str | None) -> int:
           f"{len(todo)} Council session(s) from {since} to {until}", flush=True)
 
     listed, added, failed = 0, [], []
-    with open(DETAILS, "a") as details:
+    with polite.open_for_append(DETAILS) as details:
         for m in todo:
             try:
                 page = polite.get(m["detail_url"]).decode("utf-8", "ignore")
@@ -162,6 +162,7 @@ def discover(since: str | None, until: str | None) -> int:
                     failed.append(fn)
                     continue
                 rec = HD.parse_detail(body, fn, url)
+                rec["fetched"] = HD.now_utc()
                 if rec.get("file_number_shown") != fn:
                     print(f"    {fn}: detail page shows {rec.get('file_number_shown')!r}; skipped", flush=True)
                     failed.append(fn)
@@ -169,6 +170,7 @@ def discover(since: str | None, until: str | None) -> int:
                 row = grid_row(rec, url)
                 grid[fn] = overrides[fn] = row
                 details.write(json.dumps(rec) + "\n")
+                details.flush()
                 added.append(fn)
                 print(f"    + {fn} {row['type']}: {row['title'][:80]}", flush=True)
     save_overrides(overrides)

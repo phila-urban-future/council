@@ -13,6 +13,14 @@ sponsor; the rest are co-sponsors. That distinction matters: Legistar's
 overcounts a member's record several-fold.
 
 Resumable: appends JSONL keyed by file number and skips anything already done.
+Each record is stamped with when it was fetched (`fetched`, UTC) and flushed as it
+is written, so a run that is stopped keeps every page it read. With --refetch, it
+also fetches again the items a plan (refetch_plan.py) lists, in the plan's order,
+unless their record is newer than the plan; the old record stays until the new
+one is appended. With HARVEST_UNTIL set (polite.py), it starts no fetch after that
+time and exits polite.PARTIAL_EXIT if work was left.
+
+    python collect/harvest_details.py [WORKERS] [--refetch refetch.json]
 """
 from __future__ import annotations
 
@@ -25,6 +33,7 @@ import threading
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 
 import polite
 
@@ -74,6 +83,11 @@ def _labelled(text: str, label: str) -> str:
     return m.group(1).strip() if m else ""
 
 
+def now_utc() -> str:
+    """The `fetched` stamp: UTC to the second, so plain string order is time order."""
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def fetch_one(row: dict) -> dict | None:
     url = row.get("url")
     if not url:
@@ -87,10 +101,23 @@ def fetch_one(row: dict) -> dict | None:
         except Exception:
             if attempt == 2:
                 return {"file_number": row["file_number"], "url": url, "error": True,
-                        "parser": PARSER_VERSION}
+                        "parser": PARSER_VERSION, "fetched": now_utc()}
             time.sleep(2 + attempt * 3)
 
-    return parse_detail(body, row["file_number"], url)
+    rec = parse_detail(body, row["file_number"], url)
+    rec["fetched"] = now_utc()
+    return rec
+
+
+# What a refetch compares to say whether an item moved (reported, not stored): the fields the
+# published data is built from. A record from before grid_fields() lacks status, title and type, so
+# only the keys both records carry are compared.
+CONTENT_KEYS = ("sponsors", "indexes_raw", "code_sections", "in_control", "final_action",
+                "on_agenda", "history", "status", "type", "title")
+
+
+def moved(old: dict, new: dict) -> bool:
+    return any(old.get(k) != new.get(k) for k in CONTENT_KEYS if k in old and k in new)
 
 
 # The row's "Action details" anchor tag (its attributes only), found by control
@@ -241,7 +268,23 @@ def fetch_maps(file_number: str, url: str, save_to: str) -> list[str]:
     return paths
 
 
-def main(grid_dir="grid", workers=8):
+def read_records(path: str = OUT) -> list[dict]:
+    """Every whole record in details.jsonl, in file order. A torn line (a write cut off) is skipped."""
+    out = []
+    if not os.path.exists(path):
+        return out
+    with open(path) as fh:
+        for line in fh:
+            try:
+                rec = json.loads(line)
+            except Exception:
+                continue
+            if isinstance(rec, dict) and rec.get("file_number"):
+                out.append(rec)
+    return out
+
+
+def main(grid_dir="grid", workers=8, refetch: str | None = None) -> int:
     rows, seen_files = [], set()
     for fn in sorted(os.listdir(grid_dir)):
         if fn.startswith("_") or not fn.endswith(".json"):
@@ -250,33 +293,65 @@ def main(grid_dir="grid", workers=8):
             if r["file_number"] not in seen_files:
                 seen_files.add(r["file_number"])
                 rows.append(r)
+    by_fn = {r["file_number"]: r for r in rows}
 
     # Resume only over records the current parser wrote. An older record is
     # refetched and the new one appended; build_db.py keeps the last record per
     # file_number, so the new one wins.
-    done, stale = set(), set()
-    if os.path.exists(OUT):
-        for line in open(OUT):
-            try:
-                rec = json.loads(line)
-            except Exception:
-                continue
-            (done if rec.get("parser") == PARSER_VERSION else stale).add(rec["file_number"])
+    done, stale, latest, good = set(), set(), {}, {}
+    for rec in read_records():
+        fn = rec["file_number"]
+        (done if rec.get("parser") == PARSER_VERSION else stale).add(fn)
+        latest[fn] = rec
+        if not rec.get("error"):
+            good[fn] = rec
     stale -= done
     todo = [r for r in rows if r["file_number"] not in done]
+    # New items and older-parser records first; then the plan's, most likely to have moved first.
+    priority = {r["file_number"] for r in todo}
+    planned = 0
+    if refetch:
+        with open(refetch) as pf:
+            plan = json.load(pf)
+        queued = set(priority)
+        for kind in ("priority", "rotation"):
+            for fn in plan.get(kind, []):
+                # Fetched since the plan was made (an earlier pass of this run): already fresh.
+                if fn not in by_fn or fn in queued or latest.get(fn, {}).get("fetched", "") >= plan["planned_at"]:
+                    continue
+                todo.append(by_fn[fn])
+                queued.add(fn)
+                planned += 1
+                if kind == "priority":
+                    priority.add(fn)
     print(f"{len(rows)} grid rows, {len(done)} already fetched, "
-          f"{len(stale)} from an older parser to refetch, {len(todo)} to go", flush=True)
+          f"{len(stale)} from an older parser to refetch, {len(todo)} to go"
+          + (f" ({planned} of them refetched by plan)" if refetch else ""), flush=True)
 
-    fh = open(OUT, "a")
-    n = [0]
+    fh = polite.open_for_append(OUT)
+    n, changed, skipped, failed = [0], [], [], []
     t0 = time.time()
 
     def work(r):
+        if polite.out_of_time():
+            with LOCK:
+                skipped.append(r["file_number"])
+            return
         rec = fetch_one(r)
         if rec is None:
             return
+        fn = rec["file_number"]
         with LOCK:
+            if rec.get("error"):
+                failed.append(r)
+                if fn in good:
+                    return  # keep the good record; an error record after it would drop the bill
+            elif fn in good and moved(good[fn], rec):
+                changed.append(fn)
             fh.write(json.dumps(rec) + "\n")
+            fh.flush()
+            if not rec.get("error"):
+                good[fn] = rec
             n[0] += 1
             if n[0] % 100 == 0:
                 rate = n[0] / (time.time() - t0)
@@ -286,32 +361,42 @@ def main(grid_dir="grid", workers=8):
     with ThreadPoolExecutor(max_workers=workers) as ex:
         list(ex.map(work, todo))
 
-    # One slower pass over the pages that still failed: a timeout under eight
-    # parallel fetches often loads fine alone. A success appended later wins
+    # One slower pass over the pages that failed: a timeout under parallel
+    # fetches often loads fine alone. A success appended later wins
     # (build_db.py keeps the last record per file_number); a page that still
-    # fails stays an {"error": true} record, and build_db.py skips that bill.
-    failed = [r for r in todo if r.get("url")]
-    with LOCK:
-        fh.flush()
-    errs = set()
-    for line in open(OUT):
-        try:
-            rec = json.loads(line)
-        except Exception:
-            continue
-        if rec.get("error"):
-            errs.add(rec["file_number"])
-        else:
-            errs.discard(rec["file_number"])
-    failed = [r for r in failed if r["file_number"] in errs]
-    if failed:
-        print(f"retrying {len(failed)} failed page(s) one at a time", flush=True)
-        for r in failed:
-            time.sleep(5)
+    # fails stays an {"error": true} record, and build_db.py skips that bill,
+    # unless an older good record is there, which is then kept.
+    retry, failed[:] = list(failed), []
+    if retry:
+        print(f"retrying {len(retry)} failed page(s) one at a time", flush=True)
+        for r in retry:
+            if not polite.out_of_time():
+                time.sleep(5)
             work(r)
     fh.close()
-    print(f"done: {n[0]} fetched in {(time.time()-t0)/60:.1f} min", flush=True)
+    errors = sorted({r["file_number"] for r in failed})
+    left_priority = [fn for fn in skipped if fn in priority]
+    print(f"done: {n[0]} fetched in {(time.time()-t0)/60:.1f} min; "
+          f"{len(changed)} refetched item(s) had moved, {len(errors)} still failing", flush=True)
+    for fn in changed[:30]:
+        print(f"  moved: {fn}", flush=True)
+    if skipped:
+        print(f"stopped at the deadline: {len(skipped)} left ({len(left_priority)} new, live or "
+              f"changed); the next run picks them up", flush=True)
+    polite.write_status("details", {
+        "grid_rows": len(rows), "to_fetch": len(todo), "fetched": n[0], "moved": len(changed),
+        "errors": len(errors), "remaining": len(skipped), "remaining_priority": len(left_priority),
+    })
+    return polite.PARTIAL_EXIT if skipped else 0
 
 
 if __name__ == "__main__":
-    main(workers=int(sys.argv[1]) if len(sys.argv) > 1 else 8)
+    args = sys.argv[1:]
+    plan_path = None
+    if "--refetch" in args:
+        i = args.index("--refetch")
+        if i + 1 >= len(args):
+            raise SystemExit("--refetch needs a plan file (refetch_plan.py writes one)")
+        plan_path = args[i + 1]
+        del args[i:i + 2]
+    raise SystemExit(main(workers=int(args[0]) if args else 8, refetch=plan_path))

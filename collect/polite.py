@@ -8,9 +8,15 @@ the rate. Before this, the weekly harvest fetched about 8,200 detail pages at 16
 
 LEGISTAR_RPS sets requests per second for the whole process (default 2; 0 turns the pacing off,
 for tests only).
+
+HARVEST_UNTIL (Unix seconds) is the time by which a long fetch stage stops starting requests, so a
+CI run keeps time to build, check and save what it gathered. A stage that stops there with work left
+says so in harvest_status/<stage>.json and exits PARTIAL_EXIT; what it fetched is already written,
+and its next run picks up the rest. Unset or 0: no deadline.
 """
 from __future__ import annotations
 
+import json
 import os
 import threading
 import time
@@ -20,6 +26,33 @@ UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
 RPS = float(os.environ.get("LEGISTAR_RPS", "2"))
 _LOCK = threading.Lock()
 _NEXT = [0.0]
+# A stage that stopped at HARVEST_UNTIL with work left exits with this (EX_TEMPFAIL): "partial, more to do".
+PARTIAL_EXIT = 75
+STATUS_DIR = "harvest_status"
+
+
+def until() -> float:
+    """HARVEST_UNTIL as Unix seconds, or 0 for no deadline. Read on each call, so tests can set it."""
+    try:
+        return float(os.environ.get("HARVEST_UNTIL") or 0)
+    except ValueError:
+        return 0.0
+
+
+def out_of_time() -> bool:
+    """True once HARVEST_UNTIL has passed: start no new request."""
+    t = until()
+    return bool(t) and time.time() >= t
+
+
+def write_status(stage: str, status: dict) -> None:
+    """harvest_status/<stage>.json, written whole or not at all; the workflow's summary reads it."""
+    os.makedirs(STATUS_DIR, exist_ok=True)
+    path = os.path.join(STATUS_DIR, f"{stage}.json")
+    tmp = path + ".tmp"
+    with open(tmp, "w") as fh:
+        json.dump(status, fh, indent=1)
+    os.replace(tmp, path)
 
 
 def throttle() -> None:
@@ -46,3 +79,17 @@ def get(url: str, timeout: int = 60, tries: int = 3) -> bytes:
                 raise
             time.sleep(5 + attempt * 10)
     raise AssertionError("unreachable")
+
+
+def open_for_append(path: str):
+    """A JSONL cache opened to append, after closing any line a killed run left half-written, so the
+    next record starts on a line of its own instead of being glued onto the torn one (readers skip a
+    line that does not parse). Write each record whole and flush it: a stop loses at most that one."""
+    if os.path.exists(path) and os.path.getsize(path):
+        with open(path, "rb") as fh:
+            fh.seek(-1, os.SEEK_END)
+            torn = fh.read(1) != b"\n"
+        if torn:
+            with open(path, "a") as fh:
+                fh.write("\n")
+    return open(path, "a")

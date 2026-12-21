@@ -1,11 +1,11 @@
 """Prepare a restored weekly scrape so the daily run re-fetches only what moves.
 
-The weekly harvest re-scrapes 2019 onward from nothing, which takes hours,
-and status changes should show up within a day. Between Mondays, the daily
-refresh restores the latest weekly scrape from its `harvest-*` release
-(grid/, details.jsonl, rollcalls.jsonl), runs this, then runs the same
-stages as Monday. The stages are resumable, so they fetch only what this
-script cleared:
+The weekly harvest refetches only what may have moved and a rotation of
+the oldest (refetch_plan.py), and status changes should show up within a
+day. Between Mondays, the daily refresh restores the latest weekly scrape
+from its `harvest-*` release (grid/, details.jsonl, rollcalls.jsonl), runs
+this, then runs the same stages as Monday. The stages are resumable, so they
+fetch only what this script cleared:
 
   * the current year's grid searches, so new file numbers and their grid
     status are picked up (harvest_grid.py skips searches its manifest calls
