@@ -42,6 +42,7 @@ import csv
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import threading
@@ -474,6 +475,8 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    for tmp in OUT_DIR.glob("*.json.tmp"):
+        tmp.unlink()  # a write a stopped run left unfinished; data/bill_text/ is committed whole
     todo = [r for r in targets(args.titles, args.files)
             if args.refresh or is_live(r) or not out_path(r["file_number"]).exists()]
     if args.limit:
@@ -481,10 +484,15 @@ def main(argv: list[str] | None = None) -> int:
     print(f"bill text: {len(todo)} to fetch", flush=True)
 
     errors: list[str] = []
+    skipped: list[str] = []
     done = 0
 
     def work(row: dict) -> None:
         nonlocal done
+        if polite.out_of_time():
+            with LOCK:
+                skipped.append(row["file_number"])
+            return
         rec = harvest_one(row)
         with LOCK:
             done += 1
@@ -498,7 +506,11 @@ def main(argv: list[str] | None = None) -> int:
                            ("sha256", "versions", "version", "status", "attachments", "title"))
                 if same:
                     return  # unchanged: keep the file (and its retrieved date) as it is
-            path.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            # Whole or not at all: a run stopped mid-write must not leave a cut-off file, which
+            # would count as fetched and never be fetched again.
+            tmp = path.with_suffix(".json.tmp")
+            tmp.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            os.replace(tmp, path)
             if done % 50 == 0:
                 print(f"  {done}/{len(todo)}", flush=True)
 
@@ -508,6 +520,8 @@ def main(argv: list[str] | None = None) -> int:
     n = write_index()
     print(f"bill text: fetched {done - len(errors)} ok, {len(errors)} errors; "
           f"index {INDEX} has {n} bills", flush=True)
+    if skipped:
+        print(f"bill text: stopped at the deadline, {len(skipped)} left for the next run", flush=True)
     for e in errors[:20]:
         print("  ERROR", e, flush=True)
     # Count-assert like the rest of the harvest: every target must now have a file.
@@ -516,7 +530,11 @@ def main(argv: list[str] | None = None) -> int:
     print(f"bill text coverage: {len(missing)} target bills without text", flush=True)
     if missing:
         print("  missing:", ", ".join(missing[:30]), flush=True)
-    return 1 if errors and len(errors) > max(5, len(todo) // 20) else 0
+    polite.write_status("text", {"to_fetch": len(todo), "fetched": done - len(errors),
+                                 "errors": len(errors), "remaining": len(skipped), "remaining_priority": 0})
+    if errors and len(errors) > max(5, len(todo) // 20):
+        return 1
+    return polite.PARTIAL_EXIT if skipped else 0
 
 
 if __name__ == "__main__":

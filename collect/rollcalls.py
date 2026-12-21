@@ -85,20 +85,31 @@ def main(only_divided=False):
         print(f"WARNING: {len(unlinked)} recorded vote(s) have no Action-details link, "
               f"so no roll call: {'; '.join(unlinked[:10])}"
               f"{' ...' if len(unlinked) > 10 else ''}", flush=True)
+    # A roll call that failed to load is not done: the weekly run restores this cache, so a failure
+    # counted as done would be a vote missing for good. A torn line from a killed run is skipped.
     done = set()
     try:
         for line in open(OUT):
-            done.add(json.loads(line)["url"])
+            try:
+                rec = json.loads(line)
+            except Exception:
+                continue
+            if not rec.get("error"):
+                done.add(rec["url"])
     except FileNotFoundError:
         pass
     todo = [j for j in jobs if j[1]["history_url"] not in done]
     print(f"{len(jobs)} recorded votes, {len(todo)} to fetch", flush=True)
 
-    fh = open(OUT, "a")
-    n = [0]
+    fh = polite.open_for_append(OUT)
+    n, skipped = [0], []
 
     def work(job):
         i, h = job
+        if polite.out_of_time():
+            with LOCK:
+                skipped.append(h["history_url"])
+            return
         rec = fetch(h["history_url"])
         rec.update({"file_number": i["file_number"], "title": i["title"],
                     "date": h["date"], "tally": h["tally"], "body": h["body"],
@@ -106,6 +117,7 @@ def main(only_divided=False):
                     "work_kind": i["work_kind"], "year": i["year"]})
         with LOCK:
             fh.write(json.dumps(rec) + "\n")
+            fh.flush()
             n[0] += 1
             if n[0] % 50 == 0:
                 print(f"  {n[0]}/{len(todo)}", flush=True)
@@ -114,6 +126,11 @@ def main(only_divided=False):
         list(ex.map(work, todo))
     fh.close()
     print("done", n[0], flush=True)
+    if skipped:
+        print(f"stopped at the deadline: {len(skipped)} roll call(s) left for the next run", flush=True)
+    polite.write_status("rollcalls", {"to_fetch": len(todo), "fetched": n[0], "remaining": len(skipped),
+                                      "remaining_priority": len(skipped)})
+    return polite.PARTIAL_EXIT if skipped else 0
 
 
 PROCESSED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "processed")
@@ -226,4 +243,4 @@ if __name__ == "__main__":
         report(use_cache="--cache" in sys.argv,
                since=_arg("--since", 0), until=_arg("--until", 9999))
     else:
-        main(only_divided="--divided" in sys.argv)
+        raise SystemExit(main(only_divided="--divided" in sys.argv))
