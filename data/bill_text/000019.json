@@ -1,0 +1,30 @@
+{
+ "file_number": "000019",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Establishing a stopping regulation on Loretto avenue at Disston street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1224456&GUID=200AEB72-4943-4BA0-B8CD-57EEBC6AD604&FullText=1",
+ "retrieved": "2026-12-21",
+ "source": "attached_pdf",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 00001900.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199145&GUID=AD21FE3B-CC47-4CB3-9902-58C90E79AF6D"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "City of Philadelphia City Council\nChief Clerk's Office\n402 City Hall\nPhiladelphia, PA 19107\nBILL NO. 000019\nIntroduced February 3, 2000\nCouncilmember Mariano\nReferred to the\nCommittee on Streets and Services\nAN ORDINANCE\nEstablishing a stopping regulation on Loretto avenue at Disston\nstreet.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. The following stopping regulation is hereby established:\nLoretto avenue, North and South at Disston street.\n",
+ "certified_version": "",
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2199145&GUID=AD21FE3B-CC47-4CB3-9902-58C90E79AF6D",
+ "web_version_differs": false,
+ "sha256": "243e596034072f3c83318cd68f2521be38cccbd500c29946ab3e8b077e5d8857"
+}

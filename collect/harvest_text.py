@@ -16,7 +16,8 @@ The full-text page shows the LATEST version (the version dropdown's selected
 option), which for an ENACTED bill is the passed text. The captured version and
 the version count are recorded, and so is whether a CertifiedCopy PDF is
 attached, so a bill whose web text and certified copy might differ is visible
-rather than assumed away.
+rather than assumed away. Where the page holds no real text (about 45 items, mostly
+from 2000 to 2008), it is read from the attached PDF instead (source = attached_pdf).
 
 Every Bill, Resolution and Privileged Resolution is a target, passed or not
 (Mayor's communications are not: they carry no legislative text). For an item
@@ -287,7 +288,7 @@ def parse_page(body: str) -> dict:
 def pdf_markup(pdf_bytes: bytes) -> str:
     """Markup text from a certified-copy PDF: italic fonts -> {+...+}.
 
-    Fallback for bills whose web page carries no text. Same convention as the
+    Fallback for items whose web page carries no text. Same convention as the
     web text (brackets are literal; additions are set in an italic face), read
     from each character's font name.
     """
@@ -313,11 +314,29 @@ def pdf_markup(pdf_bytes: bytes) -> str:
             chunks.append(("\n", False))
     markup = to_markup(chunks)
     # Running heads and folios on every certified-copy page.
-    markup = re.sub(r"(?m)^(?:\{\+)?City of Philadelphia(?:\+\})?(?: - \d+ -)?\s*$\n?", "", markup)
-    markup = re.sub(r"(?m)^(?:\{\+)?BILL NO\.(?:\+\})? [\dA-Z-]+ (?:\{\+)?continued(?:\+\})?"
+    markup = re.sub(r"(?m)^(?:\{\+)?City of Philadelphia(?:\+\})?(?: ?- ?\d+ ?-)?\s*$\n?", "", markup)
+    markup = re.sub(r"(?m)^(?:\{\+)?(?:BILL|RESOLUTION) NO\.(?:\+\})? [\dA-Z-]+ (?:\{\+)?continued(?:\+\})?"
                     r"(?: Certified Copy)?\s*$\n?", "", markup)
     markup = re.sub(r"(?m)^\s*- \d+ -\s*$\n?", "", markup)
     return _normalize(markup)
+
+
+def _read_pdf(pdf_bytes: bytes) -> str:
+    """pdf_markup, or pdftotext's plain text for a malformed PDF pdfplumber can't open (040873).
+
+    Plain text has no italics, so a bill whose own footer says italics mark new matter is
+    refused rather than stored with its additions unmarked.
+    """
+    try:
+        return pdf_markup(pdf_bytes)
+    except Exception:
+        import subprocess
+
+        out = subprocess.run(["pdftotext", "-", "-"], input=pdf_bytes, capture_output=True, check=True)
+        text = out.stdout.decode("utf-8", "ignore").replace("\f", "\n").strip()
+        if re.search(r"Italics.{0,20}indicate", text, re.S):
+            raise
+        return text
 
 
 def fetch(url: str) -> str | None:
@@ -348,6 +367,28 @@ def fetch_bytes(url: str) -> bytes | None:
 
 def _certified(attachments: list[dict]) -> dict | None:
     return next((a for a in attachments if "certified" in a["name"].lower()), None)
+
+
+def _best_pdf(attachments: list[dict]) -> dict | None:
+    """The attachment that holds the item's own text: the certified copy, else the signed
+    copy of a resolution, else the bill or resolution as filed."""
+    for want in (r"certified", r"^signature", r"^(bill|resolution) no"):
+        for a in attachments:
+            if re.search(want, a["name"], re.I):
+                return a
+    return None
+
+
+# The shortest real text in the record, a one-sentence appointment, has over 200 letters.
+MIN_LETTERS = 120
+
+
+def is_placeholder(markup: str) -> bool:
+    """No real text on the web page: nothing at all, or a leftover such as "0608410.doc",
+    "Super test title / Test o the body" (060854), a file path or a style sheet."""
+    s = re.sub(r"<!--.*?-->", "", markup, flags=re.S)
+    s = re.sub(r"(?m)^\s*(Title|Body)\s*$", "", s)
+    return len(re.findall(r"[A-Za-z]", s)) < MIN_LETTERS
 
 
 def _certified_version(name: str) -> str:
@@ -387,11 +428,14 @@ def _harvest_one(row: dict) -> dict:
     # they differ (250983, 250947: web v1, certified v0), the certified text wins.
     mismatch = bool(cert and rec["version"] and rec["certified_version"]
                     and rec["certified_version"] != rec["version"])
-    if mismatch or not rec["markup"]:
-        pdf = fetch_bytes(cert["url"]) if cert else None
-        if pdf:
-            markup = pdf_markup(pdf)
-            rec.update({"source": "certified_copy_pdf", "source_url": cert["url"],
+    if mismatch or is_placeholder(rec["markup"]):
+        best = _best_pdf(rec["attachments"])
+        pdf = fetch_bytes(best["url"]) if best else None
+        markup = _read_pdf(pdf) if pdf else ""
+        # A scan has no text layer; then the web page's text, such as it is, stays.
+        if not is_placeholder(markup):
+            rec.update({"source": "certified_copy_pdf" if best is cert else "attached_pdf",
+                        "source_url": best["url"],
                         "web_version_differs": mismatch, **describe(markup), "markup": markup})
         elif mismatch:
             return {"file_number": row["file_number"], "error": "fetch failed: certified copy"}

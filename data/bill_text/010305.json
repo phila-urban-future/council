@@ -1,0 +1,32 @@
+{
+ "file_number": "010305",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Snyder avenue, Christopher Columbus boulevard, Porter street, Weccacoe avenue and Vandalia avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1225560&GUID=BD7AD74E-CD04-4244-8F68-5F45D4E75B56&FullText=1",
+ "retrieved": "2026-12-21",
+ "source": "attached_pdf",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 01030500.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199230&GUID=E1F71C5E-DE0A-4357-96DD-02308975A5DE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "City of Philadelphia City Council\nChief Clerk's Office\n402 City Hall\nPhiladelphia, PA 19107\nBILL NO. 010305\nIntroduced May 3, 2001\nCouncilmember DiCicco\nReferred to the\nCommittee on Rules\nAN ORDINANCE\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain\nareas of land located within an area bounded by Snyder avenue, Christopher Columbus\nboulevard, Porter street, Weccacoe avenue and Vandalia avenue.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, The Philadelphia\nZoning Maps are hereby amended by changing the zoning designations of certain areas of\nland within an area bounded by Snyder avenue, Christopher Columbus boulevard, Porter\nstreet, Weccacoe avenue and Vandalia avenue, from the existing zoning designations\nindicated on Map “A” set forth below to the zoning designations indicated on Map “B”\nset forth below.\nSECTION 2. This Ordinance shall not become effective unless the sum of Two Hundred\nDollars ($200) towards costs thereof, is paid into the City Treasury within sixty (60) days\nafter the approval of this Ordinance.\n",
+ "certified_version": "",
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2199230&GUID=E1F71C5E-DE0A-4357-96DD-02308975A5DE",
+ "web_version_differs": false,
+ "sha256": "0574e87b896461028ac660c25c306f9403509ec574bb9455b877c1c97d3972c7"
+}

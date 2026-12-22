@@ -5,8 +5,8 @@
  "final_action": "12/14/2006",
  "title": "Amending Chapter 17-1400 of The Philadelphia Code, entitled \"Non-Competitively Bid Contracts; Financial Assistance,\" by revising the thresholds for, and terms of, eligibility for certain contracts and financial assistance, all under certain terms and conditions.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230927&GUID=9D02F524-B763-4ACD-8E01-43DAEF959EB0&FullText=1",
- "retrieved": "2026-12-16",
- "source": "web_full_text",
+ "retrieved": "2026-12-21",
+ "source": "certified_copy_pdf",
  "version": "",
  "versions": [],
  "attachments": [
@@ -20,13 +20,19 @@
   }
  ],
  "has_certified_copy": true,
- "sections_amended": [],
- "sections_cited": [],
- "n_additions": 0,
+ "sections_amended": [
+  "17-1404"
+ ],
+ "sections_cited": [
+  "20-1001"
+ ],
+ "n_additions": 10,
  "n_deletions": 0,
  "italic_runs": 0,
  "strike_runs": 0,
- "markup": "Title\n\nSuper test title\n\nBody\n\nTest o the body",
+ "markup": "(Bill No. 060854)\nAN ORDINANCE\nAmending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid\nContracts; Financial Assistance,” by revising the thresholds for, and terms of, eligibility\nfor certain contracts and financial assistance, all under certain terms and conditions.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSection 1. Chapter 17-1400 of The Philadelphia Code is hereby amended as follows:\nCHAPTER 17-1400. NON-COMPETITIVELY\nBID CONTRACTS; FINANCIAL ASSISTANCE.\n* * *\n§17-1404. Eligibility for Non-Competitively Bid Contracts.\n(1) Determining Eligibility.\n(a) If an individual makes contributions in excess of $2,500 (as such\namount is adjusted from time to time under §17-1404(1)(c) {+or §17-1404(1)(d)+}) in the\naggregate during a calendar year to a candidate for nomination or election to any elective\nCity office or to an Incumbent, then, during the term of office to which such candidate is\nelected or during the Incumbent's term of office, the individual shall not be eligible to\napply for or to enter into any Non-Competitively Bid Contract in excess of $10,000, nor\nshall said individual be eligible to be a sub-contractor (at any tier) of any such contract,\nnor shall the individual be eligible to receive Financial Assistance.\n(b) If a Business makes a contribution in excess of $10,000 (as such\namount is adjusted from time to time under §17-1404(1)(c) {+or §17-1404(1)(d)+}) in the\naggregate during a calendar year to a candidate for nomination or election to any elective\nCity office or to an Incumbent, then, during the term of office to which any such\ncandidate is elected or during the Incumbent's term of office, the Business shall not be\neligible to apply for or to enter into any Non-Competitively Bid Contract in excess of\n$25,000, nor shall said Business be eligible to be a sub-contractor (at any tier) of any\nsuch contract, nor shall the Business be eligible to receive Financial Assistance.\n* * *\n{+(d) If a candidate (as defined in Section 20-1001, relating to political+}\n{+contributions and expenditures) for any City elective office contributes $250,000 or more+}\n{+from his or her personal resources to his or her candidate political committee+}\n{+(regardless of the time period over which such contribution is made), then the maximum+}\n{+amounts set forth in §17-1404(1)(a) and (b), as they may be adjusted pursuant to+}\n{+subsection (c), shall double with respect to contributions to candidates for that same+}\n{+elective office.+}\n* * *\nSection 2. Effective Date Provision. This Ordinance shall take effect immediately.\nContributions from an individual’s personal resources to the individual’s candidate\npolitical committee made before the effective date of this Ordinance shall count toward\nthe $250,000 threshold that triggers the doubling provision of subsection 17-1404(d) of\nThe Philadelphia Code.\n_____________________________________\nExplanation:\n[Brackets] indicate matter deleted.\n{+Italics+} indicate new matter added.\nCERTIFICATION: This is a true and correct copy of the original Bill, Passed by\nthe City Council on December 14, 2006. The Bill was Signed by the Mayor on\nDecember 26, 2006.\nPatricia Rafferty\nChief Clerk of the City Council\n",
  "certified_version": "",
- "sha256": "e8ff5beafc8067a27154a49bdeaedbf02ed9931742f6297728a1515ae2560898"
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2195835&GUID=9C36F259-D6A1-4C37-AA59-EF432D4B1260",
+ "web_version_differs": false,
+ "sha256": "182aa9656b98ebb721f1947c7484641a1cdf12d49cd7b54931baa1e1a0d610ef"
 }
