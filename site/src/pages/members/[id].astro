@@ -90,9 +90,9 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
     {ov && <dl class="facts">
       <dt>Overlay bills</dt>
       <dd>{pl(ov.bills, "bill")} <span class="muted">(overlays: {ovDid})</span></dd>
-      {ov.stricter + ov.looser + ov.unranked > 0 && <>
+      {ov.stricter + ov.looser + ov.bothWays > 0 && <>
         <dt>Rules on uses</dt>
-        <dd>{ov.stricter + ov.looser > 0 ? <>{ov.stricter} stricter, {ov.looser} looser{ov.unranked > 0 && <>, <span class="muted">{ov.unranked} changed in ways that can&rsquo;t be ranked</span></>}</> : <>{ov.unranked} changed <span class="muted">in ways that can&rsquo;t be ranked stricter or looser</span></>}</dd>
+        <dd>{ov.stricter} made stricter, {ov.looser} looser{ov.bothWays > 0 && <>, {ov.bothWays} <span class="muted">stricter in some zoning districts and looser in others</span></>}</dd>
       </>}
     </dl>}
     <p class="small muted">{mz.map && <>Homes allowed is what the zoning permits on paper, not homes built or a forecast; larger sites are left out because a few would swamp the total. </>}{ov && <>An overlay adds rules on top of an area&rsquo;s zoning, such as which businesses need special permission. </>}<a href="https://github.com/phila-urban-future/council/blob/main/zoning_history/README.md">How this is measured</a></p>

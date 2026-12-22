@@ -186,10 +186,13 @@ work behind them is BPN's and is not in this repository.
 How to read the numbers:
 - **Overlay changes.** One bill can change several overlays, so changes outnumber bills. `created`, `expanded`, `shrunk`,
   `amended` and `repealed_or_renamed` add up to `overlay_changes`.
-- **Use rules.** `use_rules_stricter` and `use_rules_looser` count uses that moved between allowed, special exception,
-  variance and prohibited. Most changed rules (112 of 157) can't be ranked, because the earlier rule differed by district or
-  isn't known, or the rule is a requirement; they are in `use_rules_not_ranked`. Accessory uses, signs and roof decks are
-  not covered. This says nothing about how many properties a rule reaches.
+- **Use rules.** `use_rules_stricter` and `use_rules_looser` count changes that moved a use toward or away from
+  prohibited, on the scale allowed, special exception, variance, prohibited. Where the earlier rule differed by zoning
+  district, BPN compared each district. A rule stricter in some districts and looser in others is in `use_rules_both_ways`.
+  Since August 2012: 122 stricter, 15 looser, 3 both ways. A rule that a bill only moved from one overlay to another is not
+  counted, and neither are requirements for active ground floors. Not in any total: 45 entries where the earlier or later
+  rule isn't known. Accessory uses, signs and roof decks are not covered. A few direction calls rest on how a bill's wording
+  is read. This says how many rules changed, not how many properties or businesses a rule reaches.
 - **Counts, not judgments.** A member's total reflects how much overlay legislation their district had, and one rule can
   matter more than ten others.
 - Homes allowed are not given for overlay bills: only 27 of the 208 changes could be measured, so a total would mislead.
