@@ -1,0 +1,19 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Signup from "../../components/Signup.astro";
+// Same switch as the form: the page says so plainly until the list is connected.
+const on = !!process.env.BUTTONDOWN_USERNAME || process.env.SIGNUP_PREVIEW === "1";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+<Layout title="Get updates" description="Email updates about Philadelphia City Council from the Center for Philadelphia's Urban Future.">
+  <div style="max-width:44rem">
+    <h1>Get updates</h1>
+    {on ? (
+      <>
+        <p>Email from the Center for Philadelphia&rsquo;s Urban Future about Philadelphia City Council and this record. Checking the subjects you follow is optional: it tells CPUF what readers care about.</p>
+        <Signup variant="full" />
+      </>
+    ) : <p class="muted">Email updates aren&rsquo;t available yet.</p>}
+    <p class="small">To follow housing and transportation bills as they move, use the <a href={`${base}/data/#follow`}>RSS feeds</a> instead: they update with the record and need no address.</p>
+  </div>
+</Layout>
