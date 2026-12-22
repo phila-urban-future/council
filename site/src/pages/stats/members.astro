@@ -2,7 +2,6 @@
 // Members side by side, for any year or Council term: what their prime-sponsored items are made of, the subjects
 // their bills cover, and which of their policy bills passed. Drawn in the browser from src/lib/stats.ts.
 import Layout from "../../layouts/Layout.astro";
-import StatsNav from "../../components/StatsNav.astro";
 import StatsChart from "../../components/StatsChart.astro";
 import PeriodPicker from "../../components/PeriodPicker.astro";
 import { statsData } from "../../lib/stats";
@@ -10,7 +9,6 @@ import { OUTPUT_GROUPS } from "../../lib/data";
 ---
 <Layout title="What members file, side by side" description="Each Philadelphia City Council member's prime-sponsored bills and resolutions, split into policy bills, zoning map changes, routine district business, hearings and ceremonial resolutions, the subjects their bills cover, and which passed, by year or Council term.">
   <h1>What members file, side by side</h1>
-  <StatsNav active="members" />
   <p class="how">Every item a member introduced as prime sponsor, sorted into five groups. A high count can mean a lot of lawmaking, a lot of rezoning, or a lot of sidewalk cafés and birthday resolutions; this page tells them apart. Zoning map changes get their own group because they are a large part of what district members do. Groups are set by rules, from the kind of act and the title; see <a href="#how">how items are grouped</a>. Click a name for the member&rsquo;s page.</p>
 
   <PeriodPicker initial="term">
@@ -39,7 +37,7 @@ import { OUTPUT_GROUPS } from "../../lib/data";
   <dl class="facts">
     {OUTPUT_GROUPS.map(([g, l, about]) => <><dt>{l}</dt><dd>{about}.</dd></>)}
   </dl>
-  <p class="small">The kind of act comes from <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/taxonomy/README.md">the published taxonomy</a> (<code>bill_acts.csv</code>), and subjects from <code>bill_areas.csv</code>. On top of that, ordinances and resolutions that apply settled rules to one place (an encroachment such as a sidewalk café, one block&rsquo;s parking or traffic, a lot sold through the Land Bank or Redevelopment Authority, a city purchase of property) count as routine business, by their titles. Code amendments always count as policy, even small ones such as a permit-parking boundary.</p>
+  <p class="small">The kind of act comes from <a href="https://github.com/phila-urban-future/council/blob/main/taxonomy/README.md">the published taxonomy</a> (<code>bill_acts.csv</code>), and subjects from <code>bill_areas.csv</code>. On top of that, ordinances and resolutions that apply settled rules to one place (an encroachment such as a sidewalk café, one block&rsquo;s parking or traffic, a lot sold through the Land Bank or Redevelopment Authority, a city purchase of property) count as routine business, by their titles. Code amendments always count as policy, even small ones such as a permit-parking boundary.</p>
   <p class="small">Read the counts with care. The Council President introduces the administration&rsquo;s budget and many of its bills, and district members file their district&rsquo;s zoning and land bills because councilmanic prerogative leaves those to them. Only prime sponsorship counts here; co-sponsoring is on each member&rsquo;s page. Members with fewer than 10 items in a term (3 in a single year) are left out of the first chart.</p>
 
   <script is:inline type="application/json" id="stats-data" set:html={JSON.stringify(statsData())}></script>

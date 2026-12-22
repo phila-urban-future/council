@@ -53,7 +53,7 @@ export function shortTitle(t: string | undefined, max = 72): string {
 }
 
 export const DATA_DIR = path.resolve(process.env.PHL_DATA_DIR ?? path.join(process.cwd(), ".."));
-export const REPO = "https://github.com/phila-urban-future/phl-council-data";
+export const REPO = "https://github.com/phila-urban-future/council";
 
 function walk(dir: string): string[] {
   if (!fs.existsSync(dir)) return [];

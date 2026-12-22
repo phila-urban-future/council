@@ -2,7 +2,6 @@
 // Stats overview: Council's output, passage and splits for any year or Council term. The charts are drawn in the
 // browser from counts the build writes (src/lib/stats.ts), so they follow the record on every refresh.
 import Layout from "../../layouts/Layout.astro";
-import StatsNav from "../../components/StatsNav.astro";
 import StatsChart from "../../components/StatsChart.astro";
 import PeriodPicker from "../../components/PeriodPicker.astro";
 import { REPO, asOf, fmtDate } from "../../lib/data";
@@ -12,7 +11,6 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 ---
 <Layout title="Council by the numbers" description="What Philadelphia City Council filed, passed and voted on, by year or by Council term, with charts that update with the record.">
   <h1>Council by the numbers</h1>
-  <StatsNav active="overview" />
   <p class="how">What Council filed, passed and voted on. Pick a year or a Council term; every chart follows the record and updates with each refresh. Data through {fmtDate(asOf())}.</p>
 
   <PeriodPicker initial="year" />
