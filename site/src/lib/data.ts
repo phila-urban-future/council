@@ -304,7 +304,7 @@ export const OVERLAY_KIND: Record<string, string> = {
 // became law. Rezonings with fewer than ten properties have no homes figure in the file.
 export interface MemberZoning {
   map?: { bills: number; acres: number; properties: number; up: number; down: number; netHomes?: number };
-  overlay?: { bills: number; created: number; expanded: number; shrunk: number; amended: number; repealed: number; stricter: number; looser: number; unranked: number };
+  overlay?: { bills: number; created: number; expanded: number; shrunk: number; amended: number; repealed: number; stricter: number; looser: number; bothWays: number };
 }
 let mzCache: Map<string, MemberZoning> | null = null;
 export function memberZoning(id: string): MemberZoning | undefined {
@@ -320,7 +320,7 @@ export function memberZoning(id: string): MemberZoning | undefined {
     if (fs.existsSync(zh("overlay_member_terms.csv"))) for (const r of readCsv(zh("overlay_member_terms.csv")))
       if (r.group === "member" && r.term === "all") get(r.prime_sponsor).overlay = {
         bills: Number(r.bills), created: Number(r.created), expanded: Number(r.expanded), shrunk: Number(r.shrunk), amended: Number(r.amended), repealed: Number(r.repealed_or_renamed),
-        stricter: Number(r.use_rules_stricter), looser: Number(r.use_rules_looser), unranked: Number(r.use_rules_not_ranked),
+        stricter: Number(r.use_rules_stricter), looser: Number(r.use_rules_looser), bothWays: Number(r.use_rules_both_ways),
       };
     mzCache = m;
   }
