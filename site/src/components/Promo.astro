@@ -1,0 +1,18 @@
+---
+// The promo slot at the top of the Overview. Its words and link live in ../promo.json; set "on" to false to hide it.
+import promo from "../promo.json";
+---
+{promo.on && (
+  <a class="promo" href={promo.link}>
+    <span class="promo__k">{promo.kicker}</span>
+    <span class="promo__t">{promo.text}</span>
+    <span class="promo__b">{promo.button} →</span>
+  </a>
+)}
+<style>
+  .promo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; background: var(--accent); color: #fff; border-radius: 12px; padding: 16px 20px; margin: 0 0 24px; }
+  .promo:hover { text-decoration: none; filter: brightness(1.12); }
+  .promo__k { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #ffe587; }
+  .promo__t { flex: 1 1 260px; font-weight: 600; font-size: 1.05rem; }
+  .promo__b { border: 1px solid #fff; border-radius: 999px; padding: 5px 14px; font-weight: 600; font-size: .9rem; white-space: nowrap; }
+</style>

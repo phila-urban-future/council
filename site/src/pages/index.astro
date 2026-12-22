@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Promo from "../components/Promo.astro";
 import Signup from "../components/Signup.astro";
 import { KIND_GROUPS, OUT_GROUPS, asOf, filedYear, fmtDate, getStore, isCurrent, kindGroup, outGroup } from "../lib/data";
 import { stackedBars } from "../lib/charts";
@@ -30,6 +31,7 @@ const current = [...members.values()].filter(isCurrent).length;
 const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGroup(b.work_kind) !== "cer").length;
 ---
 <Layout home title="Overview" description="Every bill, resolution and communication filed in Philadelphia City Council since 2000: who sponsored it, what happened to it and how each member voted. Search 27,000+ items, roll calls and member records.">
+  <section class="band">
   <p class="eyebrow">The legislative record</p>
   <h1 class="hero">Philadelphia City Council</h1>
   <p class="lede">Every bill, resolution and communication filed in City Council since 2000: who sponsored it, what happened to it and how each member voted. Data through {fmtDate(through)}.</p>
@@ -41,6 +43,10 @@ const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGro
     <div class="stat"><div class="stat__n">{rollCalls.toLocaleString()}</div><div class="stat__l">roll calls, {divided.toLocaleString()} with a No vote</div></div>
     <div class="stat"><div class="stat__n">{members.size}</div><div class="stat__l">members since 2000, {current} serving now</div></div>
   </div>
+
+  </section>
+
+  <Promo />
 
   <div class="go">
     <a href={`${base}/bills/`}><b>Find a bill →</b><span>Search and filter all {bills.length.toLocaleString()} items.</span></a>
@@ -81,4 +87,15 @@ const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGro
   .go span { font-size: 0.875rem; color: var(--ink); }
   .caveats { padding-left: 20px; margin-top: 0; }
   .caveats li { margin-bottom: 6px; }
+
+  /* A full-width mulberry opening, in the manner of the Pennsylvania Wrapped. */
+  .band { background: var(--mulberry); color: #fff; margin-top: -28px; margin-bottom: 24px; padding: 40px 0 28px; box-shadow: 0 0 0 100vmax var(--mulberry); clip-path: inset(0 -100vmax); }
+  .band .eyebrow, .band .lede { color: #fff; }
+  .band .hero { color: #ffe587; font-size: clamp(2.2rem, 7vw, 4.6rem); line-height: 1.08; }
+  .band .stat { background: rgba(255,255,255,.08); border: 0; }
+  .band .stat__n { color: #ffe587; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.1; }
+  .band .stat__l { color: #fff; }
+  .band .stats { margin-bottom: 0; }
+  .go a { border: 2px solid var(--mulberry); border-top-width: 8px; }
+  h2 { border-top: 6px solid var(--mulberry); padding-top: 14px; }
 </style>
