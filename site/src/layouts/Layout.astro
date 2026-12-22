@@ -15,18 +15,21 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 // Share previews (Slack, X, Bluesky, iMessage): one branded card for now; pages can pass their own.
 const ogImage = new URL(`${base}${image}`, Astro.site).href;
 const path = Astro.url.pathname.slice(base.length);
-const nav = [
-  ["/", "Overview"],
-  ["/bills/", "Bills"],
-  ["/agendas/", "Agendas"],
-  ["/meetings/", "Meetings"],
-  ["/members/", "Members"],
-  ["/subjects/", "Subjects"],
-  ["/stats/", "Stats"],
-  ["/data/", "Data"],
-  ["/about/", "About"],
+type Page = [string, string, string[]?];
+const sections: [string, Page[]][] = [
+  ["Overview", [["/", "Overview"]]],
+  ["Legislation", [["/bills/", "Bills"], ["/subjects/", "Subjects"]]],
+  ["Meetings", [["/agendas/", "Upcoming"], ["/meetings/", "Past"]]],
+  ["Members", [["/members/", "Members"]]],
+  ["Analysis", [["/stats/", "Charts"], ["/stats/members/", "By member"], ["/stats/votes/", "Votes"], ["/stats/words/", "Words"]]],
+  ["Data", [["/data/", "Data"]]],
+  ["About", [["/about/", "About"]]],
 ];
-const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
+const hits = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
+// The page you're on is the longest matching link, so /bills/partners/ counts as Analysis, not Bills.
+const current = sections.flatMap(([, pages]) => pages.map(([p, , also]) => ({ p, len: Math.max(0, ...[p, ...(also ?? [])].filter(hits).map((m) => m.length)) })))
+  .sort((a, b) => b.len - a.len).find((x) => x.len > 0)?.p;
+const section = sections.find(([, pages]) => pages.some(([p]) => p === current));
 ---
 <!doctype html>
 <html lang="en">
@@ -64,10 +67,15 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
           <span class="brand__title">{SITE_NAME}<span class="brand__tag">{TAGLINE}</span></span>
         </a>
         <nav class="site-nav">
-          {nav.map(([p, label]) => <a href={`${base}${p}`} aria-current={active(p) ? "page" : undefined}>{label}</a>)}
+          {sections.map(([name, pages]) => <a href={`${base}${pages[0][0]}`} aria-current={section?.[0] === name ? "page" : undefined}>{name}</a>)}
         </nav>
       </div>
     </header>
+    {section && section[1].length > 1 && (
+      <nav class="subnav" aria-label={section[0]}><div class="wrap subnav__inner">
+        {section[1].map(([p, label]) => <a href={`${base}${p}`} aria-current={p === current ? "page" : undefined}>{label}</a>)}
+      </div></nav>
+    )}
     <main class="wrap"><slot /></main>
     <footer class="site-footer">
       <div class="wrap site-footer__inner">
@@ -172,4 +180,8 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     .brand__tag { display: none; }
     h1 { font-size: 1.8rem; }
   }
+  .subnav { background: #fff; border-bottom: 1px solid var(--line); }
+  .subnav__inner { display: flex; flex-wrap: wrap; gap: 4px 20px; padding-top: 8px; padding-bottom: 8px; font-size: 0.9rem; }
+  .subnav a { color: var(--muted); }
+  .subnav a[aria-current="page"] { color: var(--accent); font-weight: 600; }
 </style>
