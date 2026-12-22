@@ -101,7 +101,9 @@ are plain text. Bills use Philadelphia's drafting convention:
 bracketed in the original (removed language), and a few bills use
 strikethrough, written `[-deleted-]`. `source = certified_copy_pdf` means the
 web text was missing or a different version from the certified copy, so the
-certified PDF was read instead. `sections_amended` lists the Code headings a
+certified PDF was read instead. `source = attached_pdf` is the same for an item
+with no certified copy: Legistar's page held no text, or only a placeholder, so
+the signed or as-filed PDF attached to it was read. `sections_amended` lists the Code headings a
 bill reprints. `sections_cited` lists sections only named in prose.
 `attachments` links every file Legistar attaches to the bill (the certified
 copy, amended versions, exhibits, maps), and `versions` lists its Legistar

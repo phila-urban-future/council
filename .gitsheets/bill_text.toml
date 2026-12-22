@@ -37,7 +37,7 @@ type = 'string'
 format = 'date'
 
 [gitsheet.schema.properties.source]
-description = 'web_full_text, or certified_copy_pdf when the web text was missing or a different version.'
+description = 'web_full_text, certified_copy_pdf when the web text was missing or a different version, or attached_pdf when it was missing and there is no certified copy.'
 type = 'string'
 
 [gitsheet.schema.properties.version]
