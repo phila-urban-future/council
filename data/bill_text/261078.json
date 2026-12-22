@@ -1,15 +1,20 @@
 {
  "file_number": "261078",
  "type": "Bill",
- "status": "IN COUNCIL",
+ "status": "IN COMMITTEE",
  "final_action": "",
  "title": "Authorizing an encroachment in the vicinity of 202 North 60th Street, under certain terms and conditions.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8351622&GUID=E87D2852-90FA-4B88-B648-E897DB5F91C5&FullText=1",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "source": "web_full_text",
  "version": "",
  "versions": [],
- "attachments": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26107800",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16220404&GUID=3EE11D30-7DB1-4602-96D2-FC08C41A025C"
+  }
+ ],
  "has_certified_copy": false,
  "sections_amended": [],
  "sections_cited": [],

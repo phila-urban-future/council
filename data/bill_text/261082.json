@@ -1,15 +1,20 @@
 {
  "file_number": "261082",
  "type": "Bill",
- "status": "IN COUNCIL",
+ "status": "IN COMMITTEE",
  "final_action": "",
  "title": "Authorizing the Department of Sanitation to issue a Request for Information regarding dumpster technology and the creation of franchised districts for collection, under certain terms and conditions.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8351653&GUID=CECFC5B3-A6C0-49DF-9AF1-67B27DCE6597&FullText=1",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "source": "web_full_text",
  "version": "",
  "versions": [],
- "attachments": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26108200",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16220595&GUID=018E3A0B-8044-45DB-8A07-B3B2BB0F90E2"
+  }
+ ],
  "has_certified_copy": false,
  "sections_amended": [],
  "sections_cited": [],

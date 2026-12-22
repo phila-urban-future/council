@@ -1,15 +1,20 @@
 {
  "file_number": "261080",
  "type": "Bill",
- "status": "IN COUNCIL",
+ "status": "IN COMMITTEE",
  "final_action": "",
  "title": "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” to add a new chapter establishing prohibitions and penalties related to anti-competitive retail practices, all under certain terms and conditions.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8351624&GUID=A0B79E5B-30D3-439E-9C1A-0998D11C126F&FullText=1",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "source": "web_full_text",
  "version": "",
  "versions": [],
- "attachments": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26108000",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16220444&GUID=E3AB1E0A-FDDF-419B-A6D4-B7B92DF612CC"
+  }
+ ],
  "has_certified_copy": false,
  "sections_amended": [],
  "sections_cited": [],

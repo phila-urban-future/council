@@ -4738,10 +4738,10 @@ meeting_key,date,body,body_slug,committee_ids,kind,legistar_meeting_ids,legistar
 2026-12-04-public_health,2026-12-04,Committee on Public Health and Human Services,public_health,public_health,committee,1467631;1467932,scheduled,10:00 AM,0,0,1,,,,legistar;agenda
 2026-12-07-public_health,2026-12-07,Committee on Public Health and Human Services,public_health,public_health,committee,1467688,scheduled,10:00 AM,0,0,1,,,,legistar;agenda
 2026-12-07-public_health-and-public_safety,2026-12-07,Joint Committees on Public Safety and Public Health and Human Services,public_health-and-public_safety,public_health;public_safety,committee,1470225,scheduled,10:00 AM,1,1,1,,,,legistar;actions;agenda
-2026-12-07-whole,2026-12-07,Committee of the Whole,whole,whole,committee,1465511,scheduled,1:00 PM,0,0,1,,,,legistar;agenda
+2026-12-07-whole,2026-12-07,Committee of the Whole,whole,whole,committee,1465511,scheduled,1:00 PM,1,1,1,,,,legistar;actions;agenda
 2026-12-08-whole,2026-12-08,Committee of the Whole,whole,whole,committee,1465527,scheduled,10:00 AM,8,8,9,,,,legistar;actions;agenda
-2026-12-09-environment,2026-12-09,Committee on the Environment,environment,environment,committee,1467993,scheduled,10:00 AM,0,0,1,,,,legistar;agenda
+2026-12-09-environment,2026-12-09,Committee on the Environment,environment,environment,committee,1467993,scheduled,10:00 AM,1,1,1,,,,legistar;actions;agenda
 2026-12-10-council,2026-12-10,CITY COUNCIL,council,,council,1457596,scheduled,10:00 AM,87,98,90,,,,legistar;actions;agenda
 2026-12-10-rules,2026-12-10,Committee on Rules,rules,rules,committee,1468315,scheduled,9:30 AM,1,1,1,,,,legistar;actions;agenda
-2026-12-15-legislative_oversight,2026-12-15,Committee on Legislative Oversight,legislative_oversight,legislative_oversight,committee,1467952,scheduled,1:00 PM,0,0,2,,,,legistar;agenda
+2026-12-15-legislative_oversight,2026-12-15,Committee on Legislative Oversight,legislative_oversight,legislative_oversight,committee,1467952,scheduled,1:00 PM,2,2,2,,,,legistar;actions;agenda
 2026-12-15-transportation,2026-12-15,Committee on Transportation and Public Utilities,transportation,transportation,committee,1467994,scheduled,10:00 AM,1,1,1,,,,legistar;actions;agenda

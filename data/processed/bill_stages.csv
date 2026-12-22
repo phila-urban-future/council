@@ -26259,7 +26259,7 @@ file_number,type,status,stage,stage_date,committee_ids,reached,skipped,on_agenda
 260219,Resolution,ADOPTED,adopted,2026-03-19,,introduced;final_passage_calendar;passed,,,,2026-03-19,0
 260220,Resolution,ADOPTED,adopted,2026-03-12,,introduced;final_passage_calendar;passed,,,,2026-03-12,0
 260221,Resolution,ADOPTED,adopted,2026-03-12,,introduced;final_passage_calendar;passed,,,,2026-03-12,0
-260222,Resolution,ADOPTED,adopted,2026-03-12,legislative_oversight,introduced;final_passage_calendar;passed;committee_agenda,,2026-12-15,1467952,2026-03-12,0
+260222,Resolution,ADOPTED,adopted,2026-03-12,legislative_oversight,introduced;final_passage_calendar;passed;committee_agenda,,2026-12-15,1467952,2026-03-12,1
 260223,Resolution,ADOPTED,adopted,2026-03-12,,introduced;final_passage_calendar;passed,,,,2026-03-12,0
 260224,Resolution,ADOPTED,adopted,2026-03-12,,introduced;final_passage_calendar;passed,,,,2026-03-12,0
 260225,Resolution,ADOPTED,adopted,2026-03-12,,introduced;final_passage_calendar;passed,,,,2026-03-12,0
@@ -26577,7 +26577,7 @@ file_number,type,status,stage,stage_date,committee_ids,reached,skipped,on_agenda
 260537,Resolution,ADOPTED,adopted,,,,,,,,0
 260538,Resolution,ADOPTED,adopted,,,,,,,,0
 260539,Resolution,ADOPTED,adopted,,,,,,,,0
-260540,Resolution,ADOPTED,adopted,,environment,committee_agenda,,2026-12-09,1467993,,0
+260540,Resolution,ADOPTED,adopted,,environment,committee_agenda,,2026-12-09,1467993,,1
 260541,Resolution,ADOPTED,adopted,,,,,,,,0
 260542,Resolution,ADOPTED,adopted,,,,,,,,0
 260543,Resolution,ADOPTED,adopted,,,,,,,,0
@@ -26749,7 +26749,7 @@ file_number,type,status,stage,stage_date,committee_ids,reached,skipped,on_agenda
 260709,Bill,ENACTED,enacted,2026-12-02,rules,introduced;referred;committee_agenda;first_reading;final_passage_calendar;council_agenda;passed;signed,,,,2026-12-02,1
 260710,Bill,ENACTED,enacted,2026-12-02,rules,introduced;referred;committee_agenda;first_reading;final_passage_calendar;council_agenda;passed;signed,,,,2026-12-02,2
 260711,Bill,ENACTED,enacted,2026-12-02,rules,introduced;referred;committee_agenda;first_reading;final_passage_calendar;council_agenda;passed;signed,,,,2026-12-02,1
-260712,Resolution,ADOPTED,adopted,2026-09-17,legislative_oversight,introduced;final_passage_calendar;passed;committee_agenda,,2026-12-15,1467952,2026-09-17,0
+260712,Resolution,ADOPTED,adopted,2026-09-17,legislative_oversight,introduced;final_passage_calendar;passed;committee_agenda,,2026-12-15,1467952,2026-09-17,1
 260713,Resolution,ADOPTED,adopted,2026-09-17,,introduced;final_passage_calendar;passed,,,,2026-09-17,0
 260714,Resolution,ADOPTED,adopted,2026-09-17,,introduced;final_passage_calendar;passed,,,,2026-09-17,0
 260715,Resolution,ADOPTED,adopted,2026-09-24,,introduced;final_passage_calendar;passed,,,,2026-09-24,0
@@ -27021,7 +27021,7 @@ file_number,type,status,stage,stage_date,committee_ids,reached,skipped,on_agenda
 260980,Bill,IN COMMITTEE,referred,2026-11-12,finance,introduced;referred;council_agenda,,2026-11-12,1457593,2026-11-12,0
 260981,Bill,HELD IN COMMITTEE,referred,,rules,council_agenda;committee_agenda,first_reading,2026-12-10,1457596,,1
 260982,Resolution,IN COMMITTEE,referred,2026-11-12,children_youth,introduced;referred;final_passage_calendar;council_agenda;passed,,2026-11-12,1457593,2026-11-12,0
-260983,Resolution,ADOPTED,adopted,2026-11-12,whole,introduced;referred;final_passage_calendar;council_agenda;passed;committee_agenda,,2026-12-07,1465511,2026-11-12,0
+260983,Resolution,ADOPTED,adopted,2026-11-12,whole,introduced;referred;final_passage_calendar;council_agenda;passed;committee_agenda,,2026-12-07,1465511,2026-11-12,1
 260984,Resolution,ADOPTED,adopted,2026-11-12,,introduced;final_passage_calendar;council_agenda;passed,,2026-11-12,1457593,2026-11-12,0
 260985,Resolution,ADOPTED,adopted,2026-11-12,,introduced;final_passage_calendar;council_agenda;passed,,2026-11-12,1457593,2026-11-12,0
 260986,Resolution,IN COMMITTEE,referred,2026-11-12,housing,introduced;referred;final_passage_calendar;council_agenda;passed,,2026-11-12,1457593,2026-11-12,0

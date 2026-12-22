@@ -122880,6 +122880,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260222,final_passage_calendar,2026-03-12,CITY COUNCIL,,,h36316185,Introduced and Ordered Placed on This Week's Final Passage Calendar,action,2026-03-12-council
 260222,passed,2026-03-12,CITY COUNCIL,,,h36316157,ADOPTED,action,2026-03-12-council
 260222,committee_agenda,2026-12-15,Committee on Legislative Oversight,legislative_oversight,1467952,,Items for Discussion,agenda,2026-12-15-legislative_oversight
+260222,committee_activity,2026-12-15,Committee on Legislative Oversight,legislative_oversight,,xc222ba3ad7e2,,action,2026-12-15-legislative_oversight
 260223,introduced,2026-03-12,CITY COUNCIL,,,h36316186,Introduced and Ordered Placed on This Week's Final Passage Calendar,action,2026-03-12-council
 260223,final_passage_calendar,2026-03-12,CITY COUNCIL,,,h36316186,Introduced and Ordered Placed on This Week's Final Passage Calendar,action,2026-03-12-council
 260223,passed,2026-03-12,CITY COUNCIL,,,h36316158,ADOPTED,action,2026-03-12-council
@@ -124351,9 +124352,10 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260538,council_activity,2026-05-14,CITY COUNCIL,,,xd3add60331bb,,action,2026-05-14-council
 260539,council_activity,2026-05-14,CITY COUNCIL,,,xd1f15a1d949e,,action,2026-05-14-council
 260539,council_activity,2026-05-14,CITY COUNCIL,,,x204f8dc175e5,,action,2026-05-14-council
-260540,council_activity,2026-05-14,CITY COUNCIL,,,xf8989e5fa6ef,,action,2026-05-14-council
 260540,council_activity,2026-05-14,CITY COUNCIL,,,xa9796aa5d35b,,action,2026-05-14-council
+260540,council_activity,2026-05-14,CITY COUNCIL,,,x2924d9128cd2,,action,2026-05-14-council
 260540,committee_agenda,2026-12-09,Committee on the Environment,environment,1467993,,Items for Discussion,agenda,2026-12-09-environment
+260540,committee_activity,2026-12-09,Committee on the Environment,environment,,x6fb8ee820141,,action,2026-12-09-environment
 260541,council_activity,2026-05-14,CITY COUNCIL,,,x5bb6145876de,,action,2026-05-14-council
 260541,council_activity,2026-05-14,CITY COUNCIL,,,xca135dddd4d1,,action,2026-05-14-council
 260542,council_activity,2026-05-14,CITY COUNCIL,,,xe1178e401da7,,action,2026-05-14-council
@@ -125001,6 +125003,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260712,final_passage_calendar,2026-09-17,CITY COUNCIL,,,h37661514,Introduced and Ordered Placed on This Week's Final Passage Calendar,action,2026-09-17-council
 260712,passed,2026-09-17,CITY COUNCIL,,,h37661558,ADOPTED,action,2026-09-17-council
 260712,committee_agenda,2026-12-15,Committee on Legislative Oversight,legislative_oversight,1467952,,Items for Discussion,agenda,2026-12-15-legislative_oversight
+260712,committee_activity,2026-12-15,Committee on Legislative Oversight,legislative_oversight,,xb4517810e5f5,,action,2026-12-15-legislative_oversight
 260713,introduced,2026-09-17,CITY COUNCIL,,,h37661515,Introduced and Ordered Placed on This Week's Final Passage Calendar,action,2026-09-17-council
 260713,final_passage_calendar,2026-09-17,CITY COUNCIL,,,h37661515,Introduced and Ordered Placed on This Week's Final Passage Calendar,action,2026-09-17-council
 260713,passed,2026-09-17,CITY COUNCIL,,,h37661559,ADOPTED,action,2026-09-17-council
@@ -126438,6 +126441,7 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260983,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Resolutions,agenda,2026-11-12-council
 260983,passed,2026-11-12,CITY COUNCIL,,,h38130645,ADOPTED & REFERRED,action,2026-11-12-council
 260983,committee_agenda,2026-12-07,Committee of the Whole,whole,1465511,,Items for Discussion,agenda,2026-12-07-whole
+260983,committee_activity,2026-12-07,Committee of the Whole,whole,,x84e5cdec33df,,action,2026-12-07-whole
 260984,introduced,2026-11-12,CITY COUNCIL,,,h38140596,Introduced and Ordered Placed on This Week's Final Passage Calendar,action,2026-11-12-council
 260984,final_passage_calendar,2026-11-12,CITY COUNCIL,,,h38140596,Introduced and Ordered Placed on This Week's Final Passage Calendar,action,2026-11-12-council
 260984,council_agenda,2026-11-12,CITY COUNCIL,,1457593,,Resolutions,agenda,2026-11-12-council

@@ -1,15 +1,20 @@
 {
  "file_number": "261084",
  "type": "Bill",
- "status": "IN COUNCIL",
+ "status": "IN COMMITTEE",
  "final_action": "",
  "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Clearfield Street, 20th Street, Toronto Street, and 21st Street.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8351655&GUID=5C0FF66D-6CD8-4264-97C5-64E087037B05&FullText=1",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "source": "web_full_text",
  "version": "",
  "versions": [],
- "attachments": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26108400",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16220688&GUID=8243245B-CDB6-440B-A11B-740517EAAA59"
+  }
+ ],
  "has_certified_copy": false,
  "sections_amended": [],
  "sections_cited": [

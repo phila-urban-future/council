@@ -1,15 +1,20 @@
 {
  "file_number": "261079",
  "type": "Bill",
- "status": "IN COUNCIL",
+ "status": "IN COMMITTEE",
  "final_action": "",
  "title": "Amending Title 21 of The Philadelphia Code by adding a new chapter entitled “Unmanned Aircraft Systems” to establish definitions and create reporting requirements regarding the use of Unmanned Aircraft Systems (UAS), commonly known as drones.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8351623&GUID=6710DF83-877B-4583-BC96-6AA19143347D&FullText=1",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "source": "web_full_text",
  "version": "",
  "versions": [],
- "attachments": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26107900",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16220443&GUID=FDE1A81B-4287-4D14-AA6F-559F803E04E3"
+  }
+ ],
  "has_certified_copy": false,
  "sections_amended": [],
  "sections_cited": [],

@@ -2708,8 +2708,8 @@ file_number,year,seq,action_date,body,action,result,tally,history_url
 190466,2019,1,6/5/2019,Committee on Streets and Services,,,,
 190466,2019,2,6/5/2019,Committee on Streets and Services,,,,
 190466,2019,3,5/23/2019,CITY COUNCIL,,,,
-190467-A,2019,0,6/13/2019,CITY COUNCIL,READ,,,https://phila.legistar.com/HistoryDetail.aspx?ID=17935432&GUID=2E76A96B-4460-4445-A16D-56CF95900503
-190467-A,2019,1,6/13/2019,CITY COUNCIL,AMENDED,,,https://phila.legistar.com/HistoryDetail.aspx?ID=17983445&GUID=D6E28832-F8EE-49A4-A91F-78BF7F8ED0A2
+190467-A,2019,0,6/13/2019,CITY COUNCIL,AMENDED,,,https://phila.legistar.com/HistoryDetail.aspx?ID=17983445&GUID=D6E28832-F8EE-49A4-A91F-78BF7F8ED0A2
+190467-A,2019,1,6/13/2019,CITY COUNCIL,READ,,,https://phila.legistar.com/HistoryDetail.aspx?ID=17935432&GUID=2E76A96B-4460-4445-A16D-56CF95900503
 190467-A,2019,2,6/13/2019,CITY COUNCIL,ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING.,,,https://phila.legistar.com/HistoryDetail.aspx?ID=17983446&GUID=073928CB-4860-41FF-861A-B97E107EA44C
 190467-A,2019,3,6/6/2019,CITY COUNCIL,,,,
 190467-A,2019,4,6/6/2019,CITY COUNCIL,,,,
@@ -31090,8 +31090,9 @@ file_number,year,seq,action_date,body,action,result,tally,history_url
 260220,2026,1,3/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316183&GUID=E8ACF195-E8F5-49BE-AA70-439D5F100861
 260221,2026,0,3/12/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316156&GUID=A22BD22C-9BC2-4CBC-99DC-D9824CBC4D95
 260221,2026,1,3/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316184&GUID=D76CDFB9-4525-4E0C-9BC3-0C1968B24C2B
-260222,2026,0,3/12/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316157&GUID=987B127B-0CDB-4113-90A0-9121AEC024AE
-260222,2026,1,3/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316185&GUID=D44446FA-510C-44F0-B6A5-8B9E31565586
+260222,2026,0,12/15/2026,Committee on Legislative Oversight,,,,
+260222,2026,1,3/12/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316157&GUID=987B127B-0CDB-4113-90A0-9121AEC024AE
+260222,2026,2,3/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316185&GUID=D44446FA-510C-44F0-B6A5-8B9E31565586
 260223,2026,0,3/12/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316158&GUID=5ED61AAF-DA75-48C4-984F-CB5722AD981A
 260223,2026,1,3/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316186&GUID=ACC3B2E3-F915-447D-99F5-75152E3A66D2
 260224,2026,0,3/12/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=36316159&GUID=4C50BD37-4A5C-428A-ABB6-EE598AEB0F31
@@ -32377,8 +32378,9 @@ file_number,year,seq,action_date,body,action,result,tally,history_url
 260538,2026,1,5/14/2026,CITY COUNCIL,,,,
 260539,2026,0,5/14/2026,CITY COUNCIL,,,,
 260539,2026,1,5/14/2026,CITY COUNCIL,,,,
-260540,2026,0,5/14/2026,CITY COUNCIL,,,,
+260540,2026,0,12/9/2026,Committee on the Environment,,,,
 260540,2026,1,5/14/2026,CITY COUNCIL,,,,
+260540,2026,2,5/14/2026,CITY COUNCIL,,,,
 260541,2026,0,5/14/2026,CITY COUNCIL,,,,
 260541,2026,1,5/14/2026,CITY COUNCIL,,,,
 260542,2026,0,5/14/2026,CITY COUNCIL,,,,
@@ -32822,8 +32824,9 @@ file_number,year,seq,action_date,body,action,result,tally,history_url
 260711,2026,4,10/29/2026,CITY COUNCIL,READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,,,https://phila.legistar.com/HistoryDetail.aspx?ID=38026942&GUID=D275C38C-1246-4222-B31F-3726A33570CD
 260711,2026,5,10/27/2026,Committee on Rules,,,,
 260711,2026,6,9/17/2026,CITY COUNCIL,Introduced and Referred,,,https://phila.legistar.com/HistoryDetail.aspx?ID=37661513&GUID=CB5EDAC1-2DC5-4DA5-835F-489C21E634CA
-260712,2026,0,9/17/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=37661514&GUID=7C06B84B-F414-4126-9177-8E37B168B791
-260712,2026,1,9/17/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=37661558&GUID=7622268A-CE26-4F1B-AC82-EB80AF5342B0
+260712,2026,0,12/15/2026,Committee on Legislative Oversight,,,,
+260712,2026,1,9/17/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=37661514&GUID=7C06B84B-F414-4126-9177-8E37B168B791
+260712,2026,2,9/17/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=37661558&GUID=7622268A-CE26-4F1B-AC82-EB80AF5342B0
 260713,2026,0,9/17/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=37661515&GUID=BD71813B-E8A6-4A27-861E-97EF7ECF5E0E
 260713,2026,1,9/17/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=37661559&GUID=F8811E01-5F22-400A-A247-222EE88AE624
 260714,2026,0,9/17/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=37661516&GUID=1E46447E-7A02-4EE0-8197-814456EA343D
@@ -33595,8 +33598,9 @@ file_number,year,seq,action_date,body,action,result,tally,history_url
 260981,2026,0,12/10/2026,Committee on Rules,,,,
 260982,2026,0,11/12/2026,CITY COUNCIL,ADOPTED & REFERRED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=38130644&GUID=B175481A-A19C-4C92-A0F1-465C2E74AFA3
 260982,2026,1,11/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=38140594&GUID=EC6F1A88-2826-49FD-B6CF-1C456D940B90
-260983,2026,0,11/12/2026,CITY COUNCIL,ADOPTED & REFERRED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=38130645&GUID=643AF5E3-ED74-40D8-9744-D5955AD8BC2D
-260983,2026,1,11/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=38140595&GUID=D1186FD8-635F-43BD-873F-70F046F0D46D
+260983,2026,0,12/7/2026,Committee of the Whole,,,,
+260983,2026,1,11/12/2026,CITY COUNCIL,ADOPTED & REFERRED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=38130645&GUID=643AF5E3-ED74-40D8-9744-D5955AD8BC2D
+260983,2026,2,11/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=38140595&GUID=D1186FD8-635F-43BD-873F-70F046F0D46D
 260984,2026,0,11/12/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=38130646&GUID=20BA8DA2-2B8B-4B86-B3C3-B407EF89752A
 260984,2026,1,11/12/2026,CITY COUNCIL,Introduced and Ordered Placed on This Week's Final Passage Calendar,,,https://phila.legistar.com/HistoryDetail.aspx?ID=38140596&GUID=966EE948-D22E-4B5F-B021-1437AC7FFB65
 260985,2026,0,11/12/2026,CITY COUNCIL,ADOPTED,Pass,,https://phila.legistar.com/HistoryDetail.aspx?ID=38130647&GUID=997D0D33-5F7B-4F1D-9EE6-435FF8B4A0C3

@@ -1,15 +1,20 @@
 {
  "file_number": "261081",
  "type": "Bill",
- "status": "IN COUNCIL",
+ "status": "IN COMMITTEE",
  "final_action": "",
  "title": "Authorizing transfers in appropriations for Fiscal Year 2026 from: the General Fund, the Water Fund, the Water Residual Fund, the Grants Revenue Fund, and the Aviation Fund, all from certain or all City offices, departments, boards and commissions; to the General Fund, the Water Fund, the Water Residual Fund and the Aviation Fund, all to certain or all City offices, departments, boards and commissions.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8351652&GUID=160C0F26-A99C-4686-BD7A-C553FAC0F8EC&FullText=1",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "source": "web_full_text",
  "version": "",
  "versions": [],
- "attachments": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26108100",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16220538&GUID=4980D1A2-0084-4C31-82C2-A7862C9E39A8"
+  }
+ ],
  "has_certified_copy": false,
  "sections_amended": [],
  "sections_cited": [],

@@ -1,15 +1,20 @@
 {
  "file_number": "261077",
  "type": "Bill",
- "status": "IN COUNCIL",
+ "status": "IN COMMITTEE",
  "final_action": "",
  "title": "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses,” by adding a new section regulating the hours of operation of certain establishments in the Third Councilmanic District in the area of 38th Street, Filbert Street, 41st Street, and Ludlow Street, and on in the area of Westminster Avenue, N. 40th Street, Haverford Avenue, and North 46th Street, and providing for penalties, all under certain terms and conditions.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8351621&GUID=9FFF08B0-66EC-49E4-9C0F-8E947519CFF0&FullText=1",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "source": "web_full_text",
  "version": "",
  "versions": [],
- "attachments": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26107700",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16220428&GUID=BCBDF34F-406B-49DA-966D-530FEA6C8FBF"
+  }
+ ],
  "has_certified_copy": false,
  "sections_amended": [
   "9-648"

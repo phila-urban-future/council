@@ -1,15 +1,20 @@
 {
  "file_number": "261085",
  "type": "Bill",
- "status": "IN COUNCIL",
+ "status": "IN COMMITTEE",
  "final_action": "",
  "title": "Amending Title 9, entitled \"Regulation of Businesses, Trades and Professions,\" to provide for the suspension of the license of any food or grocery business found to have engaged in illegal dumping, and to require remediation and a neighborhood abatement plan as a condition of reinstatement.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8351729&GUID=37D667A0-94E9-4488-A7EF-6E39D5AA483C&FullText=1",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "source": "web_full_text",
  "version": "",
  "versions": [],
- "attachments": [],
+ "attachments": [
+  {
+   "name": "Bill No. 26108500",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=16220689&GUID=1C5A9B70-181F-436C-91D6-66AD4286B80F"
+  }
+ ],
  "has_certified_copy": false,
  "sections_amended": [
   "9-648"
