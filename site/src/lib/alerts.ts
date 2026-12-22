@@ -8,7 +8,8 @@ import { DATA_DIR, bodyLabel, fmtDate, getStore, readCsv, seatOf } from "./data"
 export interface CpufIssue { id: string; group: "housing" | "transportation"; name: string }
 export const CPUF_GROUPS = { housing: "Housing", transportation: "Transportation" } as const;
 export const CPUF_FLAGS: Record<string, string> = {
-  short_term_rentals: "Short-term rentals", data_centers: "Data centers", ai: "Artificial intelligence", broadband: "Broadband",
+  short_term_rentals: "Short-term rentals", data_centers: "Data centers", ai: "Artificial intelligence",
+  open_data: "Open data & public records", digital_privacy: "Digital privacy", drones: "Drones & delivery robots", broadband: "Broadband",
 };
 
 export type EventKind = "introduced" | "hearing_scheduled" | "agenda_posted" | "out_of_committee" | "passed" | "signed" | "vetoed";

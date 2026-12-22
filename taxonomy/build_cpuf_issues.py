@@ -12,7 +12,7 @@ Writes
     taxonomy/bill_cpuf_issues.csv  file_number, issues, flags, basis (topics | rules)
 
 Bills that only communicate, honor someone, set procedure or appoint people get no issue. A newer subject without its
-own topic (short-term rentals, data centers, artificial intelligence) is a flag read from the title.
+own topic (short-term rentals, data centers, artificial intelligence, open data, digital privacy, drones) is a flag read from the title.
 """
 from __future__ import annotations
 
@@ -32,6 +32,11 @@ TITLE_FLAGS = {
     "short_term_rentals": r"short[- ]term rental",
     "data_centers": r"data cent(?:er|re)",
     "ai": r"artificial intelligence",
+    "open_data": r"\bopen (?:data|records?)\b|\bpublic data\b|\bdata portal|\bright[- ]to[- ]know\b|\bdata (?:sharing|transparency)\b",
+    "digital_privacy": r"\b(?:data|digital|consumer|online) privacy\b|\bprivacy of (?:\w+ ){0,3}information\b|\bpersonal data\b|\bdata breach"
+                       r"|\bbiometric|\bfacial recognition\b|\blicen[sc]e plate (?:reader|recognition)|\bvideo surveillance\b"
+                       r"|\bsurveillance (?:camera|technolog)|\bsurveillance\b[^.;]{0,40}\bpricing\b",
+    "drones": r"\bdrones?\b|\bunmanned (?:aerial|aircraft)|\bdelivery robots?\b",
 }
 
 
