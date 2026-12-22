@@ -1,49 +1,49 @@
-overlay,rezoned_lots_under_1_acre,rezoned_lots_2020_on,share_of_rezoned_lots,share_2020_on,in_force_from,homes_effect_measured,net_homes_without_overlay,net_homes_with_overlay,regulates,homes_effect_expected
-/VDO,29009,2648.0,0.242,0.097,assumed from 2012 Code,yes,-10363.0,-9782.0,density in CMX-2 and I-1; no accessory units,measured
-/MIN,21538,4353.0,0.18,0.159,assumed from 2012 Code,yes,-12831.0,-12831.0,inclusionary housing; its own density table,partly measured
-/AHC,11036,4213.0,0.092,0.154,assumed from 2012 Code,no,,,airport hazard (height limits),possible: no rule source yet
-/NCO,10566,43.0,0.088,0.002,assumed from 2012 Code,no,,,Planning Commission review of new construction,none expected (process)
-/FDO,10141,2952.0,0.085,0.108,assumed from 2012 Code,yes,-9606.0,-9606.0,density in CMX-2; uses,measured
-/CTR,6903,517.0,0.058,0.019,assumed from 2012 Code,no,,,"Center City: bonus eligibility, parking, one FAR area",bonus figures only
-/EDO,6618,2935.0,0.055,0.107,assumed from 2012 Code,yes,-7579.0,-7579.0,uses; density,measured
-/NCP,6239,108.0,0.052,0.004,assumed from 2012 Code,no,,,North Central Philadelphia,unknown: not reviewed
-Use-Specific Standards,3989,585.0,0.033,0.021,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/NCA,3118,250.0,0.026,0.009,assumed from 2012 Code,no,,,commercial corridors: uses and design,unknown: not reviewed
-Open Space and Natural Resources,2703,138.0,0.023,0.005,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/NIS,2428,2428.0,0.02,0.089,2023-09,no,,,use (bars narcotics injection sites),none expected
-/WWO,1956,132.0,0.016,0.005,assumed from 2012 Code,no,,,Wissahickon watershed: impervious cover 20 to 45%,possible: small area
-/UCO,1102,185.0,0.009,0.007,2025-12,no,,,process overlay for campus property,none expected
-Accessory Sign Controls,1082,285.0,0.009,0.01,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/NDO,1049,7.0,0.009,0.0,assumed from 2012 Code,no,,,uses in commercial corridors,unknown: needs review
-/TEN,588,505.0,0.005,0.018,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/NE,588,505.0,0.005,0.018,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/FNE,588,505.0,0.005,0.018,assumed from 2012 Code,yes,-31.0,-31.0,Far Northeast: height and parking,measured
-Non-Accessory Signs,570,45.0,0.005,0.002,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/CDO,328,0.0,0.003,0.0,assumed from 2012 Code,no,,,Central Delaware: setbacks and bonuses,bonus figures only
-/EOD,254,0.0,0.002,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-Motor Vehicle Parking Ratios,222,27.0,0.002,0.001,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/YOD,144,90.0,0.001,0.003,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/SNM,142,0.0,0.001,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/PCH,136,0.0,0.001,0.0,assumed from 2012 Code,yes,-482.0,-584.0,Chinatown,measured
-/GAO,61,21.0,0.001,0.001,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/HHC,54,54.0,0.0,0.002,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/ECO,39,0.0,0.0,0.0,assumed from 2012 Code,no,,,East Callowhill: bonuses,bonus figures only
-/NHO,37,0.0,0.0,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-Dimensional Standards,22,10.0,0.0,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/WWA,20,0.0,0.0,0.0,2015-04,no,,,not reviewed,unknown: not reviewed
-Wissahickon Watershed Impervious Coverage Restriction 45%,20,0.0,0.0,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/SEV,16,16.0,0.0,0.001,2025-12,no,,,uses; ground-floor frontage on American Street,small
-Center City Overlay District,16,1.0,0.0,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-Wissahickon Watershed Impervious Coverage Restriction 35%,14,0.0,0.0,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-Wissahickon Watershed Impervious Coverage Restriction 20%,12,0.0,0.0,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/UED,12,12.0,0.0,0.0,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-Wissahickon Watershed Impervious Coverage Restriction 27%,8,,0.0,,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-Wissahickon Watershed Impervious Coverage Restriction Determination Requires Additional Analysis Contact Planning Commission at planning@phila.gov,8,,0.0,,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/WST,7,,0.0,,assumed from 2012 Code,yes,,,West overlay,measured
-Medical Marijuana Dispensary Separation Requirement For Designated Areas,5,,0.0,,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/CGC,5,,0.0,,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/SMH,3,,0.0,,2021-11,no,,,not reviewed,unknown: not reviewed
-/DRC,2,,0.0,,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
-/TSO,1,,0.0,,assumed from 2012 Code,yes,,,transit-oriented sub-area,measured
-/CAO,1,,0.0,,assumed from 2012 Code,no,,,"City Avenue: occupied area 80%, impervious cover",possible: small area
-/ENV,1,,0.0,,assumed from 2012 Code,no,,,not reviewed,unknown: not reviewed
+overlay,rezoned_lots_under_1_acre,rezoned_lots_2020_on,share_of_rezoned_lots,share_2020_on,in_force_from,homes_effect_measured,net_homes_without_overlay,net_homes_with_overlay,homes_effect_expected
+/VDO,29009,2648.0,0.242,0.097,assumed from 2012 Code,yes,-10363.0,-9782.0,measured
+/AHC,11036,4213.0,0.092,0.154,assumed from 2012 Code,no,,,possible: no rule source yet
+/NCO,10566,43.0,0.088,0.002,assumed from 2012 Code,no,,,none expected (process)
+/FDO,10141,2952.0,0.085,0.108,assumed from 2012 Code,yes,-9606.0,-9606.0,measured
+/TOC,8651,1460.0,0.072,0.053,assumed from 2012 Code,yes,-798.0,-798.0,measured
+/CTR,6903,517.0,0.058,0.019,assumed from 2012 Code,no,,,bonus figures only
+/EDO,6618,2935.0,0.055,0.107,assumed from 2012 Code,yes,-7579.0,-7579.0,measured
+/NCP,6239,108.0,0.052,0.004,assumed from 2012 Code,no,,,unknown: not reviewed
+Use-Specific Standards,3989,585.0,0.033,0.021,assumed from 2012 Code,no,,,unknown: not reviewed
+/NCA,3118,250.0,0.026,0.009,assumed from 2012 Code,no,,,unknown: not reviewed
+Open Space and Natural Resources,2703,138.0,0.023,0.005,assumed from 2012 Code,no,,,unknown: not reviewed
+/NIS,2428,2428.0,0.02,0.089,2023-09,no,,,none expected
+/WWO,1956,132.0,0.016,0.005,assumed from 2012 Code,no,,,possible: small area
+/UCO,1102,185.0,0.009,0.007,2026-01,no,,,none expected
+Accessory Sign Controls,1082,285.0,0.009,0.01,assumed from 2012 Code,no,,,unknown: not reviewed
+/NDO,1049,7.0,0.009,0.0,assumed from 2012 Code,no,,,unknown: needs review
+/TEN,588,505.0,0.005,0.018,assumed from 2012 Code,no,,,unknown: not reviewed
+/FNE,588,505.0,0.005,0.018,assumed from 2012 Code,yes,-31.0,-31.0,measured
+/NE,588,505.0,0.005,0.018,assumed from 2012 Code,no,,,unknown: not reviewed
+Non-Accessory Signs,570,45.0,0.005,0.002,assumed from 2012 Code,no,,,unknown: not reviewed
+/CDO,328,0.0,0.003,0.0,assumed from 2012 Code,no,,,bonus figures only
+/EOD,254,0.0,0.002,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+Motor Vehicle Parking Ratios,222,27.0,0.002,0.001,assumed from 2012 Code,no,,,unknown: not reviewed
+/YOD,144,90.0,0.001,0.003,assumed from 2012 Code,no,,,unknown: not reviewed
+/SNM,142,0.0,0.001,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+/PCH,136,0.0,0.001,0.0,assumed from 2012 Code,yes,-482.0,-584.0,measured
+/GAO,61,21.0,0.001,0.001,assumed from 2012 Code,no,,,unknown: not reviewed
+/MIN,54,54.0,0.0,0.002,2022-07,yes,250.0,250.0,partly measured
+/HHC,54,54.0,0.0,0.002,assumed from 2012 Code,no,,,unknown: not reviewed
+/ECO,39,0.0,0.0,0.0,assumed from 2012 Code,no,,,bonus figures only
+/NHO,37,0.0,0.0,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+Dimensional Standards,22,10.0,0.0,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+Wissahickon Watershed Impervious Coverage Restriction 45%,20,0.0,0.0,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+/WWA,20,0.0,0.0,0.0,2015-04,no,,,unknown: not reviewed
+Center City Overlay District,16,1.0,0.0,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+Wissahickon Watershed Impervious Coverage Restriction 35%,14,0.0,0.0,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+/UED,12,12.0,0.0,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+Wissahickon Watershed Impervious Coverage Restriction 20%,12,0.0,0.0,0.0,assumed from 2012 Code,no,,,unknown: not reviewed
+Wissahickon Watershed Impervious Coverage Restriction 27%,8,,0.0,,assumed from 2012 Code,no,,,unknown: not reviewed
+Wissahickon Watershed Impervious Coverage Restriction Determination Requires Additional Analysis Contact Planning Commission at planning@phila.gov,8,,0.0,,assumed from 2012 Code,no,,,unknown: not reviewed
+/WST,7,,0.0,,assumed from 2012 Code,yes,,,measured
+/CGC,5,,0.0,,assumed from 2012 Code,no,,,unknown: not reviewed
+Medical Marijuana Dispensary Separation Requirement For Designated Areas,5,,0.0,,assumed from 2012 Code,no,,,unknown: not reviewed
+/SMH,3,,0.0,,2021-11,no,,,unknown: not reviewed
+/DRC,2,,0.0,,assumed from 2012 Code,no,,,unknown: not reviewed
+/ENV,1,,0.0,,assumed from 2012 Code,no,,,unknown: not reviewed
+/TSO,1,,0.0,,assumed from 2012 Code,yes,,,measured
+/CAO,1,,0.0,,assumed from 2012 Code,no,,,possible: small area
