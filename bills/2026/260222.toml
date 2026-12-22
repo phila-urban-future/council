@@ -12,19 +12,24 @@ work_kind = "hearing_authorization"
 year = 2026
 
 [[actions]]
+body = "Committee on Legislative Oversight"
+date = "2026-12-15"
+seq = 0
+
+[[actions]]
 action = "ADOPTED"
 body = "CITY COUNCIL"
 date = "2026-03-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36316157&GUID=987B127B-0CDB-4113-90A0-9121AEC024AE"
 result = "Pass"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
 body = "CITY COUNCIL"
 date = "2026-03-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36316185&GUID=D44446FA-510C-44F0-B6A5-8B9E31565586"
-seq = 1
+seq = 2
 
 [[sponsors]]
 legistar_name = "Councilmember Landau"

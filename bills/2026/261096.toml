@@ -6,7 +6,7 @@ final_action = "2026-12-10"
 outcome = "passed"
 prime_sponsor = "gilmore_richardson"
 status = "ADOPTED"
-title = "Honoring, Celebrating and Congratulating the Omega Omega Chapter of Alpha Kappa Alpha Sorority, Incorporated® on the occasion of its 100th Anniversary."
+title = "Honoring, celebrating and congratulating the Omega Omega Chapter of Alpha Kappa Alpha Sorority, Incorporated® on the occasion of its 100th Anniversary."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8352154&GUID=1B6A7731-007E-40B7-87BD-2AFC05CB763C&Options=&Search="
 work_kind = "ceremonial"
@@ -81,3 +81,9 @@ legistar_name = "Councilmember Ahmad"
 member_id = "ahmad"
 role = "co"
 seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 10
