@@ -16,7 +16,7 @@ const plural = (n: number, one: string, many = `${one}s`) => `${n.toLocaleString
 ---
 <Layout title="Meetings" description="Every Philadelphia City Council session and committee meeting since 2000, and what happened to each bill at it.">
   <h1>Meetings</h1>
-  <p class="lede">Every Council session and committee meeting since 2000 ({plural(all.length, "meeting")}), and what happened to each bill at it. For what&rsquo;s on the calendar next, see <a href={`${base}/agendas/`}>Agendas</a>.</p>
+  <p class="lede">Every Council session and committee meeting since 2000 ({plural(all.length, "meeting")}), and what happened to each bill at it. For what&rsquo;s on the calendar next, see <a href={`${base}/agendas/`}>Agendas</a>. For one committee&rsquo;s meetings and bills, see <a href={`${base}/committees/`}>Committees</a>.</p>
 
   <h2>Most recent</h2>
   <ul class="mlist">
