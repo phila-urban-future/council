@@ -1,0 +1,65 @@
+---
+// Email signup, posting straight to Buttondown's embed-subscribe endpoint: a plain form, as
+// Buttondown's docs require, so its CAPTCHA and confirmation steps work. Ported from the
+// Pennsylvania site's src/components/Signup.astro.
+// Off until BUTTONDOWN_USERNAME is set at build time; SIGNUP_PREVIEW=1 shows it without a
+// working action, for review.
+//
+// Every signup gets the tag "Council site", to tell where it came from (the Pennsylvania site's
+// is "PA legislature site"). Checked subjects become tags too, by their names in
+// taxonomy/shared_areas.csv. The two sites share those subjects, so a tag means the same thing
+// from either one. Buttondown creates a tag the first time it sees one. What CPUF sends to which
+// tags is a separate decision: the boxes say what someone cares about, not a feed they get.
+import { areas } from "../lib/data";
+// `source` adds a second tag, to tell which page a signup came from.
+interface Props { variant?: "full" | "compact"; source?: string }
+const { variant = "compact", source } = Astro.props;
+const user = process.env.BUTTONDOWN_USERNAME;
+const preview = process.env.SIGNUP_PREVIEW === "1";
+const action = user ? `https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(user)}` : "#";
+// The same subjects the Pennsylvania form offers: all but city property, ceremonial and other.
+const subjects = areas().areas.filter((a) => !["city_property", "ceremonial", "other"].includes(a.id));
+---
+{(user || preview) && (
+  <section class={`signup signup--${variant}`} aria-labelledby={`signup-${variant}`}>
+    <h2 id={`signup-${variant}`}>Get updates by email</h2>
+    <p class="small">Updates about Philadelphia City Council and this record, from the Center for Philadelphia&rsquo;s Urban Future. You&rsquo;ll get an email to confirm, and every email has an unsubscribe link.</p>
+    {/* The popup shows Buttondown's confirmation page. If it's blocked, the form still posts to a new tab. */}
+    <form action={action} method="post" target="popupwindow" class="signup__form"
+      onsubmit={user ? `window.open('https://buttondown.com/${encodeURIComponent(user)}', 'popupwindow')` : "return false"}>
+      <div class="signup__row">
+        <label for={`bd-email-${variant}`} class="sr">Email address</label>
+        <input type="email" name="email" id={`bd-email-${variant}`} required autocomplete="email" placeholder="you@example.org" />
+        <button type="submit">Sign up</button>
+      </div>
+      <input type="hidden" name="tag" value="Council site" />
+      {source && <input type="hidden" name="tag" value={source} />}
+      <input type="hidden" name="embed" value="1" />
+      {variant === "full" && subjects.length > 0 && (
+        <fieldset class="signup__subjects">
+          <legend class="small">Subjects you care about (optional)</legend>
+          {subjects.map((a) => (
+            <label class="small"><input type="checkbox" name="tag" value={a.name} /> {a.name}</label>
+          ))}
+        </fieldset>
+      )}
+    </form>
+    {!user && <p class="small muted">Preview: this form isn&rsquo;t connected to a list yet.</p>}
+    <p class="small muted">Your address goes to <a href="https://buttondown.com/legal/privacy">Buttondown</a>, which sends CPUF&rsquo;s email. CPUF doesn&rsquo;t sell or share it.</p>
+  </section>
+)}
+<style>
+  .signup { border: 1px solid var(--ink); border-radius: 8px; padding: 14px 18px; background: var(--card); margin: 28px 0; max-width: 760px; }
+  .signup h2 { margin: 2px 0 6px; font-size: 1.1rem; }
+  .signup p { margin: 0 0 8px; }
+  .signup__row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+  .signup__row input { flex: 1 1 260px; padding: 9px 12px; font: inherit; color: var(--ink); border: 1px solid var(--muted); border-radius: 6px; background: #fff; }
+  .signup__row button { padding: 9px 18px; font: inherit; font-weight: 600; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  .signup__row button:hover { background: #fff; color: var(--accent); }
+  .signup input:focus-visible, .signup button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .signup__subjects { border: 0; padding: 0; margin: 4px 0 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 4px 16px; }
+  .signup__subjects legend { margin-bottom: 6px; padding: 0; color: var(--muted); }
+  .signup__subjects label { display: flex; gap: 8px; align-items: center; cursor: pointer; }
+  .signup__subjects input { accent-color: var(--accent); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
