@@ -300,6 +300,33 @@ export const OVERLAY_KIND: Record<string, string> = {
   repeals: "Repeals and replaces the rules of",
 };
 
+// A member's zoning totals since the 2012 Zoning Code, from BPN (Build Philly Now): bills they led that
+// became law. Rezonings with fewer than ten properties have no homes figure in the file.
+export interface MemberZoning {
+  map?: { bills: number; acres: number; properties: number; up: number; down: number; netHomes?: number };
+  overlay?: { bills: number; created: number; expanded: number; shrunk: number; amended: number; repealed: number; stricter: number; looser: number; unranked: number };
+}
+let mzCache: Map<string, MemberZoning> | null = null;
+export function memberZoning(id: string): MemberZoning | undefined {
+  if (!mzCache) {
+    const zh = (f: string) => path.join(DATA_DIR, "zoning_history", f);
+    const m = new Map<string, MemberZoning>();
+    const get = (k: string) => { let z = m.get(k); if (!z) m.set(k, z = {}); return z; };
+    if (fs.existsSync(zh("council_aggregates.csv"))) for (const r of readCsv(zh("council_aggregates.csv")))
+      if (r.group === "member" && r.basis === "measured_map_change") get(r.member_id).map = {
+        bills: Number(r.bills), acres: Number(r.acres), properties: Number(r.property_rezonings), up: Number(r.properties_upzoned), down: Number(r.properties_downzoned),
+        netHomes: r.net_homes_lots_under_1_acre === "" ? undefined : Number(r.net_homes_lots_under_1_acre),
+      };
+    if (fs.existsSync(zh("overlay_member_terms.csv"))) for (const r of readCsv(zh("overlay_member_terms.csv")))
+      if (r.group === "member" && r.term === "all") get(r.prime_sponsor).overlay = {
+        bills: Number(r.bills), created: Number(r.created), expanded: Number(r.expanded), shrunk: Number(r.shrunk), amended: Number(r.amended), repealed: Number(r.repealed_or_renamed),
+        stricter: Number(r.use_rules_stricter), looser: Number(r.use_rules_looser), unranked: Number(r.use_rules_not_ranked),
+      };
+    mzCache = m;
+  }
+  return mzCache.get(id);
+}
+
 export const fmtAcres = (a: number) => (a < 0.1 ? "under 0.1 acre" : `${a < 10 ? a.toFixed(1) : Math.round(a).toLocaleString()} acre${a.toFixed(1) === "1.0" ? "" : "s"}`);
 
 export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?.name ?? id ?? "";
