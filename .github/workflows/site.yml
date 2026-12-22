@@ -57,6 +57,12 @@ jobs:
         working-directory: site
       - run: npm run build
         working-directory: site
+        env:
+          # The email signup form (site/src/components/Signup.astro) appears once this repository
+          # variable is set (Settings > Secrets and variables > Actions > Variables). Unset, it is
+          # empty and the forms and the Get updates link are left out. Pull request
+          # builds (checked here, never published) see the same value as main.
+          BUTTONDOWN_USERNAME: ${{ vars.BUTTONDOWN_USERNAME }}
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
