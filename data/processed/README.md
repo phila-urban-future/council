@@ -239,6 +239,43 @@ Two meetings of one body on one day share a key. About 40 Council dates have
 only one or two bills recorded; some are real (the 2020 inaugural session),
 others may be actions Legistar dated off a session day.
 
+## `bill_durations.csv` — how long each bill took
+
+**Key:** `file_number`. One row per bill (resolutions are left out: most are
+adopted the day they are introduced). Built by `pipeline/durations.py`.
+
+| Column | Meaning |
+|---|---|
+| `term`, `act_type`, `prime_sponsor`, `committee_ids`, `outcome` | Council term it was introduced in; kind of bill (`taxonomy/bill_acts.csv`); first sponsor's `member_id`; its last committee(s); its stage in `bill_stages.csv` |
+| `introduced_date`, `first_hearing_date`, `reported_date`, `passed_date`, `mayor_date` | the milestones. `reported` is the last report before passage, `passed` the last passage before the Mayor acted |
+| `*_basis` | where each date came from: `action` (Legistar's named step), or a fallback: `filed`, `transcript`, `vote`, `final_action` |
+| `n_hearing_dates` | days it was heard on |
+| `days_to_hearing`, `days_hearing_to_report`, `days_report_to_pass`, `days_to_pass`, `days_with_mayor` | calendar days between milestones; `days_to_pass` is introduction to passage |
+| `sessions_to_pass` | Council sessions after introduction, through the one that passed it: recesses do not count |
+| `n_peers`, `peer_median_days`, `days_vs_peers` | other passed bills of the same `act_type` and term, their median `days_to_pass`, and this bill's difference (positive: slower). Blank under 10 peers |
+| `out_of_order` | milestone pairs whose dates run backwards in the source; the days between them are blank |
+
+Fallbacks are used because Legistar leaves the action name off many rows since
+2019. Checked on bills that have both dates: `final_action` matches the recorded
+passage on 99% and transcripts match the recorded report on 98%. A transcript
+matches the recorded first hearing on 87% to 90%: it only counts when there is
+a motion on the bill, so a continued hearing can look later than it was.
+
+## `bill_duration_summary.csv` — medians by member, committee and kind of bill
+
+**Key:** `(group_type, group_id, term)`; `term` is `all` for every term
+together. `group_type` is `all`, `act_type`, `committee` or `member` (prime
+sponsor). `n_bills` were introduced, `n_passed` passed, and the medians cover
+bills with both dates (`n_timed` for `days_to_pass`).
+`median_days_vs_peers` is the fairer comparison between members, since it sets
+each bill against others of its kind and term.
+
+Read these with care. They cover bills that passed, so a member whose hard bills
+never moved can look fast: compare `n_passed` with `n_bills`. Many members have
+few bills in a term. The Council President introduces many bills for the
+administration. In the current term, slow bills have not finished yet. A longer
+time is not a worse one: it can mean more hearings and amendments.
+
 ## `member_terms.csv` — who held which seat, when
 
 **Key:** `(member_id, start)`. One row per term, parsed by `member_terms.py`

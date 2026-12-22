@@ -24,6 +24,7 @@ collect it again: please use it instead of collecting it yourself.
 | `classify.py` | `work_kind` (what an item does) and the issue bucket (what it is about, rolled up from the Clerk's index terms) |
 | `events.py` | Typed change events (introduced, referred, hearing noticed, passed, signed and so on) with a first-seen time and a baseline marker |
 | `meetings.py` | Every Council session and committee meeting back to 2000, keyed by date and body (`meeting_index.csv`) |
+| `durations.py` | How long each bill took between steps, against similar bills, and medians by member, committee and kind of bill (`bill_durations.csv`, `bill_duration_summary.csv`) |
 | `stages.py` | Each bill's current stage and every step it took, with committee, meeting and action ids (`bill_stages.csv`, `bill_stage_events.csv`) |
 | `ids.py` | The stable ids: action ids, and committee ids for every Legistar body name (`taxonomy/committee_names.csv`) |
 | `verify_history.py` | Fails the run if genuine history regressed: a bill lost rows, or a first-seen date moved |
@@ -51,6 +52,7 @@ python /path/to/pipeline/verify_history.py            # fail if history regresse
 python /path/to/pipeline/events.py                    # rebuild data/processed/events.csv
 python /path/to/pipeline/stages.py                    # rebuild bill_stages.csv and bill_stage_events.csv
 python /path/to/pipeline/meetings.py                  # then meeting_index.csv
+python /path/to/pipeline/durations.py                 # then bill_durations.csv and bill_duration_summary.csv
 ```
 
 Inputs, read from the working directory: the raw files from `collect/` (`details.jsonl`,
