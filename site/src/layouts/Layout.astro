@@ -19,7 +19,7 @@ type Page = [string, string, string[]?];
 const sections: [string, Page[]][] = [
   ["Overview", [["/", "Overview"]]],
   ["Legislation", [["/bills/", "Bills"], ["/subjects/", "Subjects"]]],
-  ["Meetings", [["/agendas/", "Upcoming"], ["/meetings/", "Past"]]],
+  ["Meetings", [["/agendas/", "Upcoming"], ["/meetings/", "Past"], ["/committees/", "Committees"]]],
   ["Members", [["/members/", "Members"]]],
   ["Analysis", [["/stats/", "Charts"], ["/stats/members/", "By member"], ["/stats/votes/", "Votes"], ["/stats/words/", "Words"]]],
   ["Data", [["/data/", "Data"]]],
@@ -73,7 +73,7 @@ const section = sections.find(([, pages]) => pages.some(([p]) => p === current))
     </header>
     {section && section[1].length > 1 && (
       <nav class="subnav" aria-label={section[0]}><div class="wrap subnav__inner">
-        {section[1].map(([p, label]) => <a href={`${base}${p}`} aria-current={p === current ? "page" : undefined}>{label}</a>)}
+        {section[1].map(([p, label]) => <a href={`${base}${p}`} data-keep-period={section[0] === "Analysis" || undefined} aria-current={p === current ? "page" : undefined}>{label}</a>)}
       </div></nav>
     )}
     <main class="wrap"><slot /></main>
@@ -85,10 +85,10 @@ const section = sections.find(([, pages]) => pages.some(([p]) => p === current))
         <p class="site-footer__text">
         A product of the Center for Philadelphia&rsquo;s Urban Future. <a href="https://cpuf.org/">cpuf.org</a><br />
         Built from the records in
-        <a href="https://github.com/phila-urban-future/phl-council-data">phila-urban-future/phl-council-data</a>.
+        <a href="https://github.com/phila-urban-future/council">phila-urban-future/council</a>.
         Source: <a href="https://phila.legistar.com/">phila.legistar.com</a>. Data licensed
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
-        Read the <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/docs/DATA_NOTES.md">data notes</a> before drawing conclusions.
+        Read the <a href="https://github.com/phila-urban-future/council/blob/main/docs/DATA_NOTES.md">data notes</a> before drawing conclusions.
         </p>
       </div>
     </footer>

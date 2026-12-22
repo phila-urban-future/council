@@ -2,14 +2,12 @@
 // Stats, Words: what each member talks about. A picture for now, made outside this repo from hearing and
 // session transcripts; swap the file in public/words/ to update it.
 import Layout from "../../layouts/Layout.astro";
-import StatsNav from "../../components/StatsNav.astro";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const image = `${base}/words/council-words-2024-2026.jpg`;
 ---
 <Layout title="What each Council member talks about" description="The words each Philadelphia City Council member uses far more than their colleagues, from committee hearings and Council sessions, 2024 to 2026.">
   <h1>What each Council member talks about</h1>
-  <StatsNav active="words" />
   <p class="how">The words each member uses far more than the rest of Council in committee hearings and Council sessions, 2024 to 2026. Bigger means more distinctive.</p>
 
   <figure class="words">

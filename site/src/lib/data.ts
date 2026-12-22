@@ -53,7 +53,7 @@ export function shortTitle(t: string | undefined, max = 72): string {
 }
 
 export const DATA_DIR = path.resolve(process.env.PHL_DATA_DIR ?? path.join(process.cwd(), ".."));
-export const REPO = "https://github.com/phila-urban-future/phl-council-data";
+export const REPO = "https://github.com/phila-urban-future/council";
 
 function walk(dir: string): string[] {
   if (!fs.existsSync(dir)) return [];
@@ -300,6 +300,33 @@ export const OVERLAY_KIND: Record<string, string> = {
   repeals: "Repeals and replaces the rules of",
 };
 
+// A member's zoning totals since the 2012 Zoning Code, from BPN (Build Philly Now): bills they led that
+// became law. Rezonings with fewer than ten properties have no homes figure in the file.
+export interface MemberZoning {
+  map?: { bills: number; acres: number; properties: number; up: number; down: number; netHomes?: number };
+  overlay?: { bills: number; created: number; expanded: number; shrunk: number; amended: number; repealed: number; stricter: number; looser: number; unranked: number };
+}
+let mzCache: Map<string, MemberZoning> | null = null;
+export function memberZoning(id: string): MemberZoning | undefined {
+  if (!mzCache) {
+    const zh = (f: string) => path.join(DATA_DIR, "zoning_history", f);
+    const m = new Map<string, MemberZoning>();
+    const get = (k: string) => { let z = m.get(k); if (!z) m.set(k, z = {}); return z; };
+    if (fs.existsSync(zh("council_aggregates.csv"))) for (const r of readCsv(zh("council_aggregates.csv")))
+      if (r.group === "member" && r.basis === "measured_map_change") get(r.member_id).map = {
+        bills: Number(r.bills), acres: Number(r.acres), properties: Number(r.property_rezonings), up: Number(r.properties_upzoned), down: Number(r.properties_downzoned),
+        netHomes: r.net_homes_lots_under_1_acre === "" ? undefined : Number(r.net_homes_lots_under_1_acre),
+      };
+    if (fs.existsSync(zh("overlay_member_terms.csv"))) for (const r of readCsv(zh("overlay_member_terms.csv")))
+      if (r.group === "member" && r.term === "all") get(r.prime_sponsor).overlay = {
+        bills: Number(r.bills), created: Number(r.created), expanded: Number(r.expanded), shrunk: Number(r.shrunk), amended: Number(r.amended), repealed: Number(r.repealed_or_renamed),
+        stricter: Number(r.use_rules_stricter), looser: Number(r.use_rules_looser), unranked: Number(r.use_rules_not_ranked),
+      };
+    mzCache = m;
+  }
+  return mzCache.get(id);
+}
+
 export const fmtAcres = (a: number) => (a < 0.1 ? "under 0.1 acre" : `${a < 10 ? a.toFixed(1) : Math.round(a).toLocaleString()} acre${a.toFixed(1) === "1.0" ? "" : "s"}`);
 
 export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?.name ?? id ?? "";
@@ -502,6 +529,72 @@ export function meetingName(m: MeetingRec): string {
   return `Joint hearing: ${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
 }
 
+// ---------------------------------------------------------------- committees
+export interface CommitteeRec { committee_id: string; name: string; kind: string; former_names: string; note: string }
+/** Every body in taxonomy/committees.csv that holds hearings: the Committee of the Whole, the standing and
+ *  special committees, and two commissions. Not Council itself, its President or the Mayor. */
+export function committees(): CommitteeRec[] {
+  return (readCsv(path.join(DATA_DIR, "taxonomy", "committees.csv")) as unknown as CommitteeRec[])
+    .filter((c) => !["council", "officer", "executive"].includes(c.kind));
+}
+/** The committees a bill was sent to that have a page. */
+export function committeesOf(fn: string): string[] {
+  committeePages ??= new Set(committees().map((c) => c.committee_id));
+  return (stageOf(fn)?.committee_ids ?? []).filter((id) => committeePages!.has(id));
+}
+let committeePages: Set<string> | null = null;
+
+const IN_COMMITTEE = new Set(["IN COMMITTEE", "HELD IN COMMITTEE"]);
+const FINISHED = new Set(["enacted", "adopted", "lapsed", "filed", "withdrawn", "vetoed", "failed", "tabled"]);
+/** cameUp: the last committee meeting that dealt with the bill or had it on its agenda. */
+export interface CommitteeBill { bill: Bill; sent: string; stage: string; cameUp?: MeetingRec }
+export interface CommitteeDocket {
+  /** Still in committee and never at a meeting; came up at one but not reported out; out of committee, not finished.
+   *  Legistar logs many hearings as a committee step with no action named, so any step at a committee meeting, a
+   *  place on a past agenda, or the status "held in committee" counts as having come up. */
+  waiting: CommitteeBill[]; cameUp: CommitteeBill[]; out: CommitteeBill[];
+  /** Items from earlier Council terms that Legistar still lists as in committee. They died with their term. */
+  stale: number;
+}
+let dockets: Map<string, CommitteeDocket> | null = null;
+/** What a committee has before it this Council term, each list oldest referral first. */
+export function docketOf(id: string): CommitteeDocket {
+  if (!dockets) {
+    dockets = new Map();
+    const term = termOfYear(Number(asOf().slice(0, 4)));
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+    const lastAt = new Map<string, MeetingRec>(); // meetingIndex is in date order, so the last one wins
+    for (const m of meetingIndex()) if (m.kind === "committee" && m.date < today) for (const s of stepsAt(m.meeting_key)) lastAt.set(s.file_number, m);
+    for (const bill of getStore().bills) {
+      const st = stageOf(bill.file_number);
+      if (!st || FINISHED.has(st.stage)) continue;
+      const status = (bill.status ?? "").toUpperCase(), inside = IN_COMMITTEE.has(status), cameUp = lastAt.get(bill.file_number);
+      const wasUp = !!cameUp || status === "HELD IN COMMITTEE" || st.reached.includes("hearing_held");
+      for (const c of st.committee_ids) {
+        if (!dockets.has(c)) dockets.set(c, { waiting: [], cameUp: [], out: [], stale: 0 });
+        const d = dockets.get(c)!;
+        if (termOfYear(filedYear(bill)) !== term) { if (inside) d.stale++; continue; }
+        const row = { bill, sent: stageDatesOf(bill.file_number).get("referred") ?? filed(bill), stage: st.stage, cameUp };
+        (inside ? (wasUp ? d.cameUp : d.waiting) : d.out).push(row);
+      }
+    }
+    for (const d of dockets.values()) for (const l of [d.waiting, d.cameUp, d.out]) l.sort((a, b) => a.sent.localeCompare(b.sent));
+  }
+  return dockets.get(id) ?? { waiting: [], cameUp: [], out: [], stale: 0 };
+}
+
+/** One row of data/processed/bill_duration_summary.csv: how long bills took, for a group and a Council term. */
+export interface DurationRow { n_bills: number; n_passed: number; to_hearing: number | null; to_pass: number | null }
+let durations: Map<string, DurationRow> | null = null;
+export function durationsFor(groupType: string, groupId: string, term: string): DurationRow | undefined {
+  const num = (s: string) => (s === "" || s === undefined ? null : Number(s));
+  durations ??= new Map(readCsv(path.join(DATA_DIR, "data", "processed", "bill_duration_summary.csv")).map((r) => [
+    `${r.group_type}|${r.group_id}|${r.term}`,
+    { n_bills: Number(r.n_bills), n_passed: Number(r.n_passed), to_hearing: num(r.median_days_to_hearing), to_pass: num(r.median_days_to_pass) },
+  ]));
+  return durations.get(`${groupType}|${groupId}|${term}`);
+}
+
 let committeeFull: Map<string, string> | null = null;
 /** taxonomy/committees.csv: committee_id -> its name ("Committee on Finance"). */
 export function committeeFullName(id: string): string {
@@ -511,6 +604,6 @@ export function committeeFullName(id: string): string {
 /** taxonomy/committees.csv: committee_id -> short name ("Rules", "Streets and Services"). */
 export function committeeName(id: string): string {
   committeeCache ??= new Map(readCsv(path.join(DATA_DIR, "taxonomy", "committees.csv"))
-    .map((r) => [r.committee_id, r.name.replace(/^(Special |Select )?(Investigating )?Committee (on|of) (the )?/i, "")]));
+    .map((r) => [r.committee_id, r.committee_id === "whole" ? r.name : r.name.replace(/^(Special |Select )?(Investigating )?Committee (on|of) (the )?/i, "")]));
   return committeeCache.get(id) ?? id;
 }

@@ -1,0 +1,32 @@
+{
+ "file_number": "020743",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Snyder avenue, Christopher Columbus boulevard, Porter street, Weccacoe avenue and Vandalia avenue.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226759&GUID=323E8EE4-6B2A-4F33-9BE8-DAB05000F080&FullText=1",
+ "retrieved": "2026-12-21",
+ "source": "attached_pdf",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02074300.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199342&GUID=3C5BC10B-C2AF-4704-963F-A322567B2B0F"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "City of Philadelphia City Council\nChief Clerk's Office\n402 City Hall\nPhiladelphia, PA 19107\nBILL NO. 020743\nIntroduced November 21, 2002\nCouncilmembers Longstreth and Goode\nReferred to the\nCommittee on Rules\nAN ORDINANCE\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain\nareas of land located within an area bounded by Snyder avenue, Christopher Columbus\nboulevard, Porter street, Weccacoe avenue and Vandalia avenue.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, the Philadelphia\nZoning Maps are hereby amended by changing the zoning designations of certain areas of\nland within an area bounded by Snyder avenue, Christopher Columbus boulevard, Porter\nstreet, Weccacoe avenue and Vandalia avenue, from the existing zoning designations\nindicated on Map “A” set forth below to the zoning designations indicated on Map “B”\nset forth below.\nSECTION 2. This Ordinance shall not become effective unless the sum of two hundred\ndollars ($200) towards costs thereof, is paid into the City Treasury within sixty (60) days\nafter the approval of this Ordinance.\n",
+ "certified_version": "",
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2199342&GUID=3C5BC10B-C2AF-4704-963F-A322567B2B0F",
+ "web_version_differs": false,
+ "sha256": "a5a80681678dc971fcc4c0e4ec4d4fec5df11d974359a9514186448282411515"
+}

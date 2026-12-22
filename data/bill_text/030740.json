@@ -1,0 +1,32 @@
+{
+ "file_number": "030740",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Allegheny Avenue, Collins Street, Westmoreland Street and Tulip Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227597&GUID=DFD56264-18FB-4A91-B1F5-4D5C0A82ADF8&FullText=1",
+ "retrieved": "2026-12-21",
+ "source": "attached_pdf",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03074000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199513&GUID=EAB5ED41-31FC-42FD-BFE7-B42649F9E30E"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "City of Philadelphia City Council\nChief Clerk's Office\n402 City Hall\nPhiladelphia, PA 19107\nBILL NO. 030740\nIntroduced November 13, 2003\nCouncilmember DiCicco\nReferred to the\nCommittee on Rules\nAN ORDINANCE\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain\nareas of land located within an area bounded by Allegheny Avenue, Collins Street,\nWestmoreland Street and Tulip Street.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, the\nPhiladelphia Zoning Maps are hereby amended by changing the zoning designations of\ncertain areas of land within an area bounded by Allegheny Avenue, Collins Street,\nWestmoreland Street and Tulip Street from the existing zoning designations indicated on\nMap \"A\" set forth below to the zoning designations indicated on Map \"B\" set forth\nbelow.\nSECTION 2. This Ordinance shall not become effective unless the sum of Two\nHundred Dollars ($200) toward costs thereof, is paid into the City Treasury within sixty\n(60) days after the approval of this Ordinance.\n",
+ "certified_version": "",
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2199513&GUID=EAB5ED41-31FC-42FD-BFE7-B42649F9E30E",
+ "web_version_differs": false,
+ "sha256": "f7e9dd75bde273bf5cede1d55bf80db3cae52ab5cf758705d8e6d9c044cc700f"
+}

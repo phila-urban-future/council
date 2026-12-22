@@ -1,10 +1,12 @@
 {
  "file_number": "140646",
+ "type": "Bill",
+ "status": "ENACTED",
  "final_action": "10/23/2014",
  "title": "Amending Chapter 14-600 of The Philadelphia Code, entitled \"Use Regulations,\" to revise the boundaries of \"Area 1\" and \"Area 2\" as defined in §14-603(5)(a)(.2).",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1906127&GUID=59E17F2A-DBDA-4AB8-95A9-2CF416464849&FullText=1",
- "retrieved": "2026-10-29",
- "source": "web_full_text",
+ "retrieved": "2026-12-21",
+ "source": "certified_copy_pdf",
  "version": "",
  "versions": [],
  "attachments": [
@@ -14,15 +16,17 @@
   }
  ],
  "has_certified_copy": true,
- "sections_amended": [],
- "sections_cited": [
+ "sections_amended": [
   "14-603"
  ],
- "n_additions": 0,
- "n_deletions": 0,
+ "sections_cited": [],
+ "n_additions": 9,
+ "n_deletions": 2,
  "italic_runs": 0,
  "strike_runs": 0,
- "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\nTitle\n\r\n\nAmending Chapter 14-600 of The Philadelphia Code, entitled Use Regulations, to revise the boundaries of Area 1 and Area 2 as defined in §14-603(5)(a)(.2).",
+ "markup": "(Bill No. 140646)\nAN ORDINANCE\nAmending Chapter 14-600 of The Philadelphia Code, entitled “Use Regulations,” to\nrevise the boundaries of “Area 1” and “Area 2” as defined in §14-603(5)(a)(.2).\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. Section 14-603 of The Philadelphia Code is hereby amended to read as\nfollows:\nCHAPTER 14-600. USE REGULATIONS.\n* * *\n§ 14-603. Use-Specific Standards.\n* * *\n(5) Day Care.\n(a) Family Day Care.\n* * *\n(.2) Family day care uses are limited to providing care to a\nmaximum of six children, or, if approved by special exception, twelve\nchildren, except within \"Area 1\" and \"Area 2,\" as defined below and\nshown on the following two maps for illustrative purposes only, family\nday care uses are limited to providing care to four or fewer children.\n[(.a) Area 1: all divisions of the 41st Ward; divisions one\nthrough six, 12, 15, 20 23, 25 of the 45th Ward; all divisions of the\n44th Ward; divisions 26 and 29 of the 56th Ward; divisions four\nthrough nine, 20, 23, 26, and 27 of the 57th Ward; divisions three,\nsix , seven, eight, 10, 11, 12, and 14 through 26 of the 62nd Ward;\nall divisions of the 64th Ward; and divisions one through nine and\n11 through 23 of the 65th Ward.]\n[(.b) Area 2: divisions three and five of the 35th Ward;\ndivisions 12, 15, 20, 21, and 22 of the 53rd Ward; divisions two,\nthree, four, seven through 12, 14, 17, 18, 19, and 33 of the 56th\nWard; divisions one, two, three, 10 through 19, 21, 22, 24, 25, and\n28 of the 57th Ward; all divisions of the 58th Ward; divisions one\nthrough 21, 23, 24, and 25 of the 63rd Ward; division 10 of the\n65th Ward; and all divisions of the 66th Ward.]\n{+(.a) Area 1: Forty-first Ward: All Divisions; Forty-fifth+}\n{+Ward: Divisions 1-6; 12; 15; 20; 23; 25; Fifty-fourth+}\n{+Ward: Divisions 7-22; Fifty-fifth Ward: All Divisions;+}\n{+Fifty-seventh Ward: All Divisions; Sixty-second Ward:+}\n{+Divisions 17; 21-22; 24-26; Sixty-fourth Ward: All+}\n{+Divisions; Sixty-fifth Ward: All Divisions.+}\n{+(.b) Area 2: Fifty-sixth Ward: All Divisions; Fifty-eighth+}\n{+Ward: All Divisions; Sixty-third Ward: All Divisions; Sixty-+}\n{+sixth Ward: All Divisions.+}\nFamily Day Care Area 1 (Applies to all lots)\nFamily Day Care Area 2 (Applies to all lots)\nSECTION 2. Effective Date. This Ordinance shall be effective immediately.\nCERTIFICATION: This is a true and correct copy of the original Bill, Passed by\nthe City Council on October 23, 2014. The Bill was Signed by the Mayor on\nNovember 12, 2014.\nMichael A. Decker\nChief Clerk of the City Council\n",
  "certified_version": "",
- "sha256": "91c49384a973981ecfad8078cbab4e95e337c93faafd656bcd46907e2d03ac8b"
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=3344023&GUID=F720A08E-9613-4B8A-9C22-B95E259503A1",
+ "web_version_differs": false,
+ "sha256": "e2ef41abc9e3de01aa6464619cbbd2fd6d37682d1953879f45e91eb152ea1f8e"
 }

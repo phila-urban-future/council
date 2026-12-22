@@ -1,0 +1,32 @@
+{
+ "file_number": "030490",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Broad Street, Jefferson Street, Thirteenth Street and Oxford Street.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1227347&GUID=1D9678DB-2B7F-4DF4-AECB-D1D5CA95213B&FullText=1",
+ "retrieved": "2026-12-21",
+ "source": "attached_pdf",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 03049000.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199477&GUID=6614E8C4-BD6F-46B4-A7E4-9118258FA9B7"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "City of Philadelphia City Council\nChief Clerk's Office\n402 City Hall\nPhiladelphia, PA 19107\nBILL NO. 030490\nIntroduced June 12, 2003\nCouncilmember Clarke\nReferred to the\nCommittee on Rules\nAN ORDINANCE\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of\nland located within an area bounded by Broad Street, Jefferson Street, Thirteenth Street and\nOxford Street.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, the Philadelphia Zoning\nMaps are hereby amended by changing the zoning designations of certain areas of land within an\narea bounded by Broad Street, Jefferson Street, Thirteenth Street and Oxford Street from the\nexisting zoning designations indicated on Map “A” set forth below to the zoning designations\nindicated on Map “B” set forth below.\nSECTION 2. This Ordinance shall not become effective unless the sum of Two Hundred Dollars\n($200) towards costs thereof, is paid into the City Treasury within sixty (60) days after the\napproval of this Ordinance.\n",
+ "certified_version": "",
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2199477&GUID=6614E8C4-BD6F-46B4-A7E4-9118258FA9B7",
+ "web_version_differs": false,
+ "sha256": "eea351bf01ac31e45ef91a902e5cab5015ce0c8cdd46c7b373e368de6429609f"
+}

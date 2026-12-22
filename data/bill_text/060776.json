@@ -5,8 +5,8 @@
  "final_action": "11/16/2006",
  "title": "Confirming the appointment of Stella M. Tsai, Esquire as a member of the Board of Ethics, to serve in the term ending November 16, 2007.",
  "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1230849&GUID=1C24F8C3-1D98-4D6A-805C-65AB9843162C&FullText=1",
- "retrieved": "2026-12-16",
- "source": "web_full_text",
+ "retrieved": "2026-12-21",
+ "source": "attached_pdf",
  "version": "1",
  "versions": [
   "0",
@@ -24,12 +24,16 @@
  ],
  "has_certified_copy": false,
  "sections_amended": [],
- "sections_cited": [],
- "n_additions": 0,
+ "sections_cited": [
+  "3-806"
+ ],
+ "n_additions": 1,
  "n_deletions": 0,
  "italic_runs": 0,
  "strike_runs": 0,
- "markup": "<!--\r\nspan.st1 \r\n{\r\nfont-family: Times New Roman;\r\nfont-size: 12pt;\r\ncolor: #000000;\r\n}\r\n-->\r\n\r\n\ntitle\n\r\n\nThis is the tile\n\r\n\nbody\n\r\n\nThis is the body",
+ "markup": "City of Philadelphia City Council\nChief Clerk's Office\n402 City Hall\nPhiladelphia, PA 19107\nRESOLUTION NO. 060776\n(As Amended, 11/14/06)\nIntroduced October 19, 2006\nCouncilmember Blackwell for Council President Verna\nReferred to the\nCommittee of the Whole\nRESOLUTION\nConfirming the appointment of Stella M. Tsai, Esquire as a member of the Board of\nEthics, to serve in the term ending November 16, 2007.\nWHEREAS, Mayor John F. Street has appointed Stella M. Tsai, Esquire as a\nmember of the Philadelphia Board of Ethics, to serve a one-year term; and\nWHEREAS, Section 3-806 of the Home Rule Charter requires the advice and\nconsent of a majority of all members of the Council for the appointment of members of\nthe Board of Ethics; now therefore\nRESOLVED, BY THE COUNCIL OF THE CITY OF PHILADELPHIA, That\nCouncil hereby consents to and confirms the appointment of Stella M. Tsai, Esquire as a\nmember of the Board of Ethics, to serve in the term ending November 16, 2007.\n{+RESOLUTION NO. 060776, as amended continued+}\n",
  "certified_version": "",
- "sha256": "b2f2ac83a6e40cc964e9e7b2ea9ac661e7e96e1e3a3e2023a9afbdaeda1fd933"
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2195707&GUID=72DFE6DC-008E-416E-B298-998048317C62",
+ "web_version_differs": false,
+ "sha256": "1f8eed5809893b6940e2781d77c331ee0500d226a3a4b8f0b22fa6e479f3c535"
 }

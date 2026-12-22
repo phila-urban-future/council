@@ -3,7 +3,6 @@
 // works out pair agreement, No votes and the losing side for the picked period in the browser, the same way
 // divided.py does (src/lib/stats-client.ts). Co-signing against chance (analysis/nullmodel.py) is current Council only.
 import Layout from "../../layouts/Layout.astro";
-import StatsNav from "../../components/StatsNav.astro";
 import StatsChart from "../../components/StatsChart.astro";
 import PeriodPicker from "../../components/PeriodPicker.astro";
 import { fmtDate, memberName } from "../../lib/data";
@@ -32,12 +31,11 @@ const history = [...V.termList].reverse().map((t) => {
 ---
 <Layout title="Who votes together: factions on divided votes" description="Which Philadelphia City Council members vote together when Council splits, by year or Council term: agreement between every pair of members, who votes No most, and every divided vote.">
   <h1>Who votes together</h1>
-  <StatsNav active="votes" />
   {!V.available ? (
     <p class="note">The tables this page reads are not in this build. Run <code>python scripts/build_csv.py</code> and <code>python analysis/divided.py</code> from the repository root, then build again.</p>
   ) : <>
   <p class="lede">Nearly every Council vote is unanimous, and a unanimous vote says nothing about who sides with whom. This page looks only at the <b>divided votes</b>: full-Council roll calls with at least one Yes and one No. There have been {V.decisions.length} since 2000.</p>
-  <p class="how">A package of bills voted together, or one bill voted on twice the same way, counts once. Ceremonial resolutions are left out. Absent members are not counted for or against anyone. The numbers are small, so a single vote moves a percentage a lot; a single year has few divided votes, so a pair needs only 5 shared votes to be rated there (10 for a term). From the record&rsquo;s own <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/analysis/divided.py">analysis/divided.py</a>, as of {fmtDate(V.asOf)}.</p>
+  <p class="how">A package of bills voted together, or one bill voted on twice the same way, counts once. Ceremonial resolutions are left out. Absent members are not counted for or against anyone. The numbers are small, so a single vote moves a percentage a lot; a single year has few divided votes, so a pair needs only 5 shared votes to be rated there (10 for a term). From the record&rsquo;s own <a href="https://github.com/phila-urban-future/council/blob/main/analysis/divided.py">analysis/divided.py</a>, as of {fmtDate(V.asOf)}.</p>
 
   <PeriodPicker initial="term">
     <label>Subject
@@ -73,7 +71,7 @@ const history = [...V.termList].reverse().map((t) => {
 
   {cos.length > 0 && <>
     <h2>Who signs on with whom</h2>
-    <p class="how">Current Council only, whatever period is picked. Co-sponsorship on substantive items (laws, zoning, land, money) with at least two sponsors. Raw counts mislead: some members sign nearly everything. So each pair is compared with a chance model that keeps every member&rsquo;s own number of signatures fixed, and only counts items filed while both were in office. A positive number means the pair signs on together more often than chance would give, a negative one less often; within ±2 is about chance. From the record&rsquo;s <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/analysis/nullmodel.py">analysis/nullmodel.py</a>.</p>
+    <p class="how">Current Council only, whatever period is picked. Co-sponsorship on substantive items (laws, zoning, land, money) with at least two sponsors. Raw counts mislead: some members sign nearly everything. So each pair is compared with a chance model that keeps every member&rsquo;s own number of signatures fixed, and only counts items filed while both were in office. A positive number means the pair signs on together more often than chance would give, a negative one less often; within ±2 is about chance. From the record&rsquo;s <a href="https://github.com/phila-urban-future/council/blob/main/analysis/nullmodel.py">analysis/nullmodel.py</a>.</p>
     <StatsChart chart="cosign" />
     <p class="how">Each row is a pair: the hollow dot is how many items chance predicts they would both sign, the filled dot how many they did. The pairs furthest from chance (by z, how many standard deviations from the chance model&rsquo;s average) come first. Hover a row for the numbers.</p>
   </>}
@@ -106,7 +104,7 @@ const history = [...V.termList].reverse().map((t) => {
     </table>
   </div>
 
-  <p class="note small">A divided vote takes its subject from its first bill&rsquo;s area in <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/taxonomy/README.md">the published taxonomy</a> (<code>bill_areas.csv</code>). Download the tables behind this page by running <code>analysis/divided.py</code>; see the <a href={`${base}/data/`}>data page</a>.</p>
+  <p class="note small">A divided vote takes its subject from its first bill&rsquo;s area in <a href="https://github.com/phila-urban-future/council/blob/main/taxonomy/README.md">the published taxonomy</a> (<code>bill_areas.csv</code>). Download the tables behind this page by running <code>analysis/divided.py</code>; see the <a href={`${base}/data/`}>data page</a>.</p>
 
   <script is:inline type="application/json" id="stats-data" set:html={JSON.stringify(statsData())}></script>
   <script is:inline type="application/json" id="votes-data" set:html={JSON.stringify(VC)}></script>

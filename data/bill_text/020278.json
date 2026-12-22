@@ -1,0 +1,32 @@
+{
+ "file_number": "020278",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by the Tacony Creek, I-95 Delaware Expressway, Rhawn street and the Delaware River.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1226294&GUID=2EC17C8F-16BD-4152-A4B6-23404525A782&FullText=1",
+ "retrieved": "2026-12-21",
+ "source": "attached_pdf",
+ "version": "",
+ "versions": [],
+ "attachments": [
+  {
+   "name": "Bill No. 02027800.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2199290&GUID=43A80ED6-14B7-43D4-B752-BACC659E2637"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [],
+ "sections_cited": [
+  "14-103"
+ ],
+ "n_additions": 0,
+ "n_deletions": 0,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "City of Philadelphia City Council\nChief Clerk's Office\n402 City Hall\nPhiladelphia, PA 19107\nBILL NO. 020278\nIntroduced May 2, 2002\nCouncilmember Krajewski\nReferred to the\nCommittee on Rules\nAN ORDINANCE\nTo amend the Philadelphia Zoning Maps by changing the zoning designations of certain\nareas of land located within an area bounded by the Tacony Creek, I-95 Delaware\nExpressway, Rhawn street and the Delaware River.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. Pursuant to Section 14-103 of The Philadelphia Code, The\nPhiladelphia Zoning Maps are hereby amended by changing the zoning designations of\ncertain areas of land located within an area bounded by Tacony Creek, I-95 Delaware\nExpressway, Rhawn street and the Delaware River, from the existing zoning designations\nindicated on Map \"A\" set forth below to the zoning designations indicated on Map \"B\"\nset forth below.\nSECTION 2. This Ordinance shall take effect immediately.\n",
+ "certified_version": "",
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2199290&GUID=43A80ED6-14B7-43D4-B752-BACC659E2637",
+ "web_version_differs": false,
+ "sha256": "ac6adddbdbc6c297110fc59d8047dce0c5faab5a80dec8a1680d8409bdc94b98"
+}

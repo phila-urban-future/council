@@ -6,7 +6,7 @@
 import Layout from "../../layouts/Layout.astro";
 import Item from "../../components/AgendaRow.astro";
 import {
-  type MeetingRec, type Meeting, OUTPUT_GROUPS, getStore, meetingIndex, meetingName, memberName, outputGroup,
+  type MeetingRec, type Meeting, OUTPUT_GROUPS, committeeName, getStore, meetingIndex, meetingName, memberName, outputGroup,
   shortTitle, stepsAt, titleParts,
 } from "../../lib/data";
 
@@ -100,6 +100,7 @@ const description = meeting
         {meeting.n_bills > 0 && <>{plural(meeting.n_bills, "bill")} acted on</>}
         {meeting.n_agenda_items > 0 && <>{meeting.n_bills > 0 && " · "}{plural(meeting.n_agenda_items, "item")} on the agenda</>}
         {legistar?.detail_url && <> · <a href={legistar.detail_url}>Legistar</a></>}
+        {meeting.kind === "committee" && meeting.committee_ids.map((id) => <> · <a href={`${base}/committees/${id}/`}>{committeeName(id)} committee page</a></>)}
         {legistar?.agenda_url && <> · <a href={legistar.agenda_url}>Agenda PDF</a></>}
         {meeting.transcript_url && <> · <a href={meeting.transcript_url}>Transcript</a>{meeting.n_motions && Number(meeting.n_motions) > 0 && ` (${plural(Number(meeting.n_motions), "motion")})`}</>}
       </p>

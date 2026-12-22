@@ -1,0 +1,56 @@
+# Cross-check vote tallies and file numbers (scripts/reconcile.py) after each refresh of actions, votes and bills.
+#
+# Report only: it changes no data and runs apart from the refreshes, so it cannot hold one up. Exceptions that are
+# not in scripts/reconcile_baseline.csv go to the job summary and to one issue labelled `reconcile`. The run fails
+# only when the check could not run or the report could not be made.
+name: reconcile
+
+on:
+  workflow_run:
+    workflows: ["Weekly Legistar harvest", "Daily pending refresh"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/reconcile.py
+      - scripts/reconcile_report.py
+      - scripts/reconcile_baseline.csv
+      - .github/workflows/reconcile.yml
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: reconcile-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # After a refresh, the tip of main, which has what the refresh pushed.
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || 'main' }}
+          sparse-checkout: |
+            scripts
+            data/processed
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check
+        run: python scripts/reconcile.py --json "$RUNNER_TEMP/verdicts.json"
+
+      - name: Report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          ASSIGNEE: jongeeting
+          ISSUE: ${{ github.event_name != 'pull_request' && '--issue' || '' }}
+        run: python scripts/reconcile_report.py "$RUNNER_TEMP/verdicts.json" $ISSUE

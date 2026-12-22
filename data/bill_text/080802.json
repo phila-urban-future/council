@@ -1,0 +1,36 @@
+{
+ "file_number": "080802",
+ "type": "Bill",
+ "status": "LAPSED",
+ "final_action": "",
+ "title": "Amending Chapter 12-3000 of The Philadelphia Code, entitled \"Use Of An Automated Red Light Enforcement System To Prevent Red Light Violations,\" by authorizing the installation of red light enforcement systems at the intersection of South Penn Square at Broad Street, and by reducing to sixty days the phase-in period during which only warnings are issued, all under certain terms and conditions.",
+ "url": "https://phila.legistar.com/LegislationDetail.aspx?ID=1233018&GUID=694D5478-2879-4297-8032-83E312C89CD0&FullText=1",
+ "retrieved": "2026-12-21",
+ "source": "attached_pdf",
+ "version": "1",
+ "versions": [
+  "0",
+  "1"
+ ],
+ "attachments": [
+  {
+   "name": "Bill No. 08080200.pdf",
+   "url": "https://phila.legistar.com/View.ashx?M=F&ID=2197517&GUID=41E25A82-5624-432E-851C-808A5E03D5EE"
+  }
+ ],
+ "has_certified_copy": false,
+ "sections_amended": [
+  "12-3005",
+  "12-3012"
+ ],
+ "sections_cited": [],
+ "n_additions": 6,
+ "n_deletions": 1,
+ "italic_runs": 0,
+ "strike_runs": 0,
+ "markup": "City of Philadelphia City Council\nChief Clerk's Office\n402 City Hall\nPhiladelphia, PA 19107\nBILL NO. 080802\nIntroduced October 23, 2008\nCouncilmembers DiCicco and Kenney\nReferred to the\nCommittee on Streets and Services\nAN ORDINANCE\nAmending Chapter 12-3000 of The Philadelphia Code, entitled “Use Of An Automated\nRed Light Enforcement System To Prevent Red Light Violations,” by authorizing the\ninstallation of red light enforcement systems at the intersection of South Penn Square at\nBroad Street, and by reducing to sixty days the phase-in period during which only\nwarnings are issued, all under certain terms and conditions.\nTHE COUNCIL OF THE CITY OF PHILADELPHIA HEREBY ORDAINS:\nSECTION 1. Chapter 12-3000 of The Philadelphia Code is hereby amended to read as\nfollows:\nCHAPTER 12-3000. USE OF AN AUTOMATED RED LIGHT ENFORCEMENT\nSYSTEM TO PREVENT RED LIGHT VIOLATIONS.\n* * *\n§12-3005. Intersections At Which This Chapter Applies.\n(1) Automated red light enforcement systems that are approved by the\nPennsylvania Department of Transportation may be used to enforce this Chapter only at\nthe following intersections, and as this list may be amended from time to time by\nordinance, subject to the designation of such intersections by agreement of the System\nAdministrator and the Pennsylvania Secretary of Transportation:\n* * *\n{+(q) John F. Kennedy Boulevard at Broad Street.+}\n{+(r) South Penn Square at Broad Street.+}\n* * *\n§12-3012. Limitations.\n* * *\n(2) Notwithstanding any other provision of law, camera equipment deployed pursuant to\nthis Chapter must be incapable of automated or user-controlled remote intersection\nsurveillance by means of recorded video images. Photographs collected as part of the\nautomated red light enforcement system [must be 35-millimeter film only,] must only\nrecord traffic violations and may not be used for any other surveillance purposes. {+For+}\n{+purposes of this Chapter the term “photograph” shall include a digital image or other+}\n{+image-capturing technology.+} The restrictions set forth in this paragraph shall not be\ndeemed to preclude a court of competent jurisdiction from issuing an order directing that\nthe information be provided to law enforcement officials if the information is reasonably\ndescribed and is requested solely in connection with a criminal law enforcement action.\n* * *\nSection 2. This Ordinance shall be effective immediately.\n________________\nExplanation:\n[Brackets] indicate matter deleted.\n{+Italics+} indicate new matter added.\n",
+ "certified_version": "",
+ "source_url": "https://phila.legistar.com/View.ashx?M=F&ID=2197517&GUID=41E25A82-5624-432E-851C-808A5E03D5EE",
+ "web_version_differs": false,
+ "sha256": "ec5b0ebd3d53881e792146f619298e674440e79ab20f64a2b4cc7d606483fe5a"
+}
