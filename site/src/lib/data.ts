@@ -327,6 +327,52 @@ export function memberZoning(id: string): MemberZoning | undefined {
   return mzCache.get(id);
 }
 
+// Everyone who has held a district's seat since the 2012 Zoning Code, oldest first, with their zoning-map totals,
+// for comparing a member with the people who held the seat before. Totals are all the bills each member led.
+export interface SeatZoning { member: Member; years: string; map?: MemberZoning["map"]; planShare?: number; inDistrict?: number }
+let szCache: Map<number, SeatZoning[]> | null = null;
+export function districtZoning(n: number): SeatZoning[] {
+  if (!szCache) {
+    const m = new Map<number, SeatZoning[]>();
+    // Lots rezoned per sponsor: how many by bills that carried out a City Planning district plan, how many inside the
+    // sponsor's district (on the district map before or after the 2024 lines). zoning_history names sponsors by last name.
+    const zh = (f: string) => path.join(DATA_DIR, "zoning_history", f);
+    const ids = new Map<string, string>();
+    const plan = new Map<string, [number, number]>(), where = new Map<string, Map<string, number>>(), all = new Map<string, number>();
+    if (fs.existsSync(zh("council_aggregates.csv"))) {
+      for (const r of readCsv(zh("council_aggregates.csv"))) if (r.group === "member") ids.set(r.prime_sponsor, r.member_id);
+      for (const r of readCsv(zh("bills.csv"))) {
+        const id = ids.get(r.prime_sponsor);
+        if (r.source !== "snapshot_diff" || !id) continue;
+        const p = plan.get(id) ?? [0, 0]; plan.set(id, p);
+        p[1] += Number(r.parcels); if (r.origination === "DistrictPlan") p[0] += Number(r.parcels);
+      }
+      for (const r of readCsv(zh("changes.csv"))) {
+        const id = ids.get(r.prime_sponsor);
+        if (r.source !== "snapshot_diff" || !id) continue;
+        const w = where.get(id) ?? new Map<string, number>(); where.set(id, w);
+        all.set(id, (all.get(id) ?? 0) + Number(r.parcels));
+        for (const d of new Set([r.council_district_2016, r.council_district_2024])) w.set(String(Number(d)), (w.get(String(Number(d))) ?? 0) + Number(r.parcels));
+      }
+    }
+    for (const member of getStore().members.values()) for (const seg of (member.council_terms ?? "").split(";")) {
+      const d = /^\s*District\s+(\d+)/i.exec(seg);
+      const ys = [...seg.matchAll(/\b(?:19|20)\d{2}\b/g)].map((x) => Number(x[0]));
+      const now = /present/i.test(seg), to = now ? 9999 : ys[1] ?? 0;
+      if (!d || !ys.length || to <= 2012) continue;
+      const p = plan.get(member.member_id), a = all.get(member.member_id);
+      const list = m.get(Number(d[1])) ?? []; m.set(Number(d[1]), list);
+      list.push({
+        member, years: `${ys[0]}–${now ? "present" : to}`, map: memberZoning(member.member_id)?.map,
+        planShare: p && p[1] ? p[0] / p[1] : undefined, inDistrict: a ? (where.get(member.member_id)?.get(d[1]) ?? 0) / a : undefined,
+      });
+    }
+    for (const l of m.values()) l.sort((a, b) => Number(a.years.slice(0, 4)) - Number(b.years.slice(0, 4)));
+    szCache = m;
+  }
+  return szCache.get(n) ?? [];
+}
+
 export const fmtAcres = (a: number) => (a < 0.1 ? "under 0.1 acre" : `${a < 10 ? a.toFixed(1) : Math.round(a).toLocaleString()} acre${a.toFixed(1) === "1.0" ? "" : "s"}`);
 
 export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?.name ?? id ?? "";
