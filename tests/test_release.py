@@ -3,10 +3,13 @@
 `python -m unittest discover -s tests`. Set RL to test a modified copy of the script
 (place it inside analysis/ so its imports resolve).
 """
+import ast
 import csv
 import datetime as dt
 import importlib.util
 import os
+import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -261,15 +264,26 @@ class Fingerprint(unittest.TestCase):
     def test_it_covers_the_code_that_builds_the_snapshot(self):
         for path in R.CODE:
             self.assertTrue(os.path.exists(os.path.join(HERE, path)), path)
-        # Every module from this repository that is loaded once release.py is, except
-        # the tests themselves, must be fingerprinted.
-        import sys
-        imported = {os.path.relpath(m.__file__, HERE) for m in list(sys.modules.values())
-                    if getattr(m, "__file__", None) and os.path.abspath(m.__file__).startswith(HERE + os.sep)}
-        imported = {p for p in imported if not p.startswith("tests" + os.sep) and not p.startswith("analysis/_mut")}
+        # Every module from this repository that importing release.py loads must be fingerprinted. A fresh
+        # process, so that modules other tests load (scripts/reconcile.py, say) do not count.
+        probe = ("import importlib.util, sys; "
+                 "s = importlib.util.spec_from_file_location('rl', sys.argv[1]); "
+                 "s.loader.exec_module(importlib.util.module_from_spec(s)); "
+                 "print('\\n'.join(f for m in list(sys.modules.values()) if (f := getattr(m, '__file__', None))))")
+        run = subprocess.run([sys.executable, "-c", probe, R.__file__], capture_output=True, text=True, check=True)
+        imported = {os.path.relpath(f, HERE) for f in run.stdout.splitlines()
+                    if os.path.abspath(f).startswith(HERE + os.sep)}
+        # An import inside a function does not run on loading, so read those from the source as well.
+        for path in R.CODE:
+            with open(os.path.join(HERE, path), encoding="utf-8") as fh:
+                tree = ast.parse(fh.read())
+            for node in ast.walk(tree):
+                names = ([a.name for a in node.names] if isinstance(node, ast.Import)
+                         else [node.module or ""] if isinstance(node, ast.ImportFrom) else [])
+                imported |= {f"{folder}/{n}.py" for n in names for folder in ("analysis", "pipeline", "taxonomy", "scripts")
+                             if os.path.exists(os.path.join(HERE, folder, f"{n}.py"))}
         self.assertIn("analysis/decisions.py", imported)
         self.assertLessEqual(imported, set(R.CODE) | {"analysis/release.py"})
-
 
 if __name__ == "__main__":
     unittest.main()
