@@ -63,7 +63,7 @@ const data = { base, name, roles, asOf: asOf(), asOfLabel: fmtDate(asOf()), firs
         <header class="story__pin">
           <div>
             <div class="pin__name">{name}</div>
-            <div class="pin__meta"><span id="pin-office"></span><span class="dot">·</span><span id="pin-range"></span></div>
+            <div class="pin__meta"><span id="pin-office"></span><span class="dot">·</span><wbr /><span id="pin-range"></span></div>
           </div>
           <ol class="pin__steps" aria-label="Step">{[1, 2, 3, 4].map((n) => <li data-n={n}>{n}</li>)}</ol>
         </header>
@@ -346,7 +346,7 @@ const data = { base, name, roles, asOf: asOf(), asOfLabel: fmtDate(asOf()), firs
 
   /* The stage is pinned for three and a half screens of scroll: a short rest on each step, the changes in between. */
   .story__track { position: relative; height: 450vh; height: 450svh; margin: .5rem 0 1rem; }
-  .story__stage { position: sticky; top: 0; height: 100vh; height: 100svh; box-sizing: border-box; display: grid; grid-template-rows: auto 1fr auto;
+  .story__stage { position: sticky; top: 0; height: 100vh; height: 100svh; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto;
     gap: .9rem; padding: 1.1rem 0 .9rem; background: #fff; }
 
   /* Pinned header: who, which seat, which years, and where we are. */
