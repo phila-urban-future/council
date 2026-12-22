@@ -53,31 +53,31 @@ history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35613259&GUID=C1
 seq = 5
 
 [[actions]]
-action = "HEARING NOTICES SENT"
-body = "Committee on Public Property and Public Works"
-date = "2025-12-11"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35540022&GUID=48DD0BC2-C192-4CDE-AB96-48F3337EDEF5"
-seq = 6
-
-[[actions]]
 action = "HEARING HELD"
 body = "Committee on Public Property and Public Works"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35597759&GUID=5FC04BB7-524E-4805-B6EC-427ACA6F33BA"
-seq = 7
+seq = 6
 
 [[actions]]
 action = "AMENDED"
 body = "Committee on Public Property and Public Works"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35597760&GUID=A573099B-CF76-44CD-B26F-2B4E96D70534"
-seq = 8
+seq = 7
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35597761&GUID=D9C321D7-50BB-4667-98CC-38189834C70E"
+seq = 8
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Property and Public Works"
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35540022&GUID=48DD0BC2-C192-4CDE-AB96-48F3337EDEF5"
 seq = 9
 
 [[actions]]

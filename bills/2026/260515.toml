@@ -40,17 +40,17 @@ history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38275349&GUID=16
 seq = 3
 
 [[actions]]
-action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
-body = "Committee on Rules"
-date = "2026-12-02"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38233966&GUID=113A6619-7198-433C-88B1-8AF66C086051"
-seq = 4
-
-[[actions]]
 action = "AMENDED"
 body = "Committee on Rules"
 date = "2026-12-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132990&GUID=1F4B5CE3-CA02-48E1-8D56-434AE22A6FC6"
+seq = 4
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38233966&GUID=113A6619-7198-433C-88B1-8AF66C086051"
 seq = 5
 
 [[actions]]
