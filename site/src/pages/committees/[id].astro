@@ -1,0 +1,131 @@
+---
+// One committee: bills before it this term, meetings ahead and behind, and how long its bills take.
+import Layout from "../../layouts/Layout.astro";
+import Item from "../../components/AgendaRow.astro";
+import {
+  type CommitteeBill, type CommitteeRec, type MeetingRec, OUTPUT_GROUPS, asOf, committeeName, committees, docketOf,
+  durationsFor, fmtDate, meetingIndex, memberName, outputGroup, shortTitle, termOfYear, titleParts,
+} from "../../lib/data";
+
+export function getStaticPaths() {
+  return committees().map((committee) => ({ params: { id: committee.committee_id }, props: { committee } }));
+}
+interface Props { committee: CommitteeRec }
+const { committee } = Astro.props;
+const id = committee.committee_id;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const term = termOfYear(Number(asOf().slice(0, 4)));
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+const plural = (n: number, one: string, many = `${one}s`) => `${n.toLocaleString()} ${n === 1 ? one : many}`;
+const color = Object.fromEntries(OUTPUT_GROUPS.map(([g, label, , c]) => [g, [label, c]]));
+
+const all = meetingIndex().filter((m) => m.kind === "committee" && m.committee_ids.includes(id));
+const off = (m: MeetingRec) => m.legistar_status === "canceled" && !m.n_steps;
+const ahead = all.filter((m) => m.date >= today);
+const past = all.filter((m) => m.date < today && !off(m)).reverse();
+
+const { waiting, cameUp, out, stale } = docketOf(id);
+const OUT: Record<string, string> = {
+  reported: "Reported out of committee", first_reading: "First reading done", final_passage_calendar: "On the final passage calendar",
+  passed: "Passed Council", with_mayor: "Waiting on the Mayor", introduced: "Before Council", hearing_held: "Before Council", referred: "Before Council",
+};
+const days = (iso: string) => Math.max(0, Math.round((Date.parse(today) - Date.parse(iso)) / 864e5));
+function row({ bill, sent, stage, cameUp: at }: CommitteeBill, isOut = false) {
+  const g = outputGroup(bill), [label, what] = titleParts(bill.title);
+  const prime = bill.sponsors?.find((s) => s.role === "prime")?.member_id;
+  return { fn: bill.file_number, linked: true, label, what: what || (label ? "" : shortTitle(bill.title ?? "", 110)),
+    sponsor: prime ? memberName(prime) : "", group: g ? color[g] : null,
+    result: isOut ? OUT[stage] ?? "Before Council" : `Sent here ${fmtDate(sent)}, ${plural(days(sent), "day")} ago${at ? `; last came up ${fmtDate(at.date)}` : ""}` };
+}
+const lists = [
+  { h: "Waiting for a hearing", items: waiting.map((b) => row(b)) },
+  { h: "Came up at a meeting, still in committee", items: cameUp.map((b) => row(b)) },
+  { h: "Out of committee, not final yet", items: out.map((b) => row(b, true)) },
+].filter((l) => l.items.length);
+
+const MIN = 5;
+const timing = [[`This term (${term})`, term], ["Since 2000", "all"]].map(([label, t]) => ({
+  label, mine: durationsFor("committee", id, t), every: durationsFor("all", "all", t),
+})).filter((t) => t.mine);
+const med = (n: number, v: number | null | undefined) => (n >= MIN && v != null ? `${Math.round(v)} days` : "Too few");
+const notCouncil = ["commission", "advisory"].includes(committee.kind);
+---
+<Layout title={committee.name} description={`${committee.name}, Philadelphia City Council: ${notCouncil ? "" : `${plural(waiting.length + cameUp.length, "item")} in committee now, `}${plural(past.length, "meeting")} on record, and what happened at each.`}>
+  <p class="small muted"><a href={`${base}/committees/`}>Committees</a></p>
+  <h1>{committee.name}</h1>
+  {notCouncil && <p class="how">Not a Council committee. It is listed because its hearing transcripts are in Council&rsquo;s record.</p>}
+  {committee.former_names && <p class="how">Formerly {committee.former_names.split(";").map((s) => s.trim()).join("; ")}.</p>}
+
+  <div class="stats">
+    {!notCouncil && <div class="stat"><div class="stat__n">{waiting.length + cameUp.length}</div><div class="stat__l">in committee now</div></div>}
+    {!notCouncil && <div class="stat"><div class="stat__n">{waiting.length}</div><div class="stat__l">of them with no hearing yet</div></div>}
+    <div class="stat"><div class="stat__n">{past.filter((m) => m.date >= `${term.slice(0, 4)}-01-01`).length}</div><div class="stat__l">meetings this term ({term})</div></div>
+    <div class="stat"><div class="stat__n">{past[0] ? fmtDate(past[0].date) : "None"}</div><div class="stat__l">last met</div></div>
+  </div>
+
+  {!notCouncil && <>
+    <h2>Before the committee</h2>
+    {!lists.length && <p class="muted">Nothing filed this term is waiting here.</p>}
+    {lists.map((l) => (
+      <div class="sec">
+        <h3>{l.h} <span class="muted">{l.items.length}</span></h3>
+        <ul class="items">{l.items.slice(0, 12).map((it) => <Item it={it} />)}</ul>
+        {l.items.length > 12 && <details><summary>{l.items.length - 12} more</summary><ul class="items">{l.items.slice(12).map((it) => <Item it={it} />)}</ul></details>}
+      </div>
+    ))}
+    <p class="small muted">{lists.length > 0 && <>Longest wait first. &ldquo;Came up&rdquo; means the bill was on a committee meeting&rsquo;s agenda or Legistar logged a step there, often without saying what happened. New hearings can take a few days to appear.</>}{stale > 0 && ` Legistar still lists ${plural(stale, "item")} from earlier Council terms as in committee here; ${stale === 1 ? "it" : "they"} died when the term ended and ${stale === 1 ? "isn't" : "aren't"} counted.`}</p>
+  </>}
+
+  <h2>Meetings</h2>
+  <h3>Coming up</h3>
+  {ahead.length ? (
+    <ul class="mlist">{ahead.map((m) => <li><span class="d">{fmtDate(m.date)}</span><a href={`${base}/meetings/${m.meeting_key}/`}>{m.committee_ids.length > 1 ? `Joint hearing with ${m.committee_ids.filter((c) => c !== id).map(committeeName).join(" and ")}` : "Hearing"}</a><span class="n muted">{off(m) ? "Canceled" : m.n_agenda_items ? `${plural(m.n_agenda_items, "item")} on agenda` : m.meeting_time}</span></li>)}</ul>
+  ) : <p class="muted">Nothing on the calendar. Committees usually post hearings a week or two ahead.</p>}
+  <h3>Past</h3>
+  {past.length ? [past.slice(0, 10), past.slice(10)].map((part, i) => part.length > 0 && (() => {
+    const ul = <ul class="mlist">{part.map((m) => <li><span class="d">{fmtDate(m.date)}</span><a href={`${base}/meetings/${m.meeting_key}/`}>{m.committee_ids.length > 1 ? `Joint hearing with ${m.committee_ids.filter((c) => c !== id).map(committeeName).join(" and ")}` : "Hearing"}</a><span class="n muted">{m.n_bills ? plural(m.n_bills, "bill") : m.transcript_url ? "Transcript" : m.n_agenda_items ? `${plural(m.n_agenda_items, "item")} on agenda` : ""}</span></li>)}</ul>;
+    return i === 0 ? ul : <details><summary>{plural(part.length, "earlier meeting")}, back to {fmtDate(part.at(-1)!.date)}</summary>{ul}</details>;
+  })()) : <p class="muted">No meetings on record.</p>}
+
+  {timing.length > 0 && <>
+    <h2>How long bills take here</h2>
+    <div class="table-scroll"><table class="list timing">
+      <thead><tr><th></th><th>Bills sent here</th><th>Passed</th><th>To a first hearing</th><th>To pass Council</th></tr></thead>
+      <tbody>{timing.map((t) => <>
+        <tr><td><b>{t.label}</b></td><td>{t.mine!.n_bills.toLocaleString()}</td><td>{t.mine!.n_passed.toLocaleString()}</td><td>{med(t.mine!.n_bills, t.mine!.to_hearing)}</td><td>{med(t.mine!.n_passed, t.mine!.to_pass)}</td></tr>
+        {t.every && <tr class="cmp"><td>All committees</td><td>{t.every.n_bills.toLocaleString()}</td><td>{t.every.n_passed.toLocaleString()}</td><td>{med(t.every.n_bills, t.every.to_hearing)}</td><td>{med(t.every.n_passed, t.every.to_pass)}</td></tr>}
+      </>)}</tbody>
+    </table></div>
+    <p class="small muted">Medians, counted from the day a bill was introduced. Bills only, not resolutions. The first column of days covers bills that got a hearing with a date on record; the second covers bills that passed. Bills still waiting aren&rsquo;t in either, so a slow committee can look faster than it is.</p>
+  </>}
+</Layout>
+
+<style>
+  h2 { border-bottom: 3px solid #6A1A49; padding-bottom: .35rem; margin-top: 1.8rem; }
+  h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: #8A2860; margin: 1rem 0 .3rem; }
+  .items { list-style: none; padding: 0; margin: 0; }
+  .items :global(li) { display: grid; grid-template-columns: .7rem 5.2rem minmax(0, 1fr) auto; gap: .2rem .6rem; align-items: baseline; padding: .28rem 0; font-size: .95rem; line-height: 1.35; }
+  .items :global(.fn) { font-variant-numeric: tabular-nums; font-size: .85rem; }
+  .items :global(.t b) { color: #8A2860; font-weight: 600; }
+  .items :global(.who) { font-size: .82rem; color: var(--muted); white-space: nowrap; }
+  .items :global(.res) { grid-column: 3 / -1; font-size: .78rem; color: var(--muted); }
+  .items :global(.dot) { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; background: #E6E1E4; }
+  details summary { cursor: pointer; color: var(--muted); font-size: .88rem; margin: .4rem 0; }
+  .mlist { list-style: none; padding: 0; margin: 0; }
+  .mlist li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: .8rem; padding: .3rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .mlist .d { font-variant-numeric: tabular-nums; font-size: .88rem; color: var(--muted); }
+  .mlist .n { font-size: .85rem; white-space: nowrap; }
+  .timing { max-width: 46rem; font-variant-numeric: tabular-nums; }
+  .timing .cmp td { color: var(--muted); }
+  @media (max-width: 480px) {
+    table.timing { font-size: .8rem; }
+    table.timing th { font-size: .66rem; letter-spacing: 0; }
+    table.timing th, table.timing td { padding: 6px 4px; }
+  }
+  @media (max-width: 760px) {
+    .items :global(li) { grid-template-columns: .7rem 5rem minmax(0, 1fr); }
+    .items :global(.who) { grid-column: 3; white-space: normal; }
+    .mlist li { grid-template-columns: 6.5rem minmax(0, 1fr); }
+    .mlist .n { grid-column: 2; }
+  }
+</style>

@@ -1,0 +1,72 @@
+---
+// Every committee: what is before it now, when it last met, and how long its bills wait for a hearing.
+import Layout from "../../layouts/Layout.astro";
+import { asOf, committeeName, committees, docketOf, durationsFor, fmtDate, meetingIndex, termOfYear } from "../../lib/data";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const term = termOfYear(Number(asOf().slice(0, 4))), termStart = term.slice(0, 4);
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+const held = meetingIndex().filter((m) => m.kind === "committee" && !(m.legistar_status === "canceled" && !m.n_steps));
+const MIN = 5;
+const rows = committees().map((c) => {
+  const mine = held.filter((m) => m.committee_ids.includes(c.committee_id));
+  const d = docketOf(c.committee_id), t = durationsFor("committee", c.committee_id, term);
+  return {
+    ...c, short: committeeName(c.committee_id), now: d.waiting.length + d.cameUp.length, unheard: d.waiting.length,
+    last: mine.filter((m) => m.date < today).at(-1)?.date, next: mine.find((m) => m.date >= today)?.date,
+    met: mine.filter((m) => m.date >= `${termStart}-01-01` && m.date < today).length, total: mine.length,
+    wait: t && t.n_bills >= MIN ? t.to_hearing : null,
+  };
+});
+const standing = rows.filter((r) => ["whole", "standing"].includes(r.kind)).sort((a, b) => b.now - a.now || b.met - a.met || a.short.localeCompare(b.short));
+const other = rows.filter((r) => !["whole", "standing"].includes(r.kind) && r.total).sort((a, b) => (b.last ?? "").localeCompare(a.last ?? ""));
+const nowTotal = standing.reduce((n, r) => n + r.now, 0);
+const overall = durationsFor("all", "all", term);
+---
+<Layout title="Committees" description="Every Philadelphia City Council committee: the bills waiting in it, its hearings, and how long bills usually wait to be heard.">
+  <h1>Committees</h1>
+  <p class="lede">Most bills need a committee hearing before Council can vote on them. Here is what each committee has before it this term, and how long its bills usually wait to be heard.{overall?.to_hearing != null && <> Across all committees, the typical bill this term got its first hearing {Math.round(overall.to_hearing)} days after it was introduced.</>}</p>
+
+  <h2>Standing committees</h2>
+  <div class="ctable" role="table" aria-label="Standing committees">
+    <div class="crow chead" role="row">
+      <span role="columnheader">Committee</span><span role="columnheader">In committee now</span><span role="columnheader">No hearing yet</span><span role="columnheader">Meetings this term</span><span role="columnheader">Typical wait for a hearing</span><span role="columnheader">Last met</span>
+    </div>
+    {standing.map((r) => (
+      <div class="crow" role="row">
+        <span role="cell" class="cname"><a href={`${base}/committees/${r.committee_id}/`}>{r.short}</a>{r.next && <span class="next">Next: {fmtDate(r.next)}</span>}</span>
+        <span role="cell" data-l="In committee now">{r.now}</span>
+        <span role="cell" data-l="No hearing yet">{r.unheard}</span>
+        <span role="cell" data-l="Meetings this term">{r.met}</span>
+        <span role="cell" data-l="Typical wait">{r.wait === null ? <span class="muted">Too few bills</span> : `${Math.round(r.wait)} days`}</span>
+        <span role="cell" data-l="Last met">{r.last ? fmtDate(r.last) : <span class="muted">None recorded</span>}</span>
+      </div>
+    ))}
+  </div>
+  <p class="small muted">Counts cover bills and resolutions filed since {termStart}. {nowTotal > 0 && "A bill sent to two committees at once is counted in both. "}&ldquo;No hearing yet&rdquo; means Legistar shows no committee meeting that took the bill up. The typical wait is the median number of days from introduction to first hearing, for bills only, and is shown when at least {MIN} bills went to the committee this term. <a href={`${base}/data/`}>About the data</a></p>
+
+  <h2>Special committees and commissions</h2>
+  <ul class="olist">
+    {other.map((r) => (
+      <li><a href={`${base}/committees/${r.committee_id}/`}>{r.name}</a> <span class="small muted">{r.total} {r.total === 1 ? "meeting" : "meetings"}, last {r.last ? fmtDate(r.last) : "not recorded"}</span></li>
+    ))}
+  </ul>
+</Layout>
+
+<style>
+  .lede { max-width: 46rem; }
+  h2 { border-bottom: 3px solid #6A1A49; padding-bottom: .35rem; margin-top: 1.6rem; }
+  .crow { display: grid; grid-template-columns: minmax(0, 2.4fr) repeat(3, minmax(0, .8fr)) minmax(0, 1.1fr) minmax(0, 1fr); gap: .3rem 1rem; padding: .45rem 0; border-bottom: 1px solid var(--line); align-items: baseline; font-variant-numeric: tabular-nums; }
+  .chead { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); border-bottom-color: var(--ink); align-items: end; }
+  .cname a { font-weight: 600; }
+  .next { display: block; font-size: .82rem; color: #8A2860; }
+  .olist { list-style: none; padding: 0; }
+  .olist li { padding: .3rem 0; border-bottom: 1px solid var(--line); }
+  @media (max-width: 760px) {
+    .chead { display: none; }
+    .crow { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: .7rem 0; }
+    .cname { grid-column: 1 / -1; }
+    .crow > [data-l]::before { content: attr(data-l); display: block; font-size: .75rem; color: var(--muted); }
+    .olist li span { display: block; }
+  }
+</style>

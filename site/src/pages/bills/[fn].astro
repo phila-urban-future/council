@@ -4,7 +4,7 @@ import Chamber from "../../components/Chamber.astro";
 import StageTracker from "../../components/StageTracker.astro";
 import {
   type Bill, EMPTY_VOTE, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
-  bodyLabel, fmtAcres, meetingOf, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap, zoningChanges, OVERLAY_KIND,
+  bodyLabel, committeeName, committeesOf, fmtAcres, meetingOf, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap, zoningChanges, OVERLAY_KIND,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -57,7 +57,9 @@ const description = [
   <div class="status">
     <div><div class="status__l">Where it stands</div><div class="status__v">{statusLabel(bill.status) || "Unknown"}</div></div>
     {bill.final_action && <div><div class="status__l">Final action</div><div class="status__v">{fmtDate(bill.final_action)}</div></div>}
-    {bill.committee && <div><div class="status__l">Committee</div><div class="status__v">{bill.committee.replace(/^Committee on (the )?/, "")}</div></div>}
+    {bill.committee && <div><div class="status__l">Committee</div><div class="status__v">{committeesOf(bill.file_number).length
+      ? committeesOf(bill.file_number).map((id, i) => <>{i > 0 && " + "}<a href={`${base}/committees/${id}/`}>{committeeName(id)}</a></>)
+      : bill.committee.replace(/^Committee on (the )?/, "")}</div></div>}
     <div><div class="status__l">Prime sponsor</div><div class="status__v">{bill.prime_sponsor ? <a href={`${base}/members/${bill.prime_sponsor}/`}>{name(bill.prime_sponsor)}</a> : "None recorded"}</div></div>
   </div>
 
