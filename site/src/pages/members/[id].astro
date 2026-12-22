@@ -2,7 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import MemberStory from "../../components/MemberStory.astro";
 import SeatTiles from "../../components/SeatTiles.astro";
-import { KIND_GROUPS, type Member, asOf, filedYear, fmtAcres, fmtDate, getStore, isCurrent, kindGroup, kindLabel, memberZoning, outGroup, statusLabel } from "../../lib/data";
+import { KIND_GROUPS, type Member, asOf, districtZoning, filedYear, fmtAcres, fmtDate, getStore, isCurrent, kindGroup, kindLabel, memberZoning, outGroup, seatOf, statusLabel } from "../../lib/data";
 import { stackedBars } from "../../lib/charts";
 import { cosignPartners, memberTerm, termLabel, votesData } from "../../lib/votes";
 
@@ -46,6 +46,11 @@ const mz = memberZoning(member.member_id);
 const n = (x: number) => x.toLocaleString();
 const pl = (x: number, one: string) => `${n(x)} ${one}${x === 1 ? "" : "s"}`;
 const net = mz?.map?.netHomes;
+const signed = (x: number) => `${x > 0 ? "+" : x < 0 ? "−" : ""}${n(Math.abs(x))}`;
+// The seat's other holders since 2012; only worth a table when the seat has changed hands.
+const seat = seatOf(member, member.last_seen ?? asOf());
+const holders = seat?.kind === "district" ? districtZoning(seat.n) : [];
+const compare = holders.length > 1 && holders.some((h) => h.map) && holders.some((h) => h.member.member_id === member.member_id);
 const ov = mz?.overlay;
 const ovDid = ov ? ([[ov.created, "created"], [ov.expanded, "expanded"], [ov.shrunk, "shrunk"], [ov.amended, "amended"], [ov.repealed, "repealed or renamed"]] as [number, string][])
   .filter(([c]) => c > 0).map(([c, w]) => `${c} ${w}`).join(", ") : "";
@@ -78,14 +83,14 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
     <div class="legend">{keys.map((k) => <span><i class="sw" style={`background:${k.color}`}></i>{k.name}</span>)}<span>* year so far</span></div>
   </>}
 
-  {mz && <>
+  {(mz || compare) && <>
     <h2 id="zoning">Zoning since 2012</h2>
     <p class="how">What this member&rsquo;s bills did to zoning, counting bills they led that became law since the current Zoning Code took effect in August 2012. Figures from <a href="https://buildphillynow.com">Build Philly Now</a>&rsquo;s BPN Property Intelligence platform.</p>
-    {mz.map && <div class="stats">
+    {mz?.map && <div class="stats">
       <div class="stat"><div class="stat__n">{n(mz.map.bills)}</div><div class="stat__l">{mz.map.bills === 1 ? "bill" : "bills"} that changed the zoning map, {fmtAcres(mz.map.acres)}</div></div>
       <div class="stat"><div class="stat__n">{n(mz.map.up)}</div><div class="stat__l">{mz.map.up === 1 ? "property" : "properties"} rezoned to allow more homes</div></div>
       <div class="stat"><div class="stat__n">{n(mz.map.down)}</div><div class="stat__l">{mz.map.down === 1 ? "property" : "properties"} rezoned to allow fewer homes</div></div>
-      {net !== undefined && <div class="stat"><div class="stat__n">{net > 0 ? "+" : net < 0 ? "−" : ""}{n(Math.abs(net))}</div><div class="stat__l">net homes allowed, lots under an acre</div></div>}
+      {net !== undefined && <div class="stat"><div class="stat__n">{signed(net)}</div><div class="stat__l">net homes allowed, lots under an acre</div></div>}
     </div>}
     {ov && <dl class="facts">
       <dt>Overlay bills</dt>
@@ -95,7 +100,20 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
         <dd>{ov.stricter + ov.looser > 0 ? <>{ov.stricter} stricter, {ov.looser} looser{ov.unranked > 0 && <>, <span class="muted">{ov.unranked} changed in ways that can&rsquo;t be ranked</span></>}</> : <>{ov.unranked} changed <span class="muted">in ways that can&rsquo;t be ranked stricter or looser</span></>}</dd>
       </>}
     </dl>}
-    <p class="small muted">{mz.map && <>Homes allowed is what the zoning permits on paper, not homes built or a forecast; larger sites are left out because a few would swamp the total. </>}{ov && <>An overlay adds rules on top of an area&rsquo;s zoning, such as which businesses need special permission. </>}<a href="https://github.com/phila-urban-future/council/blob/main/zoning_history/README.md">How this is measured</a></p>
+    {compare && seat?.kind === "district" && <>
+      <h3>District {seat.n} since 2012, by who held the seat</h3>
+      <div class="table-scroll"><table class="list seatz">
+        <thead><tr><th>Member</th><th class="r">Allow more homes</th><th class="r">Allow fewer homes</th><th class="r">Net homes allowed</th></tr></thead>
+        <tbody>{holders.map((h) => (
+          <tr class={h.member.member_id === member.member_id ? "me" : undefined}>
+            <td>{h.member.member_id === member.member_id ? h.member.full_name : <a href={`${base}/members/${h.member.member_id}/`}>{h.member.full_name}</a>}<br /><span class="small muted">{h.years}</span></td>
+            <td class="r">{n(h.map?.up ?? 0)}</td><td class="r">{n(h.map?.down ?? 0)}</td>
+            <td class="r">{h.map ? h.map.netHomes === undefined ? <span class="muted">too few to say</span> : signed(h.map.netHomes) : "0"}</td>
+          </tr>))}</tbody>
+      </table></div>
+      <p class="small muted">Properties rezoned by bills each member led, and the net effect on lots under an acre. Leading a bill isn&rsquo;t the same as writing the plan. Share of rezoned properties that came from a City Planning district plan: {holders.filter((h) => h.planShare !== undefined && (h.map?.properties ?? 0) >= 100).map((h, i) => `${i ? ", " : ""}${h.member.full_name} ${Math.round(h.planShare! * 100)}%`).join("")}.{holders.filter((h) => h.inDistrict !== undefined && h.inDistrict < .9).map((h) => <> {Math.round((1 - h.inDistrict!) * 100)}% of {h.member.full_name}&rsquo;s were outside the district.</>)}</p>
+    </>}
+    <p class="small muted">{mz?.map && <>Homes allowed is what the zoning permits on paper, not homes built or a forecast; larger sites are left out because a few would swamp the total. </>}{ov && <>An overlay adds rules on top of an area&rsquo;s zoning, such as which businesses need special permission. </>}<a href="https://github.com/phila-urban-future/council/blob/main/zoning_history/README.md">How this is measured</a></p>
   </>}
 
   <h2>Recent substantive items as prime sponsor</h2>
@@ -135,5 +153,8 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
   </>}
 </Layout>
 <style>
+  .seatz .r { text-align: right; font-variant-numeric: tabular-nums; }
+  .seatz .me td { font-weight: 700; } .seatz .me td .small { font-weight: 400; }
+  @media (max-width: 480px) { table.seatz th, table.seatz td { padding: 7px 4px; } table.seatz th { font-size: .66rem; letter-spacing: 0; } }
   .mhead { display: flex; gap: 12px 32px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
 </style>
