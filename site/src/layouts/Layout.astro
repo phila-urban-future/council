@@ -21,7 +21,7 @@ const sections: [string, Page[]][] = [
   ["Legislation", [["/bills/", "Bills"], ["/subjects/", "Subjects"]]],
   ["Meetings", [["/agendas/", "Upcoming"], ["/meetings/", "Past"], ["/committees/", "Committees"]]],
   ["Members", [["/members/", "Members"]]],
-  ["Analysis", [["/stats/", "Charts"], ["/stats/members/", "By member"], ["/stats/votes/", "Votes"], ["/stats/words/", "Words"]]],
+  ["Analysis", [["/stats/", "Charts"], ["/wrapped/", "Wrapped"], ["/stats/members/", "By member"], ["/stats/votes/", "Votes"], ["/stats/words/", "Words"]]],
   ["Data", [["/data/", "Data"]]],
   ["About", [["/about/", "About"]]],
 ];
@@ -91,7 +91,8 @@ const signup = !!process.env.BUTTONDOWN_USERNAME || process.env.SIGNUP_PREVIEW =
         <a href="https://github.com/phila-urban-future/council">phila-urban-future/council</a>.
         Source: <a href="https://phila.legistar.com/">phila.legistar.com</a>. Data licensed
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
-        Read the <a href="https://github.com/phila-urban-future/council/blob/main/docs/DATA_NOTES.md">data notes</a> before drawing conclusions.
+        Read the <a href="https://github.com/phila-urban-future/council/blob/main/docs/DATA_NOTES.md">data notes</a> before drawing conclusions.<br />
+        Also from CPUF: <a href="https://data.cpuf.org/pa-legislature/">the Pennsylvania General Assembly record</a>.
         </p>
       </div>
     </footer>

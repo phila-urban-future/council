@@ -1,0 +1,155 @@
+---
+// The current Council term so far, wrapped: everything filed as a square, taken apart until only the policy bills that
+// haven't passed are left, then cards made to be shared and a way to each member's own story. Modeled on the
+// Pennsylvania site's Wrapped. Rules are in lib/wrapped.ts; every number here is counted at build time.
+import Layout from "../../layouts/Layout.astro";
+import Signup from "../../components/Signup.astro";
+import WrappedStage from "../../components/WrappedStage.astro";
+import { asOf, fmtDate, getStore, isCurrent, outputGroup, seatOf, sortName } from "../../lib/data";
+import { FROM, LABEL, STOPS, billVotes, ceremonialShare, inGroup, items, passed, policyBills, subjectOf } from "../../lib/wrapped";
+import { flowOf } from "../../lib/stats";
+import type { Card } from "../../lib/wrapped-client";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const n = (x: number) => x.toLocaleString();
+const pct = (a: number, b: number) => `${Math.round((100 * a) / b)}%`;
+const all = items();
+const cer = inGroup(all, "ceremonial").length, hear = inGroup(all, "hearing").length, routine = inGroup(all, "routine").length, zoning = inGroup(all, "zoning").length;
+const policy = policyBills(all), isPolicy = new Set(policy), done = policy.filter(passed), law = policy.filter((b) => flowOf(b) === "law").length;
+const left = policy.filter((b) => !passed(b)), stops = STOPS.map(([k, label]) => ({ k, label, n: left.filter((b) => flowOf(b) === k).length }));
+const at = (k: string) => stops.find((s) => s.k === k)!.n;
+// Policy resolutions (mostly charter questions) and bills with no readable history yet: set aside, and said so.
+const otherPolicy = inGroup(all, "policy").length - policy.length;
+const allBills = all.filter((b) => b.type === "Bill"), enacted = allBills.filter((b) => b.status === "ENACTED").length;
+const last = Number(asOf().slice(0, 4)) - FROM;
+const V = billVotes(), share = ceremonialShare(2012);
+const cut = new Date(Date.parse(asOf()) - 90 * 864e5).toISOString().slice(0, 10), fresh = left.filter((b) => (b.file_created ?? "") >= cut).length;
+const subj = new Map<string, number>();
+for (const b of done) subj.set(subjectOf(b), (subj.get(subjectOf(b)) ?? 0) + 1);
+const unsorted = subj.get("") ?? 0; subj.delete("");
+const subjects = [...subj].sort((a, b) => b[1] - a[1]).slice(0, 7);
+
+// Colors on mulberry: 0 ceremonial · 1 hearings · 2 routine · 3 zoning · 4 policy · 5 passed
+const palette = ["#9cc0ee", "#91cfa7", "#fbb571", "#4fd0cb", "#ffe587", "#ffffff"];
+const G = ["ceremonial", "hearing", "routine", "zoning", "policy"];
+const counts = [all.length, all.length - cer, all.length - cer - hear, policy.length, done.length, left.length];
+// [starting color, step it leaves by (0 = stays), group in the last step, 1 if it passed]
+const sq = all.map((b) => {
+  const g = G.indexOf(outputGroup(b)!);
+  if (g === 0) return [g, 1, -1, 0];
+  if (g === 1) return [g, 2, -1, 0];
+  if (!isPolicy.has(b)) return [g, 3, -1, 0];
+  return passed(b) ? [g, 5, -1, 1] : [g, 0, STOPS.findIndex(([k]) => k === flowOf(b)), 0];
+});
+const key = (i: number, label: string) => `<li><i style="background:${palette[i]}"></i>${label}</li>`;
+const captions = [
+  { k: "Everything", html: `<p>Council members have filed ${n(all.length)} bills and resolutions since this term began in January ${FROM}. Each square is one of them.</p><ul class="key">${key(0, "Ceremonial")}${key(1, "Hearings &amp; positions")}${key(2, "Routine &amp; district business")}${key(3, "Zoning map changes")}${key(4, "Policy")}</ul>` },
+  { k: "Take out the ceremonial items", html: `<p>${n(cer)} of them, or ${pct(cer, all.length)}, honor a person, proclaim a day or add a name to a street sign. That leaves ${n(all.length - cer)}.</p>` },
+  { k: "Take out hearings and positions", html: `<p>Another ${n(hear)} call a hearing, urge someone to act or state Council's position. That leaves ${n(all.length - cer - hear)}.</p><p class="fine">The rest can change a law, a budget, a street or a piece of land.</p>` },
+  { k: "Keep the policy bills", html: `<p>${n(policy.length)} are policy bills. Most of them change the City Code, the budget or taxes.</p><p class="fine">This step takes out ${n(routine)} routine items such as land sales and sidewalk permits, ${n(zoning)} zoning map changes, and ${n(otherPolicy)} other policy items, mostly charter questions.</p>` },
+  { k: "What passed", html: `<p>Council has passed ${n(done.length)} of the ${n(policy.length)} policy bills, or ${pct(done.length, policy.length)}. So far, ${n(law)} of those are law.</p><p class="fine">${V.lost ? `Council voted down ${n(V.lost)} bills in recorded floor votes.` : "Council hasn't voted down a single bill in a recorded floor vote this term."}</p>` },
+  { k: "What hasn't passed", html: `<p>Council hasn't passed the other ${n(left.length)}. For ${n(at("unsent") + at("unheard"))} of them, the record shows no committee hearing.</p><p class="fine">Members filed ${n(fresh)} of these in the last 90 days. Until the term ends in January ${FROM + 4}, Council can still pass any bill that its sponsor hasn't withdrawn.</p>` },
+];
+
+const url = "data.cpuf.org/council/wrapped", kicker = `Philadelphia City Council Wrapped · ${LABEL}, so far`;
+const mk = (file: string, c: Omit<Card, "kicker" | "url" | "file">): Card => ({ kicker, url, file: `council-wrapped-${FROM}-${file}`, ...c });
+const row = (label: string, v: number, of: number, color?: string, value = n(v)) => ({ label, value, share: v / of, color });
+const cards: Card[] = [
+  mk("filed", { title: "What Council members filed", big: n(all.length), bigLabel: "bills and resolutions this term",
+    rows: [row("Ceremonial", cer, cer, palette[0]), row("Routine & district business", routine, cer, palette[2]), row("Policy", policy.length + otherPolicy, cer, palette[4]), row("Hearings & positions", hear, cer, palette[1]), row("Zoning map changes", zoning, cer, palette[3])],
+    note: "We sort items by published rules. These counts leave out letters and messages from the administration." }),
+  mk("votes", { title: "Council members almost never vote no on a bill", big: pct(V.clean, V.n), bigLabel: "of the time, nobody voted no on a bill",
+    rows: [row("Nobody voted no", V.clean, V.n, "#ffffff"), row("At least one member voted no", V.n - V.clean, V.n, palette[2])],
+    lines: V.lost ? [] : ["Council hasn't voted down a single bill in a recorded floor vote this term."], note: `This card covers ${n(V.n)} recorded votes on bills filed this term, through ${fmtDate(V.through)}. The Clerk hasn't posted votes from later sessions yet.` }),
+  mk("stalled", { title: "Most stalled bills haven't had a hearing", big: n(left.length), bigLabel: `of ${n(policy.length)} policy bills haven't passed`,
+    rows: stops.map((s) => row(s.label, s.n, Math.max(...stops.map((x) => x.n)), palette[4])), note: `Council's record through ${fmtDate(asOf())}. Members filed ${n(fresh)} of these bills in the last 90 days. The Council President sends bills to committees, and each committee's chair schedules its hearings.` }),
+  mk("ceremonial", { title: "Council files more ceremonial items than it used to", rowsTitle: `Ceremonial share in the ${["first year", "first two years", "first three years", "four years"][last]} of each term`,
+    rows: share.map((s) => ({ label: s.label, value: `${Math.round(s.share * 100)}%`, share: s.share, color: palette[0] })), note: "This card shows ceremonial items as a share of all bills and resolutions. They honor a person, proclaim a day or add a name to a street sign." }),
+  mk("subjects", { title: "Where Council passed the most policy bills", rows: subjects.map(([label, v]) => row(label, v, subjects[0][1])),
+    note: `Council passed ${n(done.length)} policy bills. We count each one under one main subject and show the top ${subjects.length} here. We haven't assigned a subject to ${n(unsorted)}.` }),
+];
+
+const { members } = getStore();
+const people = [...members.values()].filter(isCurrent).map((m) => ({ m, seat: seatOf(m, asOf()) })).sort((a, b) => sortName(a.m.full_name).localeCompare(sortName(b.m.full_name)));
+const district = people.filter((p) => p.seat?.kind === "district").sort((a, b) => (a.seat as { n: number }).n - (b.seat as { n: number }).n), large = people.filter((p) => p.seat?.kind !== "district");
+const data = { groups: STOPS.map(([, label]) => label), counts, palette, sq, cards, logo: `${base}/cpuf-logomark-white.svg` };
+---
+<Layout title={`Council Wrapped, ${LABEL}`} description={`See what Philadelphia City Council has done with ${n(all.length)} bills and resolutions this term, and find your own Councilmember's story.`}>
+  <section class="hero">
+    <p class="hero__k">Philadelphia City Council</p>
+    <h1>Council Wrapped</h1>
+    <p class="hero__s">{LABEL}, so far</p>
+    <p>This term, Council members have filed {n(all.length)} bills and resolutions, and {n(enacted)} bills have become law. Scroll to see the whole Council&rsquo;s work, or go straight to your Councilmember.</p>
+    <form id="pick">
+      <label for="who">Find a Councilmember&rsquo;s story</label>
+      <select id="who">
+        <option value="">Choose a name</option>
+        <optgroup label="District">{district.map(({ m, seat }) => <option value={m.member_id}>District {(seat as { n: number }).n}: {m.full_name}</option>)}</optgroup>
+        <optgroup label="At-large">{large.map(({ m }) => <option value={m.member_id}>{m.full_name}</option>)}</optgroup>
+      </select>
+    </form>
+  </section>
+  <div id="council" class="full">
+    <WrappedStage name="What the whole Council did" meta={`Philadelphia City Council · ${LABEL}, through ${fmtDate(asOf())}`} first={all.length} captions={captions} source={`From phila.legistar.com · ${url}`}
+      alt={`${n(all.length)} items filed; ${n(cer)} were ceremonial and ${n(hear)} were hearings or positions; ${n(policy.length)} were policy bills, of which ${n(done.length)} passed and ${n(left.length)} have not`} />
+  </div>
+  <h2>Share a card</h2>
+  <div class="cards">
+    {cards.map((c, i) => (
+      <article class="wc">
+        <h3>{c.title}</h3>
+        {c.big && <p class="wc__big"><b>{c.big}</b> <span>{c.bigLabel}</span></p>}
+        {c.rowsTitle && <p class="wc__rt">{c.rowsTitle}</p>}
+        <ul>{c.rows.map((r) => <li><span>{r.label}</span><b>{r.value}</b><i><em style={`width:${100 * r.share}%;background:${r.color ?? "#91cfa7"}`}></em></i></li>)}</ul>
+        {c.lines?.map((l) => <p>{l}</p>)}
+        <p class="wc__note">{c.note}</p>
+        <button type="button" data-card={i}>Share card</button>
+      </article>
+    ))}
+  </div>
+  <Signup source="Council Wrapped" />
+  <p class="sib"><a href="https://data.cpuf.org/pa-legislature/wrapped/">See Pennsylvania Legislature Wrapped, 2025–26 →</a></p>
+  <details class="small how">
+    <summary>How we count</summary>
+    <p>We use Council&rsquo;s own records at phila.legistar.com, through {fmtDate(asOf())}. The term runs from January {FROM} to January {FROM + 4}, so these numbers will change.</p>
+    <p><b>Kinds.</b> We sort items by published rules, not by hand, and use the same rules on <a href={`${base}/stats/members/#how`}>Charts by member</a>. When an amended bill gets its own file number, we count it separately.</p>
+    <p><b>Passed.</b> We count a bill as passed once Council passes it. The record doesn&rsquo;t show {n(done.length - law)} of these policy bills as law yet, and nearly all of those are on the Mayor&rsquo;s desk.</p>
+    <p><b>Not passed.</b> We count a bill as heard once the record shows that a committee held a hearing on it. The total includes bills that sponsors withdrew and bills that members introduced for the Mayor.</p>
+    <p><b>Votes.</b> We count recorded roll calls on bills filed this term, through {fmtDate(V.through)}. Council rarely publishes committee votes.</p>
+  </details>
+  <script type="application/json" id="w-data" set:html={JSON.stringify(data).replace(/</g, "\\u003c")} />
+</Layout>
+<script>
+  import { shareCard, story } from "../../lib/wrapped-client";
+  const D = JSON.parse(document.getElementById("w-data")!.textContent!);
+  story(document.getElementById("council")!, { ...D, squares: D.sq.map(([c, drop, g, up]: number[]) => ({ c: [c, c, c, c, up ? 5 : c, up ? 5 : c], drop, g, up: !!up })) });
+  document.querySelectorAll<HTMLButtonElement>("[data-card]").forEach((b) => b.addEventListener("click", () => shareCard(D.cards[Number(b.dataset.card)], D.logo)));
+  const who = document.getElementById("who") as HTMLSelectElement;
+  addEventListener("pageshow", () => { who.value = ""; });
+  who.addEventListener("change", () => { if (who.value) location.href = `../members/${who.value}/#story`; });
+</script>
+<style>
+  .hero { background: var(--accent); color: #fff; margin-top: -28px; padding: clamp(40px, 9vh, 96px) 0; box-shadow: 0 0 0 100vmax var(--accent); clip-path: inset(0 -100vmax); }
+  .hero h1 { font-size: clamp(2.4rem, 9.4vw, 6rem); line-height: 1.02; margin: 0 0 6px; color: #ffe587; }
+  .hero__k { font-weight: 600; margin: 0 0 6px; }
+  .hero p { max-width: 640px; font-size: 1.1rem; }
+  .hero .hero__s { font-family: var(--heading); font-weight: 700; font-size: clamp(1.3rem, 3.4vw, 2rem); margin: 0 0 16px; }
+  .hero form { margin-top: 22px; }
+  .hero label { display: block; font-weight: 600; margin-bottom: 8px; }
+  .hero select { font: inherit; min-width: min(100%, 320px); padding: 10px 12px; border-radius: 6px; border: 0; max-width: 100%; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 16px; }
+  .wc { background: var(--accent); color: #fff; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; }
+  .wc h3 { font-size: 1.15rem; line-height: 1.3; margin: 0 0 10px; }
+  .wc p { margin: 0 0 10px; }
+  .wc__big b { font-family: var(--heading); font-size: 2.6rem; line-height: 1.1; color: #ffe587; display: block; }
+  .wc__rt { color: #ffe587; font-weight: 600; font-size: .9rem; }
+  .wc ul { list-style: none; margin: 0 0 12px; padding: 0; font-size: .9rem; }
+  .wc li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; margin: 0 0 9px; line-height: 1.3; }
+  .wc li i { grid-column: 1 / -1; height: 7px; background: rgba(255,255,255,.18); display: block; }
+  .wc li em { display: block; height: 100%; }
+  .wc__note { font-size: .78rem; opacity: .85; margin-top: auto !important; }
+  .wc button { align-self: flex-start; font: inherit; font-weight: 600; padding: 7px 16px; border-radius: 999px; border: 1px solid #fff; background: transparent; color: #fff; cursor: pointer; }
+  .wc button:hover { background: #fff; color: var(--accent); }
+  .sib { margin: 28px 0; font-weight: 600; }
+  .how { max-width: 760px; }
+  .how summary { cursor: pointer; color: var(--link); }
+</style>

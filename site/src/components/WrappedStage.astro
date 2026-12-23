@@ -1,0 +1,67 @@
+---
+// Ported from the Pennsylvania site's Wrapped. The pinned stage the story scrolls through: a header, the picture (a canvas, painted by
+// lib/wrapped-client.ts), a running count, one caption per step, and a source line, so any screenshot stands on its own.
+interface Props { name: string; meta: string; first: number; captions: { k: string; html: string }[]; source: string; alt: string }
+const { name, meta, first, captions, source, alt } = Astro.props;
+---
+<div class="ws" data-track style={`--steps:${captions.length}`}>
+  <div class="ws__stage">
+    <header class="ws__pin">
+      <div><div class="ws__name">{name}</div><div class="ws__meta">{meta}</div></div>
+      <ol>{captions.map((c, i) => <li><button type="button" data-dot class={i ? "" : "on"} aria-label={`Step ${i + 1}: ${c.k}`}></button></li>)}</ol>
+      <div class="ws__bar"><span data-bar></span></div>
+    </header>
+    <div class="ws__body">
+      <div class="ws__fig"><canvas role="img" aria-label={alt}></canvas></div>
+      <div class="ws__say">
+        <div class="ws__count" data-count aria-hidden="true">{first.toLocaleString()}</div>
+        <div class="ws__caps">{captions.map((c, i) => <div class="ws__cap" data-cap style={i ? "opacity:0" : ""}><p class="ws__k">{c.k}</p><Fragment set:html={c.html} /></div>)}</div>
+      </div>
+    </div>
+    <footer class="ws__sign">{source}</footer>
+  </div>
+</div>
+<style>
+  .ws { position: relative; height: calc(var(--steps) * 135vh); height: calc(var(--steps) * 135svh); margin: 0 0 28px; color: #fff; }
+  /* Mulberry to both edges of the window without widening the page: a huge shadow, clipped to the stage's height. */
+  .ws__stage { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 18px; padding: 20px 0 14px;
+    background: var(--accent); box-shadow: 0 0 0 100vmax var(--accent); clip-path: inset(0 -100vmax); }
+  .ws__pin { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 10px 16px; }
+  .ws__name { font-family: var(--heading); font-weight: 600; font-size: clamp(1.1rem, 2.6vw, 1.7rem); line-height: 1.15; }
+  .ws__meta { font-size: .9rem; margin-top: 4px; opacity: .85; }
+  .ws__pin ol { list-style: none; display: flex; margin: 0 -8px -8px 0; padding: 0; }
+  .ws__pin button { display: block; width: 26px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; }
+  .ws__pin button::before { content: ""; display: block; width: 10px; height: 10px; margin: auto; border-radius: 2px; background: rgba(255,255,255,.28); transition: background .35s, transform .35s cubic-bezier(.3, 1.8, .5, 1); }
+  .ws__pin button.on::before { background: #ffe587; }
+  .ws__pin button[aria-current]::before { transform: scale(1.45) rotate(45deg); }
+  .ws__bar { grid-column: 1 / -1; height: 3px; background: rgba(255,255,255,.2); }
+  .ws__bar span { display: block; height: 100%; background: #ffe587; transform: scaleX(0); transform-origin: 0 0; will-change: transform; }
+  .ws__body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 44px; min-height: 0; }
+  .ws__fig { min-height: 0; position: relative; }
+  .ws__fig canvas { position: absolute; --m: 48px; left: calc(-1 * var(--m)); top: calc(-1 * var(--m)); width: calc(100% + 2 * var(--m)); height: calc(100% + 2 * var(--m)); pointer-events: none; }
+  .ws__say { align-self: center; position: relative; }
+  .ws__count { font-family: var(--heading); font-weight: 600; font-size: clamp(3rem, 7.4vw, 5.6rem); line-height: 1; color: #ffe587; margin: 0 0 14px -3px; font-variant-numeric: tabular-nums; }
+  .ws__caps { display: grid; }
+  .ws__cap { grid-area: 1 / 1; will-change: opacity, transform; }
+  .ws__k { font-size: .8rem !important; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #ffe587; margin: 0 0 6px !important; }
+  .ws__cap :global(p) { font-size: 1.3rem; line-height: 1.4; margin: 0 0 10px; }
+  .ws__cap :global(.fine) { font-size: .95rem; opacity: .85; }
+  .ws__cap :global(ul) { list-style: none; margin: 0 0 10px; padding: 0; }
+  .ws__cap :global(li) { margin: 5px 0; }
+  .ws__cap :global(.key) { display: flex; flex-wrap: wrap; gap: 2px 18px; font-size: .95rem; }
+  .ws__cap :global(i) { display: inline-block; width: .8em; height: .8em; margin-right: 7px; border-radius: 2px; }
+  .ws__cap :global(.sr) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .ws__sign { font-size: .75rem; opacity: .75; }
+  @media (max-width: 760px) {
+    .ws__stage { gap: 14px; padding-top: 14px; }
+    .ws__body { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 14px; }
+    .ws__fig canvas { --m: 16px; }
+    .ws__say { align-self: start; }
+    .ws__count { font-size: 2.9rem; margin-bottom: 8px; }
+    .ws__cap :global(p) { font-size: 1.02rem; margin-bottom: 6px; }
+    .ws__cap :global(.fine) { font-size: .82rem; }
+    .ws__cap :global(ul) { font-size: .92rem; }
+    .ws__cap :global(li) { margin: 2px 0; }
+    .ws__pin button { width: 22px; }
+  }
+</style>

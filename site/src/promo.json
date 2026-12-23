@@ -1,7 +1,12 @@
 {
   "on": true,
-  "kicker": "From Harrisburg",
-  "text": "Pennsylvania’s 2025–26 legislative session, Wrapped. Look up your own state legislators.",
-  "button": "See Wrapped",
-  "link": "https://data.cpuf.org/pa-legislature/wrapped/"
+  "kicker": "New",
+  "text": "Council Wrapped, 2024–26",
+  "detail": "See what the whole Council has done this term, then find your own Councilmember.",
+  "button": "See Council Wrapped",
+  "link": "/wrapped/",
+  "also": {
+    "text": "See Pennsylvania Legislature Wrapped, 2025–26",
+    "link": "https://data.cpuf.org/pa-legislature/wrapped/"
+  }
 }

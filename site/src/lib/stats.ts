@@ -25,7 +25,7 @@ export interface StatsData {
  *  the Mayor); reported out of committee but never passed; heard in committee but never reported; sent to a committee
  *  but never heard; never sent to a committee. From the bill's Legistar actions. */
 export const FLOW = ["law", "passed", "reported", "heard", "unheard", "unsent"] as const;
-function flowOf(b: Bill): (typeof FLOW)[number] {
+export function flowOf(b: Bill): (typeof FLOW)[number] {
   if (b.status === "ENACTED") return "law";
   if (passedCouncil(b) || /VETO/i.test(b.status ?? "")) return "passed";
   let st = 0;
@@ -42,7 +42,7 @@ function flowOf(b: Bill): (typeof FLOW)[number] {
   const sent = (b.actions ?? []).some((a) => /REFERRED/i.test(a.action ?? "")) || (!!b.committee && b.committee !== "CITY COUNCIL");
   return sent ? "unheard" : "unsent";
 }
-const daysToPass = (b: Bill) => {
+export const daysToPass = (b: Bill) => {
   const d = (b.actions ?? []).filter((a) => a.date && /PASSED/i.test(a.action ?? "")).map((a) => a.date!.slice(0, 10)).sort()[0];
   if (!d || !b.file_created) return null;
   const n = Math.round((Date.parse(d) - Date.parse(b.file_created.slice(0, 10))) / 864e5);
