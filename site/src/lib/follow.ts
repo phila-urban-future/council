@@ -1,5 +1,5 @@
 // The wide alert feed: every bill, resolution and committee meeting, whatever it is about, with the ids a person could
-// follow. alerts.ts keeps the narrower feed (housing and transportation bills), which the weekly roundup reads. An
+// follow. alerts.ts keeps the narrower feed (housing and transportation bills). An
 // event in both has the same id. Published as /alerts/all.json, in a format shared with CPUF's Pennsylvania site.
 // Everything here is read from data/processed/events.csv and the records; only `topics` is matched by computer.
 import path from "node:path";
