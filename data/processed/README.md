@@ -135,8 +135,9 @@ meeting page. Rows accumulate: a meeting stays after it leaves the calendar
 window, and an item stays even if a later agenda drops it.
 
 `meetings.csv`, one row per meeting: `meeting_id` (Legistar's), `body`,
-`meeting_date`, `meeting_time`, `location`, `status` (`scheduled` \| `canceled`),
-any calendar `note`, `agenda_printed_on` (committee agendas print a date; Council
+`meeting_date`, `meeting_time`, `location`, `status` (`scheduled` \| `canceled` \|
+`postponed`, with no new date yet \| `removed`, deleted by Legistar before it was held), the
+`previous_date`, `previous_time` and `moved_utc` of its last move, any calendar `note`, `agenda_printed_on` (committee agendas print a date; Council
 agendas don't), `has_minutes`, `n_items`, the meeting and agenda URLs, and when
 we first saw the meeting and its agenda (`first_seen_utc`, `agenda_first_seen_utc`).
 
@@ -152,7 +153,7 @@ meeting.
 
 Append-only, outside `data/processed` because it's an operational log rather
 than record data: `seen_utc`, `event` (`meeting_listed`, `agenda_posted`,
-`agenda_changed`, `status_changed`, `item_added`, `minutes_posted`,
+`agenda_changed`, `status_changed`, `meeting_moved`, `location_changed`, `item_added`, `minutes_posted`,
 `new_file_number`), meeting, file number, detail. `seen_utc` is the hourly check
 that first saw it, so it's accurate to within an hour. Rows from the first run
 are prefixed `baseline_` and say what already existed, not when it appeared.
@@ -175,8 +176,8 @@ refresh, hourly watch). See `events.py`'s docstring for the full rules.
 | column | notes |
 |---|---|
 | `event_id` | stable hash; an action event is keyed by (file number, type, date, body) |
-| `file_number` | blank for meeting-level watch events (`meeting_scheduled`, `agenda_posted`, `agenda_changed`) |
-| `event_type` | from `data/action_event_map.csv` (action string → type, edited as data): `introduced`, `referred`, `hearing_noticed`, `hearing_cancelled`, `hearing_held`, `hearing_recessed`, `amended`, `reported`, `reported_unfavorably`, `reported_without_recommendation`, `report_issued`, `first_reading`, `calendared`, `removed_from_calendar`, `tabled`, `passed`, `failed`, `reconsidered`, `signed`, `vetoed`, `mayor_no_action`, `veto_overridden`, `withdrawn`, `filed`, `other`; from the watch: `introduced`, `on_agenda`, `meeting_scheduled`, `agenda_posted`, `agenda_changed` |
+| `file_number` | blank for meeting-level watch events (`meeting_scheduled`, `agenda_posted`, `agenda_changed` and the `meeting_*` changes) |
+| `event_type` | from `data/action_event_map.csv` (action string → type, edited as data): `introduced`, `referred`, `hearing_noticed`, `hearing_cancelled`, `hearing_held`, `hearing_recessed`, `amended`, `reported`, `reported_unfavorably`, `reported_without_recommendation`, `report_issued`, `first_reading`, `calendared`, `removed_from_calendar`, `tabled`, `passed`, `failed`, `reconsidered`, `signed`, `vetoed`, `mayor_no_action`, `veto_overridden`, `withdrawn`, `filed`, `other`; from the watch: `introduced`, `on_agenda`, `meeting_scheduled`, `agenda_posted`, `agenda_changed`, `meeting_moved`, `meeting_relocated`, `meeting_canceled`, `meeting_postponed`, `meeting_removed`, `meeting_restored` |
 | `event_date` | ISO; the action date, or the meeting date for watch events |
 | `body`, `meeting_id` | committee, CITY COUNCIL or MAYOR; meeting for watch events |
 | `detail`, `tally` | the action string(s) collapsed into the event, or the watch detail |

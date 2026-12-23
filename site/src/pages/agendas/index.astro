@@ -4,7 +4,7 @@
 // re-sorts meetings into "Coming up" and "Just happened" by the reader's own date.
 import Layout from "../../layouts/Layout.astro";
 import Item from "../../components/AgendaRow.astro";
-import { OUTPUT_GROUPS, bodyLabel, fmtDate, getStore, meetingIndex, outputGroup, shortTitle, titleParts } from "../../lib/data";
+import { OUTPUT_GROUPS, bodyLabel, fmtDate, getStore, meetingIndex, movedFrom, offLabel, outputGroup, shortTitle, titleParts } from "../../lib/data";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { meetings, billsByNumber } = getStore();
@@ -49,13 +49,14 @@ const groups = [{ id: "up", heading: "Coming up", list: cards(upcoming) }, { id:
       {id === "up" && <p class="empty" hidden={list.length > 0}>Nothing is on the calendar yet. Council is usually on recess from mid-December into January, and committees post hearings a week or two ahead. The most recent meetings are below.</p>}
       <div class="cal__list">
         {list.map(({ m, sections, n, council }) => (
-          <article class={`mtg${council ? " mtg--council" : ""}${m.status === "canceled" ? " mtg--off" : ""}`} data-date={m.meeting_date} data-t={timeOf(m.meeting_time)}>
+          <article class={`mtg${council ? " mtg--council" : ""}${offLabel(m.status) ? " mtg--off" : ""}`} data-date={m.meeting_date} data-t={timeOf(m.meeting_time)}>
             <div class="mtg__when">
               <div class="mtg__day">{day(m.meeting_date)}</div>
               <div class="small muted">{m.meeting_time}</div>
+              {movedFrom(m) && <div class="small">{movedFrom(m)}</div>}
             </div>
             <div class="mtg__body">
-              <h3>{pageOf.has(m.meeting_id) ? <a href={`${base}/meetings/${pageOf.get(m.meeting_id)}/`}>{council ? "City Council session" : bodyLabel(m.body)}</a> : council ? "City Council session" : bodyLabel(m.body)}{m.status === "canceled" && <span class="off">Canceled</span>}</h3>
+              <h3>{pageOf.has(m.meeting_id) ? <a href={`${base}/meetings/${pageOf.get(m.meeting_id)}/`}>{council ? "City Council session" : bodyLabel(m.body)}</a> : council ? "City Council session" : bodyLabel(m.body)}{offLabel(m.status) && <span class="off">{offLabel(m.status)}</span>}</h3>
               <p class="small muted">
                 {where(m.location)}{where(m.location) && " · "}
                 {n ? plural(n, "item") : "No agenda posted yet"}

@@ -8,7 +8,7 @@
 // lead. Labels come from summaries/summaries.csv (`short`) when there is one, else from the bill title.
 import fs from "node:fs";
 import path from "node:path";
-import { DATA_DIR, OUTPUT_GROUPS, areaOf, bodyLabel, getStore, outputGroup, shortTitle, titleParts } from "../src/lib/data.ts";
+import { DATA_DIR, OUTPUT_GROUPS, areaOf, bodyLabel, getStore, offLabel, outputGroup, shortTitle, titleParts } from "../src/lib/data.ts";
 
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
 const arg = process.argv[2] && !process.argv[2].startsWith("--") ? process.argv[2] : today;
@@ -20,7 +20,7 @@ const { meetings, billsByNumber, members } = getStore();
 if (!meetings.length) { console.error(`No meetings found under ${DATA_DIR}: run this from site/ (or set PHL_DATA_DIR).`); process.exit(1); }
 if (process.argv.includes("--next")) {
   const soon = new Date(Date.parse(`${today}T12:00:00Z`) + 7 * 864e5).toISOString().slice(0, 10);
-  const next = meetings.filter((m) => m.body === "CITY COUNCIL" && m.status !== "canceled" && m.meeting_date >= today && m.meeting_date <= soon && (m.items?.length ?? 0) > 0)
+  const next = meetings.filter((m) => m.body === "CITY COUNCIL" && !offLabel(m.status) && m.meeting_date >= today && m.meeting_date <= soon && (m.items?.length ?? 0) > 0)
     .sort((a, b) => a.meeting_date.localeCompare(b.meeting_date))[0];
   if (next) { const d0 = new Date(`${next.meeting_date}T12:00:00Z`); console.log(new Date(d0.getTime() - ((d0.getUTCDay() + 6) % 7) * 864e5).toISOString().slice(0, 10)); }
   process.exit(0);
@@ -72,11 +72,11 @@ function topic(items: ReturnType<typeof item>[]) {
   return items.filter((i) => i.group !== "routine" && i.group !== "communication").slice(0, 3).map((i) => i.label ?? draft(i)).join("; ") || items.map((i) => i.label ?? draft(i)).slice(0, 2).join("; ");
 }
 
-const inWeek = meetings.filter((m) => m.meeting_date >= mon && m.meeting_date <= sun && m.status !== "canceled")
+const inWeek = meetings.filter((m) => m.meeting_date >= mon && m.meeting_date <= sun && !offLabel(m.status))
   .sort((a, b) => a.meeting_date.localeCompare(b.meeting_date));
 const session = inWeek.find((m) => m.body === "CITY COUNCIL");
 // Bills already up for final passage at the last session and held there: still waiting, but not this week's news.
-const prev = meetings.filter((m) => m.body === "CITY COUNCIL" && m.meeting_date < mon && m.status !== "canceled")
+const prev = meetings.filter((m) => m.body === "CITY COUNCIL" && m.meeting_date < mon && !offLabel(m.status))
   .sort((a, b) => b.meeting_date.localeCompare(a.meeting_date))[0];
 const held = new Set((prev?.items ?? []).filter((i) => /final passage/i.test(i.section ?? "")).map((i) => i.file_number));
 const its = session ? (session.items ?? []).map(item) : [];

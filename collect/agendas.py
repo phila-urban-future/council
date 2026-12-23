@@ -31,19 +31,23 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 BASE = "https://phila.legistar.com/"
 UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
 PERIODS = ("This Month", "Next Month")
+EASTERN = ZoneInfo("America/New_York")
 OUT_MEETINGS = "data/processed/meetings.csv"
 OUT_ITEMS = "data/processed/agenda_items.csv"
 OUT_LOG = "data/watch_log.csv"
 
 MEETING_FIELDS = ["meeting_id", "body", "meeting_date", "meeting_time", "location", "status", "note",
                   "agenda_printed_on", "agenda_sha256", "has_minutes", "n_items",
-                  "detail_url", "agenda_url", "first_seen_utc", "agenda_first_seen_utc"]
+                  "detail_url", "agenda_url", "first_seen_utc", "agenda_first_seen_utc",
+                  "previous_date", "previous_time", "moved_utc"]
 ITEM_FIELDS = ["meeting_id", "body", "meeting_date", "section", "seq", "file_number", "type",
                "sponsor", "title", "action", "result", "first_seen_utc"]
 LOG_FIELDS = ["seen_utc", "event", "meeting_id", "body", "meeting_date", "file_number", "detail"]
@@ -70,6 +74,15 @@ def text(fragment: str) -> str:
 
 # ------------------------------------------------------------------ calendar
 
+def status_of(time_cell: str, note: str) -> str:
+    """canceled, postponed (put off, no new date yet) or scheduled. A recessed hearing did meet, so it stays
+    scheduled."""
+    said = f"{time_cell} {note}"
+    if re.search(r"cancel", said, re.I):
+        return "canceled"
+    return "postponed" if re.search(r"postpone", said, re.I) else "scheduled"
+
+
 def calendar(period: str) -> list[dict]:
     page = get(BASE + "Calendar.aspx",
                cookie=f"Setting-30-Calendar Year={period}; Setting-30-Calendar Body=All").decode("utf-8", "ignore")
@@ -94,7 +107,7 @@ def calendar(period: str) -> list[dict]:
             "meeting_date": datetime.strptime(date, "%m/%d/%Y").date().isoformat(),
             "meeting_time": tm if re.match(r"\d", tm) else "",
             "location": next((c for c in cells if "Room" in c or "City Hall" in c or "Remote" in c), ""),
-            "status": "canceled" if re.search(r"cancel", tm + note, re.I) else "scheduled",
+            "status": status_of(tm, note),
             "note": note,
             "detail_url": BASE + detail,
             "agenda_url": BASE + links["Agenda"] if "Agenda" in links else "",
@@ -162,6 +175,58 @@ def detail_items(url: str) -> dict[str, dict]:
     return out
 
 
+# ------------------------------------------------------------------ changes to a meeting we already had
+
+def place(location: str) -> str:
+    """The room, without the notice Legistar runs on after it ("Room 400, City Hall THIS HEARING HAS BEEN CANCELLED")."""
+    return re.split(r"\s*\b(?:PLEASE|NOTE|THIS (?:HEARING|MEETING|SESSION))\b", location or "", maxsplit=1, flags=re.I)[0].strip(" .,")
+
+
+def when(m: dict) -> str:
+    return f"{m.get('meeting_date', '')} {m.get('meeting_time', '')}".strip()
+
+
+def changes(old: dict, new: dict) -> list[tuple[str, str]]:
+    """(log event, "before -> after") for what the calendar changed about a meeting."""
+    out = []
+    if (old.get("status") or "scheduled") != new["status"]:
+        out.append(("status_changed", f"{old.get('status') or 'scheduled'} -> {new['status']}"))
+    # A canceled meeting's row loses its time; that is the cancellation, not a move.
+    timed = old.get("meeting_time") and new.get("meeting_time")
+    if old.get("meeting_date") != new["meeting_date"] or (timed and old["meeting_time"] != new["meeting_time"]):
+        out.append(("meeting_moved", f"{when(old)} -> {when(new)}"))
+    a, b = place(old.get("location", "")), place(new.get("location", ""))
+    if a and b and a != b:
+        out.append(("location_changed", f"{a} -> {b}"))
+    return out
+
+
+def missing(meetings: dict[str, dict], listed: dict[str, dict], today: str) -> list[dict]:
+    """Upcoming meetings we have that the calendar no longer shows."""
+    return [m for mid, m in meetings.items()
+            if mid not in listed and m["meeting_date"] > today and m.get("status") != "removed"]
+
+
+def recheck(m: dict) -> dict:
+    """What became of a meeting that left the calendar, from its own page: Legistar answers 410 for a deleted
+    meeting. One moved past the calendar's two months still has a page, with the new date. Anything else (a
+    calendar that did not load whole, an outage) leaves the meeting as it was."""
+    try:
+        page = get(m["detail_url"]).decode("utf-8", "ignore")
+    except urllib.error.HTTPError as e:
+        return {**m, "status": "removed"} if e.code == 410 else m
+    except Exception:
+        return m
+    field = {k: text(v) for k, v in re.findall(r'id="ctl00_ContentPlaceHolder1_lbl(Date|Time)"[^>]*>([^<]*)', page)}
+    try:
+        date = datetime.strptime(field.get("Date", ""), "%m/%d/%Y").date().isoformat()
+    except ValueError:
+        return m
+    tm = field.get("Time", "")
+    return {**m, "meeting_date": date, "meeting_time": tm if re.match(r"\d", tm) else m.get("meeting_time", ""),
+            "status": status_of(tm, "") if tm and not re.match(r"\d", tm) else m["status"]}
+
+
 # ------------------------------------------------------------------ state
 
 def load(path: str) -> list[dict]:
@@ -220,6 +285,12 @@ def refresh(dry_run: bool) -> None:
         log.append({"seen_utc": ts, "event": ("baseline_" if baseline else "") + kind, "meeting_id": m["meeting_id"], "body": m["body"],
                     "meeting_date": m["meeting_date"], "file_number": file_number, "detail": detail})
 
+    def note_changes(old, m, row):
+        for kind, detail in changes(old, m):
+            event(kind, m, detail=detail)
+            if kind == "meeting_moved":
+                row.update(previous_date=old["meeting_date"], previous_time=old.get("meeting_time", ""), moved_utc=ts)
+
     listed = {}
     for period in PERIODS:
         for m in calendar(period):
@@ -232,8 +303,8 @@ def refresh(dry_run: bool) -> None:
         row.setdefault("first_seen_utc", ts)
         if not old:
             event("meeting_listed", m, detail=f"{m['meeting_time']} {m['location']}".strip())
-        elif old.get("status") != m["status"]:
-            event("status_changed", m, detail=f"{old.get('status')} -> {m['status']}")
+        else:
+            note_changes(old, m, row)
         if old and old.get("has_minutes") != "true" and m["has_minutes"] == "true":
             event("minutes_posted", m)
 
@@ -280,6 +351,17 @@ def refresh(dry_run: bool) -> None:
                 logged_new.add(f)
         row["n_items"] = sum(1 for k in items if k[0] == mid)
         meetings[mid] = row
+
+    for old in missing(meetings, listed, datetime.now(EASTERN).date().isoformat()):
+        m = recheck(old)
+        row = dict(m)
+        note_changes(old, m, row)
+        meetings[m["meeting_id"]] = row
+        time.sleep(0.5)
+    for key, item in items.items():
+        # Items a later agenda dropped were not rewritten above; keep them on their meeting's date.
+        if key[0] in meetings:
+            item["meeting_date"] = meetings[key[0]]["meeting_date"]
 
     for e in log:
         print(f"{e['event']:<16} {e['meeting_date']} {e['body'][:40]:<40} {e['file_number']} {e['detail'][:60]}")

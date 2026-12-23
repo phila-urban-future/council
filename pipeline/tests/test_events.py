@@ -76,6 +76,27 @@ class ActionMap(unittest.TestCase):
         self.assertEqual(dict(unmapped), {})
 
 
+class MeetingChanges(unittest.TestCase):
+    def types(self, event, detail):
+        row = {"seen_utc": "2026-12-01T12:00:00Z", "event": event, "meeting_id": "1", "body": "Committee on Rules",
+               "meeting_date": "2026-12-10", "file_number": "", "detail": detail}
+        return [(e["event_type"], e["alert"]) for e in E.watch_events([row]).values()]
+
+    def test_status_is_typed_by_what_it_became(self):
+        self.assertEqual(self.types("status_changed", "scheduled -> canceled"), [("meeting_canceled", "1")])
+        self.assertEqual(self.types("status_changed", "scheduled -> postponed"), [("meeting_postponed", "1")])
+        self.assertEqual(self.types("status_changed", "scheduled -> removed"), [("meeting_removed", "1")])
+        self.assertEqual(self.types("status_changed", "canceled -> scheduled"), [("meeting_restored", "1")])
+
+    def test_moves(self):
+        self.assertEqual(self.types("meeting_moved", "2026-12-10 10:00 AM -> 2026-12-11 1:00 PM"), [("meeting_moved", "1")])
+        self.assertEqual(self.types("location_changed", "a -> b"), [("meeting_relocated", "1")])
+
+    def test_unknown_rows_are_skipped(self):
+        self.assertEqual(self.types("status_changed", "scheduled -> something new"), [])
+        self.assertEqual(self.types("minutes_posted", ""), [])
+
+
 class Stamping(unittest.TestCase):
     def events(self, *actions):
         return E.action_events(list(actions), AMAP)[0]

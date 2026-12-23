@@ -1,12 +1,12 @@
 ---
 // Every Council session and committee meeting back to 2000: the most recent ones, then a page per year.
 import Layout from "../../layouts/Layout.astro";
-import { meetingIndex, meetingName } from "../../lib/data";
+import { meetingIndex, meetingName, offLabel } from "../../lib/data";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const all = meetingIndex();
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
-const recent = all.filter((m) => m.date < today && !(m.legistar_status === "canceled" && !m.n_steps)).slice(-30).reverse();
+const recent = all.filter((m) => m.date < today && !(offLabel(m.legistar_status) && !m.n_steps)).slice(-30).reverse();
 const years = [...new Set(all.map((m) => m.date.slice(0, 4)))].reverse().map((y) => {
   const of = all.filter((m) => m.date.startsWith(y));
   return { y, council: of.filter((m) => m.kind === "council").length, committee: of.filter((m) => m.kind === "committee").length };
