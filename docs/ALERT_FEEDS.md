@@ -28,8 +28,8 @@ Committee ids come from `taxonomy/committees.csv`.
 
 - Remember the `id`s already sent. Never send an event with `baseline: true`: it was in the record before tracking began.
 - `seen` is when we first knew; `date` is when it happened. Legistar often posts an action days late.
-- `kind: "came_up"` is a bill added to an agenda after the meeting. It is not notice of a hearing. The narrow feed still
-  calls these `hearing_scheduled` or `agenda_posted`.
+- `kind: "came_up"` is a bill added to an agenda after the meeting. It is not notice of a hearing. The narrow feed
+  leaves these out.
 - `roll_call` on an event is the `id` in `votes.json`, where `votes` lists member ids under Legistar's words: Ayes, Nays,
   Absent, Abstain and so on. Committees almost always vote by voice, so nearly all are votes at Council. Some events have
   a tally but no roll call.
