@@ -67,7 +67,7 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
         <span class="small">{b.title ? shortTitle(b.title) : ""}</span></li>
     ))}
   </ul>
-  <p><a href={`${base}/bills/?area=${area.id}`}>All {mine.length.toLocaleString()} items on this subject, with filters →</a></p>
+  <p><a href={`${base}/bills/?area=${area.id}`}>All {mine.length.toLocaleString()} items on this subject, with filters&nbsp;→</a></p>
 </Layout>
 <style>
   .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; }

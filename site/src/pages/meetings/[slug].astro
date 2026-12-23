@@ -138,7 +138,7 @@ const description = meeting
 
       <nav class="pn small">
         {prev ? <a href={href(prev)}>← Previous: {short(prev.date)}</a> : <span></span>}
-        {next ? <a href={href(next)}>Next: {short(next.date)} →</a> : <span></span>}
+        {next ? <a href={href(next)}>Next: {short(next.date)}&nbsp;→</a> : <span></span>}
       </nav>
       <p class="small muted">
         Known from {meeting.sources.map((s) => SOURCE[s] ?? s).join(", ").replace(/, ([^,]*)$/, " and $1")}.

@@ -133,12 +133,12 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
         </tbody>
       </table>
     </div>
-    <p class="small"><a href={`${base}/bills/?sponsor=${member.member_id}&prime=1`}>All {prime.length.toLocaleString()} items as prime sponsor →</a> · <a href={`${base}/bills/?sponsor=${member.member_id}`}>everything they signed →</a></p>
+    <p class="small"><a href={`${base}/bills/?sponsor=${member.member_id}&prime=1`}>All {prime.length.toLocaleString()} items as prime sponsor&nbsp;→</a> · <a href={`${base}/bills/?sponsor=${member.member_id}`}>everything they signed&nbsp;→</a></p>
   </>}
 
   {mt && <>
     <h2>On divided votes{mt.term === V.currentTerm ? " this term" : `, ${termLabel(mt.term)}`}</h2>
-    <p class="how">Divided votes are full-Council roll calls with at least one Yes and one No; nearly every other vote is unanimous. <a href={`${base}/stats/votes/`}>How Council splits →</a></p>
+    <p class="how">Divided votes are full-Council roll calls with at least one Yes and one No; nearly every other vote is unanimous. <a href={`${base}/stats/votes/`}>How Council splits&nbsp;→</a></p>
     <div class="stats">
       <div class="stat"><div class="stat__n">{mt.cast}</div><div class="stat__l">divided votes cast</div></div>
       <div class="stat"><div class="stat__n">{mt.no}</div><div class="stat__l">voted No ({Math.round(mt.noRate * 100)}%)</div></div>
