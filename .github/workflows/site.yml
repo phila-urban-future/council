@@ -26,8 +26,10 @@ on:
 permissions:
   contents: read
 
+# A newer build of main replaces an older one. Each pull request gets its own group, so its test build can never
+# cancel the live site's.
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
   cancel-in-progress: true
 
 jobs:
