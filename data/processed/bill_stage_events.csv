@@ -122434,8 +122434,8 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260202,committee_activity,2026-03-25,Committee of the Whole,whole,,xd6983c76921f,,action,2026-03-25-whole
 260202,committee_activity,2026-03-25,Committee of the Whole,whole,,x012f220c490f,,action,2026-03-25-whole
 260202,committee_activity,2026-03-25,Committee of the Whole,whole,,xcc7ac7f8faf5,,action,2026-03-25-whole
-260202,hearing_held,2026-03-31,Committee of the Whole,whole,,h36445683,RECESSED,action,2026-03-31-whole
 260202,hearing_held,2026-03-31,Committee of the Whole,whole,,h36434316,HEARING HELD,action,2026-03-31-whole
+260202,hearing_held,2026-03-31,Committee of the Whole,whole,,h36445683,RECESSED,action,2026-03-31-whole
 260202,hearing_held,2026-04-01,Committee of the Whole,whole,,h36442912,HEARING HELD,action,2026-04-01-whole
 260202,hearing_held,2026-04-01,Committee of the Whole,whole,,h36445535,RECESSED,action,2026-04-01-whole
 260202,committee_activity,2026-04-07,Committee of the Whole,whole,,x0f78241844bc,,action,2026-04-07-whole
@@ -122459,8 +122459,8 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260202,committee_activity,2026-04-28,Committee of the Whole,whole,,xfc6ef43fd404,,action,2026-04-28-whole
 260202,committee_activity,2026-04-28,Committee of the Whole,whole,,xcf5bee21af59,,action,2026-04-28-whole
 260202,committee_activity,2026-04-28,Committee of the Whole,whole,,x83a2603fb47e,,action,2026-04-28-whole
-260202,hearing_held,2026-04-29,Committee of the Whole,whole,,h36522901,HEARING HELD,action,2026-04-29-whole
 260202,hearing_held,2026-04-29,Committee of the Whole,whole,,h36641911,RECESSED,action,2026-04-29-whole
+260202,hearing_held,2026-04-29,Committee of the Whole,whole,,h36522901,HEARING HELD,action,2026-04-29-whole
 260202,committee_activity,2026-05-04,Committee of the Whole,whole,,x949c7a1cee11,,action,2026-05-04-whole
 260202,committee_activity,2026-05-04,Committee of the Whole,whole,,xba8ccf3300c1,,action,2026-05-04-whole
 260202,committee_activity,2026-05-04,Committee of the Whole,whole,,x08e3fd2469be,,action,2026-05-04-whole
@@ -122693,8 +122693,8 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260208,committee_activity,2026-03-25,Committee of the Whole,whole,,x77b6880e1997,,action,2026-03-25-whole
 260208,committee_activity,2026-03-25,Committee of the Whole,whole,,xd2b7b7681496,,action,2026-03-25-whole
 260208,committee_activity,2026-03-25,Committee of the Whole,whole,,xb1a45122a2a5,,action,2026-03-25-whole
-260208,hearing_held,2026-03-31,Committee of the Whole,whole,,h36445688,RECESSED,action,2026-03-31-whole
 260208,hearing_held,2026-03-31,Committee of the Whole,whole,,h36434321,HEARING HELD,action,2026-03-31-whole
+260208,hearing_held,2026-03-31,Committee of the Whole,whole,,h36445688,RECESSED,action,2026-03-31-whole
 260208,hearing_held,2026-04-01,Committee of the Whole,whole,,h36442917,HEARING HELD,action,2026-04-01-whole
 260208,hearing_held,2026-04-01,Committee of the Whole,whole,,h36445540,RECESSED,action,2026-04-01-whole
 260208,committee_activity,2026-04-07,Committee of the Whole,whole,,xb7879cbf57ce,,action,2026-04-07-whole
@@ -122719,8 +122719,8 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260208,committee_activity,2026-04-28,Committee of the Whole,whole,,x8cc410c4c3ef,,action,2026-04-28-whole
 260208,committee_activity,2026-04-28,Committee of the Whole,whole,,xaa55e2b9a72d,,action,2026-04-28-whole
 260208,committee_activity,2026-04-28,Committee of the Whole,whole,,x54e4073a2ceb,,action,2026-04-28-whole
-260208,hearing_held,2026-04-29,Committee of the Whole,whole,,h36522906,HEARING HELD,action,2026-04-29-whole
 260208,hearing_held,2026-04-29,Committee of the Whole,whole,,h36641916,RECESSED,action,2026-04-29-whole
+260208,hearing_held,2026-04-29,Committee of the Whole,whole,,h36522906,HEARING HELD,action,2026-04-29-whole
 260208,committee_activity,2026-05-04,Committee of the Whole,whole,,xbabfe0760eb9,,action,2026-05-04-whole
 260208,committee_activity,2026-05-04,Committee of the Whole,whole,,x6a3fd41bac85,,action,2026-05-04-whole
 260208,committee_activity,2026-05-04,Committee of the Whole,whole,,x125e7dcd87d1,,action,2026-05-04-whole
@@ -122740,8 +122740,8 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260209,committee_activity,2026-03-25,Committee of the Whole,whole,,x9b04c6ecc0c1,,action,2026-03-25-whole
 260209,committee_activity,2026-03-25,Committee of the Whole,whole,,xa7ce2f6d9059,,action,2026-03-25-whole
 260209,committee_activity,2026-03-25,Committee of the Whole,whole,,x7b2bc76901ae,,action,2026-03-25-whole
-260209,hearing_held,2026-03-31,Committee of the Whole,whole,,h36445689,RECESSED,action,2026-03-31-whole
 260209,hearing_held,2026-03-31,Committee of the Whole,whole,,h36434322,HEARING HELD,action,2026-03-31-whole
+260209,hearing_held,2026-03-31,Committee of the Whole,whole,,h36445689,RECESSED,action,2026-03-31-whole
 260209,hearing_held,2026-04-01,Committee of the Whole,whole,,h36442918,HEARING HELD,action,2026-04-01-whole
 260209,hearing_held,2026-04-01,Committee of the Whole,whole,,h36445541,RECESSED,action,2026-04-01-whole
 260209,committee_activity,2026-04-07,Committee of the Whole,whole,,x50d8f5250582,,action,2026-04-07-whole
@@ -122766,8 +122766,8 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260209,committee_activity,2026-04-28,Committee of the Whole,whole,,x8690a3e3677c,,action,2026-04-28-whole
 260209,committee_activity,2026-04-28,Committee of the Whole,whole,,xc7c864bbda92,,action,2026-04-28-whole
 260209,committee_activity,2026-04-28,Committee of the Whole,whole,,xf5a559ffaf02,,action,2026-04-28-whole
-260209,hearing_held,2026-04-29,Committee of the Whole,whole,,h36522907,HEARING HELD,action,2026-04-29-whole
 260209,hearing_held,2026-04-29,Committee of the Whole,whole,,h36641917,RECESSED,action,2026-04-29-whole
+260209,hearing_held,2026-04-29,Committee of the Whole,whole,,h36522907,HEARING HELD,action,2026-04-29-whole
 260209,committee_activity,2026-05-04,Committee of the Whole,whole,,xc851031aee78,,action,2026-05-04-whole
 260209,committee_activity,2026-05-04,Committee of the Whole,whole,,x4640e7360677,,action,2026-05-04-whole
 260209,committee_activity,2026-05-04,Committee of the Whole,whole,,x52251e423283,,action,2026-05-04-whole
@@ -122901,8 +122901,8 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260227,committee_activity,2026-03-25,Committee of the Whole,whole,,x5ad4ad7800d1,,action,2026-03-25-whole
 260227,committee_activity,2026-03-25,Committee of the Whole,whole,,x506c0e89171b,,action,2026-03-25-whole
 260227,committee_activity,2026-03-25,Committee of the Whole,whole,,x66043c99c60c,,action,2026-03-25-whole
-260227,hearing_held,2026-03-31,Committee of the Whole,whole,,h36445690,RECESSED,action,2026-03-31-whole
 260227,hearing_held,2026-03-31,Committee of the Whole,whole,,h36434323,HEARING HELD,action,2026-03-31-whole
+260227,hearing_held,2026-03-31,Committee of the Whole,whole,,h36445690,RECESSED,action,2026-03-31-whole
 260227,hearing_held,2026-04-01,Committee of the Whole,whole,,h36442919,HEARING HELD,action,2026-04-01-whole
 260227,hearing_held,2026-04-01,Committee of the Whole,whole,,h36445542,RECESSED,action,2026-04-01-whole
 260227,committee_activity,2026-04-07,Committee of the Whole,whole,,x9fc203094c40,,action,2026-04-07-whole
@@ -122927,8 +122927,8 @@ file_number,stage,date,body,committee_ids,meeting_id,action_id,detail,source,mee
 260227,committee_activity,2026-04-28,Committee of the Whole,whole,,x0e3b286929ee,,action,2026-04-28-whole
 260227,committee_activity,2026-04-28,Committee of the Whole,whole,,x2171ec184b02,,action,2026-04-28-whole
 260227,committee_activity,2026-04-28,Committee of the Whole,whole,,xd3e9d789ba42,,action,2026-04-28-whole
-260227,hearing_held,2026-04-29,Committee of the Whole,whole,,h36522908,HEARING HELD,action,2026-04-29-whole
 260227,hearing_held,2026-04-29,Committee of the Whole,whole,,h36641918,RECESSED,action,2026-04-29-whole
+260227,hearing_held,2026-04-29,Committee of the Whole,whole,,h36522908,HEARING HELD,action,2026-04-29-whole
 260227,committee_activity,2026-05-04,Committee of the Whole,whole,,xdfea62bc63d9,,action,2026-05-04-whole
 260227,committee_activity,2026-05-04,Committee of the Whole,whole,,x48ebf3fa085a,,action,2026-05-04-whole
 260227,committee_activity,2026-05-04,Committee of the Whole,whole,,xae1c9e76dd64,,action,2026-05-04-whole
