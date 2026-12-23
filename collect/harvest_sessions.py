@@ -89,7 +89,7 @@ def sessions(since: str, until: str, meetings_dir: str = MEETINGS) -> list[dict]
     out = []
     for p in glob.glob(os.path.join(meetings_dir, "*", "*.toml")):
         m = tomllib.load(open(p, "rb"))
-        if (m.get("body") == "CITY COUNCIL" and m.get("status") != "canceled" and m.get("detail_url")
+        if (m.get("body") == "CITY COUNCIL" and m.get("status") not in ("canceled", "removed") and m.get("detail_url")
                 and since <= m.get("meeting_date", "") <= until):
             out.append(m)
     return sorted(out, key=lambda m: m["meeting_date"])

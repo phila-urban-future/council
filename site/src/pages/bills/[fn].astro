@@ -5,6 +5,7 @@ import StageTracker from "../../components/StageTracker.astro";
 import {
   type Bill, EMPTY_VOTE, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
   bodyLabel, committeeName, committeesOf, fmtAcres, meetingOf, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap, zoningChanges, OVERLAY_KIND,
+  offLabel,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -89,7 +90,7 @@ const description = [
         <li><b>{fmtDate(m.meeting_date)}</b> · {m.body === "CITY COUNCIL" ? "Council session" : m.body}
           {item.section && <span class="muted"> · {item.section}</span>}
           {item.action && <> · {statusLabel(item.action)}{item.result && ` (${item.result})`}</>}
-          {m.status === "canceled" && <span class="chip tone-dead">Canceled</span>}
+          {offLabel(m.status) && <span class="chip tone-dead">{offLabel(m.status)}</span>}
           {m.agenda_url && <> · <a href={m.agenda_url}>agenda</a></>}</li>
       ))}
     </ul>

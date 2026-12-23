@@ -61,6 +61,15 @@ WATCH_EVENTS = {
     "meeting_listed": ("meeting_scheduled", "1"),
     "agenda_posted": ("agenda_posted", "1"),
     "agenda_changed": ("agenda_changed", "1"),
+    "meeting_moved": ("meeting_moved", "1"),
+    "location_changed": ("meeting_relocated", "1"),
+}
+# status_changed is typed by the status it changed to.
+STATUS_EVENTS = {
+    "canceled": "meeting_canceled",
+    "postponed": "meeting_postponed",
+    "removed": "meeting_removed",
+    "scheduled": "meeting_restored",
 }
 
 csv.field_size_limit(10**9)
@@ -146,9 +155,12 @@ def watch_events(rows) -> dict[str, dict]:
         name = r["event"]
         baseline = name.startswith("baseline_")
         name = name.removeprefix("baseline_")
-        if name not in WATCH_EVENTS:
+        if name == "status_changed":
+            t, alert = STATUS_EVENTS.get(r["detail"].split("->")[-1].strip()), "1"
+        else:
+            t, alert = WATCH_EVENTS.get(name, (None, ""))
+        if not t:
             continue
-        t, alert = WATCH_EVENTS[name]
         eid = event_id("watch", name, r["meeting_id"], r["file_number"], r["seen_utc"])
         events[eid] = {
             "event_id": eid, "file_number": r["file_number"], "event_type": t,

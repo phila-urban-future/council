@@ -8,6 +8,7 @@ import Item from "../../components/AgendaRow.astro";
 import {
   type MeetingRec, type Meeting, OUTPUT_GROUPS, committeeName, getStore, meetingIndex, meetingName, memberName, outputGroup,
   shortTitle, stepsAt, titleParts,
+  movedFrom, offLabel,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -72,7 +73,7 @@ const agendaSections = (() => {
   return [...out];
 })();
 const legistar = listed.find((c) => c.status === "scheduled") ?? listed[0];
-const canceled = meeting?.legistar_status === "canceled" && !steps.length;
+const canceled = steps.length ? "" : offLabel(meeting?.legistar_status);
 const ahead = !!meeting && meeting.date >= today && !steps.length;
 const waiting = !!meeting && meeting.date < today && !steps.length && !canceled && meeting.sources.includes("legistar");
 
@@ -94,8 +95,8 @@ const description = meeting
   {meeting ? (
     <>
       <p class="crumbs small"><a href={`${base}/meetings/`}>Meetings</a> › <a href={`${base}/meetings/${meeting.date.slice(0, 4)}/`}>{meeting.date.slice(0, 4)}</a></p>
-      <h1>{meetingName(meeting)}{canceled && <span class="off">Canceled</span>}</h1>
-      <p class="when">{long(meeting.date)}{meeting.meeting_time && <> · {meeting.meeting_time}</>}</p>
+      <h1>{meetingName(meeting)}{canceled && <span class="off">{canceled}</span>}</h1>
+      <p class="when">{long(meeting.date)}{meeting.meeting_time && <> · {meeting.meeting_time}</>}{movedFrom(legistar) && <> · {movedFrom(legistar)}</>}</p>
       <p class="small muted links">
         {meeting.n_bills > 0 && <>{plural(meeting.n_bills, "bill")} acted on</>}
         {meeting.n_agenda_items > 0 && <>{meeting.n_bills > 0 && " · "}{plural(meeting.n_agenda_items, "item")} on the agenda</>}
@@ -159,7 +160,7 @@ const description = meeting
               <li class={m.kind === "council" ? "council" : undefined}>
                 <span class="d">{new Date(`${m.date}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" })}</span>
                 <a href={href(m)}>{meetingName(m)}</a>
-                <span class="n muted">{m.legistar_status === "canceled" && !m.n_steps ? "Canceled" : m.n_bills ? plural(m.n_bills, "bill") : m.n_agenda_items ? `${plural(m.n_agenda_items, "item")} on agenda` : m.transcript_url ? "Transcript" : ""}</span>
+                <span class="n muted">{offLabel(m.legistar_status) && !m.n_steps ? offLabel(m.legistar_status) : m.n_bills ? plural(m.n_bills, "bill") : m.n_agenda_items ? `${plural(m.n_agenda_items, "item")} on agenda` : m.transcript_url ? "Transcript" : ""}</span>
               </li>
             ))}
           </ul>

@@ -5,6 +5,7 @@ import Item from "../../components/AgendaRow.astro";
 import {
   type CommitteeBill, type CommitteeRec, type MeetingRec, OUTPUT_GROUPS, asOf, committeeName, committees, docketOf,
   durationsFor, fmtDate, meetingIndex, memberName, outputGroup, shortTitle, termOfYear, titleParts,
+  offLabel,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -20,7 +21,7 @@ const plural = (n: number, one: string, many = `${one}s`) => `${n.toLocaleString
 const color = Object.fromEntries(OUTPUT_GROUPS.map(([g, label, , c]) => [g, [label, c]]));
 
 const all = meetingIndex().filter((m) => m.kind === "committee" && m.committee_ids.includes(id));
-const off = (m: MeetingRec) => m.legistar_status === "canceled" && !m.n_steps;
+const off = (m: MeetingRec) => !!offLabel(m.legistar_status) && !m.n_steps;
 const ahead = all.filter((m) => m.date >= today);
 const past = all.filter((m) => m.date < today && !off(m)).reverse();
 
@@ -79,7 +80,7 @@ const notCouncil = ["commission", "advisory"].includes(committee.kind);
   <h2>Meetings</h2>
   <h3>Coming up</h3>
   {ahead.length ? (
-    <ul class="mlist">{ahead.map((m) => <li><span class="d">{fmtDate(m.date)}</span><a href={`${base}/meetings/${m.meeting_key}/`}>{m.committee_ids.length > 1 ? `Joint hearing with ${m.committee_ids.filter((c) => c !== id).map(committeeName).join(" and ")}` : "Hearing"}</a><span class="n muted">{off(m) ? "Canceled" : m.n_agenda_items ? `${plural(m.n_agenda_items, "item")} on agenda` : m.meeting_time}</span></li>)}</ul>
+    <ul class="mlist">{ahead.map((m) => <li><span class="d">{fmtDate(m.date)}</span><a href={`${base}/meetings/${m.meeting_key}/`}>{m.committee_ids.length > 1 ? `Joint hearing with ${m.committee_ids.filter((c) => c !== id).map(committeeName).join(" and ")}` : "Hearing"}</a><span class="n muted">{off(m) ? offLabel(m.legistar_status) : m.n_agenda_items ? `${plural(m.n_agenda_items, "item")} on agenda` : m.meeting_time}</span></li>)}</ul>
   ) : <p class="muted">Nothing on the calendar. Committees usually post hearings a week or two ahead.</p>}
   <h3>Past</h3>
   {past.length ? [past.slice(0, 10), past.slice(10)].map((part, i) => part.length > 0 && (() => {

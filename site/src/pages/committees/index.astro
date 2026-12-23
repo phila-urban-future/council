@@ -1,12 +1,12 @@
 ---
 // Every committee: what is before it now, when it last met, and how long its bills wait for a hearing.
 import Layout from "../../layouts/Layout.astro";
-import { asOf, committeeName, committees, docketOf, durationsFor, fmtDate, meetingIndex, termOfYear } from "../../lib/data";
+import { asOf, committeeName, committees, docketOf, durationsFor, fmtDate, meetingIndex, offLabel, termOfYear } from "../../lib/data";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const term = termOfYear(Number(asOf().slice(0, 4))), termStart = term.slice(0, 4);
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
-const held = meetingIndex().filter((m) => m.kind === "committee" && !(m.legistar_status === "canceled" && !m.n_steps));
+const held = meetingIndex().filter((m) => m.kind === "committee" && !(offLabel(m.legistar_status) && !m.n_steps));
 const MIN = 5;
 const rows = committees().map((c) => {
   const mine = held.filter((m) => m.committee_ids.includes(c.committee_id));

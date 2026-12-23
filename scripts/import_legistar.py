@@ -230,6 +230,8 @@ def meetings(src: str) -> list[dict]:
             "detail_url": m["detail_url"], "agenda_url": m["agenda_url"],
             "first_seen_utc": m["first_seen_utc"],
             "agenda_first_seen_utc": m["agenda_first_seen_utc"],
+            "previous_date": iso(m.get("previous_date") or ""), "previous_time": m.get("previous_time"),
+            "moved_utc": m.get("moved_utc"),
             "items": items.get(m["meeting_id"], []),
         }))
     return out

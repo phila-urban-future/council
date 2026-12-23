@@ -32,7 +32,8 @@ type = 'string'
 type = 'string'
 
 [gitsheet.schema.properties.status]
-enum = ['scheduled', 'canceled']
+description = 'postponed: put off with no new date yet. removed: Legistar deleted the meeting before it was held.'
+enum = ['scheduled', 'canceled', 'postponed', 'removed']
 
 [gitsheet.schema.properties.note]
 description = 'Any note on the calendar entry.'
@@ -63,6 +64,18 @@ type = 'string'
 
 [gitsheet.schema.properties.agenda_first_seen_utc]
 description = 'The check that first saw the agenda posted: an upper bound on when it became public, since checks are less frequent overnight and on weekends.'
+type = 'string'
+
+[gitsheet.schema.properties.previous_date]
+description = 'The date before the meeting was last moved, by our checks. Absent if we never saw it move.'
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.previous_time]
+type = 'string'
+
+[gitsheet.schema.properties.moved_utc]
+description = 'The check that first saw the new date or time.'
 type = 'string'
 
 [gitsheet.schema.properties.items]

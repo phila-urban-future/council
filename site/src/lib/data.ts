@@ -31,7 +31,18 @@ export interface Member {
 export interface AgendaItem { seq?: number; file_number: string; section?: string; type?: string; sponsor?: string; title?: string; action?: string; result?: string }
 export interface Meeting {
   meeting_id: string; body: string; meeting_date: string; meeting_time?: string; location?: string;
-  status: "scheduled" | "canceled"; detail_url?: string; agenda_url?: string; items?: AgendaItem[];
+  status: "scheduled" | "canceled" | "postponed" | "removed"; detail_url?: string; agenda_url?: string; items?: AgendaItem[];
+  /** Where the meeting stood before it last moved. */
+  previous_date?: string; previous_time?: string;
+}
+const OFF: Record<string, string> = { canceled: "Canceled", postponed: "Postponed", removed: "Taken off the calendar" };
+/** The word for a meeting that is not going ahead as listed, or "" when it is. */
+export const offLabel = (status?: string) => OFF[status ?? ""] ?? "";
+/** "Moved from Dec 10, 2026, 10:00 AM", or "" for a meeting that never moved. */
+export function movedFrom(m?: Pick<Meeting, "meeting_date" | "previous_date" | "previous_time">): string {
+  if (!m?.previous_date) return "";
+  const day = m.previous_date === m.meeting_date ? "" : fmtDate(m.previous_date);
+  return `Moved from ${[day, m.previous_time].filter(Boolean).join(", ")}`;
 }
 
 /** The site's name and the plain words that go with it in the masthead and page titles,
