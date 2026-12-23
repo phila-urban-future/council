@@ -36,6 +36,8 @@ const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGro
   <h1 class="hero">Philadelphia City Council</h1>
   <p class="lede">Every bill, resolution and communication filed in City Council since 2000: who sponsored it, what happened to it and how each member voted. Data through {fmtDate(through)}.</p>
 
+  <Promo />
+
   <div class="stats">
     <div class="stat"><div class="stat__n">{bills.length.toLocaleString()}</div><div class="stat__l">items filed since 2000</div></div>
     <div class="stat"><div class="stat__n">{substantive.toLocaleString()}</div><div class="stat__l">substantive: laws, zoning, land, money</div></div>
@@ -45,8 +47,6 @@ const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGro
   </div>
 
   </section>
-
-  <Promo />
 
   <div class="go">
     <a href={`${base}/bills/`}><b>Find a bill →</b><span>Search and filter all {bills.length.toLocaleString()} items.</span></a>
