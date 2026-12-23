@@ -10,9 +10,9 @@ const href = (l: string) => (l.startsWith("/") ? base + l : l);
     <span class="promo__k">{promo.kicker}</span>
     <span class="promo__t">{promo.text}</span>
     <span class="promo__d">{promo.detail}</span>
-    <span class="promo__b">{promo.button} →</span>
+    <span class="promo__b">{promo.button}&nbsp;→</span>
   </a>
-  {promo.also && <p class="also"><a href={href(promo.also.link)}>{promo.also.text} →</a></p>}
+  {promo.also && <p class="also"><a href={href(promo.also.link)}>{promo.also.text.replace("–", "–\u2060")}&nbsp;→</a></p>}
 </>}
 <style>
   .promo { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 24px; background: #ffe587; color: #000; border-radius: 12px; padding: 20px 24px; margin: 20px 0 8px; }
@@ -21,7 +21,7 @@ const href = (l: string) => (l.startsWith("/") ? base + l : l);
   .promo__k { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--mulberry); }
   .promo__t { font-family: var(--heading); font-weight: 700; font-size: clamp(1.4rem, 3.4vw, 2.1rem); line-height: 1.12; color: var(--mulberry); }
   .promo .promo__b { grid-column: 2; grid-row: 1 / 4; background: var(--mulberry); color: #fff; border-radius: 999px; padding: 11px 20px; font-weight: 600; white-space: nowrap; }
-  .also { margin: 0 0 20px; font-size: .9rem; }
+  .also { text-wrap: balance; margin: 10px 0 20px; font-size: .9rem; }
   .also a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
   @media (max-width: 640px) { .promo { grid-template-columns: minmax(0, 1fr); padding: 16px 18px; } .promo .promo__b { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 10px; } }
 </style>

@@ -18,5 +18,6 @@ const start = initial === "year" ? `y:${last}` : `t:${terms[0]}`;
 <style>
   .pick { margin: 18px 0 4px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; }
   .pick :global(label) { font-weight: 600; display: inline-flex; gap: 10px; align-items: center; }
-  .pick :global(select) { font: inherit; font-weight: 500; padding: 6px 10px; border: 1px solid var(--ink); border-radius: 6px; background: #fff; }
+  .pick :global(select) { font: inherit; font-weight: 500; padding: 6px 10px; border: 1px solid var(--ink); border-radius: 6px; background: #fff; min-width: 0; }
+  @media (max-width: 640px) { .pick :global(label) { width: 100%; } .pick :global(select) { flex: 1 1 0; } }
 </style>

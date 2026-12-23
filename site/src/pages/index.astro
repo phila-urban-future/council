@@ -49,10 +49,10 @@ const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGro
   </section>
 
   <div class="go">
-    <a href={`${base}/bills/`}><b>Find a bill →</b><span>Search and filter all {bills.length.toLocaleString()} items.</span></a>
-    <a href={`${base}/bills/?outcome=pending`}><b>Still pending →</b><span>{pending.toLocaleString()} items Council hasn&rsquo;t finished with.</span></a>
-    <a href={`${base}/members/`}><b>Members →</b><span>What each member sponsored and how they voted.</span></a>
-    <a href={`${base}/data/`}><b>The data →</b><span>Download it, cite it, read the caveats.</span></a>
+    <a href={`${base}/bills/`}><b>Find a bill&nbsp;→</b><span>Search and filter all {bills.length.toLocaleString()} items.</span></a>
+    <a href={`${base}/bills/?outcome=pending`}><b>Still pending&nbsp;→</b><span>{pending.toLocaleString()} items Council hasn&rsquo;t finished with.</span></a>
+    <a href={`${base}/members/`}><b>Members&nbsp;→</b><span>What each member sponsored and how they voted.</span></a>
+    <a href={`${base}/data/`}><b>The data&nbsp;→</b><span>Download it, cite it, read the caveats.</span></a>
   </div>
 
   <Signup variant="compact" />

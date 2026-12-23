@@ -162,6 +162,9 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
   .filters label.chk { text-transform: none; letter-spacing: 0; font-size: 0.875rem; color: var(--ink); margin: 0; }
   button { padding: 6px 14px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); cursor: pointer; }
   button:disabled { opacity: 0.4; cursor: default; }
+  @media (max-width: 640px) { .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   #chart { margin: 4px 0 0; }
+  .pager :global(button) { font: inherit; font-size: 0.9rem; padding: 8px 14px; border: 1px solid var(--accent); border-radius: 999px; background: #fff; color: var(--accent); cursor: pointer; }
+  .pager :global(button:disabled) { opacity: 0.4; cursor: default; }
   .pager { display: flex; align-items: center; gap: 14px; margin-top: 12px; }
 </style>

@@ -155,7 +155,8 @@ const signup = !!process.env.BUTTONDOWN_USERNAME || process.env.SIGNUP_PREVIEW =
   .site-footer__text { margin: 0; flex: 1 1 320px; }
   .site-footer a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
 
-  .chip { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: #fff; border: 1px solid var(--ink); color: var(--ink); white-space: nowrap; }
+  /* 12px corners look like a full pill on one line and stay clear of the letters when a long label wraps. */
+  .chip { display: inline-block; max-width: 100%; font-size: 0.75rem; line-height: 1.4; font-weight: 600; padding: 2px 9px; border-radius: 12px; background: #fff; border: 1px solid var(--ink); color: var(--ink); }
   .tone-law { background: var(--mulberry); border-color: var(--mulberry); color: #fff; }
   .tone-pending, .tone-active, .tone-warm { background: var(--yellow); border-color: var(--yellow); color: #000; }
   .tone-dead, .tone-stalled { background: #fff; border-color: #9a9a9a; color: #4a4a4a; }
@@ -172,20 +173,31 @@ const signup = !!process.env.BUTTONDOWN_USERNAME || process.env.SIGNUP_PREVIEW =
   .table-scroll { overflow-x: auto; }
   .clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .note { background: var(--yellow); border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; color: #000; }
-  dl.facts { display: grid; grid-template-columns: minmax(7em, max-content) minmax(0, 1fr); gap: 4px 16px; margin: 0; }
+  dl.facts { display: grid; grid-template-columns: fit-content(45%) minmax(0, 1fr); gap: 4px 16px; margin: 0; }
   dl.facts dd { overflow-wrap: anywhere; margin: 0; }
   dl.facts dt { color: var(--muted); }
   /* "How to read this" notes under a heading, as in PHL-viz. */
   .how { color: var(--muted); font-size: 0.9rem; max-width: 760px; margin: -4px 0 12px; }
+  h1 + .how { margin-top: 10px; }
   .eyebrow { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--place-text); margin: 0; }
   /* Charts drawn as SVG at build time (src/lib/charts.ts) or in the browser. */
   .chart svg { width: 100%; height: auto; display: block; }
   .chart text { fill: var(--ink); font-size: 11px; }
+  /* Dropdowns and text boxes: one look everywhere, never wider than their container. :where() lets a page override it. */
+  :where(select, input[type="search"], input[type="text"], input:not([type])) { font: inherit; padding: 6px 10px; border: 1px solid var(--ink); border-radius: 6px; background: var(--card); color: var(--ink); }
+  select, input { max-width: 100%; }
   .legend { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.8rem; color: var(--ink); margin: 6px 0 0; }
   .sw { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
   @media (max-width: 640px) {
     .brand__tag { display: none; }
     h1 { font-size: 1.8rem; }
+    .site-nav { gap: 10px 16px; }
+    .site-nav a { font-size: 0.95rem; }
+    .subnav__inner { gap: 8px 18px; padding-top: 10px; padding-bottom: 10px; }
+    /* Phones: 16px text stops iOS from zooming in on a tapped field, and 42px is an easy tap. */
+    select, input[type="search"], input[type="text"], input[type="email"], input:not([type]) { font-size: 16px !important; min-height: 42px; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stats > .stat:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
   .subnav { background: #fff; border-bottom: 1px solid var(--line); }
   .subnav__inner { display: flex; flex-wrap: wrap; gap: 4px 20px; padding-top: 8px; padding-bottom: 8px; font-size: 0.9rem; }
