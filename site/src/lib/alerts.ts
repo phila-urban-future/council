@@ -34,6 +34,11 @@ export interface IssueEvent {
 const WEIGHT: Record<EventKind, number> = { introduced: 1, agenda_posted: 2, out_of_committee: 2, hearing_scheduled: 3, passed: 4, signed: 5, vetoed: 5 };
 const tax = path.join(DATA_DIR, "taxonomy");
 
+const eastern = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" });
+/** True when the record first showed an event after its own day. Agendas and extra items are sometimes recorded after
+ *  the meeting: too late to announce as upcoming. */
+export const seenLate = (r: Record<string, string>) => !!r.first_seen_utc && eastern.format(new Date(r.first_seen_utc)) > r.event_date;
+
 let cache: { issues: CpufIssue[]; bills: Map<string, string[]>; events: IssueEvent[] } | null = null;
 function load() {
   if (cache) return cache;
@@ -41,6 +46,8 @@ function load() {
   const bills = new Map(readCsv(path.join(tax, "bill_cpuf_issues.csv")).map((r) => [r.file_number, [...r.issues.split(";"), ...r.flags.split(";")].filter(Boolean)]));
   const { billsByNumber, members } = getStore();
   const events: IssueEvent[] = [];
+  // The hourly agenda watch and the harvest each record an introduction. The first one seen is the news.
+  const intro = new Map<string, IssueEvent>();
   for (const r of readCsv(path.join(DATA_DIR, "data", "processed", "events.csv"))) {
     const topics = bills.get(r.file_number);
     if (!topics || r.alert !== "1") continue;
@@ -65,14 +72,20 @@ function load() {
       default: continue;
     }
     if (!r.event_date) continue;
+    // Agenda items from before tracking began are kept as history: they are never sent.
+    if (r.event_type === "on_agenda" && r.baseline !== "1" && seenLate(r)) continue;
     const prime = b.prime_sponsor ? members.get(b.prime_sponsor) : undefined;
     const seat = prime ? seatOf(prime, r.event_date) : undefined;
-    events.push({
+    const e: IssueEvent = {
       id: `council/${r.event_id}`, date: r.event_date, seen: r.first_seen_utc, baseline: r.baseline === "1", kind, title,
       about: b.title ?? "", path: `/bills/${b.file_number}/`, topics,
       places: seat?.kind === "district" ? [`phl-council-${seat.n}`] : [], people: b.prime_sponsor ? [b.prime_sponsor] : [], weight: WEIGHT[kind],
-    });
+    };
+    if (kind !== "introduced") { events.push(e); continue; }
+    const first = intro.get(b.file_number);
+    if (!first || e.seen < first.seen) intro.set(b.file_number, e);
   }
+  events.push(...intro.values());
   const order: Record<EventKind, number> = { signed: 0, vetoed: 0, passed: 1, hearing_scheduled: 2, agenda_posted: 3, out_of_committee: 4, introduced: 5 };
   events.sort((a, b) => b.date.localeCompare(a.date) || order[a.kind] - order[b.kind] || a.id.localeCompare(b.id));
   cache = { issues, bills, events };

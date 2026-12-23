@@ -4,7 +4,7 @@
 // Everything here is read from data/processed/events.csv and the records; only `topics` is matched by computer.
 import path from "node:path";
 import { type Bill, type RollCall, DATA_DIR, bodyLabel, fmtDate, getStore, meetingIndex, readCsv, seatOf } from "./data";
-import { type EventKind, cpufTagsOf } from "./alerts";
+import { type EventKind, cpufTagsOf, seenLate } from "./alerts";
 
 export type FollowKind = EventKind | "referred" | "hearing_held" | "hearing_recessed" | "hearing_cancelled" | "amended"
   | "failed" | "withdrawn" | "tabled" | "meeting_scheduled" | "meeting_changed" | "meeting_off" | "came_up";
@@ -93,7 +93,6 @@ function windowOf(rows: Record<string, string>[], days: number): { newest: strin
   return { newest, cutoff: new Date(Date.parse(`${newest}T00:00:00Z`) - days * 864e5).toISOString().slice(0, 10) };
 }
 
-const eastern = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" });
 
 /** Every event in the `days` before the newest one, newest first. */
 export function followEvents(days: number): { newest: string; events: FollowEvent[] } {
@@ -114,8 +113,7 @@ export function followEvents(days: number): { newest: string; events: FollowEven
     if (r.event_date < cutoff && (baseline || r.first_seen_utc.slice(0, 10) < cutoff)) continue;
     const at = bodies.get(r.body) ?? [];
     const on = ` on ${fmtDate(r.event_date)}`;
-    // Agendas and extra items are sometimes recorded after the meeting: too late to announce as upcoming.
-    const late = !!r.first_seen_utc && eastern.format(new Date(r.first_seen_utc)) > r.event_date;
+    const late = seenLate(r);
     const stamp = { id: `council/${r.event_id}`, date: r.event_date, seen: r.first_seen_utc, baseline };
 
     if (!r.file_number) {
