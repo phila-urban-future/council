@@ -1,0 +1,67 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "Committee of_the Whole_032426).pdf"
+hearing_date = "2026-03-24"
+listed_date = "2026-03-24"
+members_present = ["ahmad", "bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "johnson_kenyatta", "jones", "lozada", "o_rourke"]
+transcript_key = "8294002-30"
+transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8294002?docType=30&FileName=Committee%20of_the%20Whole_032426).pdf"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 1
+turn = 994
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "caption"
+role = "present"

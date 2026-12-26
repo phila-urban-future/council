@@ -1,0 +1,66 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "COMMITTEE_ON_RULES_031026.pdf"
+hearing_date = "2026-03-10"
+listed_date = "2026-03-10"
+transcript_key = "2518167-30"
+transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2518167?docType=30&FileName=COMMITTEE_ON_RULES_031026.pdf"
+
+[[motions]]
+file_numbers = ["260022", "260074"]
+legistar_action_matched = ["260022", "260074"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 62
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["260022", "260055", "260073", "260074"]
+legistar_action_matched = ["260022", "260055", "260073", "260074"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 65
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["260022", "260055", "260073", "260074"]
+legistar_action_matched = ["260022", "260055", "260073", "260074"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 68
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "none"
+role = "mover"

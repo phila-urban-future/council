@@ -1,0 +1,64 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "COMMITTEE_OF_THE_WHOLE_111026.pdf"
+hearing_date = "2026-11-10"
+listed_date = "2026-11-10"
+members_present = ["ahmad", "bass", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "phillips"]
+transcript_key = "8870218-30"
+transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8870218?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_111026.pdf"
+
+[[motions]]
+file_numbers = ["260820"]
+legistar_action_matched = ["260820"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 146
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"

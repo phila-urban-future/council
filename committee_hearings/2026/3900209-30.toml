@@ -1,0 +1,387 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "COMMITTEE_OF_THE_WHOLE_041326.pdf"
+hearing_date = "2026-04-13"
+listed_date = "2026-04-13"
+members_present = ["ahmad", "bass", "brooks", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_rourke", "phillips", "squilla", "thomas", "young"]
+transcript_key = "3900209-30"
+transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3900209?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_041326.pdf"
+
+[[motions]]
+file_numbers = ["260056"]
+legistar_action_matched = ["260056"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 351
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260056"]
+legistar_action_matched = ["260056"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 363
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260057"]
+legistar_action_matched = ["260057"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 367
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260057"]
+legistar_action_matched = ["260057"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 376
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260058"]
+legistar_action_matched = ["260058"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 380
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260059"]
+legistar_action_matched = ["260059"]
+motion = "amend"
+outcome = "carried"
+seq = 6
+turn = 384
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260059"]
+legistar_action_matched = ["260059"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 7
+turn = 388
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260060"]
+legistar_action_matched = ["260060"]
+motion = "amend"
+outcome = "carried"
+seq = 8
+turn = 392
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260060"]
+legistar_action_matched = ["260060"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 9
+turn = 396
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260061"]
+legistar_action_matched = ["260061"]
+motion = "amend"
+outcome = "carried"
+seq = 10
+turn = 400
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260061"]
+legistar_action_matched = ["260061"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 11
+turn = 404
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260062"]
+legistar_action_matched = ["260062"]
+motion = "amend"
+outcome = "carried"
+seq = 12
+turn = 408
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260062"]
+legistar_action_matched = ["260062"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 13
+turn = 412
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
