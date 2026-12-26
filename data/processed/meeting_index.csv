@@ -4617,13 +4617,13 @@ meeting_key,date,body,body_slug,committee_ids,kind,legistar_meeting_ids,legistar
 2026-03-04-housing,2026-03-04,"Committee on Housing, Neighborhood Development and The Homeless",housing,housing,committee,,,,2,8,0,1768650-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/1768650?docType=30&FileName=COMMITTEE_ON_HOUSING_NEIGHBORHOOD_DEVELOPMENT_AND_THE_HOMELESS_030426_Full_Pdf%20(002).pdf,4,actions;transcript
 2026-03-05-council,2026-03-05,CITY COUNCIL,council,,council,,,,31,77,0,,,,actions
 2026-03-09-finance,2026-03-09,Committee on Finance,finance,finance,committee,,,,1,3,0,4474314-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/4474314?docType=30&FileName=COMMITTEE_ON_FINANCE_030926.pdf,0,actions;transcript
-2026-03-10-rules,2026-03-10,Committee on Rules,rules,rules,committee,,,,4,14,0,,,,actions
+2026-03-10-rules,2026-03-10,Committee on Rules,rules,rules,committee,,,,4,14,0,2518167-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/2518167?docType=30&FileName=COMMITTEE_ON_RULES_031026.pdf,3,actions;transcript
 2026-03-12-council,2026-03-12,CITY COUNCIL,council,,council,,,,42,86,0,,,,actions
 2026-03-16-labor,2026-03-16,Committee on Labor and Civil Service,labor,labor,committee,,,,1,4,0,9071755-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/9071755?docType=30&FileName=COMMITTEE_ON_LABOR_AND_CIVIL_SERVICE_031626.pdf,2,actions;transcript
 2026-03-16-streets,2026-03-16,Committee on Streets and Services,streets,streets,committee,,,,11,33,0,6076106-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/6076106?docType=30&FileName=COMMITTEE_ON_STREETS_AND_SERVICES_031626.pdf,2,actions;transcript
 2026-03-18-commerce,2026-03-18,Committee on Commerce & Economic Development,commerce,commerce,committee,,,,0,0,0,5119811-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/5119811?docType=30&FileName=COMMITTEE_ON_COMMERCE_031826.pdf,0,transcript
 2026-03-19-council,2026-03-19,CITY COUNCIL,council,,council,,,,42,92,0,,,,actions
-2026-03-24-whole,2026-03-24,Committee of the Whole,whole,whole,committee,,,,11,22,0,,,,actions
+2026-03-24-whole,2026-03-24,Committee of the Whole,whole,whole,committee,,,,11,22,0,8294002-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/8294002?docType=30&FileName=Committee%20of_the%20Whole_032426).pdf,1,actions;transcript
 2026-03-25-whole,2026-03-25,Committee of the Whole,whole,whole,committee,,,,11,33,0,2055333-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/2055333?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_032526.pdf,0,actions;transcript
 2026-03-26-council,2026-03-26,CITY COUNCIL,council,,council,,,,36,69,0,,,,actions
 2026-03-30-housing,2026-03-30,"Committee on Housing, Neighborhood Development and The Homeless",housing,housing,committee,,,,2,4,0,4120756-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/4120756?docType=30&FileName=COMMITTEE_ON_HOUSING_NEIGHHOOD_DEV_%26_THE_HOMELESS_033026.pdf,2,actions;transcript
@@ -4633,7 +4633,7 @@ meeting_key,date,body,body_slug,committee_ids,kind,legistar_meeting_ids,legistar
 2026-04-07-whole,2026-04-07,Committee of the Whole,whole,whole,committee,,,,11,33,0,6093006-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/6093006?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_040726.pdf,1,actions;transcript
 2026-04-08-whole,2026-04-08,Committee of the Whole,whole,whole,committee,,,,11,33,0,8989852-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/8989852?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_040826_Pdf.pdf,1,actions;transcript
 2026-04-09-council,2026-04-09,CITY COUNCIL,council,,council,,,,38,91,0,,,,actions
-2026-04-13-whole,2026-04-13,Committee of the Whole,whole,whole,committee,,,,7,27,0,,,,actions
+2026-04-13-whole,2026-04-13,Committee of the Whole,whole,whole,committee,,,,7,27,0,3900209-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/3900209?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_041326.pdf,13,actions;transcript
 2026-04-14-whole,2026-04-14,Committee of the Whole,whole,whole,committee,,,,11,22,0,2736317-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/2736317?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_041426.pdf,1,actions;transcript
 2026-04-15-whole,2026-04-15,Committee of the Whole,whole,whole,committee,,,,16,32,0,1829890-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/1829890?docType=30&FileName=Committee_of_the_Whole041526.pdf,3,actions;transcript
 2026-04-16-appropriations,2026-04-16,Committee on Appropriations,appropriations,appropriations,committee,,,,3,6,0,,,,actions
@@ -4709,9 +4709,9 @@ meeting_key,date,body,body_slug,committee_ids,kind,legistar_meeting_ids,legistar
 2026-10-28-licenses_inspections,2026-10-28,Committee on Licenses and Inspections,licenses_inspections,licenses_inspections,committee,1456338,scheduled,10:00 AM,1,1,1,7332299-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/7332299?docType=30&FileName=Committee%20on%20Licenses__%20Inspections_10-28-26.pdf,1,legistar;actions;agenda;transcript
 2026-10-29-council,2026-10-29,CITY COUNCIL,council,,council,1454939,scheduled,10:00 AM,53,125,66,,,,legistar;actions;agenda
 2026-11-06-streets,2026-11-06,Committee on Streets and Services,streets,streets,committee,1457597,scheduled,10:00 AM,1,1,1,1586551-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/1586551?docType=30&FileName=COMMITTEE_ON_STREETS_AND_SERVICES_110626.pdf,0,legistar;actions;agenda;transcript
-2026-11-09-housing,2026-11-09,"Committee on Housing, Neighborhood Development and The Homeless",housing,housing,committee,1460923;1461435,scheduled,1:00 PM,1,1,1,,,,legistar;actions;agenda
+2026-11-09-housing,2026-11-09,"Committee on Housing, Neighborhood Development and The Homeless",housing,housing,committee,1460923;1461435,scheduled,1:00 PM,1,1,1,6869243-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/6869243?docType=30&FileName=COMMITTEE_ON_HOUSING%2C_NEIGHBORHOOD__DEVELOPMENT_AND_THE_HOMELESS_110926.pdf,0,legistar;actions;agenda;transcript
 2026-11-09-streets,2026-11-09,Committee on Streets and Services,streets,streets,committee,1461245,scheduled,2:00 PM,9,9,9,7388446-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/7388446?docType=30&FileName=COMMITTEE_ON_STREETS_AND_SERVICES_110926.pdf,2,legistar;actions;agenda;transcript
-2026-11-10-whole,2026-11-10,Committee of the Whole,whole,whole,committee,1461246,scheduled,9:00 AM,2,2,2,,,,legistar;actions;agenda
+2026-11-10-whole,2026-11-10,Committee of the Whole,whole,whole,committee,1461246,scheduled,9:00 AM,2,2,2,8870218-30,https://www.transcriptroom.org/tr/CAF/DownloadFile/8870218?docType=30&FileName=COMMITTEE_OF_THE_WHOLE_111026.pdf,1,legistar;actions;agenda;transcript
 2026-11-12-council,2026-11-12,CITY COUNCIL,council,,council,1457593,scheduled,10:00 AM,72,154,98,,,,legistar;actions;agenda
 2026-11-13-public_safety-and-transportation,2026-11-13,Joint Committees on Transportation and Public Utilities & Public Safety,public_safety-and-transportation,public_safety;transportation,committee,1461294,scheduled,10:00 AM,1,1,1,,,,legistar;actions;agenda
 2026-11-13-transportation,2026-11-13,Committee on Transportation and Public Utilities,transportation,transportation,committee,1460699;1461247,scheduled,10:00 AM,0,0,2,,,,legistar;agenda

@@ -64939,6 +64939,26 @@ file_number,committee,hearing_date,motion_seq,motion,outcome,member_id,role,vote
 250330-AA,"Committee on Housing, Neighborhood Development and The Homeless",2026-03-04,4,favorable_as_amended,carried,jones,present,voice_unanimous,roll,true,true,1768650-30,112
 250330-AA,"Committee on Housing, Neighborhood Development and The Homeless",2026-03-04,4,favorable_as_amended,carried,landau,mover,voice_unanimous,roll,true,true,1768650-30,112
 250330-AA,"Committee on Housing, Neighborhood Development and The Homeless",2026-03-04,4,favorable_as_amended,carried,squilla,present,voice_unanimous,roll,true,true,1768650-30,112
+260022,Committee on Rules,2026-03-10,1,amend,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,62
+260022,Committee on Rules,2026-03-10,1,amend,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,62
+260074,Committee on Rules,2026-03-10,1,amend,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,62
+260074,Committee on Rules,2026-03-10,1,amend,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,62
+260022,Committee on Rules,2026-03-10,2,amend,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,65
+260022,Committee on Rules,2026-03-10,2,amend,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,65
+260055,Committee on Rules,2026-03-10,2,amend,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,65
+260055,Committee on Rules,2026-03-10,2,amend,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,65
+260073,Committee on Rules,2026-03-10,2,amend,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,65
+260073,Committee on Rules,2026-03-10,2,amend,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,65
+260074,Committee on Rules,2026-03-10,2,amend,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,65
+260074,Committee on Rules,2026-03-10,2,amend,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,65
+260022,Committee on Rules,2026-03-10,3,favorable_as_amended,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,68
+260022,Committee on Rules,2026-03-10,3,favorable_as_amended,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,68
+260055,Committee on Rules,2026-03-10,3,favorable_as_amended,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,68
+260055,Committee on Rules,2026-03-10,3,favorable_as_amended,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,68
+260073,Committee on Rules,2026-03-10,3,favorable_as_amended,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,68
+260073,Committee on Rules,2026-03-10,3,favorable_as_amended,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,68
+260074,Committee on Rules,2026-03-10,3,favorable_as_amended,carried,gilmore_richardson,seconder,voice_unanimous,none,true,true,2518167-30,68
+260074,Committee on Rules,2026-03-10,3,favorable_as_amended,carried,squilla,mover,voice_unanimous,none,true,true,2518167-30,68
 250884,Committee on Streets and Services,2026-03-16,1,favorable_rule_suspension,carried,ahmad,present,voice_unanimous,roll,true,false,6076106-30,124
 250884,Committee on Streets and Services,2026-03-16,1,favorable_rule_suspension,carried,bass,absent_at_roll,voice_unanimous,roll,true,false,6076106-30,124
 250884,Committee on Streets and Services,2026-03-16,1,favorable_rule_suspension,carried,brooks,absent_at_roll,voice_unanimous,roll,true,false,6076106-30,124
@@ -65087,6 +65107,16 @@ file_number,committee,hearing_date,motion_seq,motion,outcome,member_id,role,vote
 251099,Committee on Labor and Civil Service,2026-03-16,2,favorable_as_amended,carried,lozada,absent_at_roll,voice_unanimous,roll,true,true,9071755-30,139
 251099,Committee on Labor and Civil Service,2026-03-16,2,favorable_as_amended,carried,o_neill,absent_at_roll,voice_unanimous,roll,true,true,9071755-30,139
 251099,Committee on Labor and Civil Service,2026-03-16,2,favorable_as_amended,carried,phillips,mover,voice_unanimous,roll,true,true,9071755-30,139
+,Committee of the Whole,2026-03-24,1,recess,carried,ahmad,present,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,bass,present,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,brooks,present,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,driscoll,present,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,gauthier,present,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,gilmore_richardson,mover,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,johnson_kenyatta,present,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,jones,present,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,lozada,present,voice_unanimous,caption,,,8294002-30,994
+,Committee of the Whole,2026-03-24,1,recess,carried,o_rourke,present,voice_unanimous,caption,,,8294002-30,994
 250329-A,"Committee on Housing, Neighborhood Development and The Homeless",2026-03-30,1,favorable_rule_suspension,carried,bass,present,voice_unanimous,roll,false,false,4120756-30,257
 250329-A,"Committee on Housing, Neighborhood Development and The Homeless",2026-03-30,1,favorable_rule_suspension,carried,driscoll,present,voice_unanimous,roll,false,false,4120756-30,257
 250329-A,"Committee on Housing, Neighborhood Development and The Homeless",2026-03-30,1,favorable_rule_suspension,carried,gauthier,present,voice_unanimous,roll,false,false,4120756-30,257
@@ -65172,6 +65202,58 @@ file_number,committee,hearing_date,motion_seq,motion,outcome,member_id,role,vote
 ,Committee of the Whole,2026-04-08,1,recess,carried,squilla,absent_at_roll,voice_unanimous,roll,,,8989852-30,374
 ,Committee of the Whole,2026-04-08,1,recess,carried,thomas,absent_at_roll,voice_unanimous,roll,,,8989852-30,374
 ,Committee of the Whole,2026-04-08,1,recess,carried,young,present,voice_unanimous,roll,,,8989852-30,374
+260056,Committee of the Whole,2026-04-13,1,amend,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,351
+260056,Committee of the Whole,2026-04-13,1,amend,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,351
+260056,Committee of the Whole,2026-04-13,1,amend,carried,landau,mover,voice_unanimous,roll,true,true,3900209-30,351
+260056,Committee of the Whole,2026-04-13,1,amend,carried,young,present,voice_unanimous,roll,true,true,3900209-30,351
+260056,Committee of the Whole,2026-04-13,2,favorable_as_amended,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,363
+260056,Committee of the Whole,2026-04-13,2,favorable_as_amended,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,363
+260056,Committee of the Whole,2026-04-13,2,favorable_as_amended,carried,landau,mover,voice_unanimous,roll,true,true,3900209-30,363
+260056,Committee of the Whole,2026-04-13,2,favorable_as_amended,carried,young,present,voice_unanimous,roll,true,true,3900209-30,363
+260057,Committee of the Whole,2026-04-13,3,amend,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,367
+260057,Committee of the Whole,2026-04-13,3,amend,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,367
+260057,Committee of the Whole,2026-04-13,3,amend,carried,landau,mover,voice_unanimous,roll,true,true,3900209-30,367
+260057,Committee of the Whole,2026-04-13,3,amend,carried,young,present,voice_unanimous,roll,true,true,3900209-30,367
+260057,Committee of the Whole,2026-04-13,4,favorable_as_amended,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,376
+260057,Committee of the Whole,2026-04-13,4,favorable_as_amended,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,376
+260057,Committee of the Whole,2026-04-13,4,favorable_as_amended,carried,landau,mover,voice_unanimous,roll,true,true,3900209-30,376
+260057,Committee of the Whole,2026-04-13,4,favorable_as_amended,carried,young,present,voice_unanimous,roll,true,true,3900209-30,376
+260058,Committee of the Whole,2026-04-13,5,favorable_rule_suspension,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,380
+260058,Committee of the Whole,2026-04-13,5,favorable_rule_suspension,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,380
+260058,Committee of the Whole,2026-04-13,5,favorable_rule_suspension,carried,landau,mover,voice_unanimous,roll,true,true,3900209-30,380
+260058,Committee of the Whole,2026-04-13,5,favorable_rule_suspension,carried,young,present,voice_unanimous,roll,true,true,3900209-30,380
+260059,Committee of the Whole,2026-04-13,6,amend,carried,brooks,mover,voice_unanimous,roll,true,true,3900209-30,384
+260059,Committee of the Whole,2026-04-13,6,amend,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,384
+260059,Committee of the Whole,2026-04-13,6,amend,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,384
+260059,Committee of the Whole,2026-04-13,6,amend,carried,young,present,voice_unanimous,roll,true,true,3900209-30,384
+260059,Committee of the Whole,2026-04-13,7,favorable_as_amended,carried,brooks,mover,voice_unanimous,roll,true,true,3900209-30,388
+260059,Committee of the Whole,2026-04-13,7,favorable_as_amended,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,388
+260059,Committee of the Whole,2026-04-13,7,favorable_as_amended,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,388
+260059,Committee of the Whole,2026-04-13,7,favorable_as_amended,carried,young,present,voice_unanimous,roll,true,true,3900209-30,388
+260060,Committee of the Whole,2026-04-13,8,amend,carried,brooks,mover,voice_unanimous,roll,true,true,3900209-30,392
+260060,Committee of the Whole,2026-04-13,8,amend,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,392
+260060,Committee of the Whole,2026-04-13,8,amend,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,392
+260060,Committee of the Whole,2026-04-13,8,amend,carried,young,present,voice_unanimous,roll,true,true,3900209-30,392
+260060,Committee of the Whole,2026-04-13,9,favorable_as_amended,carried,brooks,mover,voice_unanimous,roll,true,true,3900209-30,396
+260060,Committee of the Whole,2026-04-13,9,favorable_as_amended,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,396
+260060,Committee of the Whole,2026-04-13,9,favorable_as_amended,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,396
+260060,Committee of the Whole,2026-04-13,9,favorable_as_amended,carried,young,present,voice_unanimous,roll,true,true,3900209-30,396
+260061,Committee of the Whole,2026-04-13,10,amend,carried,brooks,mover,voice_unanimous,roll,true,true,3900209-30,400
+260061,Committee of the Whole,2026-04-13,10,amend,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,400
+260061,Committee of the Whole,2026-04-13,10,amend,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,400
+260061,Committee of the Whole,2026-04-13,10,amend,carried,young,present,voice_unanimous,roll,true,true,3900209-30,400
+260061,Committee of the Whole,2026-04-13,11,favorable_as_amended,carried,brooks,mover,voice_unanimous,roll,true,true,3900209-30,404
+260061,Committee of the Whole,2026-04-13,11,favorable_as_amended,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,404
+260061,Committee of the Whole,2026-04-13,11,favorable_as_amended,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,404
+260061,Committee of the Whole,2026-04-13,11,favorable_as_amended,carried,young,present,voice_unanimous,roll,true,true,3900209-30,404
+260062,Committee of the Whole,2026-04-13,12,amend,carried,brooks,mover,voice_unanimous,roll,true,true,3900209-30,408
+260062,Committee of the Whole,2026-04-13,12,amend,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,408
+260062,Committee of the Whole,2026-04-13,12,amend,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,408
+260062,Committee of the Whole,2026-04-13,12,amend,carried,young,present,voice_unanimous,roll,true,true,3900209-30,408
+260062,Committee of the Whole,2026-04-13,13,favorable_as_amended,carried,brooks,mover,voice_unanimous,roll,true,true,3900209-30,412
+260062,Committee of the Whole,2026-04-13,13,favorable_as_amended,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,412
+260062,Committee of the Whole,2026-04-13,13,favorable_as_amended,carried,jones,absent_at_roll,voice_unanimous,roll,true,true,3900209-30,412
+260062,Committee of the Whole,2026-04-13,13,favorable_as_amended,carried,young,present,voice_unanimous,roll,true,true,3900209-30,412
 ,Committee of the Whole,2026-04-14,1,recess,carried,ahmad,present,voice_unanimous,roll,,,2736317-30,450
 ,Committee of the Whole,2026-04-14,1,recess,carried,bass,present,voice_unanimous,roll,,,2736317-30,450
 ,Committee of the Whole,2026-04-14,1,recess,carried,brooks,present,voice_unanimous,roll,,,2736317-30,450
@@ -66670,6 +66752,15 @@ file_number,committee,hearing_date,motion_seq,motion,outcome,member_id,role,vote
 260854,Committee on Streets and Services,2026-11-09,2,favorable_as_amended,carried,lozada,mover,voice_unanimous,roll,true,true,7388446-30,133
 260854,Committee on Streets and Services,2026-11-09,2,favorable_as_amended,carried,squilla,absent_at_roll,voice_unanimous,roll,true,true,7388446-30,133
 260854,Committee on Streets and Services,2026-11-09,2,favorable_as_amended,carried,young,present,voice_unanimous,roll,true,true,7388446-30,133
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,driscoll,absent_at_roll,voice_unanimous,roll,true,true,8870218-30,146
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,gilmore_richardson,mover,voice_unanimous,roll,true,true,8870218-30,146
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,harrity,present,voice_unanimous,roll,true,true,8870218-30,146
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,jones,seconder,voice_unanimous,roll,true,true,8870218-30,146
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,o_neill,absent_at_roll,voice_unanimous,roll,true,true,8870218-30,146
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,phillips,present,voice_unanimous,roll,true,true,8870218-30,146
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,squilla,absent_at_roll,voice_unanimous,roll,true,true,8870218-30,146
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,thomas,absent_at_roll,voice_unanimous,roll,true,true,8870218-30,146
+260820,Committee of the Whole,2026-11-10,1,favorable_rule_suspension,carried,young,absent_at_roll,voice_unanimous,roll,true,true,8870218-30,146
 261018,Committee on Appropriations,2026-12-03,1,amend,carried,bass,mover,voice_unanimous,roll,true,true,3213055-30,30
 261018,Committee on Appropriations,2026-12-03,1,amend,carried,gauthier,present,voice_unanimous,roll,true,true,3213055-30,30
 261018,Committee on Appropriations,2026-12-03,1,amend,carried,gilmore_richardson,present,voice_unanimous,roll,true,true,3213055-30,30
