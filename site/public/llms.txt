@@ -1,0 +1,29 @@
+# Philadelphia City Council record (CPUF)
+
+> Every bill, resolution and communication filed with Philadelphia City Council since 2000, with sponsors, actions, Council roll calls, agendas and committee hearings. Published by the Center for Philadelphia's Urban Future (CPUF). Collected from phila.legistar.com, the official source.
+
+A count of co-sponsors is not a vote. Issue tags (`topics`) are matched by computer, so some are missed or wrong. Legistar often posts an action days or weeks after it happened: `date` is when it happened, `seen` is when this record first showed it.
+
+## Feeds
+
+Static files covering about the last 90 days, rebuilt when the record changes. They support ETag and If-None-Match.
+
+- [Housing and transportation events](https://data.cpuf.org/council/alerts/events.json): bills on a CPUF issue
+- [All events](https://data.cpuf.org/council/alerts/all.json): every bill, resolution and committee meeting; filter by bill, Councilmember, district or committee
+- [Votes](https://data.cpuf.org/council/alerts/votes.json): how each member voted on each roll call
+- [RSS, one per issue](https://data.cpuf.org/council/alerts/housing.xml): replace `housing` with `transportation` or an issue id: zoning_supply, affordable_housing, landlord_tenant, homelessness, vacant_blight, property_tax, transit, street_safety, roads_highways
+- [How to read the feeds](https://github.com/phila-urban-future/council/blob/main/docs/ALERT_FEEDS.md): fields, ids and rules
+
+## Records
+
+- [Repository](https://github.com/phila-urban-future/council): one plain-text file per record, with its history in git
+- [What is and isn't covered](https://github.com/phila-urban-future/council/blob/main/docs/DATA_NOTES.md)
+
+## Following bills with an agent
+
+- [cpuf-legislative-watch skill](https://github.com/phila-urban-future/council/blob/main/skills/cpuf-legislative-watch/SKILL.md): covers this record and the General Assembly's
+- [Pennsylvania General Assembly record](https://data.cpuf.org/pa-legislature/llms.txt)
+
+## License and credit
+
+CC BY 4.0. Credit "Center for Philadelphia's Urban Future, Philadelphia City Council legislative record" and link to the page.
