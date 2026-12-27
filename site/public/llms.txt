@@ -26,4 +26,4 @@ Static files covering about the last 90 days, rebuilt when the record changes. T
 
 ## License and credit
 
-CC BY 4.0. Credit "Center for Philadelphia's Urban Future, Philadelphia City Council legislative record" and link to the page.
+CC BY 4.0, including the feeds and their issue tags, so commercial use is fine with credit. (Pennsylvania's feeds are non-commercial, because their tags are built from Temple University's codes. Council's are not.) Credit "Center for Philadelphia's Urban Future, Philadelphia City Council legislative record" and link to the page.

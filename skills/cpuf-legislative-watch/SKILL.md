@@ -51,7 +51,7 @@ Issues, the same on both sites: `zoning_supply`, `affordable_housing`, `landlord
    - **Never use a date as the cutoff.** Actions often appear days or weeks after they happen, so a "newer than last time" test loses them.
    - Save only `id`s that matched and were reported. A new memo can appear before it has its `topics`.
    - Keep saved `id`s at least 120 days.
-5. **Say how fresh it is.** `newest` is the date of the newest activity, not of the last check. The `Last-Modified` header is when the site was last rebuilt, which happens when the record changes. If it is more than a week old, or a feed fails to load, say so. Never report that as "no new activity".
+5. **Say how fresh it is.** `newest` is the date of the newest activity, not of the last check. The `Last-Modified` header is when the site was last rebuilt, which happens when the record changes. If it is more than a week old, or a feed fails to load, say so. Never report that as "no new activity". An old `newest` alone does not mean the feed is out of date: Council and the General Assembly take recesses. The feeds have no field for a failed or partial update.
 
 ## Reading an event
 
@@ -74,5 +74,5 @@ Issues, the same on both sites: `zoning_supply`, `affordable_housing`, `landlord
 
 Credit the **Center for Philadelphia's Urban Future (CPUF)** and link the CPUF page and the official source. Each feed's `license` field is the one that applies:
 
-- **Council:** CC BY 4.0.
+- **Council:** CC BY 4.0, issue tags included. They are not built from Temple's codes.
 - **Pennsylvania:** the feeds are **CC BY-NC-SA 4.0, non-commercial**, because their issue tags are built from Temple University's Comparative Agendas Project codes. Credit Temple as well. For commercial work, use the CC BY 4.0 records in the [repository](https://github.com/phila-urban-future/pa-legislature) and leave out `taxonomy/cap/`.
