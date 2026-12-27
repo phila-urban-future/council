@@ -11,7 +11,7 @@ Static files covering about the last 90 days, rebuilt when the record changes. T
 - [Housing and transportation events](https://data.cpuf.org/council/alerts/events.json): bills on a CPUF issue
 - [All events](https://data.cpuf.org/council/alerts/all.json): every bill, resolution and committee meeting; filter by bill, Councilmember, district or committee
 - [Votes](https://data.cpuf.org/council/alerts/votes.json): how each member voted on each roll call
-- [RSS, one per issue](https://data.cpuf.org/council/alerts/housing.xml): replace `housing` with `transportation` or an issue id: zoning_supply, affordable_housing, landlord_tenant, homelessness, vacant_blight, property_tax, transit, street_safety, roads_highways
+- RSS: [all housing issues](https://data.cpuf.org/council/alerts/housing.xml), [all transportation issues](https://data.cpuf.org/council/alerts/transportation.xml), or one issue, as in [zoning_supply.xml](https://data.cpuf.org/council/alerts/zoning_supply.xml). Issue ids: zoning_supply, affordable_housing, landlord_tenant, homelessness, vacant_blight, property_tax, transit, street_safety, roads_highways
 - [How to read the feeds](https://github.com/phila-urban-future/council/blob/main/docs/ALERT_FEEDS.md): fields, ids and rules
 
 ## Records
