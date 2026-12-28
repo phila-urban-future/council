@@ -1,0 +1,41 @@
+# Four times a day, read the Pennsylvania site's published alert feeds and open an issue if they have stopped updating.
+#
+# The Pennsylvania repository has the same job watching this site, so each can report the other when all its jobs
+# have stopped. The issue is labelled `feed-alarm`, is assigned to a person (GitHub emails them), and closes by itself
+# when the feeds are current. See scripts/feed_alarm.py. To see that the notice arrives, run this by hand with "test".
+name: feed-alarm
+
+on:
+  schedule:
+    - cron: "25 1,7,13,19 * * *"   # 8:25am, 2:25pm, 8:25pm and 2:25am Eastern (EST)
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Only open and close a test issue"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: feed-alarm
+  cancel-in-progress: false
+
+jobs:
+  alarm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - name: Check the feeds
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          ASSIGNEE: jongeeting
+          MODE: ${{ inputs.test && '--test' || '--issue' }}
+        run: python3 scripts/feed_alarm.py pa-legislature "$MODE"
