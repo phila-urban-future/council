@@ -6,7 +6,7 @@ A count of co-sponsors is not a vote. Issue tags (`topics`) are matched by compu
 
 ## Feeds
 
-Static files covering about the last 90 days, rebuilt when the record changes. They support ETag and If-None-Match.
+Static files covering about the last 90 days, rebuilt when the record changes and at least daily. They support ETag and If-None-Match. Each JSON feed says when its sources were last read without an error (`last_successful_harvest_at`). Once `stale_after` has passed, say updates may have stopped, not that nothing happened. Each event's `source_url` is the official record on phila.legistar.com.
 
 - [Housing and transportation events](https://data.cpuf.org/council/alerts/events.json): bills on a CPUF issue
 - [All events](https://data.cpuf.org/council/alerts/all.json): every bill, resolution and committee meeting; filter by bill, Councilmember, district or committee

@@ -21,10 +21,15 @@ on:
       - "scripts/build_csv.py"
       - "site/**"
       - ".github/workflows/site.yml"
+  schedule:
+    # The alert feeds say when each source was last checked. Most checks change no record, so without this the site
+    # would not rebuild and the times would look old.
+    - cron: "40 20 * * *"   # 3:40pm Eastern (EST), after the day's bill refresh
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read   # the collection jobs' run history, for scripts/source_checks.py
 
 # A newer build of main replaces an older one. Each pull request gets its own group, so its test build can never
 # cancel the live site's.
@@ -50,6 +55,10 @@ jobs:
       # Every pair of current members against a chance model that holds each member's own
       # volume fixed (co-sponsorship adjusted for how freely each member signs).
       - run: python analysis/nullmodel.py --csv build/votes/pair_signals.csv
+      # When each source was last read without an error, for the top of the alert feeds.
+      - run: python3 scripts/source_checks.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22

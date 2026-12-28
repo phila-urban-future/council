@@ -19,6 +19,8 @@ export interface FollowEvent {
   title: string;
   about: string;
   path: string;
+  /** The official record, on phila.legistar.com. Absent on a meeting the record has no link for. */
+  source_url?: string;
   /** CPUF issue and flag ids; empty for most bills. */
   topics: string[];
   /** The lead sponsor's district; empty for an at-large member. */
@@ -123,20 +125,22 @@ export function followEvents(days: number): { newest: string; events: FollowEven
       const session = r.body === "CITY COUNCIL";
       const who = session ? "Council session" : bodyLabel(r.body);
       const page = meetings.get(r.meeting_id);
+      const official = byId.get(r.meeting_id)?.detail_url;
+      const source = official ? { source_url: official } : {};
       if (change) {
         const [kind, weight, words] = change;
         // A moved meeting reads "City Council session moved to Jan 21, 2027, 10:00 AM"; the detail keeps where it was.
         const to = r.event_type === "meeting_moved" ? r.detail.split(" -> ")[1] ?? "" : "";
         const time = to.slice(11);
         out.push({ ...stamp, kind, title: to ? `${who} moved to ${fmtDate(to.slice(0, 10))}${time ? `, ${time}` : ""}` : `${who}${on} ${words}`,
-          about: r.detail, path: page ? `/meetings/${page.meeting_key}/` : "/agendas/", topics: [], places: [], people: [], cosponsors: [],
+          about: r.detail, path: page ? `/meetings/${page.meeting_key}/` : "/agendas/", ...source, topics: [], places: [], people: [], cosponsors: [],
           bills: [...new Set((byId.get(r.meeting_id)?.items ?? []).map((i) => i.file_number).filter((n) => billsByNumber.has(n)))].map((n) => `council/${n}`),
           committees: (session ? ["council"] : at).map(committeeId), weight });
         continue;
       }
       out.push({ ...stamp, kind: r.event_type, title: r.event_type === "agenda_posted" ? `Agenda posted: ${who}${on}` : `Meeting scheduled: ${who}${on}`,
         about: r.detail, path: page ? `/meetings/${page.meeting_key}/` : at[0] ? `/committees/${at[0]}/` : "/agendas/",
-        topics: [], places: [], people: [], cosponsors: [], committees: (session ? ["council"] : at).map(committeeId), weight: 2 });
+        ...source, topics: [], places: [], people: [], cosponsors: [], committees: (session ? ["council"] : at).map(committeeId), weight: 2 });
       continue;
     }
     // A number the agenda watch saw before the harvest has no page yet; it comes through once the bill is in the record.
@@ -169,7 +173,7 @@ export function followEvents(days: number): { newest: string; events: FollowEven
     }
     const prime = b.prime_sponsor ? members.get(b.prime_sponsor) : undefined;
     const seat = prime ? seatOf(prime, r.event_date) : undefined;
-    const e: FollowEvent = { ...stamp, kind, title, about: b.title ?? "", path: `/bills/${b.file_number}/`, topics: cpufTagsOf(b.file_number),
+    const e: FollowEvent = { ...stamp, kind, title, about: b.title ?? "", path: `/bills/${b.file_number}/`, source_url: b.url, topics: cpufTagsOf(b.file_number),
       places: seat?.kind === "district" ? [`phl-council-${seat.n}`] : [], people: b.prime_sponsor ? [b.prime_sponsor] : [],
       cosponsors: (b.sponsors ?? []).filter((s) => s.role === "co").map((s) => s.member_id), bill: `council/${b.file_number}`,
       committees: committees.map(committeeId), work_kind: b.work_kind, ...(r.tally ? { tally: r.tally } : {}), ...voteOf(b, r), weight };
