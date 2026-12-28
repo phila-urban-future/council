@@ -33,7 +33,8 @@ R=[
 ("Streets & mobility","Airport, port & aviation",r"AIRPORT|AVIATION|PORT\b|PHILAPORT|SEAPORT",r"airport|aviation|\bport\b|phlaport|seaport|navy yard"),
 ("Streets & mobility","Towing & vehicle regulation",r"TOWING|TAXI|VEHICLE FOR HIRE|RIDESHARE|SCOOTER|CAR SHARING|MOTOR VEHICLE|TOUR BUS",r"towing|taxi|vehicles? for hire|rideshare|scooter|e.?bike"),
 # ---- Taxes & revenue
-("Taxes & revenue","Real estate tax, assessment & abatement",r"REAL ESTATE TAX|PROPERTY ASSESSMENT|ASSESSMENT|ABATEMENT|BOARD OF REVISION|HOMESTEAD EXEMPTION|TAX EXEMPTION",r"real estate tax|assessment|abatement|board of revision|homestead exemption|tax freeze|land value"),
+# "Abatement" alone is not a tax: nuisances, asbestos, opioids and encroaching trees are abated too.
+("Taxes & revenue","Real estate tax, assessment & abatement",r"REAL ESTATE TAX|PROPERTY ASSESSMENT|ASSESSMENT|TAX ABATEMENT|BOARD OF REVISION|HOMESTEAD EXEMPTION|TAX EXEMPTION",r"real estate tax|assessment|\btax(?:es)?\b.{0,40}abatement|abatements?\b.{0,40}\btax(?:es)?\b|exemptions?,? (?:and |or )?abatements?|board of revision|homestead exemption|tax freeze|land value"),
 ("Taxes & revenue","Wage & net profits tax",r"WAGE AND NET PROFITS|WAGE TAX|NET PROFITS",r"wage tax|net profits"),
 ("Taxes & revenue","Business taxes (BIRT, privilege)",r"BUSINESS INCOME AND RECEIPTS|BUSINESS PRIVILEGE|BIRT",r"business income and receipts|business privilege|\bbirt\b"),
 ("Taxes & revenue","Realty transfer & other taxes",r"REALTY TRANSFER|REALTY USE AND OCCUPANCY|SUGAR|BEVERAGE TAX|AMUSEMENT TAX|HOTEL OCCUPANCY|SALES AND USE TAX",r"realty transfer|use and occupancy tax|beverage tax|sweetened|amusement tax|parking tax|hotel tax"),
