@@ -77,7 +77,6 @@ Issues, the same on both sites: `zoning_supply`, `affordable_housing`, `landlord
 
 ## Credit and license
 
-Credit the **Center for Philadelphia's Urban Future (CPUF)** and link the CPUF page and the official source. Each feed's `license` field is the one that applies:
+Credit the **Center for Philadelphia's Urban Future (CPUF)** and link the CPUF page and the official source. The feeds for both Council and Pennsylvania are **CC BY 4.0**, issue tags included, so commercial use is fine with credit. If a feed's `license` field says something else, follow the field.
 
-- **Council:** CC BY 4.0, issue tags included. They are not built from Temple's codes.
-- **Pennsylvania:** the feeds are **CC BY-NC-SA 4.0, non-commercial**, because their issue tags are built from Temple University's Comparative Agendas Project codes. Credit Temple as well. For commercial work, use the CC BY 4.0 records in the [repository](https://github.com/phila-urban-future/pa-legislature) and leave out `taxonomy/cap/`.
+One exception, outside the feeds: the folder `taxonomy/cap/` in the [Pennsylvania repository](https://github.com/phila-urban-future/pa-legislature) is non-commercial (CC BY-NC-SA 4.0). No page or feed uses it.
