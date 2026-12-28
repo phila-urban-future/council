@@ -36,6 +36,8 @@ import urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
+import polite
+
 BASE = "https://phila.legistar.com/"
 UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
 PERIODS = ("This Month", "Next Month")
@@ -84,8 +86,10 @@ def status_of(time_cell: str, note: str) -> str:
 
 
 def calendar(period: str) -> list[dict]:
-    page = get(BASE + "Calendar.aspx",
-               cookie=f"Setting-30-Calendar Year={period}; Setting-30-Calendar Body=All").decode("utf-8", "ignore")
+    # A month with no meetings is still a calendar page; anything else stops the run.
+    page = polite.checked(get(BASE + "Calendar.aspx",
+                              cookie=f"Setting-30-Calendar Year={period}; Setting-30-Calendar Body=All").decode("utf-8", "ignore"),
+                          "Calendar.aspx")
     out = []
     for row in re.findall(r'<tr class="rg(?:Alt)?Row".*?</tr>', page, re.S):
         cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
@@ -166,7 +170,7 @@ def agenda_items(pdf: bytes) -> tuple[list[dict], str]:
 def detail_items(url: str) -> dict[str, dict]:
     """The meeting page's legislation grid: type, title, and once the meeting
     has happened, the action and result."""
-    page = get(url).decode("utf-8", "ignore")
+    page = polite.checked(get(url).decode("utf-8", "ignore"), url)
     out = {}
     for row in re.findall(r'<tr class="rg(?:Alt)?Row".*?</tr>', page, re.S):
         c = [text(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]

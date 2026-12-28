@@ -14,12 +14,18 @@ A stage that stopped at its deadline leaves the rest for the next run, which pic
   * new, live, changed or agenda items, or roll calls: the published data may be behind on items that moved, so the
     run ends red (exit 1) after it has saved and published what passed the checks, and the failed-run watcher
     reports it.
+
+Pages that failed: more than polite.too_many_failed allows, and the run ends red. The daily refresh runs this with --name
+before it builds, so a blocked day publishes nothing; the weekly harvest runs it last, after publishing what it read.
 """
 from __future__ import annotations
 
 import json
 import os
 import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "collect"))
+import polite  # noqa: E402
 
 STATUS_DIR = "harvest_status"
 DETAILS = "details.jsonl"
@@ -51,7 +57,12 @@ def fetched_since(since: str, path: str = DETAILS) -> int:
 
 
 def verdict(status: dict[str, dict | None]) -> tuple[str, str]:
-    """('complete' | 'partial' | 'behind', one line)."""
+    """('complete' | 'partial' | 'behind' | 'failed', one line)."""
+    failed = {k: s for k in ("details", "rollcalls") if (s := status.get(k))
+              and polite.too_many_failed(s.get("errors", 0), s.get("to_fetch", 0))}
+    if failed:
+        return "failed", ("could not read much of Legistar (" + ", ".join(
+            f"{k}: {s['errors']} of {s['to_fetch']} pages failed" for k, s in failed.items()) + ")")
     left = {k: s.get("remaining", 0) for k, s in status.items() if s}
     behind = {k: s.get("remaining_priority", 0) for k, s in status.items() if s and s.get("remaining_priority")}
     if behind:
@@ -65,6 +76,7 @@ def verdict(status: dict[str, dict | None]) -> tuple[str, str]:
 
 def main(argv: list[str]) -> int:
     since = argv[argv.index("--since") + 1] if "--since" in argv else ""
+    name = argv[argv.index("--name") + 1] if "--name" in argv else "Weekly harvest"
     status = {k: load(os.path.join(STATUS_DIR, f"{k}.json")) for k in ("details", "rollcalls", "text")}
     kind, line = verdict(status)
     n = fetched_since(since) if since else None
@@ -73,7 +85,7 @@ def main(argv: list[str]) -> int:
         return 0
 
     plan = load(PLAN) or {}
-    out = [f"### Weekly harvest: {kind}", "", line, ""]
+    out = [f"### {name}: {kind}", "", line, ""]
     if plan.get("counts"):
         c = plan["counts"]
         out += [f"Refetch plan (since the {plan.get('since')} scrape): {c['priority']} that may have moved, "
@@ -93,11 +105,11 @@ def main(argv: list[str]) -> int:
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as fh:
             fh.write(text)
-    if kind == "behind":
-        print(f"::error::Weekly harvest {line}")
+    if kind in ("behind", "failed"):
+        print(f"::error::{name} {line}")
         return 1
     if kind == "partial":
-        print(f"::warning::Weekly harvest {line}")
+        print(f"::warning::{name} {line}")
     return 0
 
 

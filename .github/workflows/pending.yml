@@ -121,6 +121,11 @@ jobs:
       - name: Stage 4 — roll calls (new actions only)
         run: python collect/rollcalls.py
 
+      # A page or two may fail. Many failing means Legistar was not read, so stop before publishing: the alert feeds
+      # take a green run as a check of the source (scripts/source_checks.py).
+      - name: Stop if too many pages failed
+        run: python scripts/harvest_summary.py --name "Daily pending refresh"
+
       - name: Stage 6 — build the store and publish CSVs
         # --skip-pending: the zoning-remap snapshot stays weekly
         # (remap_pending.py keeps every snapshot it takes).

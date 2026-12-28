@@ -3,6 +3,7 @@
 // with the CPUF issues it is about. `baseline` events were in the record before tracking began: never news.
 import type { APIRoute } from "astro";
 import { allIssueEvents } from "../../lib/alerts";
+import { freshness } from "../../lib/freshness";
 
 const DAYS = 90;
 export const GET: APIRoute = ({ site }) => {
@@ -15,6 +16,6 @@ export const GET: APIRoute = ({ site }) => {
   const cutoff = new Date(Date.parse(newest + "T00:00:00Z") - DAYS * 864e5).toISOString().slice(0, 10);
   const events = all.filter((e) => e.date >= cutoff || (!e.baseline && e.seen.slice(0, 10) >= cutoff))
     .map(({ path, about, ...e }) => ({ ...e, summary: about, url: `${root}${path}` }));
-  return new Response(JSON.stringify({ format: "cpuf-alerts/1", site: "council", license: "CC BY 4.0", newest, events }),
+  return new Response(JSON.stringify({ format: "cpuf-alerts/1", site: "council", license: "CC BY 4.0", ...freshness(), newest, events }),
     { headers: { "content-type": "application/json" } });
 };

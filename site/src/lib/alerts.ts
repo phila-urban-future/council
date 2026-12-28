@@ -25,6 +25,8 @@ export interface IssueEvent {
   about: string;
   /** Site path below the base, e.g. "/bills/260520/". */
   path: string;
+  /** The official record, on phila.legistar.com. */
+  source_url: string;
   topics: string[];
   places: string[];
   people: string[];
@@ -78,7 +80,7 @@ function load() {
     const seat = prime ? seatOf(prime, r.event_date) : undefined;
     const e: IssueEvent = {
       id: `council/${r.event_id}`, date: r.event_date, seen: r.first_seen_utc, baseline: r.baseline === "1", kind, title,
-      about: b.title ?? "", path: `/bills/${b.file_number}/`, topics,
+      about: b.title ?? "", path: `/bills/${b.file_number}/`, source_url: b.url, topics,
       places: seat?.kind === "district" ? [`phl-council-${seat.n}`] : [], people: b.prime_sponsor ? [b.prime_sponsor] : [], weight: WEIGHT[kind],
     };
     if (kind !== "introduced") { events.push(e); continue; }

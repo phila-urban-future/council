@@ -24,6 +24,25 @@ The first two are separate because readers of the first expect every event to ha
 
 Committee ids come from `taxonomy/committees.csv`.
 
+## Is the feed current?
+
+Each JSON feed starts with these. They tell a quiet week from a broken update.
+
+| Field | Meaning |
+|---|---|
+| `last_successful_harvest_at` | Every source below was read without an error at or after this time |
+| `stale_after` | Five days after that. Once it has passed, say updates may have stopped, not that nothing happened |
+| `sources` | The same time for each source: `bills` (with their actions and votes) and `agendas` |
+| `generated_at` | When the site was built |
+| `newest` | The date of the newest activity (not on `votes.json`). It can be old during a recess |
+
+Compare `stale_after` with the clock. If a field is `null` or missing, the last check is unknown: say so. The times
+are the start of the last scheduled run that succeeded, as of the last site build, so they can run a day or so behind.
+A run can succeed and still leave a few older pages for the next one.
+
+`source_url` on an event is the official record on phila.legistar.com; `url` is CPUF's page. On `votes.json` the official page
+is `vote_url`.
+
 ## Rules for readers
 
 - Remember the `id`s already sent. Never send an event with `baseline: true`: it was in the record before tracking began.

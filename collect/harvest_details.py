@@ -96,7 +96,7 @@ def fetch_one(row: dict) -> dict | None:
     for attempt in range(3):
         try:
             polite.throttle()
-            body = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
+            body = polite.checked(urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore"), url)
             break
         except Exception:
             if attempt == 2:
@@ -106,6 +106,8 @@ def fetch_one(row: dict) -> dict | None:
 
     rec = parse_detail(body, row["file_number"], url)
     rec["fetched"] = now_utc()
+    if not rec["file_number_shown"]:
+        rec["error"] = True  # a page for no bill at all; an amended bill's page shows its new number, which is fine
     return rec
 
 

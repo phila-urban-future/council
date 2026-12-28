@@ -29,6 +29,24 @@ _NEXT = [0.0]
 # A stage that stopped at HARVEST_UNTIL with work left exits with this (EX_TEMPFAIL): "partial, more to do".
 PARTIAL_EXIT = 75
 STATUS_DIR = "harvest_status"
+# In every Legistar page the harvest reads, empty ones included. A block or outage page served as a normal answer lacks it.
+PAGE_MARK = "ctl00_ContentPlaceHolder1_"
+
+
+class NotLegistar(Exception):
+    """An answer that is not a Legistar page."""
+
+
+def checked(body: str, url: str) -> str:
+    """The page, or NotLegistar. Without this a blocked run looks like a quiet one."""
+    if PAGE_MARK not in body:
+        raise NotLegistar(f"{url}: not a Legistar page; it starts {body[:80]!r}")
+    return body
+
+
+def too_many_failed(errors: int, to_fetch: int) -> bool:
+    """A page or two often fails; more than 5, and more than 5% of a large run, means the source was not read."""
+    return errors > max(5, to_fetch * 0.05)
 
 
 def until() -> float:

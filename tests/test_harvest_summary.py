@@ -51,6 +51,12 @@ class Summary(unittest.TestCase):
         with open("summary.md") as fh:
             self.assertIn("Weekly harvest: complete", fh.read())
 
+    def test_many_failed_pages_are_red_and_a_few_are_not(self):
+        ok = {"to_fetch": 229, "errors": 2, "remaining": 0, "remaining_priority": 0}
+        self.assertEqual(S.verdict({"details": ok})[0], "complete")
+        self.assertEqual(S.verdict({"details": {**ok, "errors": 229}})[0], "failed")
+        self.assertEqual(S.verdict({"details": ok, "rollcalls": {**ok, "to_fetch": 13, "errors": 13}})[0], "failed")
+
     def test_only_rotation_left_is_green_with_a_warning(self):
         self.status("details", remaining=700)
         self.status("text", remaining=30)
