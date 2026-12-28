@@ -12,7 +12,7 @@ A shared way to sort Council legislation by subject, so bills, hearings, testimo
 | `bill_areas.csv` | One row per bill: its single subject area and how it was decided. **Use this to sort bills by subject** |
 | `build_areas.py` | Builds `bill_areas.csv` from the topics and the feed. Rerun it when `rules.py` changes, or to pick up new bills |
 | `rules.py` | The tagging rules, readable and runnable |
-| `cpuf_issues.csv` | The housing and transportation issues CPUF follows, with the same ids and names as on the [Pennsylvania site](https://github.com/phila-urban-future/pa-legislature-data/blob/main/taxonomy/cap/issues.csv) |
+| `cpuf_issues.csv` | The housing and transportation issues CPUF follows, with the same ids and names as on the [Pennsylvania site](https://github.com/phila-urban-future/pa-legislature/blob/main/taxonomy/issues/issues.csv) |
 | `cpuf_issue_map.csv` | Which topics count toward which CPUF issue, and the kinds of act left out (routine Land Bank approvals, street namings) |
 | `committees.csv` | One row per Council committee (and the Council, Mayor and Council President as bodies): a stable `committee_id`, its current name, kind, former names, and the pattern that finds it in a Legistar body name |
 | `committee_names.csv` | Every body name in the published data and the committee ids it covers. A joint hearing covers two or three. Rebuilt by `python pipeline/ids.py`; CI fails on a name with no id |

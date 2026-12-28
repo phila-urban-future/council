@@ -4,7 +4,7 @@ sites, so one issue can be followed in both places (and alerts can cover both).
     python taxonomy/build_cpuf_issues.py
 
 Reads
-    taxonomy/cpuf_issues.csv       the issues (same ids and names as pa-legislature-data's taxonomy/cap/issues.csv)
+    taxonomy/cpuf_issues.csv       the issues (same ids and names as pa-legislature's taxonomy/issues/issues.csv)
     taxonomy/cpuf_issue_map.csv    which Council topics count toward which issue, and kinds of act left out
     taxonomy/bill_topics.csv       each bill's topics
     data/processed/legislation.csv every bill; one bill_topics.csv doesn't have yet is tagged here with rules.py
