@@ -30,24 +30,24 @@ seq = 1
 tally = "15:1"
 
 [[actions]]
-action = "READ"
-body = "CITY COUNCIL"
-date = "2022-02-24"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24414650&GUID=777D0B7E-C082-437F-9281-EBB9B89781A7"
-seq = 2
-
-[[actions]]
 action = "AMENDED"
 body = "CITY COUNCIL"
 date = "2022-02-24"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24524038&GUID=5C8D92A0-40DB-40D8-B3B0-82F0AB30215F"
-seq = 3
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
 body = "CITY COUNCIL"
 date = "2022-02-24"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24524039&GUID=B95D60FF-09F9-467B-8BBB-F0584B575DDA"
+seq = 3
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24414650&GUID=777D0B7E-C082-437F-9281-EBB9B89781A7"
 seq = 4
 
 [[actions]]

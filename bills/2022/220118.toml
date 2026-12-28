@@ -51,24 +51,24 @@ history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947504&GUID=30
 seq = 4
 
 [[actions]]
-action = "HEARING NOTICES SENT"
-body = "Committee on Streets and Services"
-date = "2022-12-07"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26840100&GUID=3317B7AE-9AC3-4119-8AE8-844902CCAE45"
-seq = 5
-
-[[actions]]
 action = "HEARING HELD"
 body = "Committee on Streets and Services"
 date = "2022-12-07"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26941871&GUID=06E65EED-47A5-47A0-AA64-2D3B693EE418"
-seq = 6
+seq = 5
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2022-12-07"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26941872&GUID=3B9A3ACC-6FFF-43AC-9C2C-0F5E531B7730"
+seq = 6
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2022-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26840100&GUID=3317B7AE-9AC3-4119-8AE8-844902CCAE45"
 seq = 7
 
 [[actions]]
