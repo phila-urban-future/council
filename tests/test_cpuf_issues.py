@@ -46,6 +46,19 @@ class CpufIssues(unittest.TestCase):
         new = len(set(self.built) - {r["file_number"] for r in self.committed})
         print(f"\n{new} bills added since bill_cpuf_issues.csv was built (the site build tags them)")
 
+    def test_only_tax_abatements_are_property_tax(self):
+        def topics(title, terms=""):
+            return B.topics_from_rules({"title": title, "index_terms": terms})
+        tax = "Real estate tax, assessment & abatement"
+        for title in ("hearings on city sponsored property tax abatements", "a ten-year abatement of real property taxes",
+                      "exemptions, abatements or credits in the Keystone Opportunity Zone"):
+            self.assertIn(tax, topics(title), title)
+        for title in ("the regulation and abatement of encroaching trees", "asbestos cleanup and abatement practices",
+                      "the Opioid Misuse and Addiction Abatement Trust", "Emergency Nuisance Abatement Program"):
+            self.assertNotIn(tax, topics(title), title)
+        self.assertNotIn(tax, topics("", "NUISANCE ABATEMENT"))
+        self.assertIn(tax, topics("", "TAX ABATEMENT"))
+
     def test_routine_kinds_get_no_issue(self):
         kind = {r["file_number"]: r["work_kind"] for r in self.leg}
         bad = [fn for fn in self.built if kind[fn] in B.SKIP_KINDS]

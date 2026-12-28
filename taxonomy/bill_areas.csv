@@ -2522,7 +2522,7 @@ file_number,area_id,area_basis
 210716,ceremonial,honorary_title
 210717,health_human,topics
 210718,ceremonial,honorary_title
-210719,tax_budget,topics
+210719,education,topics
 210720,ceremonial,work_kind
 210721,ceremonial,work_kind
 210722,ceremonial,work_kind
@@ -5445,7 +5445,7 @@ file_number,area_id,area_basis
 240581,ceremonial,honorary_title
 240582,safety_justice,topics
 240583,housing_land,topics
-240584,tax_budget,topics
+240584,health_human,topics
 240585,govt_ethics,topics
 240586,housing_land,topics
 240587,ceremonial,work_kind
@@ -5467,7 +5467,7 @@ file_number,area_id,area_basis
 240603,housing_land,topics
 240604,housing_land,topics
 240605,ceremonial,work_kind
-240606,tax_budget,topics
+240606,health_human,topics
 240607,other,none
 240608,housing_land,topics
 240609,housing_land,topics
@@ -8946,7 +8946,7 @@ file_number,area_id,area_basis
 000768,other,none
 000769,transport,topics
 000770,transport,topics
-000771-A,tax_budget,topics
+000771-A,transport,topics
 000772,transport,topics
 000773,env_energy,topics
 000774,other,none
@@ -9081,7 +9081,7 @@ file_number,area_id,area_basis
 010086,housing_land,topics
 010087,parks_arts,topics
 010088,housing_land,topics
-010089,tax_budget,topics
+010089,safety_justice,topics
 010090,tax_budget,topics
 010091,transport,topics
 010092,tax_budget,topics
@@ -19296,7 +19296,7 @@ file_number,area_id,area_basis
 110531,tax_budget,topics
 110532,tax_budget,topics
 110533,housing_land,topics
-110534,tax_budget,topics
+110534,safety_justice,topics
 110535,housing_land,topics
 110536,health_human,topics
 110537,other,none
