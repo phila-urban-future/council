@@ -41,7 +41,7 @@ def fetch(url: str) -> dict:
     for a in range(3):
         try:
             polite.throttle()
-            body = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
+            body = polite.checked(urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore"), url)
             break
         except Exception:
             if a == 2:
@@ -102,7 +102,7 @@ def main(only_divided=False):
     print(f"{len(jobs)} recorded votes, {len(todo)} to fetch", flush=True)
 
     fh = polite.open_for_append(OUT)
-    n, skipped = [0], []
+    n, skipped, errors = [0], [], [0]
 
     def work(job):
         i, h = job
@@ -119,16 +119,17 @@ def main(only_divided=False):
             fh.write(json.dumps(rec) + "\n")
             fh.flush()
             n[0] += 1
+            errors[0] += bool(rec.get("error"))
             if n[0] % 50 == 0:
                 print(f"  {n[0]}/{len(todo)}", flush=True)
 
     with ThreadPoolExecutor(max_workers=8) as ex:
         list(ex.map(work, todo))
     fh.close()
-    print("done", n[0], flush=True)
+    print(f"done {n[0]}, {errors[0]} failed", flush=True)
     if skipped:
         print(f"stopped at the deadline: {len(skipped)} roll call(s) left for the next run", flush=True)
-    polite.write_status("rollcalls", {"to_fetch": len(todo), "fetched": n[0], "remaining": len(skipped),
+    polite.write_status("rollcalls", {"to_fetch": len(todo), "fetched": n[0], "errors": errors[0], "remaining": len(skipped),
                                       "remaining_priority": len(skipped)})
     return polite.PARTIAL_EXIT if skipped else 0
 

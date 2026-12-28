@@ -141,7 +141,7 @@ def discover(since: str | None, until: str | None) -> int:
     with polite.open_for_append(DETAILS) as details:
         for m in todo:
             try:
-                page = polite.get(m["detail_url"]).decode("utf-8", "ignore")
+                page = polite.checked(polite.get(m["detail_url"]).decode("utf-8", "ignore"), m["detail_url"])
             except Exception as e:
                 print(f"  {m['meeting_date']} session {m['meeting_id']}: could not load ({e!r})", flush=True)
                 failed.append(m["meeting_id"])
@@ -154,6 +154,7 @@ def discover(since: str | None, until: str | None) -> int:
                 # The agenda had items but the page showed none: the page changed shape, or did not load.
                 print(f"  ::warning::session {m['meeting_id']} lists no items, but its agenda has "
                       f"{len(m['items'])}", flush=True)
+                failed.append(m["meeting_id"])
             for fn, url in new:
                 try:
                     body = polite.get(url).decode("utf-8", "ignore")
