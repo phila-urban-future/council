@@ -38,6 +38,10 @@ export function unpostedSessions(through = "", today = new Date().toISOString().
   }
   return [...posted].filter(([, done]) => !done).map(([d]) => d).sort();
 }
+/** Bills passed at a session, and how many of those nobody voted no on, counted by hand from the captions on Council's
+    meeting video. Shown only while the Clerk hasn't posted that session.
+    2026-12-10: youtube.com/watch?v=AmkxXXxQnPY. 23 bills on the consent agenda and 15 on their own; 260965 passed 16-1. */
+export const VIDEO_COUNTS: Record<string, { passed: number; clean: number }> = { "2026-12-10": { passed: 38, clean: 37 } };
 /** Ceremonial items as a share of everything filed, over the same number of years in each term back to `since`. */
 export function ceremonialShare(since: number) {
   const span = last - FROM, out: { label: string; share: number }[] = [];
