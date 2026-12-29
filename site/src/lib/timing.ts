@@ -81,3 +81,13 @@ export function nextStep(o: {
   if (/SUSPENSION CALENDAR/i.test(o.status ?? "")) return { kind: "off_suspension", date };
   return { kind: o.stage === "reported" ? "first_reading" : "final_vote", date };
 }
+
+const PAST_HEARING = ["reported", "first_reading", "final_passage_calendar", "passed"];
+/** The date of an item's last recessed meeting, when that is all its hearing record shows; "" otherwise.
+ *  pipeline/stages.py files a recessed meeting under hearing_held. Legistar's word doesn't say whether anyone testified.
+ *  hearings: each hearing_held step as [date, Legistar's action]. */
+export function recessedOnly(hearings: [string, string][], reached: string[], heardElsewhere = false): string {
+  if (heardElsewhere || !hearings.length || reached.some((s) => PAST_HEARING.includes(s))) return "";
+  if (!hearings.every(([, action]) => /^\s*RECESSED\b/i.test(action))) return "";
+  return hearings.map(([d]) => d).sort().pop()!;
+}

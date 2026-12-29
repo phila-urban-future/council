@@ -2,8 +2,8 @@
 // Where a bill is in Council's process: one step per stage a bill normally meets,
 // marked done (with the date), skipped, current, or not reached. Reads
 // data/processed/bill_stages.csv; the rules are in pipeline/stages.py.
-import { type Bill, committeeName, fmtDate, getStore, offLabel, stageDatesOf, stageOf } from "../lib/data";
-import { phillyToday } from "../lib/timing";
+import { type Bill, committeeName, fmtDate, getStore, hearingsOf, heardInTranscript, offLabel, stageDatesOf, stageOf } from "../lib/data";
+import { phillyToday, recessedOnly } from "../lib/timing";
 
 /** next: say what agenda is coming up. The bill page turns it off when its Timing section already does. */
 interface Props { bill: Bill; next?: boolean }
@@ -46,6 +46,9 @@ const ENDED: Record<string, string> = {
 const ended = st && ENDED[st.stage] && !(st.stage === "vetoed" && st.reached.includes("veto_overridden")) ? st.stage : "";
 const done = (st?.stage === "enacted" || st?.stage === "adopted");
 
+// An unfinished item whose only hearing record is a recessed meeting: the Hearing step says so, not that it was heard.
+const recessed = st && !ended && !done ? recessedOnly(hearingsOf(bill.file_number), st.reached, heardInTranscript(bill.file_number)) : "";
+
 // The step holding the current stage. "with_mayor" sits on the Mayor step;
 // hearing_noticed on Hearing.
 const CURRENT_ALIAS: Record<string, string> = { with_mayor: "signed", hearing_noticed: "hearing_held" };
@@ -65,8 +68,9 @@ const rows = steps.map((s, i) => {
   const hit = s.stages.filter((x) => st?.reached.includes(x) || (s.key === "law" && done) || (s.key === "adopted" && done));
   if (implied && !hit.length) hit.push("passed");
   const date = hit.map((x) => dates.get(x)).filter(Boolean).sort()[0] ?? (s.key === "law" || s.key === "adopted" ? (done ? st!.stage_date : "") : "");
-  let state: "done" | "current" | "skipped" | "ahead" | "unknown" | "unreached";
-  if (i === curIdx && !ended && !done) state = "current";
+  let state: "done" | "current" | "skipped" | "ahead" | "unknown" | "unreached" | "recessed";
+  if (s.key === "hearing" && recessed) state = "recessed";
+  else if (i === curIdx && !ended && !done) state = "current";
   else if (hit.length) state = "done";
   else if (s.stages.some((x) => st?.skipped.includes(x))) state = "skipped";
   else if (i < Math.max(lastReached, curIdx)) state = "unknown";
@@ -74,12 +78,12 @@ const rows = steps.map((s, i) => {
   let note = "";
   if (s.key === "mayor") note = s.stages.filter((x) => st?.reached.includes(x)).map((x) => MAYOR_WORD[x]).join(", then ");
   if (state === "current" && STAGE_NOTE[st!.stage]) note = STAGE_NOTE[st!.stage];
-  if ((s.key === "referred" || s.key === "hearing") && st?.committee_ids.length && (state === "done" || state === "current"))
+  if ((s.key === "referred" || s.key === "hearing") && st?.committee_ids.length && (state === "done" || state === "current" || state === "recessed"))
     note = note || st.committee_ids.map(committeeName).join(" + ");
-  const shown = state === "current" && st!.stage_date ? st!.stage_date : date;
+  const shown = state === "recessed" ? recessed : state === "current" && st!.stage_date ? st!.stage_date : date;
   return { ...s, state, date: shown, note };
 });
-const STATE_WORD = { done: "Done", current: "Now", skipped: "Skipped", ahead: "Not yet", unknown: "Not recorded", unreached: "Not reached" };
+const STATE_WORD = { done: "Done", current: "Now", skipped: "Skipped", ahead: "Not yet", unknown: "Not recorded", unreached: "Not reached", recessed: "Meeting recessed" };
 
 const today = phillyToday();
 const agenda = st?.on_agenda_date ? getStore().meetings.find((m) => String(m.meeting_id) === st.on_agenda_meeting_id) : undefined;
@@ -90,13 +94,13 @@ const agendaBody = agenda ? (agenda.body === "CITY COUNCIL" ? "the Council sessi
     <h2 id="tracker-h">Where it is in the process</h2>
     {ended && <p class="tracker__end"><span class="chip tone-dead">{ENDED[ended]}</span> {st!.stage_date && ended !== "lapsed" && <span class="muted small">{fmtDate(st!.stage_date)}</span>}</p>}
     {next && agenda && !offLabel(agenda.status) && st!.on_agenda_date >= today && <p class="tracker__next">Next: on the agenda for {agendaBody} on <b>{fmtDate(st!.on_agenda_date)}</b>{agenda.agenda_url && <> · <a href={agenda.agenda_url}>agenda</a></>}</p>}
-    {agenda && !offLabel(agenda.status) && st!.on_agenda_date < today && !ended && !done && <p class="tracker__next muted">On the agenda for {agendaBody} on {fmtDate(st!.on_agenda_date)}. Legistar hasn&rsquo;t posted what happened yet.</p>}
+    {agenda && !offLabel(agenda.status) && st!.on_agenda_date < today && st!.on_agenda_date !== recessed && !ended && !done && <p class="tracker__next muted">On the agenda for {agendaBody} on {fmtDate(st!.on_agenda_date)}. Legistar hasn&rsquo;t posted what happened yet.</p>}
     <ol class="steps">
       {rows.map((r) => (
-        <li class={`step step--${r.state}`} aria-current={r.state === "current" ? "step" : undefined}>
-          <span class="step__dot" aria-hidden="true">{r.state === "done" ? "✓" : r.state === "skipped" ? "–" : r.state === "current" ? "●" : ""}</span>
+        <li class={`step step--${r.state}`} aria-current={r.state === "current" || r.state === "recessed" ? "step" : undefined}>
+          <span class="step__dot" aria-hidden="true">{r.state === "done" ? "✓" : r.state === "skipped" ? "–" : r.state === "current" || r.state === "recessed" ? "●" : ""}</span>
           <span class="step__label">{r.label}</span>
-          <span class="step__meta"><span class="step__state">{STATE_WORD[r.state]}</span>{r.date && (r.state === "done" || r.state === "current") && <> · {fmtDate(r.date)}</>}</span>
+          <span class="step__meta"><span class="step__state">{STATE_WORD[r.state]}</span>{r.date && (r.state === "done" || r.state === "current" || r.state === "recessed") && <> · {fmtDate(r.date)}</>}</span>
           {r.note && <span class="step__note">{r.note}</span>}
         </li>
       ))}
@@ -118,9 +122,9 @@ const agendaBody = agenda ? (agenda.body === "CITY COUNCIL" ? "the Council sessi
   .step__meta { color: var(--muted); font-size: 0.78rem; }
   .step__note { font-size: 0.78rem; }
   .step--done .step__dot { background: var(--accent); border-color: var(--accent); }
-  .step--current { border: 2px solid var(--accent); }
-  .step--current .step__dot { border-color: var(--accent); color: var(--accent); }
-  .step--current .step__state { color: var(--accent); font-weight: 700; }
+  .step--current, .step--recessed { border: 2px solid var(--accent); }
+  .step--current .step__dot, .step--recessed .step__dot { border-color: var(--accent); color: var(--accent); }
+  .step--current .step__state, .step--recessed .step__state { color: var(--accent); font-weight: 700; }
   .step--skipped .step__dot { border-style: dashed; color: #6b6468; }
   .step--skipped .step__label, .step--ahead .step__label, .step--unknown .step__label, .step--unreached .step__label { color: var(--muted); font-weight: 500; }
   .step--ahead, .step--unknown, .step--unreached { background: transparent; border-style: dashed; }

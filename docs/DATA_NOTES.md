@@ -151,9 +151,14 @@ committee, and the earliest date for its next step. The date logic is
 - Some bills in committee have no referral date in Legistar. For those the
   page says "time since filing" and counts from the filing date. So does a bill
   with no committee on record.
-- "In committee" is the same test the Stage filter uses. The tracker above it
-  still shows a recessed meeting as a hearing, so a few bills (241064 is one)
-  show a hearing there and "committee hearing" as the next step here.
+- "In committee" is the same test the Stage filter uses.
+- Legistar marks some committee meetings only "RECESSED," which doesn't say
+  whether anyone testified. For an unfinished item with no other hearing on
+  record that has not left committee, the tracker says "Meeting recessed" with
+  the date, and the next step is still a committee hearing (241064, 260697,
+  260970 and 261015 in December 2026). `bill_stages.csv`,
+  `bill_stage_events.csv` and the hearing times still count a recessed meeting
+  as `hearing_held`, in every term, and so do the trackers of items that ended.
 
 **Earliest next step**
 
