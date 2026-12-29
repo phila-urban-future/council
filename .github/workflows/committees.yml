@@ -119,6 +119,9 @@ jobs:
       - name: Parse every transcript
         run: python collect/committee_votes.py parse
 
+      - name: Read Planning staff's testimony on Planning Commission votes
+        run: python collect/commission_testimony.py --txt "$TRANSCRIPTS_DIR/txt"
+
       - name: Floor check
         run: |
           rows=$(( $(wc -l < data/processed/committee_hearings.csv) - 1 ))
@@ -132,7 +135,8 @@ jobs:
         run: |
           scripts/publish.sh committee "Committee transcripts refresh $(date -u +%Y-%m-%d)" \
             data/processed/committee_hearings.csv data/processed/committee_votes.csv \
-            data/committee_transcripts_manifest.csv data/committee_transcripts_first_seen.csv
+            data/committee_transcripts_manifest.csv data/committee_transcripts_first_seen.csv \
+            data/planning_commission_testimony.csv
 
       - name: Archive the transcript text, if any arrived
         if: env.DRY_RUN != '1'

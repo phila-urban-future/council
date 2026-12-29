@@ -134,6 +134,86 @@ posted earlier, because checks are less frequent overnight and on weekends. Use
 it as an upper bound when checking notice periods.
 Items stay on a record even if a later version of the agenda drops them.
 
+## Bill timing
+
+Bill pages show how long an unfinished bill from this Council term has been in
+committee, and the earliest date for its next step. The date logic is
+`site/src/lib/timing.ts`, tested in `site/tests/`.
+
+**Time in committee**
+
+- The count starts on the date Legistar shows the bill sent to committee.
+- A bill sent more than once counts from the first time it was sent after it
+  last left committee. If Council sends a bill back from the floor, the count
+  starts over, and the page also gives the first date: Bill 250648 was sent on
+  June 12, 2025, reached the floor in October, and was sent back on November 20,
+  2025. If a bill only moved between committees, the count does not start over.
+- Some bills in committee have no referral date in Legistar. For those the
+  page says "time since filing" and counts from the filing date. So does a bill
+  with no committee on record.
+- "In committee" is the same test the Stage filter uses. The tracker above it
+  still shows a recessed meeting as a hearing, so a few bills (241064 is one)
+  show a hearing there and "committee hearing" as the next step here.
+
+**Earliest next step**
+
+The rules are Council's for the 2024-2027 term, Resolution 240001:
+
+| Next step | Rule | Shown as |
+|---|---|---|
+| Hearing | IV.2: advertised at least 5 days ahead, 15 for zoning bills; at the principal sponsor's request, approved in writing by the committee's chair and the Council President | today plus 5 or 15 days |
+| Committee vote, once a bill has been heard | IV.2: advertised at least 3 days ahead (can share the hearing's notice) | today plus 3 days |
+| First reading | VII.1: the Council meeting after the one the bill is reported at | next posted session after it was reported |
+| Final vote | VII.1: read on two separate days; VII.4: an amended bill goes on the next meeting's calendar; IV.2: advertised at least 5 days ahead | next posted session after the last step |
+
+- **These are not predictions or deadlines.** We don't have the dates notices
+  are advertised, so the honest form is "if notice ran today." Council can
+  suspend any rule by a majority of all members (XIV.1), and often does.
+- The rules don't define "zoning bill." We count changes to the zoning map and
+  bills that touch Title 14 of the Code (the Zoning Code).
+- "Today" is Philadelphia's date on the day the page is read. The site is built
+  daily, and a script on the page works the dates out again, so they don't go
+  stale. With scripts off, the text names the day it was built.
+- If a bill is on the agenda of a meeting still to come, its real date is shown
+  instead. Canceled and postponed meetings don't count.
+- Council sessions come only from Legistar's calendar. When none is posted, the
+  page says so and gives no date.
+- The rules don't say how much notice a continued hearing needs.
+- `agenda_first_seen_utc` is not used here. It is when we saw an agenda, not
+  when notice was given, so it can't show whether the rules were followed.
+- Not shown: anything the Home Rule Charter sets, including how long the Mayor
+  has to act.
+
+## Planning Commission
+
+`data/processed/planning_commission.csv` has the City Planning Commission's
+decisions on Council bills since January 2024, one row per decision, including
+votes to take 45 more days. It joins two sources, and every row links to them:
+
+- **The Mayor's letters.** The Mayor sends Council the Commission's
+  recommendations, and Legistar files each letter as a communication. They give
+  the decision, not the date the Commission met.
+- **Planning staff's testimony** in Council committees, read from the
+  transcripts. It gives the decision and the meeting date.
+
+What to know before using it:
+
+- **It is incomplete.** Of 294 decisions, 83 have a confirmed meeting date. A
+  bill with no row may still have been reviewed.
+- **Long letters are cut off.** Legistar's title field stops at 600 characters,
+  so bills late in eight letters from June 2024 to June 2026 are missing
+  unless staff testified on them. The full letters are attached in Legistar; we
+  have not read them. Since October 2026 the agendas have the full text.
+- **A bill listed with no note counts as approved.** The letters mark only the
+  other outcomes. Staff's testimony covers 47 of those listings, and all 47 were
+  approvals.
+- **`expected_date` is not a hearing date.** Staff sometimes testify before the
+  Commission meets. It is the meeting they said to expect.
+- `extended` means the Commission voted to take 45 more days. We don't show when
+  that time runs out, because the sources don't say which day it is counted from.
+- The Commission's own minutes are the better source for meeting dates and
+  member votes. They are PDFs on the City's site and are not read here.
+
 ## Not included (yet)
 
 - Subject areas are in [`taxonomy/`](../taxonomy), not in the records. They are version 1 and rule-based, and we will keep refining them.

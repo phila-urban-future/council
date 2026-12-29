@@ -2,6 +2,7 @@
 // Members and committees are listed once and referred to by position to keep the file small.
 import type { APIRoute } from "astro";
 import { areaOf, areas, getStore, sortName } from "../../lib/data";
+import { CLOCK_CODE, clockOf } from "../../lib/clock";
 import { placeOf } from "../../lib/stats";
 
 export const GET: APIRoute = () => {
@@ -12,6 +13,7 @@ export const GET: APIRoute = () => {
   const committeeIx = new Map(committees.map((c, i) => [c, i]));
   const rows = bills.map((b) => {
     const t = b.title ?? "";
+    const place = placeOf(b), clock = clockOf(b, place);
     return [
       b.file_number, b.file_created ?? `${b.year}-01-01`, b.type, b.work_kind, b.outcome ?? "", b.status ?? "",
       t.length > 220 ? t.slice(0, 219) + "…" : t,
@@ -20,11 +22,13 @@ export const GET: APIRoute = () => {
       areaOf(b) ?? "",
       (b.index_terms ?? []).join("|"),
       b.roll_calls?.length ?? 0,
-      placeOf(b),
+      place,
+      // When its time in committee is counted from, and how (CLOCK_CODE); blank once it is out.
+      clock?.since ?? "", clock ? CLOCK_CODE[clock.kind] : "",
     ];
   });
   return new Response(JSON.stringify({
-    fields: ["fn", "filed", "type", "kind", "outcome", "status", "title", "sp", "committee", "area", "terms", "rc", "stage"],
+    fields: ["fn", "filed", "type", "kind", "outcome", "status", "title", "sp", "committee", "area", "terms", "rc", "stage", "since", "clock"],
     members: people.map((m) => [m.member_id, m.full_name]),
     committees,
     areas: areas().areas.map((a) => [a.id, a.name]),

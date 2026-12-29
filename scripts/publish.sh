@@ -28,9 +28,9 @@ msg=${2:?commit message}
 shift 2
 [ "$#" -gt 0 ] || { echo "publish.sh: no paths to publish" >&2; exit 2; }
 
-# A record run publishes all of data/processed, so the committee run's two files are foreign to it too: without
+# A record run publishes all of data/processed, so the committee run's files are foreign to it too: without
 # them here, a harvest that started before a committee refresh would publish its stale copies over it.
-committee_files=(data/processed/committee_hearings.csv data/processed/committee_votes.csv)
+committee_files=(data/processed/committee_hearings.csv data/processed/committee_votes.csv data/planning_commission_testimony.csv)
 case "$kind" in
   watch)     foreign=(data/processed/actions.csv) ;;
   record)    foreign=(data/watch_log.csv data/processed/meetings.csv data/processed/agenda_items.csv "${committee_files[@]}") ;;
@@ -54,7 +54,7 @@ for attempt in 1 2 3 4 5; do
     while IFS= read -r f; do foreign+=("$f"); done \
       < <(git ls-tree -r --name-only origin/main -- data export | grep -vxF -f <(printf '%s\n' "$@"))
   fi
-  for f in "${foreign[@]}" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv data/processed/meeting_index.csv data/processed/bill_durations.csv data/processed/bill_duration_summary.csv; do
+  for f in "${foreign[@]}" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv data/processed/meeting_index.csv data/processed/bill_durations.csv data/processed/bill_duration_summary.csv data/processed/planning_commission.csv; do
     if git cat-file -e "origin/main:$f" 2>/dev/null; then
       git checkout origin/main -- "$f"
     fi
@@ -63,7 +63,8 @@ for attempt in 1 2 3 4 5; do
   "${PYTHON:-python}" pipeline/stages.py
   "${PYTHON:-python}" pipeline/meetings.py
   "${PYTHON:-python}" pipeline/durations.py
-  git add -- "$@" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv data/processed/meeting_index.csv data/processed/bill_durations.csv data/processed/bill_duration_summary.csv
+  "${PYTHON:-python}" pipeline/planning_commission.py
+  git add -- "$@" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv data/processed/meeting_index.csv data/processed/bill_durations.csv data/processed/bill_duration_summary.csv data/processed/planning_commission.csv
   if git diff --cached --quiet; then
     echo "No changes."
     exit 0

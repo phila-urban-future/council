@@ -1,0 +1,98 @@
+---
+// Two boxes on an unfinished bill's page: how long it has been in committee, and its next step with the earliest date
+// Council's rules allow. The page is built once a day, so the script below works the dates out again for the day it is
+// read. Dates: lib/timing.ts. Rules and limits: docs/DATA_NOTES.md, "Bill timing".
+import { fmtDate, offLabel } from "../lib/data";
+import type { BillTiming } from "../lib/clock";
+import { dayCount, daysBetween, longDate, phillyToday } from "../lib/timing";
+
+interface Props { timing: BillTiming; type: string }
+const { timing: t, type } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const today = phillyToday();
+const word = type === "Bill" ? "bill" : "resolution";
+const { clock, next, agenda, calledOff } = t;
+const bodyOf = (b: string) => (b === "CITY COUNCIL" ? "Council session" : b);
+const floor = next && (next.kind === "first_reading" || next.kind === "final_vote" || next.kind === "off_suspension") ? next : null;
+const notice = next && (next.kind === "hearing" || next.kind === "vote") ? next : null;
+const FLOOR_STEP = { first_reading: "First reading", final_vote: "Final vote", off_suspension: "A move off the suspension calendar" };
+---
+<section class="timing" aria-labelledby="timing-h">
+  <h2 id="timing-h">Timing</h2>
+  <div class="timing__grid">
+    {clock && (
+      <div class="timing__box">
+        <div class="timing__l">{clock.kind === "sent" ? "Time in committee" : "Time since filing"}</div>
+        <div class="timing__v" data-since={clock.since}>{dayCount(daysBetween(clock.since, today))}</div>
+        <p>
+          {clock.kind === "sent" && !clock.firstSent && <>Sent to committee {fmtDate(clock.since)}.</>}
+          {clock.firstSent && <>Counted from {fmtDate(clock.since)}, when Council sent it back to committee. It was first sent {fmtDate(clock.firstSent)}.</>}
+          {clock.kind === "filed" && <>It is in committee, but Legistar doesn&rsquo;t show the date it was sent there. Filed {fmtDate(clock.since)}.</>}
+          {clock.kind === "unsent" && <>Filed {fmtDate(clock.since)}. Legistar shows no committee for it yet.</>}
+        </p>
+      </div>
+    )}
+    {next && (
+      <div class="timing__box">
+        <div class="timing__l">Next step</div>
+        {agenda && <>
+          <div data-until={agenda.meeting_date}>
+            <div class="timing__v">{longDate(agenda.meeting_date)}</div>
+            <p>On the posted agenda: {bodyOf(agenda.body)}{agenda.meeting_time && <>, {agenda.meeting_time}</>}{agenda.location && <>, {agenda.location}</>}.
+              {agenda.agenda_url && <> <a href={agenda.agenda_url}>Read the agenda</a>.</>} A bill on an agenda can still be held.</p>
+          </div>
+          <p data-after={agenda.meeting_date} hidden>It was on the agenda for {fmtDate(agenda.meeting_date)}. This page hasn&rsquo;t been updated since.</p>
+        </>}
+        {notice && <>
+          <div class="timing__v">{notice.kind === "hearing" ? "Committee hearing" : "Committee vote"}, <span class="nw">no earlier than</span> <span class="nw" data-notice={notice.days}>{longDate(notice.earliest)}</span></div>
+          <p>That is if notice ran today, <span data-today>{longDate(today)}</span>.
+            {notice.kind === "hearing"
+              ? <>Council&rsquo;s rules call for {t.zoning ? "a zoning bill\u2019s" : "a bill\u2019s"} hearing to be advertised at least {notice.days} days ahead. The sponsor has to ask for it, and the committee&rsquo;s chair and the Council President have to approve in writing.</>
+              : <>It has had a hearing. Council&rsquo;s rules call for the meeting where the committee votes to be advertised at least {notice.days} days ahead.</>}
+            {t.recessed && <> Its last committee meeting was recessed, and the rules don&rsquo;t say how much notice a continued one needs.</>}
+            {" "}No meeting for it is on an agenda we have seen.</p>
+        </>}
+        {next.kind === "send" && <>
+          <div class="timing__v">Being sent to a committee</div>
+          <p>The Council President does this. A hearing can&rsquo;t be scheduled until then, so there is no earliest date.</p>
+        </>}
+        {floor && <>
+          <div class="timing__v">{FLOOR_STEP[floor.kind]}{floor.date
+            ? <span data-until={floor.date}>, <span class="nw">no earlier than</span> <span class="nw">{longDate(floor.date)}</span></span>
+            : <>, at a later Council session</>}</div>
+          <p>
+            {floor.kind === "first_reading" && <>The rules put a bill&rsquo;s first reading at the session after the one where the committee reports it, and its final vote at a later session. Council often suspends the rule to do the first reading right away.</>}
+            {floor.kind === "final_vote" && <>A bill has to be read on two separate days, and it comes up for a final vote only when a member calls it up. Reported bills are advertised at least 5 days before that vote.</>}
+            {floor.kind === "off_suspension" && <>Council would first have to vote to move it to the final passage calendar for the following session.</>}
+            {floor.date ? <> That is the next Council session posted.</> : <> No later session is posted yet.</>}
+          </p>
+        </>}
+        {calledOff && <p data-until={calledOff.meeting_date}>The {fmtDate(calledOff.meeting_date)} meeting it was listed for is off: {offLabel(calledOff.status).toLowerCase()}.</p>}
+      </div>
+    )}
+  </div>
+  {next && next.kind !== "agenda" && next.kind !== "send" && <p class="how">Earliest dates are under Council&rsquo;s normal rules (<a href={`${base}/bills/240001/`}>Resolution 240001</a>), not a prediction. A majority of members can suspend any rule, and a {word} can wait as long as Council likes.</p>}
+</section>
+<script>
+  import { addDays, dayCount, daysBetween, longDate, phillyToday } from "../lib/timing";
+  const today = phillyToday();
+  const each = (sel: string, f: (el: HTMLElement) => void) => document.querySelectorAll<HTMLElement>(`.timing ${sel}`).forEach(f);
+  each("[data-since]", (el) => { el.textContent = dayCount(daysBetween(el.dataset.since!, today)); });
+  each("[data-notice]", (el) => { el.textContent = longDate(addDays(today, Number(el.dataset.notice))); });
+  each("[data-today]", (el) => { el.textContent = longDate(today); });
+  each("[data-until]", (el) => { el.hidden = el.dataset.until! < today; });
+  each("[data-after]", (el) => { el.hidden = el.dataset.after! >= today; });
+</script>
+<style>
+  .timing { margin: 20px 0; }
+  .timing__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px; }
+  .timing__box { border: 1px solid var(--line); border-radius: 8px; background: var(--card); padding: 12px 16px; }
+  .timing__box:only-child { grid-column: 1 / -1; }
+  .timing__l { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .timing__v { font-size: 1.2rem; font-weight: 700; line-height: 1.3; margin: 2px 0 4px; }
+  .timing p { margin: 0; font-size: 0.9rem; }
+  .timing p + p { margin-top: 6px; }
+  .timing .how { margin-top: 10px; color: var(--muted); }
+  .nw { white-space: nowrap; }
+  @media (max-width: 640px) { .timing__grid { grid-template-columns: minmax(0, 1fr); } }
+</style>

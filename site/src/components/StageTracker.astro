@@ -2,10 +2,12 @@
 // Where a bill is in Council's process: one step per stage a bill normally meets,
 // marked done (with the date), skipped, current, or not reached. Reads
 // data/processed/bill_stages.csv; the rules are in pipeline/stages.py.
-import { type Bill, committeeName, fmtDate, getStore, stageDatesOf, stageOf } from "../lib/data";
+import { type Bill, committeeName, fmtDate, getStore, offLabel, stageDatesOf, stageOf } from "../lib/data";
+import { phillyToday } from "../lib/timing";
 
-interface Props { bill: Bill }
-const { bill } = Astro.props;
+/** next: say what agenda is coming up. The bill page turns it off when its Timing section already does. */
+interface Props { bill: Bill; next?: boolean }
+const { bill, next = true } = Astro.props;
 const st = stageOf(bill.file_number);
 const isBill = bill.type === "Bill";
 const isRes = /Resolution/.test(bill.type);
@@ -79,7 +81,7 @@ const rows = steps.map((s, i) => {
 });
 const STATE_WORD = { done: "Done", current: "Now", skipped: "Skipped", ahead: "Not yet", unknown: "Not recorded", unreached: "Not reached" };
 
-const today = new Date().toISOString().slice(0, 10);
+const today = phillyToday();
 const agenda = st?.on_agenda_date ? getStore().meetings.find((m) => String(m.meeting_id) === st.on_agenda_meeting_id) : undefined;
 const agendaBody = agenda ? (agenda.body === "CITY COUNCIL" ? "the Council session" : agenda.body) : "";
 ---
@@ -87,8 +89,8 @@ const agendaBody = agenda ? (agenda.body === "CITY COUNCIL" ? "the Council sessi
   <section class="tracker" aria-labelledby="tracker-h">
     <h2 id="tracker-h">Where it is in the process</h2>
     {ended && <p class="tracker__end"><span class="chip tone-dead">{ENDED[ended]}</span> {st!.stage_date && ended !== "lapsed" && <span class="muted small">{fmtDate(st!.stage_date)}</span>}</p>}
-    {agenda && st!.on_agenda_date >= today && <p class="tracker__next">Next: on the agenda for {agendaBody} on <b>{fmtDate(st!.on_agenda_date)}</b>{agenda.agenda_url && <> · <a href={agenda.agenda_url}>agenda</a></>}</p>}
-    {agenda && st!.on_agenda_date < today && !ended && !done && <p class="tracker__next muted">On the agenda for {agendaBody} on {fmtDate(st!.on_agenda_date)}. Legistar hasn&rsquo;t posted what happened yet.</p>}
+    {next && agenda && !offLabel(agenda.status) && st!.on_agenda_date >= today && <p class="tracker__next">Next: on the agenda for {agendaBody} on <b>{fmtDate(st!.on_agenda_date)}</b>{agenda.agenda_url && <> · <a href={agenda.agenda_url}>agenda</a></>}</p>}
+    {agenda && !offLabel(agenda.status) && st!.on_agenda_date < today && !ended && !done && <p class="tracker__next muted">On the agenda for {agendaBody} on {fmtDate(st!.on_agenda_date)}. Legistar hasn&rsquo;t posted what happened yet.</p>}
     <ol class="steps">
       {rows.map((r) => (
         <li class={`step step--${r.state}`} aria-current={r.state === "current" ? "step" : undefined}>

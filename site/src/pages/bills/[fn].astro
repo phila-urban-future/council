@@ -2,6 +2,9 @@
 import Layout from "../../layouts/Layout.astro";
 import Chamber from "../../components/Chamber.astro";
 import StageTracker from "../../components/StageTracker.astro";
+import BillTiming from "../../components/BillTiming.astro";
+import PlanningCommission from "../../components/PlanningCommission.astro";
+import { commissionOn, timingOf } from "../../lib/clock";
 import {
   type Bill, EMPTY_VOTE, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
   bodyLabel, committeeName, committeesOf, fmtAcres, meetingOf, outGroup, shortTitle, sortName, statusLabel, typeLabel, zoningRemap, zoningChanges, OVERLAY_KIND,
@@ -24,6 +27,8 @@ const actions = [...(bill.actions ?? [])].sort((a, b) => b.seq - a.seq);
 const rollCalls = [...(bill.roll_calls ?? [])].sort((a, b) => b.date.localeCompare(a.date));
 const agendas = (agendaFor.get(bill.file_number) ?? []).slice().sort((a, b) => b.meeting.meeting_date.localeCompare(a.meeting.meeting_date));
 const area = areaOf(bill);
+const timing = timingOf(bill);
+const pcpc = bill.type === "COMMUNICATION" ? [] : commissionOn(bill.file_number);
 const remap = zoningRemap(bill.file_number);
 const zch = zoningChanges(bill.file_number);
 const STATUS_NOTE: Record<string, string> = {
@@ -64,7 +69,9 @@ const description = [
     <div><div class="status__l">Prime sponsor</div><div class="status__v">{bill.prime_sponsor ? <a href={`${base}/members/${bill.prime_sponsor}/`}>{name(bill.prime_sponsor)}</a> : "None recorded"}</div></div>
   </div>
 
-  <StageTracker bill={bill} />
+  <StageTracker bill={bill} next={!timing} />
+  {timing && <BillTiming timing={timing} type={bill.type} />}
+  {pcpc.length > 0 && <PlanningCommission rows={pcpc} />}
 
   <dl class="facts small">
     <dt>Filed</dt><dd>{fmtDate(bill.file_created)}{bill.year !== Number(bill.file_year) && <span class="muted"> · listed under {bill.year}</span>}</dd>
