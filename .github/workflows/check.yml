@@ -30,6 +30,8 @@ jobs:
         run: python -m unittest discover -s pipeline/tests
       - name: Collection code tests (these import the pipeline, so they run in the same checkout)
         run: python -m unittest discover -s collect/tests
+      - name: Date logic for the site's bill timing
+        run: node --test site/tests/*.test.ts
       - name: Zoning remaps are consistent
         run: python scripts/zoning_remaps.py check
       - name: Plain counting scripts run without numpy

@@ -218,6 +218,21 @@ or committee meeting the step was taken at (see `meeting_index.csv`); it is
 blank for steps not taken at a meeting: hearing notices, withdrawals, filing,
 the Mayor's actions, and the Council President's referrals between sessions.
 
+## `planning_commission.csv` — City Planning Commission decisions on bills
+
+**Key:** `(file_number, letter_file, testimony_key, decision)`. One row per decision, oldest first for each bill,
+since January 2024. Built by `pipeline/planning_commission.py`; see its docstring, and "Planning Commission" in
+[`docs/DATA_NOTES.md`](../../docs/DATA_NOTES.md) for what is missing.
+
+| column | notes |
+|---|---|
+| `file_number` | the bill, without any `-A` |
+| `decision` | `approved`, `approved_with_conditions`, `not_approved`, `extended` (voted to take 45 more days), `held`, or `scheduled` (staff expected the Commission to take it up; no decision found) |
+| `commission_date` | the day the Commission met, from testimony; blank when only a letter records the decision |
+| `expected_date` | the meeting staff said to expect; not confirmed |
+| `letter_file`, `letter_date`, `letter_date_kind`, `letter_note`, `letter_url` | the Mayor's letter: its file number, date (`letter` = the date on it, `filed` = the day Council received it), the City's wording, and link |
+| `testimony_key`, `testimony_date`, `testimony_quote`, `testimony_url` | the transcript (`committee_hearings.csv`), hearing date, staff's sentence, and the City's PDF |
+
 ## `meeting_index.csv` — every session and committee meeting, back to 2000
 
 **Key:** `meeting_key`, `<date>-<body>`: `2026-12-03-council`,

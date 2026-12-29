@@ -533,15 +533,25 @@ export function stageOf(fn: string): BillStage | undefined {
 }
 /** One row of bill_stage_events.csv. */
 export interface StageStep { file_number: string; stage: string; date: string; body: string; detail: string; source: string; meeting_key: string }
+let stepDates: Map<string, [string, string][]> | null = null;
+let hearings: Map<string, [string, string][]> | null = null;
 let stepsByMeeting: Map<string, StageStep[]> | null = null;
 let meetingOfAction: Map<string, string> | null = null;
 function loadSteps() {
   if (stageDates) return;
-  stageDates = new Map(); stepsByMeeting = new Map(); meetingOfAction = new Map();
+  stageDates = new Map(); stepDates = new Map(); hearings = new Map(); stepsByMeeting = new Map(); meetingOfAction = new Map();
   for (const r of readCsv(path.join(DATA_DIR, "data", "processed", "bill_stage_events.csv"))) {
     let m = stageDates.get(r.file_number);
     if (!m) stageDates.set(r.file_number, (m = new Map()));
     if (!m.has(r.stage) || r.date < m.get(r.stage)!) m.set(r.stage, r.date);
+    if (r.stage === "referred" || r.stage === "reported" || r.stage === "first_reading" || r.stage === "final_passage_calendar") {
+      const l = stepDates.get(r.file_number);
+      if (l) l.push([r.stage, r.date]); else stepDates.set(r.file_number, [[r.stage, r.date]]);
+    }
+    if (r.stage === "hearing_held") {
+      const l = hearings.get(r.file_number);
+      if (l) l.push([r.date, r.detail]); else hearings.set(r.file_number, [[r.date, r.detail]]);
+    }
     if (!r.meeting_key) continue;
     const step = r as unknown as StageStep;
     let list = stepsByMeeting.get(r.meeting_key);
@@ -555,6 +565,10 @@ export function stageDatesOf(fn: string): Map<string, string> {
   loadSteps();
   return stageDates!.get(fn) ?? new Map();
 }
+/** Every time a bill was sent to committee, reported out or read on the floor, as [stage, date]: stageDatesOf has only the first. */
+export function stepDatesOf(fn: string): [string, string][] { loadSteps(); return stepDates!.get(fn) ?? []; }
+/** Every hearing step on record, as [date, Legistar's action]. A recessed meeting is one of them. */
+export function hearingsOf(fn: string): [string, string][] { loadSteps(); return hearings!.get(fn) ?? []; }
 /** Every bill step recorded at one meeting. */
 export function stepsAt(key: string): StageStep[] { loadSteps(); return stepsByMeeting!.get(key) ?? []; }
 /** The meeting a bill's action (date, Legistar body) was taken at, if it was taken at one. */

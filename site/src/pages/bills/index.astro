@@ -34,7 +34,7 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
     <div><label for="f-committee">Committee</label><select id="f-committee" name="committee"><option value="">Any committee</option></select></div>
     <div><label for="f-from">Filed from</label><select id="f-from" name="from"><option value="">2000</option>{years.map((y) => <option value={y}>{y}</option>)}</select></div>
     <div><label for="f-to">Filed to</label><select id="f-to" name="to"><option value="">{lastYear}</option>{years.map((y) => <option value={y}>{y}</option>)}</select></div>
-    <div><label for="f-sort">Sort</label><select id="f-sort" name="sort"><option value="">Newest first</option><option value="old">Oldest first</option></select></div>
+    <div><label for="f-sort">Sort</label><select id="f-sort" name="sort"><option value="">Newest first</option><option value="old">Oldest first</option><option value="committee">Longest in committee</option></select></div>
     <div class="checks">
       <label class="chk"><input type="checkbox" name="prime" value="1" /> Prime sponsor only</label>
       <label class="chk"><input type="checkbox" name="rc" value="1" /> Has a roll call</label>
@@ -43,6 +43,7 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
   </form>
 
   <p id="stage-note" class="small muted" aria-live="polite" hidden></p>
+  <p id="sort-note" class="small muted" aria-live="polite" hidden>Items in committee this Council term come first, longest wait at the top, then items not yet sent to one, then everything else. Days count from the date an item was sent to committee, or was last sent back. Where Legistar has no such date they count from the filing date, and say so.</p>
   <p id="sum" class="small">Loading {bills.length.toLocaleString()} items…</p>
   <div class="chart" id="chart"></div>
   <div class="legend">{OUT_GROUPS.map(([, n, c]) => <span><i class="sw" style={`background:${c}`}></i>{n}</span>)}</div>
@@ -67,6 +68,12 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
     const fmt = (n) => n.toLocaleString("en-US");
     const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9-]+/g, " ").trim();
     const sentence = (s) => { if (!s) return ""; const t = s.toLowerCase().replace(/ - /g, ", ").replace(/\bcouncil\b/g, "Council"); return t[0].toUpperCase() + t.slice(1); };
+    // Philadelphia's date, so the count is right whenever the page is read. The arithmetic is lib/timing.ts's.
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    const daysSince = (iso) => Math.round((Date.parse(today) - Date.parse(iso)) / 864e5);
+    const waited = (b) => { const n = daysSince(b.since); return `${fmt(n)} day${n === 1 ? "" : "s"} ${b.clock === "s" ? "in committee" : "since filed"}`; };
+    // In committee, then never sent to one, then the rest.
+    const tier = (b) => b.clock === "s" || b.clock === "f" ? 0 : b.clock === "u" ? 1 : 2;
     let D = null, rows = [], page = 0;
 
     function niceMax(v) { if (v <= 0) return 4; const q = v / 4, p = Math.pow(10, Math.floor(Math.log10(q))); for (const m of [1, 2, 5, 10]) if (m * p >= q) return 4 * m * p; return v; }
@@ -103,13 +110,16 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
         (sp === -1 || (f.prime ? b.sp[0] === sp : b.sp.includes(sp))) &&
         (!f.rc || b.rc > 0) &&
         toks.every((t) => b.hay.includes(" " + t)));
-      r.sort((a, b) => (f.sort === "old" ? 1 : -1) * (a.filed.localeCompare(b.filed) || a.fn.localeCompare(b.fn)));
+      const newest = (a, b) => b.filed.localeCompare(a.filed) || b.fn.localeCompare(a.fn);
+      if (f.sort === "committee") r.sort((a, b) => tier(a) - tier(b) || a.since.localeCompare(b.since) || newest(a, b));
+      else r.sort((a, b) => (f.sort === "old" ? 1 : -1) * (a.filed.localeCompare(b.filed) || a.fn.localeCompare(b.fn)));
       return { r, f };
     }
 
     function render() {
       const { r, f } = filtered();
       const note = document.getElementById("stage-note");
+      document.getElementById("sort-note").hidden = f.sort !== "committee";
       note.hidden = !f.stage;
       note.textContent = !f.stage ? "" : (f.stage === "committee" ? "Everything still short of Council's floor, whether or not a committee has taken it up." : stageNotes[f.stage] ?? "")
         + " Covers unfinished items filed this Council term.";
@@ -127,7 +137,7 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
         return `<tr>
           <td style="white-space:nowrap">${b.filed}</td>
           <td style="white-space:nowrap"><a href="${base}/bills/${b.fn}/"><b>${esc(b.fn)}</b></a><br><span class="muted small">${esc(b.type === "COMMUNICATION" ? "Communication" : b.type)}</span></td>
-          <td class="small"><div class="clamp">${esc(b.title || "(no title in Legistar)")}</div></td>
+          <td class="small"><div class="clamp">${esc(b.title || "(no title in Legistar)")}</div>${b.since && (f.sort === "committee" || f.stage) ? `<b>${waited(b)}</b>` : ""}</td>
           <td class="small">${esc(prime)}${b.sp.length > 1 ? `<br><span class="muted">+${b.sp.length - 1}</span>` : ""}</td>
           <td><span class="chip tone-${tone}">${esc(sentence(b.status) || b.outcome)}</span>${b.rc ? `<br><span class="muted small">${b.rc} roll call${b.rc > 1 ? "s" : ""}</span>` : ""}</td></tr>`;
       }).join("") || `<tr><td colspan="5" class="muted" style="padding:20px">Nothing matches. Try fewer filters.</td></tr>`;
