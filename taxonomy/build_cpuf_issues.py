@@ -11,6 +11,10 @@ Reads
 Writes
     taxonomy/bill_cpuf_issues.csv  file_number, issues, flags, basis (topics | rules)
 
+Two kinds of bill need more than their topic. A resolution calling for hearings is never one of the routine approvals the
+map leaves out. A bill changing how permit parking works (who can get a permit, for how long, at what price) counts as
+roads; one that only draws or moves a district does not, and nor do the other parking bills, which are mostly single curbs.
+
 Bills that only communicate, honor someone, set procedure or appoint people get no issue. A newer subject without its
 own topic (short-term rentals, data centers, artificial intelligence) is a flag read from the title.
 """
@@ -28,6 +32,11 @@ import rules  # noqa: E402
 LEGISLATION = os.path.join(HERE, "..", "data", "processed", "legislation.csv")
 OUT = os.path.join(HERE, "bill_cpuf_issues.csv")
 SKIP_KINDS = {"communication", "ceremonial", "procedural", "appointment"}
+HEARINGS = re.compile(r"\bhold (?:\w+ ){0,2}hearings?\b", re.I)
+PARKING_TOPIC = "Parking regulations & permit districts"
+PERMIT_PARKING = re.compile(r"permit parking|resident(?:ial)? parking permit", re.I)
+DISTRICT_LINES = re.compile(r"boundar|new permit parking district|establishment of district|definition of district", re.I)
+PERMIT_TERMS = re.compile(r"\bfees?\b|requirements", re.I)
 TITLE_FLAGS = {
     "short_term_rentals": r"short[- ]term rental",
     "data_centers": r"data cent(?:er|re)",
@@ -48,6 +57,11 @@ def topics_from_rules(bill: dict) -> list[str]:
     return list(dict.fromkeys(out))[:2]
 
 
+def permit_parking_rules(title: str) -> bool:
+    """True when a bill changes how permit parking works, not just where a district is."""
+    return bool(PERMIT_PARKING.search(title)) and (not DISTRICT_LINES.search(title) or bool(PERMIT_TERMS.search(title)))
+
+
 def load_map() -> dict[str, tuple[list[str], set[str]]]:
     with open(os.path.join(HERE, "cpuf_issue_map.csv"), newline="", encoding="utf-8") as fh:
         return {r["topic"]: (r["issue"].split(";"), set(filter(None, r["skip_kinds"].split(";")))) for r in csv.DictReader(fh)}
@@ -66,8 +80,10 @@ def build(legislation: list[dict], stored: dict[str, list[str]]) -> list[dict]:
         got: list[str] = []
         for t in topics:
             ids, skip = mapping.get(t, ([], set()))
-            if kind not in skip:
+            if kind not in skip or (kind == "other_resolution" and HEARINGS.search(b["title"])):
                 got += ids
+        if PARKING_TOPIC in topics and permit_parking_rules(b["title"]):
+            got.append("roads_highways")
         issues = [i for i in issue_ids if i in got]
         flags = [i for i in got if i not in issue_ids]
         flags += [f for f, rx in TITLE_FLAGS.items() if re.search(rx, b["title"], re.I) and f not in flags]
