@@ -28,6 +28,16 @@ export function billVotes() {
   const ayes = (r: (typeof rcs)[number]) => Object.values(r.votes).filter((v) => v === "Ayes").length;
   return { n: rcs.length, clean: rcs.filter((r) => !noes(r)).length, lost: rcs.filter((r) => noes(r) >= ayes(r)).length, through: rcs.map((r) => r.date).sort().at(-1) };
 }
+/** Council sessions held after `through` whose results the Clerk hasn't posted. Until the minutes are final, Legistar
+    lists a session's items with no action, so a session counts only while every one of its actions is blank. */
+export function unpostedSessions(through = "", today = new Date().toISOString().slice(0, 10)): string[] {
+  const posted = new Map<string, boolean>();
+  for (const b of getStore().bills) for (const a of b.actions ?? []) {
+    if (a.body !== "CITY COUNCIL" || !a.date || a.date <= through || a.date >= today) continue;
+    posted.set(a.date, !!a.action || !!posted.get(a.date));
+  }
+  return [...posted].filter(([, done]) => !done).map(([d]) => d).sort();
+}
 /** Ceremonial items as a share of everything filed, over the same number of years in each term back to `since`. */
 export function ceremonialShare(since: number) {
   const span = last - FROM, out: { label: string; share: number }[] = [];
