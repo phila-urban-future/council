@@ -1,10 +1,12 @@
-// Ported from the Pennsylvania site's src/lib/wrapped-client.ts, with one addition: squares can rise as well as fall.
+// Ported from the Pennsylvania site's src/lib/wrapped-client.ts, with two additions: squares can rise as well as fall,
+// and the opening grid can stand in labeled blocks.
 // Browser side of Wrapped: the scroll-driven picture, and the 1080 x 1350 share cards.
 
 /** One item. `c` is its color at each step (an index into the palette), `drop` the step by which it has fallen away
  *  (0 = never), `g` its group in the last step (-1 = none), `up` makes it leave upward: it passed, it didn't fall. */
-export interface Square { c: number[]; drop: number; g: number; up?: boolean }
-export interface Story { squares: Square[]; palette: string[]; groups: string[]; counts: number[] }
+export interface Square { c: number[]; drop: number; g: number; up?: boolean; b?: number }
+/** `blocks` splits the opening grid: [label, step by which the block has gone]. Squares name theirs in `b` and come in block order. */
+export interface Story { squares: Square[]; palette: string[]; groups: string[]; counts: number[]; blocks?: [string, number][] }
 const clamp = (x: number) => Math.min(1, Math.max(0, x));
 const ease = (x: number) => { x = clamp(x); return x * x * x * (x * (6 * x - 15) + 10); };
 const mix = (a: number, b: number, k: number) => a + (b - a) * k;
@@ -17,7 +19,7 @@ const SHADES = 16;
 /** Everything on screen is a function of one number, t: -1 as the stage scrolls into view, 0 at the first step, 1 at
  *  the second, and so on. Squares assemble on the way in, fall off the grid between steps, and in the last step fly
  *  into their groups. */
-export function story(el: HTMLElement, { squares, palette, groups, counts }: Story) {
+export function story(el: HTMLElement, { squares, palette, groups, counts, blocks = [] }: Story) {
   const canvas = el.querySelector("canvas")!, box = canvas.parentElement!, track = el.querySelector<HTMLElement>("[data-track]")!;
   const stage = track.firstElementChild as HTMLElement, count = el.querySelector<HTMLElement>("[data-count]")!, bar = el.querySelector<HTMLElement>("[data-bar]")!;
   const caps = [...el.querySelectorAll<HTMLElement>("[data-cap]")], dots = [...el.querySelectorAll<HTMLElement>("[data-dot]")];
@@ -27,7 +29,8 @@ export function story(el: HTMLElement, { squares, palette, groups, counts }: Sto
   const shades = palette.map((_, a) => palette.map((_, b) => Array.from({ length: SHADES + 1 }, (_, s) => `rgb(${rgb[a].map((v, i) => Math.round(mix(v, rgb[b][i], s / SHADES))).join()})`)));
   const r1 = squares.map((_, i) => rnd(i, 1)), r2 = squares.map((_, i) => rnd(i, 2) - 0.5);
   const ghost = document.createElement("canvas");
-  let W = 0, H = 0, D = 1, M = 0, sa = 0, sb = 0, ax: number[] = [], ay: number[] = [], bx: number[] = [], by: number[] = [], wave: number[] = [], late: number[] = [], labels: [string, number][] = [];
+  let W = 0, H = 0, D = 1, M = 0, sa = 0, sb = 0, ax: number[] = [], ay: number[] = [], bx: number[] = [], by: number[] = [], wave: number[] = [], late: number[] = [], labels: [string, number][] = [], heads: [string, number, number][] = [];
+  const sizes = blocks.length ? blocks.map((_, k) => squares.filter((s) => s.b === k).length) : [N], HEAD_H = blocks.length ? 20 : 0, GAP = blocks.length ? 8 : 0;
 
   function layout() {
     D = Math.min(2, devicePixelRatio || 1);
@@ -37,10 +40,19 @@ export function story(el: HTMLElement, { squares, palette, groups, counts }: Sto
     canvas.width = Math.round((W + 2 * M) * D); canvas.height = Math.round((H + 2 * M) * D);
     ghost.width = Math.round(W * D); ghost.height = Math.round(H * D);
     // The biggest square that fits every item in the box, capped so a short list doesn't turn into tiles.
-    sa = 72; while (Math.ceil(N / Math.floor(W / sa)) * sa > H && sa > 1) sa -= 0.25;
-    const per = Math.floor(W / sa), rows = Math.ceil(N / per);
-    ax = squares.map((_, i) => (i % per) * sa); ay = squares.map((_, i) => Math.floor(i / per) * sa);
-    wave = squares.map((_, i) => ((i % per) / per + Math.floor(i / per) / rows) / 2 * 0.8 + r1[i] * 0.2);
+    const high = (s: number) => sizes.reduce((h, m) => h + (m ? HEAD_H + Math.ceil(m / Math.floor(W / s)) * s + GAP : 0), -GAP);
+    sa = 72; while (high(sa) > H && sa > 1) sa -= 0.25;
+    const per = Math.floor(W / sa), tallest = high(sa);
+    ax = []; ay = []; heads = [];
+    let top = 0;
+    sizes.forEach((m, k) => {
+      if (!m) return;
+      if (blocks.length) heads.push([`${blocks[k][0]} · ${m.toLocaleString()}`, top + 13, blocks[k][1]]);
+      top += HEAD_H;
+      for (let i = 0; i < m; i++) { ax.push((i % per) * sa); ay.push(top + Math.floor(i / per) * sa); }
+      top += Math.ceil(m / per) * sa + GAP;
+    });
+    wave = squares.map((_, i) => (ax[i] / (per * sa) + ay[i] / tallest) / 2 * 0.8 + r1[i] * 0.2);
     const sets = groups.map((g, k) => [g, squares.flatMap((s, i) => (s.g === k ? [i] : []))] as [string, number[]]).filter(([, m]) => m.length);
     const tall = (s: number) => sets.reduce((h, [, m]) => h + 20 + Math.ceil(m.length / Math.floor(W / s)) * s + 10, 0);
     sb = 48; while (tall(sb) > H && sb > 2) sb -= 0.25;
@@ -95,6 +107,14 @@ export function story(el: HTMLElement, { squares, palette, groups, counts }: Sto
         const q = c0 === c1 ? 0 : clamp((f - 0.14 - wave[i] * 0.4) / 0.26);
         x.globalAlpha = 1; x.fillStyle = shades[c0][c1][Math.round(ease(q) * SHADES)];
         sq(ax[i], ay[i], sa, 1 + Math.sin(q * Math.PI) * (sa < 14 ? 0.5 : 0.16), 0);
+      }
+    }
+    // Each block's label goes as the block does.
+    if (heads.length) {
+      x.fillStyle = "#fff"; x.font = "600 13px system-ui, sans-serif";
+      for (const [l, y, gone] of heads) {
+        const a = gone <= k ? 0 : ease((inn - 0.45) / 0.4) * (gone === k + 1 ? 1 - ease((f - 0.1) / 0.3) : 1);
+        if (a > 0) { x.globalAlpha = a; x.fillText(l, 0, y, W); }
       }
     }
     if (end) {
