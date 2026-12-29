@@ -1,6 +1,6 @@
 // Counts behind the Stats pages, per year and per member, small enough to ship to the browser as JSON.
 // The browser adds up whichever years the reader picks (a year or a Council term) and draws the charts.
-import { OUTPUT_GROUPS, areaOf, areas, asOf, filedYear, getStore, outputGroup, type Bill } from "./data";
+import { OUTPUT_GROUPS, areaOf, areas, asOf, filedYear, getStore, heardInTranscript, lastCommitteeMeeting, outputGroup, termOfYear, type Bill } from "./data";
 import { votesData } from "./votes";
 
 export const FIRST_YEAR = 2000;
@@ -23,8 +23,12 @@ export interface StatsData {
 
 /** What became of a policy bill, furthest step first: became law; passed Council but not law (vetoed, or still with
  *  the Mayor); reported out of committee but never passed; heard in committee but never reported; sent to a committee
- *  but never heard; never sent to a committee. From the bill's Legistar actions. */
+ *  but never heard; never sent to a committee. From the bill's Legistar actions and status. A bill counts as heard
+ *  when Legistar says HEARING HELD or the transcript shows testimony on it. A committee step with no label, or marked
+ *  only RECESSED, is not enough: most of those bills were held before anyone testified. */
 export const FLOW = ["law", "passed", "reported", "heard", "unheard", "unsent"] as const;
+/** Legistar statuses that put a bill on Council's floor, past committee. */
+const ON_FLOOR = /^(REPORTED|IN COUNCIL - )/i;
 export function flowOf(b: Bill): (typeof FLOW)[number] {
   if (b.status === "ENACTED") return "law";
   if (passedCouncil(b) || /VETO/i.test(b.status ?? "")) return "passed";
@@ -35,12 +39,38 @@ export function flowOf(b: Bill): (typeof FLOW)[number] {
     if (x.includes("REPORTED") || /FIRST READING|SECOND READING|FINAL PASSAGE/.test(x) || x === "READ") st = Math.max(st, 2);
     else if (x.includes("HEARING HELD")) st = Math.max(st, 1);
   }
-  if (st === 2) return "reported";
-  if (st === 1) return "heard";
+  if (st === 2 || ON_FLOOR.test(b.status ?? "")) return "reported";
+  if (st === 1 || heardInTranscript(b.file_number)) return "heard";
   // No hearing: was it sent to a committee at all? Sending (referral) is the Council President's call. A bill counts
   // as sent when Legistar records a referral or names a committee for it; see `unknown` below for bills with no history.
   const sent = (b.actions ?? []).some((a) => /REFERRED/i.test(a.action ?? "")) || (!!b.committee && b.committee !== "CITY COUNCIL");
   return sent ? "unheard" : "unsent";
+}
+
+/** Where an unfinished item from the current Council term is, for the Stage filter on the bills page:
+ *  [key, label, what it means]. The first four are the ones that haven't got out of committee. */
+export const PLACES = [
+  ["unsent", "Not sent to a committee yet", "Introduced, with no committee on record."],
+  ["waiting", "In committee, hasn't come up", "Sent to a committee, and no committee meeting on record has taken it up."],
+  ["cameup", "Came up in committee, no hearing recorded", "On a committee's agenda, but the record doesn't show a hearing. Most were held at the sponsor's request before anyone testified."],
+  ["heard", "Had a hearing, not approved", "A committee held a hearing on it, and Legistar doesn't show the committee sending it to the floor."],
+  ["floor", "Out of committee, waiting on a Council vote", "Past committee and on Council's floor."],
+  ["mayor", "With the Mayor", "Passed by Council and waiting on the Mayor."],
+] as const;
+export type Place = (typeof PLACES)[number][0];
+export function placeOf(b: Bill): Place | "" {
+  // Items from earlier terms died with their term, whatever Legistar still says.
+  if (b.type === "COMMUNICATION" || b.outcome === "passed" || b.outcome === "died") return "";
+  if (termOfYear(filedYear(b)) !== termOfYear(Number(asOf().slice(0, 4)))) return "";
+  const status = (b.status ?? "").toUpperCase();
+  if (/MAYOR/.test(status)) return "mayor";
+  if (ON_FLOOR.test(status)) return "floor";
+  const inside = status === "IN COMMITTEE" || status === "HELD IN COMMITTEE", k = flowOf(b);
+  // A bill sent back to committee has floor steps behind it, so its status decides.
+  if (!inside && (k === "reported" || k === "passed" || k === "law")) return "floor";
+  if (heardInTranscript(b.file_number) || (b.actions ?? []).some((a) => /HEARING HELD/i.test(a.action ?? ""))) return "heard";
+  if (status === "HELD IN COMMITTEE" || lastCommitteeMeeting(b.file_number)) return "cameup";
+  return k === "unsent" ? "unsent" : "waiting";
 }
 export const daysToPass = (b: Bill) => {
   const d = (b.actions ?? []).filter((a) => a.date && /PASSED/i.test(a.action ?? "")).map((a) => a.date!.slice(0, 10)).sort()[0];

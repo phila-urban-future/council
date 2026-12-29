@@ -614,18 +614,33 @@ export interface CommitteeDocket {
   stale: number;
 }
 let dockets: Map<string, CommitteeDocket> | null = null;
+let lastAt: Map<string, MeetingRec> | null = null;
+/** The last past committee meeting that dealt with a bill or had it on its agenda. Coming up is not the same as being
+ *  heard: a bill is often listed, then held at its sponsor's request before anyone testifies. */
+export function lastCommitteeMeeting(fn: string): MeetingRec | undefined {
+  if (!lastAt) {
+    lastAt = new Map();
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+    // meetingIndex is in date order, so the last one wins
+    for (const m of meetingIndex()) if (m.kind === "committee" && m.date < today) for (const s of stepsAt(m.meeting_key)) lastAt.set(s.file_number, m);
+  }
+  return lastAt.get(fn);
+}
+let heardCache: Set<string> | null = null;
+/** Bills whose hearing Legistar leaves unlabeled but the transcript shows (data/transcript_heard.csv, checked by hand). */
+export function heardInTranscript(fn: string): boolean {
+  heardCache ??= new Set(readCsv(path.join(DATA_DIR, "data", "transcript_heard.csv")).map((r) => r.file_number));
+  return heardCache.has(fn);
+}
 /** What a committee has before it this Council term, each list oldest referral first. */
 export function docketOf(id: string): CommitteeDocket {
   if (!dockets) {
     dockets = new Map();
     const term = termOfYear(Number(asOf().slice(0, 4)));
-    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
-    const lastAt = new Map<string, MeetingRec>(); // meetingIndex is in date order, so the last one wins
-    for (const m of meetingIndex()) if (m.kind === "committee" && m.date < today) for (const s of stepsAt(m.meeting_key)) lastAt.set(s.file_number, m);
     for (const bill of getStore().bills) {
       const st = stageOf(bill.file_number);
       if (!st || FINISHED.has(st.stage)) continue;
-      const status = (bill.status ?? "").toUpperCase(), inside = IN_COMMITTEE.has(status), cameUp = lastAt.get(bill.file_number);
+      const status = (bill.status ?? "").toUpperCase(), inside = IN_COMMITTEE.has(status), cameUp = lastCommitteeMeeting(bill.file_number);
       const wasUp = !!cameUp || status === "HELD IN COMMITTEE" || st.reached.includes("hearing_held");
       for (const c of st.committee_ids) {
         if (!dockets.has(c)) dockets.set(c, { waiting: [], cameUp: [], out: [], stale: 0 });

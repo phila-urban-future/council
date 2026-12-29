@@ -2,6 +2,7 @@
 // Members and committees are listed once and referred to by position to keep the file small.
 import type { APIRoute } from "astro";
 import { areaOf, areas, getStore, sortName } from "../../lib/data";
+import { placeOf } from "../../lib/stats";
 
 export const GET: APIRoute = () => {
   const { bills, members } = getStore();
@@ -19,10 +20,11 @@ export const GET: APIRoute = () => {
       areaOf(b) ?? "",
       (b.index_terms ?? []).join("|"),
       b.roll_calls?.length ?? 0,
+      placeOf(b),
     ];
   });
   return new Response(JSON.stringify({
-    fields: ["fn", "filed", "type", "kind", "outcome", "status", "title", "sp", "committee", "area", "terms", "rc"],
+    fields: ["fn", "filed", "type", "kind", "outcome", "status", "title", "sp", "committee", "area", "terms", "rc", "stage"],
     members: people.map((m) => [m.member_id, m.full_name]),
     committees,
     areas: areas().areas.map((a) => [a.id, a.name]),

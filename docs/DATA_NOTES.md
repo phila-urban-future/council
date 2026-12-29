@@ -83,6 +83,15 @@ scripts means `code_amendment`, `zoning_map`, `fiscal`, `land_disposition`,
   `file_numbers` but not here was taken up in the transcript without a
   matching Legistar entry.
 
+- **Coming up in committee is not the same as being heard.** Many of
+  Legistar's committee rows have no action name. For bills that passed, they
+  usually stand for the hearing and the report. For bills still in committee,
+  they usually mean the bill was listed and then held at the sponsor's request
+  before anyone testified. The site counts a hearing only when Legistar says
+  `HEARING HELD` or a transcript shows testimony. `data/transcript_heard.csv`
+  lists the bills counted from a transcript. It was checked by hand for bills
+  filed from January 2024 to December 2026; earlier terms have not been checked.
+
 ## Index terms and Code sections
 
 - **Index terms are the Clerk's.** They are present on about 39% of items and
