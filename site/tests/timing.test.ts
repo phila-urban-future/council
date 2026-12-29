@@ -1,7 +1,7 @@
 // node --test site/tests/*.test.ts     (Node 22.18 or later runs TypeScript as is)
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { addDays, committeeClock, dayCount, daysBetween, longDate, nextMeeting, nextStep, phillyToday, recessedOnly } from "../src/lib/timing.ts";
+import { addDays, committeeClock, dayCount, daysBetween, longDate, nextMeeting, nextStep, phillyToday, recessedOnly, recessedThere } from "../src/lib/timing.ts";
 
 const TODAY = "2026-12-29";
 const step = (o: Partial<Parameters<typeof nextStep>[0]>) =>
@@ -105,4 +105,14 @@ test("a recessed bill that was heard, or left committee, keeps its hearing", () 
   assert.equal(recessedOnly([["2026-11-17", "RECESSED"]], [...sent, "final_passage_calendar"]), "");
   assert.equal(recessedOnly([["2026-11-17", "RECESSED"]], sent, true), ""); // the transcript shows it was heard
   assert.equal(recessedOnly([], ["introduced", "referred"]), "");
+});
+
+test("a meeting page calls a bill recessed only from that meeting's own record", () => {
+  const first: [string, string][] = [["hearing_held", "RECESSED"]], second: [string, string][] = [["hearing_held", "HEARING HELD"]];
+  assert.equal(recessedThere(first), true);   // recessed at one meeting
+  assert.equal(recessedThere(second), false); // and heard at a later one
+  assert.equal(recessedThere([...first, ...second]), false); // Legistar often lists both on one day
+  assert.equal(recessedThere([...first, ["reported", "REPORTED FAVORABLY"]]), false);
+  assert.equal(recessedThere(first, true), false); // the transcript shows it was heard
+  assert.equal(recessedThere([["referred", "Introduced and Referred"]]), false);
 });

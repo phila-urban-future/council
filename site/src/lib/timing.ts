@@ -91,3 +91,11 @@ export function recessedOnly(hearings: [string, string][], reached: string[], he
   if (!hearings.every(([, action]) => /^\s*RECESSED\b/i.test(action))) return "";
   return hearings.map(([d]) => d).sort().pop()!;
 }
+
+/** Whether one meeting's record of an item shows a recess and nothing more: no hearing held and not reported out there,
+ *  and no transcript showing it was heard. atMeeting: the item's steps at that meeting as [stage, Legistar's action]. */
+export function recessedThere(atMeeting: [string, string][], heardOnTranscript = false): boolean {
+  const hearing = atMeeting.filter(([stage]) => stage === "hearing_held");
+  return !heardOnTranscript && hearing.length > 0 && hearing.every(([, action]) => /^\s*RECESSED\b/i.test(action))
+    && !atMeeting.some(([stage]) => stage === "reported");
+}

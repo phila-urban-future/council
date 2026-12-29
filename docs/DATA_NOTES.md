@@ -159,6 +159,12 @@ committee, and the earliest date for its next step. The date logic is
   260970 and 261015 in December 2026). `bill_stages.csv`,
   `bill_stage_events.csv` and the hearing times still count a recessed meeting
   as `hearing_held`, in every term, and so do the trackers of items that ended.
+- Meeting pages, in every term, list an item under "Meeting recessed" instead
+  of "Heard" when a recess is all that meeting's record shows for it. It stays
+  under "Heard" if Legistar also shows a hearing held or the item reported out
+  there, or if our transcript data shows it was heard or a committee motion to
+  send it out. We have not read every transcript, so some items under "Meeting
+  recessed" may have had testimony.
 
 **Earliest next step**
 
