@@ -59,6 +59,36 @@ class CpufIssues(unittest.TestCase):
         self.assertNotIn(tax, topics("", "NUISANCE ABATEMENT"))
         self.assertIn(tax, topics("", "TAX ABATEMENT"))
 
+    def test_transit_is_matched_as_a_whole_word(self):
+        def topics(title, terms=""):
+            return B.topics_from_rules({"title": title, "index_terms": terms})
+        transit = "Transit & SEPTA"
+        for title in ("SEPTA\u2019s budget", "Regional Rail service", "zero-fare transit passes", "new bus lanes on Market Street",
+                      "the Bus Network redesign", "trolleys on Girard Avenue", "paratransit riders", "the TransitChek program",
+                      "a railroad bridge", "Conrail property", "Transit-Oriented Development"):
+            self.assertIn(transit, topics(title), title)
+        for title in ("a just transition to clean energy", "transitional housing", "parks, trails and playgrounds",
+                      "a trailblazer in radio", "parking of semitrailers", "strong guardrails", "Braille Literacy Week",
+                      "could derail careers"):
+            self.assertNotIn(transit, topics(title), title)
+        for term in ("SEPTA", "TRANSIT STATION", "MOTOR BUS", "TRANSIT-ORIENTED DEVELOPMENT OVERLAY DISTRICT"):
+            self.assertIn(transit, topics("", term), term)
+        for term in ("TRANSITIONAL HOUSING", "COLUMBUS BOULEVARD"):
+            self.assertNotIn(transit, topics("", term), term)
+        tod = "Transit-oriented development"
+        self.assertIn(tod, topics("the /TOD, Transit-Oriented Development, Overlay District"))
+        self.assertNotIn(tod, topics("today's transition-oriented programs"))
+
+    def test_stored_transit_tags(self):
+        """bill_topics.csv has no build script, so a change to the transit rule has to be carried into it. Named
+        bills, not every bill: the Clerk can retag a bill later, and that must not fail the weekly publish."""
+        transit = "Transit & SEPTA"
+        for fn in ("000036", "020178", "130608", "160100", "180772", "181020", "190728", "200108", "200425-A", "200551",
+                   "210152", "210163", "220466", "240488", "261020"):
+            self.assertNotIn(transit, self.stored[fn], fn)
+        for fn in ("010752", "160035", "180008-A", "240549", "260519"):
+            self.assertIn(transit, self.stored[fn], fn)
+
     def test_routine_kinds_get_no_issue(self):
         kind = {r["file_number"]: r["work_kind"] for r in self.leg}
         bad = [fn for fn in self.built if kind[fn] in B.SKIP_KINDS]

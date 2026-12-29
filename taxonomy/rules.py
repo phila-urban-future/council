@@ -29,7 +29,8 @@ R=[
 ("Streets & mobility","Speed & safety cameras, Vision Zero",r"SPEED CAMERA|AUTOMATED SPEED|VISION ZERO",r"speed (?:camera|enforcement)|automated (?:speed|red)|vision zero|red light camera"),
 ("Streets & mobility","Street paving, maintenance & naming",r"STREET PAVING|STREET RENAMING|STREET NAMING|STREET CLEANING|STREET LIGHT",r"paving|street renam|rename.*street|street (?:lighting|cleaning|name)|pothole"),
 ("Streets & mobility","Bicycles, bike lanes & pedestrians",r"BICYCLE|BIKE|PEDESTRIAN|SIDEWALK(?! CAFE| SALE)",r"bicycle|bike|pedestrian|sidewalk(?! cafe| sale)|crosswalk|daylight"),
-("Streets & mobility","Transit & SEPTA",r"SEPTA|TRANSIT|TROLLEY|BUS\b",r"septa|transit|trolley|bus (?:lane|network|route)|rail"),
+# Whole words only: "transition", "trail", "trailblazer", "semitrailer" and "guardrail" are not transit.
+("Streets & mobility","Transit & SEPTA",r"\bSEPTA\b|\bTRANSIT\b|\bTROLLEYS?\b|\bBUS\b",r"\bsepta\b|\b(?:para)?transit(?:chek)?\b|\btrolleys?\b|\bbus (?:lane|network|route)s?\b|\b(?:con)?rail(?:s|roads?|ways?|yards?|cars?)?\b"),
 ("Streets & mobility","Airport, port & aviation",r"AIRPORT|AVIATION|PORT\b|PHILAPORT|SEAPORT",r"airport|aviation|\bport\b|phlaport|seaport|navy yard"),
 ("Streets & mobility","Towing & vehicle regulation",r"TOWING|TAXI|VEHICLE FOR HIRE|RIDESHARE|SCOOTER|CAR SHARING|MOTOR VEHICLE|TOUR BUS",r"towing|taxi|vehicles? for hire|rideshare|scooter|e.?bike"),
 # ---- Taxes & revenue

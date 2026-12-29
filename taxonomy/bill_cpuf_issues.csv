@@ -2,7 +2,6 @@ file_number,issues,flags,basis
 000014,zoning_supply,,topics
 000027,zoning_supply,,topics
 000028,property_tax,,topics
-000036,transit,,topics
 000040,affordable_housing;vacant_blight,,topics
 000062,zoning_supply,,topics
 000064,property_tax,,topics
@@ -143,7 +142,6 @@ file_number,issues,flags,basis
 010696,vacant_blight,,topics
 010697,vacant_blight,,topics
 010718,zoning_supply,,topics
-010722,transit,,topics
 010745,zoning_supply,,topics
 010746,property_tax,,topics
 010752,transit,,topics
@@ -165,7 +163,6 @@ file_number,issues,flags,basis
 020142,zoning_supply,,topics
 020150,zoning_supply,,topics
 020152,zoning_supply,,topics
-020178,transit,,topics
 020185,roads_highways,,topics
 020192,street_safety,,topics
 020225,zoning_supply,,topics
@@ -426,7 +423,6 @@ file_number,issues,flags,basis
 041083,vacant_blight,,topics
 041084,vacant_blight,,topics
 041085,vacant_blight,,topics
-041090,transit,,topics
 050019,zoning_supply,,topics
 050020,zoning_supply,,topics
 050058-A,zoning_supply,,topics
@@ -528,7 +524,6 @@ file_number,issues,flags,basis
 051104,vacant_blight,,topics
 051108,vacant_blight,,topics
 051144-A,zoning_supply,,topics
-051146,transit,,topics
 051150,zoning_supply,,topics
 051151,homelessness,,topics
 051152,property_tax,,topics
@@ -822,7 +817,6 @@ file_number,issues,flags,basis
 090085,zoning_supply,,topics
 090125,street_safety,,topics
 090127,zoning_supply,,topics
-090134,transit,,topics
 090136,transit,,topics
 090137,transit,,topics
 090166,zoning_supply,,topics
@@ -836,7 +830,6 @@ file_number,issues,flags,basis
 090246,zoning_supply,,topics
 090263,vacant_blight,,topics
 090268,vacant_blight,,topics
-090289,transit,,topics
 090295,zoning_supply,,topics
 090296,zoning_supply,,topics
 090298,property_tax,,topics
@@ -877,7 +870,6 @@ file_number,issues,flags,basis
 090472,zoning_supply,,topics
 090476,zoning_supply,,topics
 090517,zoning_supply,,topics
-090530,transit,,topics
 090571,zoning_supply,,topics
 090576,roads_highways,,topics
 090582,zoning_supply,,topics
@@ -1066,7 +1058,6 @@ file_number,issues,flags,basis
 110844,zoning_supply,,topics
 110845,zoning_supply,,topics
 110848,vacant_blight,,topics
-110875,transit,,topics
 110876-A,vacant_blight,,topics
 110898,street_safety,,topics
 110921,vacant_blight,,topics
@@ -1164,7 +1155,6 @@ file_number,issues,flags,basis
 120879,zoning_supply,,topics
 120889,zoning_supply,,topics
 120890,vacant_blight,,topics
-120895,transit,,topics
 120897,zoning_supply,,topics
 120916,zoning_supply,,topics
 120917-AA,zoning_supply,,topics
@@ -1250,7 +1240,6 @@ file_number,issues,flags,basis
 130589,zoning_supply,,topics
 130590,zoning_supply,,topics
 130591,property_tax,,topics
-130608,transit,,topics
 130629,zoning_supply,,topics
 130630,transit,,topics
 130632,zoning_supply,,topics
@@ -1286,7 +1275,6 @@ file_number,issues,flags,basis
 130908-A,zoning_supply,,topics
 130920,zoning_supply,,topics
 130932,affordable_housing,,topics
-130948,transit,,topics
 140005,zoning_supply,,topics
 140009,zoning_supply,,topics
 140017,property_tax,,topics
@@ -1348,7 +1336,6 @@ file_number,issues,flags,basis
 140516,affordable_housing,,topics
 140519-AAA,zoning_supply,,topics
 140577,affordable_housing,,topics
-140596,transit,,topics
 140623,transit,,topics
 140631,property_tax,,topics
 140633,zoning_supply,,topics
@@ -1405,7 +1392,6 @@ file_number,issues,flags,basis
 150107,property_tax,,topics
 150124,zoning_supply,,topics
 150129-A,transit,,topics
-150131,transit,,topics
 150144,property_tax,,topics
 150145,zoning_supply,,topics
 150149,property_tax,,topics
@@ -1487,7 +1473,6 @@ file_number,issues,flags,basis
 150814,zoning_supply,,topics
 150843,zoning_supply,,topics
 150844,zoning_supply,,topics
-150846,transit,,topics
 150847,zoning_supply,,topics
 150848,zoning_supply,,topics
 150850,vacant_blight,,topics
@@ -1508,7 +1493,6 @@ file_number,issues,flags,basis
 160077,homelessness,,topics
 160096,zoning_supply,,topics
 160098,zoning_supply,,topics
-160100,transit,,topics
 160106,affordable_housing,,topics
 160109,street_safety,,topics
 160120,affordable_housing;homelessness,,topics
@@ -1609,7 +1593,6 @@ file_number,issues,flags,basis
 170021,zoning_supply,,topics
 170027,homelessness,,topics
 170087,street_safety,,topics
-170089,transit,,topics
 170090,vacant_blight,,topics
 170107,zoning_supply,,topics
 170109,vacant_blight,,topics
@@ -1766,7 +1749,6 @@ file_number,issues,flags,basis
 180505,zoning_supply,,topics
 180506,transit,,topics
 180507,zoning_supply,,topics
-180508,transit,,topics
 180509,zoning_supply,,topics
 180510,zoning_supply,,topics
 180511,zoning_supply,,topics
@@ -1779,7 +1761,6 @@ file_number,issues,flags,basis
 180566,street_safety,,topics
 180574,homelessness,,topics
 180583,property_tax,,topics
-180584,transit,,topics
 180605,property_tax,,topics
 180623,roads_highways,,topics
 180645,zoning_supply,,topics
@@ -1798,7 +1779,6 @@ file_number,issues,flags,basis
 180765,affordable_housing,,topics
 180770,affordable_housing,,topics
 180771,affordable_housing,,topics
-180772,transit,,topics
 180783,affordable_housing,,topics
 180844,zoning_supply,,topics
 180851-A,affordable_housing,,topics
@@ -1822,7 +1802,6 @@ file_number,issues,flags,basis
 180998,zoning_supply,,topics
 181003,zoning_supply,,topics
 181005-A,zoning_supply,,topics
-181020,transit,,topics
 181022,homelessness,,topics
 181044,vacant_blight,,topics
 181062,vacant_blight,,topics
@@ -1836,7 +1815,6 @@ file_number,issues,flags,basis
 190016,zoning_supply,,topics
 190058,zoning_supply,,topics
 190063,street_safety,,topics
-190083-A,transit,,topics
 190086,property_tax,,topics
 190134,property_tax,,topics
 190151,zoning_supply,,topics
@@ -1906,7 +1884,6 @@ file_number,issues,flags,basis
 190711,zoning_supply,,topics
 190718,zoning_supply,,topics
 190724,landlord_tenant;homelessness,,topics
-190728,transit,,topics
 190744,vacant_blight,,topics
 190747,property_tax,,topics
 190748,zoning_supply,,topics
@@ -1956,7 +1933,6 @@ file_number,issues,flags,basis
 200084,property_tax,,topics
 200094,zoning_supply,,topics
 200095,zoning_supply,,topics
-200108,transit,,topics
 200118,zoning_supply,,topics
 200129,landlord_tenant;homelessness,,topics
 200144,zoning_supply,,topics
@@ -1997,14 +1973,12 @@ file_number,issues,flags,basis
 200418,zoning_supply,,topics
 200420,landlord_tenant,,topics
 200421,landlord_tenant,,topics
-200425-A,transit,,topics
 200433,landlord_tenant;homelessness,,topics
 200480,zoning_supply,,topics
 200496,transit,,topics
 200516,zoning_supply,,topics
 200531,landlord_tenant,,topics
 200544,affordable_housing,,topics
-200551,transit,,topics
 200556,affordable_housing,,topics
 200558,property_tax,,topics
 200561,street_safety,,topics
@@ -2029,13 +2003,11 @@ file_number,issues,flags,basis
 210038,zoning_supply,,topics
 210075,zoning_supply,,topics
 210078-A,zoning_supply,,topics
-210088,transit;street_safety,,topics
+210088,street_safety,,topics
 210089,affordable_housing,,topics
 210135-AA,street_safety,,topics
 210143,homelessness,,topics
-210152,transit,,topics
 210159,zoning_supply,,topics
-210163,transit,,topics
 210195,street_safety,,topics
 210204,zoning_supply,,topics
 210207,zoning_supply,,topics
@@ -2113,7 +2085,6 @@ file_number,issues,flags,basis
 220168,property_tax,,topics
 220186,affordable_housing,,topics
 220189,street_safety;roads_highways,,topics
-220247,transit,,topics
 220256,street_safety,,topics
 220262,affordable_housing,,topics
 220321,street_safety,,topics
@@ -2144,7 +2115,6 @@ file_number,issues,flags,basis
 220455,affordable_housing,,topics
 220456,zoning_supply,,topics
 220458,zoning_supply,,topics
-220466,transit,,topics
 220495,street_safety,,topics
 220497,property_tax,,topics
 220498,property_tax,,topics
@@ -2152,7 +2122,6 @@ file_number,issues,flags,basis
 220518,street_safety,,topics
 220530,property_tax,,topics
 220531,property_tax,,topics
-220534,transit,,topics
 220574,street_safety,,topics
 220575,street_safety,,topics
 220578,property_tax,,topics
@@ -2181,7 +2150,6 @@ file_number,issues,flags,basis
 220943,roads_highways,,topics
 220947,roads_highways,,topics
 220973,zoning_supply,,topics
-220974,transit,,topics
 220981,transit,,topics
 221017,affordable_housing,,topics
 221018,affordable_housing,,topics
@@ -2300,14 +2268,12 @@ file_number,issues,flags,basis
 240434,street_safety,,topics
 240466,zoning_supply,,topics
 240467,property_tax,,topics
-240488,transit,,topics
 240492,affordable_housing,,topics
 240499,zoning_supply,,topics
 240586,vacant_blight,,topics
 240603,zoning_supply;transit,,topics
 240604,homelessness,,topics
 240610,zoning_supply,,topics
-240618,transit,,topics
 240630,homelessness,,topics
 240656,zoning_supply,,topics
 240660,affordable_housing,,topics
@@ -2322,7 +2288,6 @@ file_number,issues,flags,basis
 240757,transit,,topics
 240759,,ai,topics
 240764,homelessness,,topics
-240766,transit,,topics
 240768,street_safety,,topics
 240813,street_safety,,topics
 240823,landlord_tenant,,topics
@@ -2347,7 +2312,6 @@ file_number,issues,flags,basis
 250006,street_safety,,topics
 250007,street_safety,,topics
 250020,property_tax,,topics
-250030,transit,,topics
 250041,affordable_housing,,topics
 250043,affordable_housing,,topics
 250044-A,landlord_tenant,,topics
@@ -2501,7 +2465,6 @@ file_number,issues,flags,basis
 260704-A,zoning_supply,,topics
 260709,zoning_supply,,topics
 260711,zoning_supply,,topics
-260730,transit,,topics
 260759,zoning_supply,,topics
 260760,zoning_supply,,topics
 260764,zoning_supply,,topics
@@ -2529,5 +2492,4 @@ file_number,issues,flags,basis
 260981,zoning_supply;transit,,topics
 260986,affordable_housing;homelessness,,topics
 261017,zoning_supply,,topics
-261020,transit,,topics
 261084,zoning_supply,,rules
