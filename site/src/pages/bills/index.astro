@@ -1,12 +1,13 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { KIND_GROUPS, KIND_LABELS, OUT_GROUPS, asOf, getStore } from "../../lib/data";
+import { PLACES } from "../../lib/stats";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { bills } = getStore();
 const lastYear = Number(asOf().slice(0, 4));
 const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
 ---
-<Layout title="Search bills and resolutions" description="Search and filter every bill, resolution and communication filed in Philadelphia City Council since 2000, by topic, sponsor, committee, outcome and year.">
+<Layout title="Search bills and resolutions" description="Search and filter every bill, resolution and communication filed in Philadelphia City Council since 2000, by topic, sponsor, committee, outcome, stage and year.">
   <h1>Bills, resolutions and communications</h1>
   <p class="how">Every item filed since 2000. Search the title, file number, sponsor or the Clerk&rsquo;s subject tags, narrow with the filters, and open any item for its sponsors, history and roll calls. The address bar keeps your filters, so you can share a search.</p>
 
@@ -24,6 +25,10 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
     <div><label for="f-outcome">Outcome</label><select id="f-outcome" name="outcome">
       <option value="">Any outcome</option>{OUT_GROUPS.map(([k, n]) => <option value={k}>{n}</option>)}
     </select></div>
+    <div><label for="f-stage">Stage, this term</label><select id="f-stage" name="stage" aria-describedby="stage-note">
+      <option value="">Any stage</option><option value="committee">Not out of committee, all</option>
+      {PLACES.map(([k, l]) => <option value={k}>{l}</option>)}
+    </select></div>
     <div><label for="f-area">Subject area</label><select id="f-area" name="area"><option value="">Any subject</option></select></div>
     <div><label for="f-sponsor">Sponsor</label><select id="f-sponsor" name="sponsor"><option value="">Anyone</option></select></div>
     <div><label for="f-committee">Committee</label><select id="f-committee" name="committee"><option value="">Any committee</option></select></div>
@@ -37,6 +42,7 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
     <div class="checks"><button type="button" id="f-reset">Clear filters</button></div>
   </form>
 
+  <p id="stage-note" class="small muted" aria-live="polite" hidden></p>
   <p id="sum" class="small">Loading {bills.length.toLocaleString()} items…</p>
   <div class="chart" id="chart"></div>
   <div class="legend">{OUT_GROUPS.map(([, n, c]) => <span><i class="sw" style={`background:${c}`}></i>{n}</span>)}</div>
@@ -49,11 +55,12 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
   </div>
   <div class="pager" id="pager"></div>
 
-  <script is:inline define:vars={{ base, years, lastYear, outGroups: OUT_GROUPS, kindGroups: KIND_GROUPS.map(([g]) => g) }}>
+  <script is:inline define:vars={{ base, years, lastYear, outGroups: OUT_GROUPS, kindGroups: KIND_GROUPS.map(([g]) => g), stageNotes: Object.fromEntries(PLACES.map(([k, , about]) => [k, about])) }}>
     const PAGE = 50;
     const SUB = new Set(["code_amendment", "zoning_map", "fiscal", "land_disposition", "contract", "other_substantive", "appointment"]);
     const groupOf = (k) => SUB.has(k) ? "sub" : k === "communication" ? "com" : k === "ceremonial" ? "cer" : "oth";
     const outOf = (o) => o === "passed" ? "passed" : o === "died" ? "died" : "pending";
+    const IN_COMMITTEE = new Set(["unsent", "waiting", "cameup", "heard"]);
     const form = document.getElementById("filters");
     const tbody = document.querySelector("#bills tbody");
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -89,6 +96,7 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
         (!f.type || b.type === f.type) &&
         (!f.kind || (f.kind.startsWith("g:") ? groupOf(b.kind) === f.kind.slice(2) : b.kind === f.kind)) &&
         (!f.outcome || outOf(b.outcome) === f.outcome) &&
+        (!f.stage || (f.stage === "committee" ? IN_COMMITTEE.has(b.stage) : b.stage === f.stage)) &&
         (!f.area || b.area === f.area) &&
         (!f.committee || D.committees[b.committee] === f.committee) &&
         (b.y >= from && b.y <= to) &&
@@ -101,6 +109,10 @@ const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
 
     function render() {
       const { r, f } = filtered();
+      const note = document.getElementById("stage-note");
+      note.hidden = !f.stage;
+      note.textContent = !f.stage ? "" : (f.stage === "committee" ? "Everything still short of Council's floor, whether or not a committee has taken it up." : stageNotes[f.stage] ?? "")
+        + " Covers unfinished items filed this Council term.";
       const pages = Math.max(1, Math.ceil(r.length / PAGE)); page = Math.min(page, pages - 1);
       const passed = r.filter((b) => b.outcome === "passed").length;
       document.getElementById("sum").innerHTML = `<b>${fmt(r.length)}</b> of ${fmt(rows.length)} items` +
