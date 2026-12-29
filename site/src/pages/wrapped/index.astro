@@ -6,7 +6,7 @@ import Layout from "../../layouts/Layout.astro";
 import Signup from "../../components/Signup.astro";
 import WrappedStage from "../../components/WrappedStage.astro";
 import { asOf, fmtDate, getStore, isCurrent, outputGroup, seatOf, sortName } from "../../lib/data";
-import { FROM, LABEL, STOPS, billVotes, ceremonialShare, inGroup, items, passed, policyBills, subjectOf, unpostedSessions, zoningBills } from "../../lib/wrapped";
+import { FROM, LABEL, STOPS, VIDEO_COUNTS, billVotes, ceremonialShare, inGroup, items, passed, policyBills, subjectOf, unpostedSessions, zoningBills } from "../../lib/wrapped";
 import { flowOf } from "../../lib/stats";
 import type { Card } from "../../lib/wrapped-client";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -25,6 +25,8 @@ const Z = zoningBills(), V = billVotes(), share = ceremonialShare(2012);
 // Said only while it's true: the sentence goes away once the Clerk posts the missing sessions.
 const waiting = unpostedSessions(V.through);
 const waitingNote = !waiting.length ? "" : ` The Clerk hasn't posted votes from ${waiting.length === 1 ? `the ${fmtDate(waiting[0]).replace(/, \d{4}$/, "")} session` : "later sessions"} yet.`;
+const video = waiting.length === 1 ? VIDEO_COUNTS[waiting[0]] : undefined;
+const videoNote = video ? ` By our count from the meeting video, ${n(video.clean)} of the ${n(video.passed)} bills passed that day had no "no" votes.` : "";
 const cut = new Date(Date.parse(asOf()) - 90 * 864e5).toISOString().slice(0, 10), fresh = left.filter((b) => (b.file_created ?? "") >= cut).length;
 const subj = new Map<string, number>();
 for (const b of done) subj.set(subjectOf(b), (subj.get(subjectOf(b)) ?? 0) + 1);
@@ -69,7 +71,7 @@ const cards: Card[] = [
     note: "We sort items by published rules. These counts leave out letters and messages from the administration." }),
   mk("votes", { title: "Council members almost never vote no on a bill", big: pct(V.clean, V.n), bigLabel: "of the time, nobody voted no on a bill",
     rows: [row("Nobody voted no", V.clean, V.n, "#ffffff"), row("At least one member voted no", V.n - V.clean, V.n, palette[2])],
-    lines: V.lost ? [] : ["Council hasn't voted down a single bill in a recorded floor vote this term."], note: `This card covers ${n(V.n)} recorded votes on bills filed this term, through ${fmtDate(V.through)}.${waitingNote}` }),
+    lines: V.lost ? [] : ["Council hasn't voted down a single bill in a recorded floor vote this term."], note: `This card covers ${n(V.n)} recorded votes on bills filed this term, through ${fmtDate(V.through)}.${waitingNote}${videoNote}` }),
   mk("stalled", { title: "Most stalled bills haven't had a hearing", big: n(left.length), bigLabel: `of ${n(policy.length)} policy bills haven't passed`,
     rows: stops.map((s) => row(s.label, s.n, Math.max(...stops.map((x) => x.n)), palette[4])), note: `Council's record through ${fmtDate(asOf())}. Members filed ${n(fresh)} of these bills in the last 90 days. The Council President sends bills to committees, and each committee's chair schedules its hearings.` }),
   mk("zoning", { title: Z.code > Z.map ? "More bills change the zoning code than the zoning map" : "How Council is changing zoning", big: n(Z.code), bigLabel: "bills to change the zoning code this term",
