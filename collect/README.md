@@ -45,6 +45,7 @@ agenda items, or roll calls, ends red after saving and publishing what passed th
 | `harvest_grid.py`, `legistar_search.py` | the search grid: which bills exist (Playwright; refused by Legistar since 2026-12-07) |
 | `polite.py` | the shared pace and User-Agent for requests to Legistar |
 | `harvest_details.py`, `harvest_text.py` | each bill's detail page and full text |
+| `harvest_versions.py` | the earlier versions of amended bills, one file each in `data/bill_text_versions/` |
 | `rollcalls.py` | roll-call votes |
 | `agendas.py` | Council meeting agendas (the agenda watch) |
 | `transcripts_enumerate.py`, `committee_votes.py` | committee transcripts and the votes parsed from them |

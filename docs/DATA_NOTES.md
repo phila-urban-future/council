@@ -110,6 +110,11 @@ copy, amended versions, exhibits, maps), and `versions` lists its Legistar
 version numbers, both in Legistar's order. The text is stored exactly as
 retrieved, including the original Windows line endings.
 
+`data/bill_text_versions/` holds the earlier versions of amended bills and resolutions, one JSON file each
+(`260690-A.v0.json` is the text Bill 260690-A was introduced with), in the same markup. It covers
+items filed since 2024; Legistar still serves older ones. The additions marked in a version are changes to the Code, not to
+the version before it. To see what an amendment did, compare two versions.
+
 ## Agendas
 
 `meetings/` starts in October 2026, when we began checking the calendar and
