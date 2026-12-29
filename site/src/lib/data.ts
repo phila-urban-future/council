@@ -646,6 +646,17 @@ export function heardInTranscript(fn: string): boolean {
   heardCache ??= new Set(readCsv(path.join(DATA_DIR, "data", "transcript_heard.csv")).map((r) => r.file_number));
   return heardCache.has(fn);
 }
+let heardAtCache: Set<string> | null = null;
+/** Whether the transcript of one meeting shows a bill was heard there: it was read and checked by hand
+ *  (data/transcript_heard.csv), or the committee took up a motion to send the bill out (data/processed/committee_votes.csv). */
+export function heardAtTranscript(transcriptKey: string, fn: string): boolean {
+  if (!heardAtCache) {
+    heardAtCache = new Set(readCsv(path.join(DATA_DIR, "data", "transcript_heard.csv")).map((r) => `${r.transcript_key}|${r.file_number}`));
+    for (const r of readCsv(path.join(DATA_DIR, "data", "processed", "committee_votes.csv")))
+      if (r.file_number && /^(favorable|unfavorable|without_recommendation)/.test(r.motion)) heardAtCache.add(`${r.transcript_key}|${r.file_number}`);
+  }
+  return !!transcriptKey && heardAtCache.has(`${transcriptKey}|${fn}`);
+}
 /** What a committee has before it this Council term, each list oldest referral first. */
 export function docketOf(id: string): CommitteeDocket {
   if (!dockets) {
