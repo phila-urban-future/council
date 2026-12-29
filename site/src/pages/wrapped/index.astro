@@ -6,7 +6,7 @@ import Layout from "../../layouts/Layout.astro";
 import Signup from "../../components/Signup.astro";
 import WrappedStage from "../../components/WrappedStage.astro";
 import { asOf, fmtDate, getStore, isCurrent, outputGroup, seatOf, sortName } from "../../lib/data";
-import { FROM, LABEL, STOPS, billVotes, ceremonialShare, inGroup, items, passed, policyBills, subjectOf } from "../../lib/wrapped";
+import { FROM, LABEL, STOPS, billVotes, ceremonialShare, inGroup, items, passed, policyBills, subjectOf, zoningBills } from "../../lib/wrapped";
 import { flowOf } from "../../lib/stats";
 import type { Card } from "../../lib/wrapped-client";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -21,7 +21,7 @@ const at = (k: string) => stops.find((s) => s.k === k)!.n;
 const otherPolicy = inGroup(all, "policy").length - policy.length;
 const allBills = all.filter((b) => b.type === "Bill"), enacted = allBills.filter((b) => b.status === "ENACTED").length;
 const last = Number(asOf().slice(0, 4)) - FROM;
-const V = billVotes(), share = ceremonialShare(2012);
+const Z = zoningBills(), V = billVotes(), share = ceremonialShare(2012);
 const cut = new Date(Date.parse(asOf()) - 90 * 864e5).toISOString().slice(0, 10), fresh = left.filter((b) => (b.file_created ?? "") >= cut).length;
 const subj = new Map<string, number>();
 for (const b of done) subj.set(subjectOf(b), (subj.get(subjectOf(b)) ?? 0) + 1);
@@ -29,11 +29,17 @@ const unsorted = subj.get("") ?? 0; subj.delete("");
 const subjects = [...subj].sort((a, b) => b[1] - a[1]).slice(0, 7);
 
 // Colors on mulberry: 0 ceremonial · 1 hearings · 2 routine · 3 zoning · 4 policy · 5 passed
-const palette = ["#9cc0ee", "#91cfa7", "#fbb571", "#4fd0cb", "#ffe587", "#ffffff"];
+// Chosen to stay apart for color-blind readers: every pair that shares the picture is CIEDE2000 15 or more in normal, protan,
+// deutan and tritan vision, and 3:1 or better on mulberry. White only ever sits beside policy and routine. Re-check before changing one.
+const palette = ["#acacd3", "#2a9974", "#be8427", "#61fcd5", "#ffe587", "#ffffff"];
 const G = ["ceremonial", "hearing", "routine", "zoning", "policy"];
 const counts = [all.length, all.length - cer, all.length - cer - hear, policy.length, done.length, left.length];
 // [starting color, step it leaves by (0 = stays), group in the last step, 1 if it passed]
-const sq = all.map((b) => {
+// Squares stand in labeled blocks, one per kind, so color never carries the meaning alone. Inside a block they run oldest first,
+// except that the policy items set aside at step 3 go last, so they leave no holes.
+const place = (b: (typeof all)[number]) => G.indexOf(outputGroup(b)!) + (outputGroup(b) === "policy" && !isPolicy.has(b) ? 0.5 : 0);
+const blocks = [["Ceremonial", 1], ["Hearings & positions", 2], ["Routine & district business", 3], ["Zoning map changes", 3], ["Policy", 3]]; // [label, step it leaves by]
+const sq = [...all].sort((a, b) => place(a) - place(b)).map((b) => {
   const g = G.indexOf(outputGroup(b)!);
   if (g === 0) return [g, 1, -1, 0];
   if (g === 1) return [g, 2, -1, 0];
@@ -62,6 +68,10 @@ const cards: Card[] = [
     lines: V.lost ? [] : ["Council hasn't voted down a single bill in a recorded floor vote this term."], note: `This card covers ${n(V.n)} recorded votes on bills filed this term, through ${fmtDate(V.through)}. The Clerk hasn't posted votes from later sessions yet.` }),
   mk("stalled", { title: "Most stalled bills haven't had a hearing", big: n(left.length), bigLabel: `of ${n(policy.length)} policy bills haven't passed`,
     rows: stops.map((s) => row(s.label, s.n, Math.max(...stops.map((x) => x.n)), palette[4])), note: `Council's record through ${fmtDate(asOf())}. Members filed ${n(fresh)} of these bills in the last 90 days. The Council President sends bills to committees, and each committee's chair schedules its hearings.` }),
+  mk("zoning", { title: Z.code > Z.map ? "More bills change the zoning code than the zoning map" : "How Council is changing zoning", big: n(Z.code), bigLabel: "bills to change the zoning code this term",
+    rows: [row("Zoning code bills filed", Z.code, Math.max(Z.code, Z.map), palette[4]), row("Zoning code bills passed", Z.codePassed, Math.max(Z.code, Z.map), palette[4]), row("Zoning map bills filed", Z.map, Math.max(Z.code, Z.map), palette[3]), row("Zoning map bills passed", Z.mapPassed, Math.max(Z.code, Z.map), palette[3])],
+    lines: Z.most ? [`That's the most zoning code bills in the ${["first year", "first two years", "first three years", "four years"][last]} of any Council term since 2000.`] : [],
+    note: "The code sets the rules for each zoning district. The map says which district each property is in. We count a bill that changes both as a map bill." }),
   mk("ceremonial", { title: "Council files more ceremonial items than it used to", rowsTitle: `Ceremonial share in the ${["first year", "first two years", "first three years", "four years"][last]} of each term`,
     rows: share.map((s) => ({ label: s.label, value: `${Math.round(s.share * 100)}%`, share: s.share, color: palette[0] })), note: "This card shows ceremonial items as a share of all bills and resolutions. They honor a person, proclaim a day or add a name to a street sign." }),
   mk("subjects", { title: "Where Council passed the most policy bills", rows: subjects.map(([label, v]) => row(label, v, subjects[0][1])),
@@ -71,7 +81,7 @@ const cards: Card[] = [
 const { members } = getStore();
 const people = [...members.values()].filter(isCurrent).map((m) => ({ m, seat: seatOf(m, asOf()) })).sort((a, b) => sortName(a.m.full_name).localeCompare(sortName(b.m.full_name)));
 const district = people.filter((p) => p.seat?.kind === "district").sort((a, b) => (a.seat as { n: number }).n - (b.seat as { n: number }).n), large = people.filter((p) => p.seat?.kind !== "district");
-const data = { groups: STOPS.map(([, label]) => label), counts, palette, sq, cards, logo: `${base}/cpuf-logomark-white.svg` };
+const data = { groups: STOPS.map(([, label]) => label), counts, palette, blocks, sq, cards, logo: `${base}/cpuf-logomark-white.svg` };
 ---
 <Layout title={`Council Wrapped, ${LABEL}`} description={`See what Philadelphia City Council has done with ${n(all.length)} bills and resolutions this term, and find your own Councilmember's story.`}>
   <section class="hero">
@@ -90,7 +100,7 @@ const data = { groups: STOPS.map(([, label]) => label), counts, palette, sq, car
   </section>
   <div id="council" class="full">
     <WrappedStage name="What the whole Council did" meta={`Philadelphia City Council · ${LABEL}, through ${fmtDate(asOf())}`} first={all.length} captions={captions} source={`From phila.legistar.com · ${url}`}
-      alt={`${n(all.length)} items filed; ${n(cer)} were ceremonial and ${n(hear)} were hearings or positions; ${n(policy.length)} were policy bills, of which ${n(done.length)} passed and ${n(left.length)} have not`} />
+      alt={`${n(all.length)} items filed; ${n(cer)} were ceremonial and ${n(hear)} were hearings or positions; ${n(routine)} were routine or district business; ${n(zoning)} were zoning map changes; ${n(policy.length)} were policy bills, of which ${n(done.length)} passed and ${n(left.length)} have not`} />
   </div>
   <h2>Share a card</h2>
   <div class="cards">
@@ -112,6 +122,7 @@ const data = { groups: STOPS.map(([, label]) => label), counts, palette, sq, car
     <summary>How we count</summary>
     <p>We use Council&rsquo;s own records at phila.legistar.com, through {fmtDate(asOf())}. The term runs from January {FROM} to January {FROM + 4}, so these numbers will change.</p>
     <p><b>Kinds.</b> We sort items by published rules, not by hand, and use the same rules on <a href={`${base}/stats/members/#how`}>Charts by member</a>. When an amended bill gets its own file number, we count it separately.</p>
+    <p><b>Zoning code.</b> We count a bill as a zoning code bill when its title names Title 14 of the Philadelphia Code, the zoning code or one of its sections. They are part of the policy count. A bill counts once, however many sections it changes.</p>
     <p><b>Passed.</b> We count a bill as passed once Council passes it. The record doesn&rsquo;t show {n(done.length - law)} of these policy bills as law yet, and nearly all of those are on the Mayor&rsquo;s desk.</p>
     <p><b>Not passed.</b> We count a bill as heard once the record shows that a committee held a hearing on it. The total includes bills that sponsors withdrew and bills that members introduced for the Mayor.</p>
     <p><b>Votes.</b> We count recorded roll calls on bills filed this term, through {fmtDate(V.through)}. Council rarely publishes committee votes.</p>
@@ -121,7 +132,7 @@ const data = { groups: STOPS.map(([, label]) => label), counts, palette, sq, car
 <script>
   import { shareCard, story } from "../../lib/wrapped-client";
   const D = JSON.parse(document.getElementById("w-data")!.textContent!);
-  story(document.getElementById("council")!, { ...D, squares: D.sq.map(([c, drop, g, up]: number[]) => ({ c: [c, c, c, c, up ? 5 : c, up ? 5 : c], drop, g, up: !!up })) });
+  story(document.getElementById("council")!, { ...D, squares: D.sq.map(([c, drop, g, up]: number[]) => ({ b: c, c: [c, c, c, c, up ? 5 : c, up ? 5 : c], drop, g, up: !!up })) });
   document.querySelectorAll<HTMLButtonElement>("[data-card]").forEach((b) => b.addEventListener("click", () => shareCard(D.cards[Number(b.dataset.card)], D.logo)));
   const who = document.getElementById("who") as HTMLSelectElement;
   addEventListener("pageshow", () => { who.value = ""; });

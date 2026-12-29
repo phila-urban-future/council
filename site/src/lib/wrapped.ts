@@ -37,4 +37,16 @@ export function ceremonialShare(since: number) {
   }
   return out;
 }
+/** Bills that change the text of the zoning code, by title: they name Title 14, the zoning code or a section numbered 14-.
+ *  They sit inside the policy group. A bill that changes the map too is in the zoning group and counted there, so none counts twice. */
+const ZONING_CODE = /\btitle 14\b|zoning and planning|zoning code|(\b(chapter|sections?)|§) ?14-\d/i;
+export const isZoningCode = (b: Bill) => b.type === "Bill" && outputGroup(b) === "policy" && ZONING_CODE.test((b.title ?? "").replace(/\s+/g, " "));
+/** Zoning code and zoning map bills this term, and whether this is the most code bills over the same number of years in
+ *  any term since 2000. */
+export function zoningBills() {
+  const span = last - FROM, code = items().filter(isZoningCode), map = inGroup(items(), "zoning").filter((b) => b.type === "Bill");
+  const before: number[] = [];
+  for (let y = 2000; y < FROM; y += 4) before.push(getStore().bills.filter((b) => filedYear(b) >= y && filedYear(b) <= y + span && isZoningCode(b)).length);
+  return { code: code.length, codePassed: code.filter(passed).length, map: map.length, mapPassed: map.filter(passed).length, most: code.length > Math.max(...before) };
+}
 export const subjectOf = (b: Bill) => { const a = areaOf(b); return !a || a === "other" ? "" : areaName(a); };
