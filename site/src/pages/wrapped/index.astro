@@ -30,8 +30,9 @@ const subjects = [...subj].sort((a, b) => b[1] - a[1]).slice(0, 7);
 
 // Colors on mulberry: 0 ceremonial · 1 hearings · 2 routine · 3 zoning · 4 policy · 5 passed
 // Chosen to stay apart for color-blind readers: every pair that shares the picture is CIEDE2000 15 or more in normal, protan,
-// deutan and tritan vision, and 3:1 or better on mulberry. White only ever sits beside policy and routine. Re-check before changing one.
-const palette = ["#acacd3", "#2a9974", "#be8427", "#61fcd5", "#ffe587", "#ffffff"];
+// deutan and tritan vision, and 3:1 or better on mulberry. White only ever sits beside policy and routine. In grayscale, ceremonial, routine
+// and zoning look alike, so the block labels have to stay. Re-check before changing one.
+const palette = ["#5a97fe", "#89efd7", "#f36422", "#d085ad", "#ffe587", "#ffffff"];
 const G = ["ceremonial", "hearing", "routine", "zoning", "policy"];
 const counts = [all.length, all.length - cer, all.length - cer - hear, policy.length, done.length, left.length];
 // [starting color, step it leaves by (0 = stays), group in the last step, 1 if it passed]
