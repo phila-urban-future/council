@@ -265,6 +265,12 @@ jobs:
           HARVEST_UNTIL=$((JOB_START + FETCH_MINUTES * 60)) python collect/harvest_text.py || rc=$?
           [ "$rc" -eq 0 ] || [ "$rc" -eq 75 ] || exit "$rc"
 
+      - name: Stage 7b — earlier versions of amended bills, this Council term
+        # Each earlier version is fetched once. Like bill text, it may fail without blocking the commit.
+        if: env.SCOPED_RUN != '1'
+        continue-on-error: true
+        run: HARVEST_UNTIL=$((JOB_START + FETCH_MINUTES * 60)) python collect/harvest_versions.py --since 2024
+
       - name: Verify no genuine history regressed (fails the run, blocks the commit)
         env:
           ALLOW_ROW_LOSS: ${{ github.event.inputs.allow_row_loss }}
@@ -323,7 +329,7 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
         run: |
           scripts/publish.sh record "Weekly Legistar harvest refresh $(date -u +%Y-%m-%d)" \
-            data/processed data/bill_text export/index_bucket_crosswalk.csv \
+            data/processed data/bill_text data/bill_text_versions export/index_bucket_crosswalk.csv \
             export/members.csv export/zoning_map_amendments.csv \
             export/title_forms.csv remap_pending/
 
