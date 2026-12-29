@@ -1,7 +1,7 @@
-// node --test site/tests/     (Node 22.18 or later runs TypeScript as is)
+// node --test site/tests/*.test.ts     (Node 22.18 or later runs TypeScript as is)
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { addDays, committeeClock, dayCount, daysBetween, longDate, nextMeeting, nextStep, phillyToday } from "../src/lib/timing.ts";
+import { addDays, committeeClock, dayCount, daysBetween, longDate, nextMeeting, nextStep, phillyToday, recessedOnly } from "../src/lib/timing.ts";
 
 const TODAY = "2026-12-29";
 const step = (o: Partial<Parameters<typeof nextStep>[0]>) =>
@@ -90,4 +90,19 @@ test("a bill on the suspension calendar has to come off it first", () => {
 test("nothing for bills with the Mayor or finished", () => {
   assert.equal(step({ place: "mayor", agendas: [on("2027-01-12")] }), null);
   assert.equal(step({ place: "" }), null);
+});
+
+test("a recessed meeting is not shown as a completed hearing", () => {
+  const sent = ["introduced", "referred", "committee_agenda", "hearing_held"];
+  assert.equal(recessedOnly([["2026-12-02", "RECESSED"]], sent), "2026-12-02");
+  assert.equal(recessedOnly([["2026-12-02", "RECESSED"], ["2026-11-17", "RECESSED"]], sent), "2026-12-02");
+});
+
+test("a recessed bill that was heard, or left committee, keeps its hearing", () => {
+  const sent = ["introduced", "referred", "hearing_held"];
+  assert.equal(recessedOnly([["2026-11-17", "RECESSED"], ["2026-12-02", "HEARING HELD"]], sent), "");
+  assert.equal(recessedOnly([["2026-11-17", "RECESSED"]], [...sent, "reported"]), "");
+  assert.equal(recessedOnly([["2026-11-17", "RECESSED"]], [...sent, "final_passage_calendar"]), "");
+  assert.equal(recessedOnly([["2026-11-17", "RECESSED"]], sent, true), ""); // the transcript shows it was heard
+  assert.equal(recessedOnly([], ["introduced", "referred"]), "");
 });
