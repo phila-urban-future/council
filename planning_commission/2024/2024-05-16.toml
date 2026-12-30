@@ -32,7 +32,7 @@ motion = "to accept staff recommendation for Approval"
 moved_by = "Patrick Eiding"
 seconded_by = "Maria Gonzalez"
 seq = 5
-title = "Action Item: Subdivision plan to create two ne parcels “4B1” and “4B2” from existing parcel 4B at the Philadelphia Navy Yard. Presented By Meg Cavanaugh The reason is to straight out stormwater fees a"
+title = "Subdivision plan to create two ne parcels “4B1” and “4B2” from existing parcel 4B at the Philadelphia Navy Yard."
 
 [items.tally]
 yes = 8
@@ -76,7 +76,7 @@ motion = "to accept staff recommendation for Approval"
 moved_by = "Maria Gonzalez"
 seconded_by = "Patrick Eiding"
 seq = 6
-title = "Action Item: Request for excess impervious coverage at 724 Saint Andrew Rd in Chestnut Hill (Presented by Meg Cavanaugh) May 16,2024 I am being asked to increase the impervious coverage. The current a"
+title = "Request for excess impervious coverage at 724 Saint Andrew Rd in Chestnut Hill"
 
 [items.tally]
 yes = 8
