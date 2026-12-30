@@ -11,10 +11,18 @@ const WORD: Record<CommissionDecision["decision"], string> = {
   approved: "Recommended approval",
   approved_with_conditions: "Recommended approval, with changes or conditions",
   not_approved: "Recommended against approval",
-  extended: "Voted to take 45 more days to review it",
+  extended: "Took 45 more days to review it",
   held: "Held it",
   scheduled: "Was expected to take it up",
 };
+// How the minutes record it. Only `vote` shows a motion and a count.
+const COUNT: Record<string, string> = { yes: "yes", no: "no", abstain: "abstained", recuse: "recused", absent: "absent" };
+const vote = (tally: string) => tally.replace(/[a-z]+/g, (w) => COUNT[w] ?? w);
+const how = (r: CommissionDecision): string =>
+  r.basis === "vote" ? ` The vote: ${vote(r.tally)}.${r.moved_by ? ` ${r.moved_by} made the motion.` : ""}`
+  : r.basis === "listed_45_day" ? " The minutes list it for 45-day review and show no vote."
+  : r.basis ? " It was on a list of routine items. The minutes show no separate vote." : "";
+const plain = (s: string) => s.replace(/\d{4}-\d\d-\d\d/g, (d) => fmtDate(d));
 const known = (fn: string) => getStore().billsByNumber.has(fn);
 ---
 <section class="pcpc" aria-labelledby="pcpc-h">
@@ -24,19 +32,21 @@ const known = (fn: string) => getStore().billsByNumber.has(fn);
       <li class={`pcpc__row pcpc__row--${r.decision}`}>
         <div class="pcpc__what">{WORD[r.decision]}</div>
         <div class="small">
-          {r.commission_date ? <>At its meeting on {fmtDate(r.commission_date)}.</>
+          {r.commission_date ? <>At its meeting on {fmtDate(r.commission_date)}.{how(r)}</>
             : r.decision === "scheduled" ? <>Planning staff expected this on {fmtDate(r.expected_date)}. We have no record of the decision.</>
             : <>{`Reported to Council in a letter ${r.letter_date_kind === "letter" ? "dated" : "filed"} ${fmtDate(r.letter_date)}`}, which doesn&rsquo;t give the meeting date.
               {r.expected_date && <> Planning staff had expected the Commission to take it up on {fmtDate(r.expected_date)}.</>}</>}
         </div>
+        {(r.disagreement || r.minutes_note) && <div class="small">Note: {plain([r.disagreement, r.minutes_note].filter(Boolean).map((s) => s.replace(/\.$/, "") + ".").join(" "))}</div>}
         <div class="small muted">Source: {[
+          r.minutes_url && <><a href={r.minutes_url}>Commission minutes, {fmtDate(r.commission_date)}</a> (PDF)</>,
           r.letter_file && <><a href={known(r.letter_file) ? `${base}/bills/${r.letter_file}/` : r.letter_url}>Mayor&rsquo;s letter {r.letter_file}</a></>,
           r.testimony_key && <><a href={r.testimony_url}>Planning staff&rsquo;s testimony, {fmtDate(r.testimony_date)}</a> (PDF)</>,
         ].filter(Boolean).map((x, i) => <>{i > 0 && " · "}{x}</>)}</div>
       </li>
     ))}
   </ol>
-  <p class="how">The City Planning Commission advises Council on zoning and some other bills. Council can pass a bill the Commission opposed. Our record is incomplete: a decision can be missing here. <a href={`${base}/data/`}>About the data</a></p>
+  <p class="how">The City Planning Commission advises Council on zoning and some other bills. Council can pass a bill the Commission opposed. The City posts the Commission&rsquo;s minutes months later, so recent decisions often have no vote count yet, and some can be missing. <a href={`${base}/data/`}>About the data</a></p>
 </section>
 <style>
   .pcpc { margin: 20px 0; }

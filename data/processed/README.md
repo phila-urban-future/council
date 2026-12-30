@@ -220,18 +220,23 @@ the Mayor's actions, and the Council President's referrals between sessions.
 
 ## `planning_commission.csv` — City Planning Commission decisions on bills
 
-**Key:** `(file_number, letter_file, testimony_key, decision)`. One row per decision, oldest first for each bill,
+**Key:** `(file_number, commission_date, letter_file, testimony_key, decision)`. One row per decision, oldest first for each bill,
 since January 2024. Built by `pipeline/planning_commission.py`; see its docstring, and "Planning Commission" in
 [`docs/DATA_NOTES.md`](../../docs/DATA_NOTES.md) for what is missing.
 
 | column | notes |
 |---|---|
 | `file_number` | the bill, without any `-A` |
-| `decision` | `approved`, `approved_with_conditions`, `not_approved`, `extended` (voted to take 45 more days), `held`, or `scheduled` (staff expected the Commission to take it up; no decision found) |
-| `commission_date` | the day the Commission met, from testimony; blank when only a letter records the decision |
+| `decision` | `approved`, `approved_with_conditions`, `not_approved`, `extended` (45 more days to review), `held`, or `scheduled` (staff expected the Commission to take it up; no decision found) |
+| `commission_date` | the day the Commission met, from its minutes or staff's testimony; blank when only a letter records the decision |
 | `expected_date` | the meeting staff said to expect; not confirmed |
+| `basis` | how the minutes record it: `vote`; `administrative` or `in_accord` (approved on a list, with no vote shown); `listed_45_day` (on the list for 45-day review, with no vote shown). Blank when no minutes record it |
+| `moved_by`, `seconded_by`, `tally` | from the minutes, such as `6 yes, 2 absent`. How each commissioner voted is in [`planning_commission/`](../../planning_commission) |
+| `minutes_note` | a mistake or oddity in the minutes that affects the row |
+| `minutes_url` | the City's PDF |
 | `letter_file`, `letter_date`, `letter_date_kind`, `letter_note`, `letter_url` | the Mayor's letter: its file number, date (`letter` = the date on it, `filed` = the day Council received it), the City's wording, and link |
 | `testimony_key`, `testimony_date`, `testimony_quote`, `testimony_url` | the transcript (`committee_hearings.csv`), hearing date, staff's sentence, and the City's PDF |
+| `disagreement` | where the sources contradict each other |
 
 ## `meeting_index.csv` — every session and committee meeting, back to 2000
 

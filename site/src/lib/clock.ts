@@ -63,8 +63,11 @@ export function timingOf(b: Bill): BillTiming | undefined {
 export interface CommissionDecision {
   file_number: string; decision: "approved" | "approved_with_conditions" | "not_approved" | "extended" | "held" | "scheduled";
   commission_date: string; expected_date: string;
+  basis: "vote" | "administrative" | "in_accord" | "listed_45_day" | ""; moved_by: string; seconded_by: string;
+  tally: string; minutes_note: string; minutes_url: string;
   letter_file: string; letter_date: string; letter_date_kind: "letter" | "filed" | ""; letter_note: string; letter_url: string;
   testimony_key: string; testimony_date: string; testimony_quote: string; testimony_url: string;
+  disagreement: string;
 }
 let commission: Map<string, CommissionDecision[]> | null = null;
 /** The Planning Commission's decisions on a bill, oldest first. An amended copy (-A) shows its original's: the

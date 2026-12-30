@@ -49,6 +49,8 @@ agenda items, or roll calls, ends red after saving and publishing what passed th
 | `rollcalls.py` | roll-call votes |
 | `agendas.py` | Council meeting agendas (the agenda watch) |
 | `transcripts_enumerate.py`, `committee_votes.py` | committee transcripts and the votes parsed from them |
+| `commission_testimony.py` | Planning staff's testimony on Commission decisions, from the committee transcripts |
+| `commission_minutes.py` | the City Planning Commission's minutes, from PDFs downloaded by hand (needs poppler) |
 | `remap_*.py` | the zoning map service: bills' pending remaps |
 | `pending_refresh.py` | which bills to re-fetch between weekly runs |
 | `refetch_plan.py` | which detail pages the weekly run fetches again |

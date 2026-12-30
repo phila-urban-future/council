@@ -199,8 +199,12 @@ The rules are Council's for the 2024-2027 term, Resolution 240001:
 
 `data/processed/planning_commission.csv` has the City Planning Commission's
 decisions on Council bills since January 2024, one row per decision, including
-votes to take 45 more days. It joins two sources, and every row links to them:
+decisions to take 45 more days. It joins three sources, and every row links to
+them:
 
+- **The Commission's minutes**, one record per meeting in
+  [`planning_commission/`](../planning_commission): the date, the motion, who
+  made it, the count, and how each commissioner voted.
 - **The Mayor's letters.** The Mayor sends Council the Commission's
   recommendations, and Legistar files each letter as a communication. They give
   the decision, not the date the Commission met.
@@ -209,21 +213,34 @@ votes to take 45 more days. It joins two sources, and every row links to them:
 
 What to know before using it:
 
-- **It is incomplete.** Of 294 decisions, 83 have a confirmed meeting date. A
+- **It is incomplete.** When this was written (December 2026) it had 324
+  decisions on 298 bills: 291 are in minutes, and 305 have a meeting date. A
   bill with no row may still have been reviewed.
-- **Long letters are cut off.** Legistar's title field stops at 600 characters,
-  so bills late in eight letters from June 2024 to June 2026 are missing
-  unless staff testified on them. The full letters are attached in Legistar; we
-  have not read them. Since October 2026 the agendas have the full text.
-- **A bill listed with no note counts as approved.** The letters mark only the
-  other outcomes. Staff's testimony covers 47 of those listings, and all 47 were
-  approvals.
+- **Minutes come late.** We read the 33 sets the City had posted for February
+  2024 through September 2026. Later decisions rest on letters and testimony.
+  New minutes are added by hand.
+- **Not every decision has a recorded vote.** The minutes approve many routine
+  bills from a list, and list some bills for 45-day review, without showing a
+  motion or a count. `basis` says which. The Mayor's letters still call some of
+  those 45-day reviews a Commission vote.
+- **The minutes have mistakes.** Some counts don't match the marks beside
+  commissioners' names, some bill numbers are misprinted, and one heading has
+  the wrong date. We correct a number, date or decision only when another source
+  settles it. `minutes_note` says what we found.
+- **Sources sometimes disagree.** `disagreement` says how. When only one of them
+  mentions amendments or conditions, the row says `approved_with_conditions`.
+- **A bill a letter lists with no note counts as approved.** The letters mark
+  only the other outcomes. The minutes cover 206 of those listings, and all 206
+  were approvals, two of them with conditions.
+- **Eight long letters were cut off** in Legistar's 600-character title field.
+  `data/planning_commission_letters.csv` has their full text, copied from their
+  Legistar pages. Since October 2026 the agendas have the full text.
 - **`expected_date` is not a hearing date.** Staff sometimes testify before the
   Commission meets. It is the meeting they said to expect.
-- `extended` means the Commission voted to take 45 more days. We don't show when
-  that time runs out, because the sources don't say which day it is counted from.
-- The Commission's own minutes are the better source for meeting dates and
-  member votes. They are PDFs on the City's site and are not read here.
+- We don't show when a 45-day extension runs out. The sources don't say which
+  day it is counted from.
+- The minutes' PDFs include sign-in sheets and letters with the public's contact
+  details. We link to the City's copies and don't keep the PDFs or their text.
 
 ## Not included (yet)
 
