@@ -46,6 +46,20 @@ class CpufIssues(unittest.TestCase):
         new = len(set(self.built) - {r["file_number"] for r in self.committed})
         print(f"\n{new} bills added since bill_cpuf_issues.csv was built (the site build tags them)")
 
+    def test_hearing_resolutions_and_permit_parking(self):
+        def issues(kind, topic, title):
+            rows = B.build([{"file_number": "x", "work_kind": kind, "title": title, "index_terms": ""}], {"x": [topic]})
+            return rows[0]["issues"] if rows else ""
+        land, parking = "Land Bank & vacant property", B.PARKING_TOPIC
+        self.assertEqual(issues("other_resolution", land, "Authorizing the Committee on Housing to hold hearings on the Philadelphia Land Bank"), "vacant_blight")
+        self.assertEqual(issues("other_resolution", land, "Authorizing the Philadelphia Land Bank to dispose of 2200 N. Cleveland Street"), "")
+        for title in ("Permit Parking Districts, by extending temporary parking permits and setting new permit application fees",
+                      "Issuance of Resident Parking Permits", "Permit Parking Districts, by changing district boundaries and adjusting the fee"):
+            self.assertEqual(issues("code_amendment", parking, title), "roads_highways", title)
+        for title in ("Permit Parking Districts, by amending the boundaries of District 16", "Permit Parking Districts, by establishing new permit parking districts",
+                      "Parking Regulations, by prohibiting parking on one block of Pine Street"):
+            self.assertEqual(issues("code_amendment", parking, title), "", title)
+
     def test_only_tax_abatements_are_property_tax(self):
         def topics(title, terms=""):
             return B.topics_from_rules({"title": title, "index_terms": terms})
