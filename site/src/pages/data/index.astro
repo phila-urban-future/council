@@ -15,7 +15,7 @@ const feed = (id: string) => `${import.meta.env.BASE_URL}alerts/${id}.xml`;
     <li>Subject areas in <code>taxonomy/</code>, shared with the <a href="https://data.cpuf.org/pa-legislature/">Pennsylvania General Assembly record</a>.</li>
   </ul>
   <h2 id="follow">Follow an issue</h2>
-  <p>RSS feeds of housing and transportation bills: new bills, hearings and Council agendas, and bills that pass or are signed. Paste a feed&rsquo;s address into a feed reader, or into Slack with <code>/feed subscribe</code>. Issues are matched by computer from the Clerk&rsquo;s subject tags, so some are missed or wrong.</p>
+  <p>RSS feeds of housing and transportation bills: new bills, hearings and Council agendas, and bills that pass or are signed. Paste a feed&rsquo;s address into a feed reader, or into Slack with <code>/feed subscribe</code>. Issues are matched by computer from the Clerk&rsquo;s subject tags, so some are missed or wrong. <a href={`${import.meta.env.BASE_URL}issues/`}>Each issue has a page</a>, and you can <a href={`${import.meta.env.BASE_URL}flag/`}>flag a bill that&rsquo;s in the wrong one</a>.</p>
   {Object.entries(CPUF_GROUPS).map(([g, label]) => <p><a href={feed(g)}><b>All of {label.toLowerCase()}</b></a>: {cpufIssues().filter((i) => i.group === g).map((i, n) => <>{n > 0 && " · "}<a href={feed(i.id)}>{i.name}</a></>)}</p>)}
   <p class="small">The same issues are followed in the <a href="https://data.cpuf.org/pa-legislature/issues/#cpuf">Pennsylvania General Assembly record</a>. For software: <a href={`${import.meta.env.BASE_URL}alerts/events.json`}>the last 90 days as JSON</a>.</p>
 

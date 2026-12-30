@@ -74,6 +74,8 @@ jobs:
           # empty and the forms and the Get updates link are left out. Pull request
           # builds (checked here, never published) see the same value as main.
           BUTTONDOWN_USERNAME: ${{ vars.BUTTONDOWN_USERNAME }}
+          # Set to 1 to offer "Follow by email" on issue pages. Leave unset until emails for one issue are being sent.
+          ISSUE_EMAIL: ${{ vars.ISSUE_EMAIL }}
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

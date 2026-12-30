@@ -1,0 +1,75 @@
+---
+// One CPUF issue: how to follow it, what just happened, and the newest bills.
+import Layout from "../../layouts/Layout.astro";
+import { issueEvents } from "../../lib/alerts";
+import { type FollowIssue, billsOn, flagPath, followIssues, issueEmail, issueTag } from "../../lib/issues";
+import { fmtDate, outGroup, shortTitle, statusLabel, typeLabel } from "../../lib/data";
+
+export function getStaticPaths() {
+  return followIssues().map((issue) => ({ params: { issue: issue.id }, props: { issue } }));
+}
+interface Props { issue: FollowIssue }
+const { issue } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const feed = new URL(`${base}/alerts/${issue.id}.xml`, Astro.site).href;
+const bills = billsOn(issue.id);
+const activity = issueEvents(issue.id).slice(0, 10);
+const user = process.env.BUTTONDOWN_USERNAME;
+const email = issueEmail && (user || process.env.SIGNUP_PREVIEW === "1");
+const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" }[outGroup(o)]);
+---
+<Layout title={`${issue.name}: Council bills on this issue`} description={`Philadelphia City Council bills on ${issue.name.toLowerCase()}: ${bills.length.toLocaleString()} since 2000. Follow new bills, hearings and votes.`}>
+  <p class="small muted"><a href={`${base}/issues/`}>Issues</a> › {issue.group}</p>
+  <h1>{issue.name}</h1>
+  <p class="how">{bills.length.toLocaleString()} bills and resolutions since 2000.</p>
+
+  <section class="follow" id="follow" aria-labelledby="follow-h">
+    <h2 id="follow-h">Follow this issue</h2>
+    <p>New bills, hearings and Council agendas, and bills that pass or are signed.</p>
+    {email && <form action={user ? `https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(user)}` : "#"} method="post" target="popupwindow"
+      onsubmit={user ? `window.open('https://buttondown.com/${encodeURIComponent(user)}', 'popupwindow')` : "return false"}>
+      <label for="follow-email"><b>By email</b></label>
+      <div class="row"><input type="email" name="email" id="follow-email" required autocomplete="email" placeholder="you@example.org" /><button type="submit">Follow by email</button></div>
+      <input type="hidden" name="tag" value="Council site" /><input type="hidden" name="tag" value={issueTag(issue.name)} /><input type="hidden" name="embed" value="1" />
+      <p class="small">One email a week, with the issues you follow, and none in a week without news. To follow more, sign up on each issue&rsquo;s page with the same address.</p>
+      <p class="small muted">Your address goes to <a href="https://buttondown.com/legal/privacy">Buttondown</a>, which sends CPUF&rsquo;s email. You&rsquo;ll get an email to confirm, and every email has an unsubscribe link.</p>
+    </form>}
+    <label for="follow-feed"><b>In a feed reader or Slack</b></label>
+    <div class="row"><input type="text" id="follow-feed" readonly value={feed} /><button type="button" id="copy" hidden>Copy address</button></div>
+    <p class="small muted" id="copied" role="status">Paste this address into a feed reader. In Slack, type <code>/feed subscribe</code> and then the address.</p>
+  </section>
+
+  {activity.length > 0 && <>
+    <h2>Latest activity</h2>
+    <ul class="recent">{activity.map((e) => <li><a href={`${base}${e.path}`}><b>{e.title}</b></a> <span class="muted small">· {fmtDate(e.date)}</span><br /><span class="small">{shortTitle(e.about)}</span></li>)}</ul>
+  </>}
+
+  <h2>Newest bills</h2>
+  <ul class="recent">{bills.slice(0, 30).map((b) => (
+    <li><a href={`${base}/bills/${b.file_number}/`}><b>{typeLabel(b.type)} {b.file_number}</b></a> <span class={`chip tone-${tone(b.outcome)}`}>{statusLabel(b.status) || b.outcome}</span>
+      <span class="muted small"> · {fmtDate(b.file_created)} · <a href={`${base}${flagPath(b.file_number)}`} rel="nofollow" aria-label={`Wrong issue for ${b.file_number}? Tell us`}>Wrong issue?</a></span><br />
+      <span class="small">{b.title ? shortTitle(b.title) : ""}</span></li>))}</ul>
+  <p class="small muted">A computer matches bills to issues from the Clerk&rsquo;s subject tags and bill titles, so some are missed or wrong. Know of one that&rsquo;s missing? <a href={`${base}/flag/`}>Tell us</a>.</p>
+</Layout>
+<script>
+  const b = document.querySelector<HTMLButtonElement>("#copy")!, f = document.querySelector<HTMLInputElement>("#follow-feed")!;
+  b.hidden = false;
+  b.addEventListener("click", async () => {
+    f.select();
+    let ok = true;
+    try { await navigator.clipboard.writeText(f.value); } catch { ok = false; }
+    b.textContent = ok ? "Copied" : "Press Ctrl+C or Cmd+C";
+    setTimeout(() => (b.textContent = "Copy address"), 2500);
+  });
+</script>
+<style>
+  .follow { border: 1px solid var(--line); border-left: 5px solid var(--accent); border-radius: 8px; padding: 14px 18px; margin: 16px 0; max-width: 760px; scroll-margin-top: 16px; }
+  .follow h2 { margin: 0 0 4px; font-size: 1.2rem; }
+  .follow p { margin: 0 0 10px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 6px; }
+  .row input { flex: 1 1 260px; min-width: 0; padding: 8px 12px; font: inherit; border: 1px solid var(--muted); border-radius: 6px; }
+  .row button { padding: 8px 16px; font: inherit; font-weight: 600; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  .row button:hover { background: #fff; color: var(--accent); }
+  .recent { list-style: none; padding: 0; }
+  .recent li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+</style>

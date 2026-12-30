@@ -1,0 +1,71 @@
+---
+// Tell CPUF a bill is in the wrong issue, or missing from one. There is no server: the page writes the message and
+// opens it in the reader's email or on GitHub. Bill pages link here with ?bill=<file number>&on=<its issues now>.
+import Layout from "../../layouts/Layout.astro";
+import { REPO } from "../../lib/data";
+import { followIssues } from "../../lib/issues";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const issues = followIssues();
+const groups = [...new Set(issues.map((i) => i.group))];
+---
+<Layout title="Flag a bill in the wrong issue" description="Tell CPUF when a City Council bill is filed under the wrong issue, or missing from one.">
+  <h1>Is this bill in the wrong issue?</h1>
+  <p class="how">A computer matches bills to issues, so some are wrong. Check the issues this bill should have. A person at CPUF decides whether to change it.</p>
+  <form id="flag" data-repo={REPO} data-root={new URL(`${base}/bills/`, Astro.site).href}>
+    <p><label for="bill"><b>Bill number</b></label><br /><input type="text" id="bill" inputmode="numeric" maxlength="12" placeholder="240335" required /></p>
+    <fieldset><legend><b>Issues it should have</b></legend>
+      {groups.map((g) => <div class="g"><span class="small muted">{g}</span>
+        {issues.filter((i) => i.group === g).map((i) => <label><input type="checkbox" name="issue" value={i.id} data-name={i.name} /> {i.name}</label>)}</div>)}
+      <p class="small muted">Leave them all unchecked if it doesn&rsquo;t belong in any.</p>
+    </fieldset>
+    <p><label for="why"><b>Why?</b> <span class="muted">(optional)</span></label><br /><textarea id="why" rows="3" maxlength="600"></textarea></p>
+    <p class="send"><button type="submit" value="email">Write the email</button> <button type="submit" value="github" class="alt">Post on GitHub instead</button></p>
+    <p class="small muted" id="msg" role="status">The email opens in your email app, addressed to info@cpuf.org, and you send it from there. GitHub posts are public and need an account.</p>
+  </form>
+  <noscript><p class="note">This form needs JavaScript. You can also email the bill number and the right issue to <a href="mailto:info@cpuf.org">info@cpuf.org</a>.</p></noscript>
+</Layout>
+<script>
+  const form = document.querySelector<HTMLFormElement>("#flag")!;
+  const bill = form.querySelector<HTMLInputElement>("#bill")!, why = form.querySelector<HTMLTextAreaElement>("#why")!, msg = form.querySelector("#msg")!;
+  const boxes = [...form.querySelectorAll<HTMLInputElement>("[name=issue]")];
+  const q = new URLSearchParams(location.search);
+  const from = (q.get("bill") ?? "").replace(/[^0-9A-Za-z-]/g, "").slice(0, 12);
+  const on = new Set((q.get("on") ?? "").split(","));
+  bill.value = from;
+  for (const b of boxes) b.checked = on.has(b.value);
+  const now = boxes.filter((b) => b.checked).map((b) => b.dataset.name);
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const n = bill.value.replace(/[^0-9A-Za-z-]/g, "");
+    const want = boxes.filter((b) => b.checked).map((b) => b.dataset.name);
+    // What the bill has now is only known for the bill the reader came from.
+    const known = !!from && n === from;
+    if (known && want.join() === now.join() && !why.value.trim()) {
+      msg.textContent = "Nothing has changed yet. Check or uncheck an issue, or say what's wrong.";
+      return;
+    }
+    const subject = `Issue flag: ${n}`;
+    const body = [`Bill: ${n}`, `${form.dataset.root}${n}/`, "", ...(known ? [`Issues now: ${now.join(", ") || "none"}`] : []),
+      `Should be: ${want.join(", ") || "none"}`, ...(why.value.trim() ? ["", `Why: ${why.value.trim()}`] : [])].join("\n");
+    const pair = `subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.replace(/\n/g, "\r\n"))}`;
+    if (((e as SubmitEvent).submitter as HTMLButtonElement | null)?.value === "github") {
+      window.open(`${form.dataset.repo}/issues/new?title=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`, "_blank", "noopener");
+      msg.textContent = "GitHub opened in a new tab. Submit it there to finish.";
+    } else {
+      location.href = `mailto:info@cpuf.org?${pair}`;
+      msg.textContent = "Your email app should open with the message filled in. Send it to finish. If nothing opened, email info@cpuf.org.";
+    }
+  });
+</script>
+<style>
+  form { max-width: 760px; }
+  fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 10px 16px; margin: 0; }
+  .g { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px 16px; margin: 6px 0 14px; }
+  .g > span { grid-column: 1 / -1; }
+  .g label { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; }
+  .g input { accent-color: var(--accent); margin-top: 5px; }
+  textarea { width: 100%; font: inherit; padding: 8px 10px; border: 1px solid var(--ink); border-radius: 6px; }
+  .send { display: flex; flex-wrap: wrap; gap: 8px; }
+  button { padding: 9px 18px; font: inherit; font-weight: 600; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  button.alt { background: #fff; color: var(--accent); }
+</style>
