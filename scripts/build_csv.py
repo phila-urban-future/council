@@ -142,6 +142,10 @@ def main():
             "meeting_date": m["meeting_date"], **i}
            for m in meetings for i in m.get("items", [])))
 
+    cols = ["meeting_id", "body", "body_slug", "meeting_date", "meeting_time", "location", "status", "note",
+            "source", "source_url", "agenda_url", "first_seen_utc", "agenda_first_seen_utc"]
+    write("public_meetings.csv", cols, records("public_meetings"))
+
 
 if __name__ == "__main__":
     main()

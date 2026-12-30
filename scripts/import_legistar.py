@@ -244,6 +244,13 @@ def write_ndjson(path: str, recs: list[dict]) -> None:
             fh.write(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n")
 
 
+def public_meetings(src: str) -> list[dict]:
+    path = os.path.join(src, "data", "processed", "public_meetings.csv")
+    if not os.path.exists(path):
+        return []
+    return [clean(dict(m)) for m in rows(path)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True, help="the pipeline's output folder")
@@ -252,7 +259,8 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     for name, fn in [("members", members), ("bills", bills),
                      ("committee_hearings", hearings), ("bill_text", bill_text),
-                     ("meetings", meetings)]:
+                     ("meetings", meetings),
+                     ("public_meetings", public_meetings)]:
         recs = fn(a.src)
         write_ndjson(os.path.join(a.out, f"{name}.ndjson"), recs)
         print(f"{name:20s} {len(recs):>6,} records", file=sys.stderr)
