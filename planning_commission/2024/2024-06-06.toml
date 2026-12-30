@@ -48,6 +48,7 @@ seconded_by = "Maria Gonzalez"
 seq = 7
 
 [items.tally]
+abstain = 3
 no = 1
 yes = 5
 
@@ -429,12 +430,12 @@ decision = "approved_with_conditions"
 file_numbers = ["240473"]
 motion = "the Commission to accept staff recommendation for approval, with amendments"
 moved_by = "Michael Johns"
-note = "The votes marked by name don't add up to the totals printed in the minutes."
+note = "The minutes print the count as 8-1 but name the 1 as abstaining or recused."
 seconded_by = "Cheryl Gaston"
 seq = 15
 
 [items.tally]
-no = 1
+abstain = 1
 yes = 8
 
 [[items.votes]]

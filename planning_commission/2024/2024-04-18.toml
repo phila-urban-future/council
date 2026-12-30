@@ -25,12 +25,12 @@ decision = "approved"
 file_numbers = ["240215"]
 motion = "accept staff recommendation for approval"
 moved_by = "Michael Johns"
-note = "The votes marked by name don't add up to the totals printed in the minutes."
+note = "The minutes print the count as 7-1 but name the 1 as abstaining or recused."
 seconded_by = "Ximena Valle"
 seq = 4
 
 [items.tally]
-no = 1
+recuse = 1
 yes = 7
 
 [[items.votes]]
@@ -71,12 +71,12 @@ decision = "approved"
 file_numbers = ["240216"]
 motion = "accept staff recommendation for approval"
 moved_by = "Joseph Syrnick"
-note = "The votes marked by name don't add up to the totals printed in the minutes."
+note = "The minutes print the count as 7-1 but name the 1 as abstaining or recused."
 seconded_by = "Ximena Valle"
 seq = 5
 
 [items.tally]
-no = 1
+recuse = 1
 yes = 7
 
 [[items.votes]]
