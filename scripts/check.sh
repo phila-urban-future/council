@@ -18,7 +18,15 @@ sheets="members bills committee_hearings bill_text meetings planning_commission"
 
 rm -rf "$work"
 mkdir -p "$work/ndjson"
+committed=""
 for sheet in $sheets; do
+  # A pull request that adds a sheet rehearses publishing on top of main, which doesn't have the sheet yet.
+  if ! git cat-file -e "HEAD:.gitsheets/$sheet.toml" 2>/dev/null; then
+    echo "::warning::$sheet: not in this commit, so not checked"
+    : > "$work/ndjson/$sheet.ndjson"
+    continue
+  fi
+  committed="$committed $sheet"
   $axi query "$sheet" --ndjson-out="$work/ndjson/$sheet.ndjson" > /dev/null
   echo "$sheet: $(wc -l < "$work/ndjson/$sheet.ndjson") records"
 done
@@ -26,7 +34,7 @@ done
 python3 scripts/plan_load.py "$work/ndjson" "$work/plan" > /dev/null
 
 fail=0
-for sheet in $sheets; do
+for sheet in $committed; do
   if [ -s "$work/plan/$sheet.delete" ]; then
     echo "::error::$sheet: export is missing records that are committed"
     head "$work/plan/$sheet.delete"
