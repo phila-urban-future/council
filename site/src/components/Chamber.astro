@@ -18,36 +18,45 @@ const seats: S[] = Object.entries(rc.votes).map(([id, vote]) => {
 const district = seats.filter((s) => s.d).sort((a, b) => a.d! - b.d! || a.last.localeCompare(b.last));
 const atLarge = seats.filter((s) => !s.d).sort((a, b) => sortName(a.name).localeCompare(sortName(b.name)));
 
-const W = 520, cx = W / 2, cy = 236;
-const place = (row: S[], R: number, r: number) => row.map((s, i) => {
-  const a = Math.PI * (1 - (i + 0.5) / row.length);
-  return { ...s, x: cx + R * Math.cos(a), y: cy - R * Math.sin(a), r };
+// Both arcs run the full half circle, so their end seats sit on one baseline. The inner radius puts its full row of
+// 7 at-large seats STEP apart, and the outer arc is STEP beyond it. That leaves the 10 district seats 66 apart, so the
+// gaps look the same in every direction.
+const SEAT = 27, STEP = 65;
+const INNER = STEP / (2 * Math.sin(Math.PI / 12)), OUTER = INNER + STEP;
+const EDGE = SEAT + 1;
+const W = 2 * (OUTER + EDGE), cx = W / 2, cy = OUTER + EDGE;
+const place = (row: S[], R: number) => row.map((s, i) => {
+  const a = row.length > 1 ? Math.PI * (1 - i / (row.length - 1)) : Math.PI / 2;
+  return { ...s, x: cx + R * Math.cos(a), y: cy - R * Math.sin(a) };
 });
-const drawn = [...place(atLarge, 116, 25), ...place(district, 200, 26)];
+const drawn = [...place(atLarge, INNER), ...place(district, OUTER)];
+// Shrink a long name to fit across its seat, instead of cutting it off.
+const fit = (name: string, max: number, room: number) => Math.min(max, room / (name.length * 0.6)).toFixed(1);
 const need = Math.floor(seats.length / 2) + 1;
 const ink = (v: string) => (v === "Ayes" || v === "Nays" ? "#fff" : EMPTY_VOTE.has(v) ? "#6b6468" : "#fff");
 const label = (v: string) => ({ Ayes: "Yes", Nays: "No" } as Record<string, string>)[v] ?? v;
 ---
-<svg class="chamber" viewBox={`0 0 ${W} ${cy + 14}`} role="img" aria-label={`Roll call by seat: ${seats.length} members`}>
+<svg class="chamber" viewBox={`0 0 ${W.toFixed(1)} ${(cy + EDGE).toFixed(1)}`} role="img" aria-label={`Roll call by seat: ${seats.length} members`}>
   {drawn.map((s) => (
     <a href={`${base}/members/${s.id}/`}>
       <title>{s.name}{s.d ? ` · District ${s.d}` : " · At-large"}: {label(s.vote)}</title>
-      <circle cx={s.x} cy={s.y} r={s.r} fill={VOTE_COLORS[s.vote] ?? "#fff"}
-        stroke={EMPTY_VOTE.has(s.vote) ? "#b9b3b6" : "var(--bg, #fff)"} stroke-width={EMPTY_VOTE.has(s.vote) ? 1.5 : 3}
+      <circle cx={s.x} cy={s.y} r={SEAT} fill={VOTE_COLORS[s.vote] ?? "#fff"}
+        stroke={EMPTY_VOTE.has(s.vote) ? "#b9b3b6" : "none"} stroke-width="1.5"
         stroke-dasharray={EMPTY_VOTE.has(s.vote) ? "4 3" : undefined} />
       {s.d
-        ? <><text x={s.x} y={s.y - 1} text-anchor="middle" font-size="13" font-weight="700" fill={ink(s.vote)}>{s.d}</text>
-            <text x={s.x} y={s.y + 11} text-anchor="middle" font-size="8.5" fill={ink(s.vote)}>{s.last.slice(0, 10)}</text></>
-        : <text x={s.x} y={s.y + 3.5} text-anchor="middle" font-size="9.5" font-weight="700" fill={ink(s.vote)}>{s.last.slice(0, 10)}</text>}
-      {s.vote === "Nays" && <text x={s.x + s.r * 0.72} y={s.y - s.r * 0.5} text-anchor="middle" font-size="12" font-weight="800" fill="#7a3a0f">✕</text>}
+        ? <><text x={s.x} y={s.y} text-anchor="middle" font-size="14" font-weight="700" fill={ink(s.vote)}>{s.d}</text>
+            <text x={s.x} y={s.y + 11} text-anchor="middle" font-size={fit(s.last, 9, 44)} fill={ink(s.vote)}>{s.last}</text></>
+        : <text x={s.x} y={s.y + 3.5} text-anchor="middle" font-size={fit(s.last, 10, 48)} font-weight="700" fill={ink(s.vote)}>{s.last}</text>}
+      {s.vote === "Nays" && <g class="chamber__no" transform={`translate(${s.x + SEAT * 0.707} ${s.y - SEAT * 0.707})`}>
+        <circle r="7.5" fill="#fff" stroke="#7a3a0f" stroke-width="1.5" /><path d="M-2.6-2.6 2.6 2.6M2.6-2.6-2.6 2.6" stroke="#7a3a0f" stroke-width="1.8" stroke-linecap="round" /></g>}
     </a>
   ))}
-  <text x={cx} y={cy - 6} text-anchor="middle" font-size="11" fill="#6b6468">{need} needed to pass</text>
+  <text x={cx} y={cy + 4} text-anchor="middle" font-size="12" fill="#6b6468">{need} needed to pass</text>
 </svg>
 <p class="chamber__key small muted">Outer arc: district seats 1–10. Inner arc: at-large. Hover or tap a seat for the member.</p>
 <style>
   .chamber { width: 100%; max-width: 520px; display: block; margin: 6px 0 0; }
   .chamber text { font-family: inherit; pointer-events: none; }
-  .chamber a:hover circle, .chamber a:focus circle { opacity: 0.82; }
+  .chamber a:hover > circle, .chamber a:focus > circle { opacity: 0.82; }
   .chamber__key { margin: 2px 0 8px; }
 </style>
