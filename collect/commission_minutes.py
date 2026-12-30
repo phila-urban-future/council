@@ -197,7 +197,8 @@ def from_prose(text: str) -> list[dict]:
         words_of = re.split(r"(?:Chair\w*|Vice Chair|Acting Chair) \w+ polled", inner)[0]
         if "adjourn" in words_of:
             continue
-        items.append({"title": head[a.start():][:400], "motion": words(re.sub(r"\(\d\d:\d\d:\d\d\)", "", words_of)).strip(" ."), "moved_by": person(moved),
+        title = re.split(r"\(?Presented by", re.sub(r"^Action Items?:?\s*", "", head[a.start():]), maxsplit=1, flags=re.I)[0]
+        items.append({"title": title[:400], "motion": words(re.sub(r"\(\d\d:\d\d:\d\d\)", "", words_of)).strip(" ."), "moved_by": person(moved),
                       "seconded_by": person(second), "votes": votes, "totals": {"yes": int(m[5]), "no": int(m[6])},
                       "basis": "vote", "bills": [one[-1]] if one else bills, "_staff": "", **({"note": note} if note else {})})
     return items
