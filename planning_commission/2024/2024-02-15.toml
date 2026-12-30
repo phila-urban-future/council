@@ -1,0 +1,196 @@
+meeting_date = "2024-02-15"
+minutes_url = "https://www.phila.gov/media/20240321142915/PCPC-Minutes.-February-15-2024.pdf"
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["240012"]
+seq = 1
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["240086"]
+seq = 2
+
+[[items]]
+basis = "listed_45_day"
+decision = "extended"
+file_numbers = ["240063"]
+seq = 3
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["240020"]
+motion = "request 45-days review to further clarify the language of the Bill and perhaps, reword it to be clear of its intent"
+moved_by = "Cheryl Gaston"
+seconded_by = "Michael Johns"
+seq = 4
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240064"]
+motion = "accept staff recommendation for approval"
+moved_by = "Michael Johns"
+seconded_by = "Dawn Summerville"
+seq = 5
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240065"]
+motion = "accept staff recommendation for approval"
+moved_by = "Cheryl Gaston"
+seconded_by = "Tavare Brown"
+seq = 6
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240066"]
+motion = "accept staff recommendation for approval"
+moved_by = "Ximena Valle"
+seconded_by = "Michael Johns"
+seq = 7
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"

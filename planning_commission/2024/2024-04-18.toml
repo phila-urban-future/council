@@ -1,0 +1,465 @@
+meeting_date = "2024-04-18"
+minutes_url = "https://www.phila.gov/media/20240607080423/PCPC-Minutes.April-18-2024.pdf"
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240239"]
+seq = 1
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240243"]
+seq = 2
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240250"]
+seq = 3
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240215"]
+motion = "accept staff recommendation for approval"
+moved_by = "Michael Johns"
+note = "The minutes print the count as 7-1 but by name the 1 abstained or were recused."
+seconded_by = "Ximena Valle"
+seq = 4
+
+[items.tally]
+recuse = 1
+yes = 7
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "recuse"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240216"]
+motion = "accept staff recommendation for approval"
+moved_by = "Joseph Syrnick"
+note = "The minutes print the count as 7-1 but by name the 1 abstained or were recused."
+seconded_by = "Ximena Valle"
+seq = 5
+
+[items.tally]
+recuse = 1
+yes = 7
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "recuse"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240220"]
+motion = "accept staff recommendation for approval"
+moved_by = "Tavare Brown"
+seconded_by = "Adam Thiel"
+seq = 6
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240241"]
+motion = "accept staff recommendation for approval"
+moved_by = "Cheryl Gaston"
+seconded_by = "Joseph Syrnick"
+seq = 7
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["240242"]
+motion = "accept staff recommendation of not for approval"
+moved_by = "Cheryl Gaston"
+note = """The motion was to accept staff's recommendation of not for approval; the next line of the minutes says "approval". The minutes' own summary and the Mayor's letter say not for approval."""
+seconded_by = "Maria Gonzalez"
+seq = 8
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240244"]
+motion = "accept staff recommendation for approval"
+moved_by = "Joseph Syrnick"
+seconded_by = "Tavare Brown"
+seq = 9
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240281"]
+motion = "accept staff recommendation for approval"
+moved_by = "Michael Johns"
+seconded_by = "Ximena Valle"
+seq = 10
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240249"]
+motion = "accept staff recommendation for approval"
+moved_by = "Maria Gonzalez"
+seconded_by = "Cheryl Gaston"
+seq = 11
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240247"]
+motion = "accept staff recommendation for approval"
+moved_by = "Joseph Syrnick"
+seconded_by = "Maria Gonzalez"
+seq = 12
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240248"]
+motion = "accept staff recommendation for approval"
+moved_by = "Joseph Syrnick"
+seconded_by = "Michael Johns"
+seq = 13
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Woods Thomas"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"

@@ -1,0 +1,232 @@
+meeting_date = "2024-09-19"
+minutes_url = "https://www.phila.gov/media/20241121150649/PCPC-Minutes.September-19-2024.pdf"
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240578"]
+seq = 1
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240654"]
+seq = 2
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240658"]
+seq = 3
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240659"]
+seq = 4
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["240656"]
+seq = 5
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+motion = "Not for Approval"
+moved_by = "Ximena Valle"
+seconded_by = "Tavare Brown"
+seq = 6
+title = "SUBDIVISION PLAT-308 W QUEEN LANE"
+
+[items.tally]
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Altoro Hall"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["240427"]
+motion = "Not for Approval"
+moved_by = "Ximena Valle"
+seconded_by = "Tavare Brown"
+seq = 7
+
+[items.tally]
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Altoro Hall"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval"
+moved_by = "Tavare Brown"
+seconded_by = "Altoro Hall"
+seq = 8
+title = "Shared Used Path- 59th St Bridge"
+
+[items.tally]
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Altoro Hall"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved_with_conditions"
+file_numbers = ["240668"]
+motion = "Approval With Amendments"
+moved_by = "Ximena Valle"
+seconded_by = "Brian Clinton"
+seq = 9
+
+[items.tally]
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Altoro Hall"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["240661"]
+motion = "Not For Approval"
+moved_by = "Tavare Brown"
+seconded_by = "Brian Clinton"
+seq = 10
+
+[items.tally]
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Altoro Hall"
+vote = "yes"

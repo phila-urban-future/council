@@ -1,0 +1,510 @@
+meeting_date = "2025-10-16"
+minutes_url = "https://www.phila.gov/media/20251205075559/PCPC-Minutes.October-16-2025.pdf"
+
+[[items]]
+basis = "listed_45_day"
+decision = "extended"
+file_numbers = ["250834"]
+seq = 1
+
+[[items]]
+basis = "listed_45_day"
+decision = "extended"
+file_numbers = ["250845"]
+seq = 2
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250767"]
+seq = 3
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250801"]
+seq = 4
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250807"]
+seq = 5
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250847"]
+seq = 6
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250803"]
+seq = 7
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250802"]
+seq = 8
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250808"]
+seq = 9
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250772"]
+seq = 10
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250806"]
+seq = 11
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250809"]
+seq = 12
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250830"]
+seq = 13
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250835"]
+seq = 14
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250836"]
+seq = 15
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250839"]
+seq = 16
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250842"]
+seq = 17
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250706"]
+motion = "Approval"
+moved_by = "Joyce Lee"
+seconded_by = "Ximena Valle"
+seq = 18
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250719"]
+motion = "Approval"
+moved_by = "Ximena Valle"
+seconded_by = "Brian Clinton"
+seq = 19
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250811"]
+motion = "Approval"
+moved_by = "Joseph Syrnick"
+seconded_by = "Dawn Summerville"
+seq = 20
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250800"]
+motion = "Approval"
+moved_by = "Joseph Syrnick"
+seconded_by = "Tavare Brown"
+seq = 21
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["250804"]
+motion = "45 Days"
+moved_by = "Tavare Brown"
+seconded_by = "Brian Clinton"
+seq = 22
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250810"]
+motion = "Approval"
+moved_by = "Ximena Valle"
+seconded_by = "Joyce Lee"
+seq = 23
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["250721"]
+motion = "Request 45 Days"
+moved_by = "Brian Clinton"
+seconded_by = "Joseph Syrnick"
+seq = 24
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250723"]
+motion = "Approval"
+moved_by = "Brian Clinton"
+note = "The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Joyce Lee"
+seq = 25
+
+[items.tally]
+absent = 2
+yes = 2
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["250771"]
+motion = "Request 45 Day"
+moved_by = "Ximena Valle"
+seconded_by = "Joyce Lee"
+seq = 26
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"

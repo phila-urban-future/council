@@ -1,0 +1,248 @@
+meeting_date = "2024-05-16"
+minutes_url = "https://www.phila.gov/media/20240925144321/PCPC-Minutes.May-16-2024.pdf"
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240333"]
+seq = 1
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240301"]
+seq = 2
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240305"]
+seq = 3
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240384"]
+seq = 4
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "to accept staff recommendation for Approval"
+moved_by = "Patrick Eiding"
+seconded_by = "Maria Gonzalez"
+seq = 5
+title = "Subdivision plan to create two ne parcels “4B1” and “4B2” from existing parcel 4B at the Philadelphia Navy Yard."
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Dan Powers"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "to accept staff recommendation for Approval"
+moved_by = "Maria Gonzalez"
+seconded_by = "Patrick Eiding"
+seq = 6
+title = "Request for excess impervious coverage at 724 Saint Andrew Rd in Chestnut Hill"
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["240336"]
+motion = "to hold for 45 days did not accept staff recommendation for Not Approved"
+moved_by = "Patrick Eiding"
+seconded_by = "Maria Gonzalez"
+seq = 7
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240385"]
+motion = "to accept staff recommendation for Approval"
+moved_by = "Tavare Brown"
+seconded_by = "Cheryl Gaston"
+seq = 8
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["240382"]
+motion = "to accept staff recommendation for 45 Day"
+moved_by = "Patrick Eiding"
+note = "The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Cheryl Gaston"
+seq = 9
+
+[items.tally]
+no = 1
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Kathleen Grady"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"

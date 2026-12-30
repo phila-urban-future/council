@@ -1,0 +1,212 @@
+meeting_date = "2024-03-21"
+minutes_url = "https://www.phila.gov/media/20240711095625/PCPC-Minutes-March-21-2024.pdf"
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240119"]
+seq = 1
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240121"]
+seq = 2
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240122"]
+seq = 3
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240177", "240178"]
+motion = "accept staff recommendation for approval of Bill No. 240177 and 240178 Sub Fiscal Year 2024 Capital Budget and Fiscal Year 2024-2029 Capital Program Mid-Year Amendments"
+moved_by = "Michael Johns"
+seconded_by = "Dawn Summerville"
+seq = 4
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["240020"]
+motion = "accept staff recommendation of not for approval"
+moved_by = "Cheryl Gaston"
+note = "The minutes print the count as 8-1 but by name the 1 abstained or were recused."
+seconded_by = "Joseph Syrnick"
+seq = 5
+
+[items.tally]
+abstain = 1
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "abstain"
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["240058"]
+motion = "accept staff recommendation of not for approval"
+moved_by = "Patrick Eiding"
+note = "The minutes print the count as 5-4 but by name the 4 abstained or were recused."
+seconded_by = "Maria Gonzalez"
+seq = 6
+
+[items.tally]
+abstain = 4
+yes = 5
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "abstain"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "abstain"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "abstain"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "abstain"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240159"]
+motion = "accept staff recommendation for approval"
+moved_by = "Dawn Summerville"
+seconded_by = "Maria Gonzalez"
+seq = 7
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"

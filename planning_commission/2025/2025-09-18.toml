@@ -1,0 +1,115 @@
+meeting_date = "2025-09-18"
+minutes_url = "https://www.phila.gov/media/20251016152417/PCPC-Minutes-September-25-2025.pdf"
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250710"]
+seq = 1
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250716"]
+seq = 2
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250724"]
+seq = 3
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250725"]
+seq = 4
+
+[[items]]
+basis = "vote"
+decision = "approved_with_conditions"
+file_numbers = ["241064"]
+motion = "Approval with Amendments"
+moved_by = "Maria Gonzalez"
+seconded_by = "Patrick Eiding"
+seq = 5
+
+[items.tally]
+abstain = 1
+yes = 7
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "abstain"
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["250606"]
+motion = "Not For Approval"
+moved_by = "Patrick Eiding"
+seconded_by = "Dawn Summerville"
+seq = 6
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"

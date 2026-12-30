@@ -1,0 +1,571 @@
+meeting_date = "2024-06-06"
+minutes_url = "https://www.phila.gov/media/20240925144615/PCPC-Minutes.June-6-2024.pdf"
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["240426"]
+seq = 1
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["240423"]
+seq = 2
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240435"]
+seq = 3
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240493"]
+seq = 4
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240496"]
+seq = 5
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["240497"]
+seq = 6
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["240336"]
+motion = "the Commission to accept staff recommendation of not for approval"
+moved_by = "Joseph Syrnick"
+note = "An earlier motion on this item did not carry."
+seconded_by = "Maria Gonzalez"
+seq = 7
+
+[items.tally]
+abstain = 3
+no = 1
+yes = 5
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "abstain"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "abstain"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "abstain"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "no"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240415"]
+motion = "the Commission to accept staff recommendation for approval"
+moved_by = "Michael Johns"
+seconded_by = "Patrick Eiding"
+seq = 8
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved_with_conditions"
+file_numbers = ["240421"]
+motion = "the Commission to accept staff recommendation for approval, with amendments"
+moved_by = "Joseph Syrnick"
+seconded_by = "Patrick Eiding"
+seq = 9
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["240427"]
+motion = "the Commission to accept staff recommendation request for 45-days"
+moved_by = "Cheryl Gaston"
+seconded_by = "Patrick Eiding"
+seq = 10
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240432"]
+motion = "the Commission to accept staff recommendation for approval"
+moved_by = "Patrick Eiding"
+seconded_by = "Cheryl Gaston"
+seq = 11
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240499"]
+motion = "the Commission to accept staff recommendation for approval"
+moved_by = "Dawn Summerville"
+seconded_by = "Michael Johns"
+seq = 12
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240425"]
+motion = "the Commission to accept staff recommendation for approval"
+moved_by = "Maria Gonzalez"
+seconded_by = "Joseph Syrnick"
+seq = 13
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240431"]
+motion = "the Commission to accept staff recommendation for approval"
+moved_by = "Maria Gonzalez"
+seconded_by = "Joseph Syrnick"
+seq = 14
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved_with_conditions"
+file_numbers = ["240473"]
+motion = "the Commission to accept staff recommendation for approval, with amendments"
+moved_by = "Michael Johns"
+note = "The minutes print the count as 8-1 but by name the 1 abstained or were recused."
+seconded_by = "Cheryl Gaston"
+seq = 15
+
+[items.tally]
+abstain = 1
+yes = 8
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "abstain"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240382"]
+motion = "the Commission to accept staff recommendation for approval"
+moved_by = "Michael Johns"
+seconded_by = "Maria Gonzalez"
+seq = 16
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240495"]
+motion = "the Commission to accept staff recommendation for approval"
+moved_by = "Joseph Syrnick"
+seconded_by = "Patrick Eiding"
+seq = 17
+
+[items.tally]
+yes = 9
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Michael Johns"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"

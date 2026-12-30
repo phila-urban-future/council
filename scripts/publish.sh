@@ -54,7 +54,8 @@ for attempt in 1 2 3 4 5; do
     while IFS= read -r f; do foreign+=("$f"); done \
       < <(git ls-tree -r --name-only origin/main -- data export | grep -vxF -f <(printf '%s\n' "$@"))
   fi
-  for f in "${foreign[@]}" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv data/processed/meeting_index.csv data/processed/bill_durations.csv data/processed/bill_duration_summary.csv data/processed/planning_commission.csv; do
+  # The Planning Commission's records and letters are kept by hand; no run changes them, but the CSV is built from them.
+  for f in "${foreign[@]}" data/processed/events.csv data/processed/bill_stages.csv data/processed/bill_stage_events.csv data/processed/meeting_index.csv data/processed/bill_durations.csv data/processed/bill_duration_summary.csv data/processed/planning_commission.csv data/planning_commission_letters.csv planning_commission; do
     if git cat-file -e "origin/main:$f" 2>/dev/null; then
       git checkout origin/main -- "$f"
     fi

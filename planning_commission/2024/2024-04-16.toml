@@ -1,0 +1,38 @@
+meeting_date = "2024-04-16"
+minutes_url = "https://www.phila.gov/media/20240607080250/PCPC-Minutes.April-16-2024.pdf"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240177", "240178"]
+motion = "accept staff recommendation for approval of the Recommended FY2024-2029 Capital Program and FY2024 Capital Budget"
+moved_by = "Patrick Eiding"
+seconded_by = "Dawn Summerville"
+seq = 1
+
+[items.tally]
+yes = 6
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"

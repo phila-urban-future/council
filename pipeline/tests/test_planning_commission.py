@@ -64,6 +64,11 @@ class Letters(unittest.TestCase):
         self.assertEqual(read(whole + " - Not for approval")[0]["250819"], "not_approved")
         self.assertIn("250819", read(whole + SIGN)[0])   # signed, so not cut
 
+    def test_a_vote_to_reconsider_is_not_an_approval(self):
+        got, _ = read(OPEN + " on the following bills: Bill Number 250952 The Commission voted to reconsider the following "
+                      "bill: Bill Number 250848" + SIGN)
+        self.assertEqual(got, {"250952": "approved", "250848": "held"})
+
     def test_unknown_wording_is_reported_not_guessed(self):
         got, unknown = read(OPEN + " on the following bills: Bill Number 250606 - Tabled Bill Number 250608" + SIGN)
         self.assertEqual(got, {"250608": "approved"})
@@ -76,6 +81,63 @@ class Letters(unittest.TestCase):
     def test_other_communications_are_ignored(self):
         self.assertEqual(P.letter_items("I am hereby returning unsigned Bill Number 240058. The Philadelphia City Planning "
                                         "Commission considered Bill Number 240058")[0], [])
+
+
+def met(date, decision, bill="250001", basis="vote", **more):
+    return {"meeting_date": date, "minutes_url": "m",
+            "items": [{"seq": 1, "basis": basis, "decision": decision, "file_numbers": [bill], **more}]}
+
+
+def rows_of(*records):
+    return P.minutes_rows(list(records))["250001"]
+
+
+class Minutes(unittest.TestCase):
+    def test_the_letter_and_testimony_join_the_minutes(self):
+        m = met("2025-02-20", "approved", tally={"yes": 6, "absent": 2}, moved_by="A")
+        [r] = P.join([letter("250173", "2025-02-27", "approved")], [said("approved", "2025-02-20")], rows_of(m))
+        self.assertEqual((r["commission_date"], r["tally"], r["letter_file"], r["testimony_key"]),
+                         ("2025-02-20", "6 yes, 2 absent", "250173", "1-30"))
+        self.assertNotIn("disagreement", r)
+
+    def test_a_letter_goes_with_the_latest_meeting_before_it(self):
+        m = rows_of(met("2025-03-20", "approved"), met("2025-05-15", "approved"))
+        rows = P.join([letter("250593", "2025-05-29", "approved")], [], m)
+        self.assertEqual([r.get("letter_file") for r in rows], [None, "250593"])
+
+    def test_conditions_only_one_source_gives_are_kept_and_reported(self):
+        [r] = P.join([letter("250911", "2025-10-20", "approved_with_conditions", "Approval with amendments")], [],
+                     rows_of(met("2025-10-16", "approved")))
+        self.assertEqual(r["decision"], "approved_with_conditions")
+        self.assertIn("The minutes say approved; the letter says approved with conditions", r["disagreement"])
+
+    def test_opposite_decisions_stay_apart_and_say_so(self):
+        rows = P.join([letter("250911", "2025-10-20", "not_approved")], [], rows_of(met("2025-10-16", "approved")))
+        self.assertEqual(len(rows), 2)
+        self.assertTrue(all("the letter says not for approval" in r["disagreement"] for r in rows))
+
+    def test_an_extension_then_a_decision_do_not_contradict(self):
+        rows = P.join([letter("250173", "2025-02-27", "extended"), letter("250290", "2025-03-27", "approved")], [],
+                      rows_of(met("2025-02-20", "extended"), met("2025-03-20", "approved")))
+        self.assertEqual([r["letter_file"] for r in rows], ["250173", "250290"])
+        self.assertFalse(any(r.get("disagreement") for r in rows))
+
+    def test_the_minutes_date_wins_over_staffs(self):
+        [r] = P.join([], [said("held", "2025-02-21")], rows_of(met("2025-02-20", "extended")))
+        self.assertEqual((r["commission_date"], r["decision"]), ("2025-02-20", "extended"))
+        self.assertIn("2025-02-21", r["disagreement"])
+
+    def test_a_meeting_whose_minutes_leave_the_bill_out(self):
+        rows, _ = P.build([], [], [said("scheduled", "2025-06-05")], [met("2025-06-05", "approved", "250002")])
+        [r] = [r for r in rows if r["file_number"] == "250001"]
+        self.assertIn("don't list this bill", r["disagreement"])
+
+    def test_the_full_text_replaces_a_cut_title(self):
+        cut = OPEN + " on the following bills: " + " ".join(f"Bill Number 2508{i:02d}" for i in range(20))
+        row = {"file_number": "250911", "type": "COMMUNICATION", "year": "2025", "title": cut, "file_created": "10/20/2025", "url": "u"}
+        whole = {"file_number": "250911", "text": cut + " Bill Number 250820", "url": "u"}
+        self.assertNotIn("250820", {r["file_number"] for r in P.build([row], [], [])[0]})
+        self.assertIn("250820", {r["file_number"] for r in P.build([row], [], [], [], [whole])[0]})
 
 
 class Join(unittest.TestCase):

@@ -1,0 +1,184 @@
+meeting_date = "2026-06-11"
+minutes_url = "https://www.phila.gov/media/20260717080436/PCPC-Minutes-June-11-2026-Capital-Program-and-Budget.pdf"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["260200"]
+motion = "Approval"
+moved_by = "Patrick Eiding"
+note = "The minutes give no bill number; matched by title, and the Mayor's letter of the same day lists the bill."
+seconded_by = "Brian Clinton"
+seq = 1
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "absent"
+
+[[items.votes]]
+name = "Darlene Threatt"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["260201"]
+motion = "Approval"
+moved_by = "Patrick Eiding"
+note = "The minutes give no bill number; matched by title, and the Mayor's letter of the same day lists the bill."
+seconded_by = "Dawn Summerville"
+seq = 2
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "absent"
+
+[[items.votes]]
+name = "Darlene Threatt"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["260528"]
+motion = "Approval"
+moved_by = "Tavare Brown"
+seconded_by = "Dawn Summerville"
+seq = 3
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "absent"
+
+[[items.votes]]
+name = "Darlene Threatt"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved_with_conditions"
+file_numbers = ["260533"]
+motion = "Approval with Amendments"
+moved_by = "Patrick Eiding"
+seconded_by = "Tavare Brown"
+seq = 4
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "absent"
+
+[[items.votes]]
+name = "Darlene Threatt"
+vote = "absent"
