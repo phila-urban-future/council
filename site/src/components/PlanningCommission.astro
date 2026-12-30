@@ -19,7 +19,7 @@ const WORD: Record<CommissionDecision["decision"], string> = {
 const COUNT: Record<string, string> = { yes: "yes", no: "no", abstain: "abstained", recuse: "recused", absent: "absent" };
 const vote = (tally: string) => tally.replace(/[a-z]+/g, (w) => COUNT[w] ?? w);
 const how = (r: CommissionDecision): string =>
-  r.basis === "vote" ? ` The vote: ${vote(r.tally)}.${r.moved_by ? ` ${r.moved_by} made the motion.` : ""}`
+  r.basis === "vote" ? ` Vote for this decision: ${vote(r.tally)}.${r.moved_by ? ` ${r.moved_by} made the motion.` : ""}`
   : r.basis === "listed_45_day" ? " The minutes list it for 45-day review and show no vote."
   : r.basis ? " It was on a list of routine items. The minutes show no separate vote." : "";
 const plain = (s: string) => s.replace(/\d{4}-\d\d-\d\d/g, (d) => fmtDate(d));
