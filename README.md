@@ -23,6 +23,7 @@ instead of collecting it yourself.
 | [`committee_hearings/`](committee_hearings) `YYYY/<transcript_key>.toml` | committee hearing transcript, with each motion and who took part | 3,602 |
 | [`bill_text/`](bill_text) `YYYY/<file_number>.md` | bill or resolution, full text (bills with additions and deletions marked), plus links to its attachments | 1,101 |
 | [`meetings/`](meetings) `YYYY/<meeting_id>.toml` | Council session or committee meeting since October 2026, with its agenda items | 51 |
+| [`public_meetings/`](public_meetings) `YYYY/<meeting_id>.toml` | Planning, Design Review, Historical, Art or Zoning Board meeting: date, place, agenda link | |
 | [`zoning_remaps/`](zoning_remaps) `<file_number>.geojson` | rezoning bill, with the zoning polygons as they stood before it (the City keeps no history) | 14 |
 | [`pipeline/`](pipeline) | the build, classifier, event feed and checks that turn collected records into this data | |
 | [`taxonomy/`](taxonomy) | a subject area and topics for every bill, rule-based (version 1) | 27,089 |

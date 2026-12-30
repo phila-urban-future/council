@@ -1,0 +1,56 @@
+# Meetings of built environment bodies other than City Council (which has `meetings`): dates, places and agenda
+# links, not agenda contents. Built by collect/public_meetings.py.
+[gitsheet]
+root = 'public_meetings'
+path = '${{ meeting_date: YYYY }}/${{ meeting_id }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['meeting_id', 'body', 'body_slug', 'meeting_date', 'status', 'source']
+additionalProperties = false
+
+[gitsheet.schema.properties.meeting_id]
+description = '<date>-<body_slug>-<HHMM>, Eastern time.'
+type = 'string'
+pattern = '^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z_]+-[0-9]{4}$'
+
+[gitsheet.schema.properties.body]
+type = 'string'
+
+[gitsheet.schema.properties.body_slug]
+type = 'string'
+
+[gitsheet.schema.properties.meeting_date]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.meeting_time]
+type = 'string'
+
+[gitsheet.schema.properties.location]
+type = 'string'
+
+[gitsheet.schema.properties.status]
+description = 'removed: the source dropped it before it was held.'
+enum = ['scheduled', 'removed']
+
+[gitsheet.schema.properties.note]
+description = "The source's own summary, such as the number of appeals scheduled."
+type = 'string'
+
+[gitsheet.schema.properties.source]
+description = 'Where we read it. civus: indexed by Civus (civus.org), which does not own the records.'
+enum = ['phila.gov', 'civus']
+
+[gitsheet.schema.properties.source_url]
+type = 'string'
+
+[gitsheet.schema.properties.agenda_url]
+type = 'string'
+
+[gitsheet.schema.properties.first_seen_utc]
+type = 'string'
+
+[gitsheet.schema.properties.agenda_first_seen_utc]
+description = 'The check that first saw an agenda link: an upper bound on when it was posted.'
+type = 'string'

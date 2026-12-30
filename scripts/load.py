@@ -34,7 +34,7 @@ import tomllib
 
 import gitsheets
 
-SHEETS = ["members", "bills", "committee_hearings", "bill_text", "meetings"]
+SHEETS = ["members", "bills", "committee_hearings", "bill_text", "meetings", "public_meetings"]
 MAX_ISSUES = 20
 
 

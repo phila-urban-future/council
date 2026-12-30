@@ -75,6 +75,11 @@ jobs:
       - name: Refresh agendas
         run: python collect/agendas.py
 
+      - name: Refresh Planning, Design Review and Zoning Board meetings
+        # Other sources than Legistar: a failure here warns and must not hold back the Council agendas.
+        continue-on-error: true
+        run: python collect/public_meetings.py
+
       - name: Commit, if anything changed
         # Rebuilds data/processed/events.csv too, so agenda items and new file
         # numbers reach the event feed within the hour. publish.sh commits on
@@ -84,7 +89,8 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
         run: |
           scripts/publish.sh watch "Agenda watch $(date -u +%Y-%m-%dT%H:%MZ)" \
-            data/processed/meetings.csv data/processed/agenda_items.csv data/watch_log.csv
+            data/processed/meetings.csv data/processed/agenda_items.csv data/watch_log.csv \
+            data/processed/public_meetings.csv
 
       - name: Start the bill refresh, if a session has bills the record lacks
         # The refresh otherwise runs once a day, so a bill introduced at Thursday's session would wait for the

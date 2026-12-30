@@ -33,7 +33,8 @@ shift 2
 committee_files=(data/processed/committee_hearings.csv data/processed/committee_votes.csv data/planning_commission_testimony.csv)
 case "$kind" in
   watch)     foreign=(data/processed/actions.csv) ;;
-  record)    foreign=(data/watch_log.csv data/processed/meetings.csv data/processed/agenda_items.csv "${committee_files[@]}") ;;
+  record)    foreign=(data/watch_log.csv data/processed/meetings.csv data/processed/agenda_items.csv data/processed/public_meetings.csv
+               "${committee_files[@]}")  ;;
   # Set per attempt below: every feed file on main except the ones this run publishes.
   committee) foreign=() ;;
   *) echo "publish.sh: kind must be watch, record or committee, got $kind" >&2; exit 2 ;;
