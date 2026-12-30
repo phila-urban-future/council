@@ -1,0 +1,42 @@
+meeting_date = "2024-03-12"
+minutes_url = "https://www.phila.gov/media/20240418150115/PCPC-Minutes.-March-12-2024.3.Special-Budget-Meeting.pdf"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "accept staff recommendation for approval of the Recommended FY2025- 2030 Capital Program and FY2025 Capital Budget"
+moved_by = "Maria Gonzalez"
+seconded_by = "Patrick Eiding"
+seq = 1
+title = "Action Item: Approval of the Recommended FY2025-2030 Capital Program and FY2025 Capital Budget (Presented by Peter Barnard) The Capital Program is the City’s six-year plan for investing in its physica"
+
+[items.tally]
+yes = 7
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"

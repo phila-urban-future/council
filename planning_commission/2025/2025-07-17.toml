@@ -1,0 +1,192 @@
+meeting_date = "2025-07-17"
+minutes_url = "https://www.phila.gov/media/20250925081557/PCPC-Minutes.July-17-2025.pdf"
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250652"]
+seq = 1
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250608"]
+motion = "Approval"
+moved_by = "Joseph Syrnick"
+seconded_by = "Ximena Valle"
+seq = 2
+
+[items.tally]
+absent = 1
+abstain = 1
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "abstain"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250648"]
+motion = "Approval"
+moved_by = "Ximena Valle"
+seconded_by = "Dawn Summerville"
+seq = 3
+
+[items.tally]
+absent = 1
+abstain = 1
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "abstain"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval as presented"
+moved_by = "Ximena Valle"
+seconded_by = "Maria Gonzalez"
+seq = 4
+title = "766 S Front Street: Referral from staff determination of a habitable room in the Queen Village Neighborhood Conservation Overlay"
+
+[items.tally]
+absent = 1
+abstain = 1
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "abstain"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["250606"]
+motion = "45 Day Hold"
+moved_by = "Dawn Summerville"
+seconded_by = "Maria Gonzalez"
+seq = 5
+
+[items.tally]
+absent = 1
+abstain = 1
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "abstain"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"

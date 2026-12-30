@@ -1,0 +1,86 @@
+meeting_date = "2026-03-10"
+minutes_url = "https://www.phila.gov/media/20260604141439/PCPC-Minutes.March-10-2026.pdf"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval"
+moved_by = "Brian Clinton"
+seconded_by = "Dawn Summerville"
+seq = 1
+title = "Recommended Fiscal Years 27-32 Capital Program."
+
+[items.tally]
+absent = 3
+abstain = 1
+yes = 3
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "abstain"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval"
+moved_by = "Brian Clinton"
+seconded_by = "Dawn Summerville"
+seq = 2
+title = "Recommended Fiscal Year 27 Capital Budget."
+
+[items.tally]
+absent = 3
+abstain = 1
+yes = 3
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "abstain"

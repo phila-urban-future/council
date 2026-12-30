@@ -1,0 +1,49 @@
+meeting_date = "2025-03-11"
+minutes_url = "https://www.phila.gov/media/20250321095730/PCPC-Minutes-March-11-2025.pdf"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval"
+moved_by = "Tavare Brown"
+note = "One commissioner is marked twice in the minutes; the first mark is kept. The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Dawn Summerville"
+seq = 1
+title = "Recommended Fiscal Years 26-31Capital Program and Fiscal Year 2026-2031 Capital Budget"
+
+[items.tally]
+absent = 3
+recuse = 1
+yes = 5
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"

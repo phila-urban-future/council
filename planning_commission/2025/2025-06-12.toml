@@ -1,0 +1,92 @@
+meeting_date = "2025-06-12"
+minutes_url = "https://www.phila.gov/media/20250718081743/PCPC-Minutes-June-12-2025-Captial-Budget.pdf"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250197"]
+motion = "Approval"
+moved_by = "Dawn Summerville"
+seconded_by = "Brian Clinton"
+seq = 1
+
+[items.tally]
+absent = 3
+yes = 5
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250198"]
+motion = "Approval"
+moved_by = "Maria Gonzalez"
+seconded_by = "Dawn Summerville"
+seq = 2
+
+[items.tally]
+absent = 3
+yes = 5
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "absent"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"

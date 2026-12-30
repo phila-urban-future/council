@@ -1,0 +1,390 @@
+meeting_date = "2024-12-05"
+minutes_url = "https://www.phila.gov/media/20250221074410/PCPC-Minutes.December-2024.pdf"
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["241081"]
+seq = 1
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["241083"]
+seq = 2
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["241061"]
+motion = "Approval"
+moved_by = "Joseph Syrnick"
+seconded_by = "Patrick Eiding"
+seq = 3
+
+[items.tally]
+absent = 2
+yes = 5
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["241054"]
+motion = "Approval"
+moved_by = "Tavare Brown"
+seconded_by = "Patrick Eiding"
+seq = 4
+
+[items.tally]
+absent = 2
+yes = 5
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["241062"]
+motion = "Approval"
+moved_by = "Adam Thiel"
+seconded_by = "Dawn Summerville"
+seq = 5
+
+[items.tally]
+absent = 2
+no = 1
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "no"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240966"]
+motion = "Approval"
+moved_by = "Dawn Summerville"
+seconded_by = "Tavare Brown"
+seq = 6
+
+[items.tally]
+absent = 2
+no = 1
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "no"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240968"]
+motion = "Approval"
+moved_by = "Adam Thiel"
+seconded_by = "Tavare Brown"
+seq = 7
+
+[items.tally]
+absent = 2
+no = 1
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "no"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240969"]
+motion = "Approval"
+moved_by = "Adam Thiel"
+seconded_by = "Dawn Summerville"
+seq = 8
+
+[items.tally]
+absent = 2
+no = 1
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "no"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240971"]
+motion = "Approval"
+moved_by = "Tavare Brown"
+seconded_by = "Adam Thiel"
+seq = 9
+
+[items.tally]
+absent = 2
+no = 1
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "no"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240970"]
+motion = "Approval"
+moved_by = "Adam Thiel"
+seconded_by = "Dawn Summerville"
+seq = 10
+
+[items.tally]
+absent = 2
+no = 2
+yes = 3
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "no"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "no"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240972"]
+motion = "Approval"
+moved_by = "Adam Thiel"
+seconded_by = "Dawn Summerville"
+seq = 11
+
+[items.tally]
+absent = 2
+no = 1
+yes = 4
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "no"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "absent"

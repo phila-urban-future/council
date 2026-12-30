@@ -1,0 +1,333 @@
+meeting_date = "2025-02-20"
+minutes_url = "https://www.phila.gov/media/20250320152414/PCPC-Minutes-February-20-2025.pdf"
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250046"]
+seq = 1
+
+[[items]]
+basis = "in_accord"
+decision = "approved"
+file_numbers = ["250102"]
+seq = 2
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250071"]
+seq = 3
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250073"]
+seq = 4
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250002"]
+seq = 5
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250003"]
+seq = 6
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250009"]
+seq = 7
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250047"]
+seq = 8
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250048"]
+seq = 9
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250049"]
+seq = 10
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250100"]
+seq = 11
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["250041"]
+motion = "Hold for 45 Days"
+moved_by = "Patrick Eiding"
+note = "Printed as 2540041 beside the vote; the item's heading says 250041."
+seconded_by = "Dawn Summerville"
+seq = 12
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["250042"]
+motion = "Hold For 45 Days"
+moved_by = "Tavare Brown"
+note = "The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Maria Gonzalez"
+seq = 13
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval"
+moved_by = "Patrick Eiding"
+seconded_by = "Maria Gonzalez"
+seq = 14
+title = "Subdivision Plat for 1400 Kitty Hawk Avenue in the Philadelphia Navy Yard."
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval"
+moved_by = "Patrick Eiding"
+seconded_by = "Ximena Valle"
+seq = 15
+title = "Subdivision Plat for 1401 League Island in the Philadelphia Navy Yard Plat."
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250008"]
+motion = "Approval"
+moved_by = "Ximena Valle"
+note = "One commissioner is marked twice in the minutes; the first mark is kept. The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Dawn Summerville"
+seq = 16
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250068"]
+motion = "Approval"
+moved_by = "Maria Gonzalez"
+seconded_by = "Patrick Eiding"
+seq = 17
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"

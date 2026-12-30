@@ -1,0 +1,303 @@
+meeting_date = "2026-04-16"
+minutes_url = "https://www.phila.gov/media/20260604144615/PCPC-Minutes.April-16-2026.pdf"
+
+[[items]]
+basis = "listed_45_day"
+decision = "extended"
+file_numbers = ["260298"]
+seq = 1
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["260267"]
+seq = 2
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["260242"]
+motion = "Approval"
+moved_by = "Ximena Valle"
+seconded_by = "Patrick Eiding"
+seq = 3
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["260238"]
+motion = "Approval"
+moved_by = "Patrick Eiding"
+note = """The motion is printed as "Approval", but staff had recommended 45 more days, the May 21, 2026 minutes say the bill was held for 45 days at this meeting, and the Mayor's April 17 letter lists it as extended."""
+seconded_by = "Maria Gonzalez"
+seq = 4
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["260239"]
+motion = "Approval"
+moved_by = "Joyce Lee"
+note = """The motion is printed as "Approval", but staff had recommended 45 more days, the May 21, 2026 minutes say the bill was held for 45 days at this meeting, and the Mayor's April 17 letter lists it as extended."""
+seconded_by = "Tavare Brown"
+seq = 5
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["260297"]
+motion = "Take 45 Days for Review"
+moved_by = "Patrick Eiding"
+seconded_by = "Joyce Lee"
+seq = 6
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["260296"]
+motion = "Approval"
+moved_by = "Maria Gonzalez"
+seconded_by = "Ximena Valle"
+seq = 7
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["260302"]
+motion = "Approval"
+moved_by = "Joyce Lee"
+seconded_by = "Patrick Eiding"
+seq = 8
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "absent"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["260301"]
+motion = "Approval"
+moved_by = "Patrick Eiding"
+seconded_by = "Maria Gonzalez"
+seq = 9
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "absent"

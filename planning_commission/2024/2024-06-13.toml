@@ -1,0 +1,91 @@
+meeting_date = "2024-06-13"
+minutes_url = "https://www.phila.gov/media/20240925144446/PCPC-Minutes.June-13-2024.pdf"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240181"]
+motion = "accept staff recommendation for approval"
+moved_by = "Cheryl Gaston"
+note = "The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Maria Gonzalez"
+seq = 1
+
+[items.tally]
+yes = 7
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Salim Wilson"
+vote = "yes"
+
+[[items.votes]]
+name = "Labaron Palmer"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["240182"]
+motion = "accept staff recommendation for approval"
+moved_by = "Cheryl Gaston"
+seconded_by = "Patrick Eiding"
+seq = 2
+
+[items.tally]
+yes = 8
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Cheryl Gaston"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Adam Thiel"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Salim Wilson"
+vote = "yes"
+
+[[items.votes]]
+name = "Labaron Palmer"
+vote = "yes"

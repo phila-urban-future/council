@@ -1,0 +1,49 @@
+meeting_date = "2026-07-16"
+minutes_url = "https://www.phila.gov/media/20261016110450/PCPC-Minutes-July-19-2026.pdf"
+note = "The heading says July 19, a Sunday. The sign-in sheet in the same minutes is dated July 16."
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval"
+moved_by = "Patrick Eiding"
+seconded_by = "Tavare Brown"
+seq = 1
+title = "Request for Excess Impervious Coverage under the Wissahickon Watershed Overlay (/WWO) at 29-31 W Bells Mill Road"
+
+[items.tally]
+absent = 2
+abstain = 1
+yes = 5
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "absent"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "abstain"
+
+[[items.votes]]
+name = "Darlene Threatt"
+vote = "yes"

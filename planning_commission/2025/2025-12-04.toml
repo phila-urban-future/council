@@ -1,0 +1,423 @@
+meeting_date = "2025-12-04"
+minutes_url = "https://www.phila.gov/media/20260319144751/December-8-2025-City-Planning-Commission-Minutes.pdf"
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["251031"]
+seq = 1
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["251028"]
+seq = 2
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["251030"]
+motion = "45 Day Hold"
+moved_by = "Patrick Eiding"
+seconded_by = "Brian Clinton"
+seq = 3
+
+[items.tally]
+absent = 2
+abstain = 1
+yes = 5
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "abstain"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["250986"]
+motion = "Hold For 45 Days"
+moved_by = "Patrick Eiding"
+seconded_by = "Dawn Summerville"
+seq = 4
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["250985"]
+motion = "Not For Approval"
+moved_by = "Dawn Summerville"
+seconded_by = "Patrick Eiding"
+seq = 5
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250984"]
+motion = "Approval"
+moved_by = "Patrick Eiding"
+seconded_by = "Ximena Valle"
+seq = 6
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved_with_conditions"
+file_numbers = ["250987"]
+motion = "Approval with Amendments"
+moved_by = "Ximena Valle"
+seconded_by = "Joyce Lee"
+seq = 7
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved_with_conditions"
+file_numbers = ["250983"]
+motion = "Approval with Amendments"
+moved_by = "Patrick Eiding"
+seconded_by = "Joyce Lee"
+seq = 8
+
+[items.tally]
+absent = 2
+abstain = 1
+yes = 5
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "abstain"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved_with_conditions"
+file_numbers = ["250988"]
+motion = "Approval with Amendments"
+moved_by = "Patrick Eiding"
+seconded_by = "Dawn Summerville"
+seq = 9
+
+[items.tally]
+absent = 2
+abstain = 1
+yes = 5
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "abstain"
+
+[[items]]
+basis = "vote"
+decision = "not_approved"
+file_numbers = ["251032"]
+motion = "Not For Approval"
+moved_by = "John Mondlak"
+seconded_by = "Ximena Valle"
+seq = 10
+
+[items.tally]
+absent = 2
+abstain = 1
+yes = 5
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "abstain"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["251017"]
+motion = "Approval"
+moved_by = "John Mondlak"
+seconded_by = "Joyce Lee"
+seq = 11
+
+[items.tally]
+absent = 2
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "absent"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"

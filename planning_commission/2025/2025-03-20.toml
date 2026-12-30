@@ -1,0 +1,245 @@
+meeting_date = "2025-03-20"
+minutes_url = "https://www.phila.gov/media/20250417103629/PCPC-Minutes-March-20-2025.pdf"
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250147"]
+seq = 1
+
+[[items]]
+basis = "administrative"
+decision = "approved"
+file_numbers = ["250177"]
+seq = 2
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250204", "250205"]
+motion = "Approval"
+moved_by = "Patrick Eiding"
+note = "The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Ximena Valle"
+seq = 3
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "extended"
+file_numbers = ["250175"]
+motion = "45 Day Hold"
+moved_by = "Dawn Summerville"
+note = "The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Patrick Eiding"
+seq = 4
+
+[items.tally]
+absent = 1
+recuse = 1
+yes = 5
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "recuse"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250149"]
+motion = "Approval"
+moved_by = "Patrick Eiding"
+note = "The votes marked by name don't add up to the totals printed in the minutes. Printed as 250159 beside the vote; the item's heading and the Mayor's letter say 250149."
+seconded_by = "Brian Clinton"
+seq = 5
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+motion = "Approval"
+moved_by = "Ximena Valle"
+note = "The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Tavare Brown"
+seq = 6
+title = "Subdivision Plat for 201 Rouse Boulevard in the Philadelphia Navy Yard"
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
+
+[[items]]
+basis = "vote"
+decision = "approved"
+file_numbers = ["250176"]
+motion = "Approval"
+moved_by = "Joseph Syrnick"
+note = "The votes marked by name don't add up to the totals printed in the minutes."
+seconded_by = "Patrick Eiding"
+seq = 7
+
+[items.tally]
+absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Jessie Lawrence"
+vote = "yes"
+
+[[items.votes]]
+name = "Joseph Syrnick"
+vote = "yes"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Maria Gonzalez"
+vote = "absent"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
