@@ -4,11 +4,12 @@ minutes_url = "https://www.phila.gov/media/20260717080436/PCPC-Minutes-June-11-2
 [[items]]
 basis = "vote"
 decision = "approved"
+file_numbers = ["260200"]
 motion = "Approval"
 moved_by = "Patrick Eiding"
+note = "The minutes give no bill number; matched by title, and the Mayor's letter of the same day lists the bill."
 seconded_by = "Brian Clinton"
 seq = 1
-title = "Amended Fiscal Year 27 Capital Budget"
 
 [items.tally]
 absent = 2
@@ -49,11 +50,12 @@ vote = "absent"
 [[items]]
 basis = "vote"
 decision = "approved"
+file_numbers = ["260201"]
 motion = "Approval"
 moved_by = "Patrick Eiding"
+note = "The minutes give no bill number; matched by title, and the Mayor's letter of the same day lists the bill."
 seconded_by = "Dawn Summerville"
 seq = 2
-title = "Amended Fiscal Years 27-32 Capital Program"
 
 [items.tally]
 absent = 2

@@ -24,10 +24,35 @@ seq = 3
 
 [items.tally]
 absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
 
 [[items.votes]]
 name = "Maria Gonzalez"
 vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
 
 [[items]]
 basis = "vote"
@@ -40,7 +65,32 @@ seq = 4
 
 [items.tally]
 absent = 1
+yes = 6
+
+[[items.votes]]
+name = "Brian Clinton"
+vote = "yes"
 
 [[items.votes]]
 name = "Maria Gonzalez"
 vote = "absent"
+
+[[items.votes]]
+name = "Tavare Brown"
+vote = "yes"
+
+[[items.votes]]
+name = "Joyce Lee"
+vote = "yes"
+
+[[items.votes]]
+name = "Patrick Eiding"
+vote = "yes"
+
+[[items.votes]]
+name = "Dawn Summerville"
+vote = "yes"
+
+[[items.votes]]
+name = "Ximena Valle"
+vote = "yes"
