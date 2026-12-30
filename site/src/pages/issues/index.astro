@@ -1,0 +1,21 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { billsOn, followIssues } from "../../lib/issues";
+import { fmtDate } from "../../lib/data";
+import { issueEvents } from "../../lib/alerts";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const rows = followIssues().map((i) => ({ ...i, n: billsOn(i.id).length, last: issueEvents(i.id)[0]?.date }));
+const groups = [...new Set(rows.map((r) => r.group))];
+---
+<Layout title="Issues to follow" description="Follow Philadelphia City Council bills on one housing or transportation issue, from zoning and evictions to transit and street safety.">
+  <h1>Issues to follow</h1>
+  <p class="how">CPUF follows housing and transportation closely, so these are narrower than the <a href={`${base}/subjects/`}>subjects</a> every bill gets. A bill can have more than one issue.</p>
+  {groups.map((g) => <>
+    <h2>{g}</h2>
+    <table class="list">
+      <thead><tr><th>Issue</th><th>Bills since 2000</th><th>Latest activity</th></tr></thead>
+      <tbody>{rows.filter((r) => r.group === g).map((r) => <tr><td><a href={`${base}/issues/${r.id}/`}><b>{r.name}</b></a></td><td>{r.n.toLocaleString()}</td><td>{r.last ? fmtDate(r.last) : "None yet"}</td></tr>)}</tbody>
+    </table>
+  </>)}
+</Layout>
+<style>table { max-width: 760px; } th:nth-child(n+2), td:nth-child(n+2) { width: 26%; }</style>

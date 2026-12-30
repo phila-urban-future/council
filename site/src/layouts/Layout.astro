@@ -18,7 +18,7 @@ const path = Astro.url.pathname.slice(base.length);
 type Page = [string, string, string[]?];
 const sections: [string, Page[]][] = [
   ["Overview", [["/", "Overview"]]],
-  ["Legislation", [["/bills/", "Bills"], ["/subjects/", "Subjects"]]],
+  ["Legislation", [["/bills/", "Bills"], ["/subjects/", "Subjects"], ["/issues/", "Issues"]]],
   ["Meetings", [["/agendas/", "Upcoming"], ["/meetings/", "Past"], ["/committees/", "Committees"]]],
   ["Members", [["/members/", "Members"]]],
   ["Analysis", [["/stats/", "Charts"], ["/wrapped/", "Wrapped"], ["/stats/members/", "By member"], ["/stats/votes/", "Votes"], ["/stats/words/", "Words"]]],

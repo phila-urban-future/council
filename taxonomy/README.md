@@ -38,7 +38,7 @@ We checked a sample of bills against hand labels from people who work on city po
 
 ## Report a problem or suggest a bucket
 
-Open an issue using the "Data error" form, or suggest a change to the rules in a pull request. A change to the rules retags many bills at once, so the most useful report names a few bills the current rules get wrong.
+To flag a bill in the wrong housing or transportation issue, use <https://data.cpuf.org/council/flag/>. For anything else, open an issue, or suggest a change to the rules in a pull request. A change to the rules retags many bills at once, so the most useful report names a few bills the current rules get wrong.
 
 ## License
 
