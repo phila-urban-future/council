@@ -233,7 +233,7 @@ since January 2024. Built by `pipeline/planning_commission.py`; see its docstrin
 | `letter_file`, `letter_date`, `letter_date_kind`, `letter_note`, `letter_url` | the Mayor's letter: its file number, date (`letter` = the date on it, `filed` = the day Council received it), the City's wording, and link |
 | `testimony_key`, `testimony_date`, `testimony_quote`, `testimony_url` | the transcript (`committee_hearings.csv`), hearing date, staff's sentence, and the City's PDF |
 
-## `public_meetings.csv` — Planning, Design Review and Zoning Board meetings
+## `public_meetings.csv` — Planning, Historical, Art and Zoning Board meetings
 
 One row per meeting of a built environment body other than Council: `meeting_id`
 (`<date>-<body_slug>-<HHMM>`), `body`, `meeting_date`, `meeting_time`, `location`,

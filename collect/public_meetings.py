@@ -7,8 +7,11 @@ Council and its committees stay in agendas.py. This collects dates, times, place
 not read agenda contents. Where Civus already publishes a body's meetings we take its Atom feed rather than
 collect them again.
 
-    City Planning Commission,   the City's event calendar on the Commission's page; agenda links from its
-    Civic Design Review         public meetings page
+    City Planning Commission,   the City's event calendar on each department's page; agenda links from the
+    Civic Design Review,        department's public meetings page where it posts them
+    Historical Commission and
+    its committees, Art
+    Commission
     Zoning Board of Adjustment  Civus (https://civus.org/this-week/feed.xml), about two weeks ahead
 
 Rows accumulate. A meeting that disappears from its source before it is held is marked removed. A source that
@@ -31,8 +34,9 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(HERE, "data", "processed", "public_meetings.csv")
 UA = "CPUF-civic-record/1.0"
 EASTERN = ZoneInfo("America/New_York")
-PCPC_PAGE = "https://www.phila.gov/departments/philadelphia-city-planning-commission/"
-AGENDAS_PAGE = PCPC_PAGE + "public-meetings/"
+DEPARTMENTS = "https://www.phila.gov/departments/"
+PAGES = [DEPARTMENTS + d + "/" for d in (
+    "philadelphia-city-planning-commission", "philadelphia-historical-commission", "philadelphia-art-commission")]
 CIVUS_FEED = "https://civus.org/this-week/feed.xml"
 COLS = ["meeting_id", "body", "body_slug", "meeting_date", "meeting_time", "location", "status", "note",
         "source", "source_url", "agenda_url", "first_seen_utc", "agenda_first_seen_utc"]
@@ -40,7 +44,19 @@ BODIES = {
     "planning_commission": "City Planning Commission",
     "civic_design_review": "Civic Design Review Committee",
     "zoning_board": "Zoning Board of Adjustment",
+    "historical_commission": "Philadelphia Historical Commission",
+    "architectural_committee": "Historical Commission Architectural Committee",
+    "historic_designation_committee": "Historical Commission Committee on Historic Designation",
+    "art_commission": "Philadelphia Art Commission",
+    "sign_streetery_committee": "Sign and Streetery Committee",
 }
+# First match in an event's title wins: committees before the commission whose name they carry.
+EVENT_TITLES = [
+    ("Civic Design Review", "civic_design_review"), ("Planning Commission", "planning_commission"),
+    ("Architectural Committee", "architectural_committee"), ("Historic Designation", "historic_designation_committee"),
+    ("Historical Commission monthly", "historical_commission"), ("Art Commission", "art_commission"),
+    ("Streetery", "sign_streetery_committee"),
+]
 MONTHS = {m: i for i, m in enumerate(
     "january february march april may june july august september october november december".split(), 1)}
 
@@ -53,7 +69,7 @@ def meeting(slug: str, start: dt.datetime, source: str, source_url: str, locatio
             "agenda_url": ""}
 
 
-def parse_calendar(page: str) -> list[dict]:
+def parse_calendar(page: str, url: str) -> list[dict]:
     """The Simple Calendar events on a phila.gov department page."""
     out = {}
     for block in re.split(r'class="reveal reveal--calendar"', page)[1:]:
@@ -62,33 +78,42 @@ def parse_calendar(page: str) -> list[dict]:
         if not title or not start:
             continue
         name = html.unescape(title.group(1))
-        if "Civic Design Review" in name:
-            slug = "civic_design_review"
-        elif "Planning Commission" in name:
-            slug = "planning_commission"
-        else:
+        slug = next((slug for words, slug in EVENT_TITLES if words in name), None)
+        if not slug:
             continue
         address = re.search(r'itemprop="address" content="([^"]+)"', block)
         address = html.unescape(address.group(1)) if address else ""
-        m = meeting(slug, dt.datetime.fromisoformat(start.group(1)), "phila.gov", PCPC_PAGE,
+        m = meeting(slug, dt.datetime.fromisoformat(start.group(1)), "phila.gov", url,
                     address if re.search(r"\d", address) else "")
         out[m["meeting_id"]] = m
     return list(out.values())
 
 
+def agenda_key(name: str) -> tuple[str, str] | None:
+    """(body slug, YYYY-MM-DD or YYYY-MM) from an agenda's file name, lower case."""
+    if "agenda" not in name:
+        return None
+    slug = next((slug for word, slug in [("cdr", "civic_design_review"), ("pcpc", "planning_commission"),
+                                         ("streetery", "sign_streetery_committee"),
+                                         ("art-commission", "art_commission")] if word in name), None)
+    words = re.search(r"(%s)[-_](?:(\d{1,2})[-_])?(20\d\d)" % "|".join(MONTHS), name)
+    digits = re.search(r"(20\d\d)\.?(\d\d)\.?(\d\d)", name)
+    if not slug:
+        return None
+    if words:
+        day = f"-{int(words.group(2)):02d}" if words.group(2) else ""
+        return slug, f"{words.group(3)}-{MONTHS[words.group(1)]:02d}{day}"
+    if digits:
+        return slug, "-".join(digits.groups())
+    return None
+
+
 def parse_agendas(page: str) -> dict[tuple[str, str], str]:
-    """(body slug, YYYY-MM-DD or YYYY-MM) -> agenda PDF, from the file names on the public meetings page."""
     out = {}
     for url in re.findall(r'href="(https://www\.phila\.gov/media/[^"]+\.pdf)"', page):
-        name = url.rsplit("/", 1)[1].lower()
-        if "agenda" not in name:
-            continue
-        slug = "civic_design_review" if "cdr" in name else "planning_commission" if "pcpc" in name else None
-        d = re.search(r"(%s)[-_](?:(\d{1,2})[-_])?(20\d\d)" % "|".join(MONTHS), name)
-        if not slug or not d:
-            continue
-        key = f"{d.group(3)}-{MONTHS[d.group(1)]:02d}" + (f"-{int(d.group(2)):02d}" if d.group(2) else "")
-        out.setdefault((slug, key), url)
+        key = agenda_key(url.rsplit("/", 1)[1].lower())
+        if key:
+            out.setdefault(key, url)
     return out
 
 
@@ -147,9 +172,9 @@ def fetch(url: str) -> str:
     raise AssertionError("unreachable")
 
 
-def phila_meetings() -> list[dict]:
-    meetings = parse_calendar(fetch(PCPC_PAGE))
-    attach_agendas(meetings, parse_agendas(fetch(AGENDAS_PAGE)))
+def phila_meetings(page: str) -> list[dict]:
+    meetings = parse_calendar(fetch(page), page)
+    attach_agendas(meetings, parse_agendas(fetch(page + "public-meetings/")))
     return meetings
 
 
@@ -160,13 +185,15 @@ def main() -> int:
         with open(OUT, newline="", encoding="utf-8") as fh:
             old = list(csv.DictReader(fh))
     new, read, failed = [], set(), []
-    for source, get in [("phila.gov", phila_meetings), ("civus", lambda: parse_civus(fetch(CIVUS_FEED)))]:
+    sources = [("phila.gov", page, lambda page=page: phila_meetings(page)) for page in PAGES]
+    sources.append(("civus", CIVUS_FEED, lambda: parse_civus(fetch(CIVUS_FEED))))
+    for source, url, get in sources:
         try:
             got = get()
             if not got:
                 raise ValueError("no meetings listed")
-        except Exception as e:  # one source down must not cost the other
-            failed.append(f"{source}: {e}")
+        except Exception as e:  # one page down must not cost the others
+            failed.append(f"{url}: {e}")
             continue
         new += got
         read.add(source)
