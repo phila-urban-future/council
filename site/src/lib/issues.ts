@@ -19,7 +19,8 @@ export const flagPath = (fn: string) => {
   const on = cpufTagsOf(fn).join(",");
   return `/flag/?bill=${encodeURIComponent(fn)}${on ? `&on=${on}` : ""}`;
 };
-/** The Buttondown tag for someone who follows an issue by email. Says "Council" because the Pennsylvania site has the same issues. */
-export const issueTag = (name: string) => `Council issue: ${name}`;
-/** Email for one issue needs something to send it. Off until ISSUE_EMAIL=1 is set at build time; SIGNUP_PREVIEW=1 shows it for review. */
+/** The Buttondown tag for someone who follows an issue by email. Says "Council" because the Pennsylvania site has the same issues.
+ *  No "&": the weekly email's template compares it. scripts/issue_emails.py uses the same name. */
+export const issueTag = (name: string) => `Council issue: ${name.replaceAll("&", "and")}`;
+/** The weekly email shows each person the issues they follow (scripts/issue_emails.py). Off until ISSUE_EMAIL=1 is set at build time; SIGNUP_PREVIEW=1 shows it for review. */
 export const issueEmail = process.env.ISSUE_EMAIL === "1" || process.env.SIGNUP_PREVIEW === "1";

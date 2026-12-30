@@ -31,6 +31,7 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
       <label for="follow-email"><b>By email</b></label>
       <div class="row"><input type="email" name="email" id="follow-email" required autocomplete="email" placeholder="you@example.org" /><button type="submit">Follow by email</button></div>
       <input type="hidden" name="tag" value="Council site" /><input type="hidden" name="tag" value={issueTag(issue.name)} /><input type="hidden" name="embed" value="1" />
+      <p class="small">One email a week, with the issues you follow, and none in a week without news. To follow more, sign up on each issue&rsquo;s page with the same address.</p>
       <p class="small muted">Your address goes to <a href="https://buttondown.com/legal/privacy">Buttondown</a>, which sends CPUF&rsquo;s email. You&rsquo;ll get an email to confirm, and every email has an unsubscribe link.</p>
     </form>}
     <label for="follow-feed"><b>In a feed reader or Slack</b></label>
