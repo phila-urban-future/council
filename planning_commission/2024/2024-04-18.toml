@@ -25,7 +25,7 @@ decision = "approved"
 file_numbers = ["240215"]
 motion = "accept staff recommendation for approval"
 moved_by = "Michael Johns"
-note = "The minutes print the count as 7-1 but name the 1 as abstaining or recused."
+note = "The minutes print the count as 7-1 but by name the 1 abstained or were recused."
 seconded_by = "Ximena Valle"
 seq = 4
 
@@ -71,7 +71,7 @@ decision = "approved"
 file_numbers = ["240216"]
 motion = "accept staff recommendation for approval"
 moved_by = "Joseph Syrnick"
-note = "The minutes print the count as 7-1 but name the 1 as abstaining or recused."
+note = "The minutes print the count as 7-1 but by name the 1 abstained or were recused."
 seconded_by = "Ximena Valle"
 seq = 5
 

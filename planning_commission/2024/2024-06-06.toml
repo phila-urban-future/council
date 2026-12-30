@@ -430,7 +430,7 @@ decision = "approved_with_conditions"
 file_numbers = ["240473"]
 motion = "the Commission to accept staff recommendation for approval, with amendments"
 moved_by = "Michael Johns"
-note = "The minutes print the count as 8-1 but name the 1 as abstaining or recused."
+note = "The minutes print the count as 8-1 but by name the 1 abstained or were recused."
 seconded_by = "Cheryl Gaston"
 seq = 15
 
