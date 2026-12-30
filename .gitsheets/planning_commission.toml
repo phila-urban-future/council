@@ -1,0 +1,34 @@
+# City Planning Commission meetings since 2024, one record per meeting, read
+# from the minutes the City posts as PDFs (collect/commission_minutes.py). Each
+# item is a bill, plat or plan the Commission acted on. The minutes' sign-in
+# sheets carry the public's contact details, so neither the PDFs nor their text
+# is kept here; minutes_url links the City's copy.
+[gitsheet]
+root = 'planning_commission'
+path = '${{ meeting_date: YYYY }}/${{ meeting_date }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['meeting_date', 'minutes_url', 'items']
+additionalProperties = false
+
+[gitsheet.schema.properties.meeting_date]
+description = "The day the Commission met. The PDFs' own names and headings are sometimes wrong; see note."
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.minutes_url]
+type = 'string'
+format = 'uri'
+
+[gitsheet.schema.properties.note]
+description = 'Why the date differs from the one the minutes print.'
+type = 'string'
+
+[gitsheet.schema.properties.items]
+description = 'basis: vote = a motion and a count; administrative, in_accord and listed_45_day = named on a list the minutes give with no vote shown. tally is the count as printed. votes are the marks beside each name, which do not always add up to it.'
+type = 'array'
+items = { type = 'object', required = ['seq', 'basis', 'decision'], additionalProperties = false, properties = { seq = { type = 'integer' }, basis = { enum = ['vote', 'administrative', 'in_accord', 'listed_45_day'] }, decision = { enum = ['approved', 'approved_with_conditions', 'not_approved', 'extended'] }, file_numbers = { type = 'array', items = { type = 'string', pattern = '^[0-9]{6}$' } }, title = { type = 'string' }, motion = { type = 'string' }, moved_by = { type = 'string' }, seconded_by = { type = 'string' }, note = { type = 'string' }, tally = { type = 'object', additionalProperties = false, properties = { yes = { type = 'integer' }, no = { type = 'integer' }, abstain = { type = 'integer' }, recuse = { type = 'integer' }, absent = { type = 'integer' } } }, votes = { type = 'array', items = { type = 'object', required = ['name', 'vote'], additionalProperties = false, properties = { name = { type = 'string' }, vote = { enum = ['yes', 'no', 'abstain', 'recuse', 'absent'] } } } } } }
+
+[gitsheet.fields.items]
+sort = ['seq']
