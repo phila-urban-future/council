@@ -52,17 +52,17 @@ date = "2026-05-04"
 seq = 7
 
 [[actions]]
-action = "RECESSED"
-body = "Committee of the Whole"
-date = "2026-04-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36641911&GUID=FE7A6FCB-6610-4ED5-8F8B-DF2B66670622"
-seq = 8
-
-[[actions]]
 action = "HEARING HELD"
 body = "Committee of the Whole"
 date = "2026-04-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36522901&GUID=16EE0F02-7B55-4645-A17B-79FE7AC228D1"
+seq = 8
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2026-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36641911&GUID=FE7A6FCB-6610-4ED5-8F8B-DF2B66670622"
 seq = 9
 
 [[actions]]
@@ -189,17 +189,17 @@ history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36445535&GUID=C0
 seq = 32
 
 [[actions]]
-action = "HEARING HELD"
-body = "Committee of the Whole"
-date = "2026-03-31"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36434316&GUID=C7FFB063-E5A8-42C2-9A1E-961A12CF151E"
-seq = 33
-
-[[actions]]
 action = "RECESSED"
 body = "Committee of the Whole"
 date = "2026-03-31"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36445683&GUID=895F5DA2-AA73-4C26-94F3-8C1AEB2723B9"
+seq = 33
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2026-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36434316&GUID=C7FFB063-E5A8-42C2-9A1E-961A12CF151E"
 seq = 34
 
 [[actions]]
